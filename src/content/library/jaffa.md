@@ -11,9 +11,17 @@ episodeCount: 212
 ---
 # Jaffa
 
-Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators.
+The Jaffa are humans who were genetically altered by the Goa'uld to serve two purposes at once: to fight as the armies of the System Lords and to incubate larval Goa'uld. An adult Jaffa carries a symbiote in an abdominal pouch, in a rite begun at the prim'tah ceremony. The symbiote gives strength, long life and resistance to disease, and in return the Jaffa depends on it completely. Without a symbiote, or a substitute for one, a Jaffa's immune system fails and he dies.
 
-Jaffa depend on symbiotes for survival until the drug tretonin replaces them. Teal'c's rebellion grows into the Free Jaffa Nation, one of the series' longest character and political arcs.
+That dependence was the mechanism of control. Jaffa were raised in service to a named god, tattooed with that god's mark on the forehead, gold for a First Prime, and taught that obedience was religion. Teal'c (Christopher Judge), First Prime of Apophis (Peter Williams), breaks that pattern in Children of the Gods (S01E01) when he turns on his own men to free SG-1, acting on his long held belief that the Goa'uld are false gods. His former mentor Bra'tac (Tony Amendola) had taught him to doubt, and Bra'tac continues the same work among other Jaffa for years afterwards.
+
+Rebellion spreads slowly because it has to overcome both belief and biology. The drug tretonin, first developed on Pangar from Goa'uld queens, frees Jaffa from dependence on symbiotes, and its wider use makes a sustained rebellion possible. Groups such as the Hak'tyl, led by Ishta, resist in their own way, and rebel Jaffa camps become targets for massacre by the System Lords who understand the threat they represent.
+
+When the Goa'uld empire falls in Season 8, the Jaffa win a nation before they agree on what it is for. The Free Jaffa Nation takes Dakara as its capital and forms a council, and its first years are an argument between older leaders who want a military order modelled on the service they knew and those pressing for a democratic constitution. Gerak, a former First Prime, leads the traditionalist side and is drawn towards the Ori when they offer power and certainty. Teal'c and Bra'tac argue for a free vote and against trading one set of gods for another.
+
+By the end of the series the Jaffa are a free people with their own government, fleets and territory, still divided over tradition and still a target for powers that want their armies. Their status has changed completely from where the series began: they are no longer incubators and instruments of the Goa'uld, and the question their episodes keep asking is what a warrior culture built for obedience does with self rule.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

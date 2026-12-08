@@ -11,9 +11,17 @@ episodeCount: 60
 ---
 # Asgard
 
-Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty.
+The Asgard were a highly advanced humanoid race from the galaxy of Ida, recognisable on Earth from the grey skinned figures of modern folklore and from the Norse gods they once presented themselves as on protected worlds. They were members of the Alliance of Four Great Races, alongside the Ancients, the Nox and the Furlings, and they were governed by the Asgard High Council. Thor (Michael Shanks, voice) becomes their best known representative and SG-1's closest Asgard ally.
 
-The Asgard are one of the Four Great Races. Thor becomes SG-1's closest Asgard ally. Suffering from genetic degradation from millennia of cloning, they gift their knowledge to Earth in the series finale, Unending.
+Asgard history spans more than 100,000 years. They began exploring beyond their own galaxy tens of thousands of years ago, visited Earth in ancient times, and placed worlds such as Cimmeria and K'Tau under their protection, using devices such as Thor's Hammer and holographic images of Norse gods to watch over less advanced peoples. Their technology far exceeded that of the Goa'uld, including ships able to cross between galaxies in minutes, beaming technology, cloaking and time dilation devices.
+
+Their civilisation was also dying. The Asgard had lost the ability to reproduce sexually thousands of years earlier and sustained themselves by cloning, transferring each mind into a new cloned body as the old one failed. Repeated cloning degraded their genome, and their scientists, including Heimdall, searched for a cure in older Asgard remains and in human genetics. Loki pursued the same problem through unauthorised experiments on human abductees until Thor stopped him.
+
+The Asgard held the Goa'uld in check through the Protected Planets Treaty, under which the System Lords agreed to leave listed worlds alone. In Fair Game (S03E03) Thor negotiates Earth into that treaty, while admitting that the Asgard cannot fight a full war against the Goa'uld because a greater enemy holds their attention. That enemy is revealed as the Replicators, a machine species the Asgard cannot outthink, and they turn to Earth for the simpler, more physical solutions that humans supply. When Anubis (David Palffy) fields ships built with Ancient derived technology that resists Asgard weapons, the treaty loses its force.
+
+In the series finale, Unending (S10E20), the Asgard conclude that their final attempt to repair the damage caused by cloning has produced a rapidly progressing disease that will kill them all. Unable to ascend, they give Earth the sum of their knowledge and technology, installed in the Asgard computer core aboard the Odyssey, and name the Tau'ri the Fifth Race. They then destroy their homeworld of Orilla rather than let their technology fall into other hands. A splinter group that left the main body thousands of years earlier is later found in the Pegasus galaxy, but the Asgard of Ida end with that gift.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

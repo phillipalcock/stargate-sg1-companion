@@ -11,9 +11,17 @@ episodeCount: 198
 ---
 # Goa'uld
 
-Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords.
+The Goa'uld are a species of serpent like symbiotes from the planet designated P3X-888. A mature symbiote enters a host body, wraps around the spine and takes complete control, while the host remains conscious and unable to act. Symbiotes are born to Goa'uld queens and carry the genetic memory of their line, so each one begins life with the knowledge and much of the temperament of those before it. Larval Goa'uld mature inside the abdominal pouch of a Jaffa, and with the healing power of the symbiote and the use of a sarcophagus a Goa'uld can live in a host for thousands of years.
 
-The Goa'uld stole and adapted much of their technology from older races. Their empire, built on Jaffa armies and human slaves, is SG-1's principal enemy for the first eight seasons.
+On P3X-888 the Goa'uld first took the Unas, a species native to the same world, as hosts, and learned to use the Stargate the Ancients had placed there. Under early leaders they became conquerors, stealing and adapting the technology of older races rather than developing their own. Anubis (David Palffy) rose in that early period, was defeated and exiled, and Ra organised the High Council of the System Lords with himself as Supreme System Lord.
+
+Ra found Earth and took a young human as a host. Human bodies proved far better hosts than the Unas, and the Goa'uld seeded humans across the galaxy as worshippers, miners and slaves, turned some into Jaffa to serve as soldiers and incubators, and ruled them by presenting themselves as gods from the mythologies of the peoples they took. A rebellion on Earth ended Goa'uld rule there and the Stargate was buried, but the empire built on those transplanted humans continued for thousands of years.
+
+Goa'uld society was feudal. A few dozen System Lords held the most territory and power, ruled lesser Goa'uld beneath them, and warred with each other as readily as with outsiders. Their rule depended on theatre as much as force: glowing eyes, a distorted voice, hand devices and sarcophagus technology all supported the claim to godhood. Earth becomes a problem for that system from Children of the Gods (S01E01) onward, because SG-1 repeatedly shows subject peoples that their gods can bleed, be defied and be killed, first under Apophis (Peter Williams) and later under Sokar, Anubis and Ba'al (Cliff Simon).
+
+By the end of Season 8 the empire has fallen. The Free Jaffa take Dakara, the Dakara weapon destroys the Replicators that were overrunning Goa'uld forces, and the System Lords lose both their armies and their claim to divinity. Individual Goa'uld survive into Seasons 9 and 10, and Ba'al in particular adapts, building clones and operating as a power broker rather than a god. The species is not extinct at the end of the series, but its empire, its Jaffa armies and its standing as gods are gone.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

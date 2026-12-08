@@ -11,9 +11,17 @@ episodeCount: 133
 ---
 # The Goa'uld War
 
-The eight-season struggle against the System Lords, from Apophis's first attack to the fall of the Goa'uld empire.
+The Goa'uld War is the eight season conflict between Earth and the Goa'uld Empire that forms the main body of SG-1. It begins in Children of the Gods (S01E01), when Apophis (Peter Williams) comes through the Stargate into the SGC, kills four airmen and takes a fifth as a host, and the dormant Stargate programme is restarted in response. Earth at that point has one gate, no ships, no allies and no technology of its own that can harm a Goa'uld mothership.
 
-Runs from Children of the Gods to Threads and Moebius (Season 8). Key turns: the Tok'ra alliance, Sokar and Anubis, the Replicator alliance of convenience, and the Free Jaffa victory at Dakara.
+The early phase is survival and reconnaissance. SG-1's work is to find allies and technology while avoiding a direct assault it cannot withstand. Earth gains the Nox's respect without their help, the Tollan's refusal, the Asgard's protection under the Protected Planets Treaty, and in Season 2 the Tok'ra alliance, which gives it intelligence and a partner inside the enemy's own species. Jacob Carter (Carmen Argenziano) becoming host to Selmak makes that alliance personal. Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) work throughout this phase to spread doubt among the Jaffa, which is slow and largely invisible.
+
+The middle phase is a succession of stronger enemies and narrow escapes. Apophis survives apparent deaths, is displaced by Sokar, returns in command of Sokar's far larger forces, and is finally killed when SG-1 destroys his fleet and his ship in Enemies (S05E01). Heru'ur, Cronus and Nirrti are killed in turn. Each removal produces a worse successor, and the System Lords as a body spend as much effort on each other as on Earth. Earth meanwhile acquires Goa'uld ships, builds the X-302 and X-303 programmes, and establishes off world bases, moving from a single secret facility to a power with a fleet.
+
+The late phase is dominated by Anubis (David Palffy), who returns from exile with Ancient derived technology that defeats Asgard weapons and Tollan ion cannons, and by the Replicators, who invade the galaxy in force and begin destroying Goa'uld and human worlds alike. Earth's search for the Lost City of the Ancients becomes a race to find a weapon before Anubis finds it first, ending at Antarctica in Lost City (S07E22). In Season 8 the two threats collide. Ba'al (Cliff Simon), now the strongest System Lord, secretly asks Earth for help against the Replicators, and in Reckoning the Free Jaffa take Dakara and the weapon there is used to destroy the Replicators across the galaxy at the moment Anubis is about to use the same weapon to destroy all life.
+
+The war concludes in Threads (S08E18) and Moebius (S08E19 and S08E20). Anubis is removed by Oma Desala (Mel Harris), the System Lords are dead, fled or reduced to individuals, the Jaffa are free, and the empire that ruled the galaxy for thousands of years no longer exists. Earth ends the war as a recognised power with ships, allies and Ancient technology, and immediately faces the Ori, who are a different kind of enemy. The arc's shape is worth noting: Earth does not win by outbuilding the Goa'uld. It wins by surviving long enough for the Goa'uld's own structure, built on enslaved soldiers and rival gods, to collapse under pressures from several directions at once.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

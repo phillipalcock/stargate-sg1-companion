@@ -11,9 +11,17 @@ episodeCount: 84
 ---
 # Tok'ra
 
-Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years.
+The Tok'ra are Goa'uld symbiotes who reject the Goa'uld way of rule. Their name means against Ra. They were founded by the queen Egeria, who came to oppose Ra and taught her children a different practice: a Tok'ra takes only a willing host, shares the body with that host rather than suppressing them, and speaks with the host's voice as often as its own. Host and symbiote alternate control, can confer internally, and form a single blended person in the eyes of those who know them. Tok'ra also refuse to use the sarcophagus, which they hold responsible for much of the Goa'uld's corruption.
 
-The Tok'ra (against Ra) were founded by Egeria. Unlike the Goa'uld they share the host body by consent. Jacob Carter, Sam's father, becomes the Tok'ra Selmak's host and Earth's main liaison.
+Egeria was captured by Ra, removed from her host and held in a stasis jar on Pangar, where her offspring were used for generations to produce tretonin. Without a queen the Tok'ra cannot replace their numbers, so every Tok'ra death is permanent in a way Goa'uld deaths are not. They are a slowly diminishing resistance movement that has fought the System Lords from within for two thousand years, using implanted operatives, hidden bases that move when compromised, and intelligence passed to anyone willing to act on it.
+
+Earth meets the Tok'ra in In the Line of Duty (S02E02), when Samantha Carter (Amanda Tapping) is taken as host by Jolinar of Malkshur, a Tok'ra fleeing a Goa'uld assassin. Jolinar dies to save Carter, and the encounter leaves Carter with protein markers and fragments of memory that later identify her to other Tok'ra. A formal alliance follows, and it is frequently strained. The Tok'ra want Earth to act as their partner in operations planned over decades and are reluctant to share technology or intelligence. Earth wants faster results and objects to being used in plans it has not been told about. Episodes such as The Tok'ra (S02E11 and S02E12), Serpent's Venom (S04E14) and Summit (S05E15) return to that friction.
+
+The alliance's human centre is Jacob Carter (Carmen Argenziano), Samantha Carter's father. Dying of cancer, Jacob agrees to become host to Selmak, an elderly and senior Tok'ra whose previous host is dying. The blending saves Jacob's life and gives Earth a permanent liaison who is also family, which changes the relationship on both sides. Through Jacob and Selmak the Tok'ra share the technology Earth most needs at specific moments, including the transphase eradication rods used against the Reetou and the memory recall device, and Tok'ra operatives take part in joint operations against Anubis (David Palffy) and the Replicators.
+
+By the end of the series the Tok'ra have survived to see the empire they opposed destroyed, and they have not grown in number to replace it. Jacob and Selmak die together in Threads (S08E18), Selmak having prolonged Jacob's life and his own to hold on for the victory at Dakara. The Tok'ra remain allies of Earth in Seasons 9 and 10, consulted on Goa'uld matters such as the extraction of a symbiote, but their long war is over and their future as a people is unresolved.
+
+Source: Stargate Wiki.
 
 ## Episodes
 
