@@ -21,6 +21,52 @@ Episodes in this pack: 22, in order.
 
 With SG-1 trapped on Klorel's ship, it seems that Earth is doomed as the pyramid ships prepare to destroy Earth.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Still horrified over the fact that an attack on Earth may happen, Colonel Jack O'Neill (Richard Dean Anderson) orders Captain Samantha Carter (Amanda Tapping) to prepare to set off the C-4, which would ultimately destroy the ship they are on, but as they prepare, another Goa'uld mothership slides into view. Teal'c (Christopher Judge) identifies it as Apophis' Ha'tak and notes that it has defense shields and will not be sufficiently damaged by the destruction of this one.
+
+- **Apophis (Peter Williams)**: First seen in S01E01: Children of the Gods.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 21 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 21 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 21 episodes before this one.
+
+**What to watch for**
+
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+Season 2 starts here. This is where the story had reached by the end of Season 1.
+
+- **Last time:** S01E21: Within the Serpent's Grasp. With the Stargate being shut down, SG-1 decide to take one last trip through the 'gate to stop the Goa'uld attack that is imminent.
+- **And the episode before that:** S01E20: Politics. The Stargate program faces an immediate threat, - from Senator Kinsey (Ronny Cox), a man who sees the program as wasteful. Even Daniel's (Michael Shanks) desperate warning of an imminent attack won't sway the Senator, who is determined to bury the gate and put the program out of business.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E20: Politics; S01E21: Within the Serpent's Grasp.
+
+**One to watch**
+
+- One to watch: Bra'tac (Tony Amendola) keeps coming back, in 25 more episodes after this one.
+- One to watch: Apophis (Peter Williams) keeps coming back, in 15 more episodes after this one.
+Rated 8.3 out of 10 on TVMaze, a strong score. It opens Season 2.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **George Hammond (Don S. Davis):** Hammond (Don S. Davis) wants to know why they haven't gone to full alert.
+- **Jack O'Neill (Richard Dean Anderson):** Still horrified over the fact that an attack on Earth may happen, Colonel Jack O'Neill orders Captain Samantha Carter to prepare to set off the C-4, which would ultimately destroy the ship they are on, but as they prepare, another Goa'uld mothership slides into view.
+- **Teal'c (Christopher Judge):** He originally planned to lead his fighter wing (Teal'c makes four) against Apophis in Klorel's name, leading father and son to attack each other's ships in the heat of battle.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+**The finale music is by Richard Band.**
+
+Band's finale for this episode is the part of his score released on Intrada's 2017 two CD set of his SG-1 music.
+
+Source: Discogs, Intrada ISC 374 track listing. The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -355,6 +401,39 @@ Write your own summary, key moments and questions here.
 
 While on an off-world rescue mission, Sam becomes possessed by a Goa'uld symbiote.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The planet Nasya is in chaos as the Goa'uld launch an attack, some of the Goa'uld ships killing Nasyans, but luckily, a group of SGC personnel and SG-1 are there. As the SGC personnel fire back at the ships, SG-1 participate in ensuring that everyone gets back through the Stargate safely.
+
+**What to watch for**
+
+- The opening puts Nasya in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E01: The Serpent's Lair. With SG-1 trapped on Klorel's ship, it seems that Earth is doomed as the pyramid ships prepare to destroy Earth.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S01E18: Tin Man.
+- **Open thread:** Daniel (Michael Shanks) and Sha're (Vaitiare Bandera). Earlier chapters: S01E12: Fire and Water; S01E15: Cor-ai.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E21: Within the Serpent's Grasp; S02E01: The Serpent's Lair.
+
+**One to watch**
+
+- One to watch: Janet Fraiser keeps coming back, in 65 more episodes after this one.
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: Daniel and Sha're; The Goa'uld War.
+
+**The music**
+
+**Score by Richard Band.**
+
+Band's full score for this episode was released on Intrada's 2017 two CD set of his SG-1 music.
+
+Source: Discogs, Intrada ISC 374 track listing. The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -653,6 +732,43 @@ Write your own summary, key moments and questions here.
 
 After assisting a man that is a fleeing murderer, the team is sent through a Stargate to Hadante, a penal world where brute strength and raw power rule.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** on Rillaan SG-1 are exploring a planet which, according to Colonel Jack O'Neill (Richard Dean Anderson), has nothing to offer but "trees and moss". They have just decided to leave when a panicked native named Roshure (Kim Kondrashoff) stumbles into them, claiming he is being chased by "Taldor". SG-1 take him with them, but they are suddenly transported to a circle of light, where disembodied voices find them guilty of aiding a murderer and trespassing with weapons.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 23 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 23 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 23 episodes before this one.
+- **Linea (Bonnie Bartlett)**
+
+**What to watch for**
+
+- The opening puts Hadante in front of you. What is happening there, and why now?
+- Watch the Dial-Home Device (DHD): what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E02: In the Line of Duty. While on an off-world rescue mission, Sam becomes possessed by a Goa'uld symbiote.
+
+**One to watch**
+
+Rated 7.7 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **The team:** After assisting a man that is a fleeing murderer, the team is sent through a Stargate to Hadante, a penal world where brute strength and raw power rule.
+- **George Hammond (Don S. Davis):** Hammond (Don S. Davis) decides to talk with the people on the other world himself, but he is also unable to get them to free SG-1.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -915,6 +1031,44 @@ Write your own summary, key moments and questions here.
 
 SG-1 travel to P7J-989, where they discover a beautiful garden and a dome full of strange metallic chambers, each containing an unconscious person. As the team inspects the chambers, they are trapped and knocked unconscious.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 visits a world and finds itself in a large beautiful garden, but they discover that all people on the world are tied to some machines. Suddenly, all team members are captured by some empty machines. Afterwards, they are separated and find themselves in other places.
+
+- **Charles Kawalsky (Jay Acovone)**: First seen in S01E01: Children of the Gods.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 24 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 24 episodes before this one.
+- **East German Guard (Rob Fournier)**
+
+**What to watch for**
+
+- What has been found in this opening, and what does it mean?
+
+**What you need to know**
+
+- **Last time:** S02E03: Prisoners. After assisting a man that is a fleeing murderer, the team is sent through a Stargate to Hadante, a penal world where brute strength and raw power rule.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S02E02: In the Line of Duty.
+- **Back again:** Charles Kawalsky (Jay Acovone), last seen in S01E02: The Enemy Within.
+
+**One to watch**
+
+- One to watch: Janet Fraiser keeps coming back, in 64 more episodes after this one.
+Rated 7.2 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **Jack O'Neill (Richard Dean Anderson):** O'Neill (Richard Dean Anderson) recognizes this place and remembers that this was the time of an undercover mission in East (Rob Fournier) Germany, 1982, where one of them died.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -1155,6 +1309,40 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 When Daniel is being manipulated by an alien princess, SG-1 is forced to labor in the mines.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 travel to the planet designated P3R-636 and observe raw Naquadah being sent through the Stargate. They decide to try to obtain some of the metal for research. While they investigate the planet, they see a large pyramid and some Jaffa.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 25 episodes before this one.
+- **Shyla (Heather Hanson)**
+- **Pyrus (George Touliatos)**
+- **Jaffa #2 (Michael Philip)**
+
+**What to watch for**
+
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E04: The Gamekeeper. SG-1 travel to P7J-989, where they discover a beautiful garden and a dome full of strange metallic chambers, each containing an unconscious person. As the team inspects the chambers, they are trapped and knocked unconscious.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S02E01: The Serpent's Lair.
+- **Open thread:** The Goa'uld War. Earlier chapters: S02E01: The Serpent's Lair; S02E02: In the Line of Duty.
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 63 more episodes after this one.
+Rated 7 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -1413,6 +1601,46 @@ Write your own summary, key moments and questions here.
 
 SG-1 must return to Cimmeria in order to help fight off a Goa'uld invasion while searching for a mysterious hall put there by the Asgard Thor.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** A connection is made to the Earth Stargate, but since no IDC is received, the Iris is left closed and something impacts it. Investigations reveal that the impacting object was not organic but contained high levels of Iridium. Captain Samantha Carter (Amanda Tapping) is convinced that the object was the Sagan Institute Box, which was left with the Cimmerians to give to Thor (Mark Gibbon), should he show up.
+
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 26 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 26 episodes before this one.
+- **Thor (Mark Gibbon)**: First seen in S01E09: Thor's Hammer.
+- **Gairwyn (Tamsin Kelsey)**
+
+**What to watch for**
+
+- The opening puts Cimmeria in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Iris: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E05: Need. When Daniel (Michael Shanks) is being manipulated by an alien princess, SG-1 is forced to labor in the mines.
+- **Open thread:** The Goa'uld War. Earlier chapters: S02E02: In the Line of Duty; S02E05: Need.
+
+**One to watch**
+
+- One to watch: Thor keeps coming back, in 14 more episodes after this one.
+Rated 7.7 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-1 must return to Cimmeria in order to help fight off a Goa'uld invasion while searching for a mysterious hall put there by the Asgard Thor.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -1658,6 +1886,51 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 While exploring a new planet, SG-1 find an orb that sends out electromagnetic signals. Thinking it's a time capsule of some sort, they return to Earth to begin their tests; however, the object begins to heat up among other things.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 are on P5C-353, a sterile planet with a moon-like landscape, looking for the source of which the probe has detected. The source is a spherical metal artifact of obviously alien but not Goa'uld design. SG-1 are reluctant to take the artifact back through the Stargate, but Captain Samantha Carter (Amanda Tapping) realizes the object must have a power supply which has lasted since Neanderthals were a dominant species, hundreds of thousands of years ago.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 27 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 27 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 27 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 27 episodes before this one.
+
+**What to watch for**
+
+- The opening puts P5C-353 in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E06: Thor's Chariot. SG-1 must return to Cimmeria in order to help fight off a Goa'uld invasion while searching for a mysterious hall put there by the Asgard Thor (Michael Shanks (voice)).
+- **Back again:** Walter Harriman (Gary Jones), last seen in S02E05: Need.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S02E05: Need.
+- **Open thread:** The Goa'uld War. Earlier chapters: S02E05: Need; S02E06: Thor's Chariot.
+
+**One to watch**
+
+- One to watch: Janet Fraiser keeps coming back, in 62 more episodes after this one.
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-1 are reluctant to take the artifact back through the Stargate, but Captain Samantha Carter realizes the object must have a power supply which has lasted since Neanderthals were a dominant species, hundreds of thousands of years ago.
+- **Daniel Jackson (Michael Shanks):** Carter and Dr. Daniel Jackson (Michael Shanks) make little progress studying the object, and SG-1 are about to leave on a mission to a "primordial world" with no advanced life forms when the artifact suddenly starts heating up and emitting high levels of , , and gamma rays.
+- **George Hammond (Don S. Davis):** Hammond (Don S. Davis) orders the quarantine procedures known as "Wildfire", whereby the whole base is totally sealed, and the base self-destruct is put on automatic countdown.
+- **Jack O'Neill (Richard Dean Anderson):** Colonel Jack O'Neill (Richard Dean Anderson) decides that the potential benefits outweigh the risks, and the artifact is brought back to Stargate Command for study.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -1908,6 +2181,50 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Bra'tac arrives with news that Teal'c's son, Rya'c, has been kidnapped by Apophis. SG-1 must accompany Teal'c back to Chulak to rescue Rya'c.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Bra'tac (Tony Amendola) arrives through the Stargate to inform Teal'c (Christopher Judge) that his son is being held by Apophis (Peter Williams). In the Briefing Room, Major General George S. Hammond (Don S. Davis) tells Colonel Jack O'Neill (Richard Dean Anderson) that O'Neill's report clearly gave everyone the impression that Apophis had died in the explosion.
+
+- **Apophis (Peter Williams)**: First seen in S01E01: Children of the Gods.
+- **Bra'tac (Tony Amendola)**: First seen in S01E11: Bloodlines.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 25 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 28 episodes before this one.
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E07: Message in a Bottle. While exploring a new planet, SG-1 find an orb that sends out electromagnetic signals. Thinking it's a time capsule of some sort, they return to Earth to begin their tests; however, the object begins to heat up among other things.
+- **Back again:** Bra'tac, last seen in S02E01: The Serpent's Lair.
+- **Back again:** Apophis, last seen in S02E01: The Serpent's Lair.
+- **Open thread:** The Goa'uld War. Earlier chapters: S02E06: Thor's (Michael Shanks (voice)) Chariot; S02E07: Message in a Bottle.
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 61 more episodes after this one.
+- One to watch: Bra'tac keeps coming back, in 24 more episodes after this one.
+- One to watch: Apophis keeps coming back, in 14 more episodes after this one.
+Rated 7.1 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-1 must accompany Teal'c back to Chulak to rescue Rya'c (Neil Denis).
+- **Apophis (Peter Williams):** When Hammond wonders what Apophis would want with Rya'c, Teal'c states that Apophis does not want Rya'c, he wants Teal'c himself.
+- **Bra'tac (Tony Amendola):** Bra'tac agrees and tells them that Apophis and Klorel successfully escaped the blast via the rings system, although nearly all the Serpent Guards loyal to the two Goa'uld died in the explosion that destroyed the two ships, which ultimately caused Apophis to return to Chulak in shame.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -2250,6 +2567,51 @@ Write your own summary, key moments and questions here.
 
 Jackson and Teal'c travel back to Abydos to fulfill a promise he made to Shau're's father Kasuf. When they arrive, Daniel learns that his wife, whom he hasn't seen since she was taken by the Goa'uld, is nine months pregnant. The father is Apophis, who plans to use the baby as his new host.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The one-year anniversary of SG-1's departure from Abydos has arrived, and Dr. Daniel Jackson (Michael Shanks) requests to go back to Abydos as he promised, though without his wife Sha're (Vaitiare Bandera). He returns with Teal'c (Christopher Judge) only, because Colonel Jack (Richard Dean Anderson) O'Neill and Captain Samantha Carter (Amanda Tapping) are due at a medal ceremony with the President of the United States.
+
+- **Apophis (Peter Williams)**: First seen in S01E01: Children of the Gods.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 29 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 29 episodes before this one.
+- **Jacob Carter (Carmen Argenziano)**: A first appearance: this episode introduces them.
+
+**What to watch for**
+
+- A first appearance: watch for Jacob Carter (Carmen Argenziano). What kind of person are they?
+- The opening puts Abydos in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S02E08: Family. Bra'tac (Tony Amendola) arrives with news that Teal'c's son, Rya'c, has been kidnapped by Apophis (Peter Williams). SG-1 must accompany Teal'c back to Chulak to rescue Rya'c.
+- **Open thread:** Daniel and Sha're. Earlier chapters: S01E15: Cor-ai; S02E02: In the Line of Duty.
+- **Open thread:** The Goa'uld War. Earlier chapters: S02E07: Message in a Bottle; S02E08: Family.
+
+**One to watch**
+
+- First appearance. One to watch: Jacob Carter is in 25 more episodes after this one.
+- One to watch: Apophis keeps coming back, in 13 more episodes after this one.
+Rated 7.3 out of 10 on TVMaze.
+Story arcs: Daniel and Sha're; The Goa'uld War.
+
+**Going in: what they want**
+
+- **Apophis (Peter Williams):** Apophis has hidden Sha're on Abydos, so that rival Goa'uld will not know of the child, whom he intends to someday be his new host.
+- **Daniel Jackson (Michael Shanks):** Daniel Jackson requests to go back to Abydos as he promised, though without his wife Sha're.
+- **Jacob Carter (Carmen Argenziano):** Captain Carter obviously can't accept the offer, and they part rather abruptly after Samantha repeatedly refuses to consider NASA.
+- **Sha're (Vaitiare Bandera):** Furthermore, they realize that Sha're still has access to the sum total of Goa'uld memories while her symbiote is dormant, so after much soul-searching, Daniel Jackson agrees that they should take her back to Earth so that she can give as much information as possible before she has...
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2589,6 +2951,45 @@ Write your own summary, key moments and questions here.
 
 While exploring planet BP6-3Q1, Teal'c is stung by a strange insect which causes him to become ill and almost die.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 visits a world named Svoriin, which appears to be at a technological level slightly above that of Earth. The city surrounding the gate, however, appears to be completely deserted, though entirely intact. After a brief recon, SG-1 stops in a plaza to discuss what might have caused the city's abandonment but are interrupted when a large insect lands on Teal'c (Christopher Judge).
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 30 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 30 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 30 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 30 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Svoriin in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S02E09: Secrets. Jackson (Michael Shanks) and Teal'c travel back to Abydos to fulfill a promise he made to Shau're's father Kasuf (Erick Avari). When they arrive, Daniel learns that his wife, whom he hasn't seen since she was taken by the Goa'uld, is nine months pregnant. The father is Apophis (Peter Williams), who plans to use the baby as his new host.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S02E08: Family.
+- **Open thread:** The Goa'uld War. Earlier chapters: S02E08: Family; S02E09: Secrets.
+
+**One to watch**
+
+- One to watch: Janet Fraiser keeps coming back, in 60 more episodes after this one.
+Rated 7.7 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Jack O'Neill (Richard Dean Anderson):** Sam yells for a medical team, and Jack (Richard Dean Anderson) orders that the iris be closed.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2867,6 +3268,47 @@ Write your own summary, key moments and questions here.
 
 Through a dream, Captain Carter sees herself as Jolinar of Malkshur, running through a maze of blue walls and brightly coloured people. She stops at a DHD to dial an address. This, so she claims, is the Tok'ra base. So, SG-1 goes off the contact the Tok'ra. Meanwhile, Captain Carter's father, Jacob, has cancer and it is getting worse.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Captain Samantha Carter (Amanda Tapping) has a vision from Jolinar of Malkshur, the Tok'ra (Tosca Baggoo) with whom she was temporarily joined. She gets a glimpse at the coordinates of the planet to which the Tok'ra in her vision are fleeing. After waking, she discusses with Major General George (Don S. Davis) S.
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 28 episodes before this one.
+- **Jacob Carter (Carmen Argenziano)**: First seen in S02E09: Secrets.
+- **Martouf (JR Bourne)**: A first appearance: this episode introduces them.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 31 episodes before this one.
+
+**What to watch for**
+
+- A first appearance: watch for Martouf (JR Bourne). What kind of person are they?
+- The Tok'ra are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S02E10: Bane. While exploring planet BP6-3Q1, Teal'c (Christopher Judge) is stung by a strange insect which causes him to become ill and almost die.
+- **Open thread:** The Goa'uld War. Earlier chapters: S02E09: Secrets; S02E10: Bane.
+
+**One to watch**
+
+- One to watch: Jacob Carter (Carmen Argenziano) keeps coming back, in 24 more episodes after this one.
+- First appearance. One to watch: Martouf is in 6 more episodes after this one.
+Rated 8.3 out of 10 on TVMaze, a strong score.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** All members of SG-1 are asked whether they want to be the new host for Selmak (Joy Coghill), but they all refuse, especially Carter, who feels that once was enough.
+- **George Hammond (Don S. Davis):** Things are not going so well, and General Hammond goes to the hospital to visit him.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -3132,6 +3574,47 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 The Tok'ra turns down a request for an alliance against the Goa'uld because Earth doesn't offer enough rewards to justify the security breach. Selmak, a Tok'ra whose host is dying, requests a human host. Carter suggests her father, Jacob Carter, who is dying of cancer.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 goes to a planet, hoping to find the Tok'ra (Tosca Baggoo) and form an alliance. Their proposal is denied and SG-1 hopes to gain their trust, by helping them to evacuate from an attack of the System Lords. After SG-1's proposal for an alliance is denied by the Tok'ra, SG-1 and SG-3, who were sent to extract Captain Samantha Carter (Amanda Tapping) because her father is dying in a hospital from cancer, are being held until the Tok'ra move to another base.
+
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 32 episodes before this one.
+- **Jacob Carter (Carmen Argenziano)**: First seen in S02E09: Secrets.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 32 episodes before this one.
+- **Gen. Jacob Carter (Carmen Argenziano)**
+
+**What to watch for**
+
+- The Tok'ra are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E11: The Tok'ra. Through a dream, Captain Carter sees herself as Jolinar of Malkshur, running through a maze of blue walls and brightly coloured people. She stops at a DHD to dial an address. This, so she claims, is the Tok'ra base. So, SG-1 goes off the contact the Tok'ra. Meanwhile, Captain Carter's father, Jacob (Carmen Argenziano), has cancer and it is getting worse.
+- **Open thread:** The Goa'uld War. Earlier chapters: S02E10: Bane; S02E11: The Tok'ra.
+
+**One to watch**
+
+- One to watch: Jacob Carter keeps coming back, in 23 more episodes after this one.
+Rated 8.2 out of 10 on TVMaze, a strong score.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-1 goes to a planet, hoping to find the Tok'ra and form an alliance.
+- **Jacob Carter (Carmen Argenziano):** Carter asks to see Garshaw of Belote (Sarah Douglas), the leader of the Tok'ra, to offer her a host she needs to save a fellow Tok'ra, Selmak (Joy Coghill).
+- **Samantha Carter (Amanda Tapping):** After SG-1's proposal for an alliance is denied by the Tok'ra, SG-1 and SG-3, who were sent to extract Captain Samantha Carter because her father is dying in a hospital from cancer, are being held until the Tok'ra move to another base.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -3412,6 +3895,42 @@ Write your own summary, key moments and questions here.
 
 SG-11 has not returned from its mission to PXY-887, where they recently discovered an element, trinium. After O'Neill becomes injured, Carter leads SG-1 through the Stargate to investigate and to negotiate a mining treaty with the inhabitants.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 is briefed about SG-11 finding Trinium, a rare and very strong metallic element on PXY-887, and that SG-11, who were sent to mine more Trinium, are 48 hours overdue with no contact. SG-1 is supposed to find them. While they are in the briefing, the Stargate starts dialing and SG-11's G.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 33 episodes before this one.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 30 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 33 episodes before this one.
+
+**What to watch for**
+
+- The opening puts PXY-887 in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E12: The Tok'ra (Part Two). The Tok'ra turns down a request for an alliance against the Goa'uld because Earth doesn't offer enough rewards to justify the security breach. Selmak, a Tok'ra whose host is dying, requests a human host. Carter (Amanda Tapping) suggests her father, Jacob Carter (Carmen Argenziano), who is dying of cancer.
+
+**One to watch**
+
+Rated 7.5 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **The team:** SG-1 is briefed about SG-11 finding Trinium, a rare and very strong metallic element on PXY-887, and that SG-11, who were sent to mine more Trinium, are 48 hours overdue with no contact.
+- **Samantha Carter (Amanda Tapping):** village With Jack (Richard Dean Anderson) grounded for some days due to his injury, Captain Samantha Carter gets command of SG-1 for this mission.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -3662,6 +4181,42 @@ Write your own summary, key moments and questions here.
 
 SG-1 discovers a device on a planet, Madrona, called the Touchstone which seems to have the ability to regulate the weather. SG-1 gets permission to stay on the planet to study the device but when they return it has been stolen and the Madronans blame SG-1.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 returns to the planet Madrona, where they intended to study, using some of Carter's (Amanda Tapping) 'doohickeys', a device called a Touchstone, which controls the planet's weather. However, on returning to the planet, SG-1 is accused by the Madronans of stealing the Touchstone; they claim that men dressed in Stargate Command uniforms stole the device. Without the Touchstone, Medrona's weather is out of control.
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 31 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 34 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Madrona in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E13: Spirits. SG-11 has not returned from its mission to PXY-887, where they recently discovered an element, trinium. After O'Neill (Richard Dean Anderson) becomes injured, Carter leads SG-1 through the Stargate to investigate and to negotiate a mining treaty with the inhabitants.
+- **Back again:** Harry Maybourne (Tom McBeath), last seen in S02E10: Bane.
+
+**One to watch**
+
+Rated 7.6 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **The team:** SG-1 returns to the planet Madrona, where they intended to study, using some of Carter's 'doohickeys', a device called a Touchstone, which controls the planet's weather.
+- **Daniel Jackson (Michael Shanks):** Daniel (Michael Shanks) also has suspicions; after noticing unusual weather on Earth, he realizes the cause must be the Touchstone.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -3895,6 +4450,45 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 While on the planet P3R-272, SG-1 comes across an ancient device that downloads a vast amount of knowledge into Jack's brain. Jack has the task of helping Daniel solve ancient mysteries while trying to save himself from braindeath due to the overwhelming stress.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 visits the planet P3R-272 and find themselves in a room with a circular inscription in the middle. Colonel Jack O'Neill (Richard Dean Anderson) steps over the circle and immediately a device comes out of the wall. Teal'c (Christopher Judge) looks in it but only sees blackness with colored lights.
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 32 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 35 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 35 episodes before this one.
+
+**What to watch for**
+
+- The opening puts P3R-272 in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E14: Touchstone. SG-1 discovers a device on a planet, Madrona, called the Touchstone which seems to have the ability to regulate the weather. SG-1 gets permission to stay on the planet to study the device but when they return it has been stolen and the Madronans blame SG-1.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S02E10: Bane.
+
+**One to watch**
+
+- One to watch: Janet Fraiser keeps coming back, in 59 more episodes after this one.
+Rated 8.3 out of 10 on TVMaze, a strong score.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Jack has the task of helping Daniel (Michael Shanks) solve ancient mysteries while trying to save himself from braindeath due to the overwhelming stress.
+- **George Hammond (Don S. Davis):** General Hammond (Don S. Davis) then orders him to stay on base for a while so they can keep him under observation.
+- **Teal'c (Christopher Judge):** Jack, along with Teal'c, goes to Dr.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -4197,6 +4791,45 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 SG-10 is on a planet when its sun becomes a black hole, and the Stargate link back to Earth threatens to destroy first Stargate Command and then the entire planet.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** tries to leave P3W-451. From space, above the planet designated P3W-451, which orbits a binary-star, one of the stars starts to collapse, while drawing energy from the other star. It then collapses into a black hole, pulling space debris in its path.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 36 episodes before this one.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 33 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 36 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 36 episodes before this one.
+
+**What to watch for**
+
+- The opening puts P3W-451 in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S02E15: The Fifth Race. While on the planet P3R-272, SG-1 comes across an ancient device that downloads a vast amount of knowledge into Jack's brain. Jack (Richard Dean Anderson) has the task of helping Daniel (Michael Shanks) solve ancient mysteries while trying to save himself from braindeath due to the overwhelming stress.
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 58 more episodes after this one.
+Rated 8 out of 10 on TVMaze, a strong score.
+
+**Going in: what they want**
+
+- **The team:** Hammond (Don S. Davis) tells SG-1 that Boyd's (Kurt Max Runte) team went on a mission to 451 to determine the cause of the planet's recent extinction of indigenous life.
+- **George Hammond (Don S. Davis):** O'Neill requests a rescue mission, but Major General George S.
+- **Jack O'Neill (Richard Dean Anderson):** In Stargate Command, Colonel Jack O'Neill asks Captain Samantha Carter (Amanda Tapping) to explain to him how wormhole physics work.
+- **Samantha Carter (Amanda Tapping):** Carter notices a low frequency, repeated signal, and orders Lt.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -4575,6 +5208,46 @@ Write your own summary, key moments and questions here.
 
 When the SG-1 team stumbles upon the chamber of former Goa'uld enemy Ma'chello, they fall victim to his powerful body-swapping invention. Ma'chello takes on Daniel's body and the young archeologist finds himself trapped in the body of an old and dying man.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 comes upon what appears to be in an alien lab with many bizarre devices scattered about in the room. They soon find a PDA-like device with peculiar symbols on it, in no language Dr. Daniel Jackson (Michael Shanks) can recognize.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 37 episodes before this one.
+- **Janet Fraiser (Teryl Rothery)**: A familiar face by now, in 17 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 37 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 37 episodes before this one.
+
+**What to watch for**
+
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E16: A Matter of Time. SG-10 is on a planet when its sun becomes a black hole, and the Stargate link back to Earth threatens to destroy first Stargate Command and then the entire planet.
+- **Open thread:** The Goa'uld War. Earlier chapters: S02E11: The Tok'ra; S02E12: The Tok'ra (Part Two).
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 57 more episodes after this one.
+Rated 7.6 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Jack O'Neill (Richard Dean Anderson):** This mean O'Neill (Richard Dean Anderson) must learn kelno'reem, a deep-state of meditation Jaffa use to heal themselves, in order to make his body whole again.
+- **Samantha Carter (Amanda Tapping):** He offers to teach Carter (Amanda Tapping) how to decode his "palm-pilot," which contains coded plans for powerful anti-Goa'uld inventions, written in a code Ma'chello (Michael Shanks) invented.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4814,6 +5487,50 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Pursued by Goa'uld, Apophis throws himself on the mercy of SG-1. Despite his past evil, SG-1 grants him sanctuary. Apophis, who shows signs of having been tortured, is slowly dying and reveals that he is being pursued by an ancient and powerful Goa'uld named Sokar, the original god of death.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Jack O'Neill (Richard Dean Anderson) attacks a Death Glider. Stargate Command receives a set of coordinates which they believe originated from the Tok'ra. They soon send SG-1 to the world.
+
+- **Apophis (Peter Williams)**: First seen in S01E01: Children of the Gods.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 35 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 38 episodes before this one.
+- **Martouf (JR Bourne)**: First seen in S02E11: The Tok'ra.
+
+**What to watch for**
+
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S02E17: Holiday. When the SG-1 team stumbles upon the chamber of former Goa'uld enemy Ma'chello, they fall victim to his powerful body-swapping invention. Ma'chello takes on Daniel's (Michael Shanks) body and the young archeologist finds himself trapped in the body of an old and dying man.
+- **Back again:** Apophis (Peter Williams), last seen in S02E09: Secrets.
+- **Back again:** Martouf (JR Bourne), last seen in S02E12: The Tok'ra (Part Two).
+- **Open thread:** Daniel and Sha're (Vaitiare Bandera). Earlier chapters: S02E02: In the Line of Duty; S02E09: Secrets.
+- **Open thread:** The Goa'uld War. Earlier chapters: S02E12: The Tok'ra (Part Two); S02E17: Holiday.
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 56 more episodes after this one.
+- One to watch: Apophis keeps coming back, in 12 more episodes after this one.
+Rated 7.6 out of 10 on TVMaze.
+Story arcs: Daniel and Sha're; The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** The team reluctantly brings him to Earth, where, knowing he will soon die, the former System Lord asks SG-1 for "sanctuary".
+- **Apophis (Peter Williams):** Hammond (Don S. Davis) to send Apophis back to Sokar, but Hammond refuses.
+- **Jack O'Neill (Richard Dean Anderson):** In desperation, he asks for a new host, but Colonel Jack O'Neill quickly tells him to "go to hell".
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -5075,6 +5792,42 @@ Write your own summary, key moments and questions here.
 
 During a routine reconnaissance mission, the UAV plane crashes into a cactus-like plant. Sent to recover the plane, SG-1 discovers that the inhabitants have begun falling ill, and before long a plague of illness sweeps the race.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** After an Unmanned Aerial Vehicle is sent to the mysterious flora-covered planet PJ2-445 but, a few minutes after take-off, the plane does not respond to controls and begins to go down. The video from the UAV shows that it has crashed into a plant, and a curious alien appears in the camera's view, and drags the UAV away.
+
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 39 episodes before this one.
+- **Janet Fraiser (Teryl Rothery)**: A familiar face by now, in 19 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 39 episodes before this one.
+- **Dr. Janet Fraiser (Teryl Rothery)**
+
+**What to watch for**
+
+- The opening puts PJ2-445 in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S02E18: Serpent's Song. Pursued by Goa'uld, Apophis (Peter Williams) throws himself on the mercy of SG-1. Despite his past evil, SG-1 grants him sanctuary. Apophis, who shows signs of having been tortured, is slowly dying and reveals that he is being pursued by an ancient and powerful Goa'uld named Sokar, the original god of death.
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 55 more episodes after this one.
+Rated 7.6 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **The team:** Sent to recover the plane, SG-1 discovers that the inhabitants have begun falling ill, and before long a plague of illness sweeps the race.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5302,6 +6055,46 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 A young boy gains entry to the SGC and tells the SG-1 team he has come with his mother, a member of the invisible Reetou race. The boy announces that the Goa'uld destroyed his planet Reetalia and now Reetou rebels intend to kill all human beings to prevent possible future hosts.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** During an unscheduled activation of the Stargate, the iris continually opens, despite Stargate Commands attempts to close it. A young boy with a bald head steps through and Captain Samantha Carter (Amanda Tapping) examines him. She finds that he is neither a Goa'uld nor a Jaffa.
+
+- **Jacob Carter (Carmen Argenziano)**: First seen in S02E09: Secrets.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 40 episodes before this one.
+- **Gen. Jacob Carter (Carmen Argenziano)**
+
+**What to watch for**
+
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E19: One False Step. During a routine reconnaissance mission, the UAV plane crashes into a cactus-like plant. Sent to recover the plane, SG-1 discovers that the inhabitants have begun falling ill, and before long a plague of illness sweeps the race.
+- **Back again:** Jacob Carter (Carmen Argenziano), last seen in S02E12: The Tok'ra (Part Two).
+- **Open thread:** The Goa'uld War. Earlier chapters: S02E17: Holiday; S02E18: Serpent's Song.
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 54 more episodes after this one.
+- One to watch: Jacob Carter keeps coming back, in 22 more episodes after this one.
+Rated 7.6 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Jack O'Neill (Richard Dean Anderson):** After further examinations to make sure he doesn't have a small gate-destroying bomb or poisoned teeth like other alien children that came through, the boy tells them that his "Mother" wants him to talk with Colonel Jack O'Neill (Richard Dean Anderson) alone.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -5562,6 +6355,44 @@ Write your own summary, key moments and questions here.
 
 SG-1 departs on what should be a routine mission and instead end up on Earth in 1969. They must find a way back home before it is too late.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** A powerful solar flare crossing the path of the Stargate's matter stream causes the SG-1 team to be propelled around the sun and travel back in time 30 years. They arrive in the Embarkation room, which was then a top-secret missile testing facility, and are arrested by guards that think they are Soviet spies because
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 41 episodes before this one.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 38 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 41 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 41 episodes before this one.
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E20: Show and Tell. A young boy gains entry to the SGC and tells the SG-1 team he has come with his mother, a member of the invisible Reetou race. The boy announces that the Goa'uld destroyed his planet Reetalia and now Reetou rebels intend to kill all human beings to prevent possible future hosts.
+- **Back again:** Catherine Langford (Glynis Davies), last seen in S01E19: There But for the Grace of God.
+
+**One to watch**
+
+Rated 8.2 out of 10 on TVMaze, a strong score.
+
+**Going in: what they want**
+
+- **The team:** SG-1 departs on what should be a routine mission and instead end up on Earth in 1969.
+- **George Hammond (Don S. Davis):** This information was identified from research on alternative applications for the gate she was ordered to work on by General Hammond.
+- **Teal'c (Christopher Judge):** The SG-1 team must find a way home, if nothing else, Teal'c (Christopher Judge) will eventually be taken over by his symbiote unless he can return to the present, but it seems apparent they are doomed to be stuck in the past.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5802,6 +6633,46 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Awakening from cryogenic suspension, O'Neill finds himself in a futuristic version of the SGC. Doctors hook O'Neill to a device which turns his memories into holograms and then question him for information about races able to defeat the Goa'uld.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Colonel Jack O'Neill (Richard Dean Anderson) awakens from cryogenic stasis pod and is informed that his team and everyone he knew, is dead. He is told that they are in Stargate Command and 79 years have passed. Now there are 28 SG teams and another 10 occupy offworld colonies.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 42 episodes before this one.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 39 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 42 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 42 episodes before this one.
+
+**What to watch for**
+
+- The Asgard are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S02E21: 1969. SG-1 departs on what should be a routine mission and instead end up on Earth in 1969. They must find a way back home before it is too late.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S02E20: Show and Tell.
+- **Open thread:** The Goa'uld War. Earlier chapters: S02E18: Serpent's Song; S02E20: Show and Tell.
+
+**One to watch**
+
+- One to watch: Janet Fraiser keeps coming back, in 53 more episodes after this one.
+Rated 7.9 out of 10 on TVMaze. It is the Season 2 finale.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Teal'c (Christopher Judge):** Teal'c (Christopher Judge) then leaves the SGC and goes to Chulak.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 

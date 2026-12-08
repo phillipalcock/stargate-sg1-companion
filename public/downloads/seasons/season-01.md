@@ -21,6 +21,44 @@ Before the series: the 1994 film Stargate comes before Season 1. Its full study 
 
 An interstellar teleportation device known as a Stargate, found in Egypt in 1928, leads to a planet with humans resembling ancient Egyptians who worship the god Ra. In 1994 the Egyptologist Daniel Jackson decodes the device, and Colonel Jack O'Neil leads the first team through it to the desert world of Abydos. This is the 1994 film that starts the whole story, one year before Children of the Gods.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** In Giza, Egypt, in 1928, an archaeological dig led by Professor Paul Langford discovers an artifact under coverstones: a large metal ring with symbols all along its edge and nine chevrons. His young daughter Catherine (Viveca Lindfors) acquires an amulet from the dig, a gold medallion bearing the Eye of Ra.
+
+- **Catherine Langford (Viveca Lindfors)**: Introduced here, before the series.
+- **Daniel Jackson (James Spader)**: Introduced here, before the series.
+
+**What to watch for**
+
+- What has been found in this opening, and what does it mean?
+
+**What you need to know**
+
+Nothing comes before this film. It is where the whole story starts, and the series builds on everything it sets up.
+
+**One to watch**
+
+- One to watch for the series: Daniel Jackson (James Spader) appears in 182 episodes of SG-1 after this film.
+- One to watch for the series: Jack O'Neill (Richard Dean Anderson) appears in 166 episodes of SG-1 after this film.
+- One to watch for the series: Skaara (Alexis Cruz) appears in 6 episodes of SG-1 after this film.
+The film that started it all: it took 196.6 million dollars worldwide on a 55 million dollar budget, and launched a ten season television series (Wikipedia figures, via the film's trivia).
+
+**Going in: what they want**
+
+- **Daniel Jackson (James Spader):** Jackson travels to the Air Force installation in Colorado, built inside a former nuclear missile silo at Creek Mountain.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+**Score by David Arnold.**
+
+Arnold's film score was released on CD by Milan Records in 1994, and its main theme became the musical signature of the whole franchise.
+
+Source: Discogs, David Arnold discography; Wikipedia, Stargate SG-1. The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -306,6 +344,52 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 The System Lord Apophis launches an attack through the Stargate, tucked away by the military after the events of the movie, and the SGC program is reactivated and given a new objective - seek out and find the alien invaders and defeat them. Jack O'Neill is called out of retirement and sent to locate Daniel Jackson on Abydos.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** In the present day, with the Stargate Program no longer active, having been shut down altogether in the aftermath of the Abydos Mission, Stargate Command itself is empty and almost completely deserted. Also, all the equipment in the Control Room or Stargate Operations room has been covered over with sheets, having been mothballed. In the Embarkation room, which is relatively empty, a group of five Airmen, including Senior Airman Carol Weterings (Rachel Hayward), are busy at a makeshift table, playing a game of poker while also eating some potato chips.
+
+- **Senior Airman Carol Weterings (Rachel Hayward)**
+
+**What to watch for**
+
+- A first appearance: watch for Apophis (Peter Williams). What kind of person are they?
+- The opening puts Abydos in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+The series starts here. Only the 1994 film comes before this episode, and its story is the ground this episode stands on.
+
+- **Before the series: the film:** Stargate (1994 film). An interstellar teleportation device known as a Stargate, found in Egypt in 1928, leads to a planet with humans resembling ancient Egyptians who worship the god Ra. In 1994 the Egyptologist Daniel Jackson (Michael Shanks) decodes the device, and Colonel Jack (Richard Dean Anderson) O'Neil leads the first team through it to the desert world of Abydos. This is the 1994 film that starts the whole story, one year before Children of the Gods. (The film has its own page on the site.)
+
+**One to watch**
+
+- First appearance. One to watch: Teal'c (Christopher Judge) is in 202 more episodes after this one.
+- First appearance. One to watch: Samantha Carter (Amanda Tapping) is in 198 more episodes after this one.
+- One to watch: Daniel Jackson is in 181 more episodes after this one.
+Rated 7.9 out of 10 on TVMaze.
+Story arcs: Daniel and Sha're; The Goa'uld War.
+
+**Going in: what they want**
+
+- **Jack O'Neill (Richard Dean Anderson):** Jack O'Neill is called out of retirement and sent to locate Daniel Jackson on Abydos.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+**Score by Joel Goldsmith. In the broadcast version, MGM laid David Arnold's film music over and alongside parts of it.**
+
+The pilot is the one episode recorded with a full orchestra; the weekly series that followed used an electronic orchestra.
+
+The blended broadcast score was released as Stargate SG-1: Music From The MGM Original Television Series (Milan, 1997), twelve tracks named for pilot scenes. Both composers had their names taken off it.
+
+The 2009 Final Cut recut restores Goldsmith's original score, released on CD by Dragon's Domain Records in 2018 as a 19 track album.
+
+Source: Wikipedia, Children of the Gods; Discogs (Milan 1997); MovieMusic (Dragon's Domain 2018). The full story is on the Music page of the site.
 
 ### Plot
 
@@ -1196,6 +1280,40 @@ Write your own summary, key moments and questions here.
 
 While the U.S. government determines the fate of Teal'c, SGC must deal with one of its own that has been taken over by a Goa'uld.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** In the Stargate Operations room of Stargate Command, Major General George S. Hammond (Don S. Davis), the commander of the officially-reopened Stargate Program and also Stargate Command is discussing the planets where SG-1 and SG-2 are when they come under attack from an unknown off-world source. Not willing to take any chances, Hammond has the iris brought up and also the self-destruct set to three minutes and activated while various security guards aim their guns at the closed iris.
+
+- **George Hammond (Don S. Davis)**: First seen in S01E01: Children of the Gods.
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S01E01: Children of the Gods. The System Lord Apophis (Peter Williams) launches an attack through the Stargate, tucked away by the military after the events of the movie, and the SGC program is reactivated and given a new objective, seek out and find the alien invaders and defeat them. Jack O'Neill (Richard Dean Anderson) is called out of retirement and sent to locate Daniel Jackson (Michael Shanks) on Abydos.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E01: Children of the Gods.
+
+**One to watch**
+
+Rated 7.6 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Teal'c (Christopher Judge):** While the U. S. government determines the fate of Teal'c (Christopher Judge), SGC must deal with one of its own that has been taken over by a Goa'uld.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+A suite from this episode's score opens the episode suites on The Best of Stargate SG-1 (GNP Crescendo, 2001).
+
+Source: SoundtrackINFO, The Best of Stargate SG-1 track listing. The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -1524,6 +1642,36 @@ Write your own summary, key moments and questions here.
 
 SG-1 visits a planet settled by the ancient Mongols, where women are treated as second-class citizens.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** On a routine trip through the Stargate, SG-1 finds a beautiful planet, named Simarka, with no apparent signs of technology. They suddenly see a young man running from a bunch of rabid dogs and save his life. He is initially very grateful and introduces himself as Abu (Jorge Vargas) of the Shavadai, which Abu translates as "the people of the steppe".
+
+- **Samantha Carter (Amanda Tapping)**: First seen in S01E01: Children of the Gods.
+- **Moughal (Soon-Tek Oh)**
+
+**What to watch for**
+
+- The opening puts Simarka in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S01E02: The Enemy Within. While the U.S. government determines the fate of Teal'c (Christopher Judge), SGC must deal with one of its own that has been taken over by a Goa'uld.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E01: Children of the Gods; S01E02: The Enemy Within.
+
+**One to watch**
+
+Rated 6.9 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**The music**
+
+A suite from this episode's score appears on The Best of Stargate SG-1 (GNP Crescendo, 2001).
+
+Source: SoundtrackINFO, The Best of Stargate SG-1 track listing. The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -1785,6 +1933,42 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 SG-1 investigates a planet divided into a light and dark side, and ends up bringing back a plague that threatens to decimate SGC.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** After a briefing in which Major General George S. Hammond (Don S. Davis) reveals that the refugees the SGC teams including SG-1 brought back from Chulak, SG-1 and SG-3 head to the planet designated P3X-797. Upon arrival they find themselves attacked by a group of savage primeval men living in the forest like animals.
+
+- **George Hammond (Don S. Davis)**: First seen in S01E01: Children of the Gods.
+
+**What to watch for**
+
+- A first appearance: watch for Janet Fraiser (Teryl Rothery). What kind of person are they?
+- The opening puts Chulak in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S01E03: Emancipation. SG-1 visits a planet settled by the ancient Mongols, where women are treated as second-class citizens.
+- **Back again:** George Hammond, last seen in S01E02: The Enemy Within.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S01E02: The Enemy Within.
+
+**One to watch**
+
+- First appearance. One to watch: Janet Fraiser is in 74 more episodes after this one.
+Rated 7.8 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **Samantha Carter (Amanda Tapping):** Captain Samantha Carter (Amanda Tapping) tries to seduce Colonel Jack O'Neill (Richard Dean Anderson), but he realizes she has the mysterious disease and takes her to the infirmary.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -2082,6 +2266,44 @@ Write your own summary, key moments and questions here.
 
 SG-1 goes in search of the missing SG-9, but discovers that its leader has set himself up as a god on a planet of primitives.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Two members of SG-9 are running while being pursued by natives wielding spears and wearing imposing domed masks. One member of SG-9 is captured and shot by a soldier with a gun and then set on fire. SG-1 is sent to the planet Avnil after SG-9 is declared MIA.
+
+- **Daniel Jackson (Michael Shanks)**: First seen in S01E01: Children of the Gods.
+- **Samantha Carter (Amanda Tapping)**: First seen in S01E01: Children of the Gods.
+- **Laurence Conner (Roger Cross)**
+- **Capt. Jonas Hanson (William Russ)**
+
+**What to watch for**
+
+- The opening puts Avnil in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S01E04: The Broca Divide. SG-1 investigates a planet divided into a light and dark side, and ends up bringing back a plague that threatens to decimate SGC.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E02: The Enemy Within; S01E03: Emancipation.
+
+**One to watch**
+
+Rated 7.1 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-1 is sent to the planet Avnil after SG-9 is declared MIA.
+- **Samantha Carter (Amanda Tapping):** Captain Samantha Carter (Amanda Tapping), having previously been engaged to Jonas, tells Daniel (Michael Shanks) that Hanson (William Russ) is a man who always needs control.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Listen for a joke in the music: after Carter remarks that Teal'c seems to think the Goa'uld will not be back, the theme from Independence Day can be heard. David Arnold composed that film's score too.
+
+Source: Episode trivia, Stargate Wiki (via the Companion export). The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2350,6 +2572,47 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 During an off-world assignment, Jack is struck down by energy from a blue crystal...which creates a duplicate of him that returns to Earth in Jack's place.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** On an exploratory mission of P3X-562, SG-1 find a strange planet of bright-yellow sand dunes littered with smashed blue crystals. None appear to be intact. Colonel Jack O'Neill (Richard Dean Anderson) goes off to explore out of eyeshot of the rest of the team.
+
+- **Jack O'Neill (Richard Dean Anderson)**: First seen in S01E01: Children of the Gods.
+- **Sara O'Neill (Harley Jane Kozak)**
+- **Charlie O'Neill (Kyle Graham)**
+
+**What to watch for**
+
+- The opening puts P3X-562 in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S01E05: The First Commandment. SG-1 goes in search of the missing SG-9, but discovers that its leader has set himself up as a god on a planet of primitives.
+- **Back again:** George Hammond (Don S. Davis), last seen in S01E04: The Broca Divide.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S01E04: The Broca Divide.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E03: Emancipation; S01E05: The First Commandment.
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 73 more episodes after this one.
+Rated 6.8 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** On an exploratory mission of P3X-562, SG-1 find a strange planet of bright-yellow sand dunes littered with smashed blue crystals.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+**Score by Richard Band.**
+
+Band's full score for this episode was released on Intrada's 2017 two CD set of his SG-1 music, and a suite from it also appears on The Best of Stargate SG-1 (GNP Crescendo, 2001).
+
+Source: Discogs, Intrada ISC 374 track listing; SoundtrackINFO. The full story is on the Music page of the site.
 
 ### Plot
 
@@ -2660,6 +2923,48 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 SG-1 travels to a planet with a creature that possesses the power of invisibility, but run afoul of Apophis and meet the mysterious Nox.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 travels to the planet Gaia in search of a being with the ability to appear and disappear at will; such abilities would give a great tactical advantage against the Goa'uld. When Apophis (Peter Williams) arrives on the planet in pursuit of the same creature, the team plot to sedate him with the tranquilizer guns they brought to take down the creature.
+
+- **Apophis (Peter Williams)**: First seen in S01E01: Children of the Gods.
+- **Jack O'Neill (Richard Dean Anderson)**: First seen in S01E01: Children of the Gods.
+- **Teal'c (Christopher Judge)**: First seen in S01E01: Children of the Gods.
+
+**What to watch for**
+
+- The opening puts Gaia in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S01E06: Cold Lazarus. During an off-world assignment, Jack (Richard Dean Anderson) is struck down by energy from a blue crystal...which creates a duplicate of him that returns to Earth in Jack's place.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E05: The First Commandment; S01E06: Cold Lazarus.
+
+**One to watch**
+
+- One to watch: Apophis keeps coming back, in 19 more episodes after this one.
+Rated 8.1 out of 10 on TVMaze, a strong score.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-1 travels to a planet with a creature that possesses the power of invisibility, but run afoul of Apophis and meet the mysterious Nox.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+**Score by Joel Goldsmith.**
+
+This score was nominated for the 1998 Primetime Emmy for Outstanding Music Composition for a Series (Dramatic Underscore).
+
+A suite from the score also appears on The Best of Stargate SG-1 (GNP Crescendo, 2001).
+
+Source: Episode trivia, Stargate Wiki (via the Companion export); SoundtrackINFO. The full story is on the Music page of the site.
 
 ### Plot
 
@@ -2989,6 +3294,39 @@ Write your own summary, key moments and questions here.
 
 After being greeted with open arms by the people of Argos, SG-1 discovers that not only do the Argosians suffer from rapid aging, but O'Neill has been somehow infected and will die in a few short days if they don't find a cure.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 arrive at a beautiful planet, Argos, and immediately Dr. Daniel Jackson (Michael Shanks) has to deliver a baby for two of its inhabitants, Alekos (Harrison Coe) and Thetys (Gabrielle Miller). Successful, they thank him immensely and name the child Dan-el.
+
+- **Daniel Jackson (Michael Shanks)**: First seen in S01E01: Children of the Gods.
+- **Thetys (Gabrielle Miller)**
+- **Alekos (Harrison Coe)**
+
+**What to watch for**
+
+- The opening puts Argos in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S01E07: The Nox. SG-1 travels to a planet with a creature that possesses the power of invisibility, but run afoul of Apophis (Peter Williams) and meet the mysterious Nox.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S01E06: Cold Lazarus.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E06: Cold Lazarus; S01E07: The Nox.
+
+**One to watch**
+
+- One to watch: Janet Fraiser keeps coming back, in 72 more episodes after this one.
+Rated 7.2 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -3222,6 +3560,49 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Traveling to a planet quarantined by the Goa'uld, Jack and Teal'c are trapped in an underground labyrinth.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Through examining and comparing Norse mythology to that of the Egyptians, Dr. Daniel Jackson (Michael Shanks) theorizes that there may be another race of aliens who pose as gods, but are good gods against the Goa'uld and thus a potential ally. Jackson believes that Thor (Mark Gibbon) was an alien, and his legendary weapon Thor's Hammer was an alien device that would be an invaluable weapon against the Goa'uld.
+
+- **Daniel Jackson (Michael Shanks)**: First seen in S01E01: Children of the Gods.
+- **George Hammond (Don S. Davis)**: First seen in S01E01: Children of the Gods.
+- **Jack O'Neill (Richard Dean Anderson)**: First seen in S01E01: Children of the Gods.
+- **Samantha Carter (Amanda Tapping)**: First seen in S01E01: Children of the Gods.
+
+**What to watch for**
+
+- A first appearance: watch for Thor. What kind of person are they?
+- The opening puts Cimmeria in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S01E08: Brief Candle. After being greeted with open arms by the people of Argos, SG-1 discovers that not only do the Argosians suffer from rapid aging, but O'Neill (Richard Dean Anderson) has been somehow infected and will die in a few short days if they don't find a cure.
+- **Open thread:** Daniel and Sha're (Vaitiare Bandera). Earlier chapters: S01E01: Children of the Gods.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E07: The Nox; S01E08: Brief Candle.
+
+**One to watch**
+
+- First appearance. One to watch: Thor is in 15 more episodes after this one.
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: Daniel and Sha're; The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-1 travels to Cimmeria, and upon arrival, they encounter a group of people who laugh at them and then begin chanting the name "Thor" as a giant stone hammer starts to charge.
+- **Jack O'Neill (Richard Dean Anderson):** When Colonel Jack O'Neill tries to push him out of the way of the beam, both disappear, leaving Jackson and Captain Samantha Carter (Amanda Tapping) by themselves.
+- **Teal'c (Christopher Judge):** O'Neill and Teal'c (Christopher Judge) appear inside a cave, where a recording by Thor in the appearance of a viking informs them that the Goa'uld in Teal'c's abdominal cavity will die when he tries to leave the cave, revealed to be a Labyrinth.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+A suite from this episode's score appears on The Best of Stargate SG-1 (GNP Crescendo, 2001).
+
+Source: SoundtrackINFO, The Best of Stargate SG-1 track listing. The full story is on the Music page of the site.
 
 ### Plot
 
@@ -3473,6 +3854,43 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Daniel discovers that there was a previous Stargate explorer - Dr. Ernest Littlefield, who went through the Gate in 1945. But he never returned, so SG-1 sets out to recover him.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** In 1945, a group of scientists are busy Trying to make the Stargate work. Not knowing about the effect of stellar drift on the dialing later discovered by Captain Samantha Carter (Amanda Tapping), they should not have been able to turn it on, but against all the odds, they activate it. In the modern day, 1997, in the Briefing Room of Stargate Command,
+
+- **Daniel Jackson (Michael Shanks)**: First seen in S01E01: Children of the Gods.
+- **Jack O'Neill (Richard Dean Anderson)**: First seen in S01E01: Children of the Gods.
+- **Samantha Carter (Amanda Tapping)**: First seen in S01E01: Children of the Gods.
+
+**What to watch for**
+
+- A first appearance: watch for Catherine Langford (Elizabeth Hoffman). What kind of person are they?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S01E09: Thor's (Michael Shanks (voice)) Hammer. Traveling to a planet quarantined by the Goa'uld, Jack (Richard Dean Anderson) and Teal'c (Christopher Judge) are trapped in an underground labyrinth.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E08: Brief Candle; S01E09: Thor's Hammer.
+
+**One to watch**
+
+Rated 7.6 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** But he never returned, so SG-1 sets out to recover him.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+A suite from this episode's score appears on The Best of Stargate SG-1 (GNP Crescendo, 2001).
+
+Source: SoundtrackINFO, The Best of Stargate SG-1 track listing. The full story is on the Music page of the site.
 
 ### Plot
 
@@ -3765,6 +4183,52 @@ Write your own summary, key moments and questions here.
 
 Teal'c reveals that he has a son who is due to receive a Goa'uld larva, and asks the team to help him save his child.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** After an experiment to remove Teal'c's (Christopher Judge) symbiote and maintain his body with drugs fails, he reluctantly asks Major General George S. Hammond (Don S. Davis) and the others for assistance. He explains that he has a family he left behind Chulak to join Stargate Command, but his son Rya'c (Neil Denis) is scheduled to receive a Goa'uld larva, which will make him dependent on the alien symbiotes.
+
+- **George Hammond (Don S. Davis)**: First seen in S01E01: Children of the Gods.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 10 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 10 episodes before this one.
+- **Rya'c (Neil Denis)**
+
+**What to watch for**
+
+- A first appearance: watch for Bra'tac (Tony Amendola). What kind of person are they?
+- The opening puts Chulak in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S01E10: The Torment of Tantalus. Daniel (Michael Shanks) discovers that there was a previous Stargate explorer, Dr. Ernest Littlefield, who went through the Gate in 1945. But he never returned, so SG-1 sets out to recover him.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S01E08: Brief Candle.
+- **Back again:** Apophis (Peter Williams), last seen in S01E07: The Nox.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E09: Thor's (Michael Shanks (voice)) Hammer; S01E10: The Torment of Tantalus.
+
+**One to watch**
+
+- One to watch: Janet Fraiser keeps coming back, in 71 more episodes after this one.
+- First appearance. One to watch: Bra'tac is in 26 more episodes after this one.
+- One to watch: Apophis keeps coming back, in 18 more episodes after this one.
+Rated 7.4 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** Teal'c reveals that he has a son who is due to receive a Goa'uld larva, and asks the team to help him save his child.
+- **Jack O'Neill (Richard Dean Anderson):** Hammond stops him, but after Colonel Jack O'Neill (Richard Dean Anderson) informs Hammond about Rya'c and seeing Teal'c’s determination, and with the promise of recovering a larva and undermining the Jaffa's belief in the divinity of the Goa'uld, Hammond eventually agrees.
+- **Teal'c (Christopher Judge):** After an experiment to remove Teal'c's symbiote and maintain his body with drugs fails, he reluctantly asks Major General George S.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4045,6 +4509,48 @@ Write your own summary, key moments and questions here.
 
 After an expedition to the planet Oannes, Jack, Teal'c and Sam return...to reveal that Daniel died on the mission.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Colonel Jack O'Neill (Richard Dean Anderson), Captain Samantha Carter (Amanda Tapping) and Teal'c (Christopher Judge) of Chulak return prematurely from their mission to Oannes, completely drenched and agitated, reporting that Dr. Daniel Jackson (Michael Shanks) is dead. They are all examined and questioned and are completely in shock.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 11 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 11 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 11 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 11 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Chulak in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S01E11: Bloodlines. Teal'c reveals that he has a son who is due to receive a Goa'uld larva, and asks the team to help him save his child.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S01E10: The Torment of Tantalus.
+- **Open thread:** Daniel and Sha're (Vaitiare Bandera). Earlier chapters: S01E01: Children of the Gods; S01E09: Thor's (Michael Shanks (voice)) Hammer.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E10: The Torment of Tantalus; S01E11: Bloodlines.
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 70 more episodes after this one.
+Rated 7.6 out of 10 on TVMaze.
+Story arcs: Daniel and Sha're; The Goa'uld War.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** to reveal that Daniel died on the mission.
+- **Jack O'Neill (Richard Dean Anderson):** Colonel Jack O'Neill, Captain Samantha Carter and Teal'c of Chulak return prematurely from their mission to Oannes, completely drenched and agitated, reporting that Dr.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4295,6 +4801,48 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 The ancient Egyptian goddess and Goa'uld, Hathor, is awakened and immediately takes over SGC and all of its men.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** kills the archaeologists after realizing they aren't Goa'uld. In Mexico, archaeologists Dr. Kleinhouse (David Hurtubise) and
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 12 episodes before this one.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 10 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 12 episodes before this one.
+- **Hathor (Suanne Braun)**
+
+**What to watch for**
+
+- The opening puts Abydos in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Sarcophagus: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S01E12: Fire and Water. After an expedition to the planet Oannes, Jack (Richard Dean Anderson), Teal'c (Christopher Judge) and Sam return...to reveal that Daniel (Michael Shanks) died on the mission.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E11: Bloodlines; S01E12: Fire and Water.
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 69 more episodes after this one.
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Thinking she isn't a threat, Jackson decides to remove her restraints.
+- **George Hammond (Don S. Davis):** She then wants to kiss Hammond's (Don S. Davis) hand.
+- **Samantha Carter (Amanda Tapping):** O'Neill, Captain Samantha Carter (Amanda Tapping) and Teal'c seems to reject the idea, but Hammond decides to go ahead with it, though he is persuaded to hide the Stargate by closing the blast door.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+A suite from this episode's score appears on The Best of Stargate SG-1 (GNP Crescendo, 2001).
+
+Source: SoundtrackINFO, The Best of Stargate SG-1 track listing. The full story is on the Music page of the site.
 
 ### Plot
 
@@ -4651,6 +5199,41 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 SG-1 rescues a little girl, Cassandra, but it soon turns out she is a pawn in a scheme to destroy Earth's Stargate.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 is leaving Stargate Command through the Stargate, traveling to a planet called Hanka, where SG-7 has established the Douglas Mclean Memorial Observatory, which SG-1 is now visiting in hope of seeing a black hole. Technically, as Captain Samantha Carter (Amanda Tapping) explains, the black hole itself cannot be seen; rather, they intend to watch the matter spinning towards the hole.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 13 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 13 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 13 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Hanka in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S01E13: Hathor. The ancient Egyptian goddess and Goa'uld, Hathor, is awakened and immediately takes over SGC and all of its men.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S01E12: Fire and Water.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E12: Fire and Water; S01E13: Hathor.
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 68 more episodes after this one.
+Rated 7.4 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**The music**
+
+**Score by Richard Band.**
+
+Band's full score for this episode was released on Intrada's 2017 two CD set of his SG-1 music.
+
+Source: Discogs, Intrada ISC 374 track listing. The full story is on the Music page of the site.
 
 ### Plot
 
@@ -5024,6 +5607,47 @@ Write your own summary, key moments and questions here.
 
 Teal'c is put on trial by the inhabitants of a planet where he and the Goa'uld collected humans from the planet. If he is found guilty, he will be executed.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 arrives on a grassy, mountainous planet and ventures forth into what looks like the central building to a village. Shortly after entering, they are surrounded by villagers with crossbows. After Colonel Jack O'Neill (Richard Dean Anderson) attempts to communicate with them, one of them notices Teal'c (Christopher Judge) and screams "Jaffa!"
+
+- **Apophis (Peter Williams)**: First seen in S01E01: Children of the Gods.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 14 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 14 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 14 episodes before this one.
+
+**What to watch for**
+
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S01E14: Singularity. SG-1 rescues a little girl, Cassandra, but it soon turns out she is a pawn in a scheme to destroy Earth's Stargate.
+- **Back again:** Apophis (Peter Williams), last seen in S01E11: Bloodlines.
+- **Open thread:** Daniel (Michael Shanks) and Sha're (Vaitiare Bandera). Earlier chapters: S01E09: Thor's (Michael Shanks (voice)) Hammer; S01E12: Fire and Water.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E13: Hathor; S01E14: Singularity.
+
+**One to watch**
+
+- One to watch: Apophis keeps coming back, in 17 more episodes after this one.
+Rated 7.5 out of 10 on TVMaze.
+Story arcs: Daniel and Sha're; The Goa'uld War.
+
+**Going in: what they want**
+
+- **Apophis (Peter Williams):** Apophis ordered Teal'c to kill one of the villagers, and Teal'c, being as compassionate as possible, chose Himilco, who was crippled, because it would allow the group to escape more quickly next time.
+- **Teal'c (Christopher Judge):** O'Neill tries to explain that Teal'c is a good guy, but the enraged villager claims Teal'c killed his father.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5267,6 +5891,49 @@ Write your own summary, key moments and questions here.
 
 SG-1 rescues a group of survivors from a dying planet, but finds that it must deal with its own people when military intelligence wants access to their advanced technology.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 reaches a planet which is at the brink of destruction, something which happened only recently. There they find several survivors of an advanced civilization fleeing the destruction of their planet, and despite the protests of one of them, the team brings them all back to Earth. However, the survivors, known as the Tollan, flaunt an arrogant air about Stargate Command over their advanced knowledge and technology.
+
+- **Harry Maybourne (Tom McBeath)**: A first appearance: this episode introduces them.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 15 episodes before this one.
+- **Col. Harry Maybourne (Tom McBeath)**
+- **Narim (Garwin Sanford)**
+
+**What to watch for**
+
+- A first appearance: watch for Harry Maybourne (Tom McBeath). What kind of person are they?
+- The opening puts Sarita in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S01E15: Cor-ai. Teal'c (Christopher Judge) is put on trial by the inhabitants of a planet where he and the Goa'uld collected humans from the planet. If he is found guilty, he will be executed.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S01E14: Singularity.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S01E14: Singularity.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E14: Singularity; S01E15: Cor-ai.
+
+**One to watch**
+
+- One to watch: Janet Fraiser keeps coming back, in 67 more episodes after this one.
+- First appearance. One to watch: Harry Maybourne is in 10 more episodes after this one.
+Rated 8.4 out of 10 on TVMaze, a strong score.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-1 rescues a group of survivors from a dying planet, but finds that it must deal with its own people when military intelligence wants access to their advanced technology.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5501,6 +6168,42 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 During a Stargate malfunction, Jack and Sam are redirected to an icy planet where they face a frozen death unless Stargate Command can determine their location.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Just as Stargate Command has an unscheduled activation and receive a GDO signal, Dr. Daniel Jackson (Michael Shanks) and Teal'c (Christopher Judge) come flying through the Stargate. A surge of energy follows, and the gate shuts off without Colonel Jack (Richard Dean Anderson) O'Neill or Captain Samantha Carter (Amanda Tapping) coming through.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 16 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 16 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 16 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 16 episodes before this one.
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S01E16: Enigma. SG-1 rescues a group of survivors from a dying planet, but finds that it must deal with its own people when military intelligence wants access to their advanced technology.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score.
+
+**Going in: what they want**
+
+- **The team:** Jackson and Teal'c theorize that since SG-1 was taking fire from a group of Jaffa as they tried to get back to Earth, several staff weapon blasts may have struck the gate, causing the surge of energy.
+- **Samantha Carter (Amanda Tapping):** They eventually unearth the DHD, and Carter tries to dial Earth several times, but the Stargate does not activate.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -5742,6 +6445,44 @@ Write your own summary, key moments and questions here.
 
 SG-1 arrives on P3X-989 and is knocked unconscious - they wake up and return to Earth only to find that they are robots.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 arrives on P3X-989 and finds themselves in a huge complex and are, moments later, knocked unconscious by a mysterious light. They wake up dressed in new clothing, lacking their equipment, and soon meet a strange character named Harlan (Jay Brazeau), who claims that SG-1 are now "better". Harlan takes the team through the complex to retrieve their equipment.
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 15 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 17 episodes before this one.
+- **Janet Fraiser (Teryl Rothery)**: First seen in S01E04: The Broca Divide.
+- **Dr. Janet Fraiser (Teryl Rothery)**
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S01E17: Solitudes. During a Stargate malfunction, Jack (Richard Dean Anderson) and Sam are redirected to an icy planet where they face a frozen death unless Stargate Command can determine their location.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S01E16: Enigma.
+
+**One to watch**
+
+- One to watch: Janet Fraiser keeps coming back, in 66 more episodes after this one.
+Rated 7.4 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **The team:** After helping Harlan to solve a malfunction in the facility, they eventually find out why Harlan refuses to change them back: SG-1 wasn't transformed into robots but have been duplicated from the real SG-1 team, which is restrained and kept prisoner by Harlan.
+- **Jack O'Neill (Richard Dean Anderson):** After a small period of confusion between the real and robot SG-1 team, the robot team decides to stay with Harlan and bury the Stargate while the real SG-1 team returns home, despite the hesitancy of the robot Jack O'Neill, who naturally sees himself as human even though...
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+A suite from this episode's score appears on The Best of Stargate SG-1 (GNP Crescendo, 2001).
+
+Source: SoundtrackINFO, The Best of Stargate SG-1 track listing. The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5963,6 +6704,41 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 While investigating P3R-233, Daniel stumbles across a device that projects him into a parallel dimension. The parallel SGC (known as the SGA) must somehow dial out of their Stargate and get Daniel back to the planet so he can return to "his" universe.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 is exploring an alien complex on the planet P3R-233. Dr. Daniel Jackson (Michael Shanks) stumbles onto an alien artifact resembling a mirror. He touches the artifact and unknowingly enters an alternate reality.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 18 episodes before this one.
+
+**What to watch for**
+
+- The opening puts P3R-233 in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S01E18: Tin Man. SG-1 arrives on P3X-989 and is knocked unconscious, they wake up and return to Earth only to find that they are robots.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S01E17: Solitudes.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E15: Cor-ai; S01E16: Enigma.
+
+**One to watch**
+
+Rated 8.7 out of 10 on TVMaze, one of the highest rated episodes of the whole series.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** The parallel SGC (known as the SGA) must somehow dial out of their Stargate and get Daniel back to the planet so he can return to "his" universe.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -6284,6 +7060,50 @@ Write your own summary, key moments and questions here.
 
 The Stargate program faces an immediate threat - - from Senator Kinsey, a man who sees the program as wasteful. Even Daniel's desperate warning of an imminent attack won't sway the Senator, who is determined to bury the gate and put the program out of business.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** attempts to convince SG-1. SG-1 returns to Earth after a mission to P3R-233 and Dr. Daniel Jackson's (Michael Shanks) shoulder is being bandaged in the infirmary as he tells the rest of the team about what he experienced in an alternate reality.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 19 episodes before this one.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 16 episodes before this one.
+- **Robert Kinsey (Ronny Cox)**: A first appearance: this episode introduces them.
+- **Bert Samuels (Robert Wisden)**
+
+**What to watch for**
+
+- A first appearance: watch for Robert Kinsey (Ronny Cox). What kind of person are they?
+- The opening puts P3R-233 in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S01E19: There But for the Grace of God. While investigating P3R-233, Daniel stumbles across a device that projects him into a parallel dimension. The parallel SGC (known as the SGA) must somehow dial out of their Stargate and get Daniel back to the planet so he can return to "his" universe.
+- **Back again:** George Hammond (Don S. Davis), last seen in S01E18: Tin Man.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E16: Enigma; S01E19: There But for the Grace of God.
+
+**One to watch**
+
+- First appearance. One to watch: Robert Kinsey is in 10 more episodes after this one.
+Rated 7 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-1 returns to Earth after a mission to P3R-233 and Dr.
+- **Daniel Jackson (Michael Shanks):** Even Daniel's desperate warning of an imminent attack won't sway the Senator, who is determined to bury the gate and put the program out of business.
+- **George Hammond (Don S. Davis):** Kinsey arrives and listens to the testimony of SG-1 and Hammond, including reviewing several mission reports.
+- **Robert Kinsey (Ronny Cox):** Kinsey plans to shut the Stargate Program down as he believes it represents a 'colossal waste of money'.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -6515,6 +7335,45 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 With the Stargate being shut down, SG-1 decide to take one last trip through the 'gate to stop the Goa'uld attack that is imminent.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Senator Robert Kinsey (Ronny Cox) has shut down the Stargate program. Major General George S. Hammond (Don S. Davis) went to him twice, and the second time he was thrown out of Kinsey's office.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 20 episodes before this one.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 17 episodes before this one.
+- **Major Louis Ferretti (Brent Stait)**
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S01E20: Politics. The Stargate program faces an immediate threat, - from Senator Kinsey, a man who sees the program as wasteful. Even Daniel's (Michael Shanks) desperate warning of an imminent attack won't sway the Senator, who is determined to bury the gate and put the program out of business.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S01E19: There But for the Grace of God.
+- **Back again:** Apophis (Peter Williams), last seen in S01E15: Cor-ai.
+- **Open thread:** The Goa'uld War. Earlier chapters: S01E19: There But for the Grace of God; S01E20: Politics.
+
+**One to watch**
+
+- One to watch: Apophis keeps coming back, in 16 more episodes after this one.
+Rated 8.4 out of 10 on TVMaze, a strong score. It is the Season 1 finale.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Daniel Jackson convinces his team members to violate orders.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+A suite from this episode's score closes the episode suites on The Best of Stargate SG-1 (GNP Crescendo, 2001).
+
+Source: SoundtrackINFO, The Best of Stargate SG-1 track listing. The full story is on the Music page of the site.
 
 ### Plot
 
