@@ -2,10 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 
-const library = (await getCollection('library')).sort((a, b) =>
-  a.data.name.localeCompare(b.data.name)
-);
-const categories = [...new Set(library.map((e) => e.data.category))].sort();
+const library = await getCollection('library');
 const labels: Record<string, string> = {
   character: 'Characters',
   planet: 'Planets',
@@ -13,25 +10,156 @@ const labels: Record<string, string> = {
   technology: 'Technology',
   arc: 'Story arcs',
   concept: 'Philosophy concepts',
+  location: 'Locations and other places',
 };
+const order = ['character', 'arc', 'race', 'planet', 'technology', 'concept', 'location'];
+const categories = order.filter((c) => library.some((e) => e.data.category === c));
+const visible = library.filter((e) => e.data.episodeCount > 0);
+const hiddenCount = library.length - visible.length;
+
+const isCodeName = (n: string) => /^P\d/.test(n);
+function sortEntries(list: typeof library, category: string) {
+  const arr = [...list];
+  if (category === 'planet') {
+    return arr.sort((a, b) => {
+      const ac = isCodeName(a.data.name) ? 1 : 0;
+      const bc = isCodeName(b.data.name) ? 1 : 0;
+      if (ac !== bc) return ac - bc;
+      if (!ac && b.data.episodeCount !== a.data.episodeCount) return b.data.episodeCount - a.data.episodeCount;
+      return a.data.name.localeCompare(b.data.name);
+    });
+  }
+  return arr.sort((a, b) => b.data.episodeCount - a.data.episodeCount || a.data.name.localeCompare(b.data.name));
+}
+const topCharacters = visible
+  .filter((e) => e.data.category === 'character')
+  .sort((a, b) => b.data.episodeCount - a.data.episodeCount)
+  .slice(0, 8);
+const letters = [...new Set(visible.map((e) => e.data.name[0].toUpperCase()))].sort();
+const epWord = (n: number) => (n === 1 ? 'episode' : 'episodes');
 ---
 
-<Base title="Library">
+<Base title="Library" description="The Stargate SG-1 Companion library: characters, story arcs, races, planets, technology and philosophy concepts, each linked to every episode it appears in.">
+  <style>
+    .lib-tools {
+      display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: center;
+      background: var(--mist); border: 1.5px solid var(--line); border-radius: var(--radius);
+      padding: 0.8rem 1rem; margin: 0.8rem 0 1.2rem;
+    }
+    .lib-tools input {
+      font: inherit; font-size: 0.95rem; padding: 0.4rem 0.7rem; border-radius: 999px;
+      border: 1.5px solid var(--line); background: #fff; min-width: 15rem;
+    }
+    .az { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+    .az button {
+      font: inherit; font-weight: 700; font-size: 0.85rem; cursor: pointer;
+      border: 1.5px solid var(--line); background: #fff; border-radius: 8px;
+      width: 2rem; height: 2rem;
+    }
+    .az button:hover { background: var(--mist-2); }
+    .az button[aria-pressed="true"] { background: var(--horizon); color: #fff; border-color: var(--horizon); }
+    details.lib-cat {
+      border: 1.5px solid var(--line); border-radius: var(--radius);
+      padding: 0.5rem 1rem 1rem; margin: 0 0 1.1rem; background: #fff;
+    }
+    details.lib-cat > summary { cursor: pointer; font-size: 1.2rem; font-weight: 800; color: var(--horizon-dark); padding: 0.4rem 0; }
+    details.lib-cat > summary .meta { font-weight: 600; }
+    .prof-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.8rem; margin: 0.6rem 0 1rem; }
+    .prof {
+      border: 2px solid var(--teal); border-radius: var(--radius); padding: 0.7rem 0.9rem;
+      background: #f4fbfa; text-decoration: none; color: var(--ink); display: grid; gap: 0.15rem;
+    }
+    .prof:hover { background: var(--mist); color: var(--ink); }
+    .prof .nm { font-weight: 800; font-size: 1.02rem; }
+    .prof .meta { font-size: 0.85rem; }
+    .entry-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 0.45rem 1.2rem; }
+    .entry-row { display: flex; justify-content: space-between; gap: 0.6rem; padding: 0.28rem 0.2rem; border-bottom: 1px solid var(--mist-2); }
+    .entry-row a { font-weight: 600; text-decoration: none; }
+    .entry-row .n { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
+    .cat-note { font-size: 0.9rem; color: var(--muted); margin: 0.2rem 0 0.6rem; }
+  </style>
+
   <h1>Library</h1>
-  <p class="meta">{library.length} entries. Each entry lists every episode it is linked to.</p>
-  {categories.map((c) => (
-    <section>
-      <h2>{labels[c] ?? c}</h2>
-      <ul>
-        {library
-          .filter((e) => e.data.category === c)
-          .map((e) => (
-            <li>
+  <p>
+    {visible.length} entries with episode links, in short sections instead of one long list.
+    Pick a section, or search. Every entry lists the episodes it is linked to.
+  </p>
+  {hiddenCount > 0 && (
+    <p class="meta">{hiddenCount} entries with no episode links in the data yet are hidden from this list until their links are recorded.</p>
+  )}
+
+  <div class="lib-tools">
+    <input id="lib-search" type="search" placeholder="Search the library" aria-label="Search the library" />
+    <div class="az" role="group" aria-label="Filter by first letter">
+      <button type="button" data-letter="" aria-pressed="true">All</button>
+      {letters.map((l) => <button type="button" data-letter={l} aria-pressed="false">{l}</button>)}
+    </div>
+    <span class="meta" id="lib-count"></span>
+  </div>
+
+  {categories.map((c, ci) => {
+    const entries = sortEntries(visible.filter((e) => e.data.category === c), c);
+    return (
+      <details class="lib-cat" open={ci < 2}>
+        <summary>{labels[c] ?? c} <span class="meta">· {entries.length} entries</span></summary>
+        {c === 'character' && (
+          <>
+            <p class="cat-note">The most linked characters in the series:</p>
+            <div class="prof-cards">
+              {topCharacters.map((e) => (
+                <a class="prof lib-entry" href={`/library/${e.data.slug}/`} data-name={e.data.name.toLowerCase()}>
+                  <span class="nm">{e.data.name}</span>
+                  {e.data.actor && <span class="meta">Played by {e.data.actor}</span>}
+                  <span class="meta">{e.data.episodeCount} {epWord(e.data.episodeCount)} · {e.data.firstEpisode} to {e.data.lastEpisode}</span>
+                </a>
+              ))}
+            </div>
+          </>
+        )}
+        {c === 'planet' && <p class="cat-note">Named worlds first, by episode count. Gate codes (P3X-888 and friends) are grouped after them, in order.</p>}
+        <div class="entry-grid">
+          {entries.map((e) => (
+            <div class="entry-row lib-entry" data-name={e.data.name.toLowerCase()}>
               <a href={`/library/${e.data.slug}/`}>{e.data.name}</a>
-              <span class="meta"> · {e.data.episodeCount} episodes</span>
-            </li>
+              <span class="n">{e.data.episodeCount} {epWord(e.data.episodeCount)}</span>
+            </div>
           ))}
-      </ul>
-    </section>
-  ))}
+        </div>
+      </details>
+    );
+  })}
+  <p class="meta" id="lib-none" style="display:none">No entries match. Clear the search or pick All letters.</p>
+
+  <script>
+    const input = document.getElementById('lib-search');
+    const letterBtns = [...document.querySelectorAll('.az button')];
+    const rows = [...document.querySelectorAll('.lib-entry')];
+    const sections = [...document.querySelectorAll('details.lib-cat')];
+    const countEl = document.getElementById('lib-count');
+    const noneEl = document.getElementById('lib-none');
+    let letter = '';
+    function apply() {
+      const q = input.value.trim().toLowerCase();
+      let shown = 0;
+      for (const r of rows) {
+        const name = r.dataset.name || '';
+        const ok = (!q || name.includes(q)) && (!letter || name.startsWith(letter.toLowerCase()));
+        r.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      }
+      for (const sec of sections) {
+        const any = [...sec.querySelectorAll('.lib-entry')].some((x) => x.style.display !== 'none');
+        sec.style.display = any ? '' : 'none';
+        if (any && (q || letter)) sec.open = true;
+      }
+      countEl.textContent = (q || letter) ? `${shown} entries shown` : '';
+      noneEl.style.display = shown === 0 ? 'block' : 'none';
+    }
+    input.addEventListener('input', apply);
+    for (const b of letterBtns) b.addEventListener('click', () => {
+      letter = b.dataset.letter || '';
+      for (const x of letterBtns) x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+      apply();
+    });
+  </script>
 </Base>

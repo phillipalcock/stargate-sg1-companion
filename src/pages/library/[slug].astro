@@ -1,6 +1,7 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import { exportLibraryBySlug } from '../../lib/companion';
 
 export async function getStaticPaths() {
   const library = await getCollection('library');
@@ -12,22 +13,87 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const d = entry.data;
-const { Content } = await render(entry);
-
-// Turn the plain episode code list in the body into links where possible.
 const episodes = await getCollection('episodes');
-const knownCodes = new Set(episodes.map((e) => e.data.code));
+const byCode = new Map(episodes.map((e) => [e.data.code, e]));
+
+// Split the body: prose before the Episodes section, and the episode codes.
+const body = entry.body || '';
+const epMatch = body.match(/## Episodes\s*\n([\s\S]*?)(?:\n## |$)/);
+const codes = epMatch ? [...epMatch[1].matchAll(/S\d{2}E\d{2}/g)].map((m) => m[0]) : [];
+const proseRaw = body.replace(/## Episodes[\s\S]*$/, '').replace(/^# .*$/m, '');
+const paragraphs = proseRaw.split(/\n{2,}/)
+  .map((p) => p.replace(/\*\*/g, '').replace(/\s+/g, ' ').trim())
+  .filter((p) => p && !p.startsWith('#'));
+const libExp = exportLibraryBySlug.get(d.slug);
+const firstEp = d.firstEpisode ? byCode.get(d.firstEpisode) : undefined;
+const lastEp = d.lastEpisode ? byCode.get(d.lastEpisode) : undefined;
+const catLabels: Record<string, string> = {
+  character: 'Character', planet: 'Planet', race: 'Race or faction',
+  technology: 'Technology', arc: 'Story arc', concept: 'Philosophy concept',
+  location: 'Location',
+};
 ---
 
-<Base title={d.name}>
-  <p class="meta">{d.category}{d.actor && <> · Played by {d.actor}</>}{d.faction && <> · {d.faction}</>}</p>
+<Base title={d.name} description={paragraphs[0] || `${d.name} in the Stargate SG-1 Companion library.`}>
+  <style>
+    .fact-strip {
+      display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0.9rem 0 1.1rem;
+    }
+    .fact {
+      background: var(--mist); border: 1.5px solid var(--line); border-radius: var(--radius);
+      padding: 0.55rem 0.9rem; font-size: 0.92rem;
+    }
+    .fact .k { display: block; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--teal); }
+    .ep-chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .ep-chips li {
+      border: 1.5px solid var(--line); border-radius: 10px; padding: 0.25rem 0.6rem; font-size: 0.88rem; background: #fff;
+    }
+    .ep-chips a { text-decoration: none; font-weight: 600; }
+    .gate-box {
+      border: 2px solid var(--gold); background: #fffaf0; border-radius: var(--radius);
+      padding: 0.7rem 1rem; margin: 1rem 0; font-size: 1.02rem;
+    }
+  </style>
+
+  <p class="meta"><a href="/library/">Library</a> · {catLabels[d.category] ?? d.category}{d.actor && <> · Played by {d.actor}</>}{d.faction && <> · {d.faction}</>}</p>
   <h1>{d.name}</h1>
-  <p class="meta">
-    {d.firstEpisode && <>First episode: <a href={`/episodes/${d.firstEpisode.toLowerCase()}/`}>{d.firstEpisode}</a></>}
-    {d.lastEpisode && <> · Last episode: <a href={`/episodes/${d.lastEpisode.toLowerCase()}/`}>{d.lastEpisode}</a></>}
-    {d.gateAddress && <> · Gate address: {d.gateAddress}</>}
-    <> · Linked to {d.episodeCount} episodes</>
-  </p>
-  <Content />
-  <p><a href="/library/">← Back to the Library</a></p>
+
+  <div class="fact-strip">
+    <span class="fact"><span class="k">Linked episodes</span>{d.episodeCount} {d.episodeCount === 1 ? 'episode' : 'episodes'}</span>
+    {firstEp && (
+      <span class="fact"><span class="k">First appearance</span><a href={`/episodes/${firstEp.id}/`}>{d.firstEpisode}: {firstEp.data.title}</a></span>
+    )}
+    {lastEp && d.lastEpisode !== d.firstEpisode && (
+      <span class="fact"><span class="k">Last appearance</span><a href={`/episodes/${lastEp.id}/`}>{d.lastEpisode}: {lastEp.data.title}</a></span>
+    )}
+  </div>
+
+  {(d.gateAddress || libExp?.gateAddress) && (
+    <div class="gate-box"><strong>Gate address:</strong> {d.gateAddress || libExp?.gateAddress}</div>
+  )}
+
+  {paragraphs.map((p) => <p>{p}</p>)}
+
+  {d.episodeCount === 0 && (
+    <p class="meta">No episode links are recorded for this entry in the data yet. It is kept in the library so the gap is visible, and it is hidden from the library index and search until links exist.</p>
+  )}
+
+  {codes.length > 0 && (
+    <section>
+      <h2>Episodes</h2>
+      <ul class="ep-chips">
+        {codes.map((c) => {
+          const ep = byCode.get(c);
+          return (
+            <li>
+              {ep
+                ? <a href={`/episodes/${ep.id}/`}>{c}: {ep.data.title}</a>
+                : c}
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  )}
+  <p><a href="/library/">Back to the Library</a></p>
 </Base>
