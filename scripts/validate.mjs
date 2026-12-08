@@ -692,6 +692,46 @@ console.log(`Transcripts: ${direct} direct transcript links and ${fb} episode pa
     const tdir = path.join(root, 'src', 'data', 'timings');
     const anchored = existsSync(tdir) ? readdirSync(tdir).filter((n) => /^S\d{2}E\d{2}\.json$/.test(n)).length : 0;
     console.log(`Plot timings anchored vs estimated: ${anchored} episodes subtitle anchored, ${exp.episodes.length - anchored} episodes on estimates.`);
+    // Per-episode beat audit for every timings override (subtitle anchoring
+    // rollout): counts of subtitle matched, scene anchored and Estimate
+    // beats, plus anchored part boundaries, with series totals.
+    if (existsSync(tdir)) {
+      let tSub = 0, tScene = 0, tEst = 0, tBound = 0, tBoundTot = 0;
+      for (const name of readdirSync(tdir).filter((n) => /^(S\d{2}E\d{2}|MOVIE)\.json$/.test(n)).sort()) {
+        try {
+          const t = JSON.parse(readFileSync(path.join(tdir, name), 'utf8'));
+          if (!Array.isArray(t.paraBasis) || !Array.isArray(t.chunks)) {
+            warns.push(`TIMINGS: ${name} override lacks paraBasis or chunks; beat markers cannot be audited.`);
+            continue;
+          }
+          const c = { subtitle: 0, scene: 0, estimate: 0 };
+          for (const b of t.paraBasis) c[b] = (c[b] || 0) + 1;
+          const bound = t.chunks.filter((ch, ci) => t.paraBasis[ci * 4] !== 'estimate').length;
+          tSub += c.subtitle || 0; tScene += c.scene || 0; tEst += c.estimate || 0;
+          tBound += bound; tBoundTot += t.chunks.length;
+          console.log(`Beat audit ${name.replace('.json', '')}: ${t.paraBasis.length} beats, ${c.subtitle || 0} subtitle matched, ${c.scene || 0} scene anchored, ${c.estimate || 0} labelled Estimate; part boundaries anchored ${bound}/${t.chunks.length}.`);
+        } catch (e) {
+          warns.push(`TIMINGS: beat audit failed for ${name}: ${e.message}`);
+        }
+      }
+      console.log(`Beat audit totals (anchored episodes): ${tSub + tScene + tEst} beats, ${tSub} subtitle matched, ${tScene} scene anchored, ${tEst} labelled Estimate; part boundaries anchored ${tBound}/${tBoundTot}.`);
+    }
+    // Goa'uld line times: how many carry a subtitle basis after the rollout.
+    {
+      const gdir = path.join(root, 'src', 'data', 'goauld');
+      if (existsSync(gdir)) {
+        let gSub = 0, gGuide = 0;
+        for (const name of readdirSync(gdir).filter((n) => n.endsWith('.json'))) {
+          try {
+            const g = JSON.parse(readFileSync(path.join(gdir, name), 'utf8'));
+            for (const l of g.lines || []) {
+              if (l.timeBasis === 'subtitle') gSub += 1; else gGuide += 1;
+            }
+          } catch (e) { /* goauld validation reports parse errors elsewhere */ }
+        }
+        console.log(`Goa'uld line times: ${gSub} subtitle anchored, ${gGuide} on guide estimates.`);
+      }
+    }
     try {
       const s1t = JSON.parse(readFileSync(path.join(root, 'src', 'data', 'timings', 'S01E01.json'), 'utf8'));
       if (Array.isArray(s1t.paraBasis)) {

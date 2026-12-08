@@ -1,0 +1,87 @@
+{
+ "source": "Subtitle anchored and scene checked at part level; beat markers inside parts are matched beat by beat: basis 'subtitle' means the beat's own dialogue was matched in both the subtitle file and the Stargate Wiki transcript, 'scene' means the beat opens a transcript scene and carries that scene's anchored start, and any remaining beat is labelled Estimate on its marker. Subtitle source: Subscene, Firestorm59, Stargate SG-1 Season 1 (Blu-ray) OCR pack, subtitle id 2480373. Transcript: Stargate Wiki episode transcript.",
+ "chunks": [
+  {
+   "start": 87,
+   "end": 173
+  },
+  {
+   "start": 173,
+   "end": 549
+  },
+  {
+   "start": 549,
+   "end": 1583
+  },
+  {
+   "start": 1583,
+   "end": 2417
+  },
+  {
+   "start": 2417,
+   "end": 2571
+  },
+  {
+   "start": 2571,
+   "end": 2576
+  },
+  {
+   "start": 2571,
+   "end": 2576
+  }
+ ],
+ "paraStart": [
+  87,
+  112,
+  136,
+  136,
+  173,
+  347,
+  402,
+  460,
+  549,
+  784,
+  1118,
+  1583,
+  1583,
+  1583,
+  1583,
+  1875,
+  2417,
+  2417,
+  2430,
+  2447,
+  2571,
+  2571,
+  2571,
+  2571,
+  2571
+ ],
+ "paraBasis": [
+  "scene",
+  "estimate",
+  "subtitle",
+  "subtitle",
+  "scene",
+  "subtitle",
+  "subtitle",
+  "scene",
+  "estimate",
+  "scene",
+  "scene",
+  "scene",
+  "estimate",
+  "estimate",
+  "estimate",
+  "scene",
+  "scene",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate"
+ ]
+}

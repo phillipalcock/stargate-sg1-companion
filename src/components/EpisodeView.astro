@@ -196,7 +196,17 @@ const crisisRender: any = crisisMoment
     ? { para: derivedCrisis.para, text: derivedCrisis.statement }
     : null;
 const crisisTime = () => (crisisMoment ? crisisMoment.time : crisisRender ? timings.paraStart[crisisRender.para] || 0 : 0);
-const crisisBasis = () => (crisisMoment ? crisisMoment.timeBasis : timings.estimated ? 'guide' : 'subtitle');
+const crisisBasis = () => {
+  if (crisisMoment) return crisisMoment.timeBasis;
+  if (timings.estimated) return 'guide';
+  // With a timings override, the crisis beat follows the exactness rule:
+  // it is a subtitle time only when its own paragraph is anchored
+  // (subtitle matched or scene anchored), otherwise it stays an estimate.
+  if (crisisRender && timings.paraBasis) {
+    return timings.paraBasis[crisisRender.para] === 'estimate' ? 'estimate' : 'subtitle';
+  }
+  return 'subtitle';
+};
 const crisisForPara = (paraIdx: number) => (crisisRender && crisisRender.para === paraIdx ? crisisRender : null);
 const seriesOrder: string[] = ['MOVIE', ...[...exportByCode.values()].sort((a: any, b: any) => a.season - b.season || a.number - b.number).map((e: any) => e.code)];
 const backstoryElements = [
@@ -923,6 +933,15 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
     {timings.estimated
       ? 'Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.'
       : 'Times for each part are anchored to the episode subtitle file, matched to the dialogue.'}
+    {!timings.estimated && timings.paraBasis && (() => {
+      const pb: string[] = timings.paraBasis as string[];
+      const sub = pb.filter((b) => b === 'subtitle').length;
+      const scene = pb.filter((b) => b === 'scene').length;
+      const anchoredBeats = sub + scene;
+      const boundTotal = timings.chunks.length;
+      const boundAnchored = timings.chunks.filter((c: any, ci: number) => pb[ci * 4] !== 'estimate').length;
+      return <> Timing check: {anchoredBeats} of {pb.length} beat markers are anchored to the subtitle file and the transcript scenes ({sub} matched to dialogue, {scene} at a scene start); the rest are labelled Estimate on the marker. {boundAnchored} of {boundTotal} part boundaries are anchored.</>;
+    })()}
     {transcript && (
       <> <a href={transcript.url} rel="noopener">Read the transcript</a> at the Stargate Wiki{transcript.fallback ? ' (link goes to the episode page, which links to its transcript)' : ''}.</>
     )}

@@ -1,0 +1,55 @@
+{
+ "source": "Subtitle anchored and scene checked at part level; beat markers inside parts are matched beat by beat: basis 'subtitle' means the beat's own dialogue was matched in both the subtitle file and the Stargate Wiki transcript, 'scene' means the beat opens a transcript scene and carries that scene's anchored start, and any remaining beat is labelled Estimate on its marker. Subtitle source: Subscene, Firestorm59, Stargate SG-1 Season 1 (Blu-ray) OCR pack, subtitle id 2480373. Transcript: Stargate Wiki episode transcript.",
+ "chunks": [
+  {
+   "start": 172,
+   "end": 843
+  },
+  {
+   "start": 843,
+   "end": 1690
+  },
+  {
+   "start": 1690,
+   "end": 2211
+  },
+  {
+   "start": 2211,
+   "end": 2573
+  }
+ ],
+ "paraStart": [
+  172,
+  172,
+  341,
+  623,
+  843,
+  1309,
+  1570,
+  1638,
+  1690,
+  1746,
+  1936,
+  2153,
+  2211,
+  2211,
+  2513
+ ],
+ "paraBasis": [
+  "subtitle",
+  "subtitle",
+  "subtitle",
+  "scene",
+  "estimate",
+  "subtitle",
+  "scene",
+  "estimate",
+  "subtitle",
+  "scene",
+  "scene",
+  "scene",
+  "estimate",
+  "estimate",
+  "scene"
+ ]
+}
