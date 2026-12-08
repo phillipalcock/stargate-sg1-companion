@@ -149,6 +149,8 @@ Jackson has a run-in with a local beast of burden called a mastadge and is dragg
 
 The people take the team to their walled city, Nagada, which protects them from a coming sandstorm. There Jackson (James Spader) is unknowingly married to Sha'uri (Mili Avital), the daughter of the people's leader, Kasuf, while O'Neil (Kurt Russell) befriends Kasuf's (Erick Avari) son Skaara (Alexis Cruz).
 
+> **This comes back** [~59:42, estimate] This comes back: watch Colonel Jack O'Neill (Richard Dean Anderson) return to Abydos and reunite with Dr. Daniel Jackson (Michael Shanks) in Children of the Gods (S01E01). (S01E01: Children of the Gods)
+
 In the middle of the night an alien spacecraft lands on the pyramid behind the temple, and armoured guards round up Ferretti (French Stewart) and the rest of the team left at the temple. Meanwhile Sha'uri leads Jackson to a room filled with writings, where he discovers the truth: the people of Abydos are ruled by an alien being posing as the god Ra, who has achieved immortal life inside a human body and forces the Abydonians to mine naquadah for his technology.
 
 Kawalsky finds another cartouche with the return coordinates in the same room, but the seventh symbol has worn off and is indecipherable. Heading back to the temple, O'Neil and Jackson are captured and brought before Ra. Ra shows them the bomb O'Neil planted, and in the struggle Jackson is killed.
@@ -164,6 +166,10 @@ At the public execution, Skaara (Alexis Cruz) reveals that he and the other Abyd
 The youngsters and the team advance on the temple, but Jackson, O'Neil (Kurt Russell) and Sha'uri (Mili Avital) are trapped inside while the others outside are assaulted by two Death Gliders. O'Neil sets the bomb for seven minutes. When Sha'uri is killed by a guard, Jackson uses the transportation rings to go aboard Ra's ship and brings her back to life with the sarcophagus.
 
 Kasuf (Erick Avari) leads the rest of the Abydonians down on Ra's forces, and Ra, realising his people are rebelling, lifts his ship off. O'Neil attempts to disarm the bomb but discovers it has been rigged. In desperation, he and Jackson send the indisarmable bomb aboard Ra's ship with the transportation rings. The bomb goes off, killing Ra and destroying his ship.
+
+> **This comes back** [~107:45, estimate] This comes back: watch what Dr. Daniel Jackson (Michael Shanks) finds in an alternate version of this first Abydos mission in There But for the Grace of God (S01E19). (S01E19: There But for the Grace of God)
+
+> **This comes back** [~107:45, estimate] This comes back: watch an alternate Dr. Samantha Carter (Amanda Tapping) in a version of events where she, not Jackson, solved the Stargate in Point of View (S03E06). (S03E06: Point of View)
 
 O'Neil and his surviving men, Kawalsky and Ferretti (French Stewart), return to Earth, but Jackson chooses to stay behind on Abydos with Sha'uri. Before O'Neil leaves, Jackson hands him Catherine's (Viveca Lindfors) amulet and asks him to tell her it brought him luck.
 
@@ -238,6 +244,65 @@ O'Neil and his surviving men, Kawalsky and Ferretti (French Stewart), return to 
 ### Goa'uld in this film
 
 The alien speech in the 1994 film is Ancient Egyptian, not Goa'uld: the film predates the Goa'uld language, which was created for the series. Egyptologist Stuart Tyson Smith was credited with ensuring the hieroglyphs and spoken Ancient Egyptian in the film were accurate (Wikipedia). Daniel translates the Egyptian in the film itself. No Goa'uld lines are recorded for the film.
+
+### References and allusions
+
+- **Reference** (Devlin and Emmerich's combined concepts) Dean Devlin described his original unnamed film idea as Lawrence of Arabia on another planet, and the two concepts were combined into Stargate. Points at **Lawrence of Arabia** by David Lean (director) (1962) (homage).
+  A British epic about T. E. Lawrence and his role in the Arab Revolt, noted for its desert landscapes and a lone outsider among desert peoples.
+  Source: Stargate Wiki episode page, Production notes
+
+- **This comes back** [~59:42, estimate] This comes back: watch Colonel Jack O'Neill (Richard Dean Anderson) return to Abydos and reunite with Dr. Daniel Jackson (Michael Shanks) in Children of the Gods (S01E01). (S01E01: Children of the Gods)
+  Source: Stargate Wiki episode page, Trivia, and Children of the Gods synopsis
+
+- **This comes back** [~107:45, estimate] This comes back: watch what Dr. Daniel Jackson (Michael Shanks) finds in an alternate version of this first Abydos mission in There But for the Grace of God (S01E19). (S01E19: There But for the Grace of God)
+  Source: Stargate Wiki episode page, Trivia
+
+- **This comes back** [~107:45, estimate] This comes back: watch an alternate Dr. Samantha Carter (Amanda Tapping) in a version of events where she, not Jackson, solved the Stargate in Point of View (S03E06). (S03E06: Point of View)
+  Source: Stargate Wiki episode page, Trivia
+
+- **This comes back** (The film base, Creek Mountain) This comes back: the film's Creek Mountain base becomes Cheyenne Mountain when the story continues in Children of the Gods (S01E01). (S01E01: Children of the Gods)
+  Source: Stargate Wiki episode page, Trivia
+
+### Production and details
+
+**Broadcast**
+
+- The film won the Saturn Award for Best Science Fiction Film and the BMI Film Music Award for David Arnold, plus a Golden Screen and two Universe Reader's Choice Awards.
+  Source: Stargate Wiki episode page, Awards
+
+**Commentary**
+
+- Dean Devlin states on the Stargate Ultimate Edition audio commentary that the Stargate prop had to be repainted a few times, because painted black it looked like a giant tire.
+  Source: Stargate Wiki episode page, Production notes
+
+**Home media**
+
+- The wiki plot account describes the theatrical cut, and notes scenes added for the Ultimate Edition DVD.
+  Source: Stargate Wiki episode page, Plot note
+
+**Goofs and errors**
+
+- When the team enters the gate on Earth, the blast doors are closed over the control room in gate room shots but open in control room cutaways.
+  Source: Stargate Wiki episode page, Goofs
+- Charles Kawalsky (John Diehl) wears Lieutenant Colonel rank insignia but is referred to as Lieutenant throughout the film.
+  Source: Stargate Wiki episode page, Goofs
+- Louis Ferretti (French Stewart) is listed as a Lieutenant in the credits but wears the stripes of a Technical Sergeant, clearest just before the sarcophagus opens.
+  Source: Stargate Wiki episode page, Goofs
+- Freeman, Brown, Reilly and Porro are listed as lieutenants in the credits, but their uniform markings show lower enlisted ranks.
+  Source: Stargate Wiki episode page, Goofs
+- The camera crew is visible reflected in the dark sunglasses worn by Colonel Jack O'Neil (Kurt Russell) and the team early in the film, clearest on Blu-ray.
+  Source: Stargate Wiki episode page, Goofs
+- Catherine Langford (Viveca Lindfors) gives her necklace to Dr. Daniel Jackson (James Spader) before the first trip, yet she is still wearing it in a shot of her watching them go.
+  Source: Stargate Wiki episode page, Goofs
+- The three moons of Abydos are images of Earth's Moon, resized and rotated.
+  Source: Stargate Wiki episode page, Goofs
+- The film uses the Eye of Horus symbol, a left eye, and calls it the Eye of Ra, which is a right eye.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Eye of Ra:** In Egyptian mythology the Eye of Ra is a powerful protective force linked to the sun god Ra, often shown as a right eye. The film's amulet uses the left Eye of Horus design while calling it the Eye of Ra.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -364,6 +429,11 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 The series starts here. Only the 1994 film comes before this episode, and its story is the ground this episode stands on.
 
 - **Before the series: the film:** Stargate (1994 film). An interstellar teleportation device known as a Stargate, found in Egypt in 1928, leads to a planet with humans resembling ancient Egyptians who worship the god Ra. In 1994 the Egyptologist Daniel Jackson (Michael Shanks) decodes the device, and Colonel Jack (Richard Dean Anderson) O'Neil leads the first team through it to the desert world of Abydos. This is the 1994 film that starts the whole story, one year before Children of the Gods. (The film has its own page on the site.)
+
+**You have seen this before**
+
+- **The film:** watch Colonel Jack O'Neill (Richard Dean Anderson) return to Abydos and reunite with Dr. Daniel Jackson (Michael Shanks) in Children of the Gods (S01E01).
+- **The film:** the film's Creek Mountain base becomes Cheyenne Mountain when the story continues in Children of the Gods (S01E01).
 
 **One to watch**
 
@@ -888,6 +958,8 @@ Daniel meets Hammond who is extremely hostile towards Daniel with Hammond statin
 
 In an area, the Jaffa, Teal'c (Christopher Judge) and some guards enter a room which is full a group of scared humans, presumably the ones from Abyos. Teal'c then points out Sha're (Vaitiare Bandera) with Sha're being taken away despite her protests. Skaara (Alexis Cruz) tries to intervene but finds himself being stopped by staff weapons that are held to his head. He can only watch helplessly at Sha're is removed from the room as Teal'c tells Skaara his death will not help her.
 
+> **This comes back** [~46:44, estimate] This comes back: watch what Teal'c (Christopher Judge) remembers about the Chulak prison break, and who else was there, in Threshold (S05E02). (S05E02: Threshold)
+
 Skaara replies he's not afraid of them.
 
 **Plot part 17 of 23 · ~47:20 to ~48:20**
@@ -1158,6 +1230,76 @@ He then takes another sip of beer and the two sit there in silence.
   Translation: No published translation
   Note: Skaara calls out to O'Neill during the escape. No published translation.
   Source: Stargate Wiki episode transcript
+
+### References and allusions
+
+- **Reference** (On Chulak, Carter at the Dial Home Device) Captain Samantha Carter (Amanda Tapping) says that, with no Dial Home Device on Earth, they had to MacGyver a dialing device for the Earth Stargate. Points at **MacGyver** by Lee David Zlotoff (creator) (1985) (name drop).
+  A television series about Angus MacGyver, a resourceful agent played by Richard Dean Anderson, who solves problems by improvising devices from everyday objects.
+  Source: Stargate Wiki episode page, Cultural references
+
+- **Reference** (Carter's childhood, mentioned in Part 1) Captain Samantha Carter (Amanda Tapping) mentions playing with a Major Matt Mason doll as a child. Points at **Major Matt Mason** by Mattel (toy line) (1966) (name drop).
+  A Mattel action figure line of an astronaut and his space crew, launched at the height of the space race.
+  Source: Stargate Wiki episode page, Cultural references
+
+- **Meme** (Teal'c's deadpan replies throughout the episode) **Indeed.**: Teal'c (Christopher Judge) answers with a single grave word, 'Indeed.', a delivery that becomes his signature across all ten seasons; ScreenRant counts roughly 167 uses in SG-1 alone.
+  Fans use a still of Teal'c captioned 'INDEED.' as a reaction image for deadpan agreement, and the word on its own is fandom shorthand for the character.
+  Source: ScreenRant, 'Stargate SG-1: Exactly How Many Times Teal'C Said Indeed' (count and catchphrase status), read 2026-12-08; the captioned still circulates widely as a fan meme
+
+- **This comes back** (Carter's Major Matt Mason doll) This comes back: watch for the Major Matt Mason doll on Carter's bed stand in a flashback in The Devil You Know (S03E13). (S03E13: The Devil You Know)
+  Source: Stargate Wiki episode page, Cultural references
+
+- **This comes back** [~46:44, estimate] This comes back: watch what Teal'c (Christopher Judge) remembers about the Chulak prison break, and who else was there, in Threshold (S05E02). (S05E02: Threshold)
+  Source: Stargate Wiki episode page, Trivia
+
+- **This comes back** (Daniel's failed Abydos addresses and stellar drift) This comes back: watch what is learned about Dial Home Devices and stellar drift in Avenger 2.0 (S07E09). (S07E09: Avenger 2.0)
+  Source: Stargate Wiki episode page, Trivia
+
+- **This comes back** (The whole Chulak mission, retold to Senator Kinsey) This comes back: watch SG-1 defend this Chulak mission, dated to 10 February, before Senator Robert Kinsey (Ronny Cox) in Politics (S01E20). (S01E20: Politics)
+  Source: Stargate Wiki episode page, Trivia
+
+### Production and details
+
+**Filming locations**
+
+- The scenes around the Stargate on Chulak were shot at the Reclaimed Gravel Pit of the Lower Seymour Conservation Reserve.
+  Source: Stargate Wiki episode page, Production notes
+
+**Broadcast**
+
+- The pilot premiered on Showtime on 27 July 1997 as a single feature length episode, and was split into two parts in syndication.
+  Source: Repo export trivia, broadcast history
+- The episode was nominated for a Primetime Emmy for Outstanding Special Visual Effects for a Series and a Golden Reel Award for sound editing.
+  Source: Stargate Wiki episode page, Awards
+
+**Home media**
+
+- The original Showtime airing included a nude possession scene for Sha're (Vaitiare Bandera) that later airings and most streaming versions cut; the DVD, iTunes and Netflix versions retain it, and the episode is rated R by the MPAA and 18 by the BBFC.
+  Source: Stargate Wiki episode page, Production notes
+- A Final Cut re-edit was released on DVD on 21 July 2009, about 7 minutes shorter, with updated effects, re-scored music by Joel Goldsmith, re-recorded dialogue from Michael Shanks and Amanda Tapping, and re-filmed scenes from Christopher Judge.
+  Source: Stargate Wiki episode page, Final Cut section
+- On the Region 2 DVD the episode is edited into one whole episode running 1 hour, 33 minutes and 7 seconds.
+  Source: Stargate Wiki episode page, Production notes
+- Signature elements of Joel Goldsmith's score are not heard again until Moebius, Part 1 in season eight.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- Teal'c's (Christopher Judge) Jaffa mark is upside down in a scene where he talks with Colonel Jack O'Neill (Richard Dean Anderson).
+  Source: Stargate Wiki episode page, Goofs
+- The dead Jaffa shown to O'Neill has a gold serpent mark, a mark only First Primes carry, yet Teal'c survived the gate room fight.
+  Source: Stargate Wiki episode page, Goofs
+- When Major General George S. Hammond (Don S. Davis) explains the iris, the incoming team is absent, then reappears several shots later.
+  Source: Stargate Wiki episode page, Goofs
+- The Dial Home Device wobbles when Dr. Daniel Jackson (Michael Shanks) bumps into it on first arriving on Chulak.
+  Source: Stargate Wiki episode page, Goofs
+- Shots looking down at the descending lift are actually shots looking up at an ascending lift, with a looping cable defying gravity above it.
+  Source: Stargate Wiki episode page, Goofs
+- Fleeing the prison, Teal'c says Stargate instead of Chappa'ai.
+  Source: Stargate Wiki episode page, Goofs
+- Major Charles Kawalsky (Jay Acovone) is called Major but wears a Captain's rank insignia, the insignia used for his credit in the Final Cut.
+  Source: Stargate Wiki episode page, Goofs
+- O'Neill tells Jackson six hostiles came through the gate, but eight did: Apophis (Peter Williams), Teal'c and six Serpent Guards.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -1531,6 +1673,30 @@ For a second, SG-1 stand there, examining the Stargate before they head through 
   Note: Shouted at Teal'c, who is standing on the ramp guarding the Stargate. No published translation for the phrase as transcribed; the language page lists the similar 'kel shak' as 'What is going on', but the wording differs and is not assumed to be the same line.
   Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
 
+### References and allusions
+
+No references, memes or callbacks are documented for this episode in the sources checked: Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026.
+
+### Production and details
+
+**Broadcast**
+
+- The syndication airing of this episode is the first to use the opening credits with the main cast.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- The clock changes time, sometimes going backwards, as Major Charles Kawalsky's (Jay Acovone) surgery progresses.
+  Source: Stargate Wiki episode page, Goofs
+- Teal'c's (Christopher Judge) Jaffa mark faces up when Colonel Martin Kennedy (Alan Rachins) first questions him, then upside down when Kennedy checks his symbiote pouch.
+  Source: Stargate Wiki episode page, Goofs
+- Dr. William Warner (Kevin McNulty) orders an MRI, but the machine used is a CAT scan.
+  Source: Stargate Wiki episode page, Goofs
+- After the first Jaffa attack, the gate shut off sound is heard but the blue light behind the gate remains.
+  Source: Stargate Wiki episode page, Goofs
+- At the end, when Kawalsky dials the gate, the activation sound is heard before the wormhole is active; the gate activates only as he enters the Embarkation room.
+  Source: Stargate Wiki episode page, Goofs
+
 ### Trivia
 
 - At the end of the episode, Captain Samantha Carter says, as SG-1 enters the gate, that "the MALP reports conditions on the planet are favorable." This marks the first time the word "MALP" is uttered in the series.
@@ -1825,6 +1991,31 @@ In celebration of Carter's bravery, Moughal, as an example to other clans and tr
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (O'Neill, after Carter is rescued) Colonel Jack O'Neill (Richard Dean Anderson) jokes that he will have to cancel his Oprah interview, and Teal'c (Christopher Judge) asks what an Oprah is. Points at **The Oprah Winfrey Show** by Oprah Winfrey (host and creator) (1986) (name drop).
+  A long running American daytime talk show hosted by Oprah Winfrey, built around celebrity and human interest interviews.
+  Source: Stargate Wiki episode page, Notable quotes and Appearances
+
+### Production and details
+
+**Broadcast**
+
+- The episode is generally considered by critics one of the weakest of the series, is rarely re-run in syndication, and reruns often skip straight from The Enemy Within to The Broca Divide.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- Amanda Tapping can be seen laughing as SG-1 run to help Abu (Jorgito Vargas Jr.) being attacked by dogs.
+  Source: Stargate Wiki episode page, Goofs
+- Captain Samantha Carter (Amanda Tapping) calls her quarters a yurt; Mongols live in gers, which differ slightly, and team members stand on the entrance way, a faux pas in Mongolian culture.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Chagatai:** The Shavadai culture is identified in the episode with the Chagatai, a Mongol people descended from Chagatai Khan, the second son of Genghis Khan, whose khanate covered much of Central Asia.
+  Source: Wikipedia
+
 ### Trivia
 
 - The team makes reference to a past exploratory mission on P3X-595 where Captain Samantha Carter apparently imbibed a mind-altering substance that greatly reduced her inhibitions. The mission is chronicled in the novel Stargate SG-1: Sacrifice Moon. The reference also reveals that SG-1 has many adventures which are not chronicled in the series.
@@ -2034,6 +2225,10 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Broca_Div
 
 After a briefing in which Major General George S. Hammond (Don S. Davis) reveals that the refugees the SGC teams including SG-1 brought back from Chulak, SG-1 and SG-3 head to the planet designated P3X-797.
 
+> **This comes back** [~0:00, estimate] This comes back: watch where the Tollan are offered refuge when SG-1 returns to the Land of Light in Enigma (S01E16). (S01E16: Enigma)
+
+> **This comes back** [~0:00, estimate] This comes back: watch where Teal'c (Christopher Judge) settles his family when they need a safe haven in Family (S02E08). (S02E08: Family)
+
 Upon arrival they find themselves attacked by a group of savage primeval men living in the forest like animals. They scare them off and walk out of the darkness into the light.
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
@@ -2070,6 +2265,8 @@ As Jack falls asleep, Fraiser tells Teal'c that they have to wait with Teal'c la
 The next morning, Teal'c is interrupted by someone banging on the door of the cell he's been guarding. When he opens the slide, it's shown that Jack has returned to normal, the injection having worked.
 
 After some minor confusion over Jack calling Teal'c "Lucy", Jack is later released and he and Teal'c set off to find Fraiser.
+
+> **Reference** [~34:47, estimate] Colonel Jack O'Neill (Richard Dean Anderson), cured and knocking on his cell door, tells Teal'c (Christopher Judge): Lucy, I'm home. Points at **I Love Lucy** by Jess Oppenheimer (creator) (1951). An American sitcom starring Lucille Ball and Desi Arnaz, whose Ricky Ricardo character famously called out that line on coming home.
 
 **Plot part 4 of 5 · Estimate ~36:29 to ~47:49**
 
@@ -2150,6 +2347,49 @@ SG-1 follows and witnesses a moving moment of reunions as the former Touched, no
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** [~34:47, estimate] Colonel Jack O'Neill (Richard Dean Anderson), cured and knocking on his cell door, tells Teal'c (Christopher Judge): Lucy, I'm home. Points at **I Love Lucy** by Jess Oppenheimer (creator) (1951) (direct quote).
+  An American sitcom starring Lucille Ball and Desi Arnaz, whose Ricky Ricardo character famously called out that line on coming home.
+  Source: Stargate Wiki episode page, Cultural references
+
+- **Reference** (Title) The title refers to the cultural division spoken of by Pierre Paul Broca, whose name is also attached to the brain area used in speech formation. Points at **Pierre Paul Broca and Broca's area** by Pierre Paul Broca (1861) (title reference).
+  Broca was a French physician and anatomist whose work on brain lesions and speech gave his name to Broca's area.
+  Source: Stargate Wiki episode page, Production notes
+
+- **This comes back** [~0:00, estimate] This comes back: watch where the Tollan are offered refuge when SG-1 returns to the Land of Light in Enigma (S01E16). (S01E16: Enigma)
+  Source: Stargate Wiki episode page, Trivia
+
+- **This comes back** [~0:00, estimate] This comes back: watch where Teal'c (Christopher Judge) settles his family when they need a safe haven in Family (S02E08). (S02E08: Family)
+  Source: Stargate Wiki episode page, Trivia
+
+- **This comes back** (The episode's date, given in Politics) This comes back: watch the events of this episode dated to March as SG-1's record is reviewed in Politics (S01E20). (S01E20: Politics)
+  Source: Stargate Wiki episode page, Trivia
+
+### Production and details
+
+**Goofs and errors**
+
+- Major General George S. Hammond (Don S. Davis) says there is no MALP video because the planet is dark, yet the event horizon lights the gate area well when SG-1 arrives.
+  Source: Stargate Wiki episode page, Goofs
+- P3X-797 is implied to have fixed light and dark sides, but an Earth like atmosphere would give a twilight zone hundreds of kilometers wide, and the dark side would not hold a dense forest.
+  Source: Stargate Wiki episode page, Goofs
+- From 10:10 to 10:24 the crane camera's shadow can be followed on the right side of the frame.
+  Source: Stargate Wiki episode page, Goofs
+- A yellow filled injection or capsule is visible on Colonel Jack O'Neill's (Richard Dean Anderson) right arm as he prepares to fire an arrow, then gone as he gets up.
+  Source: Stargate Wiki episode page, Goofs
+- In the opening briefing O'Neill's epaulets sit above his collar; Air Force rules require them tucked underneath.
+  Source: Stargate Wiki episode page, Goofs
+- Teal'c (Christopher Judge) draws blood from a guard by inserting the sample tube before the syringe is in a blood vessel, which would break the vacuum, yet returns with a full tube.
+  Source: Stargate Wiki episode page, Goofs
+- In the widescreen version Teryl Rothery's credit is missing; in standard broadcast she is billed first.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Broca's area:** Broca's area is a region of the frontal lobe of the brain linked to speech production, named for the French physician Pierre Paul Broca. The episode title refers to a cultural division Broca described.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -2454,6 +2694,43 @@ As SG-1 and Conner (Roger Cross) leave, Jamala (Zahf Paroo) stares at the Starga
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (O'Neill, leaving for the Stargate) Colonel Jack O'Neill (Richard Dean Anderson) says: Well, we're off to see the wizard. Points at **The Wizard of Oz** by Victor Fleming (director) (1939) (direct quote).
+  A musical film in which Dorothy and her companions travel the Yellow Brick Road to ask the Wizard of Oz for help.
+  Source: Stargate Wiki episode page, Cultural references
+
+- **Reference** (Title and closing exchange) The title refers to the first of the Ten Commandments, You will have no other gods before me, and the closing exchange contrasts it with the commandment against murder. Points at **The Ten Commandments (Bible)** by Traditional biblical text (title reference).
+  The Ten Commandments are the set of biblical laws given in Exodus and Deuteronomy, beginning with the command to have no other gods.
+  Source: Stargate Wiki episode page, Production notes
+
+- **Reference** (Whole plot, Hanson as a self styled god) The plot is similar to, and possibly loosely based on, Apocalypse Now, a decorated officer who breaks down and sets himself up as a cult leader and demigod. Points at **Apocalypse Now** by Francis Ford Coppola (director) (1979) (homage).
+  A Vietnam War film about a mission upriver to a rogue colonel, itself inspired by Joseph Conrad's 1899 novel Heart of Darkness.
+  Source: Stargate Wiki episode page, Cultural references
+
+- **This comes back** (O'Neill asks if it says Colonel anywhere on his uniform) This comes back: watch Nick Marlowe repeat Colonel Jack O'Neill's (Richard Dean Anderson) uniform line on Wormhole X-Treme! in Wormhole X-Treme! (S05E12). (S05E12: Wormhole X-Treme!)
+  Source: Stargate Wiki episode page, Trivia
+
+- **This comes back** (O'Neill asks if it says Colonel anywhere on his uniform) This comes back: watch Jonathan O'Neill use a version of the uniform line while briefing fighter pilots in Fragile Balance (S07E03). (S07E03: Fragile Balance)
+  Source: Stargate Wiki episode page, Trivia
+
+### Production and details
+
+**Goofs and errors**
+
+- As Captain Jonas Hanson (William Russ) escorts Captain Samantha Carter (Amanda Tapping) out to his temple, a hut guard's athletic supporter strap is visible under his waist cloth.
+  Source: Stargate Wiki episode page, Goofs
+- Through Colonel Jack O'Neill's (Richard Dean Anderson) binoculars, Lt. Laurence Conner's (Roger R. Cross) head hangs down, but in the zoomed view it is bent upwards.
+  Source: Stargate Wiki episode page, Goofs
+- When Teal'c (Christopher Judge) closes his Ma'Tok staff after blasting open the stone structure, there is no closing sound.
+  Source: Stargate Wiki episode page, Goofs
+- Avnilian clothing changes between primitive loincloths and more advanced robes; a guard O'Neill darts wears a loincloth, then robes when the dart strikes.
+  Source: Stargate Wiki episode page, Goofs
+- Teal'c calls Dr. Daniel Jackson (Michael Shanks) Daniel instead of Daniel Jackson when warning him about his plan.
+  Source: Stargate Wiki episode page, Goofs
+- Dr. Daniel Jackson (Michael Shanks) calls Abraham the father of man; Abrahamic religions call Adam the first man, and Abraham the father of the Hebrew and Ishmaelite peoples.
+  Source: Stargate Wiki episode page, Goofs
+
 ### Trivia
 
 - This episode is the origin of many of the strong themes throughout the entire run of Stargate SG-1: what it is to be a god, to deserve worship and reverence, and what it is to be a false god.
@@ -2741,6 +3018,8 @@ Once inside, SG-1 find Crystal-Jack slumped in a corner, dying. Crystal-Jack exp
 
 Jack replies that Charlie is gone, but Crystal-Jack disagrees, saying that Charlie is always with Jack and touches his chest over his heart, and at that moment, he changes into an identical duplicate of Charlie. It is a very emotional moment as Jack sees his son again. They now have to take Crystal-Charlie out of the place. Jack walks him out, and Sara can't believe her eyes. Jack explains it's not really Charlie, but they hug each other and whisper that they "were pretty great together", "the greatest" in fact.
 
+> **This comes back** [~50:46, estimate] This comes back: watch MSgt. Walter Harriman (Gary Jones) recall the automatic IDC system that was tried for a time in Heroes Part 2 (S07E18). (S07E18: Heroes Part 2)
+
 **Plot part 5 of 5 · Estimate ~56:58 to ~60:00**
 
 Lastly, Crystal-Charlie (Kyle Graham) is brought back to the SGC, and he and the rest of his crystalline race are to be returned to his planet so that he won't die. Jack (Richard Dean Anderson) walks him up the ramp to the open Stargate and they step through together.
@@ -2811,6 +3090,33 @@ Lastly, Crystal-Charlie (Kyle Graham) is brought back to the SGC, and he and the
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** (Title) The title is also the title of the final play in Dennis Potter's four part series, in which scientists extract memories from a cryogenically preserved head, and its painful memories match the duplicate's experience here. Points at **Cold Lazarus** by Dennis Potter (1996) (title reference).
+  The last of Dennis Potter's linked television plays, about a preserved head whose memories are mined in the 24th century.
+  Source: Stargate Wiki episode page, Cultural references
+
+- **This comes back** [~50:46, estimate] This comes back: watch MSgt. Walter Harriman (Gary Jones) recall the automatic IDC system that was tried for a time in Heroes Part 2 (S07E18). (S07E18: Heroes Part 2)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+### Production and details
+
+**Filming locations**
+
+- The scenes on P3X-562 were filmed at the Sulfur Pits at the Vancouver Wharves, and the Colorado Springs Hospital scenes at British Columbia Children's Hospital.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- When the real Colonel Jack O'Neill (Richard Dean Anderson) dials back, Major General George S. Hammond (Don S. Davis) says the caller used a GDO to deactivate the iris, but no wormhole exists yet to carry the code.
+  Source: Stargate Wiki episode page, Goofs
+- In the briefing room zoom on the fake O'Neill, Teal'c (Christopher Judge) and Hammond turn to each other with moving lips while Dr. Daniel Jackson (Michael Shanks) is the one speaking.
+  Source: Stargate Wiki episode page, Goofs
+- In the first three minutes the crystal O'Neill's boots are not fully laced as he picks up the real O'Neill's weapon, then laced to the top as he emerges from the gate.
+  Source: Stargate Wiki episode page, Goofs
+- Charlie's room holds Lego set 6190, Shark's Crystal Cave, released in 1996, although Charlie died the year before.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -3059,6 +3365,10 @@ Nafrayu finds Apophis in his quest to find a Goa'uld, who kills him. The search 
 
 SG-1 plots to take Apophis (Peter Williams) down a second time, this time utilizing a flaw in Apophis' personal defense - a slow moving object, like a staff weapon or an arrow, passes through the field easily, while also deflecting faster-moving bullets and staff weapon blasts. They take out the Jaffa (Zoran Vukelic) guards, leaving O'Neill (Richard Dean Anderson) to corner Apophis with his bow and arrow. Just as the arrow is about to hit Apophis, the Nox make him disappear.
 
+> **This comes back** [~43:20, estimate] This comes back: watch Colonel Jack O'Neill (Richard Dean Anderson) test the slow object theory against Heru'ur's personal shield in Secrets (S02E09). (S02E09: Secrets)
+
+> **This comes back** [~43:20, estimate] This comes back: watch Colonel Jack O'Neill (Richard Dean Anderson) face Osiris' personal shield with a tranquilizer gun in Chimera (S07E15). (S07E15: Chimera)
+
 SG-1 return to where the Stargate was, and are greeted by Anteaus (Armin Shimerman) and Nafrayu, who wishes to bid them farewell. The Nox make the Stargate appear again, and promise to bury it once their guests leave. O'Neill protests, saying that the Goa'uld would return in space craft to destroy them. Anteaus then reveals a large floating city for SG-1 to see, proving how advanced they really are, and that their primitive appearance was merely a front. Anteaus communicates a hope that one day the Tau'ri will learn that their way is not the only way. After they disappear, the team laments the fact that they would not listen to the Nox and now they were going to leave, never to return. O'Neill reveals that many lessons were learned, and were worth taking home.
 
 ### Characters
@@ -3175,6 +3485,48 @@ SG-1 return to where the Stargate was, and are greeted by Anteaus (Armin Shimerm
 - **Shak'l**: "Niss Trah!" (Plot part 2) [~25:37, estimate]
   Translation: "I am here!"
   Source: Stargate Wiki Goa'uld language page, entry: Niss trah (I am here!)
+
+### References and allusions
+
+- **Reference** (Whole plot, the pacifist Nox) The episode shares many elements with the Star Trek episode Errand of Mercy, where the heroes try to protect a rigidly pacifist, apparently primitive people who prove far more powerful than they seemed. Points at **Star Trek: Errand of Mercy** by Gene Roddenberry (creator of Star Trek) (1967) (homage).
+  An original series Star Trek episode in which the Organians, a seemingly primitive pacifist people, reveal immense power over the Federation and the Klingons.
+  Source: Stargate Wiki episode page, Cultural references
+
+- **This comes back** [~43:20, estimate] This comes back: watch Colonel Jack O'Neill (Richard Dean Anderson) test the slow object theory against Heru'ur's personal shield in Secrets (S02E09). (S02E09: Secrets)
+  Source: Stargate Wiki episode page, Trivia
+
+- **This comes back** [~43:20, estimate] This comes back: watch Colonel Jack O'Neill (Richard Dean Anderson) face Osiris' personal shield with a tranquilizer gun in Chimera (S07E15). (S07E15: Chimera)
+  Source: Stargate Wiki episode page, Trivia
+
+### Production and details
+
+**Filming locations**
+
+- The scenes on Gaia were shot at the Mid Valley Viewpoint of the Lower Seymour Conservation Reserve.
+  Source: Stargate Wiki episode page, Production notes
+
+**Broadcast**
+
+- The episode was nominated for a Primetime Emmy for Outstanding Music Composition for a Series, Dramatic Underscore, for Joel Goldsmith.
+  Source: Stargate Wiki episode page, Awards
+
+**Goofs and errors**
+
+- Dr. Daniel Jackson's (Michael Shanks) team patch changes: a narrow gray 1 for most of the episode, then a thick black 1 in the last scene at the Stargate.
+  Source: Stargate Wiki episode page, Goofs
+- In some copies an audio error removes Apophis' (Peter Williams) voice over.
+  Source: Stargate Wiki episode page, Goofs
+- One of Apophis' Jaffa calls the Stargate by that name instead of Chappa'ai.
+  Source: Stargate Wiki episode page, Goofs
+- When Teal'c (Christopher Judge) is stabbed by Shak'l (Michasa Armstrong), there is no blood on the knife.
+  Source: Stargate Wiki episode page, Goofs
+- The FRED is parked right in front of the Stargate at the start and should have been vaporized by the unstable vortex.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Nox:** Nox is the Latin word for night, and in Roman mythology Nox is the goddess of the night. The episode title names the race SG-1 meets.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -3451,6 +3803,33 @@ The transmitter is discovered in the statue of Pelops, which O'Neill convinced t
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (Title) The title quotes Macbeth: Out, out, brief candle, and also fits the Argosians' brief lives. Points at **Macbeth** by William Shakespeare (1606) (title reference).
+  A Shakespeare tragedy about the Scottish king Macbeth, whose Act 5 speech calls life a brief candle and a walking shadow.
+  Source: Stargate Wiki episode page, Cultural references
+
+- **Reference** (O'Neill, on eating Argosian food) Colonel Jack O'Neill (Richard Dean Anderson) jokes, in effect: have an apple, what could happen, a reference to Adam and Eve eating the forbidden fruit and being expelled from Paradise. Points at **Adam and Eve (Genesis)** by Traditional biblical text (paraphrase).
+  The Genesis story of the first humans, who eat the forbidden fruit in Eden and are expelled from Paradise.
+  Source: Stargate Wiki episode page, Cultural references
+
+- **This comes back** (Argos after the nanites, reported in Politics) This comes back: watch what SG-2 reports about the Argosians when this mission is reviewed in Politics (S01E20). (S01E20: Politics)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+### Production and details
+
+**Goofs and errors**
+
+- No MALP appears until much later, although SGC rules say a MALP goes to every unexplored planet first; one is needed later to talk to the rapidly aging Colonel Jack O'Neill (Richard Dean Anderson).
+  Source: Stargate Wiki episode page, Goofs
+- The Stargate is active only a fraction of a second, yet SG-1 is shown coming through side by side, although travel takes moments and the gate should not shut with matter in the wormhole.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Pelops:** In Greek myth Pelops was a king of Pisa in the Peloponnese, the region named for him, and grandfather of Agamemnon and Menelaus. The episode treats a Goa'uld using his name as the Argosians' god.
+  Source: Wikipedia
+
 ### Trivia
 
 - This episode takes place over approximately a week and a half: Dan-el is born on the first day of the mission and looks to be around eleven or twelve when the Argosians take down Pelops' statue the day before it ends.
@@ -3677,6 +4056,8 @@ Although, Thor's Hammer could have saved Jackson's wife Sha're (Vaitiare Bandera
 
 Before SG-1 leaves the planet, they leave the Sagan Institute Box made of a special alloy for Kendra to give to Thor if he ever returns to the planet, in hopes that they will be able to make contact with him at some point in the future.
 
+> **Reference** [~55:07, estimate] SG-1 leaves the Sagan Institute Box for Kendra to give to Thor if he returns. Points at **Carl Sagan and the Sagan Institute Box** by Carl Sagan (1997). Carl Sagan was an American astronomer and science popularizer; the box is an homage to him, carrying a greeting about Earth's cultures, religions and histories.
+
 ### Characters
 
 - Daniel Jackson
@@ -3741,6 +4122,47 @@ Before SG-1 leaves the planet, they leave the Sagan Institute Box made of a spec
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** [~55:07, estimate] SG-1 leaves the Sagan Institute Box for Kendra to give to Thor if he returns. Points at **Carl Sagan and the Sagan Institute Box** by Carl Sagan (1997) (name drop).
+  Carl Sagan was an American astronomer and science popularizer; the box is an homage to him, carrying a greeting about Earth's cultures, religions and histories.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **Reference** (Gairwyn, meeting Carter and Jackson) Gairwyn tells Captain Samantha Carter (Amanda Tapping) and Dr. Daniel Jackson (Michael Shanks): You're a little short for gods. The line may also echo Princess Leia's line to Luke Skywalker in Star Wars. Points at **Star Wars: Episode IV, A New Hope** by George Lucas (1977) (paraphrase).
+  The first Star Wars film, in which Princess Leia, rescuing Luke in stormtrooper armor, asks if he is a little short for a stormtrooper.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** (SG-1 destroys Thor's Hammer to free Teal'c) This comes back: watch SG-1 return to Cimmeria and answer for the Hammer when Heru'ur invades in Thor's Chariot (S02E06). (S02E06: Thor's Chariot)
+  Source: Stargate Wiki Thor's Hammer device page, History
+
+- **This comes back** (Kendra names Marduk) This comes back: watch SG-1 meet the Marduk that Kendra first names here in The Tomb (S05E08). (S05E08: The Tomb)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** (First mention of the Asgard) This comes back: watch SG-1 meet the Asgard in their true form for the first time in Thor's Chariot (S02E06). (S02E06: Thor's Chariot)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+### Production and details
+
+**Filming locations**
+
+- Some scenes on Cimmeria were shot at the Water Channels in Britannia Beach, British Columbia.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+**Home media**
+
+- This episode, along with Hathor, is featured on the Region 2 release of Stargate SG-1: The Complete Second Season.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+**Goofs and errors**
+
+- Dr. Daniel Jackson (Michael Shanks) and the MALP are on the ramp as chevron two encoded is announced; the MALP could not clear the ramp before the wormhole engages and should have been destroyed, yet it is not.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Mjolnir:** In Norse mythology Mjolnir is Thor's hammer, a short handled weapon said never to miss and always to return to his hand. The episode's Asgard device takes its name and shape from it.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -4071,6 +4493,32 @@ After this, Catherine and Ernest finally share an emotional embrace with Jack (R
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (Title) The title refers to the Greek myth of Tantalus, who could never reach what he grasped for, as Dr. Daniel Jackson (Michael Shanks) is tantalized by the meaning of life material he cannot take home. Points at **Tantalus (Greek myth)** by Ancient Greek mythology (title reference).
+  The myth of Tantalus, punished with food and water forever out of reach, origin of the word tantalize.
+  Source: Stargate Wiki episode page, Cultural references
+
+### Production and details
+
+**Goofs and errors**
+
+- Ernest Littlefield (Keene Curtis) goes through in a deep sea diving suit with an air hose; a Stargate holds matter until it is whole, so he should never have reintegrated and would have died in the wormhole.
+  Source: Stargate Wiki episode page, Goofs
+- After rocks fall in front of the Stargate, Colonel Jack O'Neill (Richard Dean Anderson) steps on one and it gives like a featherweight prop.
+  Source: Stargate Wiki episode page, Goofs
+- Dr. Daniel Jackson (Michael Shanks) says electrons determine an element; protons do, although in neutral atoms the counts match.
+  Source: Stargate Wiki episode page, Goofs
+- Ernest's notebook calls the meeting place like a United Nations, a name whose charter dates to 1945, the year he travelled, which makes the timing tight.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Tantalus:** In Greek myth Tantalus was punished by standing in water he could not drink, under fruit he could not reach, which gives English the word tantalize. The title matches Daniel Jackson's unreachable book of knowledge.
+  Source: Wikipedia
+- **Elements:** The Heliopolis display uses 146 basic elements as a universal language. An element is defined by the number of protons in its atoms, and the known periodic table held far fewer than 146 in Ernest's time.
+  Source: Wikipedia
+
 ### Trivia
 
 - This episode marks the first mention of the Alliance of Four Great Races.
@@ -4299,6 +4747,10 @@ SG-1 returns to Chulak to find themselves facing two head priests along with som
 
 After fooling the guards at the Stargate, they make their way to Teal'c's (Christopher Judge) old home, now burned down, and make contact with Bra'tac (Tony Amendola), another Jaffa (Shawn Stewart) rebel and Teal'c's old mentor.
 
+> **This comes back** [~19:15, estimate] This comes back: watch Bra'tac (Tony Amendola) and Teal'c's (Christopher Judge) family return to the story in Family (S02E08). (S02E08: Family)
+
+> **This comes back** [~19:15, estimate] This comes back: watch Bra'tac (Tony Amendola) train and test Teal'c (Christopher Judge) again in Threshold (S05E02). (S05E02: Threshold)
+
 Since being declared "Shol'va", meaning outcast, cursed, condemned, as a result of Teal'c defecting to the Tau'ri, Teal'c's family has been demoted in Jaffa society and live in a primitive camp.
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
@@ -4403,6 +4855,28 @@ After a brief reconciliation, Drey'auc (Salli Richardson-Whitfield) leaves with 
   Translation: No published translation
   Note: Teal'c greets his old master. The language page lists 'Tek'ma'te' as 'Friend, greeting of respect', but the transcript spelling is 'Tek matte', so the line is recorded without a translation rather than assumed to be the same phrase.
   Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+### References and allusions
+
+- **This comes back** [~19:15, estimate] This comes back: watch Bra'tac (Tony Amendola) and Teal'c's (Christopher Judge) family return to the story in Family (S02E08). (S02E08: Family)
+  Source: Stargate Wiki episode page, Trivia
+
+- **This comes back** [~19:15, estimate] This comes back: watch Bra'tac (Tony Amendola) train and test Teal'c (Christopher Judge) again in Threshold (S05E02). (S05E02: Threshold)
+  Source: Stargate Wiki episode page, Trivia and Cast notes
+
+### Production and details
+
+**Filming locations**
+
+- The scenes around the Stargate on Chulak were shot at the Reclaimed Gravel Pit of the Lower Seymour Conservation Reserve.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- Dr. Daniel Jackson (Michael Shanks) takes his glasses off on Captain Samantha Carter's (Amanda Tapping) advice before leaving for Chulak, then has them on again as Major General George S. Hammond (Don S. Davis) says Godspeed.
+  Source: Stargate Wiki episode page, Goofs
+- A Jaffa priest uses a Goa'uld healing device in the implantation ceremony, although Jaffa are not shown to carry the protein marker the technology requires.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -4693,6 +5167,29 @@ Jackson has agreed to undergo the memory-retrieval technique, and reveals that t
 ### Goa'uld in this episode
 
 Teal'c jumps to his feet shouting something in Goa'uld during a flashback, but the transcript gives no transliteration, so no line can be recorded. No other Goa'uld is spoken.
+
+### References and allusions
+
+- **Reference** (Daniel's journal, read by Carter) Dr. Daniel Jackson's (Michael Shanks) journal line about never getting paid repeats a line James Spader's Jackson says in the 1994 Stargate film. Points at **Stargate (film)** by Roland Emmerich and Dean Devlin (1994) (direct quote).
+  The feature film that began the franchise, in which Daniel Jackson joins the first mission through the Stargate to Abydos.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** (Jackson's memorial and the Argos report) This comes back: watch this mission's record, including the memorial for Dr. Daniel Jackson (Michael Shanks), reviewed in Politics (S01E20). (S01E20: Politics)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+### Production and details
+
+**Goofs and errors**
+
+- MSgt. Walter Harriman (Gary Jones) calls for a medical team to the Stargate room, although the room is the Embarkation room throughout the series.
+  Source: Stargate Wiki episode page, Goofs
+- Dr. Daniel Jackson (Michael Shanks) and Nem place Omoroca on Earth 4,000 years ago and link her to the Tau'ri rebellion, but the rebellion and burial of Earth's gate are placed around 3,000 BC, about 5,000 years before.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Oannes:** Oannes is a figure from Babylonian tradition, described as a fish bodied teacher who emerged from the sea to give knowledge to humanity. The episode's planet and its being Nem draw on that tradition in name and form.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -5080,6 +5577,45 @@ She dials the Stargate to Chulak and leaves. The second she leaves Earth, all th
   Translation: No published translation
   Note: Hathor speaks from the hot tub in the locker room as Carter's team surrounds her. The language page lists the similar 'Rin tel nok' as 'Protect me now!', but the transcript spelling is 'Ring'tel nok', so the line is recorded without a translation rather than assumed to be the same phrase.
   Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+### References and allusions
+
+- **Reference** (Carter, after a setback) Captain Samantha Carter (Amanda Tapping) says: My mama said there'd be days like this. Points at **Mama Said** by Luther Dixon and Willie Denson (1961) (direct quote).
+  A song popularized by The Shirelles, built on the saying that mama warned there would be days like this.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** (Hathor's breath agent, compared to nish'ta) This comes back: watch the control agent nish'ta, likened to what Hathor used here, in Seth (S03E02). (S03E02: Seth)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** (The episode's reputation, joked about in Citizen Joe) This comes back: watch characters pick over this episode's goofiest moments in Citizen Joe (S08E15). (S08E15: Citizen Joe)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+### Production and details
+
+**Home media**
+
+- This episode, along with Thor's Hammer, is featured on the Region 2 release of Stargate SG-1: The Complete Second Season.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+**Goofs and errors**
+
+- When Captain Samantha Carter (Amanda Tapping) researches Hathor online, the browser address is a local file path, not a web address.
+  Source: Stargate Wiki episode page, Goofs
+- Teal'c's (Christopher Judge) Jaffa mark is seen sideways in some scenes.
+  Source: Stargate Wiki episode page, Goofs
+- When Dr. Daniel Jackson (Michael Shanks) first shows Hathor (Suanne Braun) the Stargate, a break is visible where two pieces of the prop meet.
+  Source: Stargate Wiki episode page, Goofs
+- A male voice announces the Stargate is in use as Hathor escapes, although every man on base is under her control and the control room is empty.
+  Source: Stargate Wiki episode page, Goofs
+- The subtitle names the Temple of the Inscriptions at Palenque, Mexico, but the structure shown is a different building.
+  Source: Stargate Wiki episode page, Goofs
+- When her sarcophagus opens in Mexico, Hathor's first words are in English: Where is Ra?
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Hathor:** Hathor was an Egyptian goddess linked to fertility, music, dance and joy, often shown with cow horns and a sun disk. The episode quotes that description of her domains.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -5493,6 +6029,37 @@ The episode closes with Daniel (Michael Shanks), Carter (Amanda Tapping), and Te
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+No references, memes or callbacks are documented for this episode in the sources checked: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day.
+
+### Production and details
+
+**Filming locations**
+
+- The scenes at Storage Facility 68 were shot at Grandview Substation, and the scenes on Hanka at Brunswick Point Farm.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+**Goofs and errors**
+
+- Captain Samantha Carter's (Amanda Tapping) Earth symbol on her jacket is upside down at 2 minutes and 1 second into the episode.
+  Source: Stargate Wiki episode page, Goofs
+- SG-1 don only masks and gloves after Colonel Jack O'Neill (Richard Dean Anderson) calls MOPP 4, which requires the full chemical protective suit, overshoes included.
+  Source: Stargate Wiki episode page, Goofs
+- Just before SG-1 meets Cassandra (Katie Stuart), at 5:57 on the DVD, one of the dead villagers' heads moves slightly.
+  Source: Stargate Wiki episode page, Goofs
+- Cassandra's shirt alternates between closed and open between shots while Carter and Dr. Janet Fraiser (Teryl Rothery) perform CPR.
+  Source: Stargate Wiki episode page, Goofs
+- Dr. Janet Fraiser (Teryl Rothery) calls out Cassandra's heart rate while looking at systolic blood pressure.
+  Source: Stargate Wiki episode page, Goofs
+- Teal'c (Christopher Judge) calls Nirrti a he; later episodes show Nirrti is female, which the export notes may reflect Teal'c never having met her.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Singularity:** In astronomy a singularity is a point of extreme density, as at the centre of a black hole, where known physics breaks down. Carter explains in the episode that not even light can escape it.
+  Source: Wikipedia
+
 ### Trivia
 
 - This is the first episode in which Naquadah is identified by name.
@@ -5725,6 +6292,8 @@ Despite this strong testimony, Teal'c's (Christopher Judge) prosecutor is unmove
 
 The next day, before the execution, the planet is again attacked by Apophis. Teal'c is recognized by Shak'l (Michasha Armstrong), a Jaffa he once trained, but kills him and saves several people from the Jaffa, including Hanno. Hanno finally looks at Teal'c and says that he was mistaken: Teal'c is not the Jaffa who killed his father. Teal'c, wanting to give restitution for his crimes, insists that he is the one. "No," Hanno says, "That Jaffa is dead. You have killed him." SG-1 offers the villagers defenses to protect them from the Goa'uld and returns home safely.
 
+> **This comes back** [~49:53, estimate] This comes back: watch Vala Mal Doran (Claudia Black) put on trial for her time as a host, in a premise this episode sets up, in The Powers That Be (S09E05). (S09E05: The Powers That Be)
+
 ### Characters
 
 - Apophis
@@ -5786,6 +6355,23 @@ The next day, before the execution, the planet is again attacked by Apophis. Tea
 ### Goa'uld in this episode
 
 The only non-English speech is Hanno's one word local command 'Hak-ka!' when the villagers confront SG-1; no Goa'uld is spoken.
+
+### References and allusions
+
+- **This comes back** [~49:53, estimate] This comes back: watch Vala Mal Doran (Claudia Black) put on trial for her time as a host, in a premise this episode sets up, in The Powers That Be (S09E05). (S09E05: The Powers That Be)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+### Production and details
+
+**Goofs and errors**
+
+- At the end, the Jaffa that Colonel Jack O'Neill (Richard Dean Anderson) shot on entering the room is visible in the left corner, clearly a breathing stunt performer, as Hanno (David McNally) forgives Teal'c (Christopher Judge) and leaves.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Cartago:** Cartago is the Latin name for Carthage, the North African city state that became Rome's great rival in the Punic Wars. The planet's name in this episode is that Latin form.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -5915,6 +6501,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Janet Fraiser (Teryl Rothery), last seen in S01E14: Singularity.
 - **Open thread:** The Goa'uld War. Earlier chapters: S01E14: Singularity; S01E15: Cor-ai.
 
+**You have seen this before**
+
+- **S01E04: The Broca Divide:** watch where the Tollan are offered refuge when SG-1 returns to the Land of Light in Enigma (S01E16).
+
 **One to watch**
 
 - One to watch: Janet Fraiser keeps coming back, in 67 more episodes after this one.
@@ -5987,6 +6577,12 @@ launching]] The US government, seeing their first chance at securing some advanc
 
 
 Daniel Jackson (Michael Shanks) and Omoc contact the Nox.]] Because SG-1 and Major General George S. Hammond (Don S. Davis) are unhappy about how Maybourne is treating the Tollan, they decide to help Omoc and his people through Dr. Daniel Jackson, as he is a civilian. He tells the Tollan about the Nox and leads Omoc outside, where he sends a signal to the coordinates Daniel provides for the Nox homeworld. Daniel leads them to the gate room, where Lya (Frida Betrani) of the Nox comes through the Stargate and offers the Tollan a home with them until they can leave to their new homeworld.
+
+> **This comes back** [~35:40, estimate] This comes back: watch the Tollan return, with Narim (Garwin Sanford), in Pretense (S03E15). (S03E15: Pretense)
+
+> **This comes back** [~35:40, estimate] This comes back: watch Colonel Harold Maybourne (Tom McBeath), first seen here, return in Shades of Grey (S03E18). (S03E18: Shades of Grey)
+
+> **This comes back** [~35:40, estimate] This comes back: watch the Tollan and Narim (Garwin Sanford) in their last of the Tollan episodes in Between Two Fires (S05E09). (S05E09: Between Two Fires)
 
 > **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
 
@@ -6061,6 +6657,33 @@ Maybourne intervenes and says that if Dr. Jackson allows them to leave, he will 
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **This comes back** [~35:40, estimate] This comes back: watch the Tollan return, with Narim (Garwin Sanford), in Pretense (S03E15). (S03E15: Pretense)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** [~35:40, estimate] This comes back: watch Colonel Harold Maybourne (Tom McBeath), first seen here, return in Shades of Grey (S03E18). (S03E18: Shades of Grey)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** [~35:40, estimate] This comes back: watch the Tollan and Narim (Garwin Sanford) in their last of the Tollan episodes in Between Two Fires (S05E09). (S05E09: Between Two Fires)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+### Production and details
+
+**Goofs and errors**
+
+- Omoc's (Tobin Bell) oxygen mask changes position between shots in his first talk with SG-1 and Major General George S. Hammond (Don S. Davis).
+  Source: Stargate Wiki episode page, Goofs
+- Omoc takes Dr. Daniel Jackson's (Michael Shanks) right hand with his left to use the phase device, but in the wall passing shot the hands have switched.
+  Source: Stargate Wiki episode page, Goofs
+- Dr. Daniel Jackson (Michael Shanks) says he voted for President William Jefferson Clinton, although the most recent election, November 1996, fell while Jackson was still on Abydos; the export notes he may have voted in 1992.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Quantum mechanics and the Copenhagen interpretation:** Quantum mechanics describes matter and energy at atomic scales, and the Copenhagen interpretation is one long standing reading of its mathematics. Narim's remark targets that interpretation, not the whole field, as the export notes.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -6334,6 +6957,42 @@ Back in the cave, O'Neill (Richard Dean Anderson) and Carter have fallen unconsc
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (Siler and Hammond on repair time) MSgt. Sylvester Siler (Dan Shea) insists 24 hours is the best he can do after Major General George S. Hammond (Don S. Davis) offers half that, a reference to Star Trek engineers who are given less time than they ask and still deliver. Points at **Star Trek (engineer repair estimates)** by Gene Roddenberry (creator) (1966) (paraphrase).
+  Star Trek's ship engineers, beginning with Montgomery Scott, made a running pattern of long repair estimates beaten under pressure.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** (The Antarctic Beta Gate) This comes back: watch the Antarctic gate found here step into service after the events of Nemesis (S03E22). (S03E22: Nemesis)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** (The Antarctic Beta Gate) This comes back: watch what Anubis does to the gate line that begins with this Antarctic discovery in Redemption Part 2 (S06E02). (S06E02: Redemption Part 2)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** (The Antarctic gate in an alternate timeline) This comes back: watch this Antarctic gate appear in an alternate timeline in Moebius (S08E19). (S08E19: Moebius)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+### Production and details
+
+**Broadcast**
+
+- When the episode first aired, the TV listing description gave away that Captain Samantha Carter (Amanda Tapping) and Colonel Jack O'Neill (Richard Dean Anderson) were stranded at another gate on Earth.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+**Commentary**
+
+- During the audio commentary for Watergate, Martin Wood mentions that the set on this episode was refrigerated to below freezing.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+**Goofs and errors**
+
+- Footage of the Stargate activating as a search team returns is clearly from Children of the Gods, with tarpaulin covered boxes beside the gate that vanish once the team is through.
+  Source: Stargate Wiki episode page, Goofs
+- When the repaired gate redials P4A-771, the dialing computer shows the chevrons for Abydos, not P4A-771.
+  Source: Stargate Wiki episode page, Goofs
+- Major General George S. Hammond (Don S. Davis), Dr. Daniel Jackson (Michael Shanks) and Teal'c (Christopher Judge) reach Antarctica from Colorado implausibly fast, faster than rescue teams from McMurdo would arrive.
+  Source: Stargate Wiki episode page, Goofs
+
 ### Trivia
 
 - Spoiler: The Stargate in Antarctica would later become the primary Stargate Command Stargate after the original is lost in the Pacific Ocean, and then recovered by the Russians, during and after the third season episode "Nemesis". It would later be destroyed by an attack from Anubis in "Redemption, Part 2". It makes an alternate timeline appearance in "Moebius, Part 1" and "Moebius, Part 2".
@@ -6526,6 +7185,8 @@ SG-1 arrives on P3X-989 and finds themselves in a huge complex and are, moments 
 
 The team returns to Stargate Command, where they are sent to the infirmary and are examined by Dr. Janet Fraiser (Teryl Rothery). When checking Colonel Jack O'Neill (Richard Dean Anderson) for a heartbeat, she hears a mechanical sound. O'Neill uses a scalpel to open his arm and discovers that they are androids. They are confined on Earth until they become too weak to function and convince Major General George S. Hammond (Don S. Davis) to allow their return to P3X-989. Upon arrival, Harlan confesses to making them into androids but is not willing to "transform them back" to their Human form.
 
+> **Reference** [~12:42, estimate] Robot Colonel Jack O'Neill (Richard Dean Anderson) cuts into his own arm with a scalpel and sees machinery, similar to the Terminator cutting into his arm. Points at **The Terminator** by James Cameron (1984). A science fiction film in which Arnold Schwarzenegger's cyborg cuts into his own arm, revealing machinery beneath the skin.
+
 Harlan himself is in fact also an android, the last member of an extinct race called the Altairan that was programmed to keep the giant facility on P3X-989 running. After helping Harlan to solve a malfunction in the facility, they eventually find out why Harlan refuses to change them back: SG-1 wasn't transformed into robots but have been duplicated from the real SG-1 team, which is restrained and kept prisoner by Harlan. Harlan confesses his plan, in which he would eventually release the real SG-1 team so that they would not know of their robot duplicates. He hoped that the robot SG-1 would remain with him and help maintain the facility.
 
 > **The Crisis** After helping Harlan to solve a malfunction in the facility, they eventually find out why Harlan refuses to change them back: SG-1 wasn't transformed into robots but have been duplicated from the real SG-1 team, which is restrained and kept...
@@ -6590,6 +7251,40 @@ After a small period of confusion between the real and robot SG-1 team, the robo
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** (Title) The title, and the plot of a person trapped in a metal body, is one of the series' many references to The Wizard of Oz and its Tin Man. Points at **The Wizard of Oz** by Victor Fleming (director) (1939) (title reference).
+  The film of L. Frank Baum's story, whose Tin Woodman travels to Oz hoping for a heart.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **Reference** [~12:42, estimate] Robot Colonel Jack O'Neill (Richard Dean Anderson) cuts into his own arm with a scalpel and sees machinery, similar to the Terminator cutting into his arm. Points at **The Terminator** by James Cameron (1984) (visual gag).
+  A science fiction film in which Arnold Schwarzenegger's cyborg cuts into his own arm, revealing machinery beneath the skin.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** (The robotic SG-1 team) This comes back: watch the robotic SG-1 team up with the real team against Cronus in Double Jeopardy (S04E21). (S04E21: Double Jeopardy)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+### Production and details
+
+**Filming locations**
+
+- The Altair set is the Port Mann Power Station, reused in Watergate, Beneath the Surface and Proving Ground.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+**Broadcast**
+
+- Jay Brazeau was nominated for a Gemini Award for Best Performance by an Actor in a Guest Role in a Dramatic Series.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+**Goofs and errors**
+
+- Colonel Jack O'Neill (Richard Dean Anderson) welcomes everyone to P3X-989 on arrival, then calls the planet PX3-989 after the credits; Major General George S. Hammond (Don S. Davis) also uses PX3-989.
+  Source: Stargate Wiki episode page, Goofs
+- After the machine is shut off while making the synthetic Teal'c, Christopher Judge can be seen breathing as the synthetic O'Neill looks in at him.
+  Source: Stargate Wiki episode page, Goofs
+- At the end, as Colonel Jack O'Neill (Richard Dean Anderson) tells his robot self to get his cheek looked at, Christopher Judge momentarily cannot hide a smile.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -6723,6 +7418,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Walter Harriman (Gary Jones), last seen in S01E17: Solitudes.
 - **Open thread:** The Goa'uld War. Earlier chapters: S01E15: Cor-ai; S01E16: Enigma.
 
+**You have seen this before**
+
+- **The film:** watch what Dr. Daniel Jackson (Michael Shanks) finds in an alternate version of this first Abydos mission in There But for the Grace of God (S01E19).
+
 **One to watch**
 
 Rated 8.7 out of 10 on TVMaze, one of the highest rated episodes of the whole series.
@@ -6815,6 +7514,8 @@ SG-1 is exploring an alien complex on the planet P3R-233.
 
 Dr. Daniel Jackson (Michael Shanks) stumbles onto an alien artifact resembling a mirror. He touches the artifact and unknowingly enters an alternate reality. Finding the complex suddenly abandoned, Daniel concludes that the rest of SG-1 returned through the Stargate without him, so he dials home.
 
+> **This comes back** [~0:46, estimate] This comes back: watch Dr. Daniel Jackson (Michael Shanks) try to make this alternate reality warning heard, one day later, in Politics (S01E20). (S01E20: Politics)
+
 > **Backstory: Catherine Langford:** Catherine Langford: Dr. Catherine Langford, whose father excavated the Stargate at Giza in 1928 and who spent her life fighting to see it opened.
 
 
@@ -6832,6 +7533,10 @@ When Daniel (Michael Shanks) tells Catherine (Elizabeth Hoffman) that she was re
 Asking what they mean by "lost", Daniel learns that Earth is under attack by the Goa'uld, One and a half billion people are dead, and most of the world's major population centers have been destroyed; including the Egyptian city that was the last known residence of Daniel's counterpart.
 
 Dr. Carter soon concludes that Daniel is from an alternate reality, triggered by the "Quantum Mirror". Analyzing a transmission received from the planet from which he returned, Daniel, Carter and Catherine realize that the transmission is actually a Stargate address, apparently for the source of the current attack on Earth. O'Neill wants to send a bomb through the 'gate, but Daniel points out that, while this won't stop the problem here, his Earth still has a chance. Despite the fact that he will be the only person they can save, as they lack the time to dial the gate more than once, the alternate SG-1 agree to help Daniel.
+
+> **This comes back** [~24:21, estimate] This comes back: watch the Quantum Mirror bring visitors from a similar alternate reality to the SGC in Point of View (S03E06). (S03E06: Point of View)
+
+> **This comes back** [~24:21, estimate] This comes back: watch the Quantum Mirror considered, and set aside, when alternate SG-1 teams arrive in Ripple Effect (S09E13). (S09E13: Ripple Effect)
 
 However, Apophis' Jaffa (Shawn Stewart), led by Teal'c (Christopher Judge), who in this reality never met SG-1, invade the SGA in retaliation for the destruction of Chulak, making it even more difficult; they have around twenty minutes before the Stargate can be dialed again, and it may be impossible to hold the Jaffa back for that long. Fortunately, Daniel offers O'Neill a video recording of his mission back in his reality, suggesting he show it to Teal'c to buy them time.
 
@@ -6941,6 +7646,42 @@ As they prepare to take Daniel (Michael Shanks) back to the SGC, Daniel suddenly
   Translation: No published translation
   Note: Teal'c holds up a hand to stop the warrior and speaks this line before O'Neill begins his story. Word note from the language page: kree is the call to attention. The full line has no published translation.
   Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+### References and allusions
+
+- **Reference** (Title) The title refers to the quotation: There but for the grace of God go I, attributed to the English preacher John Bradford. Points at **There but for the grace of God go I** by John Bradford (attributed) (1555) (title reference).
+  A saying attributed to the Protestant martyr John Bradford on seeing criminals led to execution, meaning his own fate could have been theirs.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** [~0:46, estimate] This comes back: watch Dr. Daniel Jackson (Michael Shanks) try to make this alternate reality warning heard, one day later, in Politics (S01E20). (S01E20: Politics)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** [~24:21, estimate] This comes back: watch the Quantum Mirror bring visitors from a similar alternate reality to the SGC in Point of View (S03E06). (S03E06: Point of View)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** [~24:21, estimate] This comes back: watch the Quantum Mirror considered, and set aside, when alternate SG-1 teams arrive in Ripple Effect (S09E13). (S09E13: Ripple Effect)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** (The coordinates Daniel brings back) This comes back: watch the warning from this episode carry straight into The Serpent's Lair (S02E01). (S02E01: The Serpent's Lair)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+### Production and details
+
+**Filming locations**
+
+- The scenes on P3R-233 were shot at Powertech Labs.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+**Goofs and errors**
+
+- Dr. Daniel Jackson (Michael Shanks) sets his camcorder on the lab table, then the camera pans back and both the recorder and an artifact have vanished from the table.
+  Source: Stargate Wiki episode page, Goofs
+- Red dots marking destroyed cities in northern and central Europe appear in a close up of Catherine Langford's (Elizabeth Hoffman) map and are absent in other shots.
+  Source: Stargate Wiki episode page, Goofs
+- MSgt. Walter Harriman (Gary Jones) announces chevron three encoded while his lips are not moving, and announces chevron five 13 seconds before a close up shows it encoding.
+  Source: Stargate Wiki episode page, Goofs
+- Alternate Teal'c (Christopher Judge) holds his staff weapon in his right hand in the wide shot and in his left in the following close up.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -7082,6 +7823,14 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Last time:** S01E19: There But for the Grace of God. While investigating P3R-233, Daniel stumbles across a device that projects him into a parallel dimension. The parallel SGC (known as the SGA) must somehow dial out of their Stargate and get Daniel back to the planet so he can return to "his" universe.
 - **Back again:** George Hammond (Don S. Davis), last seen in S01E18: Tin Man.
 - **Open thread:** The Goa'uld War. Earlier chapters: S01E16: Enigma; S01E19: There But for the Grace of God.
+
+**You have seen this before**
+
+- **S01E01: Children of the Gods:** watch SG-1 defend this Chulak mission, dated to 10 February, before Senator Robert Kinsey (Ronny Cox) in Politics (S01E20).
+- **S01E04: The Broca Divide:** watch the events of this episode dated to March as SG-1's record is reviewed in Politics (S01E20).
+- **S01E08: Brief Candle:** watch what SG-2 reports about the Argosians when this mission is reviewed in Politics (S01E20).
+- **S01E12: Fire and Water:** watch this mission's record, including the memorial for Dr. Daniel Jackson (Michael Shanks), reviewed in Politics (S01E20).
+- **S01E19: There But for the Grace of God:** watch Dr. Daniel Jackson (Michael Shanks) try to make this alternate reality warning heard, one day later, in Politics (S01E20).
 
 **One to watch**
 
@@ -7225,6 +7974,20 @@ TO BE CONTINUED...
   Translation: No published translation
   Note: Heard in the flashback to The Enemy Within that Senator Kinsey's hearing reviews: the Goa'uld in Kawalsky confronts Teal'c on the gate ramp. The language page lists 'kel shak' as 'What is going on', but the transcript spelling is 'kal shak', so the line is recorded without a translation. The same line is recorded for The Enemy Within itself, spelled there 'Jaffa! Kal Shak!'.
   Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+### References and allusions
+
+- **Reference** (Daniel, on stopping an invasion) Dr. Daniel Jackson (Michael Shanks) sarcastically suggests thwarting the invasion by uploading a computer virus into Apophis' mothership, likely a reference to Independence Day. Points at **Independence Day** by Roland Emmerich (1996) (paraphrase).
+  Emmerich and Dean Devlin's invasion film, in which a computer virus is uploaded to the alien mothership; the pair also made the Stargate film.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **Reference** (Opening, O'Neill on Daniel's story) Colonel Jack O'Neill (Richard Dean Anderson) jokes: And you were there, and you were there, and there's no place like home, a reference to The Wizard of Oz. Points at **The Wizard of Oz** by Victor Fleming (director) (1939) (direct quote).
+  The film ends with Dorothy back home recounting who was there, and with the line that there is no place like home.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+### Production and details
+
+No production details are documented for this episode in the sources checked: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day.
 
 ### Trivia
 
@@ -7488,6 +8251,8 @@ On the way to the Pel'Tak, Carter (Amanda Tapping) and Daniel (Michael Shanks) w
 
 When Klorel doesn't stop, O'Neill (Richard Dean Anderson) is forced to kill Klorel/Skaara (Alexis Cruz).
 
+> **This comes back** [~57:11, estimate] This comes back: watch SG-1, left aboard the Ha'tak at this episode's end, in The Serpent's Lair (S02E01). (S02E01: The Serpent's Lair)
+
 Looking through the window, SG-1 sees Earth, and as the camera goes into space and pans out, a second ship is seen.
 
 **Plot part 5 of 5 · Estimate ~59:46 to ~60:00**
@@ -7597,6 +8362,39 @@ TO BE CONTINUED...
   Translation: No published translation
   Note: Klorel gives the order on the pel'tak and a Jaffa touches a control sphere; the ship drops out of hyperspace in a violent deceleration moments later. No published translation.
   Source: Stargate Wiki episode transcript
+
+### References and allusions
+
+- **Reference** (O'Neill, on the Goa'uld communication device) In the syndicated and DVD wording Colonel Jack O'Neill (Richard Dean Anderson) calls the device Goa'uld TV, which the export notes is one of many Simpsons in jokes, Richard Dean Anderson being a fan. Points at **The Simpsons** by Matt Groening (creator) (1989) (name drop).
+  An animated sitcom created by Matt Groening; Anderson's fandom of it fed a run of in jokes across the series.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** [~57:11, estimate] This comes back: watch SG-1, left aboard the Ha'tak at this episode's end, in The Serpent's Lair (S02E01). (S02E01: The Serpent's Lair)
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+- **This comes back** (Whole episode) This comes back: watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe. (S08E15: Citizen Joe)
+  Source: Stargate Wiki, Citizen Joe episode page (clip list), read 2026-12-08
+
+### Production and details
+
+**Broadcast**
+
+- This episode contains the only scene produced especially for Showtime, not shown in syndication but included on DVD: Teal'c (Christopher Judge) describes a Goa'uld long range visual communication device, and Colonel Jack O'Neill (Richard Dean Anderson) asks if it gets Showtime, where other versions have him say Goa'uld TV.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+**Home media**
+
+- The Showtime only line described in the broadcast note is included in the DVD release.
+  Source: Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day
+
+**Goofs and errors**
+
+- When Captain Samantha Carter (Amanda Tapping) collapses her Zat'nik'tel at 17:40 there is no sound effect; the same happens at 17:48 after Teal'c disintegrates a Jaffa guard.
+  Source: Stargate Wiki episode page, Goofs
+- Carter notes the MALP room on the Ha'tak is dark and needs infrared, although the active Stargate in the room should brighten it.
+  Source: Stargate Wiki episode page, Goofs
+- At 17:04 Teal'c (Christopher Judge) says he has never been on a ship like this, but Threshold later shows him in flashback aboard an identical ship earlier in his life.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
