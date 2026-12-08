@@ -73,9 +73,20 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avalon,_Part_
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~37:57**
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 Lt. Colonel Cameron Mitchell (Donna Carroll White) (Ben Browder) (Ben Browder) is at Stargate Command staring at the Stargate for the first time. He piloted one of the F-302 fighter-interceptor's in the defense of Earth against the attack fleet of Anubis (David Palffy) in the Battle of Antarctica. After his heroic efforts and recovery from injury, Brigadier General Jack O'Neill (Richard Dean Anderson) offered him any job he liked, and he wished to join SG-1. However, when he arrives at the base, he finds that SG-1 has been disbanded, a new general is in control, and he is set to pick and lead the new team which leaves Mitchell stunned and greatly dismayed.
 
+> **The Crisis** He piloted one of the F-302 fighter-interceptor's in the defense of Earth against the attack fleet of Anubis in the Battle of Antarctica.
+
 The new general and commander of Stargate Command is Major General Henry Landry (Beau Bridges) who is a friend of both Lt. General George S. Hammond (Don S. Davis) and O'Neill. Under his order, Mitchell begins the selection process for new members of SG-1 but can't stomach any of the terrible candidates. As such, Mitchell who wanted to work with the best is determined to get SG-1 back together.
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
 
 Teal'c (Christopher Judge) is off world on the planet Dakara, which has been established as the capital of the newly founded Free Jaffa Nation, the aftermath of the fall of the Goa'uld. Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) has been moved to Area 51, where she is aiding the research. Jack O'Neill has been promoted out of the SGC (hence the new general), and Dr. Daniel Jackson (Michael Shanks) is set to take a ride on board the Daedalus, the newest Earth intergalactic battlecruiser, to Atlantis, the now-found City of the Ancients.
 
@@ -372,6 +383,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avalon,_Part_
 
 **Plot part 1 of 4 · Estimate ~0:00 to ~17:21**
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
+
+
 Dr. Daniel Jackson (Michael Shanks) solves their puzzle, a logic/Ancient Proverb hybrid. He and Vala Mal Doran (Claudia Black) correctly assume that Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder) and Teal'c (Christopher Judge) are facing a similar test. They arrive in time for Daniel to translate one word of the Ancient text on the other puzzle, and Mitchell barely manages to rearrange the 8 blocks (corresponding to the numbers 1 through 8) in the correct order.
 
 They return to the main anteroom, where Mitchell is now able to remove the Sword in the stone. However, as soon as he does so, a Knight (Nicholas Harrison), fully armored, appears, and Mitchell is forced to fight. Teal'c attempts to shoot it with his FN P90 Personal Defense Weapon, but it turns out to be a hologram. Hologram or not, ignoring it appears not to be an option, because while a blow across the back does not actually leave a cut on Mitchell, it "hurt[s] like hell." In fact, Mitchell is the only one able to wield the sword - to everyone else it is just a hologram. After taking a number of blows, Mitchell manages to impale the knight, and the hologram disappears.
@@ -385,6 +405,8 @@ Mitchell rings back down with the coin, and replaces the coin before the caverns
 Among the treasures, which the SGC sends a team to catalog, Daniel (Michael Shanks) finds a book which reveals more about the Ancients than was previously known. Apparently, the Ancients (originally called Alterans) actually originally came from another galaxy to the Milky Way. Daniel extrapolates from this that there may actually be Alterans living in some other galaxy in the present day - that perhaps not all Ancients ascended after they returned to the Milky Way from the Pegasus galaxy to flee the Wraith. It could mean that some non-ascended Ancients can share knowledge with them freely. Major General Henry Landry (Beau Bridges) has no problem with Daniel's theory, but wants hard evidence and/or a plan of action. Daniel has hopes that one strange device found along with the treasure may be a method of intergalactic communication.
 
 Dr. Bill Lee (Bill Dow) has managed to figure out more about the device - it appears that in conjunction with the Ancient Long-range communication stones (which appeared in "Citizen Joe"), the device actually allows the user to see through the eyes of someone else. Daniel lays claim to one of the stones, on the grounds that he has already missed his chance to go to Atlantis because of the treasure hunt, and Vala (Claudia Black) takes the other spot, on the somewhat feeble grounds that the "separation" might be enough to activate the Kor mak bracelets they are wearing. They insert the stones next to each other on the device, and it emits a brief blue light, causing them both to collapse.
+
+> **The Crisis** They insert the stones next to each other on the device, and it emits a brief blue light, causing them both to collapse.
 
 They appear together in the same room, though Daniel appears as a skinnier man, and Vala appears as a somewhat shorter, blond-haired woman. They appear to be themselves in mind, but certainly not in body. Daniel further discovers that they are husband and wife. The general atmosphere of the house, coupled with their mode of dress seems very different from what either of them expected Ancient culture to be.
 
@@ -640,11 +662,19 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Origin) at th
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~38:20**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 Dr. Daniel Jack (Richard Dean Anderson)son (Michael Shanks) and Vala Mal Doran (Claudia Black), still in the bodies of Harrid (Stephen Park) Cicera and Sallis (April Telek) Cicera, are taken by a Prior (Mark Houghton) of the Ori to the City of the Gods, on the Plains of Celestis. They are left in a dining room with a copy of the Book of Origin. Another Prior is sent to the Milky Way to convert the people there. Daniel meanwhile begins to read the Book of Origin. The Prior of the Ori returns, and asks Daniel and Vala who else in the village has strayed from the path of Origin. Daniel insists on talking to the Doci (Julian Sands), the chief Prior and mouth of the Ori. He is taken there while Vala is left behind. The Doci takes him to the Flames of Enlightenment, where he is possessed by an Ori who says, "All will know the power of the Ori".
+
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
 
 Back in the Milky Way galaxy, Major General Henry Landry (Beau Bridges) orders Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder) and SG-12 to investigate on the planet where the Prior appeared. The team brings the Prior back with them. Landry in the meantime meets with Gerak (Louis Gossett, Jr.) of the new Free Jaffa Nation because he wants to make a treaty with the Jaffa nation. Gerak, however, is more interested in the Prior, wanting to hear and challenge his claims.
 
 Daniel returns to Vala, telling her the Ori believe that their ascension entitles them to worship by all Humans. Priors will be sent to convert the people of the Milky Way, and if they don't see the light, they will be "cleansed". Recognizing the threat the Ori posed, the Ancients were shielding their existence from the Ori until recently, and it is unlikely that the Ancients will do anything to stop the Priors, as they are still human. Daniel and Vala are returned to the village. Worried that Fannis (Paul Moniz de Sa) and the resistance will be discovered through them, they stay in the house. Fannis comes to them, insisting on helping even if he dies. Fannis takes them to another Ancient Long-range communication device, which they use to return to their original bodies and to warn Earth of the Priors. However, the device is destroyed and Daniel and Vala again enter Harrid and Sallis and witness Fannis being killed by a Prior, who also prevents Daniel from helping him. Then Daniel and Vala are taken to the Ara to be burned to death.
+
+> **The Crisis** However, the device is destroyed and Daniel and Vala again enter Harrid and Sallis and witness Fannis being killed by a Prior, who also prevents Daniel from helping him.
 
 Back at Stargate Command, Mitchell and a team of guards go to confront the Prior meeting with Gerak, who demands an explanation. They take the staff from the Prior, but he takes it back and destroys himself in flames.
 
@@ -653,6 +683,9 @@ Back at Stargate Command, Mitchell and a team of guards go to confront the Prior
 As Daniel (Michael Shanks) and Vala's heart rates rise when they are tied to the Ara, Mitchell (Ben Browder) and Teal'c (Christopher Judge) dial the Stargate and throw the Ancient long-range communication device into the unstable vortex, which destroys it and breaks the link. Daniel and Vala (Claudia Black) are returned, leaving Harrid (Stephen Park) and Sallis (April Telek) to most likely to be burned to death in their place.
 
 Back at Celestis, at the request of the Doci (Julian Sands), The Administrator (Greg Anderson) comes to the Flames of Enlightenment, where he is transformed into a Prior (Mark Houghton). The Doci says that great holy armies will be gathered to fight the evil and that ships will be built to send warriors across the stars. All this is necessary to spread Origin over the stars.
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
 
 Vala meanwhile releases the Kor mak bracelets from her and Daniel. Daniel discusses whether or not the Ancients will continue to protect them from the Ori. The fact is, however, that the Priors will come, but Landry (Beau Bridges) says that they will use their strength against the enemy's weaknesses. Major General Jack O'Neill (Richard Dean Anderson) drops by the SGC, and he and Daniel discuss the Ori, with Daniel admitting that for the first time since he came to the SGC, he's truly scared, while O'Neill reminds Daniel that they've been up against some powerful bad guys in the past and won. O'Neill also takes a flight with Mitchell in an F-302 fighter-interceptor, and mentions it to Mitchell that hasn't picked out his team yet. Mitchell replies that he's hoping he won't have to.
 
@@ -724,6 +757,12 @@ Vala meanwhile releases the Kor mak bracelets from her and Daniel. Daniel discus
 > **The Ori:** They shielded you. (Referring to the ascended Ancients in the Milky Way galaxy)
 
 > **Jackson:** Really? I didn't think they did much of anything for us, but I guess I was wrong.
+
+### Sidelines in this episode
+
+- **Science versus military thinking:** Daniel insists on talking to the Doci, the chief Prior and mouth of the Ori.
+
+- **Diplomacy versus force:** Landry in the meantime meets with Gerak of the new Free Jaffa Nation because he wants to make a treaty with the Jaffa nation.
 
 ### Trivia
 
@@ -895,6 +934,12 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Ties_That
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~21:15**
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 Dr. Daniel Jackson (Michael Shanks) is seeing off Vala Mal Doran (Claudia Black), as she prepares to leave through the Stargate. Vala interprets this as concern on Daniel's part, Daniel instead tells her that it's to make sure she's "thoroughly searched." Sure enough, he discovers and takes back a gold artifact she has stolen. Vala then leaves. One hour later, when Daniel is talking with Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder) he suddenly collapses and awakens in the infirmary.
 
 and Mitchell]] Dr. Carolyn Lam (Lexa Doig) tells him that it seems to have to do with the Kor mak bracelets because his condition became better when Vala came back. She is in the bed next to him. They later inform Major General Henry Landry (Beau Bridges) about this and their belief that the Ancient Long-range communication device caused a permanent bond between Daniel and Vala. In the meantime Dr. Bill Lee (Bill Dow) tries to run some tests on the two but Daniel stops him when he finds out that Vala knows a scientist who could help them.
@@ -909,9 +954,14 @@ Meanwhile, at Stargate Command, Landry is visited by Major Gibson (Eileen Pedde)
 
 emits a Pulse wave]] Back at the SGC, the team informs Landry (Beau Bridges) about what they have to acquire to get the information of the scientist. Also Vala informs them that the Tel'tak now belongs to the Lucian Alliance and that this alliance now wants her and Daniel (Michael Shanks) dead since they screwed up a deal with them (see "Prometheus Unbound"). So getting the ship back will be difficult, and since Landry doesn't allow a mission to get it, Daniel and Vala will remain linked. Daniel tries to go on with his work, but Vala constantly disturbs him and even tries to seduce him in his bedroom. Daniel is not amused.
 
+> **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
+
+
 The next day, Daniel, Landry, Teal'c (Christopher Judge) and Vala are at the committee in hopes of getting more money for the SGC, but Senator Fisher (Bruce Gray) decides to run the program with only 30% of the former money since he also doesn't believe the story of the Ori. He believes they should focus their efforts on building more Daedalus-class ships. Vala interrupts and insults the senator, which prompts Landry to allow the mission to get back the cargo ship to get rid of her.
 
 Mitchell, Daniel, Teal'c and Vala travel to a planet to meet Tenat and Jup, who now own the Tel'tak, pretending that Daniel and Vala were captured by Mitchell and Teal'c. The two aliens fall for the ruse and the team gets back the Tel'tak while Tenat and Jup remain on the planet. However the two then contact the Lucian Alliance, who ambush the Tel'tak with a large fleet when it leaves the planet. Thanks to Caius' modifications to the ship, the team is able to escape. They then trade everything back to its "rightful" owners until they bring back Arlos the necklace. Though pleased, the scientist admits that he can't sever the bond and believes that the effect will wear off by itself after some time, something which doesn't make Daniel happy.
+
+> **The Crisis** Mitchell, Daniel, Teal'c and Vala travel to a planet to meet Tenat and Jup, who now own the Tel'tak, pretending that Daniel and Vala were captured by Mitchell and Teal'c.
 
 **Plot part 3 of 3 · Estimate ~55:13 to ~60:00**
 
@@ -984,6 +1034,12 @@ Daniel (Michael Shanks) tells Landry (Beau Bridges) the bad news. Landry then in
 > **Vala:** How dare you assume I stole them. I may have a less than perfect reputation, but...
 
 > **Jackson:** You told me you stole them!
+
+### Sidelines in this episode
+
+- **Humanity and machines:** Meanwhile, at Stargate Command, Landry is visited by Major Gibson who tells him that the Senate Appropriations Committee plans to cut the budget of the SGC by 70% due to wanting to spend more money on making Daedalus-class ships, as the SGC...
+
+- **Diplomacy versus force:** Meanwhile, somewhere else two aliens named Tenat and Jup meet up with a fleet mainly consisting of Al'kesh and inform a human man that they plan to bring back Vala since she defied the Lucian Alliance.
 
 ### Trivia
 
@@ -1149,7 +1205,16 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Powers_Th
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~30:35**
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 Because nothing but time will dissolve the link between them, Dr. Daniel Jackson (Michael Shanks) and Vala Mal Doran (Claudia Black) are forced to remain together at Stargate Command, much to both, but especially Daniel's, irritation. So they continue at each other's throats, as usual. But when Vala learns that P8X-412 is one of 43 planets already visited by a Prior (Greg Anderson) of the Ori, she persuades Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder) to help the villagers of that primitive world resist this new danger.
+
+> **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
+
 
 Mitchell, Daniel and Teal'c (Christopher Judge) accompany Vala to the planet, where they discover the real reason for Vala's special interest - the villagers there worship her as a god, the Goa'uld Qetesh. Vala was once host to the real Qetesh, and after she was freed of the symbiote, she discovered that the people of this isolated planet hadn't heard that their god was dead. She continued posing as Qetesh, and the villagers showered her with the few riches they had, plus continued mining the Naquadah for her. Now she's back to collect all the loot she had, well, looted there. She also thinks she can simply order the villagers to reject the Prior.
 
@@ -1160,6 +1225,8 @@ Unfortunately, the revelation of Vala's true identity doesn't go over so well. T
 **Plot part 2 of 2 · Estimate ~30:35 to ~60:00**
 
 They finally deliberate on Vala's fate, they tell her that they have decided they will not sentence her to death, BUT will be imprisoned for life. As she and Daniel (Michael Shanks) attempt to change Azdak's (Camyar Chai) mind on the whole 'life imprisonment' thing, they are informed that Vachna has fallen ill again. So Daniel has an idea and gets Vala (Claudia Black) to heal him using a Goa'uld healing device. This demonstration forces many villagers, including Vachna, to question the validity of the Prior's (Greg Anderson) claims... until more people collapse with the same illness. A plague ensues, and Daniel postulates that it could have been the Ori that dealt the plague to the Ancients that led to their extinction. This leaves Vala with little hope of being able to cure it with just one hand-device, and indeed, the disease spreads too fast for her to keep up. A medical team is sent from the SGC, led by Dr. Carolyn Lam (Lexa Doig), but their efforts ultimately also fail. Worse, those Vala had healed fall sick again afterwards. Soon, even Mitchell (Ben Browder) succumbs.
+
+> **The Crisis** A plague ensues, and Daniel postulates that it could have been the Ori that dealt the plague to the Ancients that led to their extinction.
 
 The Ori, it seems, want to teach a mortal lesson to SG-1 and the people of P8X-412. Mitchell falls ill beyond anyone's aid, and Azdak dies. Vala sheds a secret tear for him.
 
@@ -1233,6 +1300,12 @@ It then cuts to Vala, Daniel and Teal'c (Christopher Judge) who silently watch a
 > **Mitchell:** We do not want to get into a God-off. Especially since we know you're not even close.
 
 > **Vala:** Forget what I said about the twenty percent.
+
+### Sidelines in this episode
+
+- **Science versus military thinking:** As Daniel argues against Azdak that Vala deserves mercy for at least bringing the truth to them, the Prior of the Ori returns.
+
+- **False gods, faith and religion:** Mitchell, Daniel and Teal'c accompany Vala to the planet, where they discover the real reason for Vala's special interest - the villagers there worship her as a god, the Goa'uld Qetesh.
 
 ### Trivia
 
@@ -1429,6 +1502,12 @@ On Kallana, a group of Jaffa (Simon Burnett) meet a Prior (Ian Butcher) who want
 
 In the Stargate Operations room, the Stargate activates with Major General Henry Landry (Beau Bridges) learning that the message is in Goa'uld.
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 At the SGC, Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder), Teal'c (Christopher Judge) of Chulak, Dr. Daniel Jackson (Michael Shanks) and Vala Mal Doran (Claudia Black) are all playing a game of basketball when Landry arrives in, asking about the minor Goa'uld, Nerus (Maury Chaykin).
 
 Vala warns them anyway, but Landry decides to risk inviting Nerus to Stargate Command.
@@ -1436,6 +1515,9 @@ Vala warns them anyway, but Landry decides to risk inviting Nerus to Stargate Co
 **Plot part 2 of 5 · Estimate ~7:57 to ~22:38**
 
 A while later, after going through the security checks, Nerus (Maury Chaykin) arrives at the SGC and greets them. He explains that a mysterious force field has appeared on the planet Kallana. The field surrounds Kallana's Stargate and periodically increases in size. The Stargate hasn't shut down for two days, which violates all known laws of physics but worst of all, there's a Prior (Ian Butcher) of the Ori on the scene. The team is forced to agree with Nerus's frightening conclusion: The Ori must be establishing a beachhead from which to launch their invasion of the Milky Way galaxy.
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
 
 In Landry's (Beau Bridges) office, he's talking to General Jack O'Neill (Richard Dean Anderson) when Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) arrives in, stating that she's reporting for duty.
 
@@ -1450,6 +1532,8 @@ Mitchell (Ben Browder), Daniel (Michael Shanks), Teal'c (Christopher Judge), and
 ]] Suddenly, a bombardment of energy weapons rains down from above.
 
 Gerak (Louis Gossett, Jr.), the leader of the Free Jaffa (Simon Burnett) Nation, has learned of the Ori incursion and demands to take matters into his own hands. At the same time, the force field expands again. Out of options, Mitchell arms the bomb and transports his team back to Prometheus.
+
+> **The Crisis** Out of options, Mitchell arms the bomb and transports his team back to Prometheus.
 
 Humans and Jaffa alike brace for impact as the Mark IX detonates below. As the shockwave dissipates, they are stunned to discover that the force field has only gotten bigger. Soon it will engulf the entire planet, and they have no idea what will happen next. Gerak resolves to continue his bombardment of the surface, threatening to target the Prometheus once he has dispatched the Ori if the Tau'ri do not join him in his attack.
 
@@ -1540,6 +1624,10 @@ Vala vanishes after the explosion, which puts Daniel (Michael Shanks) in danger,
 > **Mitchell:** Lt. Colonel Cameron Mitchell. Leader of SG-1.
 
 > **Nerus:** But you're not...
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** They try to negotiate with the Prior, threatening to use the Mark IX in 30 "earth minutes", but even the threat of imminent nuclear vaporization doesn't budge him.
 
 ### Trivia
 
@@ -1708,9 +1796,18 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ex_Deus_Machi
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~22:52**
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 With Vala Mal Doran (Claudia Black) missing in action after the incident at Kallana, Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder) unites Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping), Dr. Daniel Jackson (Michael Shanks) and Teal'c (Christopher Judge) under his command at last — and not a moment too soon. A Jaffa (Shawn Stewart) warrior belonging to the warlord Gerak (Louis Gossett, Jr.) turns up dead by the side of a rural Virginia road, and the team has to figure out why.
 
 Mitchell and Teal'c interrogate Gerak at the Free Jaffa Nation capital on Dakara, but he evades their questions. Daniel and Carter, meanwhile, head to Virginia, where they slowly uncover an intricate conspiracy involving several corporations, especially defense contractor Farrow-Marshall Aeronautics. Most of the men involved have also been linked to The Trust, a secretive international organization that was recently infiltrated by the Goa'uld. SG-1 hoped they'd solved that particular problem, but Daniel and Carter now suspect that more Goa'uld might still be operating within Earth's highest circles of influence and power.
+
+> **Backstory: Ba'al:** Ba'al: Ba'al, the most pragmatic and charming of the System Lords, who survives the empire's fall by cloning himself and going into business.
+
 
 Back on Dakara, Ka'lel (Simone Bailly), another Jaffa leader, privately confides in Teal'c and Mitchell. Her shocking news confirms Daniel and Carter's theory: Ba'al (Cliff Simon), one of the most despotic of the Goa'uld System Lords, is living incognito in the United States of America. Gerak has been sending Jaffa to Earth, hoping to capture Ba'al and thereby solidify his own grip on the hearts and minds of the Jaffa High Council.
 
@@ -1719,6 +1816,8 @@ After Gerak's Jaffa conduct an unsuccessful raid on Farrow-Marshall's headquarte
 **Plot part 2 of 3 · Estimate ~22:52 to ~46:02**
 
 Letting a former system lord treat Earth as his personal playground is, of course, not an option. Mitchell (Ben Browder) and Teal'c (Christopher Judge) struggle to restrain Gerak's (Louis Gossett, Jr.) Jaffa (Shawn Stewart) from making further attacks while Carter (Carmen Argenziano) and Daniel (Michael Shanks) track down Ba'al (Cliff Simon) with the help of Agent Malcolm Barrett (Peter Flemming) and the NID. They hope to kill him quickly and quietly, denying him time to detonate the bomb. Their plans are foiled, however, when Ba'al goes public at a TV news conference. Posing as a human businessman, he proudly announces his acquisition of Hammel Technologies, a major corporation.
+
+> **The Crisis** They hope to kill him quickly and quietly, denying him time to detonate the bomb.
 
 SG-1 must now find a way to capture the newly famous Ba'al, outwit Gerak's Jaffa warriors, and defuse a bomb hidden in a major U.S. city — all without exposing the Stargate program. SG-1 decides to kill Ba'al using the same symbiote poison created by the Tok'ra, and used by the Trust to wipe out several Goa'uld planets the year before. Teal'c and Mitchell, meanwhile, return to Dakara, where Teal'c accuses Gerak of lying to the High Council and vows that, if the people of the Tau'ri capture Ba'al, they will deliver him to the Jaffa.
 
@@ -1942,11 +2041,22 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Babylon) at t
 
 **Plot part 1 of 1 · Estimate ~0:00 to ~60:00**
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
+> **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
+
+
 .]] SG-1 goes in search of the Sodan, a lost tribe of rebel Jaffa predating Teal'c's (Christopher Judge) defection by thousands of years. In an ambush by cloaked Sodan warriors, Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder) manages to shoot one Sodan warrior who also wounds him. Mitchell is taken captive for killing the warrior while the fallen Sodan warrior, Volnek (Jarvis W. George), is taken to Stargate Command so that he may recover and be interrogated as to the location of Mitchell.
+
+> **The Crisis** In an ambush by cloaked Sodan warriors, Lt.
 
 Mitchell later awakens in the Sodan camp. They have tended to his wounds and work to restore him to health and prepare him for a match to the death. In the process, Mitchell learns that the Sodan regard the Ancients as their gods. One of his captors, Jolan (Jason George), trains Mitchell in the Sodan fighting technique of Kel shak lo in preparation for the match, but, during his training, Mitchell witnesses a Prior visiting the Sodan, and learns that the Sodan leader, Lord Haikon (Tony Todd), is considering converting to the way of Origin. Mitchell and the man come to respect one another during the training, and the warrior listens to Mitchell's warnings that the Ori should not be worshiped because of their power; it is what they would do with their power that makes them worthy of worship.
 
 Meanwhile, at the SGC, Dr. Carolyn Lam (Lexa Doig) and her team save Volnek's life after a long operation. He recovers thanks to Tretonin, but refuses to tell them anything, even when interrogated by Teal'c. He refuses to believe the Ori are not true gods, even in front of evidence.
+
+> **Backstory: Earth:** Earth: Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command.
+
 
 .]] Back on the Sodan planet, Mitchell and Jolan end up fighting in the match because Jolan is Volnek's brother. Jolan apparently kills Mitchell, but it turns out to be a ruse. The two of them fake Mitchell's death with a powerful elixir made by Jolan, who vows that he will tell his fellow Sodan of the threat the Ori pose to their people. Mitchell returns to Earth and a still unconvinced and resentful Volnek is allowed to return to his planet.
 
@@ -2010,6 +2120,10 @@ Meanwhile, at the SGC, Dr. Carolyn Lam (Lexa Doig) and her team save Volnek's li
 > **Jolan:** Your questions can wait. Now that your strength has returned we should begin jomo sel talak immediately.
 
 > **Mitchell:** If that's breakfast, I could eat.
+
+### Sidelines in this episode
+
+- **False gods, faith and religion:** In the process, Mitchell learns that the Sodan regard the Ancients as their gods.
 
 ### Trivia
 
@@ -2188,6 +2302,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Prototype/Tra
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~13:58**
 
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 While Major General Henry Landry (Beau Bridges) walks through the corridors of Stargate Command, Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) catches up to him and tells him that the Tok'ra have found a gravitational disturbance, which may be an Ori incursion. Carter plans to investigate from a nearby planet, P3X-584, and Landry sends her there with SG-5. The team returns unexpectedly: they were on the wrong planet. Suspecting that something's wrong with the Gate, Landry suspends all Stargate activity.
 
 After some searching, Carter and CMSgt. Walter Harriman (Gary Jones) find some sort of anomaly (a "bump") in the Gate's logs, which Carter suggests might be a safety protocol that prevents unwanted people from gating in. Since it would take two weeks for the Prometheus to reach the planet, Carter tries to override the safety protocol and succeeds.
@@ -2198,6 +2315,12 @@ Carter devises a program to crack the combination, and during the next try a bac
 
 **Plot part 2 of 3 · Estimate ~13:58 to ~34:44**
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 SG-1 and SG-5 arrive on the correct planet, where Carter (Carmen Argenziano) finds a device connected to the Dial Home Device. Meanwhile, Teal'c (Christopher Judge) and Dr. Daniel Jackson (Michael Shanks) find a set of Transportation rings, which transports them, along with Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder), to an underground laboratory with a DNA resequencer and a person in an Ancient Stasis pod. When Mitchell presses a button (against Daniel's protests), the capsule releases and the man revives.
 
 The team returns him to Earth. Fortunately the gravity anomaly was simply an uncharted black hole and not a new Ori threat. Dr. Carolyn Lam (Lexa Doig) compares the man's physiology to that of the Ancients mentioned in their database, and determines that he is far along the evolutionary path. The man becomes conscious, and is informed that he is on Earth. Saying his name is Khalek (Neil Jackson), he claims that he was kidnapped by a "man" who manipulated his DNA. All he would like is to return home. Carter suspects that Nirrti was not the only Goa'uld who was interested in exploring the possibility of an advanced host, but Mitchell cannot help but comment that the lab looked far more Ancient than Goa'uld.
@@ -2205,6 +2328,8 @@ The team returns him to Earth. Fortunately the gravity anomaly was simply an unc
 However, when Daniel searches through the database at the lab, he finds out that Khalek is a genetic human-Goa'uld hybrid created by Anubis (David Palffy) – Khalek is more or less the son of Anubis.
 
 During a meeting, the team discusses what to do with Khalek, and Daniel suggests that since Khalek has the powers of an advanced human and the personality of a Goa'uld, they have to evaluate the possibility of killing him. When Daniel later questions Khalek, he reveals that he intends to Ascend, and from there succeed where Anubis failed; he also taunts Daniel as he talks about the genetic memories he inherited from Anubis (Including Daniel's confrontation with Anubis) and the many lives Anubis has taken, knowing that nothing will match the sweetness Khalek will feel when he kills for the first time.
+
+> **The Crisis** When Daniel later questions Khalek, he reveals that he intends to Ascend, and from there succeed where Anubis failed; he also taunts Daniel as he talks about the genetic memories he inherited from Anubis (Including Daniel's confrontation with Anubis) and...
 
 **Plot part 3 of 3 · Estimate ~34:44 to ~60:00**
 
@@ -2442,13 +2567,24 @@ Colonel Barnes (Ty Olsson) and Lt. Fischer return from an undercover mission on 
 
 Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) proposes creating a machine that will emit a field that will cancel out the powers of a Prior (Greg Anderson). She and Dr. Bill Lee (Bill Dow) begin to work on the machine.
 
+> **Backstory: Bra'tac:** Bra'tac: Bra'tac of Chulak, Jaffa master and Teal'c's mentor, the rebellion's elder statesman at well over 130 years old.
+
+
 Gerak (Louis Gossett, Jr.) is visited by a Prior on Dakara. He tells him that he has read in the Book of Origin, and he becomes convinced that the Ori are the gods they've been searching for. He sets out to make all Jaffa bow to the Ori as gods. Gerak then presents his beliefs to the Jaffa High Council and several of them are interested. Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) discuss this after the meeting and they decide to oppose Gerak's vision. However, after some time the council agrees to legislate Origin.
 
 Fisher (Panou) returns to Earth as a carrier of the Prior Plague, which appears to be both airborne and persistent. When he listens to a speech of Lt. General George (Don S. Davis) S. Hammond (Don S. Davis) at an Air Force base he is taken captive and brought back to Stargate Command. At the base he reveals that he was 'blessed' by a Prior during a Prostration, who seemingly was aware that he was from Earth. Also because he is the carrier of the plague he isn't sick. However the plague begins to spread wildly throughout the country, until the President Henry Hayes is forced to put the entire nation under quarantine.
 
+> **The Crisis** Fisher returns to Earth as a carrier of the Prior Plague, which appears to be both airborne and persistent.
+
 **Plot part 2 of 2 · Estimate ~29:49 to ~60:00**
 
 While Carter (Carmen Argenziano) is still working on the device, a young boy suddenly appears. It's Orlin (Cameron Bright), an Ancient who returned to make some startling revelations about the Ori and their true intentions. He reveals that the Ori won't give the secret of Ascension to their followers. Instead they suck the life force from them which gives them more power. Not wanting the Ori to gain control of the Milky Way Galaxy, he descended yet again to help Carter find a cure.
+
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 Orlin then starts to work on a cure but during a lunch (where he also reveals that he still has feelings for Carter) it becomes clear that he starts to lose what is left from his ancient knowledge. However he finds out that that they will need the blood of the Prior (Greg Anderson) who infected patient zero. Capturing him may be more difficult than anything SG-1 has ever done before. However the weapon Carter and Lee (Bill Dow) were working on is finally completed and thus Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder) and Dr. Daniel Jackson (Michael Shanks) lead a team to capture the Prior.
 
@@ -2685,11 +2821,22 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Fourth_Ho
 
 **Plot part 1 of 1 · Estimate ~0:00 to ~60:00**
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
+> **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
+
+
 Gerak (Louis Gossett, Jr.) tries to convince the Jaffa High Council to follow the Ori as a Prior now. However Teal'c (Christopher Judge) plans to fight against him on Chulak. Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder) and his team prepare to stop the Prior on the Sodan's homeworld. There, Lord Haikon (Tony Todd) reveals that he and the rest of the Sodan have renounced Origin, having been ordered to slaughter a community of simple farmers who rejected the Ori, and having found that another civilization who rejected the Ori was wiped out by a plague. The Sodan agree to help SG-1 capture the Prior, who was the one to start the plague on Earth, by using the Prior disruptor Dr. Bill Lee and Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) constructed. Once the Prior arrives, SG-1 and SG-22 manage to find the right frequency, stunning the Prior who is surprised that his powers are gone and extracting the blood sample Orlin (Cameron Bright) needs to finish the cure.
 
 Meanwhile, Teal'c tries to stop Gerak by amassing a fleet of those who are not willing to follow the Ori. When Gerak encounters them with a larger fleet, they both teleport to Chulak where Teal'c manages to appeal to Gerak's still-Jaffa side to stop following the Ori, as the two of them visit the site of the battle where Gerak's father fell in the fight to free all Jaffa. At the same time, Major General Henry Landry (Beau Bridges) visits the planet where the Prior was captured, with Orlin - who reveals to him the true nature of the Ori and supports his assertions by revealing parts of the Prior's past: his name Damaris (William B. Davis) and the names of his family: his wife Adina and his two sons Jadin and Allon. The Prior however, cannot be convinced to abandon the Ori. He begins quoting the Book of Origin and tries to capture Landry using his telekenetic powers only to be shot by Mitchell. However, the Prior was able to infect Landry with the plague. Orlin also tells them that the Prior has revealed why the Ori are coming to the Milky Way: they're coming to destroy the Ancients.
 
 Back on Earth, Gerak goes into the Stargate Command infirmary, but hesitates to use his powers. When Teal'c asks him why he hesitates, he admits that he shall die for helping them, but proclaims that he shall die free. Using his powers, Gerak heals all infected with the plague in the SGC, but then instantly bursts into flames; evidently, the Ori include a 'fail safe' in their Priors should the Prior turn against them. Dr. Carolyn Lam (Lexa Doig) is able to isolate an antibody from those healed and synthesizes a vaccine with the help of Orlin's previous work. The plague that has reached most of the world at this point is successfully stopped, with casualties estimated at about 3000 people.
+
+> **The Crisis** Using his powers, Gerak heals all infected with the plague in the SGC, but then instantly bursts into flames; evidently, the Ori include a 'fail safe' in their Priors should the Prior turn against them.
 
 Unfortunately, the effect has taken its toll on Orlin who soon becomes a normal human being with possible brain damage and with no memories at all. He is confined to a mental hospital with Sam later visiting him and helping him work on a puzzle.
 
@@ -2925,15 +3072,26 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Collateral_Da
 
 SG-1 establishes diplomatic relations with the Galarans, a moderately advanced human civilization that has enjoyed generations of peace under the Asgard Protected Planets Treaty. SG-1 discovers that the scientists of this world have recently built a device based on Goa'uld technology that can implant the memories of one person into another, remove memories, or even create new ones. They believe that the device could revolutionize their society with the knowledge of one generation quickly and easily passed on to the next, reducing the time and cost of educating a new generation of people.
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
 Lt. Colonel (John Treleaven) Cameron Mitchell (Maximillian Uhrin) (Ben Browder) (Ben Browder) experiences the astonishing technology first-hand as a demonstration to the rest of SG-1. Mitchell strikes up a relationship with the head of the project, Dr. Reya Varrick (Anna Galvin). This platonic relationship quickly becomes a romantic one when Cameron consoles her after she discovers that the military plans on taking over the project. She invites him back to her apartment, where they share a drink and she comes on to him. When he wakes up in the morning, he finds himself in her apartment with blood on his hands and apparently remembers committing the murder.
 
 The authorities arrest Mitchell, but he's pardoned by Emissary (William Atherton) Varta, in an attempt to maintain negotiations between this world and Earth. Mitchell turns down the pardon and pushes for an investigation, believing that his memory of the murder is false and probably implanted in his mind with the memory device. This puts him in a dangerous position, as the penalty for murder, if convicted, would be death. With the aid of two scientists involved in the project, Amuro (Benson Simmonds) and Marell (Warren Kimmel), Cameron is hooked up to the machine and is prepared to scan the suspect memory to determine if it's false. Before they begin, the scientists use two important real memories from Mitchell's past to establish a baseline. It is here that a part of his life is revealed. It's revealed that his father, Frank Mitchell, was a test pilot for the United States Air Force until he lost both legs in an accident, and we also learn that he was ten when the first Space shuttle was launched (STS-1 April 12, 1981 - April 14, 1981). After enduring the process of watching the memory of the murder repeatedly, it's discovered that the memory looks real. This angers Marell, who is revealed to be married but separated from Reya.
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 Teal'c (Christopher Judge) and Dr. Daniel Jackson (Michael Shanks), meanwhile, are searching for clues in Dr. Varrick's records, but are frustrated that parts of it are censored. When Varta reveals the results of the memory scans and suggests the possibility of sending Mitchell back to Earth and covering up the murder, Daniel responds by threatening to prevent an alliance between Earth and Varta's world.
 
 **Plot part 2 of 2 · Estimate ~38:20 to ~60:00**
 
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 Back in the lab, Mitchell (Maximillian Uhrin) undergoes the memory scan again, this time using a memory with similar emotional content to the murder so as to compare the results. They use a memory of him using a F-16 Fighting Falcon to eliminate a convoy that, according to a local intelligence source, was carrying a hostile target, only to learn that they were innocent refugees immediately after dropping his bomb. With the comparison of two occasions where Mitchell has killed innocent people available to them, the scans are able to discover an inaccuracy in the memory, proving that Mitchell is indeed innocent. At Mitchell's insistence, Marell (Warren Kimmel) scans deeper to try and uncover the identity of the real killer. In the memory, Cameron (Ben Browder) sees his reflection in a mirror, but the face is blurry, an indication that his mind is having trouble processing seeing a face that isn't his in the mirror. Going even deeper, the face is soon revealed - it's Marell's. Disconnecting from the memory device, Mitchell reveals his discovery, but he, Lt. Colonel (John Treleaven) Samantha Carter (Carmen Argenziano) (Amanda Tapping), and Amuro (Benson Simmonds) find that Marell erased his own memory of killing Reya after implanting it in Cameron's mind.
+
+> **The Crisis** They use a memory of him using a F-16 Fighting Falcon to eliminate a convoy that, according to a local intelligence source, was carrying a hostile target, only to learn that they were innocent refugees immediately after dropping his bomb.
 
 Later, the memory is removed from Mitchell's mind and the team discovers that Marell's memory has been altered and he now believes Reya was killed in an accident.
 
@@ -2998,6 +3156,10 @@ At the SGC, Mitchell talks with Major General Henry Landry (Beau Bridges) who kn
 > **Mitchell:** So, do you... live here on your own?
 
 > **Varrick:** Why do you ask?
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** SG-1 establishes diplomatic relations with the Galarans, a moderately advanced human civilization that has enjoyed generations of peace under the Asgard Protected Planets Treaty.
 
 ### Trivia
 
@@ -3192,11 +3354,20 @@ An unscheduled offworld activation has summoned Major General Henry Landry (Beau
 
 A briefing follows, during which a number of discrepancies come to light. Before they can be resolved, there is an offworld activation. SG-1 (in green uniforms) arrives right on schedule. Landry orders Lam to investigate. They conclude that both teams are really SG-1, but that the facts indicate that the green SG-1 is ours. (The black team, for example, believes that the Tok'ra Selmak is still alive.) Back in the conference room, Landry and the green team discuss the situation.
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 In need of more information, a series of interviews takes place. Black team Jackson is interviewed by green team Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder); Landry speaks with the black team Mitchell; green team Dr. Daniel Jackson (Michael Shanks) takes notes in his discussion with the black team Teal'c (Christopher Judge). Meanwhile, green team Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) and black team Carter talk science as they try to sort out what caused this problem.
 
 As the green team Carter briefs Landry and the rest of the green team SG-1 -- she suggests the beachhead black hole the Ori tried to create is involved in bringing another SG-1 here from an alternate reality—there is another unscheduled offworld activation. Assembled in the control room, the green team and Landry watch as another SG-1 team, taking fire and dressed in blue tiger camo, rush through the gate. Landry orders all gate travel restricted.
 
 **Plot part 2 of 4 · Estimate ~15:26 to ~30:12**
+
+> **Backstory: Janet Fraiser:** Janet Fraiser: Dr. Janet Fraiser, the SGC's chief medical officer: small, formidable, and the person every team hopes is waiting in the infirmary.
+
 
 While Dr. Bill Lee (Bill Dow) discusses the situation with the green team Carter (Carmen Argenziano), the black team Carter joins them. As they work, more SG-1 teams arrive. Eventually, Landry (Beau Bridges) takes the green team Jackson (Michael Shanks) and Teal'c (Christopher Judge) to a room where Dr. Janet Fraiser (Teryl Rothery) awaits them. They are stunned, as our universe's Fraiser was killed two years ago. She reveals that her Earth is suffering from the Ori plague. Also on this team is Martouf (JR Bourne), who Landry takes to see the green team Carter, now working on the problem with at least 16 other Carters. As green team Carter sits talking to Martouf—who she was forced to kill several years ago, black team Carter approaches and delineates the problem and a potential solution.
 
@@ -3211,6 +3382,8 @@ at a Black hole]] Staffed only by the green and black SG-1s, the Prometheus head
 The green team is taken to a brig while the black team re-routes the Prometheus to Atlantis in the Pegasus Galaxy. Their intent is to steal Atlantis' Zero Point Module and drop off the green team on a habitable planet. As soon as Teal'c (Christopher Judge) destroys the camera in the cell, the green team hatches a counterplot.
 
 Green team Mitchell (Ben Browder) then asks to speak with the black team's Mitchell with the two men meeting each other. Black Mitchell reveals to the original Mitchell that Black Mitchell himself and his own team feels that the Atlantis ZPM is only being used to power the Stargate for one-way travel to the Pegasus Galaxy and reveals that the billions of lives he and his team save in their reality will be well worth the inconvenience of traveling back and forth on the Daedalus. He also reveals that the ZPM in their reality is depleted and they're planning on taking the ZPM in Atlantis so that they can use it to power the Ancients' Antarctic outpost. Green Mitchell strongly disagrees, stating that the ZPM the black SG-1 are planning on stealing is needed in this reality to cloak Atlantis itself and that if the Wraith discover the city wasn't destroyed during the Battle of Atlantis, then the Wraith will return and launch another attack. Worse, if Atlantis falls, then the Milky Way Galaxy will be next. Green team Mitchell suddenly realizes that the black team created the entire situation to come to our universe deliberately—and that they already have a way home.
+
+> **The Crisis** Green Mitchell strongly disagrees, stating that the ZPM the black SG-1 are planning on stealing is needed in this reality to cloak Atlantis itself and that if the Wraith discover the city wasn't destroyed during the Battle of Atlantis, then...
 
 Once the green team Mitchell is back in the cell with the green team, Carter (Carmen Argenziano) hotwires the door and she and Jackson (Michael Shanks) set off for the engine room, while Mitchell and Teal'c head for an armory. As they try to open the armory door, the black team Jackson and black team Teal'c show up and prepare to take green team Teal'c captive once more. It's a trap: the green team Mitchell is really the black team Mitchell.
 
@@ -3455,9 +3628,18 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Stronghold/Tr
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~33:30**
 
+> **Backstory: Bra'tac:** Bra'tac: Bra'tac of Chulak, Jaffa master and Teal'c's mentor, the rebellion's elder statesman at well over 130 years old.
+
+
 The Jaffa (Fraser Aitcheson) High Council is debating over a proposal to dissolve the Council and have free election for the new government, when one by one the supporters of this action turn against it. After Ka'lel (Simone Bailly) and Maz'rai (Dakin Matthews), the strongest campaigners for democracy turn against it, Bra'tac (Tony Amendola) and Teal'c (Christopher Judge) try to find out why this happened and to convince those yet undecided of their cause.
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
 Meanwhile, Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder) is in the hospital visiting an old friend, Major Bryce Ferguson (Reed Diamond), who is about to die of an aneurysm caused by sharpnel. Mitchell pulled strings to get Ferguson into the Air Force Academy Hospital with access to Stargate technology. He tells Dr. Kelly (Veena Sood) that Ferguson would have had his place in the F-302 fighter-interceptor project if he had not being injured saving Mitchell's life, the same injury that ended up causing the aneurysm.
+
+> **Backstory: Ba'al:** Ba'al: Ba'al, the most pragmatic and charming of the System Lords, who survives the empire's fall by cloning himself and going into business.
+
 
 At the same time, Teal'c gets kidnapped on Dakara. Bra'tac and Dr. Daniel Jackson (Michael Shanks) investigate his disappearance and, after an interrogation of U'kin (Don Thompson), Bra'tac realizes brainwashing is at work. Meanwhile, in his prison, Teal'c discovers that Ba'al (Cliff Simon) is behind the brainwashing of the Council members in order to get himself chosen as leader of the Free Jaffa Nation. Teal'c resists Ba'al's brainwashing and the Goa'uld tries to convince him by telling him that he will help them against the Ori.
 
@@ -3466,6 +3648,8 @@ On Earth, it turns out Ferguson has correctly deduced what Mitchell really does,
 **Plot part 2 of 2 · Estimate ~33:30 to ~60:00**
 
 On Dakara, Bra'tac (Tony Amendola) confronts Maz'rai (Dakin Matthews) about the brainwashing. Once alone, Maz'rai removes his symbiote to attempt the dangerous Rite of M'al Sharran. Shamed by his failure, he dies in the attempt but leaves a note leading them to Ka'lel (Simone Bailly). On his stronghold, Ba'al (Cliff Simon) tries to blackmail Teal'c (Christopher Judge) by withholding Tretonin.
+
+> **The Crisis** Shamed by his failure, he dies in the attempt but leaves a note leading them to Ka'lel.
 
 On Earth, before leaving to save Teal'c, Mitchell (Ben Browder) apologizes to Ferguson (Reed Diamond) for his hot-headed actions that caused his injuries, but his friend tells him he doesn't need to, that's who he is and it was his job. Mitchell leaves, leaving his friend with the memory machine.
 
@@ -3770,9 +3954,18 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ethon/Transcr
 
 Stargate Command is contacted by Jared Kane (Matthew Bennett) from Tegalus, who reveals to them that his nation, the Rand Protectorate, was given an Ori satellite weapon when they became followers of the Ori. The Caledonian Federation, which is engaged in a cold war with Rand, however, refuses to follow the Ori. He tells them what he knows about the weapon and SG-1 agrees to help and they also plan on using the Prometheus to destroy the satellite.
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 A message is sent to the SGC from the leaders of the Rand Protectorate stating that they are open for talks. However, instead of meeting with the leaders, upon their arrival on Tegalus, Kane and Dr. Daniel Jackson (Michael Shanks) are imprisoned. President Nadal (John Aylward) of the Rand Protectorate, tells Kane that he is being held for treason and Daniel is being held because his people willingly harbored a fugitive and has protected Rand documents in their possession. He tells them that they will be detained until their trial date can be set.
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
 The Prometheus emerges from hyperspace and tries to rescue Daniel by using an Asgard beam to beam Daniel directly to the Bridge, but they only end up getting Daniel's locator beacon which has Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder) realizing that things aren't going so well.
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
 
 Captain Kevin Marks (Martin Christopher) then confirms that they're being targeted with Colonel Lionel Pendergast (Barclay Hope), the Prometheus's commanding officer giving the order to fire missiles at the satellite but the missiles themselves are destroyed in seconds which has Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) realizing that defensive capabilities have been added.
 
@@ -3781,6 +3974,8 @@ Captain Kevin Marks (Martin Christopher) then confirms that they're being target
 The satellite then attacks, breaching Prometheus's shields while also dealing an incredible amount of damage. This has everyone on board the ship scrambling to limit the damage as they prepare themselves for the possibility of another devastating shot from the laser.
 
 As a result of the attack, the Prometheus's weapons and hyperdrive system are both offline which means that the Prometheus can't defend itself nor can it even escape into hyperspace which means that the ship has been left stranded and is also vulnerable to attack.
+
+> **The Crisis** As a result of the attack, the Prometheus's weapons and hyperdrive system are both offline which means that the Prometheus can't defend itself nor can it even escape into hyperspace which means that the ship has been left stranded and...
 
 Mitchell (Ben Browder) and Teal'c (Christopher Judge), along with a group of F-302 fighter-interceptors, leave the Prometheus and attempt to attack the satellite directly, only for their attacks to be stopped by a shield. Despite one fellow pilot radioing Mitchell and informing it's no use and that they're not getting through, Mitchell encourages the other fighters to keep at it.
 
@@ -3903,6 +4098,10 @@ A while later, Mitchell (Ben Browder) visits Daniel (Michael Shanks) is his offi
 > **Jackson:** Kane, I—I have to ask... Leda?
 
 > **Kane:** Five months ago, while Rand was deciding whether to accept Origin or not, a disease swept through the country. Thousands became deathly ill. The Prior said those who believed and embraced the Ori would be cured. That's when people everywhere began accepting them as gods. We watched so many...barter away their beliefs in exchange for their lives. But Leda, she—she refused to accept it.
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** To buy Carter some time, Pendergast attempts to negotiate for surrender but eventually his efforts are in vain with Pendergast informing Carter who's still working on the generator that it's over and to give him power for the Asgard transporters before announcing...
 
 ### Trivia
 
@@ -4082,9 +4281,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Off_the_Grid/
 
 **Plot part 1 of 5 · Estimate ~0:00 to ~15:05**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 While investigating the nature of an addictive corn-like crop grown on an P6G-452, found by accident by SG-3, SG-1 gets into a firefight with members of the Lucian Alliance. After SG-1 retreats to the gate, Dr. Daniel Jackson (Michael Shanks) tries to dial out only to witness the Stargate beamed away before he can finish.
 
 Having nowhere to retreat to, SG-1 is captured and Worrel (Vincent Corazza), leader of the local Lucian Alliance faction, interrogates the team on the belief that they are responsible.
+
+> **Backstory: Ba'al:** Ba'al: Ba'al, the most pragmatic and charming of the System Lords, who survives the empire's fall by cloning himself and going into business.
+
 
 Meanwhile, on Earth, Major General Henry Landry (Beau Bridges) learns from the Tok'ra that someone has been stealing Stargates all over the galaxy. He suspects Ba'al (Cliff Simon) but needs proof and turns to the imprisoned former follower of Ba'al, Nerus (Maury Chaykin).
 
@@ -4103,6 +4308,8 @@ Not everything goes smoothly as the Lucian Alliance has located Ba'al as well, a
 **Plot part 3 of 5 · Estimate ~38:03 to ~42:23**
 
 With Jaffa (Greg Zach) closing in, SG-1 launch a final attack.
+
+> **The Crisis** With Jaffa closing in, SG-1 launch a final attack.
 
 Seconds later, Marks (Martin Christopher) reports that Ba'al's (Cliff Simon) ship has been destroyed.
 
@@ -4123,6 +4330,9 @@ Mitchell (Ben Browder) expresses hope that the Odyssey man (Fraser Aitcheson)age
 **Plot part 5 of 5 · Estimate ~53:19 to ~60:00**
 
 Mitchell (Ben Browder) remarks to his teammates that they've got the best jobs but Daniel (Michael Shanks) and Carter (Carmen Argenziano) don't share his joy with Carter stating that she's going to hit the shower while Daniel states he's going to find a doctor.
+
+> **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
+
 
 Only Teal'c (Christopher Judge) agrees with Mitchell, stating that they are indeed suitably employed.
 
@@ -4202,6 +4412,10 @@ As SG-1 go their separate ways, Mitchell stares at his gun and remarks that it w
 > **Mitchell:** What was what?
 
 > **Carter:** We're supposed to stay under the radar.
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** While investigating the nature of an addictive corn-like crop grown on an P6G-452, found by accident by SG-3, SG-1 gets into a firefight with members of the Lucian Alliance.
 
 ### Trivia
 
@@ -4357,6 +4571,8 @@ SG-1 prepare for a mission off-world, only for Major General Henry Landry (Beau 
 
 The team, together with the representatives Richard Woolsey (Robert Picardo) (US), Shen Xiaoyi (Tamlyn Tomita) (China), Jean LaPierre (France) and Russel Chapman (Andy Maton) (United Kingdom), visits the "Gamma Site", one of Earth's off-world bases where scientists are currently, among other things, interested in an alien bug called R-75. It is supposed to originate from the Priors as a new form of threat to worlds where the plague has been defeated, feeding on plants to destroy them completely.
 
+> **The Crisis** It is supposed to originate from the Priors as a new form of threat to worlds where the plague has been defeated, feeding on plants to destroy them completely.
+
 However the scientists discover soon that after being deprived of food, the bugs now start to feed on meat as well and that causes them to multiply at an alarming rate. Meanwhile, the Chinese representative complains that her country hasn't been given any of the technology which Stargate Command acquired, although they also signed the Gate Alliance Treaty. Meanwhile, Dr. Myers (Tony Alcantar) is bitten by one of the bugs which makes him ill, soon after he is taken back to Earth. However, before they can enter the Stargate a swarm of new reproduced bugs leaves Myer's body reducing it to only his clothes, and swarm the stargate room. Therefore, the room is sealed and SG-1 and the diplomatic team are locked down and can't return to Earth.
 
 Following emergency routine, SG-1 and the diplomats are sent to the surface and try to make their way to a research station, at which point they are attacked by the bugs, who escaped the base and burrowed through the earth. Although one soldier is lost, the team retreats to a cave; the bugs are unable to burrow up from underneath, and the team is able to use gunfire to hold the entrance.
@@ -4365,7 +4581,16 @@ Following emergency routine, SG-1 and the diplomats are sent to the surface and 
 
 Meanwhile, on Earth, the SGC is partially aware of the situation. Since they believe all people at the Gamma Site are dead, General Landry (Beau Bridges) sends the Odyssey to the planet with instructions to destroy the bugs from orbit "As per Protocol CR-91."
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 Back on the planet Dr. Daniel Jackson (Michael Shanks) and Shen Xiaoyi (Tamlyn Tomita) again argue about China's position in the Stargate program while another soldier is killed by the bugs. Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder) and Teal'c (Christopher Judge) decide to try to get back to Gamma Site and get a F-302 fighter-interceptor fighter to retreat far off but find out that the base was destroyed by its self-destruct system. Retreating back to the cave their only hope now lies with the Odyssey. The only problem is that the beacons SG-1 have won't work with the atmosphere (which has a strong ionosphere interference) and thus the Odyssey most likely would proceed with emergency protocol and poison the whole planet to kill the bugs.
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
 
 Thus SG-1 try to reach the research facility where Carter (Carmen Argenziano) would be able to send a signal to the Odyssey to pick them up. They reach the research station, but must hold off the bugs until the Odyssey can pick up the signal. This task is done by Mitchell, Daniel and Teal'c, while Lt. Colonel Samantha Carter (Amanda Tapping) prepares the signal. After a desperate holding action, the plan succeeds and the team and the diplomats are beamed up to the Odyssey just as they run out of ammunition and the bugs flood the base. Despite the disaster, the IOA deems that the incident was beyond anybody's control, and decides to continue funding the Stargate program. However, Landry informs SG-1 that two other planets were attacked by the bugs.
 
@@ -4433,6 +4658,10 @@ Thus SG-1 try to reach the research facility where Carter (Carmen Argenziano) wo
 > **Jackson:** (in Mandarin) Not as good as your English.
 
 > **Shen:** (in Mandarin) It shows. (about Mitchell) You're bringing him along?
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** Landry then reveals that their new assignment is to "babysit" a group of foreign diplomats of the International Oversight Advisory, which is currently funding most of the Stargate program.
 
 ### Trivia
 
@@ -4595,11 +4824,22 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Arthur's_Mant
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~39:44**
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) has been trying for weeks to find a way to access an Ancient device found in Merlin's cave in "Avalon", so far without success. Just as Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder) joins her to offer some breakfast, she manages to access the device, shifting them both into an alternate dimension. After their attempt to contact Dr. Daniel Jackson (Michael Shanks) fails (they expected him to have the ability to see them, as he had experienced something very similar in a previous episode - "crystal Skull"), they wait for the base personnel to detect them. Meanwhile, the SGC learns that the Sodan homeworld has been attacked and, as Mitchell is missing, Teal'c (Christopher Judge) takes SG-12 to find out what happened.
 
 On the base, Daniel finds out, by comparing security camera footage, that the device must be responsible for his colleagues' disappearance. At first Dr. Bill Lee (Bill Dow) believes they have been miniaturized, but that theory is quickly abandoned. Daniel is reminded of the device that shifted him years ago when he hears that this device emits lepton radiation as well. He goes to study the manuscripts from Merlin's cave and discovers that Mitchell and Carter have been shifted much as he was. However, the device exists in both dimensions, so they begin to communicate by pressing buttons on the device.
 
 Meanwhile, on the Sodan homeworld, Teal'c learns that Volnek (Jarvis W. George) (a Jaffa nearly mortally wounded by Mitchell in "Babylon") had been rendered ill and then driven mad by a Prior (Morris Chapdelaine). Volnek went on to kill all villagers except for the chief, Haikon (Tony Todd), who is badly wounded. He survives when a member of Teal'c's squad administers Tretonin to compensate for the murder of his symbiote (Volnek struck at the typical Jaffa weak spot when engaging the villagers). Haikon reveals that Volnek is using a Sodan cloak, and Teal'c decides to use one himself in order to find Volnek. He is unable to kill Volnek, who simply rises to his feet despite being repeatedly struck down by either staff blasts or Tau'ri weaponry.
+
+> **The Crisis** Volnek went on to kill all villagers except for the chief, Haikon, who is badly wounded.
 
 In the meantime, Major General Henry Landry (Beau Bridges) sends SG-3 and SG-22 to support Teal'c's team when he does not report in; Mitchell, still invisible and intangible to the rest of the base, decides to tag along to help. Volnek, apparently retaining some measure of intelligence despite his madness, has disabled the Eye of the Gods to reach the Stargate from their lofty mountain village and has trapped Teal'c and SG-12 with him. Mitchell discovers that while Teal'c and Volnek are cloaked, Mitchell is visible and audible, yet intangible to them both. Mitchell and Teal'c cooperate to lure Volnek into an explosive trap, using A-M18A1 Claymore mines that will hopefully completely obliterate his body.
 
@@ -4833,7 +5073,16 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Crusade/Trans
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~33:38**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Vala Mal Doran:** Vala Mal Doran: Vala Mal Doran: former host to the Goa'uld Qetesh, con artist, thief, and — against every instinct — a member of SG-1.
+
+
 A very pregnant Vala Mal Doran (Claudia Black) makes contact with Stargate Command, using the Long-range communication device to speak through Dr. Daniel Jackson (Michael Shanks). She tells the surprised SG-1 what happened to her after the Battle of Kallana. She materialised on an Ori homeworld in their galaxy - how, she does not know - and awakened in the bed of the man who found her, who thought that she was a gift from the gods. She learned that the town where he lives is one of dozens building ships and providing troops for the Ori invasion fleet. To stay undercover, she decided to take a role as homemaker to the crippled Tomin (Tim Guinee), the man who found her. When she learned of her inexplicable pregnancy, she quickly married Tomin to make him think it was his. However Vala had no clue who the father really was since she'd had no relations with anyone. She later found out that the child is in fact "the will of the Ori."
+
+> **Backstory: Earth:** Earth: Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command.
+
 
 Meanwhile, on Earth, Colonel Chekov informs Major General Henry Landry (Beau Bridges) that Russia has no interest in participating in the Stargate program, and plans to let their agreement with the United States of America expire. This means that Russia gets the Stargate back, as they had only loaned it to the USA. Russia apparently has the backup of China on this move.
 
@@ -4846,6 +5095,8 @@ In the meantime, on Earth, Landry finds out that the Russians do not really want
 surrounded by Ori followers.]] Meanwhile, on the Ori homeworld, a Prior (Doug Abrahams) visits Tomin (Tim Guinee) and informs him that the same ailment he was born with, and which he had recently healed him from, had also made it impossible for Tomin to father a child. When he asks if his wife has therefore deceived him, he is told by the Prior that the child is the will of the Ori and that he will be rewarded for going along with it. Upstairs Vala (Claudia Black) overhears that her pregnancy is indeed 'immaculate' as she suspected/feared, and that the Ori are responsible.
 
 When the day comes for the priors to bless the ships, Vala begs Tomin to stay with her instead of going to the ceremony, because she has "a bad feeling", but he refuses. Later, Seevis (Michael Ironside)' sabotage plan fails and nothing happens, although Vala is not sure whether it was the priors or the Ori who stopped it. In either case, the Ori are aware of the planned sabotage, and send Tomin to kill Seevis. Tomin kills both him and Denya (Daniella Evangelista), and destroys the communication device, disrupting the communication between Vala and Daniel (Michael Shanks). She somehow manages to persuade Tomin that she was not part of the conspiracy, that Seevis had forced her into using the communication stones, and that she will accompany him on his crusade against the nonbelievers.
+
+> **The Crisis** Tomin kills both him and Denya, and destroys the communication device, disrupting the communication between Vala and Daniel.
 
 On Earth, the SGC realize the communication has been severed and decide to do everything possible to find out where the Ori have built their second Supergate. SG-1 decides to search for Merlin's weapon which is able to kill ascended beings. With the Ori gone, their followers would no longer see them as gods, and the crusade would be unimportant.
 
@@ -5112,7 +5363,15 @@ arrives at Camelot in search of Merlin's (Matthew Walker) weapon]] SG-1 has trav
 
 After some inquiries, during which they learn that Merlin is not remembered fondly in the town, SG-1 discovers that Merlin built a library in Camelot, but that it is protected by a powerful curse: the Black Knight (Nicholas Harrison), which SG-1 assumes is a holographic guard (John Sampson)ian similar to the one located in the Avalon cave.
 
+> **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 Still persistent on finding the weapon, Dr. Daniel Jackson (Michael Shanks) convinces the village historian, Antonius (David Thomson), to help them enter the library. Once inside, they spend some time going through the collected books without result. When Lt. Colonel Cameron Mitchell (Ben Browder) (Ben Browder) finds a secret passage, which leads to a chamber containing an Ancient control panel, Antonius decides to leave, saying they have tempted fate enough for one night. When he arrives in his home, he is attacked and killed by the black knight.
+
+> **The Crisis** When he arrives in his home, he is attacked and killed by the black knight.
 
 The village leader, Meurik, discovers that the five of them had entered the library, and demands that SG-1 leave the village. Jackson realizes that Merlin designed this Black Knight to attack the village specifically to generate this type of reaction. If the Knight only killed those in Merlin's library, there would always be someone else willing to risk it. By having the Knight kill someone in the village, the entire town would try to prevent anyone entering the library.
 
@@ -5129,6 +5388,9 @@ Nonetheless, Daniel (Michael Shanks) and Mitchell (Ben Browder) return to Camelo
 **Plot part 3 of 6 · Estimate ~26:42 to ~44:16**
 
 Since the villagers remain unhappy with SG-1, the Odyssey beams them directly into Merlin's library, where Daniel (Michael Shanks) searches for the means to deactivate the knight hologram. His first attempts are unsuccessful, and the knight again appears in the village. Mitchell (Ben Browder) attempts to fight it, but does not fare well - even after a local girl, Valencia (Katharine Isabelle), manages to draw the sword from the stone and gives it to him. Eventually, though Daniel does manage to make a room full of treasure appear, along with a hologram of Merlin (Matthew Walker), he shoots the device's control crystal in order to stop the knight.
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
 
 Supergate]] A large Jaffa fleet has already assembled at the Supergate by the time the Odyssey arrives; Teal'c (Christopher Judge) immediately transfers to the nearest Jaffa vessel, saying only that he intends to enlist "some much-needed allies." Soon afterward, an Asgard ship drops out of hyperspace, delivering Kvasir (Trevor Devall) to the Odyssey. There, he and Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) search to find a way to activate the Supergate, and prevent the Ori from dialing in.
 
@@ -5229,6 +5491,10 @@ Meanwhile, on board one of the Ori warships, Vala Mal Doran (Claudia Black) is s
 > **Carter:** We've managed to locate the dialing control crystals on one particular section of the gate. Now Kvasir's already programmed a replacement crystal, so it's just a matter of somebody getting out there and installing it.
 
 > **Emerson:** And I suppose you'd like to volunteer.
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** Meanwhile, Teal'c flies an unmarked Tel'tak into Lucian Alliance territory, where he is captured and brought before Netan.
 
 ### Trivia
 

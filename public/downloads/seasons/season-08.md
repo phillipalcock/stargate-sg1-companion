@@ -101,7 +101,16 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/New_Order,_Pa
 
 **Plot part 1 of 4 · Estimate ~0:00 to ~21:05**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 At Stargate Command Dr. Daniel Jackson (Michael Shanks) plans to go to Antarctica but then Dr. Elizabeth Weir (Torri Higginson) enters and tells him that the talks stalled again. He gets frustrated about the situation but tells her to call him "Daniel" as she leaves. She later talks with SG-1 and its members protest that they are not allowed to use the Stargate. She tells them that they can't use it because they want to show their goodwill to the world. Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) then proposes using the modified Tel'tak to get to Othala to contact the Asgard, who could help Colonel Jack O'Neill (Richard Dean Anderson). However Weir denies that request since they perhaps need that ship in the future to fend off the Goa'uld and because the engines could burn out on the flight.
+
+> **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
+
 
 Later Carter talks with Weir privately and asks her to reconsider her request but she denies. However, when Carter threatens to refuse to work on the modified cargo ship, she gets the allowance. Carter then talks with Teal'c (Christopher Judge) about their flight and when Daniel enters, he is informed that he has to stay because if the two fail he would be the only one left to help O'Neill.
 
@@ -114,6 +123,8 @@ At the SGC, Daniel again talks with Weir about the talks between the nations whe
 Meanwhile, Carter (Carmen Argenziano) and Teal'c (Christopher Judge) reach Hala but find that Hala's sun has become a Black hole and that their engines have burned out. They are unable to break free from the gravitational forces of the black hole.
 
 They try transferring shield power to the engines without effect; the hull breaks apart and as that happens, they are beamed out by Thor (Michael Shanks). He informs them that the Asgard collapsed the sun to create a black hole to permanently destroy the Replicators on Hala. They estimated that it would take the Human-form Replicators two years to reach the Time dilation device used to trap them, so a more permanent solution was devised. As they talk a large block of Replicators, who have reversed the time dilation device to speed time and their own evolution, form a ship using the energy and matter from the accretion disk of the black hole and escape just before crossing the event horizon, heading towards Thor's ship. They try to escape but the Replicators fire a Replicator-infested projectile on them and board the ship.
+
+> **The Crisis** He informs them that the Asgard collapsed the sun to create a black hole to permanently destroy the Replicators on Hala.
 
 While Carter and Teal'c start to destroy the Replicators, Carter is beamed away by the Replicator ship, which then enters hyperspace.
 
@@ -202,6 +213,12 @@ TO BE CONTINUED...
 > **Jackson:** He wants to arrange a meeting for the purpose of negotiating a treaty.
 
 > **Weir:** A Goa'uld wants to arrange a treaty with us?
+
+### Sidelines in this episode
+
+- **Humanity and machines:** He informs them that the Asgard collapsed the sun to create a black hole to permanently destroy the Replicators on Hala.
+
+- **Diplomacy versus force:** Weir is then authorized by President Henry Hayes to start negotiations and Daniel informs her about the System Lords, their behavior and their representatives, especially Lord Yu.
 
 ### Trivia
 
@@ -407,7 +424,16 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/New_Order,_Pa
 
 **Plot part 1 of 4 · Estimate ~0:00 to ~24:37**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 Thor (Michael Shanks) is informed by Penegal (Michael Shanks) of the Asgard High Council that several Replicator blocks rained down on Orilla and started to infest Asgard systems needed to save the minds and cloned bodies of the Asgard. And the Asgard aren't able to evacuate their new home. In the meantime the Prometheus manned by Colonel Lionel Pendergast (Barclay Hope) waits in Earth orbit on the Ha'tak but it turns out that the ship is in fact Thor's ship and they are greeted by Teal'c (Christopher Judge). At Stargate Command Dr. Daniel Jackson (Michael Shanks) informs the System Lords that their ship was destroyed by Ba'al (Cliff Simon) and he is suddenly beamed aboard Thor's ship, the Daniel Jackson. After he is greeted Thor beams up Colonel Jack O'Neill (Richard Dean Anderson), whose Ancient-knowledge would be the key to destroy the Replicators.
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
 
 Meanwhile, Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) wakes up in a bed and it turns out that she is in a large farmhouse in Montana. She is greeted by Pete Shanahan (David DeLuise) but doesn't believe that this all is real. However Pete tells her that she left SGC a year ago due to mental stress and after some time she finally agrees to eat something. After a meal she says that she still does not believe that this is real which makes Pete angry. Finally Pete transforms into Fifth (G. Patrick Currie) who tells her that he loves her. She however tells him that she can't love him back so he threatens to make her very unhappy.
 
@@ -420,6 +446,8 @@ At SGC Dr. Elizabeth Weir (Torri Higginson) visits Yu's First Prime Oshu (Kevan 
 While Thor (Michael Shanks) still does research on the Ancient device he is contacted by Aegir (Michael Shanks), commander of the Valhalla, who tells him that they found the remains of a human-form Replicator in space, which Thor beams on board. He then tries to enter the Replicator communication network. Thanks to this they find out where Carter (Carmen Argenziano) is but then the human-form Replicator wakes up, repairs itself, resists beaming and takes control of the ship. The three humans’ fire on him but to no avail until O'Neill uses the Replicator disruptor to destroy the Replicator. Thanks to this new information Thor will be able to generate a large version of the weapon to destroy all Replicators on Orilla.
 
 In the meantime SG-1 beams down on the planet to rescue Carter. They are quickly attacked by Replicators which they start to destroy until Fifth (G. Patrick Currie) appears, who threatens to kill Carter. O'Neill is then contacted by Thor but suddenly all the Replicators start to move in one direction. SG-1 tries to destroy as much of them as possible until they see a massive Replicator ship in the form of a large spider. Meanwhile, Carter talks with Fifth, who tells her what is happening. She tries to talk some sense into him when suddenly the spider reveals itself to be a ship as well; it lifts off and immediately enters hyperspace. Afterward, Thor activates the massive disruptor which destroys all remaining Replicators on the planet. He then detects another life sign in the proximity of the three humans and it turns out to be Carter. So SG-1 is finally reunited.
+
+> **The Crisis** They are quickly attacked by Replicators which they start to destroy until Fifth appears, who threatens to kill Carter.
 
 Some time later O'Neill visits Weir (Torri Higginson) who tells him that she will supervise the Antarctic outpost. She also tells him that Major General George S. Hammond (Don S. Davis) will be the new director of the new unofficial Department of "Homeworld Security" and that the new commander of SGC will be Brigadier General Jack O'Neill (Richard Dean Anderson) since The Pentagon believes he's perfect for the job.
 
@@ -515,6 +543,10 @@ On the Replicator ship which is traveling through space, Fifth (G. Patrick Curri
 > **Thor:** Your mind has been interfaced with the Daniel Jackson.
 
 > **Jackson:** What?!
+
+### Sidelines in this episode
+
+- **Humanity and machines:** Thor is informed by Penegal of the Asgard High Council that several Replicator blocks rained down on Orilla and started to infest Asgard systems needed to save the minds and cloned bodies of the Asgard.
 
 ### Trivia
 
@@ -667,9 +699,20 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lockdown/Tran
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~49:32**
 
+> **Backstory: Anubis:** Anubis: Anubis, the half-ascended System Lord exiled by the others a thousand years ago, returned with Ancient knowledge no Goa'uld should have.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 .]] Several months after the destruction of Anubis (David Palffy)' fleet, Stargate Command gets a new member in the form of the Russian Colonel Alexi Vaselov (Gavin Hood), who promptly asks Brigadier General Jack O'Neill (Richard Dean Anderson) for a place on SG-1. After the General rejects this request Vaselov talks with Dr. Daniel Jackson (Michael Shanks) about this but suddenly collapses. When he wakes up again he doesn't remember anything since he was in Russia and his body shows signs of extensive viral damage. O'Neill orders the base to be shut off but Daniel, who wants to leave on a mission with SG-11, takes offense at being stopped and suddenly takes a weapon and nearest team member hostage, then shoots two gate guards before he is stopped by O'Neill and Teal'c (Christopher Judge).
 
 Meanwhile, Vaselov remembers that he felt like being trapped in his own body and he blames himself for what has happened. It is also found out that Russian Cosmonaut Anatole Konstantinov (Arvydas Lebeliunas) from the International Space Station died a week after returning to Russia, exhibiting the same symptoms as Vaselov. Later Daniel wakes up and on being questioned he quickly remembers that he was taken over by Anubis. It turns out that the former System Lord, thanks to his half-ascended form as a dark spectre which was released when his body was destroyed, can jump from person to person. It is concluded that Anubis plans on leaving the base through the Stargate because he can't use his ascended powers, since this would alert the Ancients. In the meantime Anubis easily eludes capture, can not be contained, and can not be killed.
+
+> **The Crisis** In the meantime Anubis easily eludes capture, can not be contained, and can not be killed.
 
 SGC responds with a plan to prevent any one person or location to access and control the gate. The base is split into 3 sections using drop-down steel doors. The Stargate is in one section, the control room is relocated from the gate area into another section, and the room which controls the 'lockdown' is in the third. All staff are restricted to 1 section only, so Anubis would have to control two persons each in a different section, one to dial the gate and the other to pass through.
 
@@ -936,7 +979,16 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Zero_Hour/Tra
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~29:10**
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 Brigadier General Jack O'Neill (Richard Dean Anderson) arrives at Stargate Command in the morning and is greeted by MSgt. Walter Harriman (Gary Jones), who informs him about his schedule. After briefly talking to John Prior (Michael Ryan) about the security of the base, O'Neill enters his office where he is greeted by a man named Mark Gilmor. Harriman then introduces Gilmor as the General's new administrative aide and after some further discussion Harriman shows Gilmor his office. From there Gilmor makes a strange call telling someone that he is "in position" and that "he" (O'Neill) does not suspect a thing.
+
+> **Backstory: Ba'al:** Ba'al: Ba'al, the most pragmatic and charming of the System Lords, who survives the empire's fall by cloning himself and going into business.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 Later O'Neill talks with Harriman about the bunting for the President Henry Hayes's visit when suddenly Lt. General George S. Hammond (Don S. Davis) calls. After talking with him, O'Neill meets up with SG-1. Dr. Daniel Jackson (Michael Shanks) tells him that they found a planet which formerly belonged to Anubis (David Palffy) and which Ba'al (Cliff Simon) doesn't know about, and they hope to find something interesting there. Much to Lt. Colonel Samantha Carter's (Carmen Argenziano) (Amanda Tapping) disappointment, they have to stay on planet until the next day,
 
@@ -951,6 +1003,8 @@ On the next day O'Neill (Richard Dean Anderson) is again informed by Gilmor abou
 Later O'Neill wants to send Camulus through the gate but then stops because Lee shows him that the ZPM was manipulated and now is a powerful bomb. O'Neill confronts Camulus about this and the former System Lord confesses that he manipulated the ZPM. Afterwards O'Neill allows him to go through the gate with the tampered ZPM, with which he will kill Ba'al. However Ba'al doesn't send back SG-1.
 
 Later O'Neill continues to write the letter for Hammond (Don S. Davis) and later is called in the gate room, where all SG teams tell him that they trust him and will do what he wants. He thanks them and is about to leave the base, when suddenly the gate is activated. It is SG-1 who had been attacked by Jaffa and who reveal to him that they were not captured by Ba'al but instead were trapped in Anubis (David Palffy) secret base - Ba'al's troops were there looking for the base when SG-1 went missing. O'Neill then allows them to come through the gate even though they are under fire from Ba'al's troops. They inform him that they didn't find anything valuable in the base.
+
+> **The Crisis** It is SG-1 who had been attacked by Jaffa and who reveal to him that they were not captured by Ba'al but instead were trapped in Anubis secret base - Ba'al's troops were there looking for the base when SG-1...
 
 In the end O'Neill talks with Carter (Carmen Argenziano), who informs him that the tainted ZPM could be used as a powerful weapon but O'Neill then reveals to her that he gave Camulus the dead ZPM which they found first. Later Gilmor informs O'Neill that the President has arrived and also tells the General that he was ordered by the President to look over him. O'Neill reveals that Hammond already informed him, although he wasn't supposed to. Gilmor then tells him that he respects him and they both leave to greet the President.
 
@@ -1309,15 +1363,24 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Icon/Transcri
 
 **Plot part 1 of 6 · Estimate ~0:00 to ~11:19**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 unbandages an injured Daniel Jack (Richard Dean Anderson)son (Michael Shanks).]] Doctor Daniel Jackson wakes up badly injured, stranded off world on the planet Tegalus, which has a somewhat advanced civilization similar to Earth's in the 1940s. Jackson is being tended to by Leda (Amy Sloan), an attractive young woman, who is now unwrapping the bandages around his head. When she is done, the two can see each other with their own eyes for the first time. They are "many miles" from "the city" in the house that once belonged to Leda's uncle. Jackson later remembers that a terrible event happened, resulting in many deaths, and he believes that he was at fault for what had transpired over the previous months.
 
 Three months ago, in a city on Tegalus, a group of Tegalan tourists are being guided in a museum, to one of its most well know artifacts, "The Great Ring of Avidan" (the Stargate), which was discovered over 150 years ago on the Kirellian wastelands. Though they have yet to discover its purpose as a portal to other planets, they believed that it was made by ancient worshipers to honour their gods. The tour is cut short when the Stargate activates and a Mobile Analytic Laboratory Probe emerges through the event horizon, leaving the group in bewilderment. One tourist even asks if this is part of the exhibit.
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
 
 greet the visitors from Earth.]] Sometime later, SG-1, consisting of Jackson, Lieutenant Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) and Teal'c (Christopher Judge) step through to meet with the representatives of the Rand Protectorate, one of the two nations of Tegalus. The representatives include Commander Gareth (Timothy Webber) and his chief aide Jared Kane (Matthew Bennett). Carter begins by apologizing for startling the tourists, as this is the first time the Tau'ri encountered a civilization that viewed the Stargate as a museum piece. Kane also notes that the Tau'ri are also human (they have yet to discover that the Tegalan ancestors were themselves, from Earth). Gareth hopes an alliance can be formed and further understand the purpose of the Stargate, which Jackson notes is used as a cultural motif (necklaces with the Stargate symbol can be seen worn by some of the Tegalans); they previously believed that the device was a source of their gods' power, though not as many believe that now. It appears that the Tegalans are more secularized in the modern times. Despite this, Gareth shows some concerns that the Stargate's activation may cause a stir among the minority who still follow the old ways.
 
 Back in the present, Leda continues to tend to Jackson, who was sleeping. He wakes up and Leda hands him some medicine to help with the pain, although medicine is in such short supply. Leda gets up to leave Jackson alone, but Jackson wants her to stay.
 
 **Plot part 2 of 6 · Estimate ~11:19 to ~23:37**
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
 
 Two months ago, SG-1 are briefing Brigadier General Jack O'Neill (Richard Dean Anderson) at Stargate Command's Briefing Room on their progress with the representatives from the Caledonian Federation, the other of the two nations of Tegalus. Gareth (Timothy Webber) would not allow the team too much time to talk with the Caledonians due to security concerns. It turns out that both nations have been in a state of Cold War for several decades, and both sides have weapons capable of wiping each other out. Furthermore, there is a third element vying for power that has Jackson (Michael Shanks) more concerned; a group of religious fundamentalists led by a man named Soren (James Kidnie). The fundamentalists believe that life on their planet was created by ancient gods who would one day return to reward them for their faith, and the Stargate's activation seemed to have vindicated their beliefs. Before, the group were considered zealots, but now they will gain more support and followers. O'Neill admits that although the news is bad, it is not their problem.
 
@@ -1342,6 +1405,8 @@ On Tegalus, Jackson wanders outside the house and is held at gunpoint by an arme
 A few weeks ago, Jack (Richard Dean Anderson)son (Michael Shanks) returns to the bunker, but is stopped by Kane (Matthew Bennett), who tells him she should not be there. The rebels have controlled most of Rand's major cities and are closing in on the capital. In response, the Caledonians have readied their missiles in case Rand falls to Soren (James Kidnie) completely. Treydan speaks with Gareth (Timothy Webber) over the radio again, where Treydan learns that Rand's military is on the verge of mutiny, and the civil unrest is now turning to a civil war. Then, Gareth hears some disturbing news from Kane: Soren's forces have just gained control of one of Rand's missile deployment facilities. Gareth gets back to Treydan, who already knows about what happened. Treydan orders the Caledonian missiles to take off and target all of Rand's missile sites.
 
 In the present, Kane tells Jackson that Soren used the missile site to attack Caledonia, resulting in a full-scale war. In a matter of days, every city was leveled, and the majority of the survivors came from the rural areas. Soren used the chaos as an opportunity to gain control of the bunker. Jackson also learns that rather than Kane saving him, it was in fact him saving Kane.
+
+> **The Crisis** In the present, Kane tells Jackson that Soren used the missile site to attack Caledonia, resulting in a full-scale war.
 
 hold off Soren's forces.]] Back in the flashback, with the Caledonian missiles striking the city, Kane is ordered to escort Jackson back to the Stargate so he can return home. As they make their way out however, the doors to the entrance of the bunker are blown, preventing Jackson access to the Stargate. A contingent of Soren's forces storm it. In the resulting firefight, Kane is shot in the leg. Jackson helps him up and they make their way to an emergency hatch to the city. Once they are out, there is an explosion nearby, and they both take cover as a dust cloud envelops them.
 
@@ -1435,6 +1500,12 @@ Back at Stargate Command, Soren continues to talk about his gods, and how his pe
 > **Soren:** You are not the first to try to sway our beliefs, but I can assure you our faith is unshakeable.
 
 > **Jackson:** Jack? Nice to hear your voice.
+
+### Sidelines in this episode
+
+- **Power and what it does to people:** O'Neill and Teal'c then tell him that the gods he worships are not who he thinks them to be; should they return, they will "reward" their faith with enslavement.
+
+- **Diplomacy versus force:** Gareth hopes an alliance can be formed and further understand the purpose of the Stargate, which Jackson notes is used as a cultural motif (necklaces with the Stargate symbol can be seen worn by some of the Tegalans); they previously believed that...
 
 ### Trivia
 
@@ -1617,15 +1688,26 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avatar/Transc
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~27:34**
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 warrior invades Stargate Command, in what would turn out to be a simulation.]] Stargate Command is under attack by a Kull Warrior, one of Anubis (David Palffy)' super soldiers, who wreaks havoc in the Embarkation room and even kills Brigadier General Jack O'Neill (Richard Dean Anderson). However, Teal'c (Christopher Judge) is able to destroy him with a Kull disruptor from a fallen soldier. It then turns out that this attack was only a simulation. Using one of the Virtual reality pods from P7J-989 (seen in "The Gamekeeper"), modified by Dr. Bill Lee (Bill Dow), Teal'c is testing a program meant to simulate a security breach in the SGC. After completing the simulation, he comments on how easy it was compared to actual combat with a Kull Warrior, and volunteers to improve it by allowing it to learn from him while he runs through a scenario.
 
 Unfortunately, it absorbs a great deal from Teal'c's combat experiences, and Teal'c soon finds himself losing multiple times in a row. In addition to simply providing more skilled opponents, the game begins compounding previously encountered difficulties throughout the game. After he believes he has completed one objective, the program adds an additional objective, and even places multiple Kull Warriors into the scenario and provides one warrior with a Goa'uld cloaking device.
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
 
 In the real world, Teal'c is being shocked by electricity every time he is wounded in the game, simulating the injuries he is sustaining at the hands of the Anubis drones. Though each individual shock is rather minuscule (a safety feature designed to prevent the chair from killing its user prevents it from delivering individually lethal jolts) the cumulative effects begin to worry Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping). Over time Teal'c's adrenaline level rises, as well as his heart rate and blood pressure. If the program isn't stopped, Teal'c will eventually suffer a cardiac arrest and major organ failure. Within the game, Teal'c is progressively improving his style of play each time he has been killed, donning armor and more powerful weaponry when he had previously charged directly into battle.
 
 However, when he has planned an ambush for the Anubis drones and it finally seems that he and the simulated SGC personnel have the upper hand, the game adds another challenge and renders the Kull disruptor useless; negated by newer drone armor. He is again killed and, when the simulation begins again, the simulated Carter reveals that she has been working on a new device to counter such armor, providing Teal'c with the ability to again kill the Kull Warriors. Unfortunately, when it seems that they have won the next round and eliminated all Anubis warriors, the base self-destruct is activated and the game reset. In the next round, although he begins the game by having Carter deactivate the self-destruct, he is unable to eliminate all the Anubis drones. After a fierce hand-to-hand struggle with the third Warrior, he decides it is time to end the simulation.
 
+> **The Crisis** He is again killed and, when the simulation begins again, the simulated Carter reveals that she has been working on a new device to counter such armor, providing Teal'c with the ability to again kill the Kull Warriors.
+
 **Plot part 2 of 3 · Estimate ~27:34 to ~58:41**
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 Unfortunately, the fail-safe built into the game designed to allow a player to quit at any time, activated when the base elevator is taken to the surface of Cheyenne Mountain, instead simply resets the game. The game, which has been learning from Teal'c (Christopher Judge) the entire time, has determined that if this were a real situation (Teal'c wanted it to be as real as possible), Teal'c would never quit under any circumstances. In the next round, instead of the base self-destruct, a Naquadah generator overloads and Dr. Daniel Jackson (Michael Shanks) is revealed to be a Goa'uld, yet another obstacle that the game introduced when it seemed that Teal'c had overcome all the others. Eventually, the constant battles, frequent deaths, and seemingly never ending supply of new challenges overwhelms Teal'c, who simply gives up playing the game, sitting against a base wall and letting the Anubis (David Palffy) drones repeatedly destroy the base unopposed.
 
@@ -1903,9 +1985,18 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Affinity/Tran
 
 On a city street an incident involving several thugs and a man with whom they are trying to pick a fight occurs. As one of them threatens another driver he is suddenly stopped by Teal'c (Christopher Judge), who demands that they resolve the incident legally. The thugs refuse and try to attack Teal'c, and are subsequently easily dispatched.
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 After the incident, back at Stargate Command, Colonel Richard Kendrick (Michael Rogers) comes into Brigadier General Jack O'Neill's (Richard Dean Anderson) office. He is displeased with Teal'c's recent behavior. He believes that Teal'c may become a threat to the Stargate Program's secrecy.
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 Dr. Daniel Jackson (Michael Shanks) visits Teal'c in his apartments. He is worried that Teal'c attracts too much attention to himself with his habit of intervening in conflicts outside of the SGC. During Daniel's visit Krista James (Erica Durance), a neighbor of Teal'c's in his apartment complex, shows up. She asks Teal'c for help with her plumbing. Before leaving them alone, Daniel says that there are exceptions to every rule.
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
 
 In a park, Pete Shanahan (David DeLuise) and Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) meet. Pete tells her that he has asked for reassignment to Colorado Springs and proposes to her.
 
@@ -1936,6 +2027,8 @@ Daniel (Michael Shanks), while working in his office, suddenly has a message app
 Meanwhile, Pete and Sam start their own investigation into Doug's death. They realize that Teal'c was most likely framed and discover that someone had Teal'c under surveillance from an apartment building that is directly across from Teal'c's. Pete explains that whomever it was, they cleaned up the place of all evidence. Sam thinks that their investigation is over since they don't have any way to find out more information. However, Pete tells her that they need to find a nearby pizzeria, because the people spying on Teal'c probably ordered food from them. Daniel, at the same time, attends a meeting with a man about the translation. He is threatened with snipers and the man forces Daniel to come with him.
 
 Sam tells Teal'c what she and Pete have discovered. They find out about a new client who may be a suspect in the case. Daniel, who is being transported and held hostage in a van, discovers that the people who kidnapped him and framed Teal'c are former NID agents who call themselves The Trust. He also discovers that Doug was killed by Krista in self-defense using a method taught to her by Teal'c.
+
+> **The Crisis** Daniel, who is being transported and held hostage in a van, discovers that the people who kidnapped him and framed Teal'c are former NID agents who call themselves The Trust.
 
 Pete finds information about the car of the kidnappers and relays the information to Sam. The Trust agents bring Daniel to an abandoned warehouse and threaten to kill Krista in order to force Daniel to translate the symbols. Using the GPS in the rental car of the Trust, SGC manages to locate them. The Trust agent stuns Daniel and Krista with a Zat and disappears with a beam transporter a moment before the assault team breaches the warehouse.
 
@@ -2173,11 +2266,22 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Covenant/Tran
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~45:51**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 Alec Colson (Charles Shaughnessy), a wealthy and veritable aerospace entrepreneur, claims to the world he possesses evidence of extraterrestrial life, effectively exposing Stargate Command's various exploits over the years. He gives the United States of America 24 hours to reveal the truth, or he will. Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) and Dr. Daniel Jackson (Michael Shanks) visit him, and he shows them photographs of Anubis (David Palffy)' fleet exiting hyperspace and the Prometheus during the Battle of Antarctica. He warns them he has more evidence, and refuses to back down.
 
 ]] The next day, he produces an Asgard at a press conference. The team discovers that Colson Industries was one of the many tech companies that the SGC contracted to work on back-engineering alien technology, and that he was a key member in the production of the F-302 fighter-interceptor. As part of the SGC effort to sequence Asgard DNA, one of the subsidiary companies under Colson's direction was contracted for the work; after performing the process for the SGC, the company proceeded to secretly clone the Asgard, which was then presented in the press release.
 
+> **Backstory: Thor:** Thor: Thor, Supreme Commander of the Asgard fleet and Earth's greatest alien ally, the original behind Norse mythology's god of thunder.
+
+
 sitting in O'Neill's office, waiting to meet the president]] Meanwhile, Colson is contemplating releasing information about Anubis' attack on Earth when suddenly the Asgard clone and all of the cloning equipment are beamed out, much to the surprise of his staff. Carter goes to Julia Donovan's (Kendall Cross) set insinuating Colson's materials are all realistic holograms, complete with a holo of Thor (Michael Shanks) claiming it is merely a projection. The real Thor had arrived on Earth to take all the Asgard materials, as well as to meet the US President with General O'Neill (Richard Dean Anderson). O'Neill suggests getting "something nice" for the President, like installing an Asgard hyperdrive on the Prometheus, while Thor promises to discuss it with the Asgard High Council.
+
+> **The Crisis** sitting in O'Neill's office, waiting to meet the president Meanwhile, Colson is contemplating releasing information about Anubis' attack on Earth when suddenly the Asgard clone and all of the cloning equipment are beamed out, much to the surprise of his...
 
 In response to the theft of his assets Colson prepares to fly to Washington, though the plane nearly crashes, and evidence of deliberate sabotage comes to light. Back in his office Colson decides to release everything they still have, but is beamed out and transported into the SGC conference room. From there, Carter exposes him to the Stargate Program, takes him to the Alpha Site, and lets him fly an F-302, all to persuade him to not reveal the truth. The plan backfires, however, and Colson is even more emboldened to tell his story.
 
@@ -2440,9 +2544,18 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Sacrifices/Tr
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~15:43**
 
+> **Backstory: Bra'tac:** Bra'tac: Bra'tac of Chulak, Jaffa master and Teal'c's mentor, the rebellion's elder statesman at well over 130 years old.
+
+
 Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) return from a visit with the Hak'tyl Resistance, the former in a foul mood. He has just discovered that Rya'c (Neil Denis) is in love and has pledged to marry a young Hak'tyl woman in three days time. Teal'c not only believes that he is far too young, but is also angered by not being consulted by Rya'c first.
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 Ishta (Jolene Blalock) arrives through the Stargate with urgent news: Hak'tyl may be compromised. She requests that haste be made to locate a new world for her people before Moloc (Royston Innes) finds out about the resistance. In the interim, Brigadier General Jack O'Neill (Richard Dean Anderson) agrees for their entire population to take up temporary residence at Stargate Command
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 Rya'c and Kar'yn (Mercedes de la Zerda), his bride-to-be, arrive with the scores of Hak'tyl, announcing to Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) and Dr. Daniel Jackson (Michael Shanks) that relocation will not change their wedding plans: they intend to marry among friends at the base.
 
@@ -2461,6 +2574,8 @@ As night falls, the three warriors spy on Moloc's encampment. It is not yet know
 **Plot part 3 of 3 · Estimate ~34:23 to ~60:00**
 
 When daylight comes Aron (Jeff Judge) wakes Teal'c (Christopher Judge) and asks where Ishta (Jolene Blalock) has gone. But it is too late. She has been captured and now faces Moloc (Royston Innes). Aron believes Teal'c is weak for carrying feelings for Ishta and wants to take Moloc immediately. To insure that he cannot betray him, Teal'c shoots him with a Zat'nik'tel and takes his staff weapon.
+
+> **The Crisis** She has been captured and now faces Moloc.
 
 While Ishta is tortured by Moloc's hand device, S.G.C. makes plans to send an Unmanned Aerial Vehicle to the planet to drop Tretonin for Teal'c and target the Jaffa (Dan Payne) back at the Stargate. However, it is shot from the sky, five hundred meters from Teal'c's location. He gathers the tretonin upon arrival, but it is soon obvious that he has been tracked by the Imperial Guard, and he doesn't have time to take it. After a failed attempt to convince the guards to join the fight for freedom, Aron arrives and takes out three Jaffa. Teal'c also grabs a weapon, injects himself with the tretonin, and together they fight off the remaining guards. Teal'c thanks Aron, and they continue toward the Stargate.
 
@@ -2732,6 +2847,12 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Endgame/Trans
 
 **Plot part 1 of 5 · Estimate ~0:00 to ~15:10**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 When the Stargate disappears from the Embarkation room in Stargate Command, Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) and Dr. Daniel Jack (Richard Dean Anderson)son (Michael Shanks) investigate while Teal'c (Christopher Judge) is on an offworld mission to negotiate with rebel Jaffa (Ryan Booth).
 
 Having received a "Do Not Proceed" response to his IDC, Teal'c travels to the Alpha site, where he discovers that they can't contact Earth either. Teal'c decides to return to P4S-161 to get a Jaffa Tel'tak to travel back to Earth. But when he arrives, he finds an entire Jaffa army lying dead without a mark on their bodies.
@@ -2739,6 +2860,8 @@ Having received a "Do Not Proceed" response to his IDC, Teal'c travels to the Al
 Daniel and Carter trace the adapted Asgard beams to a warehouse and make a shocking discovery. The warehouse contains missiles and a . When investigating the warehouse they are attacked by a member of The Trust and a number of the nerve gas capsules are smashed. Daniel and Carter believe death to be only a matter of seconds away and are shocked when they remain alive.
 
 At the Alpha site, Teal'c and other Jaffa are outraged by the attack and believe it must be the work of the Tok'ra using the Symbiote poison. Colonel Ben Pierce (Rob Lee) points out that the start of attacks coincided with the Earth's Stargate going offline. Teal'c and rebel Jaffa M'zel (Mark Gibbon) decide to seek out a nearby Tok'ra on a deep cover mission to find out what is going on.
+
+> **The Crisis** At the Alpha site, Teal'c and other Jaffa are outraged by the attack and believe it must be the work of the Tok'ra using the Symbiote poison.
 
 **Plot part 2 of 5 · Estimate ~15:10 to ~32:34**
 
@@ -2755,6 +2878,9 @@ Daniel interrogates Bricksdale and he only breaks when Daniel informs him that t
 Carter (Carmen Argenziano) awakes to find the Trust preparing to fire a nerve gas missile at another planet. She argues with them about the morality of their actions stating that millions of innocent Jaffa (Ryan Booth) will die. The Trust do not accept her argument and press on with their attack.
 
 While arguing with the Tok'ra about the attacks, a rocket engine can be heard in the background. Teal'c (Christopher Judge) immediately realizes that they are under attack from the anti-Goa'uld weapon but he is prevented from leaving... and then suddenly is the only one left alive on the planet.
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
 
 Daniel (Michael Shanks) prepares to beam up to the vessel and argues with Brigadier General Jack O'Neill (Richard Dean Anderson) about his plan. O'Neill considers the idea insane and Daniel wonders out loud where he learned to consider insane plans from. The Prometheus begins to search for the Goa'uld vessel.
 
@@ -2853,6 +2979,10 @@ The Stargate is returned to its rightful position and devices are placed around 
 > **Jackson:** Is it just me or does that look like an Asgard beam.
 
 > **Carter:** It does. Which makes no sense. Why would they take our Gate?
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** Daniel Jackson investigate while Teal'c is on an offworld mission to negotiate with rebel Jaffa.
 
 ### Trivia
 
@@ -3010,6 +3140,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Gemini/Transc
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~35:37**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) and Dr. Daniel Jackson (Michael Shanks) walk through a level of the SGC, discussing the Prometheus ' new assignment which is to go to find the lost Atlantis expedition. Jackson wants to go but Carter reveals that Brigadier General Jack O'Neill (Richard Dean Anderson) has turned down Jackson's request yet again with Carter quoting that O'Neill's exact words were "Over my dead body".
 
 As soon as Jackson has gone into the elevator, Stargate Command receives an unscheduled off world activation, and with it an old IDC that had been used by Carter. Then comes the message, "SEND M.A.L.P.," and when one is sent through, it reveals a second Carter. She identifies herself as a Human-form Replicator, designed by Fifth (G. Patrick Currie) with all of Carter's memories and thoughts. Her message is urgent: Fifth has discovered a way to overcome the Replicator disruptor O'Neill designed while he had the Ancient Repository of knowledge downloaded into his brain. The replicator version of Carter has rebelled against Fifth and offers her assistance in altering the weapon to work again.
@@ -3023,6 +3162,8 @@ To get an insight into what happened, Replicator Carter reluctantly probes the r
 After connecting to the Replicator collective, Replicator Carter (Carmen Argenziano) downloaded the cipher and after experimenting with the disruptor, they adjust the weapon and launch a Replicator disruptor satellite.
 
 However, it is eventually revealed that Fifth (G. Patrick Currie) had no immunity to the weapon, and in fact he had sent her to study the weapon and develop the very cipher she claimed to be trying to defeat. She destroys Fifth with the disruptor satellite that had worked all along and makes her way to the Stargate.
+
+> **The Crisis** She destroys Fifth with the disruptor satellite that had worked all along and makes her way to the Stargate.
 
 After taking out the guards, she begins dialing the Stargate. Teal'c (Christopher Judge) attempts to stop her but she deactivates the nanites in her own left arm Teal'c is holding and she escapes through the Stargate while the arm itself dissolves into nanites.
 
@@ -3084,6 +3225,10 @@ Later, in the lab, Jack (Richard Dean Anderson) and Teal'c try to assure Carter 
 > **Carter:** ...and we need the Asgard to send us a disruptor satellite as soon as possible.
 
 > **Fifth:** Why?
+
+### Sidelines in this episode
+
+- **Humanity and machines:** She identifies herself as a Human-form Replicator, designed by Fifth with all of Carter's memories and thoughts.
 
 ### Trivia
 
@@ -3257,7 +3402,16 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Prometheus_Un
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~19:55**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 Dr. Daniel Jackson (Michael Shanks) and Brigadier General Jack O'Neill (Richard Dean Anderson) are arguing about whether or not Daniel can go on the upcoming mission to Atlantis. Daniel wants to go but Jack refuses, stating that he needs Daniel right here.
+
+> **Backstory: Walter Harriman:** Walter Harriman: Master Sergeant Walter Harriman, the SGC's gate technician, the calm voice announcing every chevron encoded and locked.
+
 
 They're surprised to find Lt. General George (Don S. Davis) S. Hammond (Don S. Davis) in O'Neill's office chair. On noting that he's missed it, O'Neill hopes he means he's returning to command the SGC, but Hammond dashes those hopes by clarifying that it's the actual chair he's missed and will be taking it for himself back to Homeworld Command (O'Neill can requisition a new one). As for Atlantis, he solves the issue by telling O'Neill that Daniel will in fact be taking part in the mission, as Hammond himself is going to be in command of the Prometheus, and therefore, the mission. MSgt. Walter Harriman (Gary Jones) will also be going.
 
@@ -3274,6 +3428,8 @@ Daniel wakes up on the bridge of the Prometheus, tied up in the command chair. D
 arrives at its coordinates.]] Daniel puts Vala in the brig and returns to the bridge, but cannot figure out how to access the navigational controls. When she wakes up, he tries, unsuccessfully, to get her to tell him how to turn the ship around. When the ship arrives at the given coordinates, Daniel disembarks, only to find out that there are no refugees at all. Apparently, Vala instead planned to trade the Prometheus for a large quantity of refined, weapons-grade Naquadah. While Daniel attempts to explain the situation to Vala's trading partners (member (Brian McCaig)s of the Lucian Alliance), a pair of Death Glider begins strafing their position. Daniel Zats the two traders and returns to the Prometheus.
 
 Daniel is forced to allow Vala out of her cell so that she can fly the ship. They lift off, and attempt to go to hyperspace, but the hull has taken too much damage. They raise the shield and activate the automatic weaponry, but the shields soon fail when more Gliders and some Al'kesh arrive. As they are running out of ammunition, they notice that one of the Al'kesh is firing on the other ships. It proves to be the crew of the Prometheus. Daniel persuades Vala to unlock the Transportation rings, and the crew rings aboard.
+
+> **The Crisis** They raise the shield and activate the automatic weaponry, but the shields soon fail when more Gliders and some Al'kesh arrive.
 
 **Plot part 3 of 3 · Estimate ~53:26 to ~60:00**
 
@@ -3335,6 +3491,10 @@ Finally, it turns out that the Prometheus has sustained too much hull damage to 
 > **Jackson:** It's hard to.
 
 > **Jackson:** It's little strange, isn't it? See, that weapon I shot you with should have killed you. What's even stranger is you guys usually don't take prisoners either. I mean it's kind of kill first and... No, that's generally just about it. Just the killing.
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** While Daniel attempts to explain the situation to Vala's trading partners (members of the Lucian Alliance), a pair of Death Glider begins strafing their position.
 
 ### Trivia
 
@@ -3503,17 +3663,28 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Stargate_SG-1
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~24:25**
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 SG-1 receives intelligence that the Goa'uld are now beginning to return to previously abandoned planets with the intent to turn them into new strongholds and hideouts. Even worse, they discover that the System Lord Ares is preparing to invade the planet which former Colonel Harold Maybourne (Tom McBeath) has retired to. Brigadier General Jack O'Neill (Richard Dean Anderson) sends SG-1 to bring Maybourne back to Earth.
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
 
 Upon arriving at the planet, the team discover that Maybourne has been proclaimed 'King Arkhan the First', much to their chagrin. When Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) tries to bring Maybourne up to speed, he reveals that he already knows the Goa'uld are on their way. He shows them a set of stone pillars inscribed with Ancient writings, which appear to be a historical record of things that have yet to occur. Maybourne had already translated it, and had used the knowledge of the future to help the people of the planet. Most shocking of all is the prophecy that "the oppressors of old" - the Goa'uld - would return, and that a team of warriors - SG-1 - would save them and defeat the invaders.
 
 Carter says that SG-1 can't help and tells Maybourne that they have to take him back now. But Maybourne refuses to go; he enjoys living with the civilization here and is confident that the prophecy will be fulfilled.
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 Dr. Daniel Jackson's (Michael Shanks) and Teal'c's (Christopher Judge) further investigation of the surrounding forest turns up the most interesting find of all: a Puddle Jumper that seems to be capable of time travel. But the ship requires the pilot to have the ATA gene. The only person they know of who has the gene is General O'Neill.
 
 **Plot part 2 of 3 · Estimate ~24:25 to ~57:53**
 
 O'Neill (Richard Dean Anderson) arrives on the planet to much fanfare from Maybourne (Tom McBeath) and his minstrels, and proceeds to the ship after a tense reunion. Carter's (Carmen Argenziano) repair attempts fail, and O'Neill can't even get the ship off the ground. With no other options, Maybourne steps down as king and is forced to reveal to his people that he's not a prophet like he claimed, and that the prophecies are written on the pillars for all to read. He tells them all that they must leave or risk being killed or captured.
+
+> **The Crisis** He tells them all that they must leave or risk being killed or captured.
 
 and Jack in the Time Jumper]] But the townspeople refuse to accept Maybourne's resignation, saying that the prophecy will come true like all the others and holding other, non-prophecy related achievements (introducing irrigation, crop rotation, a new legal code) as examples of his great leadership. As a career bureaucrat and later a NID mole, Maybourne has always been a thief, a liar, a scoundrel; in short, an object of scorn, even by his supposed allies. But on this world, no matter how selfish his reasons, he has helped people, and been praised for that help. Maybourne is struck speechless by their loyalty, and the SGC team is struck just as speechless by the concept that Maybourne just might be a good man. O'Neill is too bewildered by the whole affair, and decides to pull out. However, it is too late; Ares's First Prime Trelak (Wayne Brady) and several Jaffa (Fraser Aitcheson) have arrived.
 
@@ -3753,9 +3924,18 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Full_Alert/Tr
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~23:05**
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
+> **Backstory: Robert Kinsey:** Robert Kinsey: Senator (later Vice President) Robert Kinsey, the Stargate program's most persistent political enemy, convinced it should be under his control or shut down.
+
+
 Brigadier General Jack O'Neill (Richard Dean Anderson) returns from shopping to find his door open. Inside, he finds former Vice President Robert Kinsey (Ronny Cox). He considers calling his friend, the sheriff, but Kinsey offers help to defeat The Trust.
 
 At Stargate Command, Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) proposes that Kinsey meet the Trust while they video and track him. At the Trust estate, Kinsey is shown something but interference blocks out first the video and then the audio so SG-1 storms the mansion only to find everyone gone.
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 Suspecting that the Trust is in their cloaked Al'kesh and taking precautions to avoid detection, Teal'c (Christopher Judge) is sent to the Prometheus, Carter works on a program to detect the Al'kesh and Dr. Daniel Jackson (Michael Shanks) is sent to Russia.
 
@@ -3764,6 +3944,8 @@ When Jackson arrives in Moscow, he meets his liaison officer - Captain Daria Vor
 **Plot part 2 of 3 · Estimate ~23:05 to ~56:12**
 
 Carter (Carmen Argenziano) theorizes that when the Trust were forced to flee the Solar system, they were captured by the Goa'uld, were given Goa'uld symbiotes and have been sent back to Earth to compromise the Russian President Yuri Mikhailov. The SGC receive word that Russia and China are preparing for nuclear war, on the assumption that the US government is wholly under Goa'uld control. This means if Earth annihilated itself, then the Goa'uld could come and take the Ancient outpost in Antarctica.
+
+> **The Crisis** Carter theorizes that when the Trust were forced to flee the Solar system, they were captured by the Goa'uld, were given Goa'uld symbiotes and have been sent back to Earth to compromise the Russian President Yuri Mikhailov.
 
 Jack (Richard Dean Anderson)son (Michael Shanks) interrogates Kinsey's Goa'uld and learns that he is working for the System Lords. (Though it is later revealed he was working for Baal as the Trust were targeting his territory and Daniel was most likely trying to goad the Goa'uld) When Russian troops interrupt, he beams out with Kinsey (Ronny Cox) to the Prometheus with Kinsey's Goa'uld stating that due to Daniel's little stunt, it will give the Russians positive confirmation that the American government is under control of the Goa'uld with the symbiote stating that they've convinced the Russians far more than Kinsey's Goa'uld ever could.
 
@@ -3980,9 +4162,18 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Citizen_Joe/T
 
 **Plot part 1 of 1 · Estimate ~0:00 to ~60:00**
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 The episode opens with Brigadier General Jack O'Neill (Richard Dean Anderson) walking into his kitchen, talking on the phone to Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) about his "world famous omelet" (the "secret ingredient" being beer), when a man O'Neill has never met bursts in with a gun claiming that O'Neill has ruined his life. The viewer is then taken to a flashback 7 years earlier where Joe Spencer (Dan Castellaneta), the man in O'Neill's house, is at a garage sale and picks up a mysterious black stone. When he does, he receives a vision of SG-1 going through the Stargate against orders in the season 1 episode "Within the Serpent's Grasp". He buys the stone and, as the episode progresses, continuously receives more and more visions of the exploration team.
 
 Joe, unable to create or tell amusing jokes or stories of his own, tells of the visions he sees as if they were stories he had conjured out of thin air. To start with, he tells these visions to his son Andy (Alex Ferris) Spencer and the customers in his barbershop, entertaining them where he had previously been nothing but a bore. Later, at the suggestion of his wife Charlene Spencer (Deborah Theaker), he starts to write them down and send them in to various magazines (all of which reject them) instead of telling each and every individual the tiniest of details relating to SG-1. As the episode goes on, skipping ahead in years, the people he tells start to get tired of the tales of SG-1 and, eventually, they stop coming to his barbershop. Despite his wife's urging, telling him to stop writing the episodes down, he continues to type and becomes convinced that the visions are actually happening. After years of too-intense focus on SG-1, long since passed into obsession, his wife leaves with their son. At this point he tries to find evidence that what he has been seeing is real, collecting data on mysterious stellar phenomenon and unexplained deaths, but is unable to contact Colonel O'Neill. Eventually, he tracks down where O'Neill lives, bringing the viewer to the opening scene.
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 It is then discovered that the reason Joe has been seeing the visions, flashes of the life of Jack O'Neill, is because of an Ancient Long-range communication stone brought back from P3R-233 the same world as the Quantum Mirror. The device, which was activated by O'Neill when he touched a mysterious black stone in Dr. Daniel Jackson's (Michael Shanks) lab, connects two minds together telepathically and Joe, who possesses the same Ancient gene as O'Neill, activated the companion device when he touched the stone at the garage sale. That stone, we find out, was discovered by the grandfather of the garage sale's operator and had been found at a dig in Egypt. When Jack had been on the base, writing his mission-reports of their off-world adventures, the stone nearby in the archives transmitted his thoughts to Joe. Conversely, O'Neill had been seeing visions of Joe's everyday life periodically, as the two devices could work in either direction; Jack never said anything because he found the visions "relaxing." At the close of the episode O'Neill helps Joe start to piece his life back together by personally talking to Joe's wife. Just as the camera pans out O'Neill begins by telling Joe and his wife that "it's all true".
 
@@ -4045,6 +4236,10 @@ It is then discovered that the reason Joe has been seeing the visions, flashes o
 > **Joe:** You have a thing for The Simpsons, Fishing, Mary Steenburgen, the Color Peridot and you're a terrible Ping Pong Player.
 
 > **Joe:** Between you and me, I totally see the analogy: Burns as Goa'uld.
+
+### Sidelines in this episode
+
+- **Science versus military thinking:** When he does, he receives a vision of SG-1 going through the Stargate against orders in the season 1 episode "Within the Serpent's Grasp".
 
 ### Trivia
 
@@ -4292,9 +4487,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Reckoning,_Pa
 
 **Plot part 1 of 5 · Estimate ~0:00 to ~16:14**
 
+> **Backstory: Ba'al:** Ba'al: Ba'al, the most pragmatic and charming of the System Lords, who survives the empire's fall by cloning himself and going into business.
+
+
 Selkhet, an emissary of Ba'al (Cliff Simon), offers a "generous" term of surrender to the three remaining System Lords. The term is that the System Lords may continue to administer their domain, however they must pledge their allegiance to Ba'al. Suddenly, Lt. Colonel Samantha Carter (Amanda Tapping) is brought on board. She was captured by one of the two Kull Warrior (Dan Payne)s serving as sentries of Selkhet. Yu questions her.
 
 Unfortunately, it is not the real Carter but in fact her psychopathic doppelganger, Replicator Carter. Her right arm turns into a massive blade and she stabs Yu, killing him instantly as the other Goa'uld in attendance look on, horrified. Then it goes to an external shot showing the Replicator cruiser approaching the Hasara space station.
+
+> **Backstory: Bra'tac:** Bra'tac: Bra'tac of Chulak, Jaffa master and Teal'c's mentor, the rebellion's elder statesman at well over 130 years old.
+
 
 In the next scene a Ha'tak is in orbit, and on board on the Pel'tak level Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) are commanding the vessel. They are soon joined by Lt. Colonel Samantha Carter and Dr. Daniel Jackson (Michael Shanks). They are accompanying Teal'c and Bra'tac as observers on one of the first formal attacks by the Rebel Jaffa (Fraser Aitcheson). Sam "observes" that it may not be wise to continue without reinforcements, and Daniel remarks that this may lead to the death of the "observers". Yet Bra'tac and Teal'c contend that the effort is underway. The conversation is interrupted when another Ha'tak ship exits out of hyperspace. Teal'c begins the mission by transmitting the security code to confirm they are allies, in an attempt to get the other ship to lower their shields for boarding. However, the ship fires at the ship Teal'c is on and easily overwhelms their defense. Without weapons, shield, or engines Bra'tac, Daniel, Sam and Teal'c head for the level with Transportation rings to ring down to the planet. As they proceed to that level they are caught by a horde of Replicators. As they flee, Daniel is beamed away much to Carter's horror.
 
@@ -4316,6 +4517,8 @@ On Chulak, Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) persuade other
 
 Back on Earth, Jacob (Carmen Argenziano) is becoming concerned at the rate of conquest by the replicators. He suggests to Jack (Richard Dean Anderson) to inform Ba'al to change tactics, mainly retreat and stop aggressively attacking the replicators. Jack is wary of Jacob's suggestion, because it would mean that Ba'al would notice the attack on Dakara. Therefore, he will use his fleet to crush the attack and possibly kill Teal'c. The conversation is interrupted when an incoming wormhole is announced. Although no IDC is received, eventually a hologram with Ba'al appears. Ba'al wishes to ally with the Tau'ri, namely to get the weapon used against the replicators. Jack at first gloats over Ba'al's request, then flatly rejects it by stating, "Why don't we sit back and watch while you get your ass kicked".
 
+> **The Crisis** Therefore, he will use his fleet to crush the attack and possibly kill Teal'c.
+
 While the rebel Jaffa (Fraser Aitcheson) attacks Dakara, Daniel (Michael Shanks) is strangely baffled to find himself in the same clothing and setting where he was first found on Vis Uban. Oma Desala (Mel Harris) appears before him telling him of the situation, and states she is there to guide him for ascension again.
 
 On the planet Delmak, seemingly Ba'al's new homeworld, Ba'al approaches the throne room. On the throne is a sickly man with numerous lesions on his face and body. Ba'al gives a report on the current state of the war with the replicators, essentially he is losing. The man, a Goa'uld, retorts that Ba'al should not be concerned, and ask Ba'al to trust in him.
@@ -4331,6 +4534,9 @@ Thor's ship has now been affected and in a valiant effort, transports Sam back o
 Back in Daniel's world, the discussion between Daniel (Michael Shanks) and Oma (Mel Harris) ends when Daniel sees through RepliCarter's disguise. Knowing it was fruitless to continue, RepliCarter appears and informs Daniel that she has found it: a weapon built by the Ancients that is capable of killing her and the replicators. The weapon is on a planet named Dakara.
 
 **Plot part 5 of 5 · Estimate ~57:08 to ~60:00**
+
+> **Backstory: Anubis:** Anubis: Anubis, the half-ascended System Lord exiled by the others a thousand years ago, returned with Ancient knowledge no Goa'uld should have.
+
 
 Back at the SGC, MSgt. Sylvester Siler (Dan Shea) and MSgt. Walter Harriman (Gary Jones) are nervously hosting an amused Ba'al (Cliff Simon), awaiting Jack (Richard Dean Anderson). He informs Jack that he has learned of a weapon hidden on Dakara, and wants Jack to destroy it before he can claim it, because it is capable of destroying all life in the galaxy. There is someone who would use it, and would be capable of surviving the weapon: Anubis (Rik Kiviaho).
 
@@ -4423,6 +4629,10 @@ TO BE CONTINUED...
 > **Jacob:** The High Council never thought they could trust you with it.
 
 > **Jacob:** Nothing. They don't know I took it. My relationship with the Council is still a little strained.
+
+### Sidelines in this episode
+
+- **Humanity and machines:** Unfortunately, it is not the real Carter but in fact her psychopathic doppelganger, Replicator Carter.
 
 ### Trivia
 
@@ -4602,11 +4812,17 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Reckoning,_Pa
 
 **Plot part 1 of 4 · Estimate ~0:00 to ~21:01**
 
+> **Backstory: Ba'al:** Ba'al: Ba'al, the most pragmatic and charming of the System Lords, who survives the empire's fall by cloning himself and going into business.
+
+
 Lt. Colonel Samantha Carter (Amanda Tapping) and Jacob Carter (Carmen Argenziano) get inside the Temple, and find the Dakara superweapon. They quickly realize that it can be reprogrammed to decompile any specific type of matter, rather than just everything. Sam realizes that if she changes its wave-output to match that of an enhanced Replicator disruptor, the weapon can be used to destroy every Replicator in the galaxy simultaneously, giving them no time to adapt. However, to extend the blast-radius of the Weapon to encompass the entire galaxy, they also will have to reprogram the Dakara Stargate to dial out to every other Stargate in the galaxy simultaneously. This is a feat that they know Ba'al (Cliff Simon) is probably capable of (having demonstrated extensive knowledge of the workings of the Stargate network in "Avenger 2.0").
 
 Sam relays her plans to Teal'c (Christopher Judge), and Teal'c contacts Ba'al. Ba'al refuses to listen, but Teal'c explains the situation anyway. He merely asks that Ba'al slow down his approach towards Dakara to allow Sam time to realign the Superweapon to destroy all the Replicators, which will defeat a common enemy.
 
 Ba'al uses the Goa'uld hologram communication device to appear inside the temple next to Sam, and she, Jacob (grudgingly) and Ba'al work together to try to make the device work. Ba'al will reprogram the Stargate. They have to change the weapon's wave-pattern to resemble that of the Replicator Disruptor to within a degree of 0.76%, and the difference is currently large. A random suggestion by Ba'al improves the situation, prompting him to boast "I am a god. Gods are all-knowing."
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 Time is running out. Replicator Carter is still probing Dr. Daniel Jack (Richard Dean Anderson)son's (Michael Shanks) mind because she wants to assimilate all the Ascended knowledge it contains. However, there is too much there, and it strains the entire Replicator army to hold even a portion of "all the knowledge and power of the universe."
 
@@ -4619,6 +4835,8 @@ The Replicators land on Dakara and begin flooding into it. They know they are in
 In the meantime, Daniel (Michael Shanks) has used the link between his and RepliCarter's mind to secretly probe back into her mind all this time. RepliCarter realizes he has done this and tries breaking the link - but it is too late. Daniel locks her with him in the mental link, probing her mind. Suddenly Daniel finds a way of assuming control of her Replicator army, but it is too much for his mind to maintain, there are too many of them.
 
 Although Daniel only succeeds in freezing every Replicator in the galaxy for a few moments, this gives Jacob (Carmen Argenziano) enough time to get the Dakara superweapon to within an acceptable margin of the wave-pattern with the Disruptor, and he sets it off. It slowly rises out of the mountain and charges up. Now they can only pray it will work, as Daniel loses control of the Replicators, they spring back into attack.
+
+> **The Crisis** Now they can only pray it will work, as Daniel loses control of the Replicators, they spring back into attack.
 
 **Plot part 3 of 4 · Estimate ~39:48 to ~49:13**
 
@@ -4633,6 +4851,9 @@ Every Replicator everywhere is destroyed while on board the ship, Replicator Car
 **Plot part 4 of 4 · Estimate ~49:13 to ~60:00**
 
 Seconds later, both she and the Replicator ship are destroyed.
+
+> **Backstory: Bra'tac:** Bra'tac: Bra'tac of Chulak, Jaffa master and Teal'c's mentor, the rebellion's elder statesman at well over 130 years old.
+
 
 Ba'al (Cliff Simon) laughs. Now that the Replicators are gone, he is free to take back Dakara. However, not all has gone to his plan. Rebel Jaffa (Emy Aneke) led by Bra'tac (Tony Amendola) had boarded his ship and have him surrounded. None of his subjects any longer sees him as a god. Just before they can kill him, he escapes, inexplicably, by the use of an Asgard transporter.
 
@@ -4716,6 +4937,10 @@ Word of Ba'al's retreat spreads quickly, lending even more credence to the succe
 > **Jacob:** Yeah, well, neither does "the wind blows on the pillow" or "three days to the chicken".
 
 > **Jackson:** Its not just processing the information, its understanding it at whole different level which you are not capable of.
+
+### Sidelines in this episode
+
+- **Humanity and machines:** Sam realizes that if she changes its wave-output to match that of an enhanced Replicator disruptor, the weapon can be used to destroy every Replicator in the galaxy simultaneously, giving them no time to adapt.
 
 ### Trivia
 
@@ -4924,7 +5149,16 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Threads/Trans
 
 **Plot part 1 of 4 · Estimate ~0:00 to ~13:24**
 
+> **Backstory: Ba'al:** Ba'al: Ba'al, the most pragmatic and charming of the System Lords, who survives the empire's fall by cloning himself and going into business.
+
+
+> **Backstory: Bra'tac:** Bra'tac: Bra'tac of Chulak, Jaffa master and Teal'c's mentor, the rebellion's elder statesman at well over 130 years old.
+
+
 Ba'al (Cliff Simon) has escaped and is missing, but after millenia of slavery at the hands of false gods, finally, the Jaffa (Fraser Aitcheson) have claimed their freedom. Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) are knighted Blood Kin by the new Free Jaffa Nation, the highest honor that can be bestowed on a Jaffa, at the Temple of Dakara. When the Jaffa bow to them in respect, Bra'tac makes them stand, for he declares that no Jaffa shall ever bow before another person, and furthermore, never again bow before a false god.
+
+> **Backstory: Anubis:** Anubis: Anubis, the half-ascended System Lord exiled by the others a thousand years ago, returned with Ancient knowledge no Goa'uld should have.
+
 
 With the Replicators destroyed and the Goa'uld defeated, Stargate Command is a little more peaceful. Somewhere out there, Anubis (George Dzundza) and Ba'al remain, but they can ignore that for now. However, perhaps because it's too peaceful, Brigadier General Jack O'Neill (Richard Dean Anderson) refuses to accept that Dr. Daniel Jackson (Michael Shanks) is dead, not wanting to be "tricked" as last time, when Daniel managed to Ascend and then come back to life much later. However, they all know that Daniel was on Replicator Carter's (Carmen Argenziano) ship when it was destroyed, which gives him zero chance of being alive.
 
@@ -4935,6 +5169,8 @@ Daniel seats himself and talks to Oma. She explains that she has once again give
 **Plot part 2 of 4 · Estimate ~13:24 to ~34:45**
 
 The diner is full of other Ascended Ancients, none of whom will talk to Daniel (Michael Shanks), because that's beneath them. One other man, however, a large, fat man, seems to be arguing with Oma (Mel Harris). Daniel talks to this man, who talks back, calling himself Jim. The man seems some kind of rebel who doesn't take too much notice of the pedantic rules of the Others. Jim is reading a newspaper called The Ascended Times which details happenings in the mortal world. It describes that Anubis (George Dzundza) is tricking the new Free Jaffa (Fraser Aitcheson) Nation so that he can take back Dakara. If Anubis captures Dakara, the whole galaxy could be destroyed, as Anubis wishes to use the Dakara superweapon to kill all life in the galaxy. Daniel knows that he must help his friends out before it's too late, but can't work out how he can do it. He screams at the others, but they do not even turn.
+
+> **The Crisis** If Anubis captures Dakara, the whole galaxy could be destroyed, as Anubis wishes to use the Dakara superweapon to kill all life in the galaxy.
 
 The Free Jaffa Nation attacks an empty Tartarus with the majority of its forces leaving a weak force defending Dakara. Against warnings, they do not destroy the Dakara superweapon. Now Anubis attacks Dakara and takes it back. It is now only a small matter of time before he uses it to destroy all life in the galaxy.
 
@@ -5047,6 +5283,12 @@ The final scene is of Sam and Jack, fishing at Jack's cabin. She remarks on how 
 > **Tolok:** Hail Brother Bra'tac!
 
 > **Crowd of Jaffa:** Hail!
+
+### Sidelines in this episode
+
+- **False gods, faith and religion:** Ba'al has escaped and is missing, but after millenia of slavery at the hands of false gods, finally, the Jaffa have claimed their freedom.
+
+- **Humanity and machines:** With the Replicators destroyed and the Goa'uld defeated, Stargate Command is a little more peaceful.
 
 ### Trivia
 
@@ -5239,6 +5481,9 @@ In her lab, Lt. Colonel Samantha Carter (Carmen Argenziano) (Amanda Tapping) rev
 While there, Daniel receives a phone call and learns of Catherine Langford's (Elizabeth Hoffman) death and, after her funeral, receives Catherine's collection of documents and artifacts relating to the Stargate Program.
 
 From one book in the collection, Daniel learns of the former location of a Zero Point Module in Ancient Egypt. Jackson and Carter persuade Brigadier General Jack O'Neill (Richard Dean Anderson) to use the time travel capabilities of the Puddle Jumper they found to travel back and take the ZPM, assuming that Ra never knew of its purpose, although Ra took it with him, thinking it was nothing more than a simple, functionless, religious artifact.
+
+> **Backstory: Jaffa:** Jaffa: Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators.
+
 
 Once they arrive in 3000 B.C., they join in an offering to Ra and witness his brutal murder of an Egyptian making the offering. Teal'c disguises himself as a Horus Guard and retrieves the ZPM from Ra's treasury. However, Ra's Jaffa (Benjamin Easterday) discover the cloaked Jumper after a sandstorm covers it in sand.
 
@@ -5538,13 +5783,24 @@ The scientists working on the recovered Puddle Jumper cannot make it work becaus
 
 As in the previous episode, alternate timeline Carter continues to display a strong tactical intuition. She says the team will be going into enemy territory, outgunned and outmanned--but she has an idea.
 
+> **Backstory: Chulak:** Chulak: Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement.
+
+
+> **Backstory: Earth:** Earth: Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command.
+
+
 She takes O'Neill to the Jumper as Jackson says the video explained that O'Neill has the gene to operate it. Jackson and Carter encourage him to sit in the command chair and he is able to power it on. Hammond agrees to let the team take the ship (which McKay names Gateship One) through the Beta Gate to find Teal'c, and agrees that Dr. Daniel Jackson (Michael Shanks) and Dr. Samantha Carter (Amanda Tapping) are to join the team at O'Neill's request. However, Hammond tells them that under no circumstances are they to attempt time travel. Jackson says he has both Gate addresses, to Chulak and back to Earth, and he dials the address on the Jumper console.
 
 As this happens, up in the Control Room, Dr. Rodney McKay (David Hewlett) is dismissive, giving it nothing more than a fifty-fifty chance of working although Major General George Hammond (Don S. Davis) tells him that in the original timeline, it worked for eight years. But once the Stargate finally comes online, everyone is left dumbstruck and amazed while in the Control Room, McKay is equally stunned before stating that he's glad he's not going through the Stargate.
 
 **Plot part 2 of 3 · Estimate ~15:54 to ~36:37**
 
+> **Backstory: Apophis:** Apophis: Apophis, the serpent god, first and most personal of SG-1's System Lord enemies, whose attack through the gate opens the series.
+
+
 On Chulak, the team is caught by Jaffa (Benjamin Easterday) loyal to Apophis (Peter Williams) and imprisoned. Daniel Jackson (Michael Shanks) is taken to Apophis for interrogation. Teal'c (Christopher Judge) defects to their cause after viewing himself on the video talking about freedom for all Jaffa, and helps them escape. While escaping, Jackson is shot by Teal'c, who could sense that Jackson was implanted with a Goa'uld.. The Goa'uld-Jackson kills a soldier and shoots Teal'c in the left arm before he is finally killed by Kawalsky (Jay Acovone) and O'Neill (Richard Dean Anderson).
+
+> **The Crisis** The Goa'uld-Jackson kills a soldier and shoots Teal'c in the left arm before he is finally killed by Kawalsky and O'Neill.
 
 Teal'c tells them that Jackson's infection means Apophis already knows everything Jackson knew, including the location of their ship. He will undoubtedly plan an invasion of Earth. The team are ambushed by Jaffa. During the escape, Kawalsky is killed, and O'Neill, Carter (Carmen Argenziano), and Teal'c flee in the Puddle Jumper. They are chased by Death Gliders; and the Jumper is damaged in the process.
 
