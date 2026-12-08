@@ -23,6 +23,74 @@ With SG-1 trapped on Klorel's ship, it seems that Earth is doomed as the pyramid
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Serpent's_Lair/Transcript) at the Stargate Wiki.
+
+**Part 1 of 4: The Plan · Guide time ~0:00 to ~20:39**
+
+- Still horrified over the fact that an attack on Earth may happen, Colonel **Jack O'Neill** orders Captain **Samantha Carter** (astrophysicist and Air Force officer) to prepare to set off the C-4, which would ultimately destroy the ship they are on, but as they prepare, another **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) mothership slides into view. **Teal'c** (former First Prime of Apophis) identifies it as **Apophis** (the serpent god)' Ha'tak and notes that it has defense shields and will not be sufficiently damaged by the destruction of this one.
+
+- **Destroying the ship they:** are on would not guarantee that the invasion would be stopped.
+
+- **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) break into the room, and despite SG-1's best efforts, the Jaffa throw a shock grenade, disabling and capturing SG-1.
+
+**On Earth**
+
+- On Earth, Major General George S. **Hammond** wants to know why they haven't gone to full alert.
+
+- Lt. Colonel Bert Samuels, coordinating with The Pentagon, informs him that Area 51 has created two "Goa'uld-busters", missiles with stealth Mark 12-A warheads enhanced with the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) element, Naquadah. Curiously, the Goa'uld ships have delayed entering orbit, giving the United States the necessary time to prepare.
+
+- **Bra'tac:** (Jaffa master and Teal'c's mentor), believed to be part of Klorel's loyal Jaffa and put in command of killing SG-1, informs them that he engineered the Goa'uld's delay by placing Klorel in a Sarcophagus. He knew Apophis would wait until Klorel arose, hopefully giving Earth's warships time to attack.
+
+- He originally planned to lead his fighter wing (Teal'c makes four) against Apophis in Klorel's name, leading father and son to attack each other's ships in the heat of battle. However, being aware of the humans on board, they will now bond against their common enemy.
+
+- **O'Neill:** thinks they need a new plan.
+
+**Part 2 of 4: Captured · Guide time ~20:39 to ~31:54**
+
+- **Hammond:** evacuates people through the Stargate, the best in their fields of expertise to preserve humankind at an off-world Alpha Site. Samuels' missiles are easily repelled by the defense shields, but Klorel almost didn't raise them, as **Skaara** (Sha're's younger brother and Daniel's friend) continues to fight his symbiote for control.
+
+- Samuels unknowingly repeats the embittered Brigadier General Jack O'Neill's orders in the alternate reality as recommendations to Hammond: Waiting to send people on the Alpha/Genesis list to the Alpha/Beta Site as they defend Earth, and sending a bomb to **Chulak** (Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement). Hammond scoffs at his recommendations, and Samuels' request to join an Alpha team, which Hammond also denies.
+
+- **Bra'tac:** and SG-1 fight their way to Klorel's command center without raising an alarm, Bra'tac quietly dispatching Jaffa guards.
+
+- On the bridge, Klorel is captured and Bra'tac directs the ship closer to Apophis' but one of the guards seriously wounds Dr. **Daniel Jackson**.
+
+**Part 3 of 4: The Escape · Guide time ~31:54 to ~44:47**
+
+- Daniel's cry alerts Jack and instantly, Jack is at Daniel's side, attempting to treat Daniel but Daniel, knowing that time is running out, tells Jack to leave him. Jack reluctantly does so.
+
+- The rest ring over to Apophis' ship. With Klorel as a temporary hostage, Bra'tac destroys Apophis' steering console.
+
+- **O'Neill:** then drops two Fragmentation grenades into the core of the ship, destroying the shield generators so both ships will be destroyed when the C-4 explodes. Bra'tac is impressed and prepares to die.
+
+- **O'Neill:** overrides that plan, and directs the team to the Death Glider bays. Jack and Bra'tac take one Death Glider while Sam and Teal'c take another.
+
+- Seconds later, the two Gliders launch.
+
+- **Apophis:** and Klorel, unable to control either ship, escape through the rings and Stargate.
+
+- **Daniel:** wakes up in a sarcophagus, having crawled into one to heal his injuries. With seconds to go, he dials the Alpha Site, hoping the coordinates are the same in this reality. Both ships collide and explode.
+
+**Part 4 of 4: At Stargate Command · Guide time ~44:47 to ~60:00**
+
+**At Stargate Command**
+
+- At Stargate Command, **Harriman** (the SGC's gate technician) tells Hammond that they've got reports from all over the country and that there's a huge fireball in the night which has all the scientists and civilians in the room erupting in celebration and joy as Hammond stands there, stunned.
+
+- **The gliders:** have escaped but are heavily damaged from the proximity. They share a quiet moment, reflecting on the beauty of Earth, and the Space shuttle Endeavour, which Hammond had prepped for launch to rescue SG-1 on the very small chance that the flash of light witnessed on one of the Goa'uld ships from the first shock grenade was SG-1 sabotaging the ship.
+
+- When Daniel arrives and confirms SG-1 was in those ships, Hammond had the shuttle launched.
+
+- **Jack:** Sam, Teal'c, and Bra'tac arrive into the SGC's Embarkation Room, where they are greeted with applause while General Hammond thanks Bra'tac for his efforts. The team also meet Daniel who makes his way through the crowd with Jack and Sam hugging Daniel while Jack calls Daniel a "space monkey".
+
+- The crowd including SG-1 and Daniel talk happily as everyone in the Embarkation Room celebrates SG-1's triumphant return and their efforts in defeating Apophis.
+
+### Original plot text
+
+**Plot part 1 of 4 · Guide time ~0:00 to ~20:39**
+
 Still horrified over the fact that an attack on Earth may happen, Colonel Jack O'Neill orders Captain Samantha Carter to prepare to set off the C-4, which would ultimately destroy the ship they are on, but as they prepare, another Goa'uld mothership slides into view. Teal'c identifies it as Apophis' Ha'tak and notes that it has defense shields and will not be sufficiently damaged by the destruction of this one. Destroying the ship they are on would not guarantee that the invasion would be stopped.
 
 Jaffa break into the room, and despite SG-1's best efforts, the Jaffa throw a shock grenade, disabling and capturing SG-1.
@@ -30,6 +98,8 @@ Jaffa break into the room, and despite SG-1's best efforts, the Jaffa throw a sh
 On Earth, Major General George S. Hammond wants to know why they haven't gone to full alert. Lt. Colonel Bert Samuels, coordinating with The Pentagon, informs him that Area 51 has created two "Goa'uld-busters", missiles with stealth Mark 12-A warheads enhanced with the Stargate element, Naquadah. Curiously, the Goa'uld ships have delayed entering orbit, giving the United States the necessary time to prepare.
 
 Bra'tac, believed to be part of Klorel's loyal Jaffa and put in command of killing SG-1, informs them that he engineered the Goa'uld's delay by placing Klorel in a Sarcophagus. He knew Apophis would wait until Klorel arose, hopefully giving Earth's warships time to attack. He originally planned to lead his fighter wing (Teal'c makes four) against Apophis in Klorel's name, leading father and son to attack each other's ships in the heat of battle. However, being aware of the humans on board, they will now bond against their common enemy. O'Neill thinks they need a new plan.
+
+**Plot part 2 of 4 · Guide time ~20:39 to ~31:54**
 
 Hammond evacuates people through the Stargate, the best in their fields of expertise to preserve humankind at an off-world Alpha Site. Samuels' missiles are easily repelled by the defense shields, but Klorel almost didn't raise them, as Skaara continues to fight his symbiote for control.
 
@@ -39,6 +109,8 @@ Bra'tac and SG-1 fight their way to Klorel's command center without raising an a
 
 On the bridge, Klorel is captured and Bra'tac directs the ship closer to Apophis' but one of the guards seriously wounds Dr. Daniel Jackson.
 
+**Plot part 3 of 4 · Guide time ~31:54 to ~44:47**
+
 Daniel's cry alerts Jack and instantly, Jack is at Daniel's side, attempting to treat Daniel but Daniel, knowing that time is running out, tells Jack to leave him. Jack reluctantly does so.
 
 The rest ring over to Apophis' ship. With Klorel as a temporary hostage, Bra'tac destroys Apophis' steering console. O'Neill then drops two Fragmentation grenades into the core of the ship, destroying the shield generators so both ships will be destroyed when the C-4 explodes. Bra'tac is impressed and prepares to die. O'Neill overrides that plan, and directs the team to the Death Glider bays. Jack and Bra'tac take one Death Glider while Sam and Teal'c take another. Seconds later, the two Gliders launch.
@@ -46,6 +118,8 @@ The rest ring over to Apophis' ship. With Klorel as a temporary hostage, Bra'tac
 Apophis and Klorel, unable to control either ship, escape through the rings and Stargate.
 
 Daniel wakes up in a sarcophagus, having crawled into one to heal his injuries. With seconds to go, he dials the Alpha Site, hoping the coordinates are the same in this reality. Both ships collide and explode.
+
+**Plot part 4 of 4 · Guide time ~44:47 to ~60:00**
 
 At Stargate Command, Harriman tells Hammond that they've got reports from all over the country and that there's a huge fireball in the night which has all the scientists and civilians in the room erupting in celebration and joy as Hammond stands there, stunned.
 
@@ -230,6 +304,62 @@ While on an off-world rescue mission, Sam becomes possessed by a Goa'uld symbiot
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/In_the_Line_of_Duty/Transcript) at the Stargate Wiki.
+
+**Part 1 of 4: On Nasya · Guide time ~0:00 to ~12:35**
+
+- The planet **Nasya** (World visited in S02E02 "In the Line of Duty") is in chaos as the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) launch an attack, some of the Goa'uld ships killing Nasyans, but luckily, a group of SGC personnel and SG-1 are there.
+
+- As the SGC personnel fire back at the ships, SG-1 participate in ensuring that everyone gets back through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) safely.
+
+- On the way back to the gate, Captain **Samantha Carter** (astrophysicist and Air Force officer) stops to give CPR to Quinta, a fallen villager. He suddenly grabs her head and something enters her mouth.
+
+- Gagging, Carter spits on the ground before glancing up, her eyes glowing as it's revealed that she has been possessed by a Goa'uld symbiote.
+
+**Part 2 of 4: On Nasya · Guide time ~12:35 to ~26:00**
+
+- **Carter:** returns through the gate and tries to act as normal as possible, though through the mission debriefing, her comrades notice something is different about her.
+
+- Dr. **Janet Fraiser** invites her to come check on the Nasyans, many of whom have been moved to the hospital at the nearby Air Force Academy.
+
+- Finally, she goes to visit Cassandra Fraiser, and the young girl senses that Carter has been taken by a Goa'uld. She locks herself into Dr. Fraiser's office and demands to see Colonel **Jack O'Neill**.
+
+**Meanwhile**
+
+- Meanwhile, one of the badly burned refugees assaults Dr. Jacobs and emerges from his bandages fully recovered. He is an Ashrak, a Goa'uld hired assassin.
+
+**Part 3 of 4: In the Infirmary · Guide time ~26:00 to ~56:44**
+
+- Cassandra convinces O'Neill that Carter was infected, and he takes action. When he injects Carter with a serum that "would bring down an elephant", the Goa'uld inside her becomes active and demands the Stargate be activated.
+
+- **Carter:** is apprehended and put behind bars at Stargate Command. The Goa'uld reveals itself to be Jolinar of **Malkshur** (World visited in S02E02 "In the Line of Duty"), and demands release.
+
+- **The parasite even promises to:** return Carter to them, fully restored to who she was. O'Neill does not budge.
+
+- Suddenly, Carter's personality emerges and begs O'Neill to believe Jolinar but he takes it as a Goa'uld trick.
+
+- Finally, Jolinar reveals that she is a member of the **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years), a group of rebel Goa'uld who oppose the System Lords and seek power for good. They are the most hated enemies of the System Lords, who constantly chase down any leads in an attempt to infiltrate and destroy them.
+
+- She also explains that the System Lords will not allow the Tau'ri to thrive and become a threat. Already, a far more powerful attack is being planned.
+
+- **Teal'c:** (former First Prime of Apophis), at least, is convinced. Jolinar talks with Dr. **Daniel Jackson** and tells him she knows where Sha're is.
+
+- When the Ashrak finally locates his victim, Jolinar, Carter suffers torture and almost death at his hands. The hunter is found, and Teal'c finally kills him with two shots from a Zat'nik'tel, also stunning Daniel in the process.
+
+**Meanwhile**
+
+- Meanwhile, Carter is fighting for her life in the infirmary. When she recovers, she tells O'Neill that Jolinar has given its life to save hers.
+
+**Part 4 of 4: A while later · Guide time ~56:44 to ~60:00**
+
+- A while later, Fraiser brings Cassandra to the SGC infirmary, where Cassandra tells Sam that she's going to be okay as Jack, Fraiser and Daniel look on.
+
+### Original plot text
+
+**Plot part 1 of 4 · Guide time ~0:00 to ~12:35**
+
 The planet Nasya is in chaos as the Goa'uld launch an attack, some of the Goa'uld ships killing Nasyans, but luckily, a group of SGC personnel and SG-1 are there.
 
 As the SGC personnel fire back at the ships, SG-1 participate in ensuring that everyone gets back through the Stargate safely.
@@ -237,6 +367,8 @@ As the SGC personnel fire back at the ships, SG-1 participate in ensuring that e
 On the way back to the gate, Captain Samantha Carter stops to give CPR to Quinta, a fallen villager. He suddenly grabs her head and something enters her mouth.
 
 Gagging, Carter spits on the ground before glancing up, her eyes glowing as it's revealed that she has been possessed by a Goa'uld symbiote.
+
+**Plot part 2 of 4 · Guide time ~12:35 to ~26:00**
 
 Carter returns through the gate and tries to act as normal as possible, though through the mission debriefing, her comrades notice something is different about her.
 
@@ -246,6 +378,8 @@ Finally, she goes to visit Cassandra Fraiser, and the young girl senses that Car
 
 Meanwhile, one of the badly burned refugees assaults Dr. Jacobs and emerges from his bandages fully recovered. He is an Ashrak, a Goa'uld hired assassin.
 
+**Plot part 3 of 4 · Guide time ~26:00 to ~56:44**
+
 Cassandra convinces O'Neill that Carter was infected, and he takes action. When he injects Carter with a serum that "would bring down an elephant", the Goa'uld inside her becomes active and demands the Stargate be activated. Carter is apprehended and put behind bars at Stargate Command. The Goa'uld reveals itself to be Jolinar of Malkshur, and demands release. The parasite even promises to return Carter to them, fully restored to who she was. O'Neill does not budge. Suddenly, Carter's personality emerges and begs O'Neill to believe Jolinar but he takes it as a Goa'uld trick.
 
 Finally, Jolinar reveals that she is a member of the Tok'ra, a group of rebel Goa'uld who oppose the System Lords and seek power for good. They are the most hated enemies of the System Lords, who constantly chase down any leads in an attempt to infiltrate and destroy them. She also explains that the System Lords will not allow the Tau'ri to thrive and become a threat. Already, a far more powerful attack is being planned. Teal'c, at least, is convinced. Jolinar talks with Dr. Daniel Jackson and tells him she knows where Sha're is.
@@ -253,6 +387,8 @@ Finally, Jolinar reveals that she is a member of the Tok'ra, a group of rebel Go
 When the Ashrak finally locates his victim, Jolinar, Carter suffers torture and almost death at his hands. The hunter is found, and Teal'c finally kills him with two shots from a Zat'nik'tel, also stunning Daniel in the process.
 
 Meanwhile, Carter is fighting for her life in the infirmary. When she recovers, she tells O'Neill that Jolinar has given its life to save hers.
+
+**Plot part 4 of 4 · Guide time ~56:44 to ~60:00**
 
 A while later, Fraiser brings Cassandra to the SGC infirmary, where Cassandra tells Sam that she's going to be okay as Jack, Fraiser and Daniel look on.
 
@@ -444,6 +580,54 @@ After assisting a man that is a fleeing murderer, the team is sent through a Sta
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Prisoners/Transcript) at the Stargate Wiki.
+
+**Part 1 of 2: The Gate Activates · Guide time ~0:00 to ~35:01**
+
+- **SG-1:** are exploring a planet which, according to Colonel **Jack O'Neill**, has nothing to offer but "trees and moss". They have just decided to leave when a panicked native named Roshure stumbles into them, claiming he is being chased by "Taldor".
+
+- **SG-1:** take him with them, but they are suddenly transported to a circle of light, where disembodied voices find them guilty of aiding a murderer and trespassing with weapons. Dr. **Daniel Jackson** realizes that "Taldor" means "Justice".
+
+- For their crimes, SG-1 are sentenced to life imprisonment in "**Hadante** (World visited in S02E03 "Prisoners")", an underground prison accessible only through a **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address), and which has no Dial Home Device.
+
+- On arrival, Captain **Samantha Carter** (astrophysicist and Air Force officer) is attacked by another inmate, but the attack is stopped by an older female inmate named "Linea", whom the others appear to fear. Afterwards, SG-1 explore the prison and reason that, if they find an energy source, they could dial out manually.
+
+- **Carter:** and Linea become friendly, and they talk about their world and power. Linea reveals that she can create cold fusion using organic ingredients.
+
+- **Carter:** realizes that they can use the power generated to activate the gate and dial out by hand.
+
+**Later**
+
+- Later, the gate activates, and the inmates scramble to collect a gruel-like substance that is sent through as food. This reveals that there is a strict pecking order, with Linea at the top. While they eat, Linea reveals to them why she is in this prison.
+
+**Meanwhile**
+
+- Meanwhile, SG-3 has been sent to investigate why SG-1 is missing and converse with the aliens. After returning to Stargate Command, they inform Major General **George** S.
+
+- **Hammond:** that SG-1 won't be freed. Hammond decides to talk with the people on the other world himself, but he is also unable to get them to free SG-1.
+
+**Part 2 of 2: The Escape · Guide time ~35:01 to ~60:00**
+
+**In Hadante**
+
+- In Hadante, SG-1 and Linea wait until the other inmates are distracted by food and then escape by going to **P2A-509** (World visited in S02E03 "Prisoners"), where they know SG-3 are due to be. Unknown to SG-1, Simian manages to slip through the Stargate just as it closes.
+
+- They borrow a GDO from SG-3 to open the iris and gate back to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command).
+
+- **Hoping that Linea may:** have useful knowledge, Carter shows her how to operate the Stargate Command computer and reveals the existence of the Stargate network and the Stargate addresses they have. Afterwards, Linea uses a hand device to render Carter unconscious.
+
+- SG-3 captures Simian and brings him to Earth as well. When he is questioned, he reveals that Linea is the notorious criminal nicknamed the "Destroyer of Worlds" who created a disease which wiped out an entire planet, apparently in order to satisfy her scientific curiosity.
+
+- An immediate search of the base is started to locate Linea, but she is already in the gate room and has locked up the computers to prevent interference.
+
+- **Linea escapes through the:** gate, leaving a message on the computer "Thank you for your kindness. All debts have now been paid." SG-1 realize that they have freed a psychopathic mass murderer and given her access to hundreds of worlds.
+
+### Original plot text
+
+**Plot part 1 of 2 · Guide time ~0:00 to ~35:01**
+
 on Rillaan]] SG-1 are exploring a planet which, according to Colonel Jack O'Neill, has nothing to offer but "trees and moss". They have just decided to leave when a panicked native named Roshure stumbles into them, claiming he is being chased by "Taldor". SG-1 take him with them, but they are suddenly transported to a circle of light, where disembodied voices find them guilty of aiding a murderer and trespassing with weapons. Dr. Daniel Jackson realizes that "Taldor" means "Justice". For their crimes, SG-1 are sentenced to life imprisonment in "Hadante", an underground prison accessible only through a Stargate, and which has no Dial Home Device.
 
 On arrival, Captain Samantha Carter is attacked by another inmate, but the attack is stopped by an older female inmate named "Linea", whom the others appear to fear. Afterwards, SG-1 explore the prison and reason that, if they find an energy source, they could dial out manually. Carter and Linea become friendly, and they talk about their world and power. Linea reveals that she can create cold fusion using organic ingredients. Carter realizes that they can use the power generated to activate the gate and dial out by hand.
@@ -451,6 +635,8 @@ On arrival, Captain Samantha Carter is attacked by another inmate, but the attac
 Later, the gate activates, and the inmates scramble to collect a gruel-like substance that is sent through as food. This reveals that there is a strict pecking order, with Linea at the top. While they eat, Linea reveals to them why she is in this prison.
 
 Meanwhile, SG-3 has been sent to investigate why SG-1 is missing and converse with the aliens. After returning to Stargate Command, they inform Major General George S. Hammond that SG-1 won't be freed. Hammond decides to talk with the people on the other world himself, but he is also unable to get them to free SG-1.
+
+**Plot part 2 of 2 · Guide time ~35:01 to ~60:00**
 
 In Hadante, SG-1 and Linea wait until the other inmates are distracted by food and then escape by going to P2A-509, where they know SG-3 are due to be. Unknown to SG-1, Simian manages to slip through the Stargate just as it closes. They borrow a GDO from SG-3 to open the iris and gate back to Earth.
 
@@ -641,6 +827,50 @@ SG-1 travel to P7J-989, where they discover a beautiful garden and a dome full o
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Gamekeeper/Transcript) at the Stargate Wiki.
+
+**Part 1 of 2: Captured · Guide time ~0:00 to ~31:36**
+
+- **SG-1:** visits a world and finds itself in a large beautiful garden, but they discover that all people on the world are tied to some machines. Suddenly, all team members are captured by some empty machines. Afterwards, they are separated and find themselves in other places.
+
+- Colonel **Jack O'Neill** and **Teal'c** (former First Prime of Apophis) of Chulak are in a wooded area and meet other human soldiers from **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command), including **Charles Kawalsky** (O'Neill's friend from the first Abydos mission), who died one year ago. O'Neill recognizes this place and remembers that this was the time of an undercover mission in East Germany, 1982, where one of them died.
+
+- However, the soldiers act as if Teal'c is one of them and call him "Thomas". Because they think that they might have traveled through time, they again go through the mission.
+
+- It again goes wrong, and the mission starts again from the beginning. This scenario happens over and over, and O'Neill isn't able to change the outcome.
+
+- Dr. **Daniel Jackson** and Captain **Samantha Carter** (astrophysicist and Air Force officer) are in a museum, and Jackson remembers it as the time when his parents were killed by falling stones. He also tries to change this event several times but also fails. During one of his attempts, Melburn called him "Danny" like he was a tiny child.
+
+- **O'Neill:** and Teal'c are visited by a strange man named the "Keeper", who tells them that he offers them the possibility to change the past, albeit only in a simulation. Afterwards, he also visits Daniel and Carter and tells them the same.
+
+- However all members of SG-1 decide that they won't take part in this simulations anymore and refuse to do anything. Because of this, the Keeper brings all the team members back together and tells them that, over a thousand years ago, a chemical disaster took place which destroyed this world.
+
+- **Why:** Because of this, the whole civilization entered stasis, and now they want more scenarios for their virtual world. Because Teal'c's and Carter's brains can't be accessed, **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) are apparently immune to the process and Sam's mind has been altered by Jolinar of Malkshur, the Keeper lets them take part in the simulations of their friends.
+
+**Part 2 of 2: The Escape · Guide time ~31:36 to ~60:00**
+
+- While they talk, they are watched by many people, the other inhabitants of the virtual world, and when they hear that the outside world has recovered, they react. However, the Keeper sends them away and finally lets SG-1 free.
+
+- **The team:** returns to Earth, where they are checked in the infirmary and then report to Major General George S. **Hammond**.
+
+- **The General:** tells them to get more information about this virtual world, which would mean that they would have to be hooked up to the machines again, and Hammond orders them to do so. Due to his uncharacteristic behavior, SG-1 concludes that they are still in the VR, and O'Neill attacks the General, who orders them to be arrested.
+
+- In the cell, they are visited by Kawalsky, who tells them that they simply should stay in the VR. The team escapes and suddenly meets the residents of the VR, who ask the team about the outside world.
+
+- They tell them that a beautiful garden exists outside. Since they are unaware of any exits out of the VR, SG-1 decides to show the residents their planet through their memories.
+
+- Before they could step through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) to show how, it is shut off by the Keeper, who was disguised as Hammond. They chase after him and accidentally discover the exit doors that the Keeper has been trying to keep his people from discovering, enabling them to exit the VR for real.
+
+- They capture the Keeper in the garden and demand to know why he didn't let out the people. He tells them that they would ruin the garden which he manages and finally the whole world, thus repeating their former mistakes.
+
+- However the people have already left the VR and now go through the garden and pick flowers, much to the anger of the Keeper. Promising to return and help the residents begin new lives, SG-1 returns to Earth.
+
+### Original plot text
+
+**Plot part 1 of 2 · Guide time ~0:00 to ~31:36**
+
 SG-1 visits a world and finds itself in a large beautiful garden, but they discover that all people on the world are tied to some machines. Suddenly, all team members are captured by some empty machines. Afterwards, they are separated and find themselves in other places.
 
 Colonel Jack O'Neill and Teal'c of Chulak are in a wooded area and meet other human soldiers from Earth, including Charles Kawalsky, who died one year ago. O'Neill recognizes this place and remembers that this was the time of an undercover mission in East Germany, 1982, where one of them died. However, the soldiers act as if Teal'c is one of them and call him "Thomas". Because they think that they might have traveled through time, they again go through the mission. It again goes wrong, and the mission starts again from the beginning. This scenario happens over and over, and O'Neill isn't able to change the outcome.
@@ -648,6 +878,8 @@ Colonel Jack O'Neill and Teal'c of Chulak are in a wooded area and meet other hu
 Dr. Daniel Jackson and Captain Samantha Carter are in a museum, and Jackson remembers it as the time when his parents were killed by falling stones. He also tries to change this event several times but also fails. During one of his attempts, Melburn called him "Danny" like he was a tiny child.
 
 O'Neill and Teal'c are visited by a strange man named the "Keeper", who tells them that he offers them the possibility to change the past, albeit only in a simulation. Afterwards, he also visits Daniel and Carter and tells them the same. However all members of SG-1 decide that they won't take part in this simulations anymore and refuse to do anything. Because of this, the Keeper brings all the team members back together and tells them that, over a thousand years ago, a chemical disaster took place which destroyed this world. Because of this, the whole civilization entered stasis, and now they want more scenarios for their virtual world. Because Teal'c's and Carter's brains can't be accessed, Jaffa are apparently immune to the process and Sam's mind has been altered by Jolinar of Malkshur, the Keeper lets them take part in the simulations of their friends.
+
+**Plot part 2 of 2 · Guide time ~31:36 to ~60:00**
 
 While they talk, they are watched by many people, the other inhabitants of the virtual world, and when they hear that the outside world has recovered, they react. However, the Keeper sends them away and finally lets SG-1 free. The team returns to Earth, where they are checked in the infirmary and then report to Major General George S. Hammond. The General tells them to get more information about this virtual world, which would mean that they would have to be hooked up to the machines again, and Hammond orders them to do so. Due to his uncharacteristic behavior, SG-1 concludes that they are still in the VR, and O'Neill attacks the General, who orders them to be arrested.
 
@@ -821,6 +1053,54 @@ When Daniel is being manipulated by an alien princess, SG-1 is forced to labor i
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Need/Transcript) at the Stargate Wiki.
+
+**Part 1 of 2: The Escape · Guide time ~0:00 to ~25:04**
+
+- **SG-1:** travel to the planet designated P3R-636 and observe raw Naquadah being sent through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address). They decide to try to obtain some of the metal for research.
+
+- While they investigate the planet, they see a large pyramid and some **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators). They follow Shyla through the forest, and Dr. **Daniel Jackson** rescues her when she is about to commit suicide.
+
+- She starts to scream, and Jaffa surround SG-1. The team is brought into the pyramid and before the woman's father Pyrus, the ruler of the planet.
+
+- She is unwilling to tell her father the truth about what Daniel Jackson has done, and Pyrus doesn't believe that the team comes from a **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords)-free world. SG-1 is forced into labor in the Naquadah mines of the former Goa'uld planet, accused of attacking the princess.
+
+- **SG-1:** has to work in the mines as slaves. While working, they conclude that Pyrus isn't a Goa'uld and that the people in the Jaffa armor aren't real Jaffa.
+
+- In the evening, SG-1 attempts to escape the mines, but Jackson is badly injured in a rock fall due to pursuing shots from Staff weapons wielded by the pseudo-Jaffa.
+
+- **Daniel:** later wakes up in a **Sarcophagus** (Goa'uld healing chamber that can repair any injury and even revive the recently dead — at the cost of addiction and corruption of the mind), and the princess who Jackson rescued, Shyla, tells him that he is destined for her. Jackson attempts to have SG-1 released, but the princess tells him that he will first have to earn the trust of her father, who believes that SG-1 are spies sent from the Goa'uld to retake the planet.
+
+**Part 2 of 2: While Jackson lives a life of luxury · Guide time ~25:04 to ~60:00**
+
+- While Jackson lives a life of luxury, the rest of the team are tortured and are worked to the breaking point. Shyla asks Jackson to use the sarcophagus again on the grounds that it will make him feel better than ever, and he initially refuses, but does it to gain her trust.
+
+- **Jackson:** becomes increasingly deranged from frequent use of the sarcophagus and finds himself in an ever-deepening relationship with the princess. After agreeing to marry Shyla, who is about to become queen due to the senility of her father, Jackson secures SG-1's release.
+
+- **Jackson:** returns with the rest of SG-1 to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command), promising that he will come back to marry the princess.
+
+- Upon returning to Earth, it's clear that Daniel has changed for the worse. He experiences a tense withdrawal stage which leaves him mentally unstable to such an extent that the SGC's medical personnel are forced to restrain him.
+
+**Later**
+
+- Later, Dr. **Fraiser** goes to administer some sedative to keep him under control, but Dr. Jackson escapes from his restraints. He knocks the doctor to the ground and beats up an airman who was stationed outside his cell, taking his sidearm before running off to attempt escape through the Stargate back to P3R-636 and the Sarcophagus.
+
+- Colonel **Jack O'Neill** notices Jackson's absence via security camera feed and gives chase, alerting the base. Jackson is forced to hide in a supply room with O'Neill cautiously entering after him.
+
+- Dr. Jackson fires one round, which hits a light with O'Neill taking cover behind some supplies. Jack manages to talk Daniel down, and he collapses sobbing as O'Neill embraces him.
+
+- After he has recovered, SG-1 returns to the planet. Shyla's father has finally died, and Daniel persuades her to destroy the Sarcophagus and lead her people in a different way of life than her father did.
+
+- She complies and fires a Staff weapon on the Sarcophagus. Afterwards, she has to say goodbye to Daniel.
+
+- It is also mentioned that Stargate Command intends to find an alternative to slavery for mining the Naquadah, which shows great promise for military applications.
+
+### Original plot text
+
+**Plot part 1 of 2 · Guide time ~0:00 to ~25:04**
+
 SG-1 travel to the planet designated P3R-636 and observe raw Naquadah being sent through the Stargate. They decide to try to obtain some of the metal for research. While they investigate the planet, they see a large pyramid and some Jaffa. They follow Shyla through the forest, and Dr. Daniel Jackson rescues her when she is about to commit suicide. She starts to scream, and Jaffa surround SG-1. The team is brought into the pyramid and before the woman's father Pyrus, the ruler of the planet. She is unwilling to tell her father the truth about what Daniel Jackson has done, and Pyrus doesn't believe that the team comes from a Goa'uld-free world. SG-1 is forced into labor in the Naquadah mines of the former Goa'uld planet, accused of attacking the princess.
 
 SG-1 has to work in the mines as slaves. While working, they conclude that Pyrus isn't a Goa'uld and that the people in the Jaffa armor aren't real Jaffa.
@@ -828,6 +1108,8 @@ SG-1 has to work in the mines as slaves. While working, they conclude that Pyrus
 In the evening, SG-1 attempts to escape the mines, but Jackson is badly injured in a rock fall due to pursuing shots from Staff weapons wielded by the pseudo-Jaffa.
 
 Daniel later wakes up in a Sarcophagus, and the princess who Jackson rescued, Shyla, tells him that he is destined for her. Jackson attempts to have SG-1 released, but the princess tells him that he will first have to earn the trust of her father, who believes that SG-1 are spies sent from the Goa'uld to retake the planet.
+
+**Plot part 2 of 2 · Guide time ~25:04 to ~60:00**
 
 While Jackson lives a life of luxury, the rest of the team are tortured and are worked to the breaking point. Shyla asks Jackson to use the sarcophagus again on the grounds that it will make him feel better than ever, and he initially refuses, but does it to gain her trust. Jackson becomes increasingly deranged from frequent use of the sarcophagus and finds himself in an ever-deepening relationship with the princess. After agreeing to marry Shyla, who is about to become queen due to the senility of her father, Jackson secures SG-1's release. Jackson returns with the rest of SG-1 to Earth, promising that he will come back to marry the princess.
 
@@ -1013,6 +1295,42 @@ SG-1 must return to Cimmeria in order to help fight off a Goa'uld invasion while
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Thor's_Chariot/Transcript) at the Stargate Wiki.
+
+**Part 1 of 2: A Discovery · Guide time ~0:00 to ~43:16**
+
+- **A connection:** is made to the **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address), but since no IDC is received, the **Iris** (A titanium shield mounted centimetres behind Earth's Stargate event horizon, which blocks unwanted travellers while letting radio signals through) is left closed and something impacts it. Investigations reveal that the impacting object was not organic but contained high levels of Iridium.
+
+- Captain **Samantha Carter** (astrophysicist and Air Force officer) is convinced that the object was the Sagan Institute Box, which was left with the Cimmerians to give to **Thor**, should he show up. They assumed that he had received it.
+
+- **A MALP:** is sent and shows dead Cimmerians, **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators), and Gairwyn, whom SG-1 met on their previous visit, pleading for help because the "Ettins", or **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords), have come. SG-1 felt responsible, since they destroyed Thor's Hammer to free **Teal'c** (former First Prime of Apophis), leaving the planet open to the Goa'uld.
+
+- Upon arriving on **Cimmeria** (World visited in S02E03 "Prisoners"), SG-1 finds a large Goa'uld presence under the command of Heru'ur, the son of Ra and Hathor. They go with Gairwyn to Kendra's grave, where Carter finds out that she can use Kendra's Kara kesh.
+
+- They retreat with Gairwyn to the caves where the population are hiding. After discussion, Dr. **Daniel Jackson** and Carter, with Gairwyn as a guide, go to look for the Hall of Thor's Might, which they suspect contains weaponry, while Colonel **Jack O'Neill** and Teal'c start a fight with the Jaffa using conventional weapons, principally A-M18A1 Claymore mines.
+
+- **Carter:** Jackson and Gairwyn find the Hall of Thor's Might and are faced with a hologram of Thor demanding they complete his challenges to "prove their worth". Once they successfully complete the challenges, which include a test of teamwork followed by one of mathematics, another hologram of Thor appears, this time in the "god"'s true form: a Roswell Grey.
+
+- **Carter:** Jackson, and Gairwyn are shocked and begin debating this revelation, only to be shocked again: Thor is communicating with them in real-time from his flagship. Jackson and Carter tell Thor how his Hammer was destroyed to save Teal'c and apologize, then ask where the weapons are.
+
+- **Thor:** tells them that the tests were not to protect any weapons, they were to determine that the Cimmerians were advanced enough before revealing the true nature of the **Asgard** (Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty). Irritated at SG-1's "outside interference", Thor transports Carter and Jackson back to the planet surface without Gairwyn.
+
+**Part 2 of 2: The Escape · Guide time ~43:16 to ~60:00**
+
+- Disappointed, they return to the caves, where they meet O'Neill and Teal'c, who have retreated from fighting the Jaffa. Unfortunately, the caves have been discovered, and SG-1 are forced to surrender themselves in order to save the remaining Cimmerians.
+
+- As they are escorted back to the Ha'tak, an even larger spaceship appears in the sky, which they realize must be Thor's Chariot. All the Jaffa and their ships disappear as they are touched by white rays emanating from Thor's Chariot; this phenomenon will later be revealed as the Asgard transporter.
+
+- Heru'ur escapes through the Stargate at the last minute.
+
+- Gairwyn materializes next to them and says that Thor gave her a message, "They are friends to all. Protector of all, all except the Goa'uld, with whom they are at war. Thor's new hammer will make an exception for the one called Teal'c."
+
+### Original plot text
+
+**Plot part 1 of 2 · Guide time ~0:00 to ~43:16**
+
 A connection is made to the Earth Stargate, but since no IDC is received, the Iris is left closed and something impacts it. Investigations reveal that the impacting object was not organic but contained high levels of Iridium. Captain Samantha Carter is convinced that the object was the Sagan Institute Box, which was left with the Cimmerians to give to Thor, should he show up. They assumed that he had received it.
 
 A MALP is sent and shows dead Cimmerians, Jaffa, and Gairwyn, whom SG-1 met on their previous visit, pleading for help because the "Ettins", or Goa'uld, have come. SG-1 felt responsible, since they destroyed Thor's Hammer to free Teal'c, leaving the planet open to the Goa'uld.
@@ -1020,6 +1338,8 @@ A MALP is sent and shows dead Cimmerians, Jaffa, and Gairwyn, whom SG-1 met on t
 Upon arriving on Cimmeria, SG-1 finds a large Goa'uld presence under the command of Heru'ur, the son of Ra and Hathor. They go with Gairwyn to Kendra's grave, where Carter finds out that she can use Kendra's Kara kesh. They retreat with Gairwyn to the caves where the population are hiding. After discussion, Dr. Daniel Jackson and Carter, with Gairwyn as a guide, go to look for the Hall of Thor's Might, which they suspect contains weaponry, while Colonel Jack O'Neill and Teal'c start a fight with the Jaffa using conventional weapons, principally A-M18A1 Claymore mines.
 
 Carter, Jackson and Gairwyn find the Hall of Thor's Might and are faced with a hologram of Thor demanding they complete his challenges to "prove their worth". Once they successfully complete the challenges, which include a test of teamwork followed by one of mathematics, another hologram of Thor appears, this time in the "god"'s true form: a Roswell Grey. Carter, Jackson, and Gairwyn are shocked and begin debating this revelation, only to be shocked again: Thor is communicating with them in real-time from his flagship. Jackson and Carter tell Thor how his Hammer was destroyed to save Teal'c and apologize, then ask where the weapons are. Thor tells them that the tests were not to protect any weapons, they were to determine that the Cimmerians were advanced enough before revealing the true nature of the Asgard. Irritated at SG-1's "outside interference", Thor transports Carter and Jackson back to the planet surface without Gairwyn.
+
+**Plot part 2 of 2 · Guide time ~43:16 to ~60:00**
 
 Disappointed, they return to the caves, where they meet O'Neill and Teal'c, who have retreated from fighting the Jaffa. Unfortunately, the caves have been discovered, and SG-1 are forced to surrender themselves in order to save the remaining Cimmerians.
 
@@ -1206,6 +1526,48 @@ While exploring a new planet, SG-1 find an orb that sends out electromagnetic si
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Message_in_a_Bottle/Transcript) at the Stargate Wiki.
+
+**Part 1 of 3: A Discovery · Guide time ~0:00 to ~31:14**
+
+- **SG-1:** are on **P5C-353** (World visited in S02E07 "Message in a Bottle"), a sterile planet with a moon-like landscape, looking for the source of which the probe has detected. The source is a spherical metal artifact of obviously alien but not **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) design.
+
+- **SG-1:** are reluctant to take the artifact back through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address), but Captain **Samantha Carter** (astrophysicist and Air Force officer) realizes the object must have a power supply which has lasted since Neanderthals were a dominant species, hundreds of thousands of years ago. Colonel **Jack O'Neill** decides that the potential benefits outweigh the risks, and the artifact is brought back to Stargate Command for study.
+
+- **Carter:** and Dr. **Daniel Jackson** make little progress studying the object, and SG-1 are about to leave on a mission to a "primordial world" with no advanced life forms when the artifact suddenly starts heating up and emitting high levels of , , and gamma rays. O'Neill decides to return the sphere to its original world, so he and **Teal'c** (former First Prime of Apophis) carry it to the gate room.
+
+- When the Stargate is activated, the sphere shoots out metal spikes in all directions. One of the spikes penetrates O'Neill's shoulder and pins him to a wall.
+
+- **O'Neill:** starts to show signs of infection and other people begin to become ill. SGC quickly discover that the "infection" can eat through concrete and is particularly attracted to wiring.
+
+- **Dr. Janet Fraiser:** finds out certain antibiotics slow the infection, and Carter finds that low oxygen also slows growth.
+
+- Major General George S. **Hammond** orders the quarantine procedures known as "Wildfire", whereby the whole base is totally sealed, and the base self-destruct is put on automatic countdown.
+
+**Part 2 of 3: Meanwhile · Guide time ~31:14 to ~51:56**
+
+**Meanwhile**
+
+- Meanwhile, Carter has realized that energy speeds up growth of the organism, and a nuclear explosion is just what it needs to help it spread all over the **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command). When Hammond is told, he tries to cancel the self-destruct, but the base computers have now been "infected" and will not respond.
+
+- **Jackson:** sees an image on one of the computer monitors which matches a symbol on the sphere, he finally understands that the organism is trying to communicate. Carter suggests that they allow the organism to grow, and the oxygen levels are increased, with Teal'c firing his staff weapon at the sphere several times to provide more energy.
+
+- **O'Neill:** wakes up from his coma, and Hammond calls his name, to which he responds "O'Neill is here." Hammond asks, "Who else am I speaking to?" and O'Neill says "We are also here."
+
+- A discussion with the alien intelligence reveals that although it has no desire to harm humans, it will not allow itself to be returned to its previous world and intends to remain and "consume" the Earth.
+
+**Part 3 of 3: On P4G-881 · Guide time ~51:56 to ~60:00**
+
+- **Jackson:** suggests that the sphere allow itself to be taken to **P4G-881** (World visited in S02E07 "Message in a Bottle"), the primordial world SG-1 were due to visit, where it will have ample resources without interfering with other intelligent organisms. The sphere agrees, and the spikes retract, allowing a miraculously healed O'Neill to push it through the Stargate.
+
+- The base computers reboot with the infection removed, allowing the self-destruct countdown to be terminated at the last second.
+
+### Original plot text
+
+**Plot part 1 of 3 · Guide time ~0:00 to ~31:14**
+
 ]] SG-1 are on P5C-353, a sterile planet with a moon-like landscape, looking for the source of which the probe has detected. The source is a spherical metal artifact of obviously alien but not Goa'uld design. SG-1 are reluctant to take the artifact back through the Stargate, but Captain Samantha Carter realizes the object must have a power supply which has lasted since Neanderthals were a dominant species, hundreds of thousands of years ago. Colonel Jack O'Neill decides that the potential benefits outweigh the risks, and the artifact is brought back to Stargate Command for study.
 
 Carter and Dr. Daniel Jackson make little progress studying the object, and SG-1 are about to leave on a mission to a "primordial world" with no advanced life forms when the artifact suddenly starts heating up and emitting high levels of , , and gamma rays. O'Neill decides to return the sphere to its original world, so he and Teal'c carry it to the gate room.
@@ -1214,6 +1576,8 @@ When the Stargate is activated, the sphere shoots out metal spikes in all direct
 
 ]] Major General George S. Hammond orders the quarantine procedures known as "Wildfire", whereby the whole base is totally sealed, and the base self-destruct is put on automatic countdown.
 
+**Plot part 2 of 3 · Guide time ~31:14 to ~51:56**
+
 Meanwhile, Carter has realized that energy speeds up growth of the organism, and a nuclear explosion is just what it needs to help it spread all over the Earth. When Hammond is told, he tries to cancel the self-destruct, but the base computers have now been "infected" and will not respond.
 
 Jackson sees an image on one of the computer monitors which matches a symbol on the sphere, he finally understands that the organism is trying to communicate. Carter suggests that they allow the organism to grow, and the oxygen levels are increased, with Teal'c firing his staff weapon at the sphere several times to provide more energy.
@@ -1221,6 +1585,8 @@ Jackson sees an image on one of the computer monitors which matches a symbol on 
 O'Neill wakes up from his coma, and Hammond calls his name, to which he responds "O'Neill is here." Hammond asks, "Who else am I speaking to?" and O'Neill says "We are also here."
 
 A discussion with the alien intelligence reveals that although it has no desire to harm humans, it will not allow itself to be returned to its previous world and intends to remain and "consume" the Earth.
+
+**Plot part 3 of 3 · Guide time ~51:56 to ~60:00**
 
 Jackson suggests that the sphere allow itself to be taken to P4G-881, the primordial world SG-1 were due to visit, where it will have ample resources without interfering with other intelligent organisms. The sphere agrees, and the spikes retract, allowing a miraculously healed O'Neill to push it through the Stargate. The base computers reboot with the infection removed, allowing the self-destruct countdown to be terminated at the last second.
 
@@ -1395,6 +1761,78 @@ Bra'tac arrives with news that Teal'c's son, Rya'c, has been kidnapped by Apophi
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Family/Transcript) at the Stargate Wiki.
+
+**Part 1 of 5: On Chulak · Guide time ~0:00 to ~5:54**
+
+- **Bra'tac:** (Jaffa master and Teal'c's mentor) arrives through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) to inform **Teal'c** (former First Prime of Apophis) that his son is being held by **Apophis** (the serpent god).
+
+- In the Briefing Room, Major General George S. **Hammond** tells Colonel **Jack O'Neill** that O'Neill's report clearly gave everyone the impression that Apophis had died in the explosion.
+
+- When Hammond wonders what Apophis would want with Rya'c, Teal'c states that Apophis does not want Rya'c, he wants Teal'c himself.
+
+- **Bra'tac:** agrees and tells them that Apophis and Klorel successfully escaped the blast via the rings system, although nearly all the Serpent Guards loyal to the two **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) died in the explosion that destroyed the two ships, which ultimately caused Apophis to return to **Chulak** (Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement) in shame.
+
+**Part 2 of 5: A Wedding · Guide time ~5:54 to ~25:41**
+
+- After thinking it over, Hammond allows SG-1 to return to Chulak on the condition that they bring Drey'auc and Rya'c back to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command), so that Teal'c will no longer be vulnerable to the Goa'uld through his family. He tells Teal'c that is to be the last time that Teal'c withholds any information concerning his family.
+
+- After arriving on Chulak, having knocked the Serpent Guards who were guarding the Stargate unconscious via some gas, they go to a house where Drey'auc is living; previously she had been forced to live in the camps of the outcasts because of her husband's treason.
+
+- It is the house of Fro'tak, an old friend of Teal'c's, who reveals that because Teal'c had been thought to be dead, Drey'auc had married Fro'tak in an attempt to give Rya'c a better life, a fact Bra'tac swears he did not know. Teal'c feels betrayed, and Bra'tac initially has to forcibly keep Teal'c from killing Fro'tak; however, Teal'c swears to Bra'tac that he will not attempt to kill Fro'tak.
+
+- **O'Neill:** and Bra'tac decide that, while Fro'tak has been a trusted ally in the past, it would be best to keep a close eye on him in the future.
+
+- The initial attempt to rescue Rya'c is met with failure, as he runs away from his rescuers, appearing to have been brainwashed by Apophis. In a broadcast message to the people of Chu'lak, Rya'c confirms his brainwashing by calling his father a traitor to Apophis, to Chulak, and to his family.
+
+- **A price:** is set on Teal'c's head, one million shesh'ta, and on the heads of SG-1, but Teal'c has hope that Rya'c is fighting his brainwashing or perhaps pretending to be brainwashed, because Rya'c refers to his mother as Drey'auc of the Morning Groves, which is incorrect. Teal'c interprets this to be a request to attempt another rescue in the morning.
+
+- **SG-1:** and Bra'tac are not convinced, but Teal'c is determined to try. As they finish discussing the matter, there is a knock at the door, and Drey'auc hides everyone in a secret room while Fro'tak goes out to meet a group of **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) who have come to search his house for the traitor.
+
+- After a brief search, they leave, and Fro'tak regains Teal'c's trust.
+
+**Part 3 of 5: Late that night · Guide time ~25:41 to ~34:23**
+
+- Late that night, Drey'auc finds Teal'c refusing to sleep, Teal'c informs her that he never wishes to lay eyes on her after Rya'c has been rescued. She says that she married Fro'tak because he was the only one who offered to marry her, and not because she harbors any love for him, and they kiss.
+
+- Unknown to them, Fro'tak sees this, and he sneaks out of the house, heading straight for the palace, remaining unaware that Jack has been keeping an eye on Fro'tak as well.
+
+- **Fro'tak:** arrives at the palace and informs the Jaffa on guard that he will lead him to the traitor and his evil friends. Jack sneaks in and shoots the guard with a Zat before attempting to reason with Fro'tak.
+
+- For a second, it looks like Fro'tak may agree, but the second he gets up, he starts yelling for the Serpent Guards. Jack kills Fro'tak with the Zat before firing a third shot to disintegrate the body, destroying the evidence.
+
+**Part 4 of 5: The Escape · Guide time ~34:23 to ~44:05**
+
+- As Jack flees, a Serpent Guard appears and orders that the palace be sealed off, leaving Jack trapped inside.
+
+- The next morning, a Serpent Guard descends on the house, much to Bra'tac's outrage. However, it's soon revealed that the Guard is none other than Jack who states that now he knows why the Guards are cranky all the time, given how heavy the helmets are.
+
+- As Sam and **Daniel** remove the helmet, Daniel demands to know where Jack has been, while Drey'auc wants to know where Fro'tak is.
+
+- **Jack:** grimly tells the group that Fro'tak left last night and made a beeline for the palace, that he planned on turning them in and Jack was forced to kill him, with Jack apologizing for his actions. This leaves Drey'auc and Bra'tac deeply shocked.
+
+- A while later, the group try a second rescue attempt. Jack says that this can't be a firefight and that they are to target a single Jaffa guard closest to them. On Jack's signal, SG-1 and Bra'tac successfully dispatch the guards and save Rya'c, who is thrilled to be reunited with Teal'c.
+
+**Part 5 of 5: Back at the SGC · Guide time ~44:05 to ~60:00**
+
+- They reach the Stargate, only to discover it's guarded by two Jaffa, so O'Neill and Captain **Samantha Carter** (astrophysicist and Air Force officer) remain very suspicious of Rya'c. However, there appears to be nothing to do except take Rya'c back to Earth, so SG-1 along with Drey'auc and Rya'c return to Earth, while Bra'tac remains on Chulak.
+
+- **Upon their:** return, Rya'c passes his medical exams with flying colors, but Drey'auc remembers that while training with Bra'tac before he was taken by Apophis, he lost two of his teeth. No teeth are missing, so he is anesthetized to remove the false teeth and to have his body intensively scanned to make sure there are not any other suspicious implants.
+
+- Upon waking, he immediately attempts to break the teeth, which the SGC has determined contained two organisms which, when combined, would be able to wipe out all life on the planet within a week. Teal'c's attempts to convince Rya'c that Apophis is not a god do not work, so electro-shock therapy is suggested as a method of .
+
+- It is not known whether conventional electro-shock therapy will kill the Goa'uld inside him. After Teal'c hears a detailed explanation, he suggests that one shot from a Zat'nik'tel might safely mimic the effects, as it has a similar discharge to the therapy and is known to not kill any Jaffa or their Goa'uld.
+
+- He tells Drey'auc that it would be extremely painful, but she gives her full support.
+
+- **The parents:** go into the room together, and though difficult, Teal'c shoots Rya'c with the Zat, which causes him extreme pain; however, he awakens with no memory of any of the events leading up to or including his rescue, and he is free of Apophis' brainwashing. Drey'auc and Rya'c are sent to the Land of Light, where they can be safe and free.
+
+### Original plot text
+
+**Plot part 1 of 5 · Guide time ~0:00 to ~5:54**
+
 Bra'tac arrives through the Stargate to inform Teal'c that his son is being held by Apophis.
 
 In the Briefing Room, Major General George S. Hammond tells Colonel Jack O'Neill that O'Neill's report clearly gave everyone the impression that Apophis had died in the explosion.
@@ -1402,6 +1840,8 @@ In the Briefing Room, Major General George S. Hammond tells Colonel Jack O'Neill
 When Hammond wonders what Apophis would want with Rya'c, Teal'c states that Apophis does not want Rya'c, he wants Teal'c himself.
 
 Bra'tac agrees and tells them that Apophis and Klorel successfully escaped the blast via the rings system, although nearly all the Serpent Guards loyal to the two Goa'uld died in the explosion that destroyed the two ships, which ultimately caused Apophis to return to Chulak in shame.
+
+**Plot part 2 of 5 · Guide time ~5:54 to ~25:41**
 
 After thinking it over, Hammond allows SG-1 to return to Chulak on the condition that they bring Drey'auc and Rya'c back to Earth, so that Teal'c will no longer be vulnerable to the Goa'uld through his family. He tells Teal'c that is to be the last time that Teal'c withholds any information concerning his family.
 
@@ -1411,6 +1851,8 @@ It is the house of Fro'tak, an old friend of Teal'c's, who reveals that because 
 
 The initial attempt to rescue Rya'c is met with failure, as he runs away from his rescuers, appearing to have been brainwashed by Apophis. In a broadcast message to the people of Chu'lak, Rya'c confirms his brainwashing by calling his father a traitor to Apophis, to Chulak, and to his family. A price is set on Teal'c's head, one million shesh'ta, and on the heads of SG-1, but Teal'c has hope that Rya'c is fighting his brainwashing or perhaps pretending to be brainwashed, because Rya'c refers to his mother as Drey'auc of the Morning Groves, which is incorrect. Teal'c interprets this to be a request to attempt another rescue in the morning. SG-1 and Bra'tac are not convinced, but Teal'c is determined to try. As they finish discussing the matter, there is a knock at the door, and Drey'auc hides everyone in a secret room while Fro'tak goes out to meet a group of Jaffa who have come to search his house for the traitor. After a brief search, they leave, and Fro'tak regains Teal'c's trust.
 
+**Plot part 3 of 5 · Guide time ~25:41 to ~34:23**
+
 Late that night, Drey'auc finds Teal'c refusing to sleep, Teal'c informs her that he never wishes to lay eyes on her after Rya'c has been rescued. She says that she married Fro'tak because he was the only one who offered to marry her, and not because she harbors any love for him, and they kiss.
 
 Unknown to them, Fro'tak sees this, and he sneaks out of the house, heading straight for the palace, remaining unaware that Jack has been keeping an eye on Fro'tak as well.
@@ -1419,6 +1861,8 @@ Fro'tak arrives at the palace and informs the Jaffa on guard that he will lead h
 
 For a second, it looks like Fro'tak may agree, but the second he gets up, he starts yelling for the Serpent Guards. Jack kills Fro'tak with the Zat before firing a third shot to disintegrate the body, destroying the evidence.
 
+**Plot part 4 of 5 · Guide time ~34:23 to ~44:05**
+
 As Jack flees, a Serpent Guard appears and orders that the palace be sealed off, leaving Jack trapped inside.
 
 The next morning, a Serpent Guard descends on the house, much to Bra'tac's outrage. However, it's soon revealed that the Guard is none other than Jack who states that now he knows why the Guards are cranky all the time, given how heavy the helmets are. As Sam and Daniel remove the helmet, Daniel demands to know where Jack has been, while Drey'auc wants to know where Fro'tak is.
@@ -1426,6 +1870,8 @@ The next morning, a Serpent Guard descends on the house, much to Bra'tac's outra
 Jack grimly tells the group that Fro'tak left last night and made a beeline for the palace, that he planned on turning them in and Jack was forced to kill him, with Jack apologizing for his actions. This leaves Drey'auc and Bra'tac deeply shocked.
 
 A while later, the group try a second rescue attempt. Jack says that this can't be a firefight and that they are to target a single Jaffa guard closest to them. On Jack's signal, SG-1 and Bra'tac successfully dispatch the guards and save Rya'c, who is thrilled to be reunited with Teal'c.
+
+**Plot part 5 of 5 · Guide time ~44:05 to ~60:00**
 
 They reach the Stargate, only to discover it's guarded by two Jaffa, so O'Neill and Captain Samantha Carter remain very suspicious of Rya'c. However, there appears to be nothing to do except take Rya'c back to Earth, so SG-1 along with Drey'auc and Rya'c return to Earth, while Bra'tac remains on Chulak.
 
@@ -1603,6 +2049,84 @@ Jackson and Teal'c travel back to Abydos to fulfill a promise he made to Shau're
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Secrets/Transcript) at the Stargate Wiki.
+
+**Part 1 of 4: A Discovery · Guide time ~0:00 to ~19:50**
+
+- The one-year anniversary of SG-1's departure from **Abydos** (Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind) has arrived, and Dr. **Daniel Jackson** requests to go back to Abydos as he promised, though without his wife **Sha're** (Daniel Jackson's wife). He returns with **Teal'c** (former First Prime of Apophis) only, because Colonel **Jack O'Neill** and Captain **Samantha Carter** (astrophysicist and Air Force officer) are due at a medal ceremony with the President of the United States.
+
+- Upon arriving, he informs his father-in-law **Kasuf** (leader of the people of Abydos) that he has been unable to rescue Sha're, but his father-in-law is one step ahead of him, as Sha're is already on Abydos and very pregnant.
+
+- **Sha're:** reveals that the child is indeed **Apophis** (the serpent god)'s, but she is in her right mind, although still possessed by the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) Amaunet, because the child will be stillborn if she takes over while Sha're is still pregnant. Apophis has hidden Sha're on Abydos, so that rival Goa'uld will not know of the child, whom he intends to someday be his new host.
+
+- Furthermore, they realize that Sha're still has access to the sum total of Goa'uld memories while her symbiote is dormant, so after much soul-searching, Daniel Jackson agrees that they should take her back to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) so that she can give as much information as possible before she has her child.
+
+**Meanwhile**
+
+- Meanwhile, in Washington D. C.
+
+- , Samantha Carter's father, Major General **Jacob Carter** (retired Air Force general and Samantha Carter's father) is present at his daughter's medal ceremony. Their reunion seems to be a little awkward, and the general atmosphere of unease is heightened by his assertion that he knows their fabricated cover story for the awards is false, and that he has arranged for Samantha to get into NASA where she can "actually go into space."
+
+- Captain Carter obviously can't accept the offer, and they part rather abruptly after Samantha repeatedly refuses to consider NASA.
+
+- **Jack O'Neill:** briefly leaves the reception and is followed to a bar by a reporter named Armin Selig, who apparently knows of the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) Program. Worse yet, he has an audio recording of a brief but rather to-the-point discussion of the Stargate Program between Captain Carter and Colonel O'Neill while on their way to the ceremony.
+
+- Colonel O'Neill invents a poor cover story and denies the existence of the program. After a brief consultation with Carter and Major General **George** S.
+
+- **Hammond:** Colonel O'Neill attempts to re-initiate contact with the reporter, hoping to find out who has caused the leak.
+
+**Part 2 of 4: Visions and Dreams · Guide time ~19:50 to ~39:52**
+
+**Back on Abydos**
+
+- Back on Abydos, Daniel Jackson and Teal'c attempt to leave for Earth with Sha're but are stopped when a Goa'uld pyramid ship lands on top of the pyramid. Amaunet comes forth, saying Apophis has come for her.
+
+- It turns out to be the ship of Heru'ur, a sworn enemy of Apophis, who has come with the intent of stealing Sha're's child. Sha're goes into labor, and Teal'c leaves Daniel and Sha're in an attempt to keep Heru'ur's **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) from finding them while she is in labor.
+
+- **Though Jackson:** realizes that Sha're will become Amaunet again as soon as the child is born, he refuses to leave her.
+
+- Colonel O'Neill allows Armin Selig to find him, and they have a brief discussion in which Selig reveals that he knows a lot about the program, including the recent episode in which Earth was nearly destroyed by two alien spacecraft. He casually tells O'Neill that he'll be a hero once the story gets out.
+
+- **O'Neill:** quips "Alright, if you're gonna go ahead with it, I want to make sure you get one thing right: it's O'Neill, with two "l"s. There's another Colonel O'Neil with only one "l"; he has...
+
+- no sense of humor at all." As O'Neill walks back into the building, he watches as Selig is run over when he steps out onto the road; Selig believes that the hit-and-run was arranged by O'Neill, but O'Neill denies this, and Selig dies on the scene.
+
+- **O'Neill:** is unable to attend the ceremony because he was witness to the accident, so the ceremony is canceled. Carter finds her father before leaving, and he reveals to her that he has lymphoma and that he had really hoped to see Carter become an astronaut before he died.
+
+- While completely devastated by her father's revelation, Carter is still unable to fulfill his dream of seeing her become an astronaut, neither can she tell him the truth about her super-astronaut status in SG-1. Jacob soon leaves while Carter simply stands there in tears.
+
+- **Sha're's child:** is born, and Amaunet reasserts control over her host, though not before Daniel Jackson has sworn to love Sha're forever, no matter what happens. Teal'c appears immediately after the birth dressed as one of Heru'ur's helmeted guards and commands Daniel to give him the baby, which he delivered and is therefore holding.
+
+**Part 3 of 4: Negotiations · Guide time ~39:52 to ~51:49**
+
+- Amaunet also demands to be given the child but is powerless to stop Teal'c, still disguised, and he shoots her with a Zat'nik'tel, telling her, "tell Apophis that Heru'ur has taken the son as his own." Teal'c and Jackson give the baby to Kasuf, who goes into hiding with the child.
+
+**At Stargate Command**
+
+- At Stargate Command, Colonel O'Neill and Captain Carter are given their medals by Hammond and told that they may ship out to Abydos when they are ready to bring Daniel Jackson and Teal'c back. After Carter leaves the room, O'Neill remains, and Hammond answers O'Neill's unvoiced question, saying "It was an accident."
+
+- **Teal'c:** still in full disguise, returns to the Stargate on Abydos with Daniel Jackson as a "prisoner." Heru'ur is waiting there, and while Daniel Jackson pretends to offer an alliance with Earth against Apophis, Heru'ur declares that he will make Earth a slave world as soon as he has eliminated Apophis.
+
+- **Teal'c:** lies to Heru'ur, saying that Apophis has already come to reclaim his child. At this moment, O'Neill and Carter come through the Stargate while Teal'c makes use of the confusion and wormhole "kawoosh" to eliminate the rest of Heru'ur's Jaffa guard.
+
+- As Sam uses her Zat to finish off the Jaffa guards Teal'c attacked, Jack heads down the steps of the temple firing his gun at Heru'ur, with each shot being useless due to Heru'ur's personal force-field.
+
+**Part 4 of 4: Heru'ur is not impressed · Guide time ~51:49 to ~60:00**
+
+- **Heru'ur:** is not impressed, outraged at Jack challenging him. Jack abandons his gun and grabs his knife, stating that he's been thinking about it before throwing the knife which heads straight into the palm of Heru'ur's left hand, partially disabling the force field and forcing Heru'ur to retreat although Heru'ur swears that Jack will pay for his insolence.
+
+- Yet again, the Stargate is activated from off-world just as the group is about to depart, and this time it is Apophis coming to retrieve his queen and their child. Amaunet/Sha're comes into the room as they arrive and tells Apophis that the child has been stolen by Heru'ur.
+
+- She and Apophis soon depart with Amaunet not telling Apophis where SG-1 is hiding, which suggests that Sha're is fighting back and retaining some control.
+
+- Seconds later, knowing full well that a Goa'uld ship is hovering overhead, Jack orders Sam to dial home. She does so, and SG-1 heads back to Earth.
+
+### Original plot text
+
+**Plot part 1 of 4 · Guide time ~0:00 to ~19:50**
+
 The one-year anniversary of SG-1's departure from Abydos has arrived, and Dr. Daniel Jackson requests to go back to Abydos as he promised, though without his wife Sha're. He returns with Teal'c only, because Colonel Jack O'Neill and Captain Samantha Carter are due at a medal ceremony with the President of the United States. Upon arriving, he informs his father-in-law Kasuf that he has been unable to rescue Sha're, but his father-in-law is one step ahead of him, as Sha're is already on Abydos and very pregnant.
 
 Sha're reveals that the child is indeed Apophis's, but she is in her right mind, although still possessed by the Goa'uld Amaunet, because the child will be stillborn if she takes over while Sha're is still pregnant. Apophis has hidden Sha're on Abydos, so that rival Goa'uld will not know of the child, whom he intends to someday be his new host. Furthermore, they realize that Sha're still has access to the sum total of Goa'uld memories while her symbiote is dormant, so after much soul-searching, Daniel Jackson agrees that they should take her back to Earth so that she can give as much information as possible before she has her child.
@@ -1610,6 +2134,8 @@ Sha're reveals that the child is indeed Apophis's, but she is in her right mind,
 Meanwhile, in Washington D.C., Samantha Carter's father, Major General Jacob Carter is present at his daughter's medal ceremony. Their reunion seems to be a little awkward, and the general atmosphere of unease is heightened by his assertion that he knows their fabricated cover story for the awards is false, and that he has arranged for Samantha to get into NASA where she can "actually go into space." Captain Carter obviously can't accept the offer, and they part rather abruptly after Samantha repeatedly refuses to consider NASA.
 
 Jack O'Neill briefly leaves the reception and is followed to a bar by a reporter named Armin Selig, who apparently knows of the Stargate Program. Worse yet, he has an audio recording of a brief but rather to-the-point discussion of the Stargate Program between Captain Carter and Colonel O'Neill while on their way to the ceremony. Colonel O'Neill invents a poor cover story and denies the existence of the program. After a brief consultation with Carter and Major General George S. Hammond, Colonel O'Neill attempts to re-initiate contact with the reporter, hoping to find out who has caused the leak.
+
+**Plot part 2 of 4 · Guide time ~19:50 to ~39:52**
 
 Back on Abydos, Daniel Jackson and Teal'c attempt to leave for Earth with Sha're but are stopped when a Goa'uld pyramid ship lands on top of the pyramid. Amaunet comes forth, saying Apophis has come for her. It turns out to be the ship of Heru'ur, a sworn enemy of Apophis, who has come with the intent of stealing Sha're's child. Sha're goes into labor, and Teal'c leaves Daniel and Sha're in an attempt to keep Heru'ur's Jaffa from finding them while she is in labor. Though Jackson realizes that Sha're will become Amaunet again as soon as the child is born, he refuses to leave her.
 
@@ -1619,6 +2145,8 @@ O'Neill is unable to attend the ceremony because he was witness to the accident,
 
 Sha're's child is born, and Amaunet reasserts control over her host, though not before Daniel Jackson has sworn to love Sha're forever, no matter what happens. Teal'c appears immediately after the birth dressed as one of Heru'ur's helmeted guards and commands Daniel to give him the baby, which he delivered and is therefore holding.
 
+**Plot part 3 of 4 · Guide time ~39:52 to ~51:49**
+
 Amaunet also demands to be given the child but is powerless to stop Teal'c, still disguised, and he shoots her with a Zat'nik'tel, telling her, "tell Apophis that Heru'ur has taken the son as his own." Teal'c and Jackson give the baby to Kasuf, who goes into hiding with the child.
 
 At Stargate Command, Colonel O'Neill and Captain Carter are given their medals by Hammond and told that they may ship out to Abydos when they are ready to bring Daniel Jackson and Teal'c back. After Carter leaves the room, O'Neill remains, and Hammond answers O'Neill's unvoiced question, saying "It was an accident."
@@ -1626,6 +2154,8 @@ At Stargate Command, Colonel O'Neill and Captain Carter are given their medals b
 Teal'c, still in full disguise, returns to the Stargate on Abydos with Daniel Jackson as a "prisoner." Heru'ur is waiting there, and while Daniel Jackson pretends to offer an alliance with Earth against Apophis, Heru'ur declares that he will make Earth a slave world as soon as he has eliminated Apophis.
 
 Teal'c lies to Heru'ur, saying that Apophis has already come to reclaim his child. At this moment, O'Neill and Carter come through the Stargate while Teal'c makes use of the confusion and wormhole "kawoosh" to eliminate the rest of Heru'ur's Jaffa guard. As Sam uses her Zat to finish off the Jaffa guards Teal'c attacked, Jack heads down the steps of the temple firing his gun at Heru'ur, with each shot being useless due to Heru'ur's personal force-field.
+
+**Plot part 4 of 4 · Guide time ~51:49 to ~60:00**
 
 Heru'ur is not impressed, outraged at Jack challenging him. Jack abandons his gun and grabs his knife, stating that he's been thinking about it before throwing the knife which heads straight into the palm of Heru'ur's left hand, partially disabling the force field and forcing Heru'ur to retreat although Heru'ur swears that Jack will pay for his insolence.
 
@@ -1805,6 +2335,70 @@ While exploring planet BP6-3Q1, Teal'c is stung by a strange insect which causes
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Bane/Transcript) at the Stargate Wiki.
+
+**Part 1 of 3: On Svoriin · Guide time ~0:00 to ~11:09**
+
+- **SG-1:** visits a world named **Svoriin** (World visited in S02E10 "Bane"), which appears to be at a technological level slightly above that of **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command). The city surrounding the gate, however, appears to be completely deserted, though entirely intact.
+
+- After a brief recon, SG-1 stops in a plaza to discuss what might have caused the city's abandonment but are interrupted when a large insect lands on **Teal'c** (former First Prime of Apophis). Colonel **Jack O'Neill** moves to shoot the insect off Teal'c, but as he cocks the gun, Teal'c is stung, and the insect flies away.
+
+- Captain **Samantha Carter** (astrophysicist and Air Force officer) and Jack attempt to treat Teal'c's wound with Dr. **Daniel Jackson** informing his team that they need to flee. When Jack looks up, he sees a swarm of the bugs approaching, and with that, Jack and Sam bring Teal'c with them as Daniel prepares to dial.
+
+- Seconds later, at Stargate Command, SG-1 arrive through the gate. Sam yells for a medical team, and Jack orders that the iris be closed. Several insects have subsequently followed SG-1 through the wormhole and can be heard crashing into the locked iris.
+
+- **Teal'c:** is later examined by Dr. **Janet Fraiser**, but he tells her that his symbiote is not healing him.
+
+**Part 2 of 3: The Escape · Guide time ~11:09 to ~40:40**
+
+- **Fraiser:** soon explains to SG-1 and Major General George S. **Hammond** that Teal'c seems to be suffering from a viral infection and that his symbiote is not able to cure it.
+
+- As well, a blood sample shows that there is a small amount of DNA present that is not Teal'c's. Carter recommends a Dr. Timothy Harlow be brought in to help, as he's already cleared for the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) Program and working for The Pentagon in DNA research.
+
+- After Harlow arrives, he conducts secondary tests on the blood sample from Teal'c and finds that it is now completely changed to the alien insect DNA. Harlow concludes that the insect's venom is converting Teal'c's DNA into its own, which will eventually convert him into one of the alien insects, and that the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) symbiote is unable to reverse the process, only slow it down.
+
+- In the infirmary, Teal'c asks Jack to kill him if there's no hope for recovery, as he does not wish to become the alien insect. Shortly afterwards, Colonel Harold **Maybourne** arrives at the SGC and gives General Hammond orders to turn Teal'c over to the NID for further treatment and study, if Teal'c cannot be cured and turns into the insect.
+
+- **Carter:** confronts Harlow, who admits it was he who informed the NID and requested their help. Teal'c is restrained and taken away in a van by the NID but breaks free of his restraints in transit and escapes.
+
+- The SGC receives a distress call from the van that was transporting Teal'c, and SG-1 is dispatched, finding the van crashed, but the driver and passengers are alive. SG-1 also finds Junior, which he has deliberately removed, Harlow suggests this is because he is mentally unstable due to the change he is undergoing.
+
+- **The SGC:** begins a search as Fraiser tries to keep Teal'c's symbiote alive, with limited success. Teal'c uses a two-way radio to contact Jack and tells him to call off the search, Jack asks him to give himself up so they can cure him, but Teal'c drops the radio and continues to flee.
+
+- **A manhunt:** begins, with the SGC attempting to find Teal'c before the NID can, so that they may resume treating him, rightly suspicious of the NID's intentions. It is realized that Teal'c is outside the SGC's perimeter, however, and therefore outside their .
+
+- **Local police:** are ordered to report to the NID, so the SGC attempts to quietly locate Teal'c first, though without legal authority.
+
+- **Fraiser:** though, has trouble keeping the symbiote alive and is unable to find a solution. Harlow offers a new type of drug to help Teal'c, but first a sample of the insect venom is needed.
+
+- **Daniel:** Carter and O'Neill return to Svoriin and arrive back at the SGC late, but retrieve one of the alien insects. Harlow studies the insect and collects a sample of the venom while SG-1 shows General Hammond video footage of the city, explaining that they found some of the city's former inhabitants, all of which were in very late stages of transforming into not individual insects, but swarms thereof.
+
+**Part 3 of 3: A Discovery · Guide time ~40:40 to ~60:00**
+
+- **Teal'c:** meanwhile, finds his way into Colorado Springs, and takes shelter in an abandoned building. He is discovered by a young girl, Allyson Martin, who shares a chocolate bar with him.
+
+- **Teal'c:** asks her to buy him more food, and when she returns, she finds him in a much worse state than when she left, as he is now covered in lesions. Ally suspects that he is wanted by the law and offers him a place to hide in the abandoned building.
+
+- At the SGC, Harlow is able to find a drug capable of slowing the transformation, and with the assistance of a symbiote, reverse it, but the Goa'uld symbiote is still inexplicably dying. Meanwhile, Major General George S.
+
+- **Hammond:** is able to have the police report to the SGC instead of the NID, but the President of the United States does not cancel the NID's search.
+
+- hands Allyson Martin her new gun. The NID storms the building in which Teal'c is hiding, but cannot find him, thanks to Ally's hiding place.
+
+- At the SGC, Fraiser saves the symbiote by providing it with an electrical current. Ally is made even more suspicious by the NID storming of the building, and when she returns to Teal'c, realizes he is in a much more advanced stage of the transformation process, as he is partially covered in a form of cocoon.
+
+- **Ally:** asks Teal'c if he wants help, he agrees, and Ally makes a call to a friend of her father whom "they can trust". She is eventually put through to Jack O'Neill.
+
+- **Teal'c:** is located due to Ally and recovers, thanks to Harlow and Fraiser. Harlow makes amends for telling the NID about Teal'c's illness in the first place by destroying the samples of the alien insect so the NID does not get a chance to experiment with it.
+
+- **Teal'c:** returns to the abandoned building after he is fully recovered and rewards Ally by giving her a new water blaster and spending time playing with her. He even sprays Daniel.
+
+### Original plot text
+
+**Plot part 1 of 3 · Guide time ~0:00 to ~11:09**
+
 SG-1 visits a world named Svoriin, which appears to be at a technological level slightly above that of Earth. The city surrounding the gate, however, appears to be completely deserted, though entirely intact. After a brief recon, SG-1 stops in a plaza to discuss what might have caused the city's abandonment but are interrupted when a large insect lands on Teal'c. Colonel Jack O'Neill moves to shoot the insect off Teal'c, but as he cocks the gun, Teal'c is stung, and the insect flies away.
 
 Captain Samantha Carter and Jack attempt to treat Teal'c's wound with Dr. Daniel Jackson informing his team that they need to flee. When Jack looks up, he sees a swarm of the bugs approaching, and with that, Jack and Sam bring Teal'c with them as Daniel prepares to dial.
@@ -1813,6 +2407,8 @@ Seconds later, at Stargate Command, SG-1 arrive through the gate. Sam yells for 
 
 Teal'c is later examined by Dr. Janet Fraiser, but he tells her that his symbiote is not healing him.
 
+**Plot part 2 of 3 · Guide time ~11:09 to ~40:40**
+
 Fraiser soon explains to SG-1 and Major General George S. Hammond that Teal'c seems to be suffering from a viral infection and that his symbiote is not able to cure it. As well, a blood sample shows that there is a small amount of DNA present that is not Teal'c's. Carter recommends a Dr. Timothy Harlow be brought in to help, as he's already cleared for the Stargate Program and working for The Pentagon in DNA research.
 
 After Harlow arrives, he conducts secondary tests on the blood sample from Teal'c and finds that it is now completely changed to the alien insect DNA. Harlow concludes that the insect's venom is converting Teal'c's DNA into its own, which will eventually convert him into one of the alien insects, and that the Goa'uld symbiote is unable to reverse the process, only slow it down. In the infirmary, Teal'c asks Jack to kill him if there's no hope for recovery, as he does not wish to become the alien insect. Shortly afterwards, Colonel Harold Maybourne arrives at the SGC and gives General Hammond orders to turn Teal'c over to the NID for further treatment and study, if Teal'c cannot be cured and turns into the insect. Carter confronts Harlow, who admits it was he who informed the NID and requested their help. Teal'c is restrained and taken away in a van by the NID but breaks free of his restraints in transit and escapes.
@@ -1820,6 +2416,8 @@ After Harlow arrives, he conducts secondary tests on the blood sample from Teal'
 The SGC receives a distress call from the van that was transporting Teal'c, and SG-1 is dispatched, finding the van crashed, but the driver and passengers are alive. SG-1 also finds Junior, which he has deliberately removed, Harlow suggests this is because he is mentally unstable due to the change he is undergoing. The SGC begins a search as Fraiser tries to keep Teal'c's symbiote alive, with limited success. Teal'c uses a two-way radio to contact Jack and tells him to call off the search, Jack asks him to give himself up so they can cure him, but Teal'c drops the radio and continues to flee. A manhunt begins, with the SGC attempting to find Teal'c before the NID can, so that they may resume treating him, rightly suspicious of the NID's intentions. It is realized that Teal'c is outside the SGC's perimeter, however, and therefore outside their . Local police are ordered to report to the NID, so the SGC attempts to quietly locate Teal'c first, though without legal authority.
 
 Fraiser, though, has trouble keeping the symbiote alive and is unable to find a solution. Harlow offers a new type of drug to help Teal'c, but first a sample of the insect venom is needed. Daniel, Carter and O'Neill return to Svoriin and arrive back at the SGC late, but retrieve one of the alien insects. Harlow studies the insect and collects a sample of the venom while SG-1 shows General Hammond video footage of the city, explaining that they found some of the city's former inhabitants, all of which were in very late stages of transforming into not individual insects, but swarms thereof.
+
+**Plot part 3 of 3 · Guide time ~40:40 to ~60:00**
 
 Teal'c, meanwhile, finds his way into Colorado Springs, and takes shelter in an abandoned building. He is discovered by a young girl, Allyson Martin, who shares a chocolate bar with him. Teal'c asks her to buy him more food, and when she returns, she finds him in a much worse state than when she left, as he is now covered in lesions. Ally suspects that he is wanted by the law and offers him a place to hide in the abandoned building. At the SGC, Harlow is able to find a drug capable of slowing the transformation, and with the assistance of a symbiote, reverse it, but the Goa'uld symbiote is still inexplicably dying. Meanwhile, Major General George S. Hammond is able to have the police report to the SGC instead of the NID, but the President of the United States does not cancel the NID's search.
 
@@ -2000,6 +2598,54 @@ Through a dream, Captain Carter sees herself as Jolinar of Malkshur, running thr
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Tok'ra,_Part_1/Transcript) at the Stargate Wiki.
+
+**Part 1 of 2: Visions and Dreams · Guide time ~0:00 to ~36:31**
+
+- Captain **Samantha Carter** (astrophysicist and Air Force officer) has a vision from Jolinar of Malkshur, the **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years) with whom she was temporarily joined. She gets a glimpse at the coordinates of the planet to which the Tok'ra in her vision are fleeing.
+
+- After waking, she discusses with Major General George S. **Hammond** and SG-1 whether or not they should go to the planet.
+
+- They agree to go there, hoping to form an alliance with the Tok'ra to destroy the System Lords. Just before they leave, Carter calls **Jacob Carter** (retired Air Force general and Samantha Carter's father) to see how he is doing.
+
+- **SG-1:** arrives in a desert with no apparent footsteps or any sign that people have been around for some time. They make their way towards a dune when they are ambushed and surrounded by several people with Staff weapons. Carter recognizes one of the people as **Martouf** (host to the Tok'ra Lantash) and says she recognizes them all as Tok'ra.
+
+**Meanwhile**
+
+- Meanwhile, at Stargate Command, General Hammond receives a phone call from Jacob Carter. Things are not going so well, and General Hammond goes to the hospital to visit him.
+
+- It seems that despite the fact that they have cleaned out all of the lymph nodes, 'a squadron of those little buggers got themselves reassigned to his liver'. It doesn't look like he has long to live.
+
+- He asks Hammond to tell him the truth about what his daughter is doing. Unfortunately, Hammond has to refuse because it is classified.
+
+- However, things start to go wrong, and Jacob even flatlines; the doctors tell Hammond to get his family here ASAP.
+
+- **SG-1:** is taken underground with Transportation rings into a compound which looks exactly the same as the one from Carter's vision. They are taken through the compound, which is made entirely out of grown crystals, to meet the leader of the Tok'ra, Garshaw of Belote, the most wanted Tok'ra of all.
+
+- On their way, they see Selmak, a dying Tok'ra. All members of SG-1 are asked whether they want to be the new host for Selmak, but they all refuse, especially Carter, who feels that once was enough.
+
+**Part 2 of 2: Negotiations · Guide time ~36:31 to ~60:00**
+
+- **SG-1:** explains that they want an alliance with the Tok'ra and also the way in which they found the base and what happened to Jolinar. After a rusty start, SG-1 is asked to wait until the Tok'ra High Council will meet to discuss their proposal of an alliance.
+
+- While waiting, Carter takes a walk with Martouf, hoping to understand Jolinar better and maybe order her thoughts from Jolinar.
+
+- **Carter:** is beginning to understand Jolinar a lot better when Dr. **Daniel Jackson** shows up, informing her that the council is ready to meet. In a newly grown chamber, SG-1 meets the council and starts negotiating about the alliance, specifically on how the Tau'ri would be of use to the Tok'ra and whether they could be trusted or not.
+
+- They are interrupted by the arrival of SG-3, who have orders to extract Carter.
+
+- However, before they can leave, the council reaches a decision: the Tau'ri are no use to them, and as they are a security risk to the Tok'ra because of their knowledge of their base location, they cannot leave until a new base can be established.
+
+- Worse still, Carter is not allowed to leave either because, according to the Tok'ra, she is the highest security risk of all since she contains the memories of Jolinar of Malkshur.
+
+- TO BE CONTINUED...
+
+### Original plot text
+
+**Plot part 1 of 2 · Guide time ~0:00 to ~36:31**
+
 Captain Samantha Carter has a vision from Jolinar of Malkshur, the Tok'ra with whom she was temporarily joined. She gets a glimpse at the coordinates of the planet to which the Tok'ra in her vision are fleeing. After waking, she discusses with Major General George S. Hammond and SG-1 whether or not they should go to the planet. They agree to go there, hoping to form an alliance with the Tok'ra to destroy the System Lords. Just before they leave, Carter calls Jacob Carter to see how he is doing.
 
 SG-1 arrives in a desert with no apparent footsteps or any sign that people have been around for some time. They make their way towards a dune when they are ambushed and surrounded by several people with Staff weapons. Carter recognizes one of the people as Martouf and says she recognizes them all as Tok'ra.
@@ -2007,6 +2653,8 @@ SG-1 arrives in a desert with no apparent footsteps or any sign that people have
 Meanwhile, at Stargate Command, General Hammond receives a phone call from Jacob Carter. Things are not going so well, and General Hammond goes to the hospital to visit him. It seems that despite the fact that they have cleaned out all of the lymph nodes, 'a squadron of those little buggers got themselves reassigned to his liver'. It doesn't look like he has long to live. He asks Hammond to tell him the truth about what his daughter is doing. Unfortunately, Hammond has to refuse because it is classified. However, things start to go wrong, and Jacob even flatlines; the doctors tell Hammond to get his family here ASAP.
 
 SG-1 is taken underground with Transportation rings into a compound which looks exactly the same as the one from Carter's vision. They are taken through the compound, which is made entirely out of grown crystals, to meet the leader of the Tok'ra, Garshaw of Belote, the most wanted Tok'ra of all. On their way, they see Selmak, a dying Tok'ra. All members of SG-1 are asked whether they want to be the new host for Selmak, but they all refuse, especially Carter, who feels that once was enough.
+
+**Plot part 2 of 2 · Guide time ~36:31 to ~60:00**
 
 SG-1 explains that they want an alliance with the Tok'ra and also the way in which they found the base and what happened to Jolinar. After a rusty start, SG-1 is asked to wait until the Tok'ra High Council will meet to discuss their proposal of an alliance. While waiting, Carter takes a walk with Martouf, hoping to understand Jolinar better and maybe order her thoughts from Jolinar.
 
@@ -2195,6 +2843,54 @@ The Tok'ra turns down a request for an alliance against the Goa'uld because Eart
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Stargate_SG-1) at the Stargate Wiki (link goes to the episode page, which links to its transcript).
+
+**Part 1 of 3: Negotiations · Guide time ~0:00 to ~24:00**
+
+- **SG-1:** goes to a planet, hoping to find the **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years) and form an alliance. Their proposal is denied and SG-1 hopes to gain their trust, by helping them to evacuate from an attack of the System Lords.
+
+- After SG-1's proposal for an alliance is denied by the Tok'ra, SG-1 and SG-3, who were sent to extract Captain **Samantha Carter** (astrophysicist and Air Force officer) because her father is dying in a hospital from cancer, are being held until the Tok'ra move to another base. Carter asks to see Garshaw of Belote, the leader of the Tok'ra, to offer her a host she needs to save a fellow Tok'ra, Selmak.
+
+- **Jack:** and Carter are allowed to leave through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) to propose blending with Selmak to **Jacob Carter** (retired Air Force general and Samantha Carter's father).
+
+- **Carter:** tells her father the truth about her job and explains the situation. He agrees to help them gain the trust of the Tok'ra.
+
+- **Upon their:** return to the Tok'ra base, they discover that everyone is evacuating and Dr. **Daniel Jackson**, **Teal'c** (former First Prime of Apophis), and SG-3 are helping. Daniel tells Colonel Jack O'Neill and Carter, that the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) System Lords are poised to attack the planet.
+
+- **Jack:** goes off to help the evacuation, and Sam and Jacob make their way to Selmak.
+
+- While Selmak and Jacob get to know each other, Jack does some digging on how the System Lords learned the location of the base and discovers that Cordesh uses a Long range visual communication device; these are not used by the Tok'ra, since the network is not secure.
+
+**Part 2 of 3: Loss · Guide time ~24:00 to ~40:08**
+
+- After Jack tells this to Garshaw, she and several other Tok'ra go to arrest Cordesh. They find him, or rather his host Firnan, in one of the vanishing tunnels, claiming that he is not who he seems to be and committing suicide by throwing himself into one of the vanishing tunnels, which crushes Firnan to death as the others look on, stunned.
+
+- **Jacob:** after talking to Saroosh, Selmak's host, agrees to blend with her. Selmak decides that she likes him and also agrees to be blended.
+
+- After the symbiote switches over to Jacob, Saroosh dies and Selmak starts to heal his cancer. Moving him would kill him, so they have to wait until Selmak has healed Jacob.
+
+- **Jack:** discovers Liandra carrying the box in which he previously found the long range communication device and stops her. She is revealed to be Cordesh, who has not died in the vanishing tunnel, only his previous host. She insists that the plague that is the Tok'ra will soon be wiped out.
+
+**Part 3 of 3: The Gate Activates · Guide time ~40:08 to ~60:00**
+
+- Having regarded Cordesh as one of her friends, Garshaw is left disgusted by the news and soon tells them that the Goa'uld is to be executed and put into one of the vanishing tunnels while also hoping to save the host.
+
+- **SG-1:** SG-3, and Garshaw go to Carter, **Martouf** (host to the Tok'ra Lantash), and Jacob, who is still unconscious. Carter and Martouf are holding hands, and Carter jumps up at the arrival of Garshaw.
+
+- Carter and Martouf agree to wait until Jacob wakes up, the rest make their way to the Stargate. They barely make it through the Stargate, with Death Gliders approaching from the skies.
+
+- After some waiting, Jacob awakens, fully healed of both his cancer and his arthritis, and they too try to escape. At the Gate, they see that the Goa'uld are dialing to the planet, and Sam tries to dial faster than they do.
+
+- A Wormhole engages, and they take the risk that Sam was faster and go through.
+
+- They, of course, go to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command), and the Tau'ri and the Tok'ra form an alliance because of Jacob, who agrees to function as liaison between the two people. His last words, before he leaves through the Gate with Garshaw and Martouf, are "Don't call us, we'll call you."
+
+### Original plot text
+
+**Plot part 1 of 3 · Guide time ~0:00 to ~24:00**
+
 SG-1 goes to a planet, hoping to find the Tok'ra and form an alliance. Their proposal is denied and SG-1 hopes to gain their trust, by helping them to evacuate from an attack of the System Lords.
 
 After SG-1's proposal for an alliance is denied by the Tok'ra, SG-1 and SG-3, who were sent to extract Captain Samantha Carter because her father is dying in a hospital from cancer, are being held until the Tok'ra move to another base. Carter asks to see Garshaw of Belote, the leader of the Tok'ra, to offer her a host she needs to save a fellow Tok'ra, Selmak. Jack and Carter are allowed to leave through the Stargate to propose blending with Selmak to Jacob Carter.
@@ -2203,6 +2899,8 @@ Carter tells her father the truth about her job and explains the situation. He a
 
 While Selmak and Jacob get to know each other, Jack does some digging on how the System Lords learned the location of the base and discovers that Cordesh uses a Long range visual communication device; these are not used by the Tok'ra, since the network is not secure.
 
+**Plot part 2 of 3 · Guide time ~24:00 to ~40:08**
+
 After Jack tells this to Garshaw, she and several other Tok'ra go to arrest Cordesh. They find him, or rather his host Firnan, in one of the vanishing tunnels, claiming that he is not who he seems to be and committing suicide by throwing himself into one of the vanishing tunnels, which crushes Firnan to death as the others look on, stunned.
 
 Jacob, after talking to Saroosh, Selmak's host, agrees to blend with her. Selmak decides that she likes him and also agrees to be blended.
@@ -2210,6 +2908,8 @@ Jacob, after talking to Saroosh, Selmak's host, agrees to blend with her. Selmak
 After the symbiote switches over to Jacob, Saroosh dies and Selmak starts to heal his cancer. Moving him would kill him, so they have to wait until Selmak has healed Jacob.
 
 Jack discovers Liandra carrying the box in which he previously found the long range communication device and stops her. She is revealed to be Cordesh, who has not died in the vanishing tunnel, only his previous host. She insists that the plague that is the Tok'ra will soon be wiped out.
+
+**Plot part 3 of 3 · Guide time ~40:08 to ~60:00**
 
 Having regarded Cordesh as one of her friends, Garshaw is left disgusted by the news and soon tells them that the Goa'uld is to be executed and put into one of the vanishing tunnels while also hoping to save the host.
 
@@ -2395,6 +3095,58 @@ SG-11 has not returned from its mission to PXY-887, where they recently discover
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Spirits/Transcript) at the Stargate Wiki.
+
+**Part 1 of 2: On PXY-887 · Guide time ~0:00 to ~32:15**
+
+- **SG-1:** is briefed about SG-11 finding Trinium, a rare and very strong metallic element on **PXY-887** (World visited in S02E13 "Spirits"), and that SG-11, who were sent to mine more Trinium, are 48 hours overdue with no contact. SG-1 is supposed to find them.
+
+- While they are in the briefing, the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) starts dialing and SG-11's G. D.
+
+- **O. code:** is transmitted, but instead of SG-11, an arrow comes through the gate, smashing a window in the Briefing Room but without destroying it.
+
+- As everyone struggles to get to their feet, General **Hammond** wonders if they're all alright.
+
+- **Colonel Jack O'Neill:** sits up before collapsing into Dr. **Daniel Jackson**'s arms, where it's revealed that the arrow has gone straight through the glass and into Jack's right arm, staining the right sleeve of Jack's base uniform with blood.
+
+- With Jack grounded for some days due to his injury, Captain **Samantha Carter** (astrophysicist and Air Force officer) gets command of SG-1 for this mission. On PXY-887, SG-1 discovers the mining site, but SG-11 seems to have just disappeared.
+
+- While investigating a Salish Indian Clan Crest, SG-1 is taken down by tranquilizer arrows. After waking up, they find themselves in an Indian settlement, "couple of days' walk" away from the mining site.
+
+- **SG-1:** meets Tonane, the apparent leader of the settlement, who suggests they ask the Spirits where SG-11 is.
+
+- **Tonane:** takes them to the forest, where he points out a wolf and says it is T'akaya, one of the Spirits. Carter is not convinced that speaking to a wolf will help them.
+
+- A raven appears, which is supposed to be Xe'ls, and Daniel asks Xe'ls to release SG-11. Xe'ls squawks, and Daniel is sure Xe'ls said that he would release them, while Tonane thinks he said he would think about it.
+
+- They continue to look around, but shortly afterwards, Xe'ls catches up to them, and SG-11 walks out of some mist.
+
+**Part 2 of 2: Negotiations · Guide time ~32:15 to ~60:00**
+
+- After having found SG-11, they meet with the Elders of the settlement, hoping to negotiate a mining treaty. The Elders send Tonane with SG-1 and SG-11 back to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command), where he can determine whether the Tau'ris mining methods are acceptable.
+
+- Back in Stargate Command, Tonane is shown some videos from mining operations, but he refuses to let this happen to their mountain, as the methods are too "wasteful and destructive". While Daniel shows him around SGC, Major General George S.
+
+- **Hammond:** informs SG-1 and SG-11 that he has been ordered to send a mining expedition, regardless of Tonane's decision.
+
+- s heal Xe'ls. SG-11 turns out to be the Spirits, and they start to make everyone in the SGC disappear.
+
+- **Jack:** Carter,and **Teal'c** (former First Prime of Apophis) are the only ones left after a Code 9 alert. Daniel hides with Tonane in a storage room.
+
+- **Jack:** Carter, and Teal'c incapacitate Xe'ls and take him to the infirmary, where Daniel and Tonane catch up with them. Teal'c and Daniel go to the Stargate Operations room in order to gate to PXY-887 and appeal to the Elders.
+
+- In the Gateroom, Daniel meets with T'akaya, tries to explain, and asks that the Spirits listen to him in exchange for Xe'ls.
+
+- After the Spirits have healed Xe'ls, they immediately are transported to the Gateroom. Xe'ls wants to destroy the SGC, but after talking with Daniel and Jack, they agree to leave them, return everyone, and bury the Gate on the other side.
+
+- They also come to an agreement with Tonane to show themselves in their real form rather than in the form of animals.
+
+### Original plot text
+
+**Plot part 1 of 2 · Guide time ~0:00 to ~32:15**
+
 SG-1 is briefed about SG-11 finding Trinium, a rare and very strong metallic element on PXY-887, and that SG-11, who were sent to mine more Trinium, are 48 hours overdue with no contact. SG-1 is supposed to find them. While they are in the briefing, the Stargate starts dialing and SG-11's G.D.O. code is transmitted, but instead of SG-11, an arrow comes through the gate, smashing a window in the Briefing Room but without destroying it. As everyone struggles to get to their feet, General Hammond wonders if they're all alright.
 
 Colonel Jack O'Neill sits up before collapsing into Dr. Daniel Jackson's arms, where it's revealed that the arrow has gone straight through the glass and into Jack's right arm, staining the right sleeve of Jack's base uniform with blood.
@@ -2402,6 +3154,8 @@ Colonel Jack O'Neill sits up before collapsing into Dr. Daniel Jackson's arms, w
 village]] With Jack grounded for some days due to his injury, Captain Samantha Carter gets command of SG-1 for this mission. On PXY-887, SG-1 discovers the mining site, but SG-11 seems to have just disappeared. While investigating a Salish Indian Clan Crest, SG-1 is taken down by tranquilizer arrows. After waking up, they find themselves in an Indian settlement, "couple of days' walk" away from the mining site. SG-1 meets Tonane, the apparent leader of the settlement, who suggests they ask the Spirits where SG-11 is.
 
 Tonane takes them to the forest, where he points out a wolf and says it is T'akaya, one of the Spirits. Carter is not convinced that speaking to a wolf will help them. A raven appears, which is supposed to be Xe'ls, and Daniel asks Xe'ls to release SG-11. Xe'ls squawks, and Daniel is sure Xe'ls said that he would release them, while Tonane thinks he said he would think about it. They continue to look around, but shortly afterwards, Xe'ls catches up to them, and SG-11 walks out of some mist.
+
+**Plot part 2 of 2 · Guide time ~32:15 to ~60:00**
 
 After having found SG-11, they meet with the Elders of the settlement, hoping to negotiate a mining treaty. The Elders send Tonane with SG-1 and SG-11 back to Earth, where he can determine whether the Tau'ris mining methods are acceptable. Back in Stargate Command, Tonane is shown some videos from mining operations, but he refuses to let this happen to their mountain, as the methods are too "wasteful and destructive". While Daniel shows him around SGC, Major General George S. Hammond informs SG-1 and SG-11 that he has been ordered to send a mining expedition, regardless of Tonane's decision.
 
@@ -2574,6 +3328,42 @@ SG-1 discovers a device on a planet, Madrona, called the Touchstone which seems 
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Touchstone) at the Stargate Wiki (link goes to the episode page, which links to its transcript).
+
+**Part 1 of 2: On Trial · Guide time ~0:00 to ~46:00**
+
+- **SG-1:** returns to the planet **Madrona** (World visited in S06E17 "Disclosure"), where they intended to study, using some of **Carter** (astrophysicist and Air Force officer)'s 'doohickeys', a device called a Touchstone, which controls the planet's weather. However, on returning to the planet, SG-1 is accused by the Madronans of stealing the Touchstone; they claim that men dressed in Stargate Command uniforms stole the device.
+
+- Without the Touchstone, Medrona's weather is out of control. The team quickly reports back to Stargate Command and Major General **George** S.
+
+- **Hammond:** of the accusation.
+
+- After checking the base computer's mainframe, Captain Samantha Carter does some research and discovers that the **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command)'s second **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) is being used, but not by Stargate Command. She also explains that the second Stargate was activated at the precise moment the SGC's gate was used to prevent detection.
+
+- After unsuccessful attempts to contact the President of the United States, Hammond begins to believe someone is controlling the President's schedule. **Daniel** also has suspicions; after noticing unusual weather on Earth, he realizes the cause must be the Touchstone.
+
+- **Carter:** has also learned more about the situation. She confirms the location of the second Stargate is in Nevada.
+
+- **Hammond:** reveals that Colonel Harold **Maybourne** has been transferred to Area 51 in Nevada.
+
+- **SG-1:** leaves for Area 51 to confront Maybourne. While there, the team learns that the second gate, supposedly under 24-hour guard, has been replaced with a replica.
+
+- In an attempt to track the second gate, Dr. Daniel Jackson and Colonel **Jack O'Neill** return to Madrona to overpower the gate and send a MALP through. With the MALP, Stargate Command finds that the second gate is somewhere in southern Utah.
+
+- Calling in a favor from Bernie Whitlow, Hammond learns that a C-5 Galaxy cargo aircraft has just been requested to pick something up from a particular airfield in southern Utah. The C-5 is among the only aircraft large enough to move a Stargate.
+
+**Part 2 of 2: On Madrona · Guide time ~46:00 to ~60:00**
+
+- **The team:** is sent to the airfield, where they find the second gate. They recover the Touchstone, but four men jump through the gate before the team can learn their destination. SG-1 returns the Touchstone to Madrona, where the people faced a deadly winter storm. Thanks to the return of the device, weather is restored.
+
+- **The second Stargate:** is again moved, this time under the guard of the SGC, a permanent iris is installed on the gate to ensure it is never used again, and it will be constantly watched by soldiers under Hammond's command.
+
+### Original plot text
+
+**Plot part 1 of 2 · Guide time ~0:00 to ~46:00**
+
 SG-1 returns to the planet Madrona, where they intended to study, using some of Carter's 'doohickeys', a device called a Touchstone, which controls the planet's weather. However, on returning to the planet, SG-1 is accused by the Madronans of stealing the Touchstone; they claim that men dressed in Stargate Command uniforms stole the device. Without the Touchstone, Medrona's weather is out of control. The team quickly reports back to Stargate Command and Major General George S. Hammond of the accusation.
 
 After checking the base computer's mainframe, Captain Samantha Carter does some research and discovers that the Earth's second Stargate is being used, but not by Stargate Command. She also explains that the second Stargate was activated at the precise moment the SGC's gate was used to prevent detection.
@@ -2581,6 +3371,8 @@ After checking the base computer's mainframe, Captain Samantha Carter does some 
 After unsuccessful attempts to contact the President of the United States, Hammond begins to believe someone is controlling the President's schedule. Daniel also has suspicions; after noticing unusual weather on Earth, he realizes the cause must be the Touchstone. Carter has also learned more about the situation. She confirms the location of the second Stargate is in Nevada. Hammond reveals that Colonel Harold Maybourne has been transferred to Area 51 in Nevada.
 
 SG-1 leaves for Area 51 to confront Maybourne. While there, the team learns that the second gate, supposedly under 24-hour guard, has been replaced with a replica. In an attempt to track the second gate, Dr. Daniel Jackson and Colonel Jack O'Neill return to Madrona to overpower the gate and send a MALP through. With the MALP, Stargate Command finds that the second gate is somewhere in southern Utah. Calling in a favor from Bernie Whitlow, Hammond learns that a C-5 Galaxy cargo aircraft has just been requested to pick something up from a particular airfield in southern Utah. The C-5 is among the only aircraft large enough to move a Stargate.
+
+**Plot part 2 of 2 · Guide time ~46:00 to ~60:00**
 
 The team is sent to the airfield, where they find the second gate. They recover the Touchstone, but four men jump through the gate before the team can learn their destination. SG-1 returns the Touchstone to Madrona, where the people faced a deadly winter storm. Thanks to the return of the device, weather is restored.
 
@@ -2757,6 +3549,84 @@ While on the planet P3R-272, SG-1 comes across an ancient device that downloads 
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Fifth_Race/Transcript) at the Stargate Wiki.
+
+**Part 1 of 4: A Discovery · Guide time ~0:00 to ~19:29**
+
+- **SG-1:** visits the planet **P3R-272** (World visited in S02E15 "The Fifth Race") and find themselves in a room with a circular inscription in the middle. Colonel **Jack O'Neill** steps over the circle and immediately a device comes out of the wall.
+
+- **Teal'c:** (former First Prime of Apophis) looks in it but only sees blackness with colored lights. When O'Neill steps up and takes a look, the device grabs his head for a few seconds, then lets go and O'Neill collapses into unconsciousness.
+
+- **SG-1:** travels back to Stargate Command. O'Neill is checked for injury but none is found.
+
+- While SG-1 is being debriefed by Major General George S. **Hammond**, O'Neill replaces common words with unknown ones.
+
+- **General Hammond:** then orders him to stay on base for a while so they can keep him under observation. O'Neill's language condition starts getting worse and soon he is replacing common words with unknown words more frequently ("cruvus" for wrong, "cosars" for knees and "falatus" for ability).
+
+- **Jack:** along with Teal'c, goes to Dr. **Daniel Jackson**'s lab to see if they can find out what is happening to him. Daniel quickly realizes that the language is similar to Latin.
+
+- A picture of the circular inscription from the planet is on Daniel's computer, which Jack can now read aloud, which he does well where 8 vocabularies can be heard clearly: "nu ani anqui etas hic qua vi deum". They discover that O'Neill is also able to read other writings that Daniel has been working on deciphering.
+
+- **O'Neill:** then writes a series of complex equations on a chalkboard in half a minute. The equations don't make any sense, even to Captain **Samantha Carter** (astrophysicist and Air Force officer).
+
+- **O'Neill:** is taken back to Dr. **Janet Fraiser** for tests and it is discovered that he is using over 90% of his brain capacity at one time compared to 5 to 10% at any given time for a normal human (a myth, but a useful for the story purpose). Daniel speculates that the device downloaded an alien language into O'Neill's brain.
+
+**Part 2 of 4: On Abydos · Guide time ~19:29 to ~33:34**
+
+- **Hammond:** is then called to the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) Operations room. They find O'Neill entering a software program into the mainframe computer.
+
+- **Hammond:** then orders him to stop but O'Neill replies that he can't. Teal'c is then ordered to physically restrain him.
+
+- When O'Neill's program runs, Carter informs everyone that it added new gate destinations, however they are not from the **Abydos** (Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind) cartouche.
+
+**Back in Daniel's office**
+
+- Back in Daniel's office, O'Neill (who has lost the ability to speak anything but the alien language) and Daniel are translating the circular inscription, either with or without complete understanding. It reads "We are the **Ancients** (The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence).
+
+- This is the place of our legacy." Daniel, identifying them as Roman deities, speculates that: *the Ancients might have been the original creators of the Stargate *the device which grabbed Jack's head was a Repository of knowledge *the alien device downloaded that information into Jack's brain (or "visually injected")
+
+- **Carter:** perplexed by the equations, wishes that Jack could explain what the formula is all about; Jack responds by handing her a paper that says 10=8, this is to state that the equations are using base 8 math as opposed to the base 10 commonly used. It turns out to be a revolutionary way of calculating the distance between planets.
+
+- Dr. Frasier, after examining O'Neill further, concludes that the information is slowly taking over his brain. Jack can no longer speak English and is in danger of eventually dying.
+
+**Part 3 of 4: The Plan · Guide time ~33:34 to ~49:16**
+
+- The SG-1 team, minus O'Neill and Daniel, are sent off on a mission to one of the new gate addresses (**P9Q-281** (World visited in S02E15 "The Fifth Race")) in the hope that there they might find new information to help Jack.
+
+**Meanwhile**
+
+- Meanwhile, Jack starts building a device which he himself doesn't know the purpose of. After he completes it, Daniel tells O'Neill that SG-1 is trapped on P9Q-281 because the Dial Home Device (DHD) is stuck mid-dial.
+
+- **SG-1:** is in trouble because a second sun has risen up on the planet, which will roast the team alive. Jack draws and writes very detailed instructions on how to fix the DHD, which are then sent through the gate to the team.
+
+- **SG-1:** returns home safely but were not able to find anything which could help Jack's problem.
+
+- Soon after, the computer dials a gate address and cannot be overridden. Carter informs Hammond that the gate needs more power to activate.
+
+- Meanwhile, Teal'c and Jackson follow O'Neill to the power room, where he hooks up the device that he made. Carter then tells Hammond at the control room that the Gate has suddenly obtained the amount of power it needed.
+
+- **The:** Gate dials on its own, and a wormhole is established at its eighth chevron (instead of the normal seventh). Jack, Daniel and Teal'c then enter the control room and Sam figures out that the gate has dialed outside of the Milky Way galaxy and the seventh chevron is for a distance calculation to that galaxy.
+
+- **Hammond:** allows O'Neill to go through the gate, but without an GDO for safety precautions.
+
+**Part 4 of 4: Negotiations · Guide time ~49:16 to ~60:00**
+
+- **O'Neill:** upon arriving on the other side, makes contact with the **Asgard** (Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty). The Asgard remove the memory of the Ancients from his brain.
+
+- They explain to him that the information was not meant for him as his brain was not developed enough for it. However, his subconscious mind brought him to Othala, in the galaxy of **Ida** (World visited in S02E15 "The Fifth Race") where he could get help.
+
+- They have been monitoring **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) for some time and discovered that the humans of Earth have great potential.
+
+- The Asgard inform him about the Ancients and how there was an Alliance of Four Great Races (the Ancients, Asgard, **Nox** (Pacifist, nature-dwelling members of the Four Great Races who can revive the dead and hide entire cities), and **Furlings** (The fourth of the Four Great Races — named in the alliance with the Ancients, Asgard and Nox, but never seen on screen in SG-1)), and that O'Neill's race is advancing to become the Fifth Great Race and he had taken the first step. O'Neill is then sent home through the Stargate with none of the Ancient knowledge.
+
+- He expresses faith in humanity's future, hinting that with regards to "The Meaning Of Life," the Asgard have told him that "we are going to be OK." The program that O'Neill had been writing earlier allowed him to return without an ID device.
+
+### Original plot text
+
+**Plot part 1 of 4 · Guide time ~0:00 to ~19:29**
+
 SG-1 visits the planet P3R-272 and find themselves in a room with a circular inscription in the middle. Colonel Jack O'Neill steps over the circle and immediately a device comes out of the wall. Teal'c looks in it but only sees blackness with colored lights. When O'Neill steps up and takes a look, the device grabs his head for a few seconds, then lets go and O'Neill collapses into unconsciousness.
 
 SG-1 travels back to Stargate Command. O'Neill is checked for injury but none is found. While SG-1 is being debriefed by Major General George S. Hammond, O'Neill replaces common words with unknown ones. General Hammond then orders him to stay on base for a while so they can keep him under observation. O'Neill's language condition starts getting worse and soon he is replacing common words with unknown words more frequently ("cruvus" for wrong, "cosars" for knees and "falatus" for ability).
@@ -2764,6 +3634,8 @@ SG-1 travels back to Stargate Command. O'Neill is checked for injury but none is
 Jack, along with Teal'c, goes to Dr. Daniel Jackson's lab to see if they can find out what is happening to him. Daniel quickly realizes that the language is similar to Latin. A picture of the circular inscription from the planet is on Daniel's computer, which Jack can now read aloud, which he does well where 8 vocabularies can be heard clearly: "nu ani anqui etas hic qua vi deum". They discover that O'Neill is also able to read other writings that Daniel has been working on deciphering. O'Neill then writes a series of complex equations on a chalkboard in half a minute. The equations don't make any sense, even to Captain Samantha Carter.
 
 O'Neill is taken back to Dr. Janet Fraiser for tests and it is discovered that he is using over 90% of his brain capacity at one time compared to 5 to 10% at any given time for a normal human (a myth, but a useful for the story purpose). Daniel speculates that the device downloaded an alien language into O'Neill's brain.
+
+**Plot part 2 of 4 · Guide time ~19:29 to ~33:34**
 
 Hammond is then called to the Stargate Operations room. They find O'Neill entering a software program into the mainframe computer. Hammond then orders him to stop but O'Neill replies that he can't. Teal'c is then ordered to physically restrain him. When O'Neill's program runs, Carter informs everyone that it added new gate destinations, however they are not from the Abydos cartouche.
 
@@ -2773,6 +3645,8 @@ Carter, perplexed by the equations, wishes that Jack could explain what the form
 
 Dr. Frasier, after examining O'Neill further, concludes that the information is slowly taking over his brain. Jack can no longer speak English and is in danger of eventually dying.
 
+**Plot part 3 of 4 · Guide time ~33:34 to ~49:16**
+
 The SG-1 team, minus O'Neill and Daniel, are sent off on a mission to one of the new gate addresses (P9Q-281) in the hope that there they might find new information to help Jack.
 
 Meanwhile, Jack starts building a device which he himself doesn't know the purpose of. After he completes it, Daniel tells O'Neill that SG-1 is trapped on P9Q-281 because the Dial Home Device (DHD) is stuck mid-dial. SG-1 is in trouble because a second sun has risen up on the planet, which will roast the team alive. Jack draws and writes very detailed instructions on how to fix the DHD, which are then sent through the gate to the team. SG-1 returns home safely but were not able to find anything which could help Jack's problem.
@@ -2780,6 +3654,8 @@ Meanwhile, Jack starts building a device which he himself doesn't know the purpo
 Soon after, the computer dials a gate address and cannot be overridden. Carter informs Hammond that the gate needs more power to activate. Meanwhile, Teal'c and Jackson follow O'Neill to the power room, where he hooks up the device that he made. Carter then tells Hammond at the control room that the Gate has suddenly obtained the amount of power it needed.
 
 The Gate dials on its own, and a wormhole is established at its eighth chevron (instead of the normal seventh). Jack, Daniel and Teal'c then enter the control room and Sam figures out that the gate has dialed outside of the Milky Way galaxy and the seventh chevron is for a distance calculation to that galaxy. Hammond allows O'Neill to go through the gate, but without an GDO for safety precautions.
+
+**Plot part 4 of 4 · Guide time ~49:16 to ~60:00**
 
 O'Neill, upon arriving on the other side, makes contact with the Asgard. The Asgard remove the memory of the Ancients from his brain. They explain to him that the information was not meant for him as his brain was not developed enough for it. However, his subconscious mind brought him to Othala, in the galaxy of Ida where he could get help. They have been monitoring Earth for some time and discovered that the humans of Earth have great potential.
 
@@ -2956,6 +3832,142 @@ SG-10 is on a planet when its sun becomes a black hole, and the Stargate link ba
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/A_Matter_of_Time/Transcript) at the Stargate Wiki.
+
+**Part 1 of 6: The Plan · Guide time ~0:00 to ~16:01**
+
+- tries to leave **P3W-451** (World visited in S04E07 "Watergate"). From space, above the planet designated P3W-451, which orbits a binary-star, one of the stars starts to collapse, while drawing energy from the other star.
+
+- It then collapses into a black hole, pulling space debris in its path. The hole is starting to affect the planet.
+
+- On 451 in "slow motion", or time dilation caused by the black hole's gravitation, SG-10, commanded by Major Henry Boyd, runs through the desert surface to the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address). Boyd orders Captain Watts to dial **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command).
+
+- The team seem panicked, and fear that they won't make it. Boyd tells them they will make it, and they dial the Stargate.
+
+**In Stargate Command**
+
+- In Stargate Command, Colonel **Jack O'Neill** asks Captain **Samantha Carter** (astrophysicist and Air Force officer) to explain to him how wormhole physics work. Even Carter's metaphor of a worm burrowing through an apple rather than go around the surface confuses him, but he claims that he knows how it works.
+
+- They are interrupted by an unscheduled offworld activation. They wonder who it could be, as there are only three teams on mission currently.
+
+- They include SG-4, SG-6 (Dr. **Daniel Jackson** is with them on a dig on **PX3-808** (World visited in S02E16 "A Matter of Time")), and SG-10. They receive a transmission, but they are unable to read it.
+
+- **Carter:** notices a low frequency, repeated signal, and orders Lt. Graham Simmons to play it faster. After running it at 600% speed, they read SG-10's IDC, and as a result they open the iris.
+
+- They await SG-10's arrival, but a few seconds later, the Stargate shuts down. O'Neill requests a rescue mission, but Major General **George** S.
+
+- **Hammond:** holds them off, at least until they launch a MALP.
+
+- Major General George S. Hammond tells SG-1 that Boyd's team went on a mission to 451 to determine the cause of the planet's recent extinction of indigenous life.
+
+- After they activate the Stargate, they launch the MALP through to see what is happening on the other side. However, all they see is a distorted infrared images.
+
+- **Carter:** believes the image from the MALP has red shifted, and asks Simmons to implement a shorter wavelength. They see a clear image of the team, but according to Simmons, from the teams perspective, 11 frames (less than half a second) went by in the last six minutes.
+
+- **O'Neill:** thinks SG-10 is in trouble and asks to go in, but Carter believes the team is beyond help, and wants the MALP's camera to tilt upwards to see what Boyd is so afraid of. They are stunned to see a black hole, and a newly formed one at that.
+
+- They believe that due to time dilation, when they tried to Gate to Earth, from their perspective, it could not have been opened for as long as a second. They eventually agree there is nothing they can do to help, and Hammond orders Simmons to disengage the wormhole.
+
+- However, they cannot shut it down, even after two attempts.
+
+**Part 2 of 6: Outside Cheyenne Mountain · Guide time ~16:01 to ~26:53**
+
+**Outside Cheyenne Mountain**
+
+- Outside Cheyenne Mountain, Colonel Frank Cromwell and a team of United States Air Force Special Forces, dispatched by The Pentagon arrive and asks a Guard for a situation. Apparently, they lost contact with Stargate Command four hours earlier and, before losing contact, things went "funky": personnel in the SGC speaking by telephone spoke slowly, with low-pitched voices.
+
+- Fearing an alien incursion of some kind, Cromwell and his team start going down the emergency shaft to Level 28.
+
+- In his office, Hammond tries to make contact with the President of the United States on the red phone, but he can't get through to anyone. When he returns to operations, he hears news that they lost contact to anyone below level 24.
+
+- **Carter:** has MSgt. Sylvester Siler run several possible solutions to shut down the Gate, but nothing is working. They have passed the 38 minute window, the maximum time a Stargate can normally imaintain an open wormhole, and due to the stresses of the black hole, the event horizon starts to swirl.
+
+- **Hammond:** plans on getting online to the President above the surface, leaving O'Neill in charge for the time being.
+
+- After he leaves, O'Neill proposes that they should just "pull the plug." He and Siler go to the power vault.
+
+- Heavily gloved for safety, they shut down the circuit breakers, but nothing happens. The technicians and **Teal'c** (former First Prime of Apophis) are asked to leave the Gate room while O'Neill and Siler plan to shut down the main breaker.
+
+- However, this causes an overload, and a power surge injures Siler. In the Gate room, the surge sends currents coursing round the Stargate, causing a series of small explosions, burning Teal'c as he evacuates.
+
+- However, the gate still does not shut down. Carter believes the wormhole is powered by the black hole itself. While a medical team assist O'Neill and Siler, Carter checks on Teal'c, who has some major burns on him. She then sees smoke from the fires being pulled to the wormhole.
+
+**Part 3 of 6: A Discovery · Guide time ~26:53 to ~42:08**
+
+- **Carter:** walks up to the event horizon and holds up her dog tags. They are being pulled as well and as she lets go, they disappear into the black hole. Carter believes the black hole's gravity is responsible, and orders Simmons to close the iris.
+
+- Major General George S. Hammond goes to the main level, NORAD to get to the next secure phone to contact the President.
+
+- However, he arrives and exits the elevator to see several heavily armed soldiers aiming their guns at him. A man orders them to stand down, and introduces himself as Major Paul Davis.
+
+- He tells Hammond that he will escort him to an aircraft to debrief the President himself. On the way to the air field, Davis tells Hammond that they believe they lost contact with the SGC because of time dilation; time is passing slower in the base than the rest of the World, which is caused by the black hole.
+
+- They arrive at the field so Hammond can talk to the President via tel-conference about the situation.
+
+**Meanwhile**
+
+- Meanwhile, Colonel Cromwell and his team have arrived to storm the SGC and encounter a very startled Dr. **Janet Fraiser**, who is on her way to treat Siler. However, Cromwell believes that the SGC is in the middle of an alien incursion, and thinks Fraiser is one of them.
+
+- **Time:** is starting to warp further within the level. O'Neill encounters Cromwell and scoffs at the prospect of Cromwell "rescuing" them.
+
+- When hearing five hours has passed (relative to the outside world), rather than just a handful of minutes, O'Neill is confused. Carter confirms this, and when they arrive at operations, Simmons reports that the distortion field is expanding, having read 7 Gs from the iris.
+
+- **Carter:** believes that the black hole's gravity, causing the time dilation field, may cause the SGC to slowly suck through the wormhole, and eventually the Earth.
+
+- **Carter:** wants to talk to the Pentagon, though Hammond later arrives and tells her he already has been, and to his perspective, 18 hours has passed. He has set up a command post above the mountain, so they could monitor the expansion rate, and destroy the base to stop the threat, though Carter believes that the wormhole would still be intact.
+
+- **Hammond:** overrules her, and orders an evacuation of the base. O'Neill and Cromwell stay behind and wait five minutes to activate the Self-destruct.
+
+- As they arrive outside the base, they realize that 22 hours has passed, as opposed to 20 minutes. It would take around six hours until O'Neill activates the self-destruct.
+
+- **Carter:** not believing the Pentagon's decision (the military's ideology is blow up something they don't understand) tries to work on a solution herself, but can't think of anything, even with Teal'c's "assistance".
+
+**Part 4 of 6: By morning · Guide time ~42:08 to ~51:42**
+
+- By morning, Major General George S. Hammond checks up on Carter, who tells him that she thinks the best the explosion would do is dampen it; the Gate would still be active and suck the mountain through within six months, and Colorado six months after that.
+
+- **Hammond:** says that hopefully she will be wrong and proposes, if the explosion does work, they can still use the second Stargate to restart the program. This gives Carter an idea; they will use an explosion, but only one to give the Stargate enough of a power surge to jump the wormhole to another world, so they could shut down the Stargate with ease.
+
+- They rush in to stop O'Neill.
+
+**Meanwhile**
+
+- Meanwhile, only five minutes are gone from O'Neill and Cromwell's perspective. Cromwell reveals that the two men used to be good friends, and he made a judgment call to save the rest of his team when O'Neill was injured, and he was forced to spend the next four months in an Iraqi prison.
+
+- **Cromwell:** asks for his forgiveness, but O'Neill doesn't give it to him. Cromwell compares it to Major Boyd's terrified face, still frozen a few seconds later on the screen.
+
+- The glass shatters from the control room, and they are about to activate the self destruct, but are stopped by Carter, who tells them it won't work.
+
+- They gear up in G-suits in preparation to rappel "down" to near the Stargate, and activate a Shaped charge.
+
+- **Teal'c:** having been gone for several days in his perspective, arrives with the shaped charge from Travis Air Force Base with Carter's collaborations. Since a remote detonator won't be practical, O'Neill and Cromwell rappel to the Stargate and set their own time limit (20 seconds).
+
+**Part 5 of 6: On P3W-451 · Guide time ~51:42 to ~56:36**
+
+- However, as they struggle to hold on to place the bomb, the rest of the glass from the control room fails, and rushes towards the Colonels, and smashes straight to the iris. One glass shard has lodged onto Cromwell's rope.
+
+- **O'Neill:** then starts arming the bomb, but before activating it, the iris completely fails, and is sucked through the wormhole, which now looks like a backwards vortex. This forces the two and the bomb even closer.
+
+- Furthermore, the glass breaks the rope, and Cromwell holds on to O'Neill, but knowing that one rope will not hold both of them, he lets go, and is pulled straight to P3W-451.
+
+- **O'Neill:** struggles up to get to the bomb, and sets the timer. As he gets up, Teal'c, Carter and Siler use their strength to pull the rope from the black hole's strong gravity.
+
+- After a while, the shaped charge detonates.
+
+**Part 6 of 6: In the Infirmary · Guide time ~56:36 to ~60:00**
+
+- Sometime later, O'Neill awakens in the infirmary, where he sees Carter, Major General George S. Hammond, Teal'c and Jackson, who returned from his mission to PX3-808.
+
+- They inform him the plan worked; the shaped charge sent the wormhole to **P2A-870** (World visited in S02E16 "A Matter of Time"), and they easily shut off the Stargate from there. Hammond informs them that a new Trinium-strengthened iris will be placed over the Gate from now on.
+
+- When O'Neill asks what day it is, Jackson tells him "Well, this might be a little difficult to accept, but since you reported for duty yesterday, two weeks have actually gone by." O'Neill decides to sleep in.
+
+### Original plot text
+
+**Plot part 1 of 6 · Guide time ~0:00 to ~16:01**
+
 tries to leave P3W-451.]] From space, above the planet designated P3W-451, which orbits a binary-star, one of the stars starts to collapse, while drawing energy from the other star. It then collapses into a black hole, pulling space debris in its path. The hole is starting to affect the planet. On 451 in "slow motion", or time dilation caused by the black hole's gravitation, SG-10, commanded by Major Henry Boyd, runs through the desert surface to the Stargate. Boyd orders Captain Watts to dial Earth. The team seem panicked, and fear that they won't make it. Boyd tells them they will make it, and they dial the Stargate.
 
 In Stargate Command, Colonel Jack O'Neill asks Captain Samantha Carter to explain to him how wormhole physics work. Even Carter's metaphor of a worm burrowing through an apple rather than go around the surface confuses him, but he claims that he knows how it works. They are interrupted by an unscheduled offworld activation. They wonder who it could be, as there are only three teams on mission currently. They include SG-4, SG-6 (Dr. Daniel Jackson is with them on a dig on PX3-808), and SG-10. They receive a transmission, but they are unable to read it. Carter notices a low frequency, repeated signal, and orders Lt. Graham Simmons to play it faster. After running it at 600% speed, they read SG-10's IDC, and as a result they open the iris. They await SG-10's arrival, but a few seconds later, the Stargate shuts down. O'Neill requests a rescue mission, but Major General George S. Hammond holds them off, at least until they launch a MALP.
@@ -2963,6 +3975,8 @@ In Stargate Command, Colonel Jack O'Neill asks Captain Samantha Carter to explai
 Major General George S. Hammond tells SG-1 that Boyd's team went on a mission to 451 to determine the cause of the planet's recent extinction of indigenous life. After they activate the Stargate, they launch the MALP through to see what is happening on the other side. However, all they see is a distorted infrared images. Carter believes the image from the MALP has red shifted, and asks Simmons to implement a shorter wavelength. They see a clear image of the team, but according to Simmons, from the teams perspective, 11 frames (less than half a second) went by in the last six minutes. O'Neill thinks SG-10 is in trouble and asks to go in, but Carter believes the team is beyond help, and wants the MALP's camera to tilt upwards to see what Boyd is so afraid of. They are stunned to see a black hole, and a newly formed one at that.
 
 They believe that due to time dilation, when they tried to Gate to Earth, from their perspective, it could not have been opened for as long as a second. They eventually agree there is nothing they can do to help, and Hammond orders Simmons to disengage the wormhole. However, they cannot shut it down, even after two attempts.
+
+**Plot part 2 of 6 · Guide time ~16:01 to ~26:53**
 
 Outside Cheyenne Mountain, Colonel Frank Cromwell and a team of United States Air Force Special Forces, dispatched by The Pentagon arrive and asks a Guard for a situation. Apparently, they lost contact with Stargate Command four hours earlier and, before losing contact, things went "funky": personnel in the SGC speaking by telephone spoke slowly, with low-pitched voices. Fearing an alien incursion of some kind, Cromwell and his team start going down the emergency shaft to Level 28.
 
@@ -2972,6 +3986,8 @@ After he leaves, O'Neill proposes that they should just "pull the plug." He and 
 
 However, the gate still does not shut down. Carter believes the wormhole is powered by the black hole itself. While a medical team assist O'Neill and Siler, Carter checks on Teal'c, who has some major burns on him. She then sees smoke from the fires being pulled to the wormhole.
 
+**Plot part 3 of 6 · Guide time ~26:53 to ~42:08**
+
 Carter walks up to the event horizon and holds up her dog tags. They are being pulled as well and as she lets go, they disappear into the black hole. Carter believes the black hole's gravity is responsible, and orders Simmons to close the iris.
 
 Major General George S. Hammond goes to the main level, NORAD to get to the next secure phone to contact the President. However, he arrives and exits the elevator to see several heavily armed soldiers aiming their guns at him. A man orders them to stand down, and introduces himself as Major Paul Davis. He tells Hammond that he will escort him to an aircraft to debrief the President himself. On the way to the air field, Davis tells Hammond that they believe they lost contact with the SGC because of time dilation; time is passing slower in the base than the rest of the World, which is caused by the black hole. They arrive at the field so Hammond can talk to the President via tel-conference about the situation.
@@ -2979,6 +3995,8 @@ Major General George S. Hammond goes to the main level, NORAD to get to the next
 Meanwhile, Colonel Cromwell and his team have arrived to storm the SGC and encounter a very startled Dr. Janet Fraiser, who is on her way to treat Siler. However, Cromwell believes that the SGC is in the middle of an alien incursion, and thinks Fraiser is one of them. Time is starting to warp further within the level. O'Neill encounters Cromwell and scoffs at the prospect of Cromwell "rescuing" them. When hearing five hours has passed (relative to the outside world), rather than just a handful of minutes, O'Neill is confused. Carter confirms this, and when they arrive at operations, Simmons reports that the distortion field is expanding, having read 7 Gs from the iris. Carter believes that the black hole's gravity, causing the time dilation field, may cause the SGC to slowly suck through the wormhole, and eventually the Earth.
 
 Carter wants to talk to the Pentagon, though Hammond later arrives and tells her he already has been, and to his perspective, 18 hours has passed. He has set up a command post above the mountain, so they could monitor the expansion rate, and destroy the base to stop the threat, though Carter believes that the wormhole would still be intact. Hammond overrules her, and orders an evacuation of the base. O'Neill and Cromwell stay behind and wait five minutes to activate the Self-destruct. As they arrive outside the base, they realize that 22 hours has passed, as opposed to 20 minutes. It would take around six hours until O'Neill activates the self-destruct. Carter, not believing the Pentagon's decision (the military's ideology is blow up something they don't understand) tries to work on a solution herself, but can't think of anything, even with Teal'c's "assistance".
+
+**Plot part 4 of 6 · Guide time ~42:08 to ~51:42**
 
 By morning, Major General George S. Hammond checks up on Carter, who tells him that she thinks the best the explosion would do is dampen it; the Gate would still be active and suck the mountain through within six months, and Colorado six months after that. Hammond says that hopefully she will be wrong and proposes, if the explosion does work, they can still use the second Stargate to restart the program. This gives Carter an idea; they will use an explosion, but only one to give the Stargate enough of a power surge to jump the wormhole to another world, so they could shut down the Stargate with ease. They rush in to stop O'Neill.
 
@@ -2988,6 +4006,8 @@ They gear up in G-suits in preparation to rappel "down" to near the Stargate, an
 
 Teal'c, having been gone for several days in his perspective, arrives with the shaped charge from Travis Air Force Base with Carter's collaborations. Since a remote detonator won't be practical, O'Neill and Cromwell rappel to the Stargate and set their own time limit (20 seconds).
 
+**Plot part 5 of 6 · Guide time ~51:42 to ~56:36**
+
 However, as they struggle to hold on to place the bomb, the rest of the glass from the control room fails, and rushes towards the Colonels, and smashes straight to the iris. One glass shard has lodged onto Cromwell's rope. O'Neill then starts arming the bomb, but before activating it, the iris completely fails, and is sucked through the wormhole, which now looks like a backwards vortex. This forces the two and the bomb even closer.
 
 Furthermore, the glass breaks the rope, and Cromwell holds on to O'Neill, but knowing that one rope will not hold both of them, he lets go, and is pulled straight to P3W-451.
@@ -2995,6 +4015,8 @@ Furthermore, the glass breaks the rope, and Cromwell holds on to O'Neill, but kn
 O'Neill struggles up to get to the bomb, and sets the timer. As he gets up, Teal'c, Carter and Siler use their strength to pull the rope from the black hole's strong gravity.
 
 After a while, the shaped charge detonates.
+
+**Plot part 6 of 6 · Guide time ~56:36 to ~60:00**
 
 Sometime later, O'Neill awakens in the infirmary, where he sees Carter, Major General George S. Hammond, Teal'c and Jackson, who returned from his mission to PX3-808. They inform him the plan worked; the shaped charge sent the wormhole to P2A-870, and they easily shut off the Stargate from there. Hammond informs them that a new Trinium-strengthened iris will be placed over the Gate from now on. When O'Neill asks what day it is, Jackson tells him "Well, this might be a little difficult to accept, but since you reported for duty yesterday, two weeks have actually gone by." O'Neill decides to sleep in.
 
@@ -3172,6 +4194,52 @@ When the SG-1 team stumbles upon the chamber of former Goa'uld enemy Ma'chello, 
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Holiday/Transcript) at the Stargate Wiki.
+
+**Part 1 of 2: In the Infirmary · Guide time ~0:00 to ~51:43**
+
+- **SG-1:** comes upon what appears to be in an alien lab with many bizarre devices scattered about in the room. They soon find a PDA-like device with peculiar symbols on it, in no language Dr. **Daniel Jackson** can recognize.
+
+- An old man suddenly appears whom **Teal'c** (former First Prime of Apophis) identifies as Ma'chello, an outlaw highly hunted by the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords). The old man, after eccentrically conversing with Jackson, tells him to take hold of a device, seemingly having no more effect than a static shock.
+
+- **The old man collapses and:** is brought through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command). Soon after, Jackson starts acting strangely.
+
+- He claims that he was told to go home when he wasn't, walks around asking people to teach him about local customs, and befriends a homeless man named Fred.
+
+**Meanwhile**
+
+- Meanwhile, SG-1 is called to the infirmary because the "old man" knows quite a lot about Jackson. They soon realize that Jackson and Ma'chello have switched bodies.
+
+- However, Jackson (in Ma'chello's body) is very ill, on the verge of death. He slips into a coma, with no apparent outlook from Dr. **Janet Fraiser** for recovery.
+
+- Captain **Samantha Carter** (astrophysicist and Air Force officer) begs him to wake up. He does, saying, "Nice to know you don't just like me for my looks!"
+
+- **Ma'chello:** is soon tracked down after treating Fred to a "bounteous feast" of ice cream sundaes in a diner. He uses his credit card to pay, allowing the police to easily locate and arrest him.
+
+- He is taken straightaway to a cell at Stargate Command and bargains with Carter to keep Jackson's young body. He offers to teach Carter how to decode his "palm-pilot," which contains coded plans for powerful anti-Goa'uld inventions, written in a code Ma'chello invented.
+
+- **Carter:** quickly declines, but takes him to meet Jackson, who Ma'chello has told Carter to consider as "a casualty of war." Jackson accuses Ma'chello saying that if he really hates the Goa'uld yet would steal another's body, then he's no better than the Goa'uld.
+
+- After returning home from Ma'chello's planet to retrieve the device, Teal'c and Colonel **Jack O'Neill** reveal they have accidentally switched bodies. Yet, trouble soon strikes as Teal'c's body contracts an illness.
+
+- This mean O'Neill must learn kelno'reem, a deep-state of meditation **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) use to heal themselves, in order to make his body whole again. After many fruitless attempts in Carter's lab to switch O'Neill and Teal'c back, Ma'chello divulges the fact that switching is strictly a one-way process; a unique exchange of bodies can only happen once.
+
+- He offers to translate his work so Earth can use advanced technology to fight the Goa'uld. Nevertheless, Carter soon formulates a plan to play a little "musical chairs" with everyone's bodies, simply rotating their minds through the affected circle of people, instead of trying a direct exchange.
+
+**Part 2 of 2: Ma'chello reluctantly agrees and expresses regret that · Guide time ~51:43 to ~60:00**
+
+- **Ma'chello reluctantly:** agrees and expresses regret that he cannot teach Carter his code. So, O'Neill (in Tealc's body) switches with Ma'chello (in Jackson's body).
+
+- Then Teal'c (in O'Neill's body) switches with Jackson (in Ma'chello's body). Then Teal'c (in Ma'chello's body) swaps with Ma'chello (in Teal'c's body).
+
+- Finally, O'Neill (in Jackson's body) swaps with Jackson (in O'Neill's body). Ma'chello, finally returned to his own organic vessel, thanks Jackson "for the holiday," and passes away quietly.
+
+### Original plot text
+
+**Plot part 1 of 2 · Guide time ~0:00 to ~51:43**
+
 .]] SG-1 comes upon what appears to be in an alien lab with many bizarre devices scattered about in the room. They soon find a PDA-like device with peculiar symbols on it, in no language Dr. Daniel Jackson can recognize. An old man suddenly appears whom Teal'c identifies as Ma'chello, an outlaw highly hunted by the Goa'uld. The old man, after eccentrically conversing with Jackson, tells him to take hold of a device, seemingly having no more effect than a static shock. The old man collapses and is brought through the Stargate to Earth. Soon after, Jackson starts acting strangely. He claims that he was told to go home when he wasn't, walks around asking people to teach him about local customs, and befriends a homeless man named Fred.
 
 Meanwhile, SG-1 is called to the infirmary because the "old man" knows quite a lot about Jackson. They soon realize that Jackson and Ma'chello have switched bodies. However, Jackson (in Ma'chello's body) is very ill, on the verge of death. He slips into a coma, with no apparent outlook from Dr. Janet Fraiser for recovery. Captain Samantha Carter begs him to wake up. He does, saying, "Nice to know you don't just like me for my looks!"
@@ -3179,6 +4247,8 @@ Meanwhile, SG-1 is called to the infirmary because the "old man" knows quite a l
 Ma'chello is soon tracked down after treating Fred to a "bounteous feast" of ice cream sundaes in a diner. He uses his credit card to pay, allowing the police to easily locate and arrest him. He is taken straightaway to a cell at Stargate Command and bargains with Carter to keep Jackson's young body. He offers to teach Carter how to decode his "palm-pilot," which contains coded plans for powerful anti-Goa'uld inventions, written in a code Ma'chello invented. Carter quickly declines, but takes him to meet Jackson, who Ma'chello has told Carter to consider as "a casualty of war." Jackson accuses Ma'chello saying that if he really hates the Goa'uld yet would steal another's body, then he's no better than the Goa'uld.
 
 After returning home from Ma'chello's planet to retrieve the device, Teal'c and Colonel Jack O'Neill reveal they have accidentally switched bodies. Yet, trouble soon strikes as Teal'c's body contracts an illness. This mean O'Neill must learn kelno'reem, a deep-state of meditation Jaffa use to heal themselves, in order to make his body whole again. After many fruitless attempts in Carter's lab to switch O'Neill and Teal'c back, Ma'chello divulges the fact that switching is strictly a one-way process; a unique exchange of bodies can only happen once. He offers to translate his work so Earth can use advanced technology to fight the Goa'uld. Nevertheless, Carter soon formulates a plan to play a little "musical chairs" with everyone's bodies, simply rotating their minds through the affected circle of people, instead of trying a direct exchange.
+
+**Plot part 2 of 2 · Guide time ~51:43 to ~60:00**
 
 Ma'chello reluctantly agrees and expresses regret that he cannot teach Carter his code. So, O'Neill (in Tealc's body) switches with Ma'chello (in Jackson's body). Then Teal'c (in O'Neill's body) switches with Jackson (in Ma'chello's body). Then Teal'c (in Ma'chello's body) swaps with Ma'chello (in Teal'c's body). Finally, O'Neill (in Jackson's body) swaps with Jackson (in O'Neill's body). Ma'chello, finally returned to his own organic vessel, thanks Jackson "for the holiday," and passes away quietly.
 
@@ -3351,6 +4421,50 @@ Pursued by Goa'uld, Apophis throws himself on the mercy of SG-1. Despite his pas
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Serpent's_Song/Transcript) at the Stargate Wiki.
+
+**Part 1 of 2: The Gate Activates · Guide time ~0:00 to ~36:45**
+
+- **Jack O'Neill:** attacks a Death Glider. Stargate Command receives a set of coordinates which they believe originated from the **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years).
+
+- They soon send SG-1 to the world. Shortly after they arrive on the world, a **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) Death Glider flies towards the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address), under fire, and crashes nearby.
+
+- They investigate the crash site and find their long-time adversary, **Apophis** (the serpent god), extremely wounded and begging for help. The team reluctantly brings him to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command), where, knowing he will soon die, the former System Lord asks SG-1 for "sanctuary".
+
+- He is rushed to the Operating Room due to his injuries, where Captain **Samantha Carter** (astrophysicist and Air Force officer) concludes that he was tortured with a Hara'kesh, the same hand device that was used to kill Jolinar of Malkshur.
+
+- With such a valuable source of information, Stargate Command calls the Tok'ra (who send **Martouf** (host to the Tok'ra Lantash)) and wastes no time interrogating Apophis. In desperation, he asks for a new host, but Colonel Jack O'Neill quickly tells him to "go to hell".
+
+- **Apophis:** then reveals that he was defeated by a Goa'uld named Sokar, who is an old and extremely powerful Goa'uld who once lived on Earth, where he posed as Satan. Because of this, Martouf and Lantash try to persuade SG-1 and Major General **George** S.
+
+- **Hammond:** to send Apophis back to Sokar, but Hammond refuses.
+
+- Soon after, the Stargate activates with Sokar on the other end, who demands his prisoner be returned to him. When the SGC dismisses his demand, Sokar begins firing a particle accelerator through the gate, heating the **Iris** (A titanium shield mounted centimetres behind Earth's Stargate event horizon, which blocks unwanted travellers while letting radio signals through) to dangerous levels. The SGC resorts to spraying the iris with liquid nitrogen, but its effect is minimal.
+
+- Dr. **Daniel Jackson** suggests dialing out between attacks, exploiting the 38-minute window, the time a Stargate can stay open without additional energy (used in the episode "There But for the Grace of God" for the same purpose). Unfortunately, Sokar easily reopens the gate faster than the SGC, as a Dial Home Device can dial much faster than the SGC's dialing computer, and resumes his attack.
+
+**Part 2 of 2: ' host nears death · Guide time ~36:45 to ~60:00**
+
+- ' host nears death. Over time, every member of SG-1 talks with Apophis.
+
+- **Daniel:** asks him for his wife Sha're and also reveals to Apophis that it was him, not Heru'ur, who stole the child of Apophis and Amaunet. **Teal'c** (former First Prime of Apophis) happily watches his former master experience pain (he even temporarily stops **Fraiser** when she wants to help him) and tells him that one day all **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) will be free.
+
+- To end Sokar's attack, it is decided to allow Apophis to die and return him to the planet where he was found. Rapidly aging and weakening, Apophis can no longer control the host body, and Apophis' host emerges and speaks with Daniel before his death.
+
+- **Daniel:** gives him the Egyptian funeral that the host would've normally received.
+
+- Sam creates a new rapid dialing program that establishes a wormhole before Sokar can attack a third time. Once the wormhole is open, the corpse is passed through the gate, and Sokar ceases his attacks, apparently satisfied.
+
+- **Martouf:** reveals that Sokar will surely revive Apophis with a **Sarcophagus** (Goa'uld healing chamber that can repair any injury and even revive the recently dead — at the cost of addiction and corruption of the mind) to torture him as long as he wants.
+
+- With the threat from Sokar gone, the Tok'ra give General Hammond a **Tollan** (An advanced human civilisation that refuses to share its technology after a neighbouring world used Tollan weapons to destroy itself) Inverted phase communicator to contact them with. In return, Jack gives them a GDO for future contact.
+
+### Original plot text
+
+**Plot part 1 of 2 · Guide time ~0:00 to ~36:45**
+
 Jack O'Neill attacks a Death Glider.]] Stargate Command receives a set of coordinates which they believe originated from the Tok'ra. They soon send SG-1 to the world. Shortly after they arrive on the world, a Goa'uld Death Glider flies towards the Stargate, under fire, and crashes nearby. They investigate the crash site and find their long-time adversary, Apophis, extremely wounded and begging for help. The team reluctantly brings him to Earth, where, knowing he will soon die, the former System Lord asks SG-1 for "sanctuary". He is rushed to the Operating Room due to his injuries, where Captain Samantha Carter concludes that he was tortured with a Hara'kesh, the same hand device that was used to kill Jolinar of Malkshur.
 
 With such a valuable source of information, Stargate Command calls the Tok'ra (who send Martouf) and wastes no time interrogating Apophis. In desperation, he asks for a new host, but Colonel Jack O'Neill quickly tells him to "go to hell". Apophis then reveals that he was defeated by a Goa'uld named Sokar, who is an old and extremely powerful Goa'uld who once lived on Earth, where he posed as Satan. Because of this, Martouf and Lantash try to persuade SG-1 and Major General George S. Hammond to send Apophis back to Sokar, but Hammond refuses.
@@ -3358,6 +4472,8 @@ With such a valuable source of information, Stargate Command calls the Tok'ra (w
 Soon after, the Stargate activates with Sokar on the other end, who demands his prisoner be returned to him. When the SGC dismisses his demand, Sokar begins firing a particle accelerator through the gate, heating the Iris to dangerous levels. The SGC resorts to spraying the iris with liquid nitrogen, but its effect is minimal.
 
 Dr. Daniel Jackson suggests dialing out between attacks, exploiting the 38-minute window, the time a Stargate can stay open without additional energy (used in the episode "There But for the Grace of God" for the same purpose). Unfortunately, Sokar easily reopens the gate faster than the SGC, as a Dial Home Device can dial much faster than the SGC's dialing computer, and resumes his attack.
+
+**Plot part 2 of 2 · Guide time ~36:45 to ~60:00**
 
 ' host nears death.]] Over time, every member of SG-1 talks with Apophis. Daniel asks him for his wife Sha're and also reveals to Apophis that it was him, not Heru'ur, who stole the child of Apophis and Amaunet. Teal'c happily watches his former master experience pain (he even temporarily stops Fraiser when she wants to help him) and tells him that one day all Jaffa will be free.
 
@@ -3547,6 +4663,38 @@ During a routine reconnaissance mission, the UAV plane crashes into a cactus-lik
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/One_False_Step/Transcript) at the Stargate Wiki.
+
+**Part 1 of 2: Back at the SGC · Guide time ~0:00 to ~47:21**
+
+- After an Unmanned Aerial Vehicle is sent to the mysterious flora-covered planet **PJ2-445** (World visited in S02E19 "One False Step") but, a few minutes after take-off, the plane does not respond to controls and begins to go down. The video from the UAV shows that it has crashed into a plant, and a curious alien appears in the camera's view, and drags the UAV away.
+
+- **SG-1:** must travel there to recover it.
+
+- After arriving on the planet, SG-1 soon discovers a primitive people who do not talk. After recovering the UAV, the people immediately begin to fall ill to unknown "illness".
+
+- As Colonel **Jack O'Neill** and his team try to help the villagers comfort the increasing number of sick, Dr. **Janet Fraiser** arrives to assess the situation. **Teal'c** (former First Prime of Apophis) and O'Neill check villages nearby to see if the disease has spread.
+
+- While en route, O'Neill nearly collapses and is coming down with a headache. When the headaches worsen O'Neill and Dr. **Daniel Jackson** return to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) and the headaches stop.
+
+- After taking one of the sick aliens back to Stargate Command for medical attention, Captain **Samantha Carter** (astrophysicist and Air Force officer) and Fraiser discover that the plant the UAV crashed in was releasing a sound at a certain frequency. This sound made the humans feel ill and irritated.
+
+- It also made the native inhabitants seriously ill. Furthermore, they discover that the natives relied on this sound that the plants released in order to survive.
+
+**Part 2 of 2: Carter sets up a special sound system · Guide time ~47:21 to ~60:00**
+
+- **Carter:** sets up a special sound system to cure the natives. With SG-1 watching the village from afar, the natives release a sound that causes the plants to bloom.
+
+- **Carter:** realizes that the natives and the plant had a symbiotic relationship. While the plant released one sound, the natives released a different sound to help the plants survive.
+
+- **SG-1:** returns to Earth.
+
+### Original plot text
+
+**Plot part 1 of 2 · Guide time ~0:00 to ~47:21**
+
 After an Unmanned Aerial Vehicle is sent to the mysterious flora-covered planet PJ2-445 but, a few minutes after take-off, the plane does not respond to controls and begins to go down. The video from the UAV shows that it has crashed into a plant, and a curious alien appears in the camera's view, and drags the UAV away. SG-1 must travel there to recover it.
 
 After arriving on the planet, SG-1 soon discovers a primitive people who do not talk. After recovering the UAV, the people immediately begin to fall ill to unknown "illness". As Colonel Jack O'Neill and his team try to help the villagers comfort the increasing number of sick, Dr. Janet Fraiser arrives to assess the situation. Teal'c and O'Neill check villages nearby to see if the disease has spread.
@@ -3554,6 +4702,8 @@ After arriving on the planet, SG-1 soon discovers a primitive people who do not 
 While en route, O'Neill nearly collapses and is coming down with a headache. When the headaches worsen O'Neill and Dr. Daniel Jackson return to Earth and the headaches stop.
 
 After taking one of the sick aliens back to Stargate Command for medical attention, Captain Samantha Carter and Fraiser discover that the plant the UAV crashed in was releasing a sound at a certain frequency. This sound made the humans feel ill and irritated. It also made the native inhabitants seriously ill. Furthermore, they discover that the natives relied on this sound that the plants released in order to survive.
+
+**Plot part 2 of 2 · Guide time ~47:21 to ~60:00**
 
 Carter sets up a special sound system to cure the natives. With SG-1 watching the village from afar, the natives release a sound that causes the plants to bloom. Carter realizes that the natives and the plant had a symbiotic relationship. While the plant released one sound, the natives released a different sound to help the plants survive. SG-1 returns to Earth.
 
@@ -3726,6 +4876,48 @@ A young boy gains entry to the SGC and tells the SG-1 team he has come with his 
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Show_and_Tell/Transcript) at the Stargate Wiki.
+
+**Part 1 of 3: Arrival · Guide time ~0:00 to ~24:42**
+
+- During an unscheduled activation of the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address), the iris continually opens, despite Stargate Commands attempts to close it.
+
+- A young boy with a bald head steps through and Captain **Samantha Carter** (astrophysicist and Air Force officer) examines him. She finds that he is neither a **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) nor a **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators). The young boy then claims that he was sent to warn the humans.
+
+- After further examinations to make sure he doesn't have a small gate-destroying bomb or poisoned teeth like other alien children that came through, the boy tells them that his "Mother" wants him to talk with Colonel **Jack O'Neill** alone. Once everyone leaves, the boy tells O'Neill about his mother's findings after she followed the SG team through the Stargate.
+
+- He takes on the name of Charlie, O'Neill's son. Charlie comes from **Reetalia** (World visited in S02E20 "Show and Tell"), where invisible aliens, the **Reetou** (Insectoid beings who exist 180 degrees out of phase with human vision, invisible without special technology), live.
+
+- The Goa'uld regard the Reetou as a possible threat and have been trying to wipe them out.
+
+- As a genetically engineered human, his rapid growth was failing, and it was necessary for him to come to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) immediately. He explains that Mother kept the **Iris** (A titanium shield mounted centimetres behind Earth's Stargate event horizon, which blocks unwanted travellers while letting radio signals through) open for him and that another rebel faction of the Reetou wants to defeat the Goa'uld by destroying all humans, thus depriving the Goa'uld of potential hosts.
+
+**Part 2 of 3: Back at the SGC · Guide time ~24:42 to ~39:00**
+
+- **SG-1:** call the **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years) with the **Tollan** (An advanced human civilisation that refuses to share its technology after a neighbouring world used Tollan weapons to destroy itself) Inverted phase communicator. **Jacob Carter** (retired Air Force general and Samantha Carter's father) and another Tok'ra bring in devices called Transphase Eradication Rods which can detect a Reetou and destroy it. Charlie gives SG-1 the co-ordinates for the rebel base.
+
+- **SG-1:** and the Tok'ra gate to the planet in question and although it looks clear, as they approach a hill, Selmak emerges, informing Jack that the Reetou are present.
+
+- Taking cover, the team then edge closer to a cliff and by using a TER, discover a large group of Reetou Rebels which leaves the team and Jacob stunned.
+
+- They then return to the SGC to inform **Hammond** of the troubling news where they inform Hammond that threat assessment is very high.
+
+**Part 3 of 3: In the Infirmary · Guide time ~39:00 to ~60:00**
+
+- To prevent any Reetou Rebels from returning or even accessing the gate, Sam installs a Palm scanner but upon learning that a Reetou Rebel has come back with them due to **Teal'c** (former First Prime of Apophis) reacting as if he's in a great deal of pain, she puts the Base on lockdown while Teal'c destroys one in the Control Room although the Reetou Rebel manages to kill the Tok'ra accompanying Jacob.
+
+- **Result:** As a result of the invasion, SG-1 split into four teams to search for the Reetou Rebels and destroy them if the opportunity arises and although Jacob is left injured and two members of the teams are killed, they're ultimately successful in getting rid of all the Reetou Rebels.
+
+- In the infirmary, Charlie's mother shoots a rebel but is shot by another which leaves Charlie devastated.
+
+- After cleaning the base, Charlie's major organs begin to shut down. The Tok'ra offer to take him in and blend him with a symbiote, which Jack and Dr. **Janet Fraiser** agree to. However, it is not known if this worked in the end.
+
+### Original plot text
+
+**Plot part 1 of 3 · Guide time ~0:00 to ~24:42**
+
 During an unscheduled activation of the Stargate, the iris continually opens, despite Stargate Commands attempts to close it.
 
 A young boy with a bald head steps through and Captain Samantha Carter examines him. She finds that he is neither a Goa'uld nor a Jaffa. The young boy then claims that he was sent to warn the humans.
@@ -3734,6 +4926,8 @@ After further examinations to make sure he doesn't have a small gate-destroying 
 
 As a genetically engineered human, his rapid growth was failing, and it was necessary for him to come to Earth immediately. He explains that Mother kept the Iris open for him and that another rebel faction of the Reetou wants to defeat the Goa'uld by destroying all humans, thus depriving the Goa'uld of potential hosts.
 
+**Plot part 2 of 3 · Guide time ~24:42 to ~39:00**
+
 SG-1 call the Tok'ra with the Tollan Inverted phase communicator. Jacob Carter and another Tok'ra bring in devices called Transphase Eradication Rods which can detect a Reetou and destroy it. Charlie gives SG-1 the co-ordinates for the rebel base.
 
 SG-1 and the Tok'ra gate to the planet in question and although it looks clear, as they approach a hill, Selmak emerges, informing Jack that the Reetou are present.
@@ -3741,6 +4935,8 @@ SG-1 and the Tok'ra gate to the planet in question and although it looks clear, 
 Taking cover, the team then edge closer to a cliff and by using a TER, discover a large group of Reetou Rebels which leaves the team and Jacob stunned.
 
 They then return to the SGC to inform Hammond of the troubling news where they inform Hammond that threat assessment is very high.
+
+**Plot part 3 of 3 · Guide time ~39:00 to ~60:00**
 
 To prevent any Reetou Rebels from returning or even accessing the gate, Sam installs a Palm scanner but upon learning that a Reetou Rebel has come back with them due to Teal'c reacting as if he's in a great deal of pain, she puts the Base on lockdown while Teal'c destroys one in the Control Room although the Reetou Rebel manages to kill the Tok'ra accompanying Jacob.
 
@@ -3924,6 +5120,50 @@ SG-1 departs on what should be a routine mission and instead end up on Earth in 
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/1969) at the Stargate Wiki (link goes to the episode page, which links to its transcript).
+
+**Part 1 of 2: Under Attack · Guide time ~0:00 to ~42:03**
+
+- A powerful solar flare crossing the path of the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address)'s matter stream causes the SG-1 team to be propelled around the sun and travel back in time 30 years. They arrive in the Embarkation room, which was then a top-secret missile testing facility, and are arrested by guards that think they are Soviet spies because Dr. **Daniel Jackson** can speak Russian.
+
+- While Colonel **Jack O'Neill** is being interrogated and using comedic answers (i. e.
+
+- Star Trek and Star Wars references) to obscure their true identities, a young Lieutenant searches through SG-1's possessions and discovers a note stating that he should help them, a note Major General George S. **Hammond** had given Captain **Samantha Carter** (astrophysicist and Air Force officer) before they left.
+
+- While escaping custody with the help of the lieutenant, they discover that he is in fact General Hammond, 30 years younger, who recognized the note as in his own handwriting. He gives them some money to purchase disguises (which O'Neill promises to pay back, with interest), they swear him to secrecy, and hit him with a Zat'nik'tel blast to make it look like he fought them.
+
+- **The SG-1 team must:** find a way home—if nothing else, **Teal'c** (former First Prime of Apophis) will eventually be taken over by his symbiote unless he can return to the present—but it seems apparent they are doomed to be stuck in the past. However, Carter sees that the note includes two dates and times, and grasps that the dates actually describe two upcoming solar flares on the opposite side of Sol.
+
+- This information was identified from research on alternative applications for the gate she was ordered to work on by General Hammond. To use these flares as an effective means of getting back to the future, they must find the Stargate.
+
+- After a bold hitchhiking maneuver by Teal'c, SG-1 is able to travel across the country with a couple, Michael Clark and Jennifer Clark, who are heading to in their bus. Late in their trip, the couple reveals that Michael has been drafted, and they are trying to decide whether or not to flee to Canada.
+
+- **O'Neill:** begins a response to Michael, but Carter stops him in order to prevent them from influencing the past. Michael is never mentioned again in the series, and his choice is not known.
+
+- Donning a accent, Daniel learns the location of the Stargate from **Catherine Langford**. SG-1 manages to activate the gate (stored in an old Washington D.
+
+- C. armory) and run through while under fire from guards.
+
+**Part 2 of 2: Arrival · Guide time ~42:03 to ~60:00**
+
+- However, they arrive in an empty, dark gate room rather than in Stargate Command that they know. An elderly woman walks in, who, it turns out, is Cassandra Fraiser, and she tells them that they stepped into the Stargate a few seconds early and were sent far into the future.
+
+- Long ago, Sam told her that she must rendezvous with them. Using an unknown device Casssandra activates the stargate without needing to dial or generating an unstable vortex.
+
+- **The team steps through the:** gate and arrives back in the normal gate room with General Hammond waiting for them. He explains that as a young lieutenant he was ordered to escort four trespassers out of Cheyenne Mountain.
+
+- In Carter's vest pocket he found a note requesting for his assistance. Obviously he followed its instructions.
+
+- **All he:** had to do was wait for the right time to give Carter the note. He remembered the cut on Carter's hand as he removed the handcuffs.
+
+- General Hammond also reminds O’Neill of the money he owes him ($539. 50, including interest).
+
+### Original plot text
+
+**Plot part 1 of 2 · Guide time ~0:00 to ~42:03**
+
 A powerful solar flare crossing the path of the Stargate's matter stream causes the SG-1 team to be propelled around the sun and travel back in time 30 years. They arrive in the Embarkation room, which was then a top-secret missile testing facility, and are arrested by guards that think they are Soviet spies because Dr. Daniel Jackson can speak Russian.
 
 While Colonel Jack O'Neill is being interrogated and using comedic answers (i.e. Star Trek and Star Wars references) to obscure their true identities, a young Lieutenant searches through SG-1's possessions and discovers a note stating that he should help them, a note Major General George S. Hammond had given Captain Samantha Carter before they left. While escaping custody with the help of the lieutenant, they discover that he is in fact General Hammond, 30 years younger, who recognized the note as in his own handwriting. He gives them some money to purchase disguises (which O'Neill promises to pay back, with interest), they swear him to secrecy, and hit him with a Zat'nik'tel blast to make it look like he fought them.
@@ -3931,6 +5171,8 @@ While Colonel Jack O'Neill is being interrogated and using comedic answers (i.e.
 The SG-1 team must find a way home—if nothing else, Teal'c will eventually be taken over by his symbiote unless he can return to the present—but it seems apparent they are doomed to be stuck in the past. However, Carter sees that the note includes two dates and times, and grasps that the dates actually describe two upcoming solar flares on the opposite side of Sol. This information was identified from research on alternative applications for the gate she was ordered to work on by General Hammond. To use these flares as an effective means of getting back to the future, they must find the Stargate.
 
 After a bold hitchhiking maneuver by Teal'c, SG-1 is able to travel across the country with a couple, Michael Clark and Jennifer Clark, who are heading to in their bus. Late in their trip, the couple reveals that Michael has been drafted, and they are trying to decide whether or not to flee to Canada. O'Neill begins a response to Michael, but Carter stops him in order to prevent them from influencing the past. Michael is never mentioned again in the series, and his choice is not known. Donning a accent, Daniel learns the location of the Stargate from Catherine Langford. SG-1 manages to activate the gate (stored in an old Washington D.C. armory) and run through while under fire from guards.
+
+**Plot part 2 of 2 · Guide time ~42:03 to ~60:00**
 
 However, they arrive in an empty, dark gate room rather than in Stargate Command that they know. An elderly woman walks in, who, it turns out, is Cassandra Fraiser, and she tells them that they stepped into the Stargate a few seconds early and were sent far into the future. Long ago, Sam told her that she must rendezvous with them. Using an unknown device Casssandra activates the stargate without needing to dial or generating an unstable vortex. The team steps through the gate and arrives back in the normal gate room with General Hammond waiting for them. He explains that as a young lieutenant he was ordered to escort four trespassers out of Cheyenne Mountain. In Carter's vest pocket he found a note requesting for his assistance. Obviously he followed its instructions. All he had to do was wait for the right time to give Carter the note. He remembered the cut on Carter's hand as he removed the handcuffs. General Hammond also reminds O’Neill of the money he owes him ($539.50, including interest).
 
@@ -4104,6 +5346,46 @@ Awakening from cryogenic suspension, O'Neill finds himself in a futuristic versi
 
 ### Plot
 
+Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+
+Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Out_of_Mind/Transcript) at the Stargate Wiki.
+
+**Part 1 of 2: Colonel Jack O'Neill awakens from cryogenic stasis · Guide time ~0:00 to ~52:03**
+
+- Colonel **Jack O'Neill** awakens from cryogenic stasis pod and is informed that his team and everyone he knew, is dead. He is told that they are in Stargate Command and 79 years have passed.
+
+- Now there are 28 SG teams and another 10 occupy offworld colonies. **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) is still fighting the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) and is losing.
+
+- **To:** find out what race could have put him in cryogenic suspension, they connect him to an interface to remember key events from his past using a **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years) Memory recall device; these memories are displayed to them, (and represented to as snippets of previous episodes). It wasn't the **Nox** (Pacifist, nature-dwelling members of the Four Great Races who can revive the dead and hide entire cities) nor the **Asgard** (Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty).
+
+- Suddenly, O'Neill slips into a coma. Meanwhile, in another room, the SGC is bringing up another stasis pod...
+
+- which Captain **Samantha Carter** (astrophysicist and Air Force officer) and Dr. **Daniel Jackson** awaken individually from. They are each informed that they are the sole survivor of SG-1.
+
+**Meanwhile**
+
+- Meanwhile, **Teal'c** (former First Prime of Apophis) awakens in the real SGC and is informed that he was left for dead by the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) and SG-3 and SG-7 and has been unconscious for three weeks. Teal'c declares his intentions of finding his friends, which Major General **George** S.
+
+- **Hammond:** finds pointless, since they'd been searching all over that planet and found no trace of SG-1. Teal'c then leaves the SGC and goes to Chulak.
+
+- **Carter:** taps into her memories of when they destroyed Apophis' two Ha'taks. Jackson recounts his memories of the System Lords they faced: Apophis, Heru'ur and Hathor.
+
+- **O'Neill:** wakes up to hear his "rescuers", talking in Goa'uld. He knocks out the man looking after him and takes his clothes.
+
+- **O'Neill:** discovers he is actually in a mock-up of the SGC inside a Goa'uld compound. He hides from Serpent Guards and Horus Guards.
+
+- He finds similar mock-ups and rescues the other members of his team. They want to know who would make a mock-up of the SGC and who would know so much of its design.
+
+**Part 2 of 2: Suddenly · Guide time ~52:03 to ~60:00**
+
+- Suddenly, Hathor appears and they are surrounded by **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) and minor Goa'uld. Hathor wants the information from SG-1 of how to contact the Asgard and the iris codes. When they would not speak, she announces her intent to implant one of them with a Goa'uld symbiote.
+
+- TO BE CONTINUED...
+
+### Original plot text
+
+**Plot part 1 of 2 · Guide time ~0:00 to ~52:03**
+
 Colonel Jack O'Neill awakens from cryogenic stasis pod and is informed that his team and everyone he knew, is dead. He is told that they are in Stargate Command and 79 years have passed. Now there are 28 SG teams and another 10 occupy offworld colonies. Earth is still fighting the Goa'uld and is losing. To find out what race could have put him in cryogenic suspension, they connect him to an interface to remember key events from his past using a Tok'ra Memory recall device; these memories are displayed to them, (and represented to as snippets of previous episodes). It wasn't the Nox nor the Asgard. Suddenly, O'Neill slips into a coma. Meanwhile, in another room, the SGC is bringing up another stasis pod... which Captain Samantha Carter and Dr. Daniel Jackson awaken individually from. They are each informed that they are the sole survivor of SG-1.
 
 Meanwhile, Teal'c awakens in the real SGC and is informed that he was left for dead by the Stargate and SG-3 and SG-7 and has been unconscious for three weeks. Teal'c declares his intentions of finding his friends, which Major General George S. Hammond finds pointless, since they'd been searching all over that planet and found no trace of SG-1. Teal'c then leaves the SGC and goes to Chulak.
@@ -4111,6 +5393,8 @@ Meanwhile, Teal'c awakens in the real SGC and is informed that he was left for d
 Carter taps into her memories of when they destroyed Apophis' two Ha'taks. Jackson recounts his memories of the System Lords they faced: Apophis, Heru'ur and Hathor.
 
 O'Neill wakes up to hear his "rescuers", talking in Goa'uld. He knocks out the man looking after him and takes his clothes. O'Neill discovers he is actually in a mock-up of the SGC inside a Goa'uld compound. He hides from Serpent Guards and Horus Guards. He finds similar mock-ups and rescues the other members of his team. They want to know who would make a mock-up of the SGC and who would know so much of its design.
+
+**Plot part 2 of 2 · Guide time ~52:03 to ~60:00**
 
 Suddenly, Hathor appears and they are surrounded by Jaffa and minor Goa'uld. Hathor wants the information from SG-1 of how to contact the Asgard and the iris codes. When they would not speak, she announces her intent to implant one of them with a Goa'uld symbiote.
 
