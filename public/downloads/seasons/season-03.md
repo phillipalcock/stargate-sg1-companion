@@ -164,6 +164,10 @@ At the gate, O'Neill confronts the Jaffa, first pretending to be a Goa'uld, then
 
 > **Jackson:** Jack?
 
+### Sidelines in this episode
+
+- **False gods, faith and religion:** He announces to the Jaffa that the Goa'uld are false gods and asks for help in fighting alongside the Tau'ri.
+
 ### Trivia
 
 - Hathor's Jaffa came from many different Goa'uld (Serpent Guards from Apophis and Klorel, Horus Guards from Heru'ur, and others). She has obviously spent much of her time over the past year and a half gathering dissidents and defectors from Goa'uld all over the galaxy.
@@ -394,6 +398,10 @@ Afterwards, Carter (Carmen Argenziano) and Jacob visit Mark Carter in San Diego.
 > **Jacob:** Why would I request it?
 
 > **Carter:** Come on, would it be so awful to admit that you just wanted a chance to see me?
+
+### Sidelines in this episode
+
+- **The secrecy of the program and its ethics:** In a tent, Hamner informs them of what they're doing but keeps running into brick walls with Jack and Jacob both telling him that their work is highly classified.
 
 ### Trivia
 
@@ -685,6 +693,10 @@ Under the circumstances, both Yu and Cronus (Ron Halder) agree to the treaty wit
 > **Daniel:** Excuse me, sorry for interrupting. What just happened?
 
 > **Thor:** I have explained our position. To borrow from a human euphemism, it is not a perfect galaxy.
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** However, Thor offers Earth a membership in the Asgard's Protected Planets Treaty as an alternative to destruction.
 
 ### Trivia
 
@@ -1584,6 +1596,12 @@ SG-1 then is able to convince Boch that the Tok'ra are not like the Goa'uld and 
 
 > **Jackson:** Of archeology.
 
+### Sidelines in this episode
+
+- **Power and what it does to people:** After their plan went wrong, Boch tells Carter more about his species: because his race can't be taken as a host for Goa'uld symbiotes, they nearly wiped out his whole race and enslaved the survivors.
+
+- **Family, loss and what the job costs:** He says his wife was killed and his son enslaved.
+
 ### Trivia
 
 - This is the first episode in which the Stargate is not seen.
@@ -2026,6 +2044,10 @@ In order to prevent the boys from pointlessly slaughtering themselves, the team 
 
 > **Hibbert:** (walks to Carter and points the MP5 at her) I said, stop!
 
+### Sidelines in this episode
+
+- **False gods, faith and religion:** In order to prevent the boys from pointlessly slaughtering themselves, the team hatches a plot to prevent both the invasion of Earth through the SGC and to convince the boys that Apophis is a false god.
+
 ### Trivia
 
 - This is the first appearance of the Intar, a training weapon. These weapons were collected and used by young Stargate Command recruits for training in the season 5 episode "Proving Ground".
@@ -2264,6 +2286,10 @@ In the end, Daniel forgives Teal'c and realizes his own importance in the team. 
 > **Jackson:** No. They have a sarcophagus. Her guards put her in the sarcophagus. She's out there somewhere alive.
 
 > **Jackson:** You should have waited longer. I would have gotten through to her.
+
+### Sidelines in this episode
+
+- **Science versus military thinking:** Before leaving, Daniel runs into Teal'c who attempts to apologize, but Daniel refuses to accept his apology.
 
 ### Trivia
 
@@ -2976,6 +3002,10 @@ A while later, Apophis (Peter Williams) stands in Sokar's (David Palffy) power b
 > **Carter:** It doesn't work that way.
 
 > **Apophis:** I know how it works. When it's fully activated it makes your memories easily accessible to your conscious mind.
+
+### Sidelines in this episode
+
+- **Science versus military thinking:** Sam refuses to give in, and Apophis puts her back in the pit.
 
 ### Trivia
 
@@ -3949,6 +3979,10 @@ The ending fades out on Laira holding her belly.
 
 > **Jackson:** That's not true.
 
+### Sidelines in this episode
+
+- **Diplomacy versus force:** SG-1 visits the planet Edora to negotiate a trade deal for Naquadah.
+
 ### Trivia
 
 - Given the way that Laira is holding her stomach, it is likely the writers meant to intone that she was pregnant with Colonel Jack O'Neill's child. That a later episode was never produced/aired with a plot surrounding her pregnancy and/or O'Neill's discovery of a child may render this possibility moot. However, this possibility is briefly mentioned in the eighth-season episode "Citizen Joe".
@@ -4189,6 +4223,10 @@ Carter (Carmen Argenziano), Teal'c (Christopher Judge) and Daniel (Michael Shank
 > **Jackson:** Actually, General, we didn't have to promise to give them anything.
 
 > **Hammond:** They just gave you the device as a reward for saving them from the Goa'uld?
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** SG-1 goes to Tollana to negotiate a treaty with the Tollan, asking for technology to help defend Earth against the Goa'uld.
 
 ### Trivia
 
@@ -4928,6 +4966,10 @@ Back inside the pyramid, the skull is placed in its original position. Daniel st
 
 > **Hammond:** The MALP telemetry suggests the radiation levels are still too high.
 
+### Sidelines in this episode
+
+- **Science versus military thinking:** Though Daniel insists that others can take Nick's place, his grandfather convinces him to let him fulfill his life's work.
+
 ### Trivia
 
 - It is confirmed in this episode that Dr. Daniel Jackson had (before joining the Stargate Program) the theory that the Egyptian pyramids were not monumental tombs for Pharaohs, but were, instead constructed by extraterrestrial aliens and he states that he lost his financial support and credibility in the international academic community because of this. In the original movie, Jackson theorized only so far as that the building of the pyramids must have occurred much earlier than thought by most historians. He didn't mention any kind of possible alien involvement and aliens were only mentioned by
@@ -5185,6 +5227,10 @@ TO BE CONTINUED...
 > **Jackson:** Sir, I know there's no reason for me to be here but I just, I feel like I should be here. That's not totally true. I feel like actually I should be up there with them.
 
 > **Hammond:** Now you know how I feel most of the time.
+
+### Sidelines in this episode
+
+- **Humanity and machines:** He encounters the Replicators who have infested the Biliskner, Thor's ship.
 
 ### Trivia
 

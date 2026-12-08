@@ -147,6 +147,10 @@ Back on Earth, O'Neill and Teal'c penetrate the submarine and find the original 
 
 > **Jackson:** Wait a minute, you're actually saying that you need someone dumber than you are?
 
+### Sidelines in this episode
+
+- **Humanity and machines:** Confident that the destruction of Thor's ship the Biliskner in the atmosphere had ended the Replicator threat to Earth, SG-1 had managed to return when Stargate Command had put up the second Stargate.
+
 ### Trivia
 
 - This episode features a change in character look for a couple of characters- Teal'c now has a goatee and Major Samantha Carter's hair is longer than it has been in previous seasons.
@@ -409,6 +413,10 @@ Alar frantically offers to teach Earth all he knows in exchange for safe passage
 > **Jackson:** Their world is in flames and we're giving them gasoline!
 
 > **Jackson:** I was speaking metaphorically.
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** However, O'Neill is authorized to negotiate on behalf of Earth and becomes irritated with Jackson's objections, not wanting to jeopardize their potential alliance.
 
 ### Trivia
 
@@ -944,6 +952,10 @@ Teal'c (Christopher Judge) meets Tanith (Peter Wingfield) face-to-face before le
 
 > **Jackson:** Egeria, Roman goddess of fountains?
 
+### Sidelines in this episode
+
+- **Family, loss and what the job costs:** In mourning, Teal'c attempts to commune with his larval Goa'uld again.
+
 ### Trivia
 
 - A subtle clue as to the true nature of Tanith's purpose happens when Shan'auc collapses and her symbiote briefly emerges. The only person in the room it hisses at is Teal'c, the Jaffa traitor.
@@ -1177,6 +1189,10 @@ However, they realize that Martouf (JR Bourne) could well be one. This conclusio
 > **Martouf:** Even that is in question.
 
 > **Freya:** It is all we have right now.
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** A meeting is taking place on Vorash between Stargate Command personnel and the Tok'ra for the purpose of discussing a treaty summit; one issue is which day it should be set.
 
 ### Trivia
 
@@ -1720,6 +1736,10 @@ The Russian Stargate program is subsequently shut down and Maybourne (Tom McBeat
 > **Co-Pilot:** Sir, we have a visual on the runway. It appears to be iced over and there's no response from the control tower.
 
 > **Markov:** We're going to have to jump.
+
+### Sidelines in this episode
+
+- **Humanity and machines:** Stargate Command realizes they can't use the gate because the Russians have recovered the Stargate that was onboard Thor's ship, the Biliskner, when it crashed on Earth from a Replicator attack.
 
 ### Trivia
 
@@ -2581,6 +2601,10 @@ Brenna (Alison Matthews) tells SG-1 that their memories will return in time, esp
 > **Jackson:** Look, I just have this feeling that all of us are part of this bigger, grander thing.
 
 > **Jackson:** You do?
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** General Hammond has very few choices other than breaking off diplomatic relations with the planet.
 
 ### Trivia
 
@@ -3554,6 +3578,12 @@ Though Teal'c (Christopher Judge) has been rescued, the mission is a failure, be
 
 > (O'Neill pushes Jackson's glasses back up onto his nose)
 
+### Sidelines in this episode
+
+- **False gods, faith and religion:** Late at night, on Chulak, Teal'c meets with two Jaffa, Rak'nor, and Ma'kar, to pitch his idea in the possibility of a great rebellion against the false gods, the Goa'uld.
+
+- **Diplomacy versus force:** Such an alliance would prove too much for anyone in the galaxy to oppose, ultimately resulting in the complete domination of Apophis over the entire galaxy.
+
 ### Trivia
 
 - Spoiler: Terok tells Teal'c that Bra'tac was captured and tortured to death. Although Teal'c does not believe him, it was not actually proven to be a lie until Bra'tac's next appearance in "Threshold" over nine months later.
@@ -4120,6 +4150,10 @@ Back in 2000, Stargate Command receives an incoming transmission, accompanied by
 
 > **Tour guide:** All righty everyone, everyone please step all the way out. We've arrived at Level 28. Can anyone guess at what special room is on this floor?
 
+### Sidelines in this episode
+
+- **Diplomacy versus force:** Earth has transformed into a seeming paradise of long life and perfect health thanks to an alliance with the Aschen Confederation.
+
 ### Trivia
 
 - Spoiler: The story of this episode is followed up in the Season Five episode "2001", in which Stargate Command makes contact with the Aschen, through encountering them on a different planet.
@@ -4422,6 +4456,14 @@ Daniel assures them that Shifu (Lane Gates) is Harcesis. Shifu thanks Jack (Rich
 > **Carter:** We're talking about a wind that blew out of an active Stargate.
 
 > **Jackson:** And formed a sandstorm.
+
+### Sidelines in this episode
+
+- **Science versus military thinking:** Jackson insists that the Russians be kept in the dark, even though this violates a treaty, and the project be completed in only a year, effectively doubling the cost to $160 billion, according to Davis.
+
+- **The secrecy of the program and its ethics:** With a Goa'uld defense in place, the President of the United States plans to reveal the Stargate's existence to the public.
+
+- **Diplomacy versus force:** Since the treaty between the Tau'ri and the Tok'ra states that they must share all potential sources of information related to the Goa'uld, the Tok'ra are told of Shifu.
 
 ### Trivia
 
@@ -5111,6 +5153,10 @@ Angered with the fact that it uses Carter as host, O'Neill tells the alien that 
 
 > **Jackson:** They may be trying to communicate.
 
+### Sidelines in this episode
+
+- **Science versus military thinking:** Daniel Jackson argues instead of destroying the machine as O'Neill suggests, they should use the interface it provided (a keyboard and monitor).
+
 ### Trivia
 
 - According to the personnel files the Entity pulls up, Colonel Jack O'Neill's D.O.B. is October 20, 1952, Major Samantha Carter's is December 29, 1968 and Dr. Daniel Jackson's listed as April 1, 1965 but was stated to be July 8 in "Forever in a Day".
@@ -5378,6 +5424,10 @@ Darian (Matthew Harrison) attempts to help robot O'Neill (Richard Dean Anderson)
 > **Hammond:** Open the iris!
 
 > (Jack gives Carter a look)
+
+### Sidelines in this episode
+
+- **Power and what it does to people:** Darian explains that SG-1 helped them free their world from Heru'ur but then Cronus came and enslaved them again.
 
 ### Trivia
 

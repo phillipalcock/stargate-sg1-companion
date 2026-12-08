@@ -189,6 +189,12 @@ O'Neil and his surviving men, Kawalsky (John Diehl) and Ferretti (French Stewart
 
 > **O'Neil:** I'll be seeing you around... Doctor Jackson.
 
+### Sidelines in this episode
+
+- **False gods, faith and religion:** Meanwhile Sha'uri leads Jackson to a room filled with writings, where he discovers the truth: the people of Abydos are ruled by an alien being posing as the god Ra, who has achieved immortal life inside a human body and forces the...
+
+- **Family, loss and what the job costs:** O'Neil has recently suffered the death of his son, who accidentally killed himself with his father's gun, and he has become sullen and morose.
+
 ### Goa'uld in this film
 
 The alien speech in the 1994 film is Ancient Egyptian, not Goa'uld: the film predates the Goa'uld language, which was created for the series. Egyptologist Stuart Tyson Smith was credited with ensuring the hieroglyphs and spoken Ancient Egyptian in the film were accurate (Wikipedia). Daniel translates the Egyptian in the film itself. No Goa'uld lines are recorded for the film.
@@ -410,6 +416,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Children_of_t
 > **Major line** [~20:31, subtitle time] **Bert Samuels (Robert Wisden):** "What if the aliens get it?"
 
 > Flagged by Phil at about 20:31: they are waiting. The tissue box is through the gate and now the gate room holds its breath. O'Neill says it plainly at 20:27: "Now we wait. If Daniel's still around, he'll know what the message means." Samuels asks the fear out loud: what if the aliens get it instead? The waiting is the beat: everything now depends on whether Daniel Jackson is still alive on Abydos and understands the message.
+
+> **Character moment** [~24:53, subtitle time] **Samantha Carter (Amanda Tapping):** This sets up Carter: a captain who has studied the gate for two years, walks into a room of men who assumed Carter was a man ('She is transferring from the Pentagon', 22:58), and refuses to be diminished. Her line at 24:53: 'Just because my reproductive organs are on the inside instead of the outside doesn't mean I can't handle whatever you can handle.' Phil flagged this beat: he loves that she shows up the men, and it starts the sideline of Carter as a woman in a man's service.
 
 **Part 8 of 23: On Abydos · ~22:20 to ~27:26**
 
@@ -673,6 +681,8 @@ A while later, the box returns to the SGC with the message, "Thanks. Send More,"
 
 A while later, a briefing is summoned with everyone in attendance and during the meeting, the astrophysicist Captain Samantha Carter (Carmen Argenziano) (Amanda Tapping) arrives, having been transferred to the SGC from the Pentagon.
 
+> **Character moment** [~24:53, subtitle time] **Samantha Carter (Amanda Tapping):** This sets up Carter: a captain who has studied the gate for two years, walks into a room of men who assumed Carter was a man ('She is transferring from the Pentagon', 22:58), and refuses to be diminished. Her line at 24:53: 'Just because my reproductive organs are on the inside instead of the outside doesn't mean I can't handle whatever you can handle.' Phil flagged this beat: he loves that she shows up the men, and it starts the sideline of Carter as a woman in a man's service.
+
 **Plot part 8 of 23 · ~22:20 to ~27:26**
 
 Despite everyone's positive feelings on the Stargate, Samuels (Robert Wisden) voices his belief that they should bury the Stargate but Jack (Richard Dean Anderson) disagrees, stating that the beings who attacked them now know that what kind of a threat they are and that the aliens could come by ship instead of using the Stargate.
@@ -915,6 +925,10 @@ He then takes another sip of beer and the two sit there in silence.
 > **Kawalsky:** Maybe he's got a brother Ray.
 
 > (officers at the table chuckle)
+
+### Sidelines in this episode
+
+- **Carter and being a woman in a man's service:** This sets up Carter: a captain who has studied the gate for two years, walks into a room of men who assumed Carter was a man ('She is transferring from the Pentagon', 22:58), and refuses to be diminished. Her line at 24:53: 'Just because my reproductive organs are on the inside instead of the outside doesn't mean I can't handle whatever you can handle.' Phil flagged this beat: he loves that she shows up the men, and it starts the sideline of Carter as a woman in a man's service.
 
 ### Goa'uld in this episode
 
@@ -1337,6 +1351,10 @@ For a second, SG-1 stand there, examining the Stargate before they head through 
 > **Kennedy:** I heard the operation was a big success, sir. Congratulations. I have my orders to return to Langley.
 
 > **Hammond:** Don't let the door hit your ass on the way out.
+
+### Sidelines in this episode
+
+- **Power and what it does to people:** He also says there are a few like Apophis (the System Lords) who rule over many planets, but they would not be interested in peace.
 
 ### Trivia
 
@@ -2410,6 +2428,10 @@ Lastly, Crystal-Charlie is brought back to the SGC, and he and the rest of his c
 
 > **Jackson:** (also unconvincingly) Absolutely!
 
+### Sidelines in this episode
+
+- **Family, loss and what the job costs:** Sara seems to wish that Crystal-Jack would say he wants to get back together, but they are both still very upset about the death of their son.
+
 ### Trivia
 
 - This episode takes place several months after the events of "Children of the Gods". Security footage of Colonel Jack O'Neill in his holding room shows some of the events of the episode taking place on May 9th.
@@ -2666,6 +2688,10 @@ SG-1 return to where the Stargate was, and are greeted by Anteaus (Armin Shimerm
 > **Jackson:** You understand what I'm saying?
 
 > **Anteaus:** It took time to learn your speech.
+
+### Sidelines in this episode
+
+- **False gods, faith and religion:** Teal'c offers Shak'l a chance to join them, but he refuses to believe that Apophis is a false god.
 
 ### Trivia
 
@@ -3402,6 +3428,10 @@ After this, Catherine (Elizabeth Hoffman) and Ernest finally share an emotional 
 
 > **Carter:** Really? What?
 
+### Sidelines in this episode
+
+- **The secrecy of the program and its ethics:** Jackson brings her back with him to Stargate Command, causing Major General George Hammond to berate Daniel for breaking protocol by revealing classified information to a civilian.
+
 ### Trivia
 
 - This episode marks the first mention of the Alliance of Four Great Races.
@@ -3662,6 +3692,10 @@ After a brief reconciliation, Drey'auc (Salli Richardson-Whitfield) leaves with 
 
 > (Bra'tac turns and swings back to knock O'Neill over. O'Neill grabs the staff weapon and knocks him on the floor with the staff poised over him.)
 
+### Sidelines in this episode
+
+- **Science versus military thinking:** Sam argues that it is immoral to kill them as they are now, stating that if they did that, then they'd be no better than the Goa'uld themselves.
+
 ### Trivia
 
 - This episode marks the first translation of the Goa'uld word Shol'va (traitor), frequently used to describe Teal'c and other members of the Rebel Jaffa.
@@ -3888,6 +3922,12 @@ Jackson has agreed to undergo the memory-retrieval technique, and reveals that t
 > **Hammond:** You don't mean that.
 
 > **Hammond:** Well, I can't let you do that at the moment. I've got an assignment for SG-1. Dr. Jackson's apartment needs to be closed by Stargate personnel. National security aside, you're probably the closest thing he had to a family. It's not an order, it's a request.
+
+### Sidelines in this episode
+
+- **Power and what it does to people:** The alien believes Earth is still enslaved by the Goa'uld, and thinks Jackson is possessed by the Goa'uld.
+
+- **Family, loss and what the job costs:** She also then remembers that they were all in an alien room and she finally realizes that the memories of Jackson's death are false.
 
 ### Trivia
 
@@ -4573,6 +4613,10 @@ The episode closes with Daniel (Michael Shanks), Carter (Carmen Argenziano), and
 > **Hammond:** In fact, the decision is quite easy. The consequences are what's difficult.
 
 > **Cassandra:** I know - the Stargate is a secret and I was born in a place called... Toronto?
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** Teal'c explains to O'Neill that the Goa'uld, Nirrti, had before used negotiations as a ploy to destroy opponents' Stargates.
 
 ### Trivia
 
@@ -5450,6 +5494,10 @@ After a small period of confusion between the real and robot SG-1 team, the robo
 
 > (They are making their way back to the Gate when they are suddenly zap by a light and they all fall down on the floor.)
 
+### Sidelines in this episode
+
+- **Humanity and machines:** Harlan himself is in fact also an android, the last member of an extinct race called the Altairan that was programmed to keep the giant facility on P3X-989 running.
+
 ### Trivia
 
 - Spoiler: The robotic SG-1 team reappears in the fourth season episode "Double Jeopardy", where they team up with the real SG-1 to free a planet from the rule of the Goa'uld System Lord Cronus.
@@ -5733,6 +5781,10 @@ As they prepare to take Daniel (Michael Shanks) back to the SGC, Daniel suddenly
 > **Jaffa:** Hashak Kreyak!
 
 > **Carter:** (pulling out a grenade) Thank you. Oh yeah. I also wish to blow us all to hell.
+
+### Sidelines in this episode
+
+- **Family, loss and what the job costs:** Daniel uses his probing knowledge of O'Neill, such as his knowledge that O'Neill was contemplating suicide after the death of his son, to get his attention.
 
 ### Trivia
 

@@ -465,6 +465,10 @@ A while later, Fraiser (Teryl Rothery) brings Cassandra (Katie Stuart) to the SG
 
 > **Carter:** Some seek power for a greater purpose. Not every Goa'uld is an enemy to the people of this planet. The Tok'ra are real. No matter what Apophis has told you.
 
+### Sidelines in this episode
+
+- **Power and what it does to people:** Finally, Jolinar reveals that she is a member of the Tok'ra, a group of rebel Goa'uld who oppose the System Lords and seek power for good.
+
 ### Trivia
 
 - This episode marks the second mention of the Goa'uld leadership known as the "System Lords"; the first mention is in "Thor's Hammer" in season 1. The only members met thus far are Ra and Apophis. Nirrti is mentioned, but does not appear until the episode "Fair Game".
@@ -2213,6 +2217,12 @@ Seconds later, knowing full well that a Goa'uld ship is hovering overhead, Jack 
 
 > **Carter:** Good thing you remembered the shield's deflection capability's directly proportional to the amount of kinetic energy directed at it.
 
+### Sidelines in this episode
+
+- **The secrecy of the program and its ethics:** Their reunion seems to be a little awkward, and the general atmosphere of unease is heightened by his assertion that he knows their fabricated cover story for the awards is false, and that he has arranged for Samantha to get into NASA...
+
+- **Diplomacy versus force:** Teal'c, still in full disguise, returns to the Stargate on Abydos with Daniel Jackson as a "prisoner." Heru'ur is waiting there, and while Daniel Jackson pretends to offer an alliance with Earth against Apophis, Heru'ur declares that he will make Earth a...
+
 ### Trivia
 
 - This episode takes place exactly one Abydonian year after the events of "Children of the Gods" and several months after the events of "The Serpent's Lair".
@@ -2731,6 +2741,12 @@ TO BE CONTINUED...
 
 > **Hammond:** Except that. You know it's classified.
 
+### Sidelines in this episode
+
+- **The secrecy of the program and its ethics:** Unfortunately, Hammond has to refuse because it is classified.
+
+- **Diplomacy versus force:** They agree to go there, hoping to form an alliance with the Tok'ra to destroy the System Lords.
+
 ### Trivia
 
 - Ra is identified as the Supreme System Lord for the first time.
@@ -2984,6 +3000,10 @@ They, of course, go to Earth, and the Tau'ri and the Tok'ra form an alliance bec
 
 > **Carter:** Dad, have you ever heard of the Stargate program?
 
+### Sidelines in this episode
+
+- **Diplomacy versus force:** SG-1 goes to a planet, hoping to find the Tok'ra and form an alliance.
+
 ### Trivia
 
 - This episode marks the start of the Tau'ri-Tok'ra alliance that would culminate in the signing of the Tau'ri-Tok'ra Treaty in the episode "Divide and Conquer".
@@ -3215,6 +3235,10 @@ After the Spirits have healed Xe'ls, they immediately are transported to the Gat
 > **Tonane:** Our great great grandfathers used to call the spirits that way, but one day Xe'ls just said, "Call my name." So that's what we do.
 
 > (When flattering T'akaya in her form of wolf)
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** After having found SG-11, they meet with the Elders of the settlement, hoping to negotiate a mining treaty.
 
 ### Trivia
 
@@ -3717,6 +3741,10 @@ The Asgard inform him about the Ancients and how there was an Alliance of Four G
 > **Jackson:** Did.
 
 > **Jackson:** Did.
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** The Asgard inform him about the Ancients and how there was an Alliance of Four Great Races (the Ancients, Asgard, Nox, and Furlings), and that O'Neill's race is advancing to become the Fifth Great Race and he had taken the first step.
 
 ### Trivia
 

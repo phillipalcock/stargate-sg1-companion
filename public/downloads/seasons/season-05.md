@@ -326,6 +326,10 @@ Teal'c (Christopher Judge) informs O'Neill (Richard Dean Anderson) that he will 
 
 > (Sometime later, the Ha'tak vessel narrowly avoids the destruction of Apophis' mothership)
 
+### Sidelines in this episode
+
+- **Humanity and machines:** They both then look up to see a Replicator scaling up a wall.
+
 ### Trivia
 
 - While the Replicators in earlier episodes were always spider-like, this episode introduces them in several new insectoid-forms.
@@ -673,6 +677,12 @@ The team realizes that Teal'c has returned to them. Teal'c gladly admits that Ap
 > **Jackson:** I don't know, why would he say Va'lar?
 
 > **Carter:** Is it working? Has he said anything?
+
+### Sidelines in this episode
+
+- **False gods, faith and religion:** He quickly answers that the Goa'uld are nothing but false gods and that he realizes that it was the powers of the Sarcophagus that made him believe he was the First Prime of Apophis.
+
+- **Power and what it does to people:** He tells Bra'tac that their technology suggests that they are not enslaved by the Goa'uld, and that they know freedom.
 
 ### Trivia
 
@@ -1381,6 +1391,10 @@ Carter (Carmen Argenziano) suspects it might have been the Asgard, now able to s
 
 > (Meanwhile O'Neill is touching the crystal)
 
+### Sidelines in this episode
+
+- **Diplomacy versus force:** SG-1 contact Freyr, but apparently he cannot help because the planet is protected by a treaty which protects many planets from Goa'uld invasion, including Earth.
+
 ### Trivia
 
 - This is the first episode to explain that the margin of error in calculating planetary shift used to cause the rough ride through the wormhole seen in the movie Stargate and the first few episodes of Stargate SG-1, but Stargate Command has since fixed it.
@@ -1857,6 +1871,10 @@ The Unas (Trevor Jones)' human masters attempt to recapture SG-1 and the escaped
 > **Jackson:** I also think it might be relevant to investigate how these men got Goa'uld weapons and from where.
 
 > **Jackson:** And if possible, I'd like to make every effort to rescue Chaka.
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** Negotiations break down over price after Burrock discovers that Chaka is valued by Jackson.
 
 ### Trivia
 
@@ -2392,6 +2410,12 @@ Back at the SGC Hammond (Don S. Davis) debriefs them and try to determine who wa
 
 > **Travell:** A Tollan ion cannon.
 
+### Sidelines in this episode
+
+- **Family, loss and what the job costs:** She asks that they return the next day, as the Tollan Curia, the ruling council, has recessed for a day of mourning.
+
+- **Diplomacy versus force:** The Curia is being used as pawns: since Earth is under the Protected Planets Treaty, the Goa'uld cannot attack it themselves without facing the wrath of the Asgard.
+
 ### Trivia
 
 - This episode gives insight into the Tollan homeworld and Tollan government.
@@ -2646,6 +2670,10 @@ Sam sets up a rope to climb down straight into the (horizontally oriented) Starg
 > **Carter:** We do know that they've actually created a secondary star in the Volian system by igniting a gas giant, thereby doubling the Volians' growing season.
 
 > **Faxon:** They made a star? How?
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** To negotiate with the Aschen, SG-1 is accompanied by Ambassador Joseph Faxon, whom Major Samantha Carter quickly starts to like.
 
 ### Trivia
 
@@ -2904,6 +2932,10 @@ At the NID facility, Simmons begins negotiating with the Goa'uld, promising it s
 
 > **Homeless man:** Can I have 'em?
 
+### Sidelines in this episode
+
+- **Diplomacy versus force:** At the NID facility, Simmons begins negotiating with the Goa'uld, promising it something "of great value" in exchange for information.
+
 ### Trivia
 
 - Dr. Janet Fraiser mentions Adrian Conrad has Berchart's syndrome, a fictional disease that affects the Immune system.
@@ -3147,6 +3179,10 @@ At the end of the episode there is a "Making of Wormhole X-Treme!" featurette wi
 > **Head Writer:** We could always go back to the way it was in the script.
 
 > **Director:** No we can't. We've already established that one shot stuns and two shots kills. Nick just shot everybody twice.
+
+### Sidelines in this episode
+
+- **The secrecy of the program and its ethics:** The parallels between Wormhole X-Treme! and the real SG-1 are uncanny, but the United States Air Force had decided that while being a breach of secrecy, they are willing to allow the show to continue, because it can provide 'plausible deniability' to...
 
 ### Trivia
 
@@ -3993,6 +4029,12 @@ As they head off, Jack (Richard Dean Anderson) tells Teal'c (Christopher Judge) 
 
 > **Jackson:** There's worse?
 
+### Sidelines in this episode
+
+- **Science versus military thinking:** Sam protests, stating that if they open the Stargate, then they're murdering Teal'c before she realizes that she can't tell Hammond.
+
+- **Diplomacy versus force:** Meanwhile, Daniel and Major Paul Davis arrive in Russia in order to negotiate for temporary use of their Stargate to allow eight SG teams to return to Earth, and later for the Dial Home Device needed to rescue Teal'c but, for their...
+
 ### Trivia
 
 - This episode marks the death of Tanith, the eighth powerful Goa'uld who is killed by SG-1. The previous were Ra, Hathor, Setesh, Sokar, Heru'ur, Cronus and Apophis.
@@ -4520,6 +4562,10 @@ Daniel and Selmak leave the ship, which at this point is beyond a quick repair j
 
 > **Osiris:** That was long ago. And only one System Lord remains from that time.
 
+### Sidelines in this episode
+
+- **Diplomacy versus force:** Osiris tells Yu of her master's plan: since Anubis is not a System Lord, the Protected Planets Treaty does not affect him, nor does it require the System Lords to retaliate against him, a Goa'uld who is supposedly dead.
+
 ### Trivia
 
 - Spoiler: Of all the System Lords and other Goa'uld featured in this two-parter, Kali (Suleka Mathew) is the only one who is not seen or mentioned in any later episodes. Ba'al, next seen in "Abyss", would later go on to become the principal villain for a time (and a staple until series end), Bastet and Olokun are mentioned in "It's Good to Be King" to have been killed and Morrigan to have capitulated in Ba'al's advance after Anubis' second defeat, Svarog was probably killed during his attack to Latona ("The Sentinel"), Zipacna is mentioned in passing in "The Warrior" and "The Abyss" and Yu-huan
@@ -4742,6 +4788,10 @@ Fortunately, not long after, a Tok'ra ship piloted by Jalen (Kirsten Alter) appe
 > **Jackson:** Well, personally, I'm against it. If you wanna know where the ship is, we're about five meters above the surface at the bottom of the crater.
 
 > (O'Neill is disarming the bomb, with some difficulty.)
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** The SGC contacts the Asgard through the Hall of Wisdom on K'Tau, but learn that the Protected Planet Treaty prevents the Asgard from taking any action to avert a natural disaster with Jack eventually losing his temper and according to Daniel, making...
 
 ### Trivia
 
@@ -4988,6 +5038,10 @@ Teal'c comes back through the Stargate and heads to the Jaffa camp to challenge 
 > **Jackson:** You have a problem with dying or you have a problem with the fact that they don't have a problem with dying?
 
 > (K'tano stands and walks directly into the middle of a firefight between Nirrti's Jaffa and his own warriors, everyone is surprised and confused)
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** SG-1 decides to make an alliance with them because the Tok'ra are weakened.
 
 ### Trivia
 
@@ -5261,6 +5315,10 @@ Jack then orders that a sweep be done of the Base, insisting that he wants those
 
 > **Carter:** It's possible she's giving off some sort of signal or frequency that repels them, maybe not even by design, but by coincidence.
 
+### Sidelines in this episode
+
+- **Humanity and machines:** In a building, they find a young woman android, completely unscathed.
+
 ### Trivia
 
 - Spoiler: Though Reese was irreparably damaged, the Asgard found a command code in Reese calling all the Replicators forward. This eventually led to the creation of the Human-form Replicators in "Unnatural Selection".
@@ -5499,6 +5557,10 @@ The Jaffa bring Jack (Richard Dean Anderson) and Grogan (David Kopp) to the Sent
 > **Jackson:** (Holding up a combat knife) Yeah, which end do the bullets go in again?
 
 > **Grieves:** I'll be happy to show you.
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** SG-9 was attempting to re-establish diplomatic ties with the Latonans, creators of an advanced defensive weapon named the "Sentinel", which was developed over three hundred years ago by their ancestors, to defend the planet.
 
 ### Trivia
 
@@ -6080,6 +6142,10 @@ That night, O'Neill, Carter (Carmen Argenziano), and Teal'c are on their way out
 > **Osiris:** (in Sarah Gardner's voice) Report.
 
 > **Jaffa:** The battle with Lord Yu does not go well. We request reinforcements.
+
+### Sidelines in this episode
+
+- **Diplomacy versus force:** Thor contacts one of the ships, which is under the command of Osiris, and orders them to retreat because they are in violation of the Protected Planets Treaty.
 
 ### Trivia
 
