@@ -1,0 +1,62 @@
+---
+import { getCollection, getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import EpisodeView from '../components/EpisodeView.astro';
+import movie from '../data/movie.json';
+
+const episodes = (await getCollection('episodes')).sort(
+  (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
+);
+const first = await getEntry('episodes', 's01e01');
+const library = await getCollection('library');
+const libraryIndex = new Map(
+  library.map((e) => [e.data.name, { slug: e.data.slug, count: e.data.episodeCount, category: e.data.category }])
+);
+
+const entry = {
+  id: 'movie',
+  data: {
+    code: 'MOVIE',
+    title: 'Stargate',
+    season: 0,
+    episode: 0,
+    airDate: movie.airDate,
+    writer: movie.writer,
+    director: movie.director,
+    productionCode: '',
+    runtime: movie.runtime,
+    tvmazeRating: 0,
+    image: '',
+    planet: movie.planets,
+    characters: movie.characters,
+    races: movie.races,
+    technology: movie.technology,
+    arc: movie.arcs,
+    concepts: [],
+  },
+};
+const epOverride = {
+  code: 'MOVIE',
+  title: movie.title,
+  summary: movie.summary,
+  wikiSynopsis: '',
+  longPlot: movie.longPlot,
+  quotes: movie.quotes,
+  trivia: movie.trivia.join('\n'),
+  guestCast: movie.cast.map((c) => ({ character: c.character, actor: c.actor })),
+  wikiUrl: movie.wikiUrl,
+  tvmazeUrl: '',
+};
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Movie',
+  name: 'Stargate',
+  datePublished: movie.airDate,
+  director: { '@type': 'Person', name: movie.director },
+  author: { '@type': 'Person', name: 'Dean Devlin' },
+};
+---
+
+<Base title="Stargate: the 1994 film" description="The original 1994 Stargate film as a full study unit: plot, Explained plot, cast, quotes, trivia, study questions and AI prompts. It comes before all 213 episodes of SG-1." jsonLd={jsonLd}>
+  <EpisodeView entry={entry} prev={null} next={first} libraryIndex={libraryIndex} seasonTotal={1} overallPos={0} overallTotal={episodes.length} epOverride={epOverride} />
+</Base>

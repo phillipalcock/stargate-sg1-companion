@@ -20,5 +20,5 @@ const description = ep ? firstSentence(ep.summary || '') : '';
 ---
 
 <Base title={first.data.title} description={description} image={first.data.image} progressBar={true}>
-  <EpisodeView entry={first} prev={null} next={next} libraryIndex={libraryIndex} seasonTotal={seasonTotal} overallPos={1} overallTotal={episodes.length} />
+  <EpisodeView entry={first} prev={{ id: 'movie', data: { code: 'MOVIE', title: 'Stargate (1994 film)', image: '' } }} next={next} libraryIndex={libraryIndex} seasonTotal={seasonTotal} overallPos={1} overallTotal={episodes.length} />
 </Base>

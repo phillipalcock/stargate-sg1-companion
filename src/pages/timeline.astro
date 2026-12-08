@@ -20,6 +20,12 @@ const seasons = [...new Set(episodes.map((e) => e.data.season))].map((s) => {
       <tr><th>Season</th><th>Premiere</th><th>Finale</th><th>Episodes</th></tr>
     </thead>
     <tbody>
+      <tr>
+        <td><a href="/movie/">Before the series: the film</a></td>
+        <td>28 October 1994</td>
+        <td>28 October 1994</td>
+        <td>1 film (in-universe, one year before S01E01)</td>
+      </tr>
       {seasons.map((s) => (
         <tr>
           <td><a href="/episodes/">Season {s.season}</a></td>

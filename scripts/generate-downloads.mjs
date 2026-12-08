@@ -18,6 +18,17 @@ import { computeTimings, fmtClock } from '../src/lib/timings.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const transcripts = JSON.parse(readFileSync(path.join(root, 'src/data/transcripts.json'), 'utf8'));
+const goauldByCode = new Map();
+{
+  const gdir = path.join(root, 'src', 'data', 'goauld');
+  if (existsSync(gdir)) {
+    for (const name of readdirSync(gdir)) {
+      if (!name.endsWith('.json')) continue;
+      const g = JSON.parse(readFileSync(path.join(gdir, name), 'utf8'));
+      if (g.code) goauldByCode.set(g.code, g);
+    }
+  }
+}
 const MONTHS = [
   'January', 'February', 'March', 'April', 'May', 'June',
   'July', 'August', 'September', 'October', 'November', 'December',
@@ -98,7 +109,7 @@ function episodeSheet(ep, level, standalone) {
   }
   out.push(`${H} ${ep.code}: ${ep.title}`, '');
 
-  const facts = [`Season ${ep.season}, Episode ${ep.number}`];
+  const facts = ep.code === 'MOVIE' ? ['The Movie: before the series'] : [`Season ${ep.season}, Episode ${ep.number}`];
   if (ep.airDate) facts.push(`First aired ${formatDate(ep.airDate)}`);
   if (ep.productionCode) facts.push(`Production code ${ep.productionCode}`);
   if (ep.writer) facts.push(`Written by ${ep.writer}`);
@@ -165,6 +176,22 @@ function episodeSheet(ep, level, standalone) {
   }
   if (quoteLines.length > 0) out.push(`${S} Quotes`, '', ...quoteLines);
 
+  const goa = goauldByCode.get(ep.code);
+  if (goa) {
+    out.push(`${S} Goa'uld in this ${ep.code === 'MOVIE' ? 'film' : 'episode'}`, '');
+    if (Array.isArray(goa.lines) && goa.lines.length > 0) {
+      for (const l of goa.lines) {
+        const where = l.scene ? l.scene : l.chunk ? `Plot part ${l.chunk}` : '';
+        out.push(`- **${l.speaker}**: "${l.text}"${where ? ` (${where})` : ''}`);
+        out.push(`  Translation: ${l.translation ? `"${l.translation}"` : 'No published translation'}${l.translatedInEpisode ? ' (translated in the episode itself)' : ''}`);
+        if (l.note) out.push(`  Note: ${l.note}`);
+        out.push(`  Source: ${l.source}`, '');
+      }
+    } else {
+      out.push(goa.note || "No Goa'uld is spoken in this episode.", '');
+    }
+  }
+
   if (ep.trivia && ep.trivia.trim()) {
     const items = ep.trivia.split('\n').map((t) => t.trim()).filter(Boolean);
     if (items.length > 0) out.push(`${S} Trivia`, '', ...items.map((t) => `- ${t}`), '');
@@ -215,6 +242,28 @@ for (const ep of episodes) {
   writeFileSync(path.join(epDir, `${ep.code}.md`), episodeSheet(ep, 1, true));
 }
 
+// The 1994 film: a study sheet like an episode sheet, kept out of the 213.
+const movieData = JSON.parse(readFileSync(path.join(root, 'src', 'data', 'movie.json'), 'utf8'));
+frontmatterByCode.set('MOVIE', {
+  code: 'MOVIE',
+  characters: movieData.characters,
+  planet: movieData.planets,
+  races: movieData.races,
+  technology: movieData.technology,
+  arc: movieData.arcs,
+});
+const movieEp = {
+  code: 'MOVIE', season: 0, number: 0, title: movieData.title,
+  airDate: movieData.airDate, runtime: movieData.runtime,
+  writer: movieData.writer, director: movieData.director,
+  productionCode: '', tvmazeRating: 0,
+  summary: movieData.summary, longPlot: movieData.longPlot,
+  quotes: movieData.quotes, trivia: movieData.trivia.join('\n'),
+  guestCast: movieData.cast.map((c) => ({ character: c.character, actor: c.actor })),
+  wikiUrl: movieData.wikiUrl,
+};
+writeFileSync(path.join(epDir, 'MOVIE.md'), episodeSheet(movieEp, 1, true));
+
 // Season packs
 const seasons = [...new Set(episodes.map((e) => e.season))].sort((a, b) => a - b);
 for (const s of seasons) {
@@ -228,6 +277,15 @@ for (const s of seasons) {
     `Episodes in this pack: ${inSeason.length}, in order.`,
     '',
   ];
+  if (s === 1) {
+    out.push(
+      'Before the series: the 1994 film Stargate comes before Season 1. Its full study sheet is included at the front of this pack and is also a separate download (episodes/MOVIE.md).',
+      '',
+      '---',
+      '',
+      episodeSheet(movieEp, 2, false),
+    );
+  }
   for (const ep of inSeason) {
     out.push('---', '', episodeSheet(ep, 2, false));
   }
@@ -235,4 +293,4 @@ for (const s of seasons) {
   writeFileSync(path.join(seasonDir, name), out.join('\n'));
 }
 
-console.log(`Downloads generated: ${episodes.length} episode sheets, ${seasons.length} season packs (export ${exportDate}).`);
+console.log(`Downloads generated: ${episodes.length} episode sheets plus the film sheet (MOVIE.md), ${seasons.length} season packs (export ${exportDate}).`);

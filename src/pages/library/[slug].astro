@@ -2,6 +2,8 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { exportLibraryBySlug } from '../../lib/companion';
+import facesData from '../../data/character-faces.json';
+
 
 export async function getStaticPaths() {
   const library = await getCollection('library');
@@ -13,6 +15,9 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const d = entry.data;
+const face = d.category === 'character'
+  ? (facesData as Record<string, { file: string; actor: string | null; placeholder: boolean }>)[d.slug] || null
+  : null;
 const episodes = await getCollection('episodes');
 const byCode = new Map(episodes.map((e) => [e.data.code, e]));
 
@@ -25,6 +30,13 @@ const paragraphs = proseRaw.split(/\n{2,}/)
   .map((p) => p.replace(/\*\*/g, '').replace(/\s+/g, ' ').trim())
   .filter((p) => p && !p.startsWith('#'));
 const libExp = exportLibraryBySlug.get(d.slug);
+const movieData = (await import('../../data/movie.json')).default;
+const movieNames = new Set([
+  ...movieData.characters, ...movieData.planets, ...movieData.races,
+  ...movieData.technology, ...movieData.arcs,
+]);
+const inMovie = movieNames.has(d.name);
+const movieIsFirst = inMovie && (!d.firstEpisode || d.firstEpisode === 'S01E01');
 const firstEp = d.firstEpisode ? byCode.get(d.firstEpisode) : undefined;
 const lastEp = d.lastEpisode ? byCode.get(d.lastEpisode) : undefined;
 const catLabels: Record<string, string> = {
@@ -49,6 +61,9 @@ const catLabels: Record<string, string> = {
       border: 1.5px solid var(--line); border-radius: 10px; padding: 0.25rem 0.6rem; font-size: 0.88rem; background: #fff;
     }
     .ep-chips a { text-decoration: none; font-weight: 600; }
+    .face-box { margin: 0.4rem 0 1.1rem; }
+    .face-box img { width: 230px; max-width: 60vw; height: auto; border-radius: var(--radius); border: 2px solid var(--gold); display: block; }
+    .face-box figcaption { font-size: 0.85rem; color: var(--muted, #5a6a76); margin-top: 0.35rem; }
     .gate-box {
       border: 2px solid var(--gold); background: #fffaf0; border-radius: var(--radius);
       padding: 0.7rem 1rem; margin: 1rem 0; font-size: 1.02rem;
@@ -57,11 +72,26 @@ const catLabels: Record<string, string> = {
 
   <p class="meta"><a href="/library/">Library</a> · {catLabels[d.category] ?? d.category}{d.actor && <> · Played by {d.actor}</>}{d.faction && <> · {d.faction}</>}</p>
   <h1>{d.name}</h1>
+  {face && (
+    <figure class="face-box">
+      <img src={face.file} alt={face.placeholder ? `Placeholder portrait for ${d.name}` : `${d.name}${face.actor ? `, played by ${face.actor}` : ''}`} loading="lazy" />
+      <figcaption>
+        {face.placeholder
+          ? 'No cast photo for this character exists in the TVMaze data, so this is a designed placeholder.'
+          : <>{d.name}{face.actor && <>, played by {face.actor}</>}. Photo: TVMaze.</>}
+      </figcaption>
+    </figure>
+  )}
 
   <div class="fact-strip">
     <span class="fact"><span class="k">Linked episodes</span>{d.episodeCount} {d.episodeCount === 1 ? 'episode' : 'episodes'}</span>
-    {firstEp && (
+    {movieIsFirst ? (
+      <span class="fact"><span class="k">First appearance</span><a href="/movie/">The Movie: Stargate (1994)</a></span>
+    ) : firstEp && (
       <span class="fact"><span class="k">First appearance</span><a href={`/episodes/${firstEp.id}/`}>{d.firstEpisode}: {firstEp.data.title}</a></span>
+    )}
+    {inMovie && !movieIsFirst && (
+      <span class="fact"><span class="k">Also appears in</span><a href="/movie/">The Movie: Stargate (1994)</a></span>
     )}
     {lastEp && d.lastEpisode !== d.firstEpisode && (
       <span class="fact"><span class="k">Last appearance</span><a href={`/episodes/${lastEp.id}/`}>{d.lastEpisode}: {lastEp.data.title}</a></span>
@@ -75,13 +105,16 @@ const catLabels: Record<string, string> = {
   {paragraphs.map((p) => <p>{p}</p>)}
 
   {d.episodeCount === 0 && (
-    <p class="meta">No episode links are recorded for this entry in the data yet. It is kept in the library so the gap is visible, and it is hidden from the library index and search until links exist.</p>
+    <p class="meta">No episode links are recorded for this entry in the data yet. It is kept in the library so the gap is visible, and it is hidden from the library index and search until links exist.{inMovie ? ' It does appear in the 1994 film; see the film link below.' : ''}</p>
   )}
 
-  {codes.length > 0 && (
+  {(codes.length > 0 || inMovie) && (
     <section>
       <h2>Episodes</h2>
       <ul class="ep-chips">
+        {inMovie && (
+          <li><a href="/movie/">Before the series: The Movie, Stargate (1994)</a></li>
+        )}
         {codes.map((c) => {
           const ep = byCode.get(c);
           return (

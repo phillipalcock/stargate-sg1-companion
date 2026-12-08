@@ -10,11 +10,12 @@ export async function getStaticPaths() {
   );
   const seasonTotals = new Map<number, number>();
   for (const e of episodes) seasonTotals.set(e.data.season, (seasonTotals.get(e.data.season) || 0) + 1);
+  const movieEntry = { id: 'movie', data: { code: 'MOVIE', title: 'Stargate (1994 film)', image: '' } };
   return episodes.map((entry, i) => ({
     params: { code: entry.id },
     props: {
       entry,
-      prev: i > 0 ? episodes[i - 1] : null,
+      prev: i > 0 ? episodes[i - 1] : entry.data.code === 'S01E01' ? movieEntry : null,
       next: i < episodes.length - 1 ? episodes[i + 1] : null,
       seasonTotal: seasonTotals.get(entry.data.season) || 0,
       overallPos: i + 1,

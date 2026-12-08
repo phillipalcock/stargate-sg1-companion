@@ -1,0 +1,254 @@
+{
+ "adria": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206173.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206173.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Adria",
+  "actor": "Morena Baccarin",
+  "placeholder": false,
+  "localFile": "/images/characters/adria.jpg"
+ },
+ "anubis": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/135/339564.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/135/339564.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Anubis",
+  "actor": "David Palffy",
+  "placeholder": false,
+  "localFile": "/images/characters/anubis.jpg"
+ },
+ "apophis": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/69/172568.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/69/172568.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Apophis",
+  "actor": "Peter Williams",
+  "placeholder": false,
+  "localFile": "/images/characters/apophis.jpg"
+ },
+ "baal": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/63/159926.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/63/159926.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Ba'al",
+  "actor": "Cliff Simon",
+  "placeholder": false,
+  "localFile": "/images/characters/baal.jpg"
+ },
+ "bratac": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/63/159928.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/63/159928.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Master Bra'tac",
+  "actor": "Tony Amendola",
+  "placeholder": false,
+  "localFile": "/images/characters/bratac.jpg"
+ },
+ "cameron-mitchell": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/1/3033.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/1/3033.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Lt. Colonel Cameron Mitchell",
+  "actor": "Ben Browder",
+  "placeholder": false,
+  "localFile": "/images/characters/cameron-mitchell.jpg"
+ },
+ "catherine-langford": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/69/172840.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/69/172840.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Catherine Langford",
+  "actor": "Elizabeth Hoffman",
+  "placeholder": false,
+  "localFile": "/images/characters/catherine-langford.jpg"
+ },
+ "charles-kawalsky": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/69/172570.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/69/172570.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Charles Kawalsky",
+  "actor": "Jay Acovone",
+  "placeholder": false,
+  "localFile": "/images/characters/charles-kawalsky.jpg"
+ },
+ "daniel-jackson": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/1/3029.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/1/3029.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Dr. Daniel Jackson",
+  "actor": "Michael Shanks",
+  "placeholder": false,
+  "localFile": "/images/characters/daniel-jackson.jpg"
+ },
+ "george-hammond": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/1/3031.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/1/3031.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Lt. Gen. George Hammond",
+  "actor": "Don S. Davis",
+  "placeholder": false,
+  "localFile": "/images/characters/george-hammond.jpg"
+ },
+ "hank-landry": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206169.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206169.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Major General Hank Landry",
+  "actor": "Beau Bridges",
+  "placeholder": false,
+  "localFile": "/images/characters/hank-landry.jpg"
+ },
+ "harry-maybourne": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/69/173268.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/69/173268.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Col. Harry Maybourne",
+  "actor": "Tom McBeath",
+  "placeholder": false,
+  "localFile": "/images/characters/harry-maybourne.jpg"
+ },
+ "jack-oneill": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/1/3028.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/1/3028.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Jack O'Neill",
+  "actor": "Richard Dean Anderson",
+  "placeholder": false,
+  "localFile": "/images/characters/jack-oneill.jpg"
+ },
+ "jacob-carter": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/69/174609.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/69/174609.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Gen. Jacob Carter",
+  "actor": "Carmen Argenziano",
+  "placeholder": false,
+  "localFile": "/images/characters/jacob-carter.jpg"
+ },
+ "janet-fraiser": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/69/172615.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/69/172615.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Dr. Janet Fraiser",
+  "actor": "Teryl Rothery",
+  "placeholder": false,
+  "localFile": "/images/characters/janet-fraiser.jpg"
+ },
+ "jonas-quinn": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/135/339559.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/135/339559.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Jonas Quinn",
+  "actor": "Corin Nemec",
+  "placeholder": false,
+  "localFile": "/images/characters/jonas-quinn.jpg"
+ },
+ "junior": {
+  "file": "/images/characters/junior.svg",
+  "source": null,
+  "sourceKind": "designed placeholder",
+  "tvmazeCharacter": null,
+  "actor": null,
+  "placeholder": true,
+  "localFile": "/images/characters/junior.jpg"
+ },
+ "kasuf": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/69/174611.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/69/174611.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Kasuf",
+  "actor": "Erick Avari",
+  "placeholder": false,
+  "localFile": "/images/characters/kasuf.jpg"
+ },
+ "martouf": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/69/174639.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/69/174639.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Martouf",
+  "actor": "JR Bourne",
+  "placeholder": false,
+  "localFile": "/images/characters/martouf.jpg"
+ },
+ "oma-desala": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/135/339560.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/135/339560.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Oma Desala",
+  "actor": "Mel Harris",
+  "placeholder": false,
+  "localFile": "/images/characters/oma-desala.jpg"
+ },
+ "robert-kinsey": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/69/173425.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/69/173425.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Robert Kinsey",
+  "actor": "Ronny Cox",
+  "placeholder": false,
+  "localFile": "/images/characters/robert-kinsey.jpg"
+ },
+ "samantha-carter": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/1/3030.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/1/3030.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Samantha Carter",
+  "actor": "Amanda Tapping",
+  "placeholder": false,
+  "localFile": "/images/characters/samantha-carter.jpg"
+ },
+ "share": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/69/172566.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/69/172566.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Sha're",
+  "actor": "Vaitiare Bandera",
+  "placeholder": false,
+  "localFile": "/images/characters/share.jpg"
+ },
+ "skaara": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/136/341645.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/136/341645.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Skaara",
+  "actor": "Alexis Cruz",
+  "placeholder": false,
+  "localFile": "/images/characters/skaara.jpg"
+ },
+ "tealc": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/1/3032.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/1/3032.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Teal'c",
+  "actor": "Christopher Judge",
+  "placeholder": false,
+  "localFile": "/images/characters/tealc.jpg"
+ },
+ "thor": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/72/181593.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/72/181593.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Thor",
+  "actor": "Michael Shanks",
+  "placeholder": false,
+  "localFile": "/images/characters/thor.jpg"
+ },
+ "vala-mal-doran": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/395/988502.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/395/988502.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Vala Mal Doran",
+  "actor": "Claudia Black",
+  "placeholder": false,
+  "localFile": "/images/characters/vala-mal-doran.jpg"
+ },
+ "walter-harriman": {
+  "file": "https://static.tvmaze.com/uploads/images/original_untouched/69/172571.jpg",
+  "source": "https://static.tvmaze.com/uploads/images/original_untouched/69/172571.jpg",
+  "sourceKind": "character image",
+  "tvmazeCharacter": "Sgt. Walter Harriman",
+  "actor": "Gary Jones",
+  "placeholder": false,
+  "localFile": "/images/characters/walter-harriman.jpg"
+ }
+}

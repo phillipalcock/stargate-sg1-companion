@@ -3,7 +3,7 @@
 // missing questions data, or the fixed arc-name regression.
 // WARNS loudly on: truncated plots in the source data, and library entries
 // with zero episode links (suppressed from public pages until linked).
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildAiPrompts, assemblePromptInput, cleanPlotParagraphs } from '../src/lib/prompts.mjs';
@@ -177,6 +177,109 @@ try {
   if (noExplained.length) warns.push(`EXPLAINED PLOT: episodes with no explained version or an untitled part: ${noExplained.join(', ')}`);
 } catch (e) {
   warns.push(`explained plot validation failed: ${e.message}`);
+}
+
+// ---- Goa'uld language coverage ----
+try {
+  const gdir = path.join(root, 'src', 'data', 'goauld');
+  const gfiles = new Map();
+  if (existsSync(gdir)) {
+    for (const name of readdirSync(gdir)) {
+      if (!name.endsWith('.json')) continue;
+      const g = JSON.parse(readFileSync(path.join(gdir, name), 'utf8'));
+      if (g.code) gfiles.set(g.code, g);
+    }
+  }
+  let withLines = 0, checkedNone = 0, unchecked = 0, totalLines = 0, translated = 0, noTranslation = 0;
+  const uncheckedCodes = [];
+  for (const e of [...exp.episodes.map((x) => x.code), 'MOVIE']) {
+    const g = gfiles.get(e);
+    if (!g || !g.checked) { unchecked++; uncheckedCodes.push(e); continue; }
+    if (Array.isArray(g.lines) && g.lines.length > 0) {
+      withLines++;
+      totalLines += g.lines.length;
+      for (const l of g.lines) { if (l.translation) translated++; else noTranslation++; }
+    } else checkedNone++;
+  }
+  console.log(`Goa'uld: ${withLines} units with lines (${totalLines} lines: ${translated} with a sourced translation, ${noTranslation} with no published translation), ${checkedNone} checked with none spoken, ${unchecked} not yet checked.`);
+  const s1 = gfiles.get('S01E01');
+  if (!s1 || !Array.isArray(s1.lines) || s1.lines.length < 20) warns.push('GOAULD: S01E01 must carry its complete verified line set (at least 20 lines).');
+  if (unchecked > 0) warns.push(`GOAULD: ${unchecked} units not yet checked: ${uncheckedCodes.slice(0, 12).join(', ')}${uncheckedCodes.length > 12 ? ', ...' : ''}`);
+} catch (e) {
+  warns.push(`goauld validation failed: ${e.message}`);
+}
+
+// ---- The Movie (1994 film, reported separately from the 213) ----
+{
+  const movie = JSON.parse(readFileSync(path.join(root, 'src/data/movie.json'), 'utf8'));
+  const fm = {
+    code: 'MOVIE', characters: movie.characters, planet: movie.planets,
+    races: movie.races, technology: movie.technology, arc: movie.arcs,
+  };
+  const ep = {
+    code: 'MOVIE', title: movie.title, summary: movie.summary, longPlot: movie.longPlot,
+    quotes: movie.quotes, trivia: movie.trivia.join('\n'),
+    guestCast: movie.cast.map((c) => ({ character: c.character, actor: c.actor })),
+  };
+  const libByNameM = new Map((exp.library || []).map((l) => [l.name, l]));
+  const libBySlugM = new Map((exp.library || []).map((l) => [l.slug, l]));
+  const input = assemblePromptInput({
+    fm, ep, questions: questions['MOVIE'] || [], libByName: libByNameM, libBySlug: libBySlugM, countsBySlug: new Map(), context: 'site',
+  });
+  input.plotParagraphs = cleanPlotParagraphs(movie.longPlot);
+  const explained = buildExplainedPlot(input, (name) => libByNameM.get(name) || null);
+  const ai = buildAiPrompts(input);
+  const problems = [];
+  if (!explained || explained.parts.length < 4) problems.push('explained plot missing or too short');
+  if (!ai.scene.prompt) problems.push('no scene prompt');
+  if (ai.characters.length < 1) problems.push('no character prompts');
+  if (!ai.map || !ai.map.prompt) problems.push('no map prompt');
+  else if (!ai.map.prompt.includes('gate address')) problems.push('map prompt does not use the gate address');
+  if (!ai.notebook || !ai.notebook.prompt) problems.push('no NotebookLM deck prompt');
+  if (!ai.audio.prompt || !ai.video.prompt) problems.push('audio or video overview prompt missing');
+  if (!ai.shorts.recap.prompt || !ai.shorts.moment.prompt) problems.push('shorts pack incomplete');
+  if ((questions['MOVIE'] || []).length !== 3) problems.push('study questions are not 3');
+  if (movie.quotes.length < 3) problems.push('fewer than 3 verified quotes');
+  if (problems.length > 0) warns.push(`Movie: ${problems.join('; ')}`);
+  console.log(
+    `Movie: Stargate (1994) covered separately from the 213 episodes: ${explained ? explained.parts.length : 0} explained parts, ` +
+    `${ai.characters.length} character prompts, ${movie.quotes.length} quotes, ${movie.trivia.length} trivia items.`
+  );
+}
+
+// Character faces: every character library entry must have an image file.
+try {
+  const faces = JSON.parse(readFileSync(path.join(root, 'src', 'data', 'character-faces.json'), 'utf8'));
+  const charSlugs = [];
+  const libDir2 = path.join(root, 'src', 'content', 'library');
+  for (const name of readdirSync(libDir2)) {
+    if (!name.endsWith('.md')) continue;
+    const text = readFileSync(path.join(libDir2, name), 'utf8');
+    if (/^category:\s*"?character"?/m.test(text)) {
+      const m = text.match(/^slug:\s*"?([^"\n]+)"?/m);
+      if (m) charSlugs.push(m[1].trim());
+    }
+  }
+  let real = 0, ph = 0;
+  const missingFaces = [];
+  for (const slug of charSlugs) {
+    const f = faces[slug];
+    if (!f) { missingFaces.push(slug); continue; }
+    if (f.placeholder) {
+      if (!f.file || !existsSync(path.join(root, 'public', f.file))) { missingFaces.push(slug); continue; }
+      ph++;
+    } else {
+      // Real faces are served from their recorded TVMaze source URL, the
+      // same way episode stills are served; the downloaded master stays in
+      // the working tree at localFile.
+      if (!f.file || !/^https:\/\/static\.tvmaze\.com\//.test(f.file) || !f.source) { missingFaces.push(slug); continue; }
+      real++;
+    }
+  }
+  console.log(`Character faces: ${real} real TVMaze faces and ${ph} designed placeholder(s) across ${charSlugs.length} character entries.`);
+  if (missingFaces.length) warns.push(`CHARACTER FACES: entries with no face image file: ${missingFaces.join(', ')}`);
+} catch (e) {
+  warns.push(`character faces validation failed: ${e.message}`);
 }
 
 console.log(`Transcripts: ${direct} direct transcript links and ${fb} episode page fallbacks across ${exp.episodes.length} episodes (Stargate Wiki).`);

@@ -11,6 +11,10 @@ import { computeTimings, fmtClock } from '../lib/timings.mjs';
 // @ts-ignore plain JS explained plot generator shared with the downloads script
 import { buildExplainedPlot } from '../lib/explained.mjs';
 import transcriptsData from '../data/transcripts.json';
+import facesData from '../data/character-faces.json';
+
+const faceForSlug = (slug?: string | null) =>
+  slug ? (facesData as Record<string, { file: string; placeholder: boolean }>)[slug] || null : null;
 
 const timingOverrideModules = import.meta.glob('/src/data/timings/*.json', { eager: true });
 
@@ -26,7 +30,11 @@ interface Props {
 }
 const { entry, prev, next, libraryIndex, seasonTotal, overallPos, overallTotal } = Astro.props;
 const d = entry.data;
-const ep = exportByCode.get(d.code);
+const isMovie = d.code === 'MOVIE';
+const movieData: any = isMovie ? (await import('../data/movie.json')).default : null;
+const unitHref = (u: any) => (u && u.id === 'movie' ? '/movie/' : `/episodes/${u.id}/`);
+const prevLabel = prev && prev.id === 'movie' ? 'Before the series' : 'Previous episode';
+const ep = (Astro.props as any).epOverride ?? exportByCode.get(d.code);
 const summary = ep?.summary || ep?.wikiSynopsis || '';
 const plot = cleanPlot(ep?.longPlot || '');
 const guests = ep ? curatedGuestCast(ep) : [];
@@ -123,6 +131,11 @@ for (let i = 0; i < plot.paragraphs.length; i += CHUNK) plotChunks.push(plot.par
 const timingOverride = (timingOverrideModules[`/src/data/timings/${d.code}.json`] as any)?.default || null;
 const timings = computeTimings(plot.paragraphs, d.runtime, timingOverride);
 const transcript = (transcriptsData as Record<string, { url: string; fallback?: string }>)[d.code] || null;
+
+const goauldModules = import.meta.glob('../data/goauld/*.json', { eager: true, import: 'default' }) as Record<string, any>;
+const goauld: any = (Object.values(goauldModules).find((m: any) => m && m.code === d.code) as any) || null;
+const goauldLines: any[] = goauld && Array.isArray(goauld.lines) ? goauld.lines : [];
+const goauldForChunk = (n: number) => goauldLines.filter((l: any) => l.chunk === n);
 // Explained plot: Phil's template (titled parts, sub-headings, labelled
 // bullets, first-use definitions and character introductions), generated
 // from the same data. The Original plot view keeps the raw chunks.
@@ -190,6 +203,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
     border: 1.5px solid var(--line); border-radius: var(--radius);
     padding: 0.4rem 1rem 0.8rem; margin: 0.7rem 0; background: #fff;
   }
+  .chip-face { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; vertical-align: -6px; margin-right: 0.3rem; border: 1px solid var(--gold); }
   .plot-note { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--horizon); border-radius: 0.5rem; padding: 0.6rem 0.8rem; font-size: 0.94rem; }
   .time-chip { display: inline-block; margin-left: 0.45rem; background: #ffe9a8; border: 1px solid #b97f06; color: #4a3200; font-weight: 700; font-size: 0.8rem; border-radius: 999px; padding: 0.05rem 0.55rem; white-space: nowrap; }
   .plot-view-toggle { display: flex; gap: 0.5rem; margin: 0.6rem 0 0.9rem; }
@@ -319,37 +333,81 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   #hl-bar .hl-speed-label { font-size: 0.82rem; font-weight: 700; min-width: 4.6rem; text-align: center; }
   #hl-bar .hl-now { font-size: 0.85rem; font-weight: 800; color: #ffd75e; max-width: 12rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   body.hl-on #to-top { bottom: 5.6rem; }
+  .movie-banner { background: #fdf3d7; border: 1.5px solid var(--gold); border-radius: 10px; padding: 0.7rem 1rem; font-weight: 600; }
+  .movie-banner a { font-weight: 800; }
+  .film-card { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; background: #16222e; color: #fff; border-radius: 10px; padding: 2.2rem 1rem; }
+  .film-card .fc-ring { width: 74px; height: 74px; border: 5px solid var(--gold); border-radius: 50%; box-shadow: inset 0 0 0 4px #2c4256; }
+  .film-card .fc-title { font-size: 1.9rem; font-weight: 800; letter-spacing: 0.35em; }
+  .film-card .fc-sub { color: #ffd75e; font-weight: 700; }
+  .vs-box ul { margin: 0.3rem 0 0.5rem; padding-left: 1.2rem; }
+  .goa-callout { border-left: 4px solid var(--gold); background: #fffaf0; border-radius: 0 8px 8px 0; padding: 0.55rem 0.8rem; margin: 0.7rem 0 0.2rem; }
+  .goa-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: #8a5c07; }
+  .goa-text { font-weight: 700; margin: 0.15rem 0; }
+  .goa-meta { margin: 0.1rem 0; color: var(--muted, #5a6a76); font-size: 0.92rem; }
+  .goa-list { padding-left: 1.3rem; }
+  .goa-list li { margin: 0.7rem 0; }
+  .goa-list .goa-text { font-size: 1.02rem; }
+  .goa-note { margin: 0.15rem 0; font-size: 0.92rem; }
+  .goa-src { margin: 0.1rem 0; font-size: 0.8rem; color: var(--muted, #5a6a76); }
+  .vs-box li { margin: 0.3rem 0; }
   #hl-btn[aria-pressed="true"] { background: var(--horizon); border-color: var(--horizon); color: #fff; }
 </style>
 
-<nav class="crumbs" aria-label="Breadcrumb">
-  <a href="/episodes/">Episodes</a> &rsaquo;
-  <a href={`/episodes/#season-${d.season}`}>Season {d.season}</a> &rsaquo;
-  <span>{d.code}</span>
-</nav>
+{isMovie ? (
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/episodes/">Episodes</a> &rsaquo;
+    <a href="/episodes/#before-the-series">Before the series</a> &rsaquo;
+    <span>The Movie</span>
+  </nav>
+) : (
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/episodes/">Episodes</a> &rsaquo;
+    <a href={`/episodes/#season-${d.season}`}>Season {d.season}</a> &rsaquo;
+    <span>{d.code}</span>
+  </nav>
+)}
 
-<h1 class="ep-title">{d.code}: {d.title}</h1>
-<p class="meta">
-  Season {d.season}, Episode {d.episode} · First aired {humanDate(d.airDate)}
-  {d.runtime > 0 && <> · {d.runtime} minutes</>}
-  {d.tvmazeRating > 0 && <> · TVMaze rating {d.tvmazeRating} / 10</>}
-</p>
+{isMovie ? (
+  <>
+    <h1 class="ep-title">Stargate: the 1994 film</h1>
+    <p class="meta">
+      The Movie · Before the series · Released {humanDate(d.airDate)}
+      {d.runtime > 0 && <> · {d.runtime} minutes</>}
+    </p>
+  </>
+) : (
+  <>
+    <h1 class="ep-title">{d.code}: {d.title}</h1>
+    <p class="meta">
+      Season {d.season}, Episode {d.episode} · First aired {humanDate(d.airDate)}
+      {d.runtime > 0 && <> · {d.runtime} minutes</>}
+      {d.tvmazeRating > 0 && <> · TVMaze rating {d.tvmazeRating} / 10</>}
+    </p>
+  </>
+)}
 
-<div class="progress-strip" role="img" aria-label={`Episode ${d.episode} of ${seasonTotal} in Season ${d.season}, ${seasonPct} percent through the season`}>
-  <p>Episode {d.episode} of {seasonTotal} in Season {d.season} <span class="sub">· Episode {overallPos} of {overallTotal} overall</span></p>
-  <div class="bar"><div class="fill" style={`width:${seasonPct}%`}></div></div>
-</div>
+{isMovie ? (
+  <div class="progress-strip" role="img" aria-label="The 1994 film comes before all 213 episodes of the series">
+    <p>Before the series <span class="sub">· the 1994 film comes before all {overallTotal} episodes</span></p>
+    <div class="bar"><div class="fill" style="width:100%"></div></div>
+  </div>
+) : (
+  <div class="progress-strip" role="img" aria-label={`Episode ${d.episode} of ${seasonTotal} in Season ${d.season}, ${seasonPct} percent through the season`}>
+    <p>Episode {d.episode} of {seasonTotal} in Season {d.season} <span class="sub">· Episode {overallPos} of {overallTotal} overall</span></p>
+    <div class="bar"><div class="fill" style={`width:${seasonPct}%`}></div></div>
+  </div>
+)}
 
 {(prev || next) && (
   <div class="pn-cards focus-hide">
     {prev
-      ? <a class="pn-card" href={`/episodes/${prev.id}/`}>
+      ? <a class="pn-card" href={unitHref(prev)}>
           {prev.data.image && <img src={prev.data.image} alt="" loading="lazy" />}
-          <span><span class="dir">Previous episode</span><span class="ttl">{prev.data.code}: {prev.data.title}</span></span>
+          <span><span class="dir">{prevLabel}</span><span class="ttl">{prev.data.code}: {prev.data.title}</span></span>
         </a>
-      : <span class="pn-card empty"><span><span class="dir">Previous episode</span><span class="ttl">This is where the series begins</span></span></span>}
+      : <span class="pn-card empty"><span><span class="dir">{prevLabel}</span><span class="ttl">{isMovie ? "This is where the story begins" : "This is where the series begins"}</span></span></span>}
     {next
-      ? <a class="pn-card" href={`/episodes/${next.id}/`}>
+      ? <a class="pn-card" href={unitHref(next)}>
           {next.data.image && <img src={next.data.image} alt="" loading="lazy" />}
           <span><span class="dir">Next episode</span><span class="ttl">{next.data.code}: {next.data.title}</span></span>
         </a>
@@ -360,7 +418,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
 <div class="focus-row">
   <button class="btn" id="focus-btn" type="button" aria-pressed="false">Focus mode: just the story</button>
   <button class="btn" id="hl-btn" type="button" aria-pressed="false">Highlight reading: track word by word</button>
-  <a class="btn btn-gold" href={`/downloads/episodes/${d.code}.md`} download>Download this episode (.md)</a>
+  <a class="btn btn-gold" href={`/downloads/episodes/${d.code}.md`} download>{isMovie ? "Download the film sheet (.md)" : "Download this episode (.md)"}</a>
   <span class="meta">Free study sheet for your notes app.</span>
 </div>
 
@@ -401,6 +459,21 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   </figure>
 )}
 
+{isMovie && (
+  <figure class="still-fig">
+    <div class="film-card" role="img" aria-label="Stargate, the 1994 film">
+      <span class="fc-ring" aria-hidden="true"></span>
+      <span class="fc-title">STARGATE</span>
+      <span class="fc-sub">The 1994 film · Before the series</span>
+    </div>
+    <figcaption>No still is used for the film; this card stands in for one.</figcaption>
+  </figure>
+)}
+
+{d.code === 'S01E01' && (
+  <p class="movie-banner">New here? <a href="/movie/">Start with the movie</a>: the 1994 film Stargate comes before this episode and sets up everything that follows.</p>
+)}
+
 <section id="summary">
   <h2>Summary</h2>
   <p>{summary}</p>
@@ -410,6 +483,16 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   <aside class="why">
     <h2>Why this episode matters</h2>
     <p>{why}</p>
+  </aside>
+)}
+
+{isMovie && movieData && movieData.vsSeries && movieData.vsSeries.length > 0 && (
+  <aside class="why vs-box">
+    <h2>Movie vs series: what changed</h2>
+    <ul>
+      {movieData.vsSeries.map((v: string) => <li>{v}</li>)}
+    </ul>
+    <p>Next step: <a href="/episodes/s01e01/">Children of the Gods</a> retells this film as its opening backstory. See its Explained plot, Part 1.</p>
   </aside>
 )}
 
@@ -460,6 +543,13 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
                 </ul>
               </>
             ))}
+            {goauldForChunk(i + 1).map((l: any) => (
+              <aside class="goa-callout">
+                <span class="goa-tag">In Goa'uld</span>
+                <p class="goa-text">&ldquo;{l.text}&rdquo;</p>
+                <p class="goa-meta">{l.speaker} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</p>
+              </aside>
+            ))}
           </div>
         </details>
       ))}
@@ -473,6 +563,13 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
           {chunk.map((p, j) => (
             <p><span class="para-time">~{fmtClock(timings.paraStart[i * CHUNK + j])}</span>{p}</p>
           ))}
+          {goauldForChunk(i + 1).map((l: any) => (
+            <aside class="goa-callout">
+              <span class="goa-tag">In Goa'uld</span>
+              <p class="goa-text">&ldquo;{l.text}&rdquo;</p>
+              <p class="goa-meta">{l.speaker} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</p>
+            </aside>
+          ))}
         </div>
       </details>
     ))}
@@ -481,6 +578,36 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
     <p class="src">Note: the plot text in the source data for this episode is incomplete, so it is shown here to its last complete sentence.</p>
   )}
 </section>
+
+{goauld && (
+  <section id="goauld">
+    <h2>Goa'uld in this {isMovie ? 'film' : 'episode'}</h2>
+    {goauldLines.length > 0 ? (
+      <>
+        <p class="meta">Every line of Goa'uld spoken in this {isMovie ? 'film' : 'episode'}, in order, with its translation where a source gives one. Lines with no sourced translation are marked as such; nothing is guessed.</p>
+        <ol class="goa-list">
+          {goauldLines.map((l: any) => (
+            <li>
+              <p class="goa-text">&ldquo;{l.text}&rdquo;</p>
+              <p class="goa-meta">
+                {l.speaker}
+                {l.scene && <> · {l.scene}</>}
+                {!l.scene && l.chunk && <> · Plot part {l.chunk}</>}
+                {' · '}
+                {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}
+                {l.translatedInEpisode && <> (translated in the episode itself)</>}
+              </p>
+              {l.note && <p class="goa-note">{l.note}</p>}
+              <p class="goa-src">Source: {l.source}</p>
+            </li>
+          ))}
+        </ol>
+      </>
+    ) : (
+      <p>{goauld.note || `No Goa'uld is spoken in this ${isMovie ? 'film' : 'episode'}. Checked against: ${(goauld.sourcesChecked || []).join('; ')}.`}</p>
+    )}
+  </section>
+)}
 
 {quotes.length > 0 && (
   <section id="quotes" class="focus-hide">
@@ -515,6 +642,9 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
       <ul class="chips">
         {g.items.map((it) => (
           <li>
+            {g.label === 'Characters' && !isMovie && it.info && faceForSlug(it.info.slug) && (
+              <img class="chip-face" src={faceForSlug(it.info.slug)!.file} alt="" loading="lazy" />
+            )}
             {it.info ? <a href={`/library/${it.info.slug}/`}>{it.name}</a> : it.name}
           </li>
         ))}
@@ -583,7 +713,12 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
 
   {aiPrompts.characters.map((c: any, i: number) => (
     <details class="ai-card">
-      <summary>{c.label} <span class="tool-tag">Nano Banana Pro</span></summary>
+      <summary>
+        {c.kind === 'character' && !isMovie && faceForSlug(libFor(c.name)?.slug) && (
+          <img class="chip-face" src={faceForSlug(libFor(c.name)?.slug)!.file} alt="" loading="lazy" />
+        )}
+        {c.label} <span class="tool-tag">Nano Banana Pro</span>
+      </summary>
       <p class="prompt-text" id={`ai-prompt-char-${i}`}>{c.prompt}</p>
       <button class="btn copy-btn" type="button" data-copy={`ai-prompt-char-${i}`}>Copy prompt</button>
     </details>
@@ -648,13 +783,13 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
 {(prev || next) && (
   <div class="pn-cards focus-hide">
     {prev
-      ? <a class="pn-card" href={`/episodes/${prev.id}/`}>
+      ? <a class="pn-card" href={unitHref(prev)}>
           {prev.data.image && <img src={prev.data.image} alt="" loading="lazy" />}
-          <span><span class="dir">Previous episode</span><span class="ttl">{prev.data.code}: {prev.data.title}</span></span>
+          <span><span class="dir">{prevLabel}</span><span class="ttl">{prev.data.code}: {prev.data.title}</span></span>
         </a>
-      : <span class="pn-card empty"><span><span class="dir">Previous episode</span><span class="ttl">This is where the series begins</span></span></span>}
+      : <span class="pn-card empty"><span><span class="dir">{prevLabel}</span><span class="ttl">{isMovie ? "This is where the story begins" : "This is where the series begins"}</span></span></span>}
     {next
-      ? <a class="pn-card" href={`/episodes/${next.id}/`}>
+      ? <a class="pn-card" href={unitHref(next)}>
           {next.data.image && <img src={next.data.image} alt="" loading="lazy" />}
           <span><span class="dir">Next episode</span><span class="ttl">{next.data.code}: {next.data.title}</span></span>
         </a>
@@ -664,7 +799,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
 
 {next && (
   <div class="next-big focus-hide">
-    <a class="btn btn-primary" href={`/episodes/${next.id}/`}>Next episode: {next.data.code} {next.data.title}</a>
+    <a class="btn btn-primary" href={unitHref(next)}>Next episode: {next.data.code} {next.data.title}</a>
   </div>
 )}
 {!next && <p class="src" style="text-align:center">You have reached the final episode of the series.</p>}

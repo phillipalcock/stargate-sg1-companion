@@ -1,5 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
+import facesData from '../../data/character-faces.json';
+
+const faceFor = (slug: string) => (facesData as Record<string, { file: string; placeholder: boolean }>)[slug] || null;
 import Base from '../../layouts/Base.astro';
 
 const library = await getCollection('library');
@@ -71,11 +74,13 @@ const epWord = (n: number) => (n === 1 ? 'episode' : 'episodes');
     }
     .prof:hover { background: var(--mist); color: var(--ink); }
     .prof .nm { font-weight: 800; font-size: 1.02rem; }
+    .prof-face { width: 64px; height: 64px; object-fit: cover; border-radius: 50%; border: 2px solid var(--gold); }
+    .row-face { width: 28px; height: 28px; object-fit: cover; border-radius: 50%; vertical-align: -8px; margin-right: 0.15rem; }
     .prof .meta { font-size: 0.85rem; }
     .entry-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 0.45rem 1.2rem; }
-    .entry-row { display: flex; justify-content: space-between; gap: 0.6rem; padding: 0.28rem 0.2rem; border-bottom: 1px solid var(--mist-2); }
+    .entry-row { display: flex; justify-content: flex-start; align-items: center; gap: 0.6rem; padding: 0.28rem 0.2rem; border-bottom: 1px solid var(--mist-2); }
     .entry-row a { font-weight: 600; text-decoration: none; }
-    .entry-row .n { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
+    .entry-row .n { color: var(--muted); font-size: 0.85rem; white-space: nowrap; margin-left: auto; }
     .cat-note { font-size: 0.9rem; color: var(--muted); margin: 0.2rem 0 0.6rem; }
   </style>
 
@@ -108,6 +113,7 @@ const epWord = (n: number) => (n === 1 ? 'episode' : 'episodes');
             <div class="prof-cards">
               {topCharacters.map((e) => (
                 <a class="prof lib-entry" href={`/library/${e.data.slug}/`} data-name={e.data.name.toLowerCase()}>
+                  {faceFor(e.data.slug) && <img class="prof-face" src={faceFor(e.data.slug)!.file} alt="" loading="lazy" />}
                   <span class="nm">{e.data.name}</span>
                   {e.data.actor && <span class="meta">Played by {e.data.actor}</span>}
                   <span class="meta">{e.data.episodeCount} {epWord(e.data.episodeCount)} · {e.data.firstEpisode} to {e.data.lastEpisode}</span>
@@ -120,6 +126,7 @@ const epWord = (n: number) => (n === 1 ? 'episode' : 'episodes');
         <div class="entry-grid">
           {entries.map((e) => (
             <div class="entry-row lib-entry" data-name={e.data.name.toLowerCase()}>
+              {c === 'character' && faceFor(e.data.slug) && <img class="row-face" src={faceFor(e.data.slug)!.file} alt="" loading="lazy" />}
               <a href={`/library/${e.data.slug}/`}>{e.data.name}</a>
               <span class="n">{e.data.episodeCount} {epWord(e.data.episodeCount)}</span>
             </div>

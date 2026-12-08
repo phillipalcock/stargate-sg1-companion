@@ -40,6 +40,7 @@ for (const name of readdirSync(libDir)) {
   if (!fm.episodeCount || fm.episodeCount === 0) continue;
   index.push({ t: fm.name, k: fm.category, u: `/library/${fm.slug}/` });
 }
+index.push({ t: 'Stargate: the 1994 film (The Movie)', k: 'The Movie', u: '/movie/' });
 index.sort((a, b) => a.t.localeCompare(b.t));
 writeFileSync(path.join(root, 'public', 'search-index.json'), JSON.stringify(index));
 console.log(`Search index generated: ${index.length} entries.`);

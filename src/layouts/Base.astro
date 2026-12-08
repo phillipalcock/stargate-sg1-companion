@@ -8,7 +8,7 @@ interface Props {
 }
 const { title, description, image, jsonLd, progressBar } = Astro.props;
 const fullTitle = `${title} · The Stargate SG-1 Companion`;
-const desc = description || 'A free episode by episode study companion for Stargate SG-1: plots, characters, planets, quotes, study questions and downloadable Markdown study sheets for all 213 episodes.';
+const desc = description || 'A free episode by episode study companion for Stargate SG-1: plots, characters, planets, quotes, study questions and downloadable Markdown study sheets for all 213 episodes plus the original movie.';
 const ogImage = image || '';
 ---
 
@@ -205,7 +205,7 @@ const ogImage = image || '';
       <div class="footer-in">
         <div>
           <h3>The Companion</h3>
-          <p>A personal study companion for Stargate SG-1. All 213 episodes, in order, with free Markdown study sheets to take into your own notes app.</p>
+          <p>A personal study companion for Stargate SG-1. All 213 episodes plus the original 1994 movie, in order, with free Markdown study sheets to take into your own notes app.</p>
         </div>
         <div>
           <h3>Explore</h3>
@@ -222,6 +222,7 @@ const ogImage = image || '';
           <ul>
             <li>Episode facts and stills: <a href="https://www.tvmaze.com/shows/204/stargate-sg1">TVMaze</a></li>
             <li>Transcripts: <a href="https://stargate.fandom.com/wiki/Stargate_SG-1">Stargate Wiki (SGCommand)</a>, linked per episode</li>
+            <li>Character portraits: TVMaze cast data; one character has a designed placeholder where TVMaze has no cast photo</li>
             <li>Plots, quotes and trivia: <a href="https://stargate.fandom.com/wiki/Stargate_SG-1">Stargate Wiki</a></li>
             <li>Study questions are written for this site. Summaries in the downloads are for personal study.</li>
           </ul>

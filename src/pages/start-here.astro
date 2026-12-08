@@ -52,7 +52,7 @@ const essential = episodes.filter((e) => picked.has(e.data.code));
   <h1>New to SG-1? Start here</h1>
   <p>
     Ten seasons is a lot. This page picks the 20 essential episodes, so you can taste the whole
-    series first, then go back and watch everything in order from S01E01.
+    series first, then go back and watch everything in order from the movie and S01E01.
   </p>
   <div class="criteria">
     <strong>How these 20 were chosen, from this site's own data only:</strong>
@@ -64,7 +64,21 @@ const essential = episodes.filter((e) => picked.has(e.data.code));
     </p>
   </div>
 
+  <p>
+    One more help on every episode page: a <strong>Goa'uld in this episode</strong> section collects
+    every line of Goa'uld spoken in the episode, in order, with its translation where a source
+    gives one, and the same lines are flagged inside the plot parts where they are spoken.
+  </p>
+
   <div class="path-list">
+    <article class="path-card">
+      <span class="n">0</span>
+      <div>
+        <div class="ttl"><a href="/movie/">The Movie: Stargate (1994)</a></div>
+        <div class="why">28 October 1994 · 121 minutes · The story before the series</div>
+        <div class="why">Start here first. The film introduces the Stargate, Daniel Jackson, Jack O'Neil and Abydos, and Children of the Gods picks the story up one year later.</div>
+      </div>
+    </article>
     {essential.map((e, i) => {
       const exp = exportByCode.get(e.data.code);
       const oneLine = exp ? firstSentence(exp.summary || '') : '';
