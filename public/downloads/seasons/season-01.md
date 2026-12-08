@@ -461,6 +461,10 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Children_of_t
 
 - During that time, Sam meets Daniel for the first time with the two quickly forming a strong friendship.
 
+> **Major line** [~30:52, subtitle time] **Samantha Carter (Amanda Tapping):** "It took us 15 years and three supercomputers to MacGyver a system for the gate on Earth."
+
+> Found in the S01E01 audit scan for speaking beats the plot skips: para 41 covers the greetings but not this. At the Abydos gate, Carter explains the Dial-Home Device ('This is how they controlled it', 30:52) and how crude Earth's workaround was by comparison, then gets happily distracted by the device itself ('Look how small it is') until Jack calls her back. It is her expertise, and her delight in the technology, in one beat.
+
 **Part 12 of 23: On Abydos · ~34:55 to ~38:34**
 
 - **Daniel:** leads O'Neill (Richard Dean Anderson), Kawalsky (Jay Acovone) and Carter (Carmen Argenziano) to a large cavernous room that has innumerable hieroglyphs on the walls.
@@ -472,6 +476,12 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Children_of_t
 - Suddenly, the Abydos Stargate opens, causing everyone to run for cover and hide while a few of the Abydonians along with some members of the SGC teams prepare themselves for battle.
 
 - As the wormhole appears, **Jaffa** (Humans genetically altered to carry larval Goa'uld (Marilyn Chin), serving as the System Lords' armies and incubators) Serpent Guard (Janette Devries)s emerge, firing staff weapon blasts which kill numerous Abydonians.
+
+> **Major line** [~37:33, subtitle time] **Samantha Carter (Amanda Tapping):** "All the coordinates could have changed."
+
+> Flagged by Phil at about 37:33: Carter makes the point the plot text skips. Daniel has just shown the cartouche map, and Carter objects from her own work: her team tried hundreds of symbol permutations from Earth and none worked. Then she solves it herself at 37:12: 'But couldn't the planets change? I mean, drift apart or something like that to throw this map off?' Daniel tells her, 'I knew I'd like you,' and Carter completes the deduction by 37:33: with the expanding universe, in the thousands of years since the gates were built, all the coordinates could have changed. Abydos still works only because it is the closest planet to Earth, and the drift can be corrected. Without her point, the map is useless and the gate goes nowhere new.
+
+> **Character moment** [~37:33, subtitle time] **Samantha Carter (Amanda Tapping):** This sets up Carter as the team's scientist in fact, not just in rank: presented with Daniel's discovery, she is the one who finds the flaw in it and the fix in the same breath, out-reasoning the room on astrophysics while claiming to know nothing about it. Her deduction is what turns one gate address into a galaxy.
 
 **Part 13 of 23: Captured · ~38:34 to ~41:40**
 
@@ -719,6 +729,10 @@ It looks like it's going to be a tense stand-off with neither side giving in unt
 
 As everyone greets each other, Jack (Richard Dean Anderson) tells Daniel what happened on Earth with Daniel stating that the beings didn't come through this Stargate.
 
+> **Major line** [~30:52, subtitle time] **Samantha Carter (Amanda Tapping):** "It took us 15 years and three supercomputers to MacGyver a system for the gate on Earth."
+
+> Found in the S01E01 audit scan for speaking beats the plot skips: para 41 covers the greetings but not this. At the Abydos gate, Carter explains the Dial-Home Device ('This is how they controlled it', 30:52) and how crude Earth's workaround was by comparison, then gets happily distracted by the device itself ('Look how small it is') until Jack calls her back. It is her expertise, and her delight in the technology, in one beat.
+
 As they wait for a raging sandstorm to pass, the group settle down for an evening meal.
 
 During that time, Sam meets Daniel for the first time with the two quickly forming a strong friendship.
@@ -726,6 +740,12 @@ During that time, Sam meets Daniel for the first time with the two quickly formi
 **Plot part 12 of 23 · ~34:55 to ~38:34**
 
 Daniel (Michael Shanks) leads O'Neill (Richard Dean Anderson), Kawalsky (Jay Acovone) and Carter (Carmen Argenziano) to a large cavernous room that has innumerable hieroglyphs on the walls. The archaeologist reveals that he believes that the hieroglyphs of the cartouche match the various symbols on the Stargate, leading him to believe that the walls are actually a map of the coordinates of a vast network of Stargates across the Milky Way with Jack realizing that the Stargate can go to other places in the galaxy.
+
+> **Major line** [~37:33, subtitle time] **Samantha Carter (Amanda Tapping):** "All the coordinates could have changed."
+
+> Flagged by Phil at about 37:33: Carter makes the point the plot text skips. Daniel has just shown the cartouche map, and Carter objects from her own work: her team tried hundreds of symbol permutations from Earth and none worked. Then she solves it herself at 37:12: 'But couldn't the planets change? I mean, drift apart or something like that to throw this map off?' Daniel tells her, 'I knew I'd like you,' and Carter completes the deduction by 37:33: with the expanding universe, in the thousands of years since the gates were built, all the coordinates could have changed. Abydos still works only because it is the closest planet to Earth, and the drift can be corrected. Without her point, the map is useless and the gate goes nowhere new.
+
+> **Character moment** [~37:33, subtitle time] **Samantha Carter (Amanda Tapping):** This sets up Carter as the team's scientist in fact, not just in rank: presented with Daniel's discovery, she is the one who finds the flaw in it and the fix in the same breath, out-reasoning the room on astrophysics while claiming to know nothing about it. Her deduction is what turns one gate address into a galaxy.
 
 While O'Neill and the others are gone, everyone continues celebrating with Ferretti (Brent Stait) remarking to one soldier that they've got to give Daniel credit because Sha're (Vaitiare Bandera) is one beautiful woman.
 
