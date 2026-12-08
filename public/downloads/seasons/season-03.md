@@ -179,6 +179,63 @@ At the gate, O'Neill confronts the Jaffa, first pretending to be a Goa'uld, then
 
 - **False gods, faith and religion:** He announces to the Jaffa that the Goa'uld are false gods and asks for help in fighting alongside the Tau'ri.
 
+### Goa'uld in this episode
+
+- **Hathor**: "Jaffa! Kree mel!" (Plot part 1) [~3:15, estimate]
+  Translation: No published translation
+  Note: Hathor calls to Trofsky as gunfire is heard in the pyramid, just after the symbiote is implanted in O'Neill. 'Kree' on its own is the call to attention. No published translation for the phrase as transcribed.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Hathor**: "Jaffa. Lok shak tal makka kree!" (Plot part 1) [~3:15, estimate]
+  Translation: No published translation
+  Note: Hathor gives this order to Raleigh as she leaves the cryogenics room with her Jaffa guards. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Trofsky**: "Jaffa! Chel'ets!" (Plot part 1) [~13:05, estimate]
+  Translation: No published translation
+  Note: Trofsky orders his Jaffa forward as Makepeace's rescue team fights through the corridor. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Hathor**: "Jaffa kree!" (Plot part 1) [~3:15, estimate]
+  Translation: "Jaffa, attention!"
+  Note: Hathor summons her Jaffa when she confronts Raleigh in the cryogenics room and finds her with O'Neill's tank.
+  Source: Stargate Wiki Goa'uld language page, entry: Kree
+
+- **Raleigh**: "Kel'noc shree Jaffa!" (Plot part 1) [~3:15, estimate]
+  Translation: No published translation
+  Note: Raleigh defies Hathor and declares herself Tok'ra, then says the sense in English: 'I am of the Tok'ra.' The language page lists the similar 'Kel nok shree Jaffa' as 'I am no Jaffa', but the transcript spelling is 'Kel'noc', so the line is recorded without a translation rather than assumed to be the same phrase.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Trofsky**: "Jaffa, ha'tak." (Plot part 1) [~13:05, estimate]
+  Translation: No published translation
+  Note: Trofsky gives the order at the Stargate clearing and the staff cannon towers rise and open fire. The language page lists 'Ha'tak' as 'Attack vessel, or simply attack', but here it is a spoken order in a sentence, so no full translation is recorded.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Trofsky**: "Kree! Chappa'ai!" (Plot part 1) [~27:16, estimate]
+  Translation: "Attention! Stargate!"
+  Note: Trofsky alerts his Jaffa as the Stargate begins to activate for Hammond's contact attempt.
+  Source: Stargate Wiki Goa'uld language page, entries: Kree; Chappa'ai
+
+- **O'Neill**: "Jaffa, kree!" (Plot part 2) [~51:34, estimate]
+  Translation: "Jaffa, attention!"
+  Note: O'Neill, pretending to be a Goa'uld host, calls out to Trofsky's Jaffa at the gate to buy time.
+  Source: Stargate Wiki Goa'uld language page, entry: Kree
+
+- **Trofsky**: "Kel mak, Goa'uld! Kree tak!" (Plot part 2) [~51:34, estimate]
+  Translation: No published translation
+  Note: Trofsky challenges O'Neill, who plainly does not understand him. The language page lists 'Kree tak?' as 'Is this a trick?', but that entry is a question and the transcript line ends with an exclamation, so it is not assumed to be the same line. No published translation for 'Kel mak'.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Trofsky**: "Jaffa kree, Chappa'ai!" (Plot part 2) [~51:34, estimate]
+  Translation: "Jaffa, attention, the Stargate!"
+  Note: Trofsky alerts his Jaffa as the Stargate activates behind O'Neill.
+  Source: Stargate Wiki Goa'uld language page, entries: Kree; Chappa'ai
+
+- **Bra'tac**: "Jaffa! Tal bet! Tal bet!" (Plot part 2) [~51:34, estimate]
+  Translation: No published translation
+  Note: Bra'tac orders Trofsky's surviving Jaffa to stand down after the fight at the gate, and they surrender. The language page lists 'Tal' on its own as 'Wait', but 'Tal bet' has no entry, so no full translation is recorded.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
 ### Trivia
 
 - Hathor's Jaffa came from many different Goa'uld (Serpent Guards from Apophis and Klorel, Horus Guards from Heru'ur, and others). She has obviously spent much of her time over the past year and a half gathering dissidents and defectors from Goa'uld all over the galaxy.
@@ -424,6 +481,13 @@ Afterwards, Carter and Jacob (Carmen Argenziano) visit Mark Carter in San Diego.
 ### Sidelines in this episode
 
 - **The secrecy of the program and its ethics:** In a tent, Hamner informs them of what they're doing but keeps running into brick walls with Jack and Jacob both telling him that their work is highly classified.
+
+### Goa'uld in this episode
+
+- **Seth**: "Tok'ra kree chok!" (Plot part 2) [~38:27, estimate]
+  Translation: No published translation
+  Note: Seth snarls this at Selmak in the escape tunnel when Jacob pulls his hood away, then attacks him with his ribbon device. 'Kree' on its own is the call to attention. No published translation for the phrase as transcribed.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
 
 ### Trivia
 
@@ -731,6 +795,53 @@ Under the circumstances, both Yu and Cronus (Ron Halder) agree to the treaty wit
 
 - **Diplomacy versus force:** However, Thor offers Earth a membership in the Asgard's Protected Planets Treaty as an alternative to destruction.
 
+### Goa'uld in this episode
+
+- **Cronus**: "Sholva!" (Plot part 2) [~22:37, estimate]
+  Translation: No published translation
+  Note: Cronus spits this at Teal'c in the corridor outside the Goa'uld quarters. The language page lists 'Shol'va' as 'Traitor/heretic', but the transcript spelling is 'Sholva', without the apostrophe, so the line is recorded without a translation rather than assumed to be the same word.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Teal'c**: "Onak holka shaka!" (Plot part 2) [~22:37, estimate]
+  Translation: No published translation
+  Note: Teal'c answers Cronus in Goa'uld in the corridor confrontation over the security cameras. The language page lists 'Onak' on its own as 'Goa'uld, God'. No published translation for the full line.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Cronus**: "Treena arik croonaka shol’va!" (Plot part 2) [~22:37, estimate]
+  Translation: No published translation
+  Note: Cronus replies to Teal'c before Daniel steps between them. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Teal'c**: "Kelmar tokeem." (Plot part 2) [~22:37, estimate]
+  Translation: No published translation
+  Note: Teal'c's parting line to Cronus after Cronus orders him not to show his face again. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Nirrti**: "Onak arik kree." (Plot part 2) [~22:37, estimate]
+  Translation: No published translation
+  Note: Nirrti speaks during the System Lords' opening exchange at the conference table, before the lords turn on each other. Word notes from the language page: 'Onak' is 'Goa'uld, God' and 'Kree' is the call to attention. No published translation for the full line.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Cronus**: "Koracca aseemu!" (Plot part 2) [~22:37, estimate]
+  Translation: No published translation
+  Note: Cronus answers Nirrti at the conference table. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Yu**: "Kornak kree! Keena arik Asgard!" (Plot part 2) [~22:37, estimate]
+  Translation: No published translation
+  Note: Yu thumps the table and answers the other lords. 'Kree' on its own is the call to attention. No published translation for the full line.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Cronus**: "Gonach!" (Plot part 2) [~22:37, estimate]
+  Translation: No published translation
+  Note: Cronus snaps this at O'Neill after O'Neill speaks out of turn, then storms out of the conference room. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Nirrti**: "Go'tak!" (Plot part 3) [~48:25, estimate]
+  Translation: No published translation
+  Note: Nirrti snarls this as Yu accuses her of coveting Cronus' territory, just before Yu grabs her and she vanishes. The language page lists 'Tak' on its own as 'Trick', but 'Go'tak' has no entry, so no translation is recorded.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
 ### Trivia
 
 - Cronus, Nirrti and Yu make their first appearances. Nirrti was first mentioned in Season One episode "Singularity", in which Teal'c referred to her as "he." This is perhaps probably because Goa'uld have no gender, rather they 'identify' as male or female based on their host. The Goa'uld could have occupied a male host when Teal'c last saw Nirrti.
@@ -968,6 +1079,10 @@ One of the tablets similar to the one found on PY3-948 is brought to the SGC fro
 > **Jackson:** No, the nine Goa'uld that were using them as hosts. I translated a phrase on that tablet that I thought meant attack, but when I refined the translation I realized it means to enter by infiltration.
 
 > **Jackson:** Yes.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -1213,6 +1328,13 @@ Several days later Kalan (Andrew Airlie) asks SG-1 to return to Orban, and SG-1 
 
 > **Merrin:** I am here to teach Major Carter about the reactor.
 
+### Goa'uld in this episode
+
+- **Teal'c**: "Kel mel, Daniel Jackson." (Plot part 1) [~21:27, estimate]
+  Translation: No published translation
+  Note: Teal'c greets Daniel as he enters the Orban gate room, where Daniel is uncovering the mosaic around the DHD. The language page lists 'Kel' on its own as a question word (where, when is, what) and 'Hol mel' as 'Hold your fire', but 'Kel mel' has no entry, so no translation is recorded.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
 ### Trivia
 
 - In this episode, the Naquadah generator technology is introduced for the first time.
@@ -1441,6 +1563,98 @@ After the team goes through the mirror, they are able to capture the alternate T
 > **Alternate Carter:** (annoyed) You think your being in the Air Force could have made that big a difference?
 
 > **Carter:** No. I just said it made a contribution.
+
+### Goa'uld in this episode
+
+- **AU Teal'c**: "Jaffa!" (Plot part 2) [~42:17, estimate]
+  Translation: No published translation
+  Note: The alternate Teal'c, still First Prime of Apophis, addresses his Jaffa in the alternate gate room as Apophis arrives, and the Jaffa kneel. A summons by name, recorded without a translation.
+  Source: Stargate Wiki episode transcript
+
+- **AU Teal'c**: "Jaffa!" (Plot part 2) [~42:17, estimate]
+  Translation: No published translation
+  Note: The alternate Teal'c calls his Jaffa to their feet after Apophis leaves the gate room.
+  Source: Stargate Wiki episode transcript
+
+- **AU Teal'c**: "Kree!" (Plot part 2) [~42:17, estimate]
+  Translation: "Attention!" (translated in the episode itself)
+  Note: The alternate Teal'c dismisses the Jaffa from the gate room.
+  Source: Stargate Wiki Goa'uld language page, entry: Kree; the episode itself: Daniel later explains to O'Neill that kree means attention, listen up, concentrate
+
+- **AU Teal'c**: "Kel'nok." (Plot part 2) [~42:17, estimate]
+  Translation: No published translation
+  Note: The alternate Teal'c reacts to a noise O'Neill makes to draw his attention in the corridor. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **AU Teal'c**: "Kel'noc Jaffa!" (Plot part 2) [~42:17, estimate]
+  Translation: No published translation
+  Note: The alternate Teal'c sends the remaining Jaffa off to warn the others, then follows O'Neill and Kawalsky himself. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **AU Teal'c**: "Jaffa Kree! Jaffa!" (Plot part 2) [~42:17, estimate]
+  Translation: "Jaffa, attention! Jaffa!"
+  Note: The alternate Teal'c shouts for his Jaffa as he runs into the storage closet after O'Neill and Kawalsky.
+  Source: Stargate Wiki Goa'uld language page, entry: Kree
+
+- **Teal'c**: "Kel'noc, Teal'c." (Plot part 2) [~42:17, estimate]
+  Translation: No published translation
+  Note: Teal'c greets his alternate self face to face in the storage closet. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **AU Teal'c**: "Kel'shak?" (Plot part 2) [~42:17, estimate]
+  Translation: No published translation
+  Note: The alternate Teal'c, shocked at meeting himself, asks this. The language page lists the similar 'Kel shak' as 'What, what is it, what is going on', but the transcript spelling is 'Kel'shak', so the line is recorded without a translation rather than assumed to be the same phrase.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **AU Teal'c**: "Shol'va!" (Plot part 2) [~42:17, estimate]
+  Translation: "Traitor!"
+  Note: The alternate Teal'c spits this at Teal'c after Teal'c offers to spare him if he renounces Apophis, then raises his staff weapon.
+  Source: Stargate Wiki Goa'uld language page, entry: Shol'va (Traitor/heretic)
+
+- **Teal'c**: "Jaffa, kree." (Plot part 2) [~42:17, estimate]
+  Translation: "Jaffa, attention."
+  Note: Teal'c, posing as his alternate self, addresses two Jaffa in the corridor as he leads Samantha past them as his prisoner.
+  Source: Stargate Wiki Goa'uld language page, entry: Kree
+
+- **Teal'c**: "Kel toc no." (Plot part 2) [~42:17, estimate]
+  Translation: No published translation
+  Note: Teal'c speaks to the two Jaffa before pushing Samantha down the corridor ahead of him. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Teal'c**: "Kel Apophis." (Plot part 2) [~42:17, estimate]
+  Translation: No published translation
+  Note: Teal'c announces himself as he brings Samantha before Apophis in the alternate control room. The language page lists 'Kel' on its own as a question word (where, when is, what), which does not fit this greeting, so no translation is recorded.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Teal'c**: "Kree, Jaffa!" (Plot part 2) [~42:17, estimate]
+  Translation: "Attention, Jaffa!"
+  Note: Teal'c orders the Jaffa in the control room to attend to Apophis so he can free Hammond and Samantha.
+  Source: Stargate Wiki Goa'uld language page, entry: Kree
+
+- **Teal'c**: "Jaffa! Kree ho'nel! Ho'nel, Jaffa!" (Plot part 2) [~42:17, estimate]
+  Translation: No published translation
+  Note: Teal'c shouts at the Jaffa who fires at Samantha in the gate room, distracting him while she dives through the Stargate. 'Kree' on its own is the call to attention. No published translation for the full line.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Apophis**: "Trey lan tonik." (Plot part 2) [~42:17, estimate]
+  Translation: No published translation
+  Note: The alternate Apophis gives this order as he interrogates the captured team, and a Jaffa prepares to zat Hammond. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **A Jaffa**: "Tel kol, Apophis." (Plot part 2) [~42:17, estimate]
+  Translation: No published translation
+  Note: A Jaffa runs in and bows before Apophis to report what the radar shows. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **A Jaffa**: "Kree no tel. Reenlokia!" (Plot part 2) [~42:17, estimate]
+  Translation: No published translation
+  Note: The Jaffa reports the incoming contact on the monitor. Word note from the language page: 'Reenlokia' is 'Asgard', and Daniel identifies the arrivals as Asgard moments later. No published translation for the full line.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Apophis**: "Mel nok tee!" (Plot part 2) [~42:17, estimate]
+  Translation: "Evacuate now!"
+  Note: Apophis orders the evacuation as the Asgard approach, and his Jaffa run out.
+  Source: Stargate Wiki Goa'uld language page, entry: Mel nok tee!
 
 ### Trivia
 
@@ -1677,6 +1891,18 @@ SG-1 then is able to convince Boch that the Tok'ra are not like the Goa'uld and 
 
 - **Family, loss and what the job costs:** He says his wife was killed and his son enslaved.
 
+### Goa'uld in this episode
+
+- **Aris Boch**: "Barokna." (Plot part 1) [~0:00, estimate]
+  Translation: No published translation
+  Note: Aris Boch speaks this single word in the clearing and the door of his cloaked Goa'uld cargo ship becomes visible and opens. The episode does not name the language, and the language page has no entry for it, so it is recorded as the ship's spoken command word with no translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Daniel Jackson**: "Barokna!" (Plot part 1) [~19:31, estimate]
+  Translation: No published translation
+  Note: Daniel, working through what Aris Boch said earlier, repeats the word and the ship's door slides open, confirming it as the voice command. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
 ### Trivia
 
 - This is the first episode in which the Stargate is not seen.
@@ -1911,6 +2137,10 @@ After saying goodbye, SG-1 step through the Stargate and return to Earth as Simo
 
 > (the Unas picks him up by the neck, chokes him, and throws him down to the ground)
 
+### Goa'uld in this episode
+
+The Unas serving Sokar speaks only English, in a distorted Goa'uld-like voice; no Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - When Colonel Jack O'Neill shoots the Canon, the background music sounds remarkably similar to the soundtrack later heard often during the Ori story arc.
@@ -2142,6 +2372,18 @@ In order to prevent the boys from pointlessly slaughtering themselves, the team 
 ### Sidelines in this episode
 
 - **False gods, faith and religion:** In order to prevent the boys from pointlessly slaughtering themselves, the team hatches a plot to prevent both the invasion of Earth through the SGC and to convince the boys that Apophis is a false god.
+
+### Goa'uld in this episode
+
+- **Teal'c**: "Kel vak Jaffa." (Plot part 1) [~6:42, estimate]
+  Translation: No published translation
+  Note: Teal'c speaks this to Captain Rogers in the camp tent, and Rogers at once realises SG-1 are not from another quadrant. The language page lists 'Kel' on its own as a question word (where, when is, what). No published translation for the full line.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Teal'c**: "Shel'kek." (Plot part 1) [~15:13, estimate]
+  Translation: No published translation
+  Note: Teal'c dismisses Rogers from the armoury tent, and Rogers leaves at once. The language page lists the similar 'Shal kek' as 'Dismissed', but the transcript spelling is 'Shel'kek', so the line is recorded without a translation rather than assumed to be the same phrase.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
 
 ### Trivia
 
@@ -2397,6 +2639,10 @@ In the end, Daniel forgives Teal'c and realizes his own importance in the team. 
 
 - **Science versus military thinking:** Before leaving, Daniel runs into Teal'c who attempts to apologize, but Daniel refuses to accept his apology.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - According to this episode, Dr. Daniel Jackson's birthday is July 8, and he likes Chocolate walnut cookies.
@@ -2622,6 +2868,10 @@ Having suspected her true identity, Ke'ra (Megan Leitch) steals a small amount o
 > **Jackson:** Actually I meant your people.
 
 > **Orner:** Who would give you a name like Teal'c?
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -2869,6 +3119,10 @@ TO BE CONTINUED...
 > **Martouf:** You must understand when I say that, if Selmak is still alive, he has been sent to Hell.
 
 > **Martouf:** A place of eternal suffering and damnation, from which there is no return.
+
+### Goa'uld in this episode
+
+Bynarr and Sokar speak only English, in Goa'uld voices; no Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -3141,6 +3395,10 @@ A while later, Apophis (Peter Williams) stands in Sokar's (David Palffy) power b
 
 - **Science versus military thinking:** Sam refuses to give in, and Apophis puts her back in the pit.
 
+### Goa'uld in this episode
+
+Apophis and Sokar speak only English, in Goa'uld voices; no Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode marks the death of Sokar, the fourth powerful Goa'uld who is killed by SG-1 (even if in this occasion, technically, the main credit for the killing goes to the Tok'ra). The previous were Ra, Hathor and Setesh. Apophis survives the destruction of Sokar's Ha'tak and takes control of his forces.
@@ -3391,6 +3649,10 @@ Later, the team piece together what happened while Hammond (Don S. Davis) orders
 
 > **Carter:** What?
 
+### Goa'uld in this episode
+
+The invading aliens from P3X-118 speak their own unnamed language, heard only as untransliterated orders, grunts and clicks; no Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - An alien Foothold situation of Stargate Command is a key part of "Proving Ground", and the Mimetic imaging device appears again in "Smoke and Mirrors".
@@ -3631,6 +3893,13 @@ The Tollan are for the first time immensely grateful to SG-1. Skaara returns to 
 > **Carter:** So you built that Stargate?
 
 > **Narim:** Yes.
+
+### Goa'uld in this episode
+
+- **Zipacna**: "Re'nuk'tok." (Plot part 2) [~50:04, estimate]
+  Translation: No published translation
+  Note: Zipacna speaks this single word into a small communication device straight after the Triad verdict, and the Goa'uld attack on Tollana's ion cannons begins at once. No published translation.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
 
 ### Trivia
 
@@ -3889,6 +4158,13 @@ With the implants removed and Urgo safe and sound, the team returns to Earth. Bu
 > **Jackson:** Uh, chicory.
 
 > (Teal'c takes the carafe, opens it and gulps the steaming liquid while everyone stares at him in disbelief)
+
+### Goa'uld in this episode
+
+- **Urgo**: "Kree!" (Plot part 3) [~48:25, estimate]
+  Translation: "Attention!"
+  Note: Urgo, an alien program who speaks English throughout, drops this single Goa'uld word in as an exclamation while urging Teal'c to attack Togar: 'Kree! Jump him, give him a double jaffa, go on.' His earlier lowercase use of the same word inside a rambling English sentence ('Uh, kree. Anywhere.') was not recorded as a separate line.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page, dictionary entry for Kree
 
 ### Trivia
 
@@ -4161,6 +4437,10 @@ The ending fades out on Laira holding her belly.
 
 - **Diplomacy versus force:** SG-1 visits the planet Edora to negotiate a trade deal for Naquadah.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken as a line in this episode. Teal'c uses two single Goa'uld words as nouns inside English sentences, which are not counted as lines: 'tal'pak'rye', the Chulak word for a falling star, which Daniel Jackson gives in English at once, and 'rel'tor'key' in 'You may want to wish me rel'tor'key', which Daniel answers as 'Good luck, Teal'c'.
+
 ### Trivia
 
 - Given the way that Laira is holding her stomach, it is likely the writers meant to intone that she was pregnant with Colonel Jack O'Neill's child. That a later episode was never produced/aired with a plot surrounding her pregnancy and/or O'Neill's discovery of a child may render this possibility moot. However, this possibility is briefly mentioned in the eighth-season episode "Citizen Joe".
@@ -4417,6 +4697,10 @@ Carter (Amanda Tapping), Teal'c (Christopher Judge) and Daniel (Michael Shanks) 
 
 - **Diplomacy versus force:** SG-1 goes to Tollana to negotiate a treaty with the Tollan, asking for technology to help defend Earth against the Goa'uld.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - The Stargate SG-1: Apocalypse trilogy centers around an alternate timeline where the events of this episode never occurred. Due to the machinations of the Goa'uld Hecate, SG-1 gets trapped in the wormhole for ninety-eight years before ending up in a future where, because Colonel Jack O'Neill never exposed Maybourne's operation, Earth was destroyed and has become a battleground between the Goa'uld and the Wraith. During Stargate SG-1: Insurrection, the Colonel Jack O'Neill and Major Samantha Carter of that timeline use the Time Jumper to ensure SG-1 makes it back to Earth, creating what for the
@@ -4655,6 +4939,10 @@ With Nyan's help, Teal'c (Christopher Judge) recovers to stage a dramatic rescue
 > **Carter:** Fine, the Stargate then, but that's what we came through.
 
 > **Rigar:** All four of you?
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -4922,6 +5210,23 @@ Meanwhile, SG-1 and the Jaffa are at a standoff, both sides unwilling to bow to 
 > **Monk:** Your journey has only begun.
 
 > **Monk:** When the mind is enlightened, the spirit is freed, the body matters not.
+
+### Goa'uld in this episode
+
+- **Teal'c**: "Tak'ma'tay Bra'tac." (Plot part 1) [~0:00, estimate]
+  Translation: No published translation
+  Note: Teal'c greets Bra'tac with this in the infirmary. The language page lists the similar greetings "Tek'ma'te" (friend, greeting of respect), "Tal'ma'te" (affectionate greeting, farewell) and "Tak mal tiak" (greeting, you are remembered), but none matches the transcript spelling "Tak'ma'tay", so no translation was assumed.
+  Source: Stargate Wiki episode transcript (Maternal Instinct/Transcript)
+
+- **Bra'tac**: "Kra'mel'kara." (Plot part 1) [~0:00, estimate]
+  Translation: No published translation
+  Note: Bra'tac says this single phrase to his dying apprentice Moac in the operating room, just before Moac dies. The language page has no entry for it and no published translation was found.
+  Source: Stargate Wiki episode transcript (Maternal Instinct/Transcript)
+
+- **Head Jaffa**: "Kree lo'tak." (Plot part 2) [~49:28, estimate]
+  Translation: No published translation
+  Note: The head Jaffa says this to his troops after O'Neill orders them to drop their weapons outside the temple. The language page gives "Kree" alone as attention or listen, but "lo'tak" has no entry, so the line as a whole has no published translation.
+  Source: Stargate Wiki episode transcript (Maternal Instinct/Transcript)
 
 ### Trivia
 
@@ -5191,6 +5496,10 @@ Back inside the pyramid, the skull is placed in its original position. Daniel st
 ### Sidelines in this episode
 
 - **Science versus military thinking:** Though Daniel insists that others can take Nick's place, his grandfather convinces him to let him fulfill his life's work.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode. The only non-English speech is the giant aliens' phrase "Oo ya waaling waaling wey tayil", which Rothman identifies in the episode as Mayan, meaning "The enemy of my enemy is my friend"; Daniel Jackson repeats that translation when Quetzalcoatl says the phrase again at the end.
 
 ### Trivia
 
@@ -5464,6 +5773,10 @@ TO BE CONTINUED...
 ### Sidelines in this episode
 
 - **Humanity and machines:** He encounters the Replicators who have infested the Biliskner, Thor's ship.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
