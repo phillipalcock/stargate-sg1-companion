@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="480" viewBox="0 0 400 480">
+  <rect width="400" height="480" fill="#16222e"/>
+  <circle cx="200" cy="180" r="95" fill="none" stroke="#e8a33d" stroke-width="10"/>
+  <path d="M200 118 L238 178 L162 178 Z" fill="#e8a33d"/>
+  <text x="200" y="345" font-family="Georgia, serif" font-size="64" font-weight="bold" fill="#ffffff" text-anchor="middle">J</text>
+  <text x="200" y="395" font-family="Georgia, serif" font-size="24" fill="#ffd75e" text-anchor="middle">Junior</text>
+  <text x="200" y="430" font-family="Georgia, serif" font-size="15" fill="#9db4c6" text-anchor="middle">No cast photo in the TVMaze data</text>
+</svg>
