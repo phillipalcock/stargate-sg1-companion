@@ -94,7 +94,8 @@ if (epFiles !== 213) fails.push(`Expected 213 episode content files, found ${epF
     if (fm.slug) countsBySlug.set(fm.slug, fm.episodeCount || 0);
   }
   let sceneCount = 0, charCount = 0, mapCount = 0, nbCount = 0;
-  const noScene = [], noChar = [];
+  let audioCount = 0, videoCount = 0, shortsCount = 0, hookQuoteCount = 0;
+  const noScene = [], noChar = [], noAudio = [], noVideo = [], noShorts = [];
   for (const e of exp.episodes) {
     const fm = epFmByCode.get(e.code) || {};
     const ai = buildAiPrompts(assemblePromptInput({
@@ -106,12 +107,23 @@ if (epFiles !== 213) fails.push(`Expected 213 episode content files, found ${epF
     if (ai.characters.length === 0) noChar.push(e.code);
     if (ai.map.prompt) mapCount++;
     if (ai.notebook.prompt.includes(e.code)) nbCount++;
+    if (ai.audio && ai.audio.prompt.includes(e.code) && ai.audio.steps.length >= 3) audioCount++;
+    else noAudio.push(e.code);
+    if (ai.video && ai.video.prompt.includes(e.code) && ai.video.steps.length >= 3) videoCount++;
+    else noVideo.push(e.code);
+    if (ai.shorts && ai.shorts.recap.prompt && ai.shorts.moment.prompt && ai.shorts.hook && ai.shorts.hook.text) {
+      shortsCount++;
+      if (ai.shorts.hook.source === 'quote') hookQuoteCount++;
+    } else noShorts.push(e.code);
   }
-  console.log(`AI prompts: ${sceneCount} scene, ${charCount} character/alien, ${mapCount} map, ${nbCount} NotebookLM across ${exp.episodes.length} episodes.`);
+  console.log(`AI prompts: ${sceneCount} scene, ${charCount} character/alien, ${mapCount} map, ${nbCount} NotebookLM deck, ${audioCount} audio overview, ${videoCount} video overview, ${shortsCount} shorts packs (hook from a real quote on ${hookQuoteCount}) across ${exp.episodes.length} episodes.`);
   if (noScene.length) warns.push(`AI PROMPTS: episodes with no usable scene prompt: ${noScene.join(', ')}`);
   if (noChar.length) warns.push(`AI PROMPTS: episodes with no character or alien prompt: ${noChar.join(', ')}`);
   if (mapCount !== exp.episodes.length) warns.push(`AI PROMPTS: only ${mapCount} of ${exp.episodes.length} episodes produced a map prompt`);
   if (nbCount !== exp.episodes.length) warns.push(`AI PROMPTS: only ${nbCount} of ${exp.episodes.length} episodes produced a NotebookLM prompt naming the episode`);
+  if (noAudio.length) warns.push(`AI PROMPTS: episodes with no audio overview prompt: ${noAudio.join(', ')}`);
+  if (noVideo.length) warns.push(`AI PROMPTS: episodes with no video overview prompt: ${noVideo.join(', ')}`);
+  if (noShorts.length) warns.push(`AI PROMPTS: episodes with no complete shorts pack: ${noShorts.join(', ')}`);
 }
 
 console.log('=== Companion validation ===');

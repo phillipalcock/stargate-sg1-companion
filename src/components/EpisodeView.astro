@@ -90,6 +90,7 @@ const aiPrompts = buildAiPrompts({
   technology: d.technology,
   arcs: d.arc,
   concepts: d.concepts || [],
+  quotes,
   questions,
   focusName: focusChar ? focusChar.name : null,
   context: 'site',
@@ -234,6 +235,36 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   .src { font-size: 0.88rem; color: var(--muted); }
 </style>
 
+<style is:global>
+  /* Highlight reading: word spans are created by script at runtime, so
+     these rules must be global (Astro scoping would not reach them). */
+  .hl-word { border-radius: 3px; cursor: pointer; }
+  .hl-word.hl-current {
+    background: #ffd75e;
+    box-shadow: 0 0 0 2px #b97f06, 0 3px 8px rgba(0, 0, 0, 0.35);
+    color: #16222e;
+  }
+  .hl-word.hl-done { background: rgba(232, 163, 61, 0.20); }
+  #hl-bar {
+    position: fixed; left: 50%; transform: translateX(-50%); bottom: 0.9rem;
+    z-index: 125; display: none; align-items: center; gap: 0.35rem; flex-wrap: wrap;
+    justify-content: center; max-width: min(94vw, 40rem);
+    background: #16222e; color: #fff; border-radius: 999px;
+    padding: 0.45rem 0.7rem; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  }
+  body.hl-on #hl-bar { display: flex; }
+  #hl-bar button {
+    font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer;
+    background: #2c4256; color: #fff; border: 1.5px solid #4a6a86;
+    border-radius: 999px; padding: 0.3rem 0.75rem;
+  }
+  #hl-bar button:hover { background: #3a5872; }
+  #hl-bar button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  #hl-bar .hl-speed-label { font-size: 0.82rem; font-weight: 700; min-width: 4.6rem; text-align: center; }
+  body.hl-on #to-top { bottom: 5.6rem; }
+  #hl-btn[aria-pressed="true"] { background: var(--horizon); border-color: var(--horizon); color: #fff; }
+</style>
+
 <nav class="crumbs" aria-label="Breadcrumb">
   <a href="/episodes/">Episodes</a> &rsaquo;
   <a href={`/episodes/#season-${d.season}`}>Season {d.season}</a> &rsaquo;
@@ -271,8 +302,19 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
 
 <div class="focus-row">
   <button class="btn" id="focus-btn" type="button" aria-pressed="false">Focus mode: just the story</button>
+  <button class="btn" id="hl-btn" type="button" aria-pressed="false">Highlight reading: track word by word</button>
   <a class="btn btn-gold" href={`/downloads/episodes/${d.code}.md`} download>Download this episode (.md)</a>
   <span class="meta">Free study sheet for your notes app.</span>
+</div>
+
+<div id="hl-bar" role="group" aria-label="Highlight reading controls">
+  <button type="button" id="hl-prev">Back</button>
+  <button type="button" id="hl-play" aria-pressed="false">Play</button>
+  <button type="button" id="hl-next">Next word</button>
+  <button type="button" id="hl-slower">Slower</button>
+  <span class="hl-speed-label" id="hl-speed-label">Speed: Steady</span>
+  <button type="button" id="hl-faster">Faster</button>
+  <button type="button" id="hl-off">Done</button>
 </div>
 
 <nav class="jumpnav focus-hide" aria-label="On this page">
@@ -426,7 +468,8 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   <h2>Recreate it with AI</h2>
   <p class="intro">
     Ready-made prompts from this episode's own data. Copy one, paste it into Nano Banana Pro in Gemini
-    for an image, or build a slide deck in NotebookLM. Characters are described in-universe only, never
+    for an image, build a slide deck, audio overview or video overview in NotebookLM, or turn the
+    episode into vertical shorts. Characters are described in-universe only, never
     by actor. <a href="/ai-studio/">How the AI Studio works</a>
   </p>
 
@@ -458,6 +501,45 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
     </ol>
     <p class="prompt-text" id="ai-prompt-notebook">{aiPrompts.notebook.prompt}</p>
     <button class="btn copy-btn" type="button" data-copy="ai-prompt-notebook">Copy prompt</button>
+  </details>
+
+  <details class="ai-card">
+    <summary>Audio overview: hear the episode discussed <span class="tool-tag">NotebookLM</span></summary>
+    <ol class="ai-steps">
+      {aiPrompts.audio.steps.map((s: string) => <li>{s}</li>)}
+    </ol>
+    <p class="prompt-text" id="ai-prompt-audio">{aiPrompts.audio.prompt}</p>
+    <button class="btn copy-btn" type="button" data-copy="ai-prompt-audio">Copy prompt</button>
+  </details>
+
+  <details class="ai-card">
+    <summary>Video overview: watch the episode explained <span class="tool-tag">NotebookLM</span></summary>
+    <ol class="ai-steps">
+      {aiPrompts.video.steps.map((s: string) => <li>{s}</li>)}
+    </ol>
+    <p class="prompt-text" id="ai-prompt-video">{aiPrompts.video.prompt}</p>
+    <button class="btn copy-btn" type="button" data-copy="ai-prompt-video">Copy prompt</button>
+  </details>
+
+  <details class="ai-card">
+    <summary>Shorts pack: two vertical videos from this episode <span class="tool-tag">Gemini or Claude</span></summary>
+    <p style="margin:0.4rem 0 0.2rem"><strong>Your hook line, taken from this episode:</strong></p>
+    <blockquote class="quote" style="margin-top:0.3rem">
+      {aiPrompts.shorts.hook.speaker && <span class="speaker">{aiPrompts.shorts.hook.speaker}</span>}
+      {aiPrompts.shorts.hook.text}
+    </blockquote>
+    <p class="meta" style="margin:0 0 0.6rem">
+      {aiPrompts.shorts.hook.source === 'quote'
+        ? 'A real line from the episode, ready to open the recap short.'
+        : 'This episode has no quotes in the Companion data, so the hook is the opening of its summary. Nothing invented.'}
+    </p>
+    <p style="margin:0.6rem 0 0.2rem"><strong>{aiPrompts.shorts.recap.label}</strong></p>
+    <p class="prompt-text" id="ai-prompt-short-recap">{aiPrompts.shorts.recap.prompt}</p>
+    <button class="btn copy-btn" type="button" data-copy="ai-prompt-short-recap">Copy prompt</button>
+    <p style="margin:0.9rem 0 0.2rem"><strong>{aiPrompts.shorts.moment.label}</strong></p>
+    <p class="prompt-text" id="ai-prompt-short-moment">{aiPrompts.shorts.moment.prompt}</p>
+    <button class="btn copy-btn" type="button" data-copy="ai-prompt-short-moment">Copy prompt</button>
+    <p class="meta" style="margin:0.5rem 0 0">Paste a prompt into Gemini or Claude with this episode's study sheet (.md), then make its keyframe images with the Nano Banana Pro prompts it gives you.</p>
   </details>
 </section>
 
@@ -527,5 +609,175 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
       btn.classList.toggle('copied', ok);
       setTimeout(() => { btn.textContent = old; btn.classList.remove('copied'); }, 1800);
     });
+  });
+
+  // Highlight reading: wrap the words of the big text blocks in spans so
+  // the reader can shadow one word at a time. Words exist only while the
+  // mode is on; switching off restores the original text nodes.
+  const hlBtn = document.getElementById('hl-btn');
+  const hlPlayBtn = document.getElementById('hl-play');
+  const hlSpeedLabel = document.getElementById('hl-speed-label');
+  const HL_SPEEDS = [
+    { label: 'Speed: Slow', ms: 700 },
+    { label: 'Speed: Steady', ms: 450 },
+    { label: 'Speed: Brisk', ms: 280 },
+    { label: 'Speed: Fast', ms: 170 },
+  ];
+  let hlOn = false;
+  let hlWords = [];
+  let hlCurrent = -1;
+  let hlTimer = null;
+  let hlSpeedIdx = 1;
+
+  function hlTargets() {
+    return Array.from(document.querySelectorAll(
+      '#summary p, .tldr p, #plot .plot p, #quotes blockquote, #study li'
+    ));
+  }
+  function hlWrap() {
+    hlWords = [];
+    for (const el of hlTargets()) {
+      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+        acceptNode: (n) => (n.nodeValue && n.nodeValue.trim()
+          ? NodeFilter.FILTER_ACCEPT
+          : NodeFilter.FILTER_REJECT),
+      });
+      const textNodes = [];
+      while (walker.nextNode()) textNodes.push(walker.currentNode);
+      for (const node of textNodes) {
+        const frag = document.createDocumentFragment();
+        for (const part of node.nodeValue.split(/(\s+)/)) {
+          if (!part) continue;
+          if (/^\s+$/.test(part) || !/[A-Za-z0-9]/.test(part)) {
+            frag.appendChild(document.createTextNode(part));
+          } else {
+            const s = document.createElement('span');
+            s.className = 'hl-word';
+            s.textContent = part;
+            frag.appendChild(s);
+            hlWords.push(s);
+          }
+        }
+        node.parentNode.replaceChild(frag, node);
+      }
+    }
+  }
+  function hlUnwrap() {
+    for (const el of hlTargets()) {
+      el.querySelectorAll('.hl-word').forEach((s) => {
+        s.replaceWith(document.createTextNode(s.textContent || ''));
+      });
+      el.normalize();
+    }
+    hlWords = [];
+    hlCurrent = -1;
+  }
+  function hlVisible(w) {
+    return !!(w && (w.offsetParent !== null || w.getClientRects().length > 0));
+  }
+  function hlOpenChunk(w) {
+    const det = w && w.closest ? w.closest('details') : null;
+    if (det && !det.open) det.open = true;
+  }
+  function hlSetCurrent(i, scroll) {
+    if (i < 0 || i >= hlWords.length) return;
+    if (hlCurrent >= 0 && hlWords[hlCurrent]) {
+      hlWords[hlCurrent].classList.remove('hl-current');
+      if (i > hlCurrent) hlWords[hlCurrent].classList.add('hl-done');
+      else hlWords[hlCurrent].classList.remove('hl-done');
+    }
+    hlCurrent = i;
+    const w = hlWords[i];
+    hlOpenChunk(w);
+    w.classList.add('hl-current');
+    w.classList.remove('hl-done');
+    if (scroll) {
+      const r = w.getBoundingClientRect();
+      if (r.top < 90 || r.bottom > window.innerHeight - 130) {
+        w.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      }
+    }
+  }
+  function hlStep(dir, scroll) {
+    let i = hlCurrent + dir;
+    while (i >= 0 && i < hlWords.length && !hlVisible(hlWords[i])) i += dir;
+    if (i < 0 || i >= hlWords.length) { hlPause(); return; }
+    hlSetCurrent(i, scroll);
+  }
+  function hlPause() {
+    if (hlTimer) { clearInterval(hlTimer); hlTimer = null; }
+    if (hlPlayBtn) {
+      hlPlayBtn.textContent = 'Play';
+      hlPlayBtn.setAttribute('aria-pressed', 'false');
+    }
+  }
+  function hlPlay() {
+    if (!hlWords.length) return;
+    if (hlCurrent < 0) hlStep(1, false);
+    hlTimer = setInterval(() => hlStep(1, true), HL_SPEEDS[hlSpeedIdx].ms);
+    if (hlPlayBtn) {
+      hlPlayBtn.textContent = 'Pause';
+      hlPlayBtn.setAttribute('aria-pressed', 'true');
+    }
+  }
+  function hlApplySpeed() {
+    if (hlSpeedLabel) hlSpeedLabel.textContent = HL_SPEEDS[hlSpeedIdx].label;
+    if (hlTimer) { hlPause(); hlPlay(); }
+  }
+  function hlEnable() {
+    hlWrap();
+    hlOn = true;
+    document.body.classList.add('hl-on');
+    if (hlBtn) {
+      hlBtn.setAttribute('aria-pressed', 'true');
+      hlBtn.textContent = 'Highlight reading is on: tap to stop';
+    }
+    if (hlSpeedLabel) hlSpeedLabel.textContent = HL_SPEEDS[hlSpeedIdx].label;
+    const first = hlWords.findIndex((w) => hlVisible(w));
+    if (first >= 0) hlSetCurrent(first, false);
+  }
+  function hlDisable() {
+    hlPause();
+    hlUnwrap();
+    hlOn = false;
+    document.body.classList.remove('hl-on');
+    if (hlBtn) {
+      hlBtn.setAttribute('aria-pressed', 'false');
+      hlBtn.textContent = 'Highlight reading: track word by word';
+    }
+  }
+  if (hlBtn) hlBtn.addEventListener('click', () => { hlOn ? hlDisable() : hlEnable(); });
+  const hlOffBtn = document.getElementById('hl-off');
+  if (hlOffBtn) hlOffBtn.addEventListener('click', hlDisable);
+  const hlPrevBtn = document.getElementById('hl-prev');
+  if (hlPrevBtn) hlPrevBtn.addEventListener('click', () => { hlPause(); hlStep(-1, true); });
+  const hlNextBtn = document.getElementById('hl-next');
+  if (hlNextBtn) hlNextBtn.addEventListener('click', () => { hlPause(); hlStep(1, true); });
+  if (hlPlayBtn) hlPlayBtn.addEventListener('click', () => { hlTimer ? hlPause() : hlPlay(); });
+  const hlSlowerBtn = document.getElementById('hl-slower');
+  if (hlSlowerBtn) hlSlowerBtn.addEventListener('click', () => {
+    if (hlSpeedIdx > 0) { hlSpeedIdx--; hlApplySpeed(); }
+  });
+  const hlFasterBtn = document.getElementById('hl-faster');
+  if (hlFasterBtn) hlFasterBtn.addEventListener('click', () => {
+    if (hlSpeedIdx < HL_SPEEDS.length - 1) { hlSpeedIdx++; hlApplySpeed(); }
+  });
+  document.addEventListener('click', (e) => {
+    if (!hlOn) return;
+    const t = e.target;
+    const w = t && t.closest ? t.closest('.hl-word') : null;
+    if (!w) return;
+    const idx = hlWords.indexOf(w);
+    if (idx >= 0) {
+      hlWords.forEach((x, xi) => x.classList.toggle('hl-done', xi < idx));
+      hlSetCurrent(idx, false);
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (!hlOn) return;
+    const t = e.target;
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT')) return;
+    if (e.key === 'ArrowRight') { e.preventDefault(); hlPause(); hlStep(1, true); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); hlPause(); hlStep(-1, true); }
   });
 </script>

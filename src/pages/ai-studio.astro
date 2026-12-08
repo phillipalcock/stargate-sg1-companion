@@ -17,11 +17,12 @@ import Base from '../layouts/Base.astro';
   .cta-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.2rem 0; }
 </style>
 
-<Base title="AI Studio" description="Recreate any Stargate SG-1 episode with AI: copy-ready Nano Banana Pro prompts for scenes, characters and maps on every episode page, plus a NotebookLM slide deck prompt for each episode.">
+<Base title="AI Studio" description="Recreate any Stargate SG-1 episode with AI: copy-ready Nano Banana Pro prompts for scenes, characters and maps on every episode page, plus NotebookLM prompts for a slide deck, an audio overview and a video overview for each episode, and a shorts pack of two vertical video prompts per episode.">
   <h1>AI Studio: recreate an episode with AI</h1>
   <p>
     Every episode page now ends with a Recreate it with AI section: ready-made prompts built from that
-    episode's own story data. Four small cards, one tap to copy each prompt. Pick what you want to make:
+    episode's own story data. Small cards, one tap to copy each prompt. Pick what you want to make:
+    an image, a slide deck, an audio overview, a video overview, or a pair of vertical shorts.
   </p>
 
   <section class="step-card gold">
@@ -50,6 +51,50 @@ import Base from '../layouts/Base.astro';
       The deck prompt is already shaped for the episode: a title slide, the story in three beats, the main
       characters, the world, the themes, and the episode's three study questions turned into discussion slides.
       The same prompts are inside every downloaded study sheet, so the sheet works on its own too.
+    </p>
+  </section>
+
+  <section class="step-card teal">
+    <h2>Listen to it: an audio overview in NotebookLM</h2>
+    <ol>
+      <li>Download the episode's study sheet (.md) from its page.</li>
+      <li>Open NotebookLM, start a new notebook, and add the .md file as a source.</li>
+      <li>Open the Audio overview card on the episode page and copy the prompt.</li>
+      <li>In the Studio panel, choose Audio Overview, tap customise, paste the prompt, and generate.</li>
+    </ol>
+    <p class="meta">
+      The prompt asks the two hosts to tell the story, focus on the character to watch, cover the world
+      and the themes, and then work through the episode's three study questions one at a time, ending
+      with a question for you. Deep Dive gives the full discussion; Brief, Critique and Debate are the
+      other formats if you want it shorter or sharper.
+    </p>
+  </section>
+
+  <section class="step-card teal">
+    <h2>Watch it explained: a video overview in NotebookLM</h2>
+    <ol>
+      <li>Use the same NotebookLM notebook and the same .md source as the audio overview.</li>
+      <li>Open the Video overview card on the episode page and copy the prompt.</li>
+      <li>In the Studio panel, choose Video Overview, tap customise, paste the prompt, and generate.</li>
+    </ol>
+    <p class="meta">
+      The prompt shapes the video: it opens on the key scene, introduces the main characters, shows the
+      world and the themes in the site's cinematic style, and closes with the three study questions on
+      screen as discussion prompts.
+    </p>
+  </section>
+
+  <section class="step-card gold">
+    <h2>Make shorts: two vertical videos per episode</h2>
+    <ol>
+      <li>Open the Shorts pack card on any episode page. Your hook line is shown at the top, a real line from the episode where the Companion holds one.</li>
+      <li>Copy the 60 second recap prompt and paste it into Gemini or Claude together with the episode's study sheet (.md).</li>
+      <li>You get a timed script, on-screen text lines, and a Nano Banana Pro keyframe prompt for every beat. Make the keyframes in Gemini, then edit the vertical video.</li>
+      <li>Want just one scene? Use the One moment prompt instead: a short built on the episode's key scene, with title suggestions and a caption included.</li>
+    </ol>
+    <p class="meta">
+      Both prompts are locked to the episode's own data: the recap opens on the hook line, and neither
+      prompt allows invented dialogue or events.
     </p>
   </section>
 

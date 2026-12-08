@@ -147,13 +147,23 @@ function episodeSheet(ep, level, standalone) {
     fm, ep, questions: qs, libByName, libBySlug, countsBySlug, context: 'sheet',
   }));
   out.push(`${S} AI recreation prompts`, '');
-  out.push('Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.', '');
+  out.push('Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.', '');
   out.push(`${SS} Scene image (Nano Banana Pro)`, '', ai.scene.prompt, '');
   for (const c of ai.characters) {
     out.push(`${SS} ${c.label} (Nano Banana Pro)`, '', c.prompt, '');
   }
   out.push(`${SS} ${ai.map.title} (Nano Banana Pro)`, '', ai.map.prompt, '');
   out.push(`${SS} NotebookLM slide deck`, '', 'Steps:', '', ...ai.notebook.steps.map((s, i) => `${i + 1}. ${s}`), '', 'Prompt:', '', ai.notebook.prompt, '');
+  out.push(`${SS} NotebookLM audio overview`, '', 'Steps:', '', ...ai.audio.steps.map((s, i) => `${i + 1}. ${s}`), '', 'Prompt:', '', ai.audio.prompt, '');
+  out.push(`${SS} NotebookLM video overview`, '', 'Steps:', '', ...ai.video.steps.map((s, i) => `${i + 1}. ${s}`), '', 'Prompt:', '', ai.video.prompt, '');
+  const SSS = '#'.repeat(level + 3);
+  const hookLine = ai.shorts.hook.speaker
+    ? `"${ai.shorts.hook.text}" (${ai.shorts.hook.speaker})`
+    : `"${ai.shorts.hook.text}"`;
+  out.push(`${SS} Shorts pack`, '');
+  out.push(`Hook line for the recap short: ${hookLine} (${ai.shorts.hook.source === 'quote' ? 'a real line from this episode' : 'from the episode summary; this episode has no quotes in the Companion data'}).`, '');
+  out.push(`${SSS} ${ai.shorts.recap.label}`, '', ai.shorts.recap.prompt, '');
+  out.push(`${SSS} ${ai.shorts.moment.label}`, '', ai.shorts.moment.prompt, '');
 
   out.push(`${S} My notes`, '', 'Write your own summary, key moments and questions here.', '');
   return out.join('\n');
