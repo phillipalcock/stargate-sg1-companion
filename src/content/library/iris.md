@@ -11,9 +11,13 @@ episodeCount: 91
 ---
 # Iris
 
-A titanium shield mounted centimetres behind Earth's Stargate event horizon, which blocks unwanted travellers while letting radio signals through.
+The iris is a metal covering fitted over Earth's Stargate at the SGC, designed by Stargate Command to screen incoming traffic. It sits only a few micrometres in front of the event horizon. A wormhole can still form behind it, but matter arriving through the gate cannot fully reintegrate, so an unwanted traveller or object is destroyed against it while radio signals pass through freely.
 
-The iris is Earth's first and simplest defence: matter cannot rematerialise within its distance from the event horizon. Friendly teams identify themselves with a GDO signal before the iris opens.
+The original iris, installed in 1997 and first seen when the team returned from Abydos, was made of pure titanium, with more than 20 interlocking plates that slide into place on command from the control room computer or a manual override. During the black hole incident in A Matter of Time, the original iris was torn from its housing by gravity coming through the wormhole, and it was replaced with a stronger iris made of a trinium titanium alloy, later controlled through a palm scanner so only authorised personnel can open it.
+
+Procedure keeps the iris closed for every incoming wormhole until the travellers identify themselves with an IDC sent by GDO. The iris has been attacked in other ways: Sokar used a particle accelerator firing through the wormhole to heat it, and Tollan phase shifting technology can simply walk through it, but it has never been physically forced open by an enemy at the gate.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

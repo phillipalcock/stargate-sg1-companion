@@ -11,9 +11,13 @@ episodeCount: 120
 ---
 # Stargate
 
-Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address.
+The Stargate is a ring shaped device built by the Ancients, who are often called the Gate Builders for it, and it is generally considered their greatest creation. The original design was invented by an Alteran named Amelius. Gates were placed on thousands of worlds across several galaxies, forming the Stargate network.
 
-A standard address uses seven symbols (chevrons): six for the destination and one point of origin. An eighth chevron adds a distance factor for other galaxies; a ninth is explored in later Stargate series.
+A Milky Way gate is a massive circular ring made almost entirely of naquadah, weighing about 64,000 pounds, with 39 glyphs representing star constellations on its inner track and nine chevrons spaced around its outer edge. Dialling locks chevrons onto glyphs: six glyphs define a point in space and the seventh is the point of origin. An eighth chevron adds a distance factor, like an area code, for another galaxy, and a ninth chevron addresses the Ancient ship Destiny. When the final chevron locks, an unstable vortex bursts out of the gate before settling into the event horizon, and travel through the resulting wormhole is one way only, from the dialling gate to the receiving gate, with a normal maximum duration of 38 minutes.
+
+The gate is an enormous superconductor and can draw power from almost any source, although intergalactic dialling needs far more than a DHD can supply, which is why the Ancients relied on Zero Point Modules for such journeys. Because the gates are made of naquadah they are exceptionally hard to destroy; burying a gate is the usual way to take one out of service. Earth has no DHD for its gate, so Stargate Command dials with a computer system built for the purpose.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

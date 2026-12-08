@@ -11,9 +11,13 @@ episodeCount: 103
 ---
 # Dial-Home Device (DHD)
 
-The pedestal control found beside most off-world gates, used to dial addresses and power the gate.
+The Dial Home Device, usually shortened to DHD and called Clavis by the Ancients, is the pedestal shaped computer placed beside almost every Stargate in the network. It has two jobs: it controls the gate, and it powers it. A wireless link connects it to the nearby Stargate, so any intelligent species can dial without rotating the gate manually or building its own computer interface.
 
-Earth's gate originally lacked a DHD, so the SGC dials by computer — which is why SGC dialling is slower and why a missing or damaged DHD strands teams off-world.
+The control panel carries glyphs matching the symbols on the rim of the Stargate, arranged around a central activation button. The user presses the glyphs of an address in sequence, then presses the central hemisphere to engage the gate. Inside, control crystals store memory and information, and each dial performs complex calculations in seconds to account for stellar drift, work that takes Stargate Command computers far longer. The DHD also runs safety protocols and receives automatic correlative updates from the wider network.
+
+Earth's gate was excavated at Giza without its DHD, so the SGC dials by computer, which is slower and bypasses many of those built in safety protocols. A missing or damaged DHD is a serious problem off world: a team can dial in to a gate with no DHD, but dialling out again means improvising a power source and dialling the ring by hand. Confirming that a working DHD is present on the far side is one of the main reasons a MALP goes through first.
+
+Source: Stargate Wiki.
 
 ## Episodes
 
