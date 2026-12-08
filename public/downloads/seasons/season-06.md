@@ -6640,7 +6640,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Forsaken/Tran
 
 - "Besides, I've never trusted a woman that kisses on the first date" adds Jonas jokingly to all their amusement. Then they finally say their goodbyes, Warrick thanks them all and O'Neill especially for trusting him, then leaves wishing they meet again in the future.
 
-> **Major event** [~41:23, estimate] Final appearance: Tollan (12 episodes across the series).
+> **Major event** [~41:23, estimate] Final appearance: Tollan (11 episodes across the series).
 
 ### Original plot text
 
@@ -6673,7 +6673,7 @@ Back at the gate the prisoners use Jonas as a hostage and try to flee through th
 
 SG-1 gather for Warrick's departure, they ask Jonas how he knew to plant the 'fake' address, "call it intuition" he says; but then adds that before, while researching Hebridian history, he happened upon a story of a well known POW-vessel also named Sebrus, so when now confronted with this situation wondered if perhaps the ship's name never lost it's meaning (i.e. prisoner associations) down the generations. O'Neill, impressed, congratulates his brilliance. "Besides, I've never trusted a woman that kisses on the first date" adds Jonas jokingly to all their amusement. Then they finally say their goodbyes, Warrick thanks them all and O'Neill especially for trusting him, then leaves wishing they meet again in the future.
 
-> **Major event** [~41:23, estimate] Final appearance: Tollan (12 episodes across the series).
+> **Major event** [~41:23, estimate] Final appearance: Tollan (11 episodes across the series).
 
 ### Planets
 
@@ -8148,7 +8148,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Full_Circle/T
 
 > **Major event** [~40:38, estimate] The Season 6 finale.
 
-> **Major event** [~40:38, estimate] Final appearance: Skaara (6 episodes across the series).
+> **Major event** [~40:38, estimate] Final appearance: Skaara (5 episodes across the series).
 
 ### Original plot text
 
@@ -8215,7 +8215,7 @@ SG-1 goes through the gate and discovers Skaara (Alexis Cruz) and his people. As
 
 > **Major event** [~40:38, estimate] The Season 6 finale.
 
-> **Major event** [~40:38, estimate] Final appearance: Skaara (6 episodes across the series).
+> **Major event** [~40:38, estimate] Final appearance: Skaara (5 episodes across the series).
 
 ### Characters
 

@@ -4312,7 +4312,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ripple_Effect
 
 - Finally, the last team assembles. After Carter (Amanda Tapping), Jackson (Michael Shanks), and Teal'c (Christopher Judge) share an emotional goodbye with Martouf (JR Bourne) and Janet (Teryl Rothery), Landry provides them with the cure to the Ori plague and the team heads home to save its Earth.
 
-> **Major event** [~38:51, estimate] Final appearance: Janet Fraiser (75 episodes across the series).
+> **Major event** [~38:51, estimate] Final appearance: Janet Fraiser (73 episodes across the series).
 
 > **Major event** [~38:51, estimate] Final appearance: K'tau (5 episodes across the series).
 
@@ -4373,7 +4373,7 @@ Starting with the black team, the teams are sent back to their realities. On the
 
 Finally, the last team assembles. After Carter, Jackson (Michael Shanks), and Teal'c (Christopher Judge) share an emotional goodbye with Martouf (JR Bourne) and Janet (Teryl Rothery), Landry provides them with the cure to the Ori plague and the team heads home to save its Earth.
 
-> **Major event** [~38:51, estimate] Final appearance: Janet Fraiser (75 episodes across the series).
+> **Major event** [~38:51, estimate] Final appearance: Janet Fraiser (73 episodes across the series).
 
 > **Major event** [~38:51, estimate] Final appearance: K'tau (5 episodes across the series).
 

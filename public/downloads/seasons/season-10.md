@@ -4045,7 +4045,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Quest,_Pa
 
 - to which he replies "I'll be right behind you!" Mitchell walks through, and Adria overwhelms Daniel, who collapses.
 
-> **Major event** [~40:36, estimate] Final appearance: Ba'al (14 episodes across the series).
+> **Major event** [~40:36, estimate] Final appearance: Ba'al (15 episodes across the series).
 
 > **Major line** [~40:36, estimate] **Samantha Carter (Amanda Tapping):** "You know, if you're not going to help then you're really not much use to us. And if you're not much use to us then there's really no point in keeping you alive any longer. wouldn't you agree?"
 
@@ -4112,7 +4112,7 @@ Daniel completes stage 2 of the Sangraal and again steps away from the repositor
 
 Carter (Amanda Tapping), struggling with the piece she believes is a way to activate the gate and leave the planet, reluctantly asks Ba'al (Cliff Simon) for help with it. With a smiling look, Ba'al asks why he should help her; Carter punches Ba'al, knocking him to the ground, and advises him that if he refuses to help, then he's no longer worth keeping around. His life now in the balance, Ba'al becomes cooperative. They are able to disable the safeguard preventing them from dialing out, but before they can act, an incoming wormhole registers. Carter informs Mitchell, and he and Vala head outside, while Daniel continues to rest. Adria's (Morena Baccarin) guards come through the gate and the team open fire. Mitchell and Vala arrive for support; Ba'al is shot.
 
-> **Major event** [~40:36, estimate] Final appearance: Ba'al (14 episodes across the series).
+> **Major event** [~40:36, estimate] Final appearance: Ba'al (15 episodes across the series).
 
 > **Major line** [~40:36, estimate] **Samantha Carter (Amanda Tapping):** "You know, if you're not going to help then you're really not much use to us. And if you're not much use to us then there's really no point in keeping you alive any longer. wouldn't you agree?"
 
@@ -7162,7 +7162,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Dominion/Tran
 
 > **Major line** [~17:43, estimate] **Vala Mal Doran (Claudia Black):** "Hello Gorgeous! If you're watching this you're obviously back at Stargate Command. And you're probably thinking everyone around you has gone completely wonko. With the exception of Daniel who, let's face it, was always a little bit—"
 
-> **Major event** [~23:49, subtitle time] Final appearance: Tok'ra (84 episodes across the series).
+> **Major event** [~23:49, subtitle time] Final appearance: Tok'ra (83 episodes across the series).
 
 **Part 2 of 3: In the Infirmary · ~27:26 to ~41:54**
 
@@ -7214,7 +7214,7 @@ Ba'al reveals that he is going to take control of her armies by implanting her w
 
 The Tok'ra surgical team begins to try to remove Ba'al. He releases symbiote toxin into Adria's bloodstream, leaving her on her deathbed, too weak to be blended with the Tok'ra symbiote. The Tok'ra surgeon explains to SG1 that when Adria does wake up she will be in terrible pain and die soon after. They decide that the most human thing will be to kill her with a larger toxin dose while she is still unconscious, but she wakes up and throws Dr. Daniel Jackson (Michael Shanks) and the guards across the room. She tells Vala that she cannot allow them to kill her.
 
-> **Major event** [~23:49, subtitle time] Final appearance: Tok'ra (84 episodes across the series).
+> **Major event** [~23:49, subtitle time] Final appearance: Tok'ra (83 episodes across the series).
 
 > **The Crisis** They decide that the most human thing will be to kill her with a larger toxin dose while she is still unconscious, but she wakes up and throws Dr.
 
