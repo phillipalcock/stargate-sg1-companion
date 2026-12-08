@@ -75,11 +75,22 @@ To make matters worse, the Russians picked up the Asgard ship as it entered the 
 
 As the team prepares to move out, Thor arrives through the Stargate and enlists SG-1 to aid him. The war with the Replicators is going badly, and the robotic invaders are at the doorstep of the Asgard homeworld.
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 As Colonel Jack O'Neill (Richard Dean Anderson), Dr. Daniel Jackson (Michael Shanks) and Teal'c (Christopher Judge) go to deal with the hijacked submarine, Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) goes with Thor to help find a way to stop the Replicators.
 
 **Plot part 2 of 2 · Estimate ~15:24 to ~60:00**
 
 At the submarine, O'Neill (Richard Dean Anderson), Jackson (Michael Shanks), and Teal'c (Christopher Judge) decide to penetrate the submarine and try to obtain some intelligence on how to stop the Replicators before they can take control of the submarine. Unfortunately, the Replicators begin to attack, and the team is forced to fall back. Teal'c is injured and at least one member of the scout team is killed. Meanwhile, at the Asgard homeworld, Carter (Carmen Argenziano) sees the incomplete Asgard ship, dubbed the O'Neill, designed to fight the Replicators and witnesses a short, one-sided naval battle in an attempt to stem the advance of the Replicators. Currently, five Asgard ships are in battle with three Replicator-controlled ships. Unfortunately, she still cannot come up with a way to defeat them. They are then contacted that the five Asgard ships have been destroyed. The Replicators aren't attacking them because Thor's (Michael Shanks) ship has less advanced technology than the ones the Replicator control.
+
+> **The Crisis** Unfortunately, the Replicators begin to attack, and the team is forced to fall back.
 
 After some study from video recordings and Replicator samples extracted from Teal'c's wound, Jackson theorizes that the Replicators are made out of the same materials as the objects they consume, and since most of the Replicators are made out of the submarine, contact with the water will cause them to rust and deteriorate and short out. Unfortunately, at least one of the Replicators is the survivor from Thor's ship, and would be made from materials resistant to seawater, so the team must go back into the submarine and ensure that the surviving Replicator is destroyed before sinking the sub. Back on the Asgard homeworld, Carter suddenly comes up with a daring plan. Because Replicators are attracted to new technology, she decides to use the O'Neill as a lure to draw the Replicators into hyperspace and destroy them by making the O'Neill self-destruct, since Asgard shields are offline when flying through hyperspace. Thor balks at the plan, but eventually relents. The Replicators take the bait and are destroyed. Thor admits that the Asgard homeworld is now safe for the time being, but adds that Replicators are never fooled the same way twice, and that they will return.
 
@@ -333,9 +344,18 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Other_Sid
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~30:55**
 
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 The Stargate Command technical team examining the logs of the Stargate, which has activated three times in the last hour, each time with small impacts on the Iris. Studying the information recorded during the activations, they detect an extremely slow radio message. For the first time in the history of the SGC, humans from another planet calling themselves the Eurondan "call home"; dialing the Earth's Stargate without first being contacted by the Tau'ri. Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) realizes to her regret that the three impacts were messengers attempting to reach Earth. Asking for help from the SGC, the Eurondan claim that they are under attack from an unstoppable and unspeakable enemy.
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 SG-1 arrives and initially assists. Using a Eurondan device Colonel Jack O'Neill (Richard Dean Anderson) shoots down an unmanned reconnaissance drone. This allows the Eurondans to demonstrate their advanced technology; their aircraft are remotely controlled by a neural interface and their underground base is protected by an energy shield, powered by nuclear fusion reactors. However, the reactors are fueled by heavy water, of which the Eurondans have no more supplies. As a result, their defenses are breaking down. Despite imminent defeat, the Eurondans are unwilling to use the Stargate to find a new home because a large majority of their people are trapped in suspended animation and would believe that they've fought the war for nothing if they abandon it.
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 The SG-1 team is impressed by Eurondan military technology. The Eurondan leader, Alar (René Auberjonois) offers to provide knowledge of all their technology in exchange for a continuous supply of heavy water. For the first time, it appears that the SGC has finally found an advanced culture willing to offer them the means to defeat the Goa'uld. However, Dr. Daniel Jackson (Michael Shanks) is skeptical of the Eurondans, concerned that the arrangement has been conducted without any knowledge of the Eurondan's enemy or why the war started. The Eurondans themselves refuse to disclose any information and are apparently disturbed by discussing the enemy and their decadent ways. However, O'Neill is authorized to negotiate on behalf of Earth and becomes irritated with Jackson's objections, not wanting to jeopardize their potential alliance.
 
@@ -348,6 +368,8 @@ If SG-1 initially notice the fact that the Eurondans are all Caucasian, they do 
 Sneaking around for answers, O'Neill and Teal'c find the stasis (Sasha Piltsin) room and discovers that the population preserved in suspended animation comprises nearly identical caucasian Nordic-looking individuals. Asking Farrell (Anne Marie DeLuise) questions under the pretense that they will be allies, Jackson (Michael Shanks) learns that the enemy, which is feared and reviled, are sometimes called 'Breeders' by the Eurondans. They are called this because they had no respect for "genetic purity", breeding without care or plan, and that they are made up of a diverse population. Carter notices pipes extending from the bottom of the facility to the surface (which did not make sense because of the poisoned atmosphere) and realizes that to build a bunker of such size and depth would have required many years of planning and construction before this supposed "war" began. Alar replies to this by stating the war was "inevitable."
 
 The Eurondans are all from the same phenotype, populating their society through planned breeding and even through cloning, ensuring the continuance and purity of their people. It was, in fact, they who had originally started the current war, poisoning the atmosphere in an attempt to kill off those who would not submit to their eugenicist beliefs on reproduction. Unwilling to support attempted genocide, O'Neill (and Teal'c, to Alar's frustration) commandeers many of the Eurondans' remote fighters under the pretense of helping out. They instead escort the Breeder bombers to Eurondan territory, with O'Neill finishing up by crashing one fighter right above the shielded bunker which houses the command center and technology of the Eurondans. Alar attempts to shoot him but is easily stopped by Teal'c. SG-1 leaves the facility as it begins to fall apart due to the Breeders' heavy bombing, O'Neill warning Alar not to follow.
+
+> **The Crisis** It was, in fact, they who had originally started the current war, poisoning the atmosphere in an attempt to kill off those who would not submit to their eugenicist beliefs on reproduction.
 
 Alar frantically offers to teach Earth all he knows in exchange for safe passage through the gate. Jack simply turns away, stepping through the gate last, and then orders the iris closed behind him. A slight impact is registered on the iris moments later. Hammond guesses that SG-1 was unsuccessful in obtaining Eurondan technology while Sam stares at Jack, obviously stunned and lost for words over what has happened.
 
@@ -608,11 +630,22 @@ This new sense of invulnerability leads the three to rash actions, such as going
 
 As the experiment goes on, Anise brings forth a proposal from the Tok'ra High Council to use SG-1's new abilities to destroy a new type of Battleship that Apophis (Peter Williams) is constructing. An internal attempt at sabotage by the Tok'ra had already failed, but they believe that SG-1 with their new abilities could succeed. Hammond (Don S. Davis) refuses despite Anise and her host Freya's assertions that the new Battleship would give Apophis the edge he needs to gain dominance over the rest of the Goa'uld System Lords, Earth and the rest of the galaxy as he believes Anise has just been manipulating them for exactly this reason and that SG-1 are too judgmentally impaired to perform the mission. Despite orders from Hammond to stand down, SG-1 study the Battleship schematics anyway intending to perform the mission while Hammond consults Teal'c on whether the ship is the threat Anise claims it is. Teal'c confirms that it is as it has many advancements over the Goa'uld Ha'tak-class vessels the Goa'uld currently use and as it needs to be destroyed, offers to go by himself to do it. Hammond refuses however as the Stargate on the planet is heavily guarded and Teal'c would be more likely to be killed than succeed.
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 Studying the schematics of the ship and the surrounding area, Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) determines that if they enter the Stargate at a high rate of speed, they will exit at the same speed and can easily take out all of the Jaffa (Shawn Stewart) guarding the Stargate though dealing with the ship itself will be much harder as its not enough to just plant C-4 as they have to take out the Battleship's power core which is sealed in impenetrable trinium. However, Carter determines that the power core is linked to a cooling system in the facility and if they blow up the cooling pipes, the power core will overheat and explode and destroy the Battleship. While the cooling pipes are protected by Goa'uld force fields, with their ability to run at superhuman speed, they will be able to run right through them. Having come up with a plan, SG-1 arm themselves and enter the Stargate Operations room at superspeed where they drug the technicians manning the room, dial the Stargate and lock off the Embarkation room and Stargate Operations room. Teal'c attempts to stop them, but Colonel Jack O'Neill (Richard Dean Anderson) tells him to stay behind and the rest of SG-1 go through the Stargate at superspeed.
+
+> **The Crisis** However, Carter determines that the power core is linked to a cooling system in the facility and if they blow up the cooling pipes, the power core will overheat and explode and destroy the Battleship.
 
 **Plot part 2 of 2 · Estimate ~23:19 to ~60:00**
 
+> **Backstory: Janet Fraiser:** Janet Fraiser: Dr. Janet Fraiser, the SGC's chief medical officer: small, formidable, and the person every team hopes is waiting in the infirmary.
+
+
 When Dr. Janet Fraiser (Teryl Rothery) finds anti-bodies in their blood that would kill the virus that causes the enhanced powers, Major General George S. Hammond (Don S. Davis) sends Teal'c (Christopher Judge) to assist them. takes out the Jaffa (Shawn Stewart).]] Arriving on PX9-757 where the Battleship is, SG-1 take out all the Jaffa guarding the Stargate at superspeed without getting hit once despite being fired at with a staff cannon.
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 Arriving at the facility, SG-1 easily take out the Jaffa guarding the entrance and begin to make their way through it only to discover two Jaffa carrying weapons-grade Naquadah. As they can use it to make more naquadah generators, Dr. Daniel Jackson (Michael Shanks) goes after the naquadah while O'Neill and Carter (Carmen Argenziano) go after the cooling system for the Battleship. Using his superspeed, Jackson easily knocks out the two Jaffa carrying the naquadah and when another one arrives and threatens him with a staff weapon while he is collecting the naquadah in a bag, Jackson simply throws one of the blocks of naquadah into the standing Jaffa at superspeed, knocking him out and leaves to meet up with O'Neill and Carter. As Carter theorized, she and O'Neill are able to get through the force field surrounding the cooling system without any trouble and plant C-4 with a five-minute timer on the pipes. As it will take ten minutes for the power core to overheat after that, it will give them fifteen minutes to get back to the Stargate and Earth which they believe to be enough time. After planting the C-4, O'Neill and Carter start to head for the exit and meet up with Jackson who has begun struggling with carrying the naquadah. Daniel Jackson's armband fails.]] As O'Neill and Carter start to leave at superspeed, Jackson collapses and the armband comes off as his immune system has neutralized the virus it uses to interact with and change the human body, reversing the changes it had created in him. As O'Neill and Carter try to help Jackson, two Jaffa corner them, but as one prepares to fire, he is shot with a Zat'nik'tel and collapses. O'Neill and Carter are able to dodge the shot the second Jaffa fires at them and he is shot with a zat too by Teal'c who Hammond sent to help them. While Teal'c carries Jackson, who wakes up, out of the facility, O'Neill and Carter deal with a patrol of Jaffa that are nearby then go after them. However, while O'Neill makes it through a force field that appears in the corridor, the armband's effects on Carter wear off and she bounces off the force field and is left trapped as the armband then comes off. O'Neill tries to go after her, but he bounces off the force field as well and his armband comes off too. Jackson and Teal'c reach the exit, but realizing something is wrong, try to go back only to find their way blocked by a force field. Even though the C-4 will blow soon and the ship soon after that, Jackson and Teal'c decide not to leave without their friends. Jack O'Neill (Richard Dean Anderson) refuses to leave Major Samantha Carter (Amanda Tapping) behind.]] Trying to rescue Carter, O'Neill uses a piece of metal from nearby to break open a nearby control panel and fiddles with it to no avail to try to take the force field down. Getting desperate to save Carter as he cares for her more than he should due to their ranks and working relationship, O'Neill desperately smashes at the force field and control panel to no avail and refuses to leave her despite her pleas. As two Jaffa approach and Carter and O'Neill prepare to defend themselves, the C-4 explodes, taking out the cooling system and apparently the shield generator as the force field separating Carter and O'Neill and the one blocking Jackson and Teal'c go down. The explosion also knocks the Jaffa off their feet, allowing O'Neill and Carter to flee without further problems from them though Carter tries to grab the naquadah which O'Neill has her leave as it will slow them down.
 
@@ -860,17 +893,28 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Crossroads/Tr
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~29:18**
 
+> **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
+
+
 An old acquaintance of Teal'c's comes to Earth claiming to be able to communicate with her larval Goa'uld and even influence it to the cause of the Tok'ra (Peter DeLuise) and Tau'ri. Though Stargate Command wants to believe Shan'auc, Teal'c (Christopher Judge) is not convinced. Shan'auc is offended and is about to leave, but she collapses, apparently because the Goa'uld inside her is fully grown and ready to take a host. She recovers somewhat, but will soon die for lack of a larval symbiote to sustain her immune system.
 
 Teal'c determines to try to reproduce her method of communication with the symbiote, which involves entering a deep meditative state. While meditating, he sees a vision of Cronus (Ron Halder) killing his father Ronac (Sean Millington), thereby verifying Shan'auc's claim. The vision which the symbiote chose indicates to him that the symbiote hates its host greatly, even while being beholden to it for its life.
 
 Anise (Vanessa Angel) of the Tok'ra is summoned, as the symbiote apparently wishes to join the ranks of the Tok'ra. She offers to take the matter before the Tok'ra High Council. The next morning, word comes that the Tok'ra have accepted Shan'auc's offer to trade the fully grown symbiote for a new larval Goa'uld. They meet Hebron, who has volunteered to be the host for the symbiote, but Shan'auc collapses, and the symbiote is forced to jump from her body to his. The Goa'uld successfully melds with its new host, but Shan'auc is unconscious, and near death.
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
+> **Backstory: Chulak:** Chulak: Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement.
+
+
 The Goa'uld which has taken up residence in Hebron reveals its name to be Tanith (Peter Wingfield), and Hebron is apparently alive and well also. Shan'auc remains very weak, but the symbiote they have given her seems to be healing her. However, Colonel Jack O'Neill (Richard Dean Anderson) is somewhat doubtful of the entire process, and is not convinced that it is really Hebron speaking. He is also annoyed by the Tok'ra's apparent unwillingness to give the Tau'ri all of the genetic knowledge which Tanith possesses. O'Neill decides that SG-1 will return to Earth immediately, as apparently there is no use in arguing the point with the Tok'ra. Teal'c is a step behind as they leave, and reveals to Shan'auc that he intends to leave the SGC, and return with her to Chulak when she is healthy, so that they can teach others to commune with their own symbiotes. Shan'auc confirms a suspicion voiced earlier by O'Neill, calling Teal'c, "my love."
 
 **Plot part 2 of 3 · Estimate ~29:18 to ~55:21**
 
 Later that night, Shan'auc goes to see Tanith (Peter Wingfield)/Hebron, hoping to talk to him. He reveals that he is not what she thought, and that he did not have a change of heart as she had thought. Instead he used her as a means of getting close enough to the Tok'ra (Peter DeLuise) to destroy them. He tells her that now she will receive her "reward."
+
+> **The Crisis** Instead he used her as a means of getting close enough to the Tok'ra to destroy them.
 
 Back on Earth, Teal'c (Christopher Judge) informs the SGC of his intent to return to Chulak for good. However, after saying this, the Stargate is activated from off-world by the Tok'ra, interrupting the discussion. Anise (Vanessa Angel) arrives with the body of Shan'auc, whose larva appears to have died of natural causes, apparently as a result of the delay in getting her a new larva. In mourning, Teal'c attempts to commune with his larval Goa'uld again. He sees the same vision as before, but realizes how it was that his father was killed by Cronos - Cronos crushed the larva in order to introduce its blood directly into the bloodstream of its host; this is apparently the slowest and most painful death a Jaffa (Shawn Stewart) can endure. He comes out of the meditative state, and declares to O'Neill (Richard Dean Anderson) that Shan'auc was murdered.
 
@@ -1117,7 +1161,18 @@ A meeting is taking place on Vorash between Stargate Command personnel and the T
 
 Back at SGC Anise starts to check the SGC personnel (while the Tok'ra do the same on their base), beginning with Major Graham's team. She then finds out that Lt. Louise Astor (Lauren K. Robek) is also a Za'tarc. Astor agrees to undergo a procedure to remove the programming, but because it is very painful she demands it to stop and finally becomes violent. She breaks free and shoots at several people before she kills herself with a gunshot to the head.
 
+> **The Crisis** She breaks free and shoots at several people before she kills herself with a gunshot to the head.
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 Later, SG-1 is tested and they find out that Colonel Jack O'Neill (Richard Dean Anderson) and Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) also seem to be Za'tarcs. O'Neill and Carter are incarcerated, with the intention of sedating and restraining them during the summit. After being told that an autopsy of someone who has undergone the procedure might help to refine it, O'Neill agrees - he says Carter's brain is far more valuable than his. Carter gets injected with the sedative, and realizes that she and O'Neill were lying, but not consciously, about one of their previous missions. She asks for a moment alone with O'Neill, and says that there was something she and he were not admitting - "given their working relationship and military ranks." He understands her meaning and is then retested. He relates the incident as before, adding this time that he did not leave Carter on Apophis (Peter Williams)' ship because he cares about her "a lot more than I'm supposed to". Carter is retested, and like Colonel O'Neill she is also finally determined to not be a Za'tarc.
+
+> **Backstory: Martouf:** Martouf: Martouf, host to the Tok'ra Lantash, a gentle diplomat who loved Jolinar and finds her echo in Samantha Carter.
+
 
 However, they realize that Martouf (JR Bourne) could well be one. This conclusion proves to be true, and when the Fake President (Roger Allford) appears, he starts to fire on him. He is shot multiple times by security before Teal'c (Christopher Judge) and Carter manage to neutralize him with a Zat'nik'tel to prevent him self destructing. His body is preserved in order to later be autopsied, so that his death would contribute to anti-Za'tarc knowledge for the Tok'ra.
 
@@ -1412,7 +1467,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Window_of_Opp
 
 **Plot part 1 of 5 · Estimate ~0:00 to ~12:47**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 SG-1 is currently assigned to P4X-639, a planet experiencing a coronal mass emission from its sun, causing a geomagnetic storm that Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) is measuring. Dr. Daniel Jackson (Michael Shanks), meanwhile, is examining the writing on a device in line with the Stargate with an alien archaeologist named Malakai. Daniel observes that the writing on the device is similar to Latin. While he is thinking aloud about the nature of the machine itself, Malakai urges Daniel and his teammates to leave due to the incipient emission.
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
 
 A sensor device that Malakai is holding suddenly alerts him that the geomagnetic storm has reached its peak and that he has to act immediately. He pulls out a concealed weapon and stuns Daniel before starting the machine. Carter, meanwhile, has finished the preparations for her readings and Colonel Jack O'Neill (Richard Dean Anderson) calls for Daniel, who fails to respond. Suddenly the Stargate activates behind them and they duck out of the way of the kawoosh. Meanwhile, on Earth, the Stargate has activated at the same moment, causing a series of electrical arcs around the Stargate. On P4X-639, O'Neill and Teal'c (Christopher Judge) go to Malakai while Carter tends to Daniel, but after a moment a flash strikes the three at the altar and the scene flashes into white.
 
@@ -1423,6 +1484,9 @@ The briefing is about the upcoming mission to P4X-639, which SG-15 had visited t
 **Plot part 2 of 5 · Estimate ~12:47 to ~27:04**
 
 At that moment, an unscheduled off-world activation occurs, and Teal'c (Christopher Judge) and O'Neill (Richard Dean Anderson) both give details about what is about to happen: SG-12 is returning ahead of schedule and one of their number has been injured.
+
+> **Backstory: Janet Fraiser:** Janet Fraiser: Dr. Janet Fraiser, the SGC's chief medical officer: small, formidable, and the person every team hopes is waiting in the infirmary.
+
 
 O'Neill and Teal'c are both inspected by Dr. Janet Fraiser (Teryl Rothery) while they relate the details of the mission that has not yet happened. Based on the odd occurrences, Major General George S. Hammond (Don S. Davis) decides to postpone the mission until they know what's going on. Daniel (Michael Shanks) stops O'Neill in the hallway afterward to ask about details of the ruins, whereupon he is run into by MSgt. Sylvester Siler (Dan Shea), which O'Neill implies he'd known would happen and did not stop. Some time after this, Hammond confirms that O'Neill and Teal'c are in perfect health, but before they can be put on active duty there is an unscheduled off-world activation, accompanied by the same arc lightning effect seen before. A moment later, there is a flash of light and O'Neill is again at breakfast at the same moment Daniel asks his original question.
 
@@ -1455,6 +1519,8 @@ Finally, Daniel has finished the translation and confirmed that the planet was o
 SG-1 returns to the planet to break the loop, but Malakai is expecting them and has the altar blocked by a Goa'uld force shield. In attempting to talk Malakai into shutting down the machine, he reveals that the reason why he's doing it is to see his wife (Nicole Forest) again, who died twelve years earlier. However, since she died of a congenital heart condition there is no way to save her. O'Neill (Richard Dean Anderson) tells him that he wouldn't be able to stand going through her death again, telling him of the death of his own son and that he could never go through that again. Malakai agrees and shuts down the device before it begins again.
 
 Back on the base, O'Neill, Carter (Carmen Argenziano), and Daniel (Michael Shanks) are at breakfast. O'Neill comments on how the oatmeal is a nice change of pace from the Froot Loops he has been eating. Carter informs them that the Tok'ra had been trying to reach them for over three months, but the loop could have lasted for longer, there is no clear indication how long exactly it had lasted. Daniel asks O'Neill if he ever did anything "crazy" without fear of consequences while trapped in the loops. O'Neill states that he asked that before, but instead of elaborating he gives a long look at Carter and continues eating.
+
+> **The Crisis** Daniel asks O'Neill if he ever did anything "crazy" without fear of consequences while trapped in the loops.
 
 ### Characters
 
@@ -1671,9 +1737,20 @@ SG-1 is about to go on a mission to scout a planet for a possible new homeworld 
 
 At the request of Dr. Svetlana Markov (Marina Sirtis), SG-1 is sent to investigate why this is. SG-1 and Markov fly to the Russian base and enter the facility. During the search, they discover that all base personnel are dead, seemingly from a nerve gas. After failing to turn off the Russian Stargate, it is discovered that the radio signal from the Nuclear powered reconnaissance drone is keeping the gate open and cannot be shut down from this side.
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 Markov, Dr. Daniel Jackson (Michael Shanks) and Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) go through to the Water planet to turn off the drone, while Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) search the base. They manage to find Colonel Harold Maybourne (Tom McBeath) in a freezer, but when they take him out, he is miraculously revived, and small, watery alien beings come out of him. The water vapor alien then enters Teal'c, and use him to go to the Stargate. O'Neill attempts to stop him, but Teal'c opens the gate, and the aliens come out of Teal'c and go through the Stargate.
 
 Meanwhile, on the other side, it is discovered that the water that has submerged the civilization are actually aliens, the same kind that infected Maybourne. After the beings go through the Stargate to their homeworld, Markov, Jackson and Carter are sent back to Earth, having had their sub crushed and having been captured by the aliens.
+
+> **The Crisis** Meanwhile, on the other side, it is discovered that the water that has submerged the civilization are actually aliens, the same kind that infected Maybourne.
 
 **Plot part 2 of 2 · Estimate ~55:43 to ~60:00**
 
@@ -1945,11 +2022,17 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_First_One
 
 **Plot part 1 of 4 · Estimate ~0:00 to ~6:27**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 fossil.]] After three weeks with SG-11 on P3X-888, Dr. Daniel Jackson (Michael Shanks) is certain that the Goa'uld originated there. The story begins with Daniel boxing a fossilized Goa'uld queen, and making the "significant" discovery that they have no Naquadah in their blood stream.
 
 Suddenly, the camp is attacked by an Unas (Vincent Hammond) who knocks out Daniel before dragging him away while the rest of SG-11 presumably give chase.
 
 The Stargate opens on Earth, giving SG-11's IDC. Major General George S. Hammond (Don S. Davis) opens the Iris and only one person comes through. Dr. Robert Rothman (Jason Schombing) announces a member of his team is dead, and Daniel has been taken by what he believes is an Unas.
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
 
 Immediately, Hammond tells Colonel Jack O'Neill (Richard Dean Anderson) he is permitted to go with SG-1 and SG-2, and to take FN P90 Personal Defense Weapons.
 
@@ -1967,6 +2050,9 @@ He manages to get out of the stream before it reaches him, but it leaps out of t
 
 Daniel is allowed to explore the cave, and the pictographs on its walls, along with clues like the bony neck protector which the Unas (Vincent Hammond) wears indicate to him that the Unas which did not get taken as hosts by the Goa'uld have moved into the caves in order to avoid being taken. However, while exploring the cave, the Unas does something which changes the mood drastically, drawing another pictograph which indicates to Daniel that he has been 'marked for death'.
 
+> **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
+
+
 attacks Teal'c (Christopher Judge).]] Meanwhile, the rescue team stops to rest. O'Neill (Richard Dean Anderson) is suspicious of Hawkins (Barry W. Levy)' recent behavior/mental lapses, and asks Rothman (Jason Schombing) if he thinks anything is wrong with him.
 
 Rothman doesn't think so, but unseen by the rest of the group, Hawkins' eyes flash.
@@ -1980,6 +2066,8 @@ A short while later, we see that Major Hawkins (Barry W. Levy) is surreptitiousl
 When Daniel wakes up the next morning, his captor is still asleep, and briefly considers bashing in the Unas (Vincent Hammond)' skull with a large rock. He cannot bring himself to do it, however, owing to his total uncertainty about what the Unas really intends to do with him. The Unas' hand appears to be bleeding (apparently a gunshot wound from earlier), and Daniel offers to help him with his injury. He removes the bullet, whereupon he attempts to ask for his freedom (see quote below). However, the Unas does not seem agreeable, and takes him further back into the cave. Daniel makes markings on the walls as they go, and SG-1 manage to find the cave and follow the markings.
 
 It turns out that the Unas is taking him to another Unas, who is apparently his senior. The older Unas starts for Daniel, but Daniel's captor intercedes, apparently trying to convince him that Daniel is "Chaka (Dion Johnstone)," a word which Daniel has been attempting to figure out for some time now. This stops the Unas, but at this moment, SG-1 arrives. Daniel tells them not to shoot, and they don't, but the elder Unas roars loudly, causing many other Unas to appear from within the caves. The situation begins to look very bad, but Daniel has a flash of insight, and realizes that his captor had captured him in order to fulfill some rite of passage, and that though the intent of the rite of passage was apparently to bring back a captive and kill it, the Unas now desires that Daniel actually be made a member of the clan. The clan does not appear to like the idea, and one of the Unas attempts to kill Daniel. Daniel, however, having learned a couple of words in Unas during his time with his captor, yells what he believes to mean "No, danger!!" The Unas pauses, but charges again, and SG-1 is forced to fire upon him. Though they shoot 15-20 rounds into him, he is still alive, and makes another charge. Daniel's captor, however, stands up to the elder, and ends up dispatching him fairly easily. This victory makes him the alpha male of the clan, at which point he again seems to invite Daniel to join. Daniel declines, but they appear to have parted on friendly terms, with an invitation to Daniel to return someday.
+
+> **The Crisis** The situation begins to look very bad, but Daniel has a flash of insight, and realizes that his captor had captured him in order to fulfill some rite of passage, and that though the intent of the rite of passage...
 
 ### Characters
 
@@ -2222,6 +2310,9 @@ After several months of searching, Stargate Command finally locates a planet sui
 
 However, two weeks after resettling the Enkarans on P5S-381, SG-1 discovers that an alien ship is terraforming the planet, making it suitable for a sulfur-based life form. These changes will kill the Enkarans, when it reaches their village the following day. The Enkarans refuse to leave, since they are too many and because there is no other planet they can settle on.
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 After Major General George S. Hammond (Don S. Davis) refuses to grant the ammunition required to mount an offensive against the enormous vessel, Colonel Jack O'Neill (Richard Dean Anderson) decides that their only option is to try and communicate with whatever lifeforms might be on the ship. SG-1 sets up a radio transmitter and within a short space of time they are transported on board the alien vessel.
 
 They are greeted on board by a biomechanical life form generated by the ship to appear in the image of the Enkarans. The creature calls itself Lotan (Brian Markinson). He explains to them that the ship was built by the last of a now-extinct race known as the Gadmeer.
@@ -2230,7 +2321,15 @@ They are greeted on board by a biomechanical life form generated by the ship to 
 
 The Gadmeer were a 10,000-year-old, highly advanced race of sulfur-based creatures, overcome by a stronger military power. Rather than embrace extinction, the Gadmeer filled the ship with genetic samples of its race, and of plants and animals from their world. The ship's computers were filled with all the knowledge, art, music and philosophy of the Gadmeer. The ship's computer was programmed to search for the most suitable planet where the Gadmeer civilization could be reborn. Now that the terraforming process has started it can't be stopped because there is not enough energy to start on a new planet. So the team is caught in the position of deciding whether to help the Enkarans or let the spaceship terraform the planet.
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 Jack O'Neill (Richard Dean Anderson) is adamant that the Enkarans be saved, stating that they shouldn't care about an already extinct species but Dr. Daniel Jackson (Michael Shanks) remains convinced that there is a way for both races to survive. Whilst Daniel goes back to try and convince the Gadmeer to find another planet to terraform, O'Neill tries to devise a way to launch an attack on the ship. After much hesitation, O'Neill orders Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) to convert the Naquadah generator, which was going to power the Enkaran village for the coming year, into a Naquadah bomb which will detonate when the ship passes the location of it.
+
+> **The Crisis** Whilst Daniel goes back to try and convince the Gadmeer to find another planet to terraform, O'Neill tries to devise a way to launch an attack on the ship.
 
 Meanwhile, Daniel convinces Lotan (Brian Markinson) to see the Enkarans and to see what he will destroy. Although Lotan agrees that he doesn't want the Enkaran civilization to be destroyed, he has to follow his program and so the terraforming continues. However Daniel is finally able to convince Lotan to stop the terraforming temporarily, shortly before the ship reaches the village of the Enkarans. Then the ship detects the Naqahdah bomb, briefly brings it inside to see if it can be disarmed, then is ejected into the atmosphere where it detonates harmlessly.
 
@@ -2500,6 +2599,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Beneath_the_S
 
 An advanced alien city sits in the middle of a planetary ice age. The elements rage around it, but the city remains protected by a giant dome. Deep underground, the working class maintains the systems that power the great city — though they do not even know it exists.
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
 Four of these workers are SG-1. Colonel Jack O'Neill (Richard Dean Anderson), Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) and Dr. Daniel Jackson (Michael Shanks) line up for the afternoon meal. Kegan (Kim Hawthorne), the young woman who dishes out their food, is not happy to see Carter. She refuses to give her bread, and a scuffle ensues. Daniel and Jack end up in a fight, but Teal'c (Christopher Judge) grabs the colonel and tries to stop him. He tries to convince them that they are friends — that all four of them are part of something called "SG-1." Teal'c is dragged away shouting, "We do not belong here!"
 
 The memories of SG-1 have been wiped out — or at least covered by false memories. They know of O'Neill as "Jonah," Carter as "Thera," and Jackson as "Karlan." Teal'c, they believe, is called "Tor."
@@ -2525,6 +2633,8 @@ Later, while moving to release the pressure from one of the machines, Teal'c (Ch
 Carter (Carmen Argenziano), Jackson (Michael Shanks) and O'Neill continue to slowly remember more and more of their pasts. Sam recalls details about the SGC — names like "SG-1," "DHD," "GDO." Jack begins to remember his feelings for Carter, and the two grow closer. Personalities begin to resurface as they continue to dig deeper — expressions, like Jack's "for cryin' out loud," escape. Sam inadvertently refers to O'Neill as "sir."
 
 In a dream, O'Neill remembers seeing the city and speaking with Calder. He confronted him about the slave labor underground, and refused to recommend trade with this world. Calder had SG-1 captured and stamped them with new personalities in order to keep the secret slave labor from being revealed.
+
+> **The Crisis** Calder had SG-1 captured and stamped them with new personalities in order to keep the secret slave labor from being revealed.
 
 **Plot part 4 of 5 · Estimate ~40:20 to ~57:03**
 
@@ -2765,13 +2875,24 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Point_of_No_R
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~35:06**
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 Martin Lloyd (Willie Garson) telephones Stargate Command and gets their attention by describing the Stargate and mentioning Colonel Jack O'Neill (Richard Dean Anderson) by name. He goes on to request a face-to-face meeting.
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
 
 While O'Neill meets with the man, the rest of the team listens in. Martin explains that he is from outer space, and that he doesn't belong on Earth. O'Neill continues to stall him, even hunting through a local forest to find his spaceship, while Major Samantha Carter (Carmen Argenziano) (Amanda Tapping), Dr. Daniel Jackson (Michael Shanks) and Teal'c (Christopher Judge) (using his Murray for the first time) head to Martin's house to investigate further. There, what the team finds is of very little of use. He is a conspiracy theorist who catalogs everything. The main find, however, is a cabinet full of prescription drugs, and . As the team is searching Martin's house, a mysterious group of men observe them through cameras planted throughout.
 
 Out in the woods, O'Neill and Martin have been unable to find anything and give up their search. O'Neill convinces Martin that he should stop taking his medications to help him remember more; he has a vision in which he see seven symbols; a Stargate address, with Earth as a point of origin. O'Neill now is convinced that there is more to Martin than meets the eye.
 
 While this is going on, Jackson and Carter meet with Martin's psychiatrist, Dr. Peter Tanner (Robert Lewis). He gives them Martin's work address. Jackson and Carter go to what appears to be an empty warehouse, and are captured and interrogated by the four men watching them earlier. Unable to make contact with Carter, O’Neill goes to the doctor's office but finds it deserted.
+
+> **The Crisis** Jackson and Carter go to what appears to be an empty warehouse, and are captured and interrogated by the four men watching them earlier.
 
 **Plot part 2 of 2 · Estimate ~35:06 to ~60:00**
 
@@ -2996,7 +3117,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Tangent/Trans
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~28:17**
 
+> **Backstory: Apophis:** Apophis: Apophis, the serpent god, first and most personal of SG-1's System Lord enemies, whose attack through the gate opens the series.
+
+
 Teal'c (Christopher Judge) is test-flying the X-301 Interceptor, an experimental United States Air Force fighter assembled from parts of two of Apophis (Peter Williams)' Death Gliders (recovered after Apophis' attack on Earth) and human tech. It can achieve escape velocity with virtually no G-forces for the pilots, and even Carter (Carmen Argenziano) doesn't fully understand how it works. Lt. General Maurice Vidrine (Steven Williams) is impressed (though not as much by O'Neill's sense of humor.)
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
 
 The next test is aerial combat, with the SGC serving as Mission Control Center. Colonel Jack O'Neill (Richard Dean Anderson) joins Teal'c in the X-301, but they overshoot the attack run, heading directly out into space. "We are no longer in control of the vehicle. I repeat, we have lost control and cannot eject. Please advise."
 
@@ -3006,7 +3133,12 @@ Affected by the time lag it takes for radio signals to reach the X-301, Major Sa
 
 **Plot part 2 of 3 · Estimate ~28:17 to ~57:11**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 Dr. Daniel Jackson (Michael Shanks) contacted allies capable of spaceflight. Anise of the Tok'ra throws him a secret bone by saying she will not risk exposing a covert operative on a Goa'uld-occupied world, even though a Tel'tak is within a day or so of Earth. Carter pinpoints the world, she and Daniel 'gate there and are picked up by Transportation rings. Fortunately, it is the Tok'ra operative, Jacob Carter (Carmen Argenziano), who quickly reigns in his temper (he was preparing to destroy part of the planet) once he realizes his friends' lives are at stake. The ship will reach the X-301 in roughly 24 hours.
+
+> **The Crisis** Fortunately, it is the Tok'ra operative, Jacob Carter, who quickly reigns in his temper (he was preparing to destroy part of the planet) once he realizes his friends' lives are at stake.
 
 With 12 hours of air remaining, Teal'c (Christopher Judge) decides to go into an extremely deep state of kelno'reem, slowing his heart rate, reducing his oxygen consumption. O'Neill (Richard Dean Anderson) asks who he'll talk to. Teal'c renders O'Neill speechless with his depth of feeling and friendship.
 
@@ -3236,11 +3368,22 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Curse/Tra
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~35:28**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 Dr. Daniel Jackson (Michael Shanks) reads in a magazine that his archaeology professor, Dr. David Jordan (David Abbott), has died in a lab explosion. He attends the funeral, where he is reunited with colleagues whom he knew before he began speaking about his 'wild theories' concerning the Egyptian gods. Dr. Steven Rayner (Ben Bass) is not pleased to see Dr. Jackson because of Dr. Jackson's theories. Dr. Sarah Gardner (Anna-Louise Plowman), with whom Daniel had a relationship before he entered the Stargate Program, is happy to see him.
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
 
 Gardner shows Jackson the artifacts from the Stewart expedition, which are rumored to be cursed. Sarah realizes a gold amulet is missing. Jackson goes to the storage area of the museum, where he finds an Egyptian burial jar which Dr. Jordan had been forbidden to open by the Egyptian government. Jackson calls Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) to inform her that the canopic jar has Egyptian hieroglyphs and Goa'uld symbols on it. Jackson takes the jar to the SGC. Jackson calls Teal'c (Christopher Judge), fishing in Minnesota with Colonel Jack O'Neill (Richard Dean Anderson), for help with a translation from Goa'uld of the line "banished to oblivion."
 
 Jackson explains to Major General George S. Hammond (Don S. Davis) and Carter that the jar is related to the myth of the mother of the Egyptian gods, Isis, who was thrown into the Nile along with Osiris by Setesh. Furthermore, the record of the expedition that found the jars records two jars having been found. Jackson returns to Chicago in search of the other jar. Rayner tells Daniel that the Osiris jar was destroyed in the explosion of the lab and denies knowledge of the missing amulet.
+
+> **The Crisis** Rayner tells Daniel that the Osiris jar was destroyed in the explosion of the lab and denies knowledge of the missing amulet.
+
+> **Backstory: Janet Fraiser:** Janet Fraiser: Dr. Janet Fraiser, the SGC's chief medical officer: small, formidable, and the person every team hopes is waiting in the infirmary.
+
 
 Samantha Carter performs an MRI on the canopic jar of Isis, and finds inside it a Goa'uld symbiote. Dr. Janet Fraiser (Teryl Rothery) removes the symbiote from its jar. It is dead, but in perfect condition. The jar was meant to keep the symbiote alive indefinitely, but when the jar's seal was broken, it died.
 
@@ -3490,7 +3633,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Serpent's
 
 Late at night, on Chulak, Teal'c (Christopher Judge) meets with two Jaffa (Chris Duggan), Rak'nor (Obi Ndefo), and Ma'kar (Art Kitching), to pitch his idea in the possibility of a great rebellion against the false gods, the Goa'uld. All goes well until the end of the meeting, when Rak'nor reveals that the meeting was a trap to capture the Shol'va (traitor).
 
+> **Backstory: Apophis:** Apophis: Apophis, the serpent god, first and most personal of SG-1's System Lord enemies, whose attack through the gate opens the series.
+
+
 Selmak/Jacob Carter (Carmen Argenziano) is at Stargate Command, "on vacation", when a transmission comes through the Stargate from the Tok'ra. They have intercepted a transmission (thanks to Tanith) between Heru'ur (Douglas Arthurs) and Apophis (Peter Williams) (currently the two most powerful Goa'uld in the galaxy), who intend to meet. Though Heru'ur is ostensibly allied with the System Lords against Apophis, it seems as though he is attempting to forge a deal with Apophis behind their backs. Such an alliance would prove too much for anyone in the galaxy to oppose, ultimately resulting in the complete domination of Apophis over the entire galaxy. Selmak states that their best bet would be to attempt to sabotage the meeting, causing Heru'ur and Apophis to war against each other, decimating both armies and returning the balance of power to the System Lords, which for the time being would be preferable to one, all-powerful Goa'uld.
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 Selmak knows that the meeting is to take place in a minefield left behind by the extinct Tobin; a minefield which will actively seek out and destroy any use of weapons by either party. The plan is to reach the minefield before the meeting, and reprogram one of the mines to target Apophis' mothership. If he thinks Heru'ur is behind the attack, Selmak believes he will retreat, then order his armies to attack Heru'ur's planet. The catch comes in the difficulty of reprogramming the mine - the mines apparently change location somewhat randomly, and the Tok'ra have been unable to translate a text which they believe is the manual for how the mines work. Fortunately, with Dr. Daniel Jack (Richard Dean Anderson)son's (Michael Shanks) help, they complete their translation, and Selmak believes that, due to the way the mines operate, it should actually be possible to teleport a mine onboard their vessel, and as long as they move their ship along with the mine, it should be unable to tell the difference between deep space and the inside of their vessel.
 
@@ -3498,9 +3647,14 @@ Meanwhile, Teal'c is being heavily tortured on Heru'ur's Ha'tak by Terok (Paul K
 
 **Plot part 2 of 3 · Estimate ~26:12 to ~57:39**
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 SG-1 and Selmak arrive in the Tobin system, where the meeting is to take place. They teleport one of the mines aboard, and Selmak maneuvers the ship through the minefield, having to both avoid other mines and keep their mine centered in the ship. At first, they can't even find an access panel on the mine, but they eventually take a chance, and an access panel opens up on the bottom. They begin attempting to reprogram, but they have a close call, and the mine almost touches the inside of their vessel. Suddenly, Apophis (Peter Williams)' mothership arrives, and they are forced to cloak. At the same time, green lights begin flashing on the control panel, which is apparently a "very bad" thing, so Colonel Jack O'Neill (Richard Dean Anderson) is forced to take the controls so that Selmak can assist in the reprogramming. According to Jackson (Michael Shanks), the mine is due to explode in five minutes if they cannot enter a certain code.
 
 Heru'ur (Douglas Arthurs) and Apophis begin the meeting, and Heru'ur offers the alliance as expected. Heru'ur also offers a gift, as a token of his goodwill - to SG-1's horror, that gift is Teal'c (Christopher Judge). Apophis accepts the offer, the alliance is sealed, and Heru'ur commands Terok (Paul Koslo) to send Teal'c over to Apophis. Terok goes to get Teal'c, and decides to kill him himself, knowing that Apophis can (and will) simply resurrect him with a Sarcophagus. Rak'nor (Obi Ndefo) finally breaks down, as he cannot watch someone who has suffered so bravely be killed, and attacks Terok with his own Rod of Anguish.
+
+> **The Crisis** Rak'nor finally breaks down, as he cannot watch someone who has suffered so bravely be killed, and attacks Terok with his own Rod of Anguish.
 
 At the last minute, Major Samantha Carter (Amanda Tapping) realizes they are making a mathematical error in the code they are attempting, which solves their problem. They succeed in reprogramming the mine, but when the mine is ringed off the ship, it does nothing. Since they have completed their part of the mission, they decide to attempt a rescue of Teal'c by intercepting him during the ring transport between the motherships, just as he saved them from Sokar. However, they barely miss the teleportation, and since it was necessary to decloak to use the rings, they are discovered. At this moment, the Tok'ra operative aboard Apophis' ship activates the beacon which will attract the mine to Apophis' ship.
 
@@ -3786,9 +3940,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Chain_Reactio
 
 **Plot part 1 of 4 · Estimate ~0:00 to ~16:25**
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 On an alien planet, SG-1 is ambushed by the Goa'uld. Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) manages to dial out and transmit the SG-1 IDC back to Stargate Command. On the other end, the SGC receives their radio call and Colonel Jack O'Neill's (Richard Dean Anderson) explanation of the situation. Major General George S. Hammond (Don S. Davis), in violation of procedure, orders the Iris to be opened. Goa'uld energy blasts start coming through the Stargate, hitting the insides of the gate room. SG-1 makes it through just in time before General Hammond closes the iris.
 
 In the debrief afterwards, O'Neill thanks Hammond for opening the iris. Hammond gravely responds that had he followed procedure, they would all be dead. He then announces to the SG-1 team that he has decided to retire. O'Neill doesn't believe him and later tries to talk him out of it as Hammond is leaving his office. Afterwards, he exchanges personal words of farewell with each of the SG-1 members, including Teal'c (Christopher Judge): "On Chulak, when a great warrior retires from the field of battle, it is customary to sing a song of lament. --- Fortunately, we are not on Chulak."
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 The SGC is put under the command of Major General Henry Bauer (Lawrence Dane), who quickly turns the SGC on its head. He divides up SG-1, putting Teal'c in SG-3, the marine combat team, Dr. Daniel Jackson (Michael Shanks) behind a desk, and Carter to oversee the development of a new Naquadah-enhanced bomb. O'Neill, after complaining, is asked to take a vacation and rethink his insubordination.
 
@@ -3802,11 +3962,16 @@ O'Neill (Richard Dean Anderson) then goes to see ex-Colonel Harold Maybourne (To
 
 Carter finds out that the test planet for the naquadah bomb has life on it, and protests, to no avail. The bomb is sent by MALP to the planet, with a secondary observation MALP following. Daniel (Michael Shanks) bursts into the gate room, warning Bauer that the planet contains naquadah in the soil, which will amplify the effects of the explosion. Carter realizes that this is why the planet was chosen in the first place; many Goa'uld strongholds are laced with naquadah, and utilizing this fact may be to their advantage. However, in this case it may create an explosion that would consume the whole planet. Bauer insists that if this happens, the Stargate will be destroyed and Earth will feel no effects from the bomb.
 
+> **Backstory: Robert Kinsey:** Robert Kinsey: Senator (later Vice President) Robert Kinsey, the Stargate program's most persistent political enemy, convinced it should be under his control or shut down.
+
+
 O'Neill and Maybourne now have to blackmail someone high in the NID in order to get what they want. They go to Senator Robert Kinsey's (Ronny Cox) house, the politician who almost had the SGC shut down. Getting him to lead them up to his office, O'Neill holds him at gunpoint while Maybourne accesses his computer.
 
 **Plot part 3 of 4 · Estimate ~33:44 to ~51:20**
 
 At the SGC, the bomb is set off. Exactly as Carter (Carmen Argenziano) expected, the bomb starts a chain reaction, and the explosion destroys the observation MALP. The planet is destroyed, but the Stargate is not: the energy from the explosion provides it power, keeping the wormhole active, and transmitting deadly radiation through the Stargate back to the SGC. Carter orders the iris closed, but it will not hold forever. Carter urges the now in-over-his-head Bauer (Lawrence Dane) to order the evacuation of the base.
+
+> **The Crisis** Exactly as Carter expected, the bomb starts a chain reaction, and the explosion destroys the observation MALP.
 
 At a security station on Level 16, Teal'c (Christopher Judge), Daniel (Michael Shanks), Carter, and Bauer monitor the gate room. Carter explains there's still a chance that the wormhole will collapse after the theoretical 38-minute limit. Otherwise, the radiation will melt through the iris, and even if they were to engage the self-destruct, the Stargate would most likely survive, and with the planet on the other side turned into a ball of plasma able to power the gate for months, even its burial under a mountain wouldn't stop the radiation.
 
@@ -4066,11 +4231,19 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/2010) at the 
 
 The episode begins with Samantha Carter (Carmen Argenziano) (Amanda Tapping) breakfasting with her husband Joseph Faxon as they discuss their fertility problems. They also mention the Aschen, an advanced civilization who possess a very high grade of medical and other technology.
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 It turns out that the year is 2010, a 10-year jump into the future from the previous episode. Earth has transformed into a seeming paradise of long life and perfect health thanks to an alliance with the Aschen Confederation. It is the 10-year anniversary of SG-1's first encountering the Aschen, and there is going to be a ceremony commemorating the event. The Stargate now serves as a public gateway to other worlds and stands in the J.R. Reed Space Terminal. With the help of the Aschen, the Goa'uld have been defeated; the President of the United States is SG-1 nemesis Robert Kinsey (Ronny Cox). During the ten year anniversary ceremonies, the former SG-1 members are all present—minus Jack O'Neill (Richard Dean Anderson). It also turns out that Major General George S. Hammond (Don S. Davis) is dead.
+
+> **Backstory: Janet Fraiser:** Janet Fraiser: Dr. Janet Fraiser, the SGC's chief medical officer: small, formidable, and the person every team hopes is waiting in the infirmary.
+
 
 At this point in time, Sam and her husband, Ambassador Joseph Faxon (Christopher Cousins), are trying to get pregnant, but so far no luck. Their doctor, an Aschen, says there's nothing wrong with either of them and that they should just keep trying. When she tells Dr. Janet Fraiser (Teryl Rothery), Janet asks Sam to come by her office for an examination. Janet mentions that she is bored, given the near absence of disease thanks to Aschen medical technology. Sam agrees to be examined by her, and Janet makes a shocking discovery: Sam has been sterilized. She'll never be able to have children. Sam is devastated, not only because she can't have children, but because her Aschen doctor lied to her by telling her there was nothing wrong with her. Both wonder if this problem has occurred anywhere else in the world. They use the Aschen computer at Sam's lab to do a search, under the guise of running simulations of the collapse of Jupiter into a star.
 
 Sam and Janet soon discover a dark secret: Aschen medical treatments have made 91% of humans infertile, allowing them to bloodlessly take over the Earth through a long-term invasion. They appear to have killed General Hammond when he became suspicious.
+
+> **The Crisis** They appear to have killed General Hammond when he became suspicious.
 
 **Plot part 2 of 3 · Estimate ~24:37 to ~54:33**
 
@@ -4079,6 +4252,9 @@ The former members of Stargate Command and SG-1 realize that it will be impossib
 They need to obtain a GDO in order to cause Stargate Command to open the Iris. So Sam and Daniel visit the former SGC, which is now turned into a museum, and meet O'Neill. But they find the one on display was a replica; Walter (Gary Jones), now working there as the Operations Tech Advisor, explains the only remaining GDO is in the Oval Office, on President Kinsey's desk. Sam has to ask her husband, who is an ambassador to the Aschen, to steal it for them by swapping it out with the museum replica while meeting with Kinsey (Ronny Cox). In the course of this, Sam discovers that he knew about the Aschen plan to decrease human fertility to stop overpopulation, though they had told him they would only make 1/3 of the population infertile.
 
 Within Aschen's computer room they now have the time of next solar flare and Joe has successfully brought the GDO from Kinsey. But in exchange he makes O'Neill promise that Carter (Carmen Argenziano) be kept out of the final assault on the Stargate.
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 ]] To get control of the Stargate, they enlist the help of Teal'c (Christopher Judge) and another Jaffa. They are able to break through the strong defense measures surrounding the Stargate and dial the gate. However, as the former SG-1 members try to get to Jack, to send his hand-written note through the gate, they are killed one by one, with each getting a bit closer. After the deaths of Teal'c, Jack, and Dr. Daniel Jackson (Michael Shanks), Sam breaks away from her husband and rushes to the Stargate. Her husband starts yelling that they shut off the security system because he is the ambassador, but his demands are ignored. She grabs the note from O'Neill's hand and begins to run towards the gate. As she is cut down by the lasers, she just barely manages to throw the note, stained with his blood, through the gate. Janet (Teryl Rothery) is the only survivor, as she had traveled to Chulak to set things up with Teal'c before the attack began.
 
@@ -4353,11 +4529,20 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Absolute_Powe
 
 **Plot part 1 of 4 · Estimate ~0:00 to ~30:31**
 
+> **Backstory: Apophis:** Apophis: Apophis, the serpent god, first and most personal of SG-1's System Lord enemies, whose attack through the gate opens the series.
+
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 SG-1 arrive on Abydos after Kasuf (Erick Avari) has asked for their help in investigating a strange incident; a wind blew out of an active Stargate with a mysterious voice calling Sha're's (Vaitiare Bandera) name. Kasuf leads them to the place where the voice was heard. Major Samantha Carter's (Carmen Argenziano) (Amanda Tapping) instruments report a buildup of static electricity as Daniel hears a voice call his name. A wind swirls into a tornado. Dr. Daniel Jackson (Michael Shanks) identifies himself and the vortex dissipates, leaving a young boy who says he is Shifu (Lane Gates), the Harcesis. Being a Harcesis, Shifu has the genetic memory of all previous Goa'uld that came before his parents, Apophis (Peter Williams) and Amaunet. He says that Oma Desala (Mel Harris), on Kheb, taught him how to suppress this knowledge. The boy is unnaturally old considering he was last seen as a newborn only a year ago (see "Maternal Instinct").
 
 SG-1 takes Shifu to Stargate Command where Dr. Janet Fraiser (Teryl Rothery) discovers traces of nanites (the same as those from the episode "Brief Candle") in his system, which explain his accelerated growth, but they are inactive. Since the treaty between the Tau'ri and the Tok'ra states that they must share all potential sources of information related to the Goa'uld, the Tok'ra are told of Shifu. The Tok’ra communicate plans to use a Memory recall device in order to access his memories. In the meantime, Dr. Jackson talks to Shifu about Sha're and how she passed a message to him through the ribbon device (see "Forever in a Day"). Jackson quickly inquires about his Goa'uld memories. Shifu, quoting Oma, says the evil in his mind is too strong to resist so, “the only way to win is to deny it battle.” Daniel, knowing the importance of the knowledge, asks him to remember. Shifu simply touches Daniel, who collapses.
 
 probes Daniel's mind to "teach" him that his sub-conscious is too powerful.]] Jackson awakens with the Goa'uld knowledge in his head and begins to spout plans for a satellite, capable of detecting Goa'uld vessels thousands of light years away as well as easily destroying them, the perfect basis for an anti-Goa'uld defense system. Even Carter is unable to completely understand the device. Jackson demands the Tok'ra not be involved as any spy in their ranks would alert the Goa'uld before the project could come to fruition. In addition, only a network of these satellites orbiting Earth will create an effective shield. Thankfully, Shifu, having imparted this useful knowledge, does not have to remember anything.
+
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
 
 Later, in a full briefing with Major Paul Davis (Colin Cunningham) from the Pentagon, Daniel explains that the entire SGC must focus its resources into raw Naquadah retrieval. Jackson insists that the Russians be kept in the dark, even though this violates a treaty, and the project be completed in only a year, effectively doubling the cost to $160 billion, according to Davis. Labor will be strategically divided to maintain security (Andrew Hedge). Daniel then supplies Major Davis with a list of "personal requirements". Colonel Jack O'Neill (Richard Dean Anderson) goes to talk to Jackson after the meeting. O'Neill has been put in charge of the retrieval operations, it was either that or retire again. Jackson has sent Teal'c (Christopher Judge) off-world somewhere on a mission he refuses to discuss.
 
@@ -4374,6 +4559,8 @@ Inviting O’Neill to watch the launch, they ring to an underground control room
 **Plot part 3 of 4 · Estimate ~43:17 to ~58:06**
 
 in orbit]] However, the launch brings about an international crisis with Russia and China, who put their forces on high alert over these new "communications satellites." As the Russians prepare to destroy an AG-3, Jackson (Michael Shanks) advises the Chairman of the Joint Chiefs of Staff (General Maurice Vidrine (Steven Williams), promoted from Lt. General in "Tangent") to make a demonstration by taking out a Russian satellite with the AG-3 system, which only succeeds in infuriating the Russians into launching more anti-satellite weapons.
+
+> **The Crisis** However, the launch brings about an international crisis with Russia and China, who put their forces on high alert over these new "communications satellites." As the Russians prepare to destroy an AG-3, Jackson advises the Chairman of the...
 
 In a bold move, Daniel commandeers the AG-3 system, targeting and obliterating Moscow, but not before O'Neill (Richard Dean Anderson) tries to stop the man by pulling a gun and shooting at Daniel. However, the bullets are harmlessly stopped by a Goa'uld personal shield around Daniel.
 
@@ -4620,13 +4807,24 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Light/Tra
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~31:08**
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 SG-5 along with Dr. Daniel Jackson (Michael Shanks) discovers a deserted Goa'uld palace on P4X-347. One of the rooms in the palace contains a pedestal that generates a huge, cascading light show that mesmerizes everyone.
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 commits suicide.]] Back on Earth, Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) along with Lt. Dean Barber (Link Baker) from SG-5 prepare to leave for the planet, but Barber commits suicide by running into the energy vortex of the unstable wormhole. As a result, the rest of SG-5 and Jackson are recalled from the planet. As usual, Jackson is impatient to return to the planet to continue working on various devices and translations within the palace. As the day progress, Jackson gets more frustrated and decides that he needs to return to P4X-347 to continue work. Colonel Jack O'Neill (Richard Dean Anderson) tells him that they will return the next morning, and Major General George S. Hammond (Don S. Davis) refuses to send him earlier.
+
+> **Backstory: Janet Fraiser:** Janet Fraiser: Dr. Janet Fraiser, the SGC's chief medical officer: small, formidable, and the person every team hopes is waiting in the infirmary.
+
 
 The next morning, Daniel fails to report in, and when Jack investigates, he finds Daniel moments away from committing suicide from depression. Jack is able to stop him and later takes him to the SGC infirmary where Dr. Janet Fraiser (Teryl Rothery) detects a significantly low level of neural activity that appears to be drug withdrawal. The rest of SG-5 is also displaying similarly low levels of neural activity.
 
 While Jackson is in the infirmary, the rest of SG-1 go to the planet and discover the same room with the light show. The three of them are hypnotized by it, although Carter is not able to detect any other form of radiation. As the team continues to explore the palace, they find a young boy, Loran (Kristian Ayre). He claims that his parents have left, but will return soon. SG-1 takes various environmental samples, along with blood samples from Loran and O'Neill returns to Earth to deliver them to Dr. Fraiser.
+
+> **The Crisis** The three of them are hypnotized by it, although Carter is not able to detect any other form of radiation.
 
 **Plot part 2 of 2 · Estimate ~31:08 to ~60:00**
 
@@ -4869,6 +5067,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Prodigy/Trans
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~24:18**
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
+> **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
+
+
 While Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) are visiting an off-world research facility on a moon and Dr. Daniel Jackson (Michael Shanks) is on a mission with SG-11, Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) is sent to the Air Force Academy to give a lecture on wormholes. During her stay, Carter meets Cadet (Ivon R. Bartok) Jennifer Hailey (Elisabeth Rosen), a cocky, insubordinate, brilliant cadet, who even finds a mistake in one of Carter's equations. Carter believes that Hailey would be a great asset to Stargate Command and tries to convince her stay in the academy, although she always gets in trouble and is even threatened with expulsion for breaking an upperclassman's nose.
 
 O'Neill and the scientists stationed at the facility in the meantime begin to butt heads. The scientists are irritated that O'Neill seems paranoid about everything, while O'Neill believes that the scientists are not being careful enough in their research. While exploring the moon, the team discovers an alien lifeform similar to a Will o' the wisp that can fly, pass through solid matter, and act intelligently. Despite O'Neill's protests, the scientists capture one for further study. The scientists believe that it may be an energy based life form and that it would be one of the greatest discoveries for mankind.
@@ -4884,6 +5091,8 @@ Hours later, Sam and Hailey (Elisabeth Rosen) prepare to go off-world with Haile
 They arrive at the same moon as the research facility where O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) are located.
 
 At the facility, things are not going well. Two scientists venture out into the forest to find more wisps, but the wisps are apparently aware that one of their numbers had been captured, and the scientists are mercilessly attacked. One scientist, Dr. Bill Thompson (Roger Haskett), is killed when the wisps pass through him several times and every time they do so burn the person. The other, Dr. Bill Lee (Bill Dow), is injured, but manages to run and warn the others. In the fight, a zat shot aimed at wisps also hits a man, and the wisps leave that man alone afterwards; it is guessed that it is due to temporary electrical change in the skin caused by being zatted. The team on the moon is forced to take shelter in the main building. Carter (Carmen Argenziano) runs an electric current through the aluminum walls of the facility to keep the wisps out, but since it was last serviced by the scientist who was killed, no one else knows how long the power should last, and it could cut out at any minute.
+
+> **The Crisis** Two scientists venture out into the forest to find more wisps, but the wisps are apparently aware that one of their numbers had been captured, and the scientists are mercilessly attacked.
 
 There Carter and Hailey clash about what to do. Carter thinks the wisps are angry at one of their number being imprisoned; Hailey thinks they turned violent as a result of substantial changes in the magnetic field present around the moon, caused by the moon passing over a magnetic pole of the gas giant. If Hailey is right, the creatures should return to being peaceful in a few hours. But if Carter is right, waiting will only make things worse. There isn't enough evidence to decide whose hypothesis might be correct either way, nor is each mutually exclusive.
 
@@ -5095,9 +5304,20 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Entity) at th
 
 **Plot part 1 of 1 · Estimate ~0:00 to ~60:00**
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 When Stargate Command dials P9C-372 and send a MALP, they discover highly advanced life. Suddenly the MALP seems to start flying, and before the connection is lost, the computers overload. Colonel Jack O'Neill (Richard Dean Anderson) cuts power to the gate manually, but computers are behaving as if controlled by an intelligence. Soon SG-1 realizes an alien life force has taken over the base's computer system. It uses cameras to follow their actions and shuts down the computers if necessary. When Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) wants to reboot the SGC's network, formatting drives and rebooting from the unnetworked backups from the day before, everything seems to be normal again. Only a minute later, a section is detected infested by the program/being, which had stored itself on the drive of a MALP. When SG-1 break their way into the MALP-room, the entity has used the MALP, then other machines and all computers in the room to build a supercomputer. It runs on the battery powering the emergency lights in the room.
 
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
+
 Dr. Daniel Jackson (Michael Shanks) argues instead of destroying the machine as O'Neill suggests, they should use the interface it provided (a keyboard and monitor). Carter asks the entity what it wants, and after a reply from the machine, an electric current runs from the keyboard to her fingers. She faints and is brought to the infirmary. Finally, through Carter, the entity is able to communicate its intentions: to destroy the threat Earth poses to its homeworld. SG-1 finds out that when the SGC had sent a MALP to the world, the Earth radio equipment needed to control their robot interfered with the aliens on the world, destroying many of them. Interpreting the action as an attack, the alien entity was sent to infiltrate the SGC's computer system and destroy the facility. While matter can only travel the way a gate was dialed, the entity, like radio waves, could use the radio carrier wave to get into the computer (though when the gate was shut down, it had not had time to complete the total destruction it intended).
+
+> **The Crisis** Interpreting the action as an attack, the alien entity was sent to infiltrate the SGC's computer system and destroy the facility.
+
+> **Backstory: Janet Fraiser:** Janet Fraiser: Dr. Janet Fraiser, the SGC's chief medical officer: small, formidable, and the person every team hopes is waiting in the infirmary.
+
 
 Angered with the fact that it uses Carter as host, O'Neill tells the alien that if it stays in Carter's body, the SGC would send wave after wave of MALPs to his planet unless it gave Carter back. In agony, Carter's body breaks free from the restraints it was put in, is trapped in the hall and (picture) emits an energy beam to the mainframe (via the lights and power outlets in the hall). O'Neill zat's Carter's body once but it does nothing. O'Neill is forced to zat her again (which should kill her). Carter falls to the floor. In the medical room Carter is on life support with O'Neill sitting watching over her. Dr. Janet Fraiser (Teryl Rothery) comes in and asks if Sam ever told him about her living will (that she doesn't want any extraordinary means) to which he replies, "Yeah, she told me." Dr. Frasier tells O'Neill there is no brain activity of any kind and that "I think it's time to let her go." O'Neill quietly asks Dr. Frasier to "wait a minute, huh?" Back in the MALP room, SG-1 sees "I AM HERE" written again and again on the screen. They realize it might be Carter, and Dr. Fraiser connects Carter's body to the supercomputer. Immediately a power surge enters the body, and the supercomputer shuts down. Carter's consciousness, restrained while the entity was in her body, is now returned to her body, and she is soon conscious again. Hammond (Don S. Davis) orders the planet locked out of the dialing computer.
 
@@ -5340,6 +5560,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Double_Jeopar
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~29:12**
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
+> **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+
+
+> **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
+
+
 On the world Juna, the Stargate activates and SG-1 comes through. However they are soon attacked by Jaffa (John DeSantis) and the natives of Juna. One of the natives named Darian (Matthew Harrison) recognizes them and asks them how they dare to return. SG-1 is captured but Colonel Jack O'Neill (Richard Dean Anderson) escapes. Captain Samantha Carter (Carmen Argenziano) (Amanda Tapping), Dr. Daniel Jackson (Michael Shanks), and Teal'c (Christopher Judge) are brought to a pyramid and confronted by Sindar (Bill Croft), the First Prime of Cronus (Ron Halder). SG-1 is then imprisoned and, in their cell, they discuss what to do next.
 
 In the evening Darian goes home but finds O'Neill waiting for him. O'Neill asks him what has happened on this world. Darian explains that SG-1 helped them free their world from Heru'ur but then Cronus came and enslaved them again. He also tells the Colonel that this time he won't believe them. O'Neill leaves.
@@ -5357,6 +5586,8 @@ The two O'Neill (Richard Dean Anderson)s get into an argument, which devolves in
 On the ship a Goa'uld named Ja'din (Belinda Waymouth) questions the robot Carter (Carmen Argenziano) and Teal'c (Christopher Judge), but they refuse to answer. She then tells Cronus (Ron Halder) that Teal'c wants to speak with him and he agrees. Teal'c is brought to Cronus but he kills the Jaffa (John DeSantis) and attacks Cronus. However, before he can kill the System Lord a Jaffa frees his master. The female Goa'uld again questions Carter and she tells her how to reactivate the energy source of the destroyed Daniel. This turns out to be a self-destruct command as well. The "dead" robot explodes, killing the Goa'uld and freeing Carter.
 
 In Darian's home, SG-1 and their remaining doubles make a plan to free the others and kill Cronus. Later a Jaffa brings O'Neill in the pyramid but are ambushed by Darian (Matthew Harrison), SG-1, and the doubles, who kill the Jaffa. The robot O'Neill is critically damaged in the firefight. The team is then beamed on board by the robot Carter. Teal'c helps his double but he is also overwhelmed. Before Cronus can kill him (in the same way as he killed his father Ronac, by crushing his symbiote) he is shot by the robot Teal'c, who then dies, his last words being "For our father".
+
+> **The Crisis** Before Cronus can kill him (in the same way as he killed his father Ronac, by crushing his symbiote) he is shot by the robot Teal'c, who then dies, his last words being "For our father".
 
 **Plot part 3 of 3 · Estimate ~48:18 to ~60:00**
 
@@ -5615,15 +5846,24 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Exodus/Transc
 
 **Plot part 1 of 5 · Estimate ~0:00 to ~18:06**
 
+> **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+
+
 A Goa'uld Ha'tak appears in orbit of the planet Vorash, the current main base of the Tok'ra. SG-1 transports down, much to Tanith's surprise. Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) meet with the Tok'ra High Council where they reveal to Tanith (Peter Wingfield) that they know all about him being a traitor. He is then imprisoned and Teal'c visits him. He informs Tanith about what will happen to him and they also talk about Shan'auc.
 
 On the ship the Tok'ra prepare to evacuate while Jacob Carter (Carmen Argenziano) talks with Jack about the ship and the Goa'uld. Jack states that they are lending the ship in exchange for learning how it works; Jacob reminds him about the time when the Air Force tried to retrofit a Death Glider. Jack states that they have been smart enough to steal the Ha'tak in the first place, more so than the Tok'ra have even thought to do. Jacob points out that SG-1 has been knocking down System Lords one by one, resulting in more power hungry Goa'uld to take their place, reducing the Tok'ra chances to defeat the Goa'uld once and for all. They have a plan but are still working on it.
 
 In his cell Tanith talks with a guard and then collapses (and is said to be dead by the guard). When the guards enter the cell, he overthrows them and flees.
 
+> **Backstory: Apophis:** Apophis: Apophis, the serpent god, first and most personal of SG-1's System Lord enemies, whose attack through the gate opens the series.
+
+
 He returns to the surface and uses a long range visual communication device to contact Apophis (Peter Williams). Teal'c then searches for him together with the Tok'ra.
 
 **Plot part 2 of 5 · Estimate ~18:06 to ~37:39**
+
+> **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
+
 
 Meanwhile, Jack (Richard Dean Anderson) and Dr. Daniel Jackson (Michael Shanks) are informed by Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) and Jacob that Apophis (Peter Williams) is coming and that they plan to destroy his fleet by blowing up Vorash' sun. This would be done by throwing the Stargate currently on Vorash into the sun while it is connected to P3W-451 – the planet where they found the black hole. The gate would suck in enough mass from the star to cause it to supernova. Jack agrees to the plan. Later Daniel talks with Teal'c (Christopher Judge) about his revenge on Tanith (Peter Wingfield) with Teal'c stating that in the future he will not be capable of such restrain.
 
@@ -5638,6 +5878,8 @@ At the planet Teal'c and Jack are able to destroy the Al'kesh (much to Tanith's 
 Back on the planet Jack (Richard Dean Anderson) and Teal'c (Christopher Judge) are unharmed although their glider crash-landed. They intend to go to the Tok'ra base to find Tanith (Peter Wingfield). However, Apophis (Peter Williams)' fleet appears and he sends two Jaffa (Kenton Reid) to retrieve Tanith. The repairs on the Ha'tak are finally complete and so they can hide from Apophis.
 
 At the location of the rings Teal'c is shot and presumably killed in the back with a staff weapon, and Jack is stunned by a Zat'nik'tel, but he (Jack) is able to kill the two Jaffa attacking them before ringing back to the Ha'tak.
+
+> **The Crisis** At the location of the rings Teal'c is shot and presumably killed in the back with a staff weapon, and Jack is stunned by a Zat'nik'tel, but he (Jack) is able to kill the two Jaffa attacking them before ringing...
 
 Later, on board the mothership, Tanith meets Apophis with Apophis noting that Tanith is injured. Tanith assures Apophis that the wound will heal with Apophis asking about the Tok'ra.
 
