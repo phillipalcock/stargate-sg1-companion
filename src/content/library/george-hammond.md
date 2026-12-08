@@ -19,9 +19,9 @@ In Season 1, Hammond was recalled from the edge of retirement when Apophis (Pete
 
 In Season 4, in Chain Reaction, Kinsey and the NID forced Hammond into retirement by threatening his family, and replaced him with General Bauer; Jack O'Neill (Richard Dean Anderson) worked with Harry Maybourne (Tom McBeath) to expose the scheme and Hammond was reinstated. In Season 5 he held command through Daniel Jackson's death and ascension in Meridian, and in Season 6 through the Anubis escalation. In Season 7, in Lost City, Hammond personally took the Prometheus to Antarctica to defend Earth during the battle with Anubis (David Palffy), flying into combat alongside his people.
 
-In Season 8, Hammond was promoted to Lieutenant General and moved to lead the new Department of Homeworld Security in Washington, handing the SGC to Jack O'Neill in New Order. He appears in that role in Seasons 8, 9 and 10, including the 200th episode celebrations in 200, still the programme's senior protector. 
+In Season 8, Hammond was promoted to Lieutenant General and moved to lead the new Department of Homeworld Security in Washington, handing the SGC to Jack O'Neill in New Order. He retired in 2005 and was succeeded in that post by O'Neill, after which he held a political position in President Hayes' administration; he was seen at the SGC as a retired officer during the Ori plague outbreak in Season 9, and his Season 10 appearances are a voice cameo in 200 and an alternate reality Hammond in The Road Not Taken. 
 
-Fate: George Hammond ends his SG-1 service as head of Homeworld Security, retired from front line command but still the officer Washington trusts with the programme. The wiki records that he later died of a heart attack, news delivered in the Atlantis finale, and that the starship USS George Hammond was named in his honour, with Samantha Carter (Amanda Tapping) as its commander.
+Fate: George Hammond ends his SG-1 service retired, having handed Homeworld Security to O'Neill, and still the officer Washington trusts with the programme. The wiki records that he later died of a heart attack, news delivered in the Atlantis finale, and that the starship George Hammond was named in his honour, with Samantha Carter (Amanda Tapping) as its commander.
 
 Source: Stargate Wiki.
 

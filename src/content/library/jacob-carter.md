@@ -7,13 +7,13 @@ faction: "Tok'ra"
 gateAddress: ""
 firstEpisode: "S02E09"
 lastEpisode: "S08E18"
-episodeCount: 26
+episodeCount: 24
 ---
 # Jacob Carter
 
 Jacob Carter is a retired United States Air Force Major General, the father of Samantha Carter (Amanda Tapping), and, for most of the series, the host of the Tok'ra Selmak, played by Carmen Argenziano. He becomes Earth's most trusted link to the Tok'ra and the alliance's ambassador in both directions.
 
-Before the series, Jacob was a career Air Force officer whose wife died in a car accident; Samantha blamed him for making her wait at the airport the night her mother died, and father and daughter were distant for years, as was Jacob from his son Mark. When SG-1 meets him he is a widower living with a diagnosis he has kept from his children.
+Before the series, Jacob was a career Air Force officer whose wife died in a car accident; His wife Debra died in a car accident after Jacob was late to pick her up and she took a cab instead; his son Mark blamed him for her death, and father and son did not speak for many years. When SG-1 meets him he is a widower living with a diagnosis he has kept from his children.
 
 In Season 2, in Secrets, Jacob was introduced as a general dying of lymphoma, proud of Samantha and angry that her Air Force career, as he understood it, wasted her gifts. When SG-1 made contact with the Tok'ra, Samantha proposed her father as a host for Selmak, an elderly and senior Tok'ra whose own host was dying. In The Tok'ra, Jacob blended with Selmak; the symbiote cured his cancer and Jacob gained a second life and a second career, and father and daughter reconciled in the process.
 
@@ -27,4 +27,4 @@ Source: Stargate Wiki.
 
 ## Episodes
 
-S02E09, S02E11, S02E12, S02E20, S03E02, S03E12, S03E13, S04E12, S04E14, S04E22, S05E01, S05E03, S05E15, S05E16, S05E21, S06E03, S06E09, S06E19, S07E03, S07E11, S07E12, S07E13, S07E16, S08E16, S08E17, S08E18
+S02E09, S02E11, S02E12, S02E20, S03E02, S03E12, S03E13, S04E12, S04E14, S04E22, S05E01, S05E15, S05E16, S05E21, S06E03, S06E09, S06E19, S07E03, S07E11, S07E12, S07E16, S08E16, S08E17, S08E18
