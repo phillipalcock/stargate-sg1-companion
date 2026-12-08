@@ -1,0 +1,233 @@
+{
+ "source": "Subtitle anchored and scene checked at part level; beat markers inside parts are matched beat by beat: basis 'subtitle' means the beat's own dialogue was matched in both the subtitle file and the Stargate Wiki transcript, 'scene' means the beat opens a transcript scene and carries that scene's anchored start, and any remaining beat is labelled Estimate on its marker. Subtitle source: Subscene, Treviso, Stargate SG-1 Season 6 DVD-NTSC retimed pack, subtitle id 3301230. Transcript: Stargate Wiki episode transcript.",
+ "chunks": [
+  {
+   "start": 8,
+   "end": 50
+  },
+  {
+   "start": 50,
+   "end": 102
+  },
+  {
+   "start": 102,
+   "end": 305
+  },
+  {
+   "start": 305,
+   "end": 880
+  },
+  {
+   "start": 880,
+   "end": 965
+  },
+  {
+   "start": 965,
+   "end": 2199
+  },
+  {
+   "start": 2199,
+   "end": 2294
+  },
+  {
+   "start": 2294,
+   "end": 2420
+  },
+  {
+   "start": 2420,
+   "end": 2459
+  },
+  {
+   "start": 2459,
+   "end": 2554
+  },
+  {
+   "start": 2554,
+   "end": 2559
+  },
+  {
+   "start": 2554,
+   "end": 2559
+  },
+  {
+   "start": 2554,
+   "end": 2559
+  },
+  {
+   "start": 2554,
+   "end": 2559
+  },
+  {
+   "start": 2554,
+   "end": 2559
+  },
+  {
+   "start": 2554,
+   "end": 2559
+  },
+  {
+   "start": 2554,
+   "end": 2559
+  },
+  {
+   "start": 2554,
+   "end": 2559
+  },
+  {
+   "start": 2554,
+   "end": 2574
+  }
+ ],
+ "paraStart": [
+  8,
+  24,
+  24,
+  44,
+  50,
+  59,
+  69,
+  99,
+  102,
+  112,
+  114,
+  305,
+  305,
+  321,
+  424,
+  859,
+  880,
+  922,
+  922,
+  944,
+  965,
+  1751,
+  1852,
+  1852,
+  2199,
+  2199,
+  2246,
+  2270,
+  2294,
+  2317,
+  2420,
+  2420,
+  2420,
+  2420,
+  2436,
+  2459,
+  2459,
+  2507,
+  2530,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554,
+  2554
+ ],
+ "paraBasis": [
+  "scene",
+  "estimate",
+  "estimate",
+  "subtitle",
+  "estimate",
+  "subtitle",
+  "estimate",
+  "subtitle",
+  "subtitle",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "scene",
+  "subtitle",
+  "scene",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "subtitle",
+  "subtitle",
+  "estimate",
+  "estimate",
+  "scene",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "subtitle",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "subtitle",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate"
+ ]
+}

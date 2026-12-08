@@ -1,0 +1,101 @@
+{
+ "source": "Subtitle anchored and scene checked at part level; beat markers inside parts are matched beat by beat: basis 'subtitle' means the beat's own dialogue was matched in both the subtitle file and the Stargate Wiki transcript, 'scene' means the beat opens a transcript scene and carries that scene's anchored start, and any remaining beat is labelled Estimate on its marker. Subtitle source: Subscene, Treviso, Stargate SG-1 Season 6 DVD-NTSC retimed pack, subtitle id 3301230. Transcript: Stargate Wiki episode transcript.",
+ "chunks": [
+  {
+   "start": 73,
+   "end": 655
+  },
+  {
+   "start": 655,
+   "end": 1069
+  },
+  {
+   "start": 1069,
+   "end": 1927
+  },
+  {
+   "start": 1927,
+   "end": 2555
+  },
+  {
+   "start": 2555,
+   "end": 2560
+  },
+  {
+   "start": 2555,
+   "end": 2560
+  },
+  {
+   "start": 2555,
+   "end": 2560
+  },
+  {
+   "start": 2555,
+   "end": 2560
+  }
+ ],
+ "paraStart": [
+  73,
+  232,
+  540,
+  550,
+  655,
+  700,
+  1057,
+  1057,
+  1069,
+  1069,
+  1205,
+  1846,
+  1927,
+  2421,
+  2534,
+  2555,
+  2555,
+  2555,
+  2555,
+  2555,
+  2555,
+  2555,
+  2555,
+  2555,
+  2555,
+  2555,
+  2555,
+  2555,
+  2555,
+  2555
+ ],
+ "paraBasis": [
+  "scene",
+  "estimate",
+  "estimate",
+  "scene",
+  "scene",
+  "estimate",
+  "scene",
+  "estimate",
+  "subtitle",
+  "subtitle",
+  "subtitle",
+  "estimate",
+  "scene",
+  "scene",
+  "scene",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "source": "Subtitle anchored and scene checked at part level; beat markers inside parts are matched beat by beat: basis 'subtitle' means the beat's own dialogue was matched in both the subtitle file and the Stargate Wiki transcript, 'scene' means the beat opens a transcript scene and carries that scene's anchored start, and any remaining beat is labelled Estimate on its marker. Subtitle source: Subscene, tedi, Stargate (1994) WEB-DL AMZN retail English track, subtitle id 2923362, theatrical cut timing (last caption 1:54:12 against the 121 minute runtime; the Blu-ray packs listed for the film are the extended cut, last caption about 2:03, and were not used). Transcript: Stargate Wiki episode transcript.",
+ "chunks": [
+  {
+   "start": 204,
+   "end": 1250
+  },
+  {
+   "start": 1250,
+   "end": 3015
+  },
+  {
+   "start": 3015,
+   "end": 5163
+  },
+  {
+   "start": 5163,
+   "end": 6852
+  }
+ ],
+ "paraStart": [
+  204,
+  320,
+  591,
+  773,
+  1250,
+  1252,
+  1487,
+  2313,
+  3015,
+  3784,
+  4329,
+  4785,
+  5163,
+  5218,
+  5750,
+  6786
+ ],
+ "paraBasis": [
+  "estimate",
+  "scene",
+  "subtitle",
+  "subtitle",
+  "subtitle",
+  "estimate",
+  "scene",
+  "scene",
+  "estimate",
+  "scene",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "scene"
+ ]
+}

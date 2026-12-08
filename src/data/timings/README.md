@@ -34,5 +34,11 @@ Cut check per season: each file's last caption was compared with the
 episode's content length. Regular episodes end between about 41 and 46
 minutes, the standard episode cut. The runtime printed in the episode
 data (60) is the broadcast slot length, not a cut, so it was not
-rewritten. The 1994 film: see the film entry in TRACKER.md when its
-anchoring lands.
+rewritten. The 1994 film is anchored from the Amazon WEB-DL retail
+English track (Subscene, uploader tedi, subtitle id 2923362): last
+caption 1:54:12 against the 121 minute theatrical runtime. The film's
+Blu-ray subtitle packs are timed to the extended cut (last caption
+about 2:03) and were not used. Season 7's pack holds Lost City parts 1
+and 2 in one combined file; it was split at the Part 2 dialogue start,
+and S07E22's override source states that its times are relative to the
+start of Part 2 content.

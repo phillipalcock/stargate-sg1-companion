@@ -1,0 +1,55 @@
+{
+ "source": "Subtitle anchored and scene checked at part level; beat markers inside parts are matched beat by beat: basis 'subtitle' means the beat's own dialogue was matched in both the subtitle file and the Stargate Wiki transcript, 'scene' means the beat opens a transcript scene and carries that scene's anchored start, and any remaining beat is labelled Estimate on its marker. Subtitle source: Subscene, Treviso, Stargate SG-1 Season 2 DVD-NTSC retimed pack, subtitle id 3301226. Transcript: Stargate Wiki episode transcript.",
+ "chunks": [
+  {
+   "start": 58,
+   "end": 690
+  },
+  {
+   "start": 690,
+   "end": 2250
+  },
+  {
+   "start": 2250,
+   "end": 2327
+  },
+  {
+   "start": 2327,
+   "end": 2573
+  }
+ ],
+ "paraStart": [
+  58,
+  341,
+  507,
+  520,
+  690,
+  1717,
+  1864,
+  2080,
+  2250,
+  2327,
+  2327,
+  2327,
+  2327,
+  2522,
+  2568
+ ],
+ "paraBasis": [
+  "subtitle",
+  "subtitle",
+  "scene",
+  "estimate",
+  "subtitle",
+  "subtitle",
+  "subtitle",
+  "estimate",
+  "subtitle",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate"
+ ]
+}

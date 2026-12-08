@@ -1,0 +1,183 @@
+{
+ "source": "Subtitle anchored and scene checked at part level; beat markers inside parts are matched beat by beat: basis 'subtitle' means the beat's own dialogue was matched in both the subtitle file and the Stargate Wiki transcript, 'scene' means the beat opens a transcript scene and carries that scene's anchored start, and any remaining beat is labelled Estimate on its marker. Subtitle source: Subscene, Treviso, Stargate SG-1 Season 5 DVD-NTSC retimed pack, subtitle id 3301229. Transcript: Stargate Wiki episode transcript.",
+ "chunks": [
+  {
+   "start": 106,
+   "end": 111
+  },
+  {
+   "start": 106,
+   "end": 303
+  },
+  {
+   "start": 303,
+   "end": 375
+  },
+  {
+   "start": 375,
+   "end": 453
+  },
+  {
+   "start": 453,
+   "end": 1011
+  },
+  {
+   "start": 1011,
+   "end": 1984
+  },
+  {
+   "start": 1984,
+   "end": 2333
+  },
+  {
+   "start": 2333,
+   "end": 2349
+  },
+  {
+   "start": 2349,
+   "end": 2365
+  },
+  {
+   "start": 2365,
+   "end": 2370
+  },
+  {
+   "start": 2365,
+   "end": 2430
+  },
+  {
+   "start": 2430,
+   "end": 2461
+  },
+  {
+   "start": 2461,
+   "end": 2485
+  },
+  {
+   "start": 2485,
+   "end": 2577
+  },
+  {
+   "start": 2577,
+   "end": 2582
+  }
+ ],
+ "paraStart": [
+  106,
+  106,
+  106,
+  106,
+  106,
+  106,
+  106,
+  106,
+  303,
+  303,
+  328,
+  357,
+  375,
+  393,
+  411,
+  429,
+  453,
+  523,
+  592,
+  719,
+  1011,
+  1011,
+  1011,
+  1889,
+  1984,
+  2079,
+  2174,
+  2268,
+  2333,
+  2333,
+  2341,
+  2341,
+  2349,
+  2353,
+  2357,
+  2357,
+  2365,
+  2365,
+  2365,
+  2365,
+  2365,
+  2385,
+  2389,
+  2401,
+  2430,
+  2430,
+  2437,
+  2449,
+  2461,
+  2473,
+  2485,
+  2485,
+  2485,
+  2507,
+  2534,
+  2546,
+  2577
+ ],
+ "paraBasis": [
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "subtitle",
+  "subtitle",
+  "subtitle",
+  "subtitle",
+  "estimate",
+  "estimate",
+  "estimate",
+  "scene",
+  "subtitle",
+  "estimate",
+  "scene",
+  "subtitle",
+  "estimate",
+  "estimate",
+  "estimate",
+  "scene",
+  "estimate",
+  "estimate",
+  "estimate",
+  "scene",
+  "scene",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "subtitle",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "subtitle",
+  "estimate"
+ ]
+}
