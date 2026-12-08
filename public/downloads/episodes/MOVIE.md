@@ -23,27 +23,27 @@ Times are estimates, worked out from where each part sits in the episode. Check 
 
 - In Giza, Egypt, in 1928, an archaeological dig led by Professor Paul **Langford** discovers an artifact under coverstones: a large metal ring with symbols all along its edge and nine chevrons. His young daughter Catherine acquires an amulet from the dig, a gold medallion bearing the Eye of Ra.
 
-- In the present day, Dr. **Daniel Jackson**, a radical young Egyptologist, has become a laughing stock for his theories about the building of the pyramids. The elderly Catherine Langford approaches him with a job: decoding Egyptian hieroglyphs for the United States Air Force.
+- In the present day, Dr. **Daniel Jack (Richard Dean Anderson)son** (James Spader), a radical young Egyptologist, has become a laughing stock for his theories about the building of the pyramids. The elderly Catherine Langford (Viveca Lindfors) approaches him with a job: decoding Egyptian hieroglyphs for the United States Air Force.
 
 **Meanwhile**
 
-- Meanwhile, Colonel **Jack** O'Neil has just been recalled to active service. O'Neil has recently suffered the death of his son, who accidentally killed himself with his father's gun, and he has become sullen and morose.
+- Meanwhile, Colonel **Jack** O'Neil (Kurt Russell) has just been recalled to active service. O'Neil has recently suffered the death of his son, who accidentally killed himself with his father's gun, and he has become sullen and morose.
 
 - **Jackson:** travels to the Air Force installation in Colorado, built inside a former nuclear missile silo at Creek Mountain. Shown the coverstones from Giza, he finds the existing translation of the hieroglyphs is wrong and corrects it: the portion translated as "door to heaven" really reads "**Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address)."
 
 **Part 2 of 4: A Discovery · Estimate ~23:17 to ~59:42**
 
-- Over the next two weeks, Jackson puzzles over the seven symbols in the centre of the cartouche. By chance he discovers they are not words but star constellations: six symbols give a destination in deep space, and the seventh is the point of origin.
+- Over the next two weeks, Jack (Richard Dean Anderson)son puzzles over the seven symbols in the centre of the cartouche. By chance he discovers they are not words but star constellations: six symbols give a destination in deep space, and the seventh is the point of origin.
 
 - Major General W. O.
 
 - **West:** shows him the ring itself, the Stargate found in 1928. Jackson quickly finds the point of origin symbol, the gate is activated, and a probe sent through reports a planet on the other side that can support human life.
 
-- The military plans to send a reconnaissance team through, led by O'Neil, but the symbols on the gate at the far end are different, so Jackson volunteers to go along to realign the Stargate for the return trip. Catherine gives Jackson her amulet for luck.
+- The military plans to send a reconnaissance team through, led by O'Neil (Kurt Russell), but the symbols on the gate at the far end are different, so Jackson volunteers to go along to realign the Stargate for the return trip. Catherine (Viveca Lindfors) gives Jackson her amulet for luck.
 
 - **The team steps through the:** gate and emerges in an Egyptian temple on a desert planet.
 
-- **The team:** is in trouble at once: Jackson does not know how to realign the Stargate, because there is no cartouche waiting on the other side with the return symbols. Most of the men are furious when they realise they may be stranded, but O'Neil accepts the situation and begins setting up a Mark III nuclear warhead near the **Abydos** (Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind) Stargate.
+- **The team:** is in trouble at once: Jackson does not know how to realign the Stargate, because there is no cartouche waiting on the other side with the return symbols. Most of the men are furious when they realise they may be stranded, but O'Neil accepts the situation and begins setting up a Mark III nuclear warhead near the **Abydos** (Desert world from the original film and the pilot, home of Kasuf (Erick Avari) and Skaara (Alexis Cruz), where Daniel Jackson (James Spader) first stayed behind) Stargate.
 
 - **Jackson:** has a run-in with a local beast of burden called a mastadge and is dragged across the desert. Following him, O'Neil and the others discover a group of primitive people mining naquadah, the same mineral the Stargate is made of.
 
@@ -51,31 +51,31 @@ Times are estimates, worked out from where each part sits in the episode. Check 
 
 **Part 3 of 4: Captured · Estimate ~59:42 to ~90:37**
 
-- **The people:** take the team to their walled city, Nagada, which protects them from a coming sandstorm. There Jackson is unknowingly married to Sha'uri, the daughter of the people's leader, **Kasuf** (leader of the people of Abydos), while O'Neil befriends Kasuf's son **Skaara** (Sha're's younger brother and Daniel's friend).
+- **The people:** take the team to their walled city, Nagada, which protects them from a coming sandstorm. There Jackson (James Spader) is unknowingly married to Sha'uri (Mili Avital), the daughter of the people's leader, **Kasuf** (Erick Avari) (leader of the people of Abydos), while O'Neil (Kurt Russell) befriends Kasuf's son **Skaara** (Alexis Cruz) (Sha're's (Vaitiare Bandera) younger brother and Daniel's friend).
 
-- In the middle of the night an alien spacecraft lands on the pyramid behind the temple, and armoured guards round up Ferretti and the rest of the team left at the temple.
+- In the middle of the night an alien spacecraft lands on the pyramid behind the temple, and armoured guard (Carlos Lauchu)s round up Ferretti (French Stewart) and the rest of the team left at the temple.
 
 - Meanwhile Sha'uri leads Jackson to a room filled with writings, where he discovers the truth: the people of Abydos are ruled by an alien being posing as the god Ra, who has achieved immortal life inside a human body and forces the Abydonians to mine naquadah for his technology.
 
-- **Kawalsky:** (O'Neill's friend from the first Abydos mission) finds another cartouche with the return coordinates in the same room, but the seventh symbol has worn off and is indecipherable. Heading back to the temple, O'Neil and Jackson are captured and brought before Ra. Ra shows them the bomb O'Neil planted, and in the struggle Jackson is killed.
+- **Kawalsky:** (O'Neill's (Richard Dean Anderson) friend from the first Abydos mission) finds another cartouche with the return coordinates in the same room, but the seventh symbol has worn off and is indecipherable. Heading back to the temple, O'Neil and Jackson are captured and brought before Ra. Ra shows them the bomb O'Neil planted, and in the struggle Jackson is killed.
 
 - **Jackson:** awakens in a sarcophagus and encounters Ra, who tells him he plans to send the nuclear bomb back to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) with a load of naquadah, increasing its power a hundredfold. Ra orders Jackson to kill his comrades in front of the Abydonians, to validate Ra's position as their god; if he refuses, Ra will kill him, his comrades and all the Abydonians.
 
 **Part 4 of 4: The Escape · Estimate ~90:37 to ~121:00**
 
-- At the public execution, Skaara reveals that he and the other Abydonian children have hidden firearms taken from the team. At the last moment Jackson turns his staff weapon on Ra and fires.
+- At the public execution, Skaara (Alexis Cruz) reveals that he and the other Abydonian children have hidden firearms taken from the team. At the last moment Jack (Richard Dean Anderson)son (James Spader) turns his staff weapon on Ra and fires.
 
 - The team and the children escape into the desert, and when Jackson finds Skaara sketching a drawing of their successful escape, he recognises the final symbol in the drawing: the point of origin for Abydos.
 
-- The youngsters and the team advance on the temple, but Jackson, O'Neil and Sha'uri are trapped inside while the others outside are assaulted by two Death Gliders. O'Neil sets the bomb for seven minutes.
+- The youngsters and the team advance on the temple, but Jackson, O'Neil (Kurt Russell) and Sha'uri (Mili Avital) are trapped inside while the others outside are assaulted by two Death Gliders. O'Neil sets the bomb for seven minutes.
 
-- When Sha'uri is killed by a guard, Jackson uses the transportation rings to go aboard Ra's ship and brings her back to life with the sarcophagus.
+- When Sha'uri is killed by a guard (Carlos Lauchu), Jackson uses the transportation rings to go aboard Ra's ship and brings her back to life with the sarcophagus.
 
 - **Kasuf:** leads the rest of the Abydonians down on Ra's forces, and Ra, realising his people are rebelling, lifts his ship off. O'Neil attempts to disarm the bomb but discovers it has been rigged.
 
 - In desperation, he and Jackson send the indisarmable bomb aboard Ra's ship with the transportation rings. The bomb goes off, killing Ra and destroying his ship.
 
-- O'Neil and his surviving men, Kawalsky and Ferretti, return to Earth, but Jackson chooses to stay behind on Abydos with Sha'uri. Before O'Neil leaves, Jackson hands him Catherine's amulet and asks him to tell her it brought him luck.
+- O'Neil and his surviving men, Kawalsky (John Diehl) and Ferretti (French Stewart), return to Earth, but Jackson chooses to stay behind on Abydos with Sha'uri. Before O'Neil leaves, Jackson hands him Catherine's (Viveca Lindfors) amulet and asks him to tell her it brought him luck.
 
 ## Original plot text
 
@@ -83,17 +83,17 @@ Times are estimates, worked out from where each part sits in the episode. Check 
 
 In Giza, Egypt, in 1928, an archaeological dig led by Professor Paul Langford discovers an artifact under coverstones: a large metal ring with symbols all along its edge and nine chevrons. His young daughter Catherine acquires an amulet from the dig, a gold medallion bearing the Eye of Ra.
 
-In the present day, Dr. Daniel Jackson, a radical young Egyptologist, has become a laughing stock for his theories about the building of the pyramids. The elderly Catherine Langford approaches him with a job: decoding Egyptian hieroglyphs for the United States Air Force.
+In the present day, Dr. Daniel Jack (Richard Dean Anderson)son (James Spader), a radical young Egyptologist, has become a laughing stock for his theories about the building of the pyramids. The elderly Catherine Langford (Viveca Lindfors) approaches him with a job: decoding Egyptian hieroglyphs for the United States Air Force.
 
-Meanwhile, Colonel Jack O'Neil has just been recalled to active service. O'Neil has recently suffered the death of his son, who accidentally killed himself with his father's gun, and he has become sullen and morose.
+Meanwhile, Colonel Jack O'Neil (Kurt Russell) has just been recalled to active service. O'Neil has recently suffered the death of his son, who accidentally killed himself with his father's gun, and he has become sullen and morose.
 
 Jackson travels to the Air Force installation in Colorado, built inside a former nuclear missile silo at Creek Mountain. Shown the coverstones from Giza, he finds the existing translation of the hieroglyphs is wrong and corrects it: the portion translated as "door to heaven" really reads "Stargate."
 
 **Plot part 2 of 4 · Estimate ~23:17 to ~59:42**
 
-Over the next two weeks, Jackson puzzles over the seven symbols in the centre of the cartouche. By chance he discovers they are not words but star constellations: six symbols give a destination in deep space, and the seventh is the point of origin. Major General W. O. West shows him the ring itself, the Stargate found in 1928. Jackson quickly finds the point of origin symbol, the gate is activated, and a probe sent through reports a planet on the other side that can support human life.
+Over the next two weeks, Jack (Richard Dean Anderson)son (James Spader) puzzles over the seven symbols in the centre of the cartouche. By chance he discovers they are not words but star constellations: six symbols give a destination in deep space, and the seventh is the point of origin. Major General W. O. West (Leon Rippy) shows him the ring itself, the Stargate found in 1928. Jackson quickly finds the point of origin symbol, the gate is activated, and a probe sent through reports a planet on the other side that can support human life.
 
-The military plans to send a reconnaissance team through, led by O'Neil, but the symbols on the gate at the far end are different, so Jackson volunteers to go along to realign the Stargate for the return trip. Catherine gives Jackson her amulet for luck. The team steps through the gate and emerges in an Egyptian temple on a desert planet.
+The military plans to send a reconnaissance team through, led by O'Neil (Kurt Russell), but the symbols on the gate at the far end are different, so Jackson volunteers to go along to realign the Stargate for the return trip. Catherine (Viveca Lindfors) gives Jackson her amulet for luck. The team steps through the gate and emerges in an Egyptian temple on a desert planet.
 
 The team is in trouble at once: Jackson does not know how to realign the Stargate, because there is no cartouche waiting on the other side with the return symbols. Most of the men are furious when they realise they may be stranded, but O'Neil accepts the situation and begins setting up a Mark III nuclear warhead near the Abydos Stargate.
 
@@ -101,23 +101,23 @@ Jackson has a run-in with a local beast of burden called a mastadge and is dragg
 
 **Plot part 3 of 4 · Estimate ~59:42 to ~90:37**
 
-The people take the team to their walled city, Nagada, which protects them from a coming sandstorm. There Jackson is unknowingly married to Sha'uri, the daughter of the people's leader, Kasuf, while O'Neil befriends Kasuf's son Skaara.
+The people take the team to their walled city, Nagada, which protects them from a coming sandstorm. There Jack (Richard Dean Anderson)son (James Spader) is unknowingly married to Sha'uri (Mili Avital), the daughter of the people's leader, Kasuf (Erick Avari), while O'Neil (Kurt Russell) befriends Kasuf's son Skaara (Alexis Cruz).
 
-In the middle of the night an alien spacecraft lands on the pyramid behind the temple, and armoured guards round up Ferretti and the rest of the team left at the temple. Meanwhile Sha'uri leads Jackson to a room filled with writings, where he discovers the truth: the people of Abydos are ruled by an alien being posing as the god Ra, who has achieved immortal life inside a human body and forces the Abydonians to mine naquadah for his technology.
+In the middle of the night an alien spacecraft lands on the pyramid behind the temple, and armoured guard (Carlos Lauchu)s round up Ferretti (French Stewart) and the rest of the team left at the temple. Meanwhile Sha'uri leads Jackson to a room filled with writings, where he discovers the truth: the people of Abydos are ruled by an alien being posing as the god Ra, who has achieved immortal life inside a human body and forces the Abydonians to mine naquadah for his technology.
 
-Kawalsky finds another cartouche with the return coordinates in the same room, but the seventh symbol has worn off and is indecipherable. Heading back to the temple, O'Neil and Jackson are captured and brought before Ra. Ra shows them the bomb O'Neil planted, and in the struggle Jackson is killed.
+Kawalsky (John Diehl) finds another cartouche with the return coordinates in the same room, but the seventh symbol has worn off and is indecipherable. Heading back to the temple, O'Neil and Jackson are captured and brought before Ra. Ra shows them the bomb O'Neil planted, and in the struggle Jackson is killed.
 
 Jackson awakens in a sarcophagus and encounters Ra, who tells him he plans to send the nuclear bomb back to Earth with a load of naquadah, increasing its power a hundredfold. Ra orders Jackson to kill his comrades in front of the Abydonians, to validate Ra's position as their god; if he refuses, Ra will kill him, his comrades and all the Abydonians.
 
 **Plot part 4 of 4 · Estimate ~90:37 to ~121:00**
 
-At the public execution, Skaara reveals that he and the other Abydonian children have hidden firearms taken from the team. At the last moment Jackson turns his staff weapon on Ra and fires. The team and the children escape into the desert, and when Jackson finds Skaara sketching a drawing of their successful escape, he recognises the final symbol in the drawing: the point of origin for Abydos.
+At the public execution, Skaara (Alexis Cruz) reveals that he and the other Abydonian children have hidden firearms taken from the team. At the last moment Jack (Richard Dean Anderson)son (James Spader) turns his staff weapon on Ra and fires. The team and the children escape into the desert, and when Jackson finds Skaara sketching a drawing of their successful escape, he recognises the final symbol in the drawing: the point of origin for Abydos.
 
-The youngsters and the team advance on the temple, but Jackson, O'Neil and Sha'uri are trapped inside while the others outside are assaulted by two Death Gliders. O'Neil sets the bomb for seven minutes. When Sha'uri is killed by a guard, Jackson uses the transportation rings to go aboard Ra's ship and brings her back to life with the sarcophagus.
+The youngsters and the team advance on the temple, but Jackson, O'Neil (Kurt Russell) and Sha'uri (Mili Avital) are trapped inside while the others outside are assaulted by two Death Gliders. O'Neil sets the bomb for seven minutes. When Sha'uri is killed by a guard (Carlos Lauchu), Jackson uses the transportation rings to go aboard Ra's ship and brings her back to life with the sarcophagus.
 
-Kasuf leads the rest of the Abydonians down on Ra's forces, and Ra, realising his people are rebelling, lifts his ship off. O'Neil attempts to disarm the bomb but discovers it has been rigged. In desperation, he and Jackson send the indisarmable bomb aboard Ra's ship with the transportation rings. The bomb goes off, killing Ra and destroying his ship.
+Kasuf (Erick Avari) leads the rest of the Abydonians down on Ra's forces, and Ra, realising his people are rebelling, lifts his ship off. O'Neil attempts to disarm the bomb but discovers it has been rigged. In desperation, he and Jackson send the indisarmable bomb aboard Ra's ship with the transportation rings. The bomb goes off, killing Ra and destroying his ship.
 
-O'Neil and his surviving men, Kawalsky and Ferretti, return to Earth, but Jackson chooses to stay behind on Abydos with Sha'uri. Before O'Neil leaves, Jackson hands him Catherine's amulet and asks him to tell her it brought him luck.
+O'Neil and his surviving men, Kawalsky (John Diehl) and Ferretti (French Stewart), return to Earth, but Jackson chooses to stay behind on Abydos with Sha'uri. Before O'Neil leaves, Jackson hands him Catherine's (Viveca Lindfors) amulet and asks him to tell her it brought him luck.
 
 ## Characters
 
