@@ -21,6 +21,51 @@ Episodes in this pack: 20, in order.
 
 While Sam and Teal'c go to the planet of the former human-form Replicators to contact the Asgard to cure Jack, Daniel and Dr. Weir must deal with Goa'uld System Lords who want the Ancients weapon the Tau'ri used to destroy Anubis.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** At Stargate Command Dr. Daniel Jackson (Michael Shanks) plans to go to Antarctica but then Dr. Elizabeth Weir (Torri Higginson) enters and tells him that the talks stalled again.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 128 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 147 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 147 episodes before this one.
+- **Dr. Elizabeth Weir (Torri Higginson)**
+
+**What to watch for**
+
+- The opening puts Othala in front of you. What is happening there, and why now?
+- The Asgard are in this from the start. What do they want?
+
+**What you need to know**
+
+Season 8 starts here. This is where the story had reached by the end of Season 7.
+
+- **Last time:** S07E22: Lost City Part 2. Using Jack's Ancient knowledge, SG-1 goes to a planet in search of Ancient weapons but soon learn that the weapons are actually hidden on Earth. Will SG-1 be able to make it back in time before Anubis' attack begins?
+- **And the episode before that:** S07E21: Lost City. The SGC learns that Anubis (David Palffy) is planning to attack Earth, so Jack once again downloads Ancient knowledge, hoping to find Ancient weapons capable of stopping the impending attack.
+- **Back again:** Thor (Michael Shanks), last seen in S07E03: Fragile Balance.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S07E21: Lost City; S07E22: Lost City Part 2.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E21: Lost City; S07E22: Lost City Part 2.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score. It opens Season 8.
+Story arcs: Anubis Ascendant; The Goa'uld War; The Replicator War.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Daniel Jackson plans to go to Antarctica but then Dr.
+- **Samantha Carter (Amanda Tapping):** Later Carter (Amanda Tapping) talks with Weir privately and asks her to reconsider her request but she denies.
+- **Teal'c (Christopher Judge):** Some time later Carter and Teal'c (Christopher Judge) fly through hyperspace to Hala and during the flight Carter tries to find out how O'Neill (Richard Dean Anderson) modified the engines but she can't find out how he did it.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -339,6 +384,48 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 As the Replicators overwhelm the new Asgard homeworld, SG-1 works to revive Jack, create an Ancients weapon to stop the invaders, and tries to find the missing Sam, who is held captive by the humanform Replicator Fifth in a virtual reality.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Thor (Michael Shanks) is informed by Penegal (Michael Shanks) of the Asgard High Council that several Replicator blocks rained down on Orilla and started to infest Asgard systems needed to save the minds and cloned bodies of the Asgard. And the Asgard aren't able to evacuate their new home. In the meantime the Prometheus manned by Colonel Lionel Pendergast (Barclay Hope) waits in Earth orbit on the Ha'tak but it turns out that the ship is in fact Thor's ship and they are greeted by Teal'c (Christopher Judge).
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 129 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 145 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 148 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 148 episodes before this one.
+
+**What to watch for**
+
+- The Asgard are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S08E01: New Order. While Sam and Teal'c go to the planet of the former human-form Replicators to contact the Asgard to cure Jack (Richard Dean Anderson), Daniel (Michael Shanks) and Dr. Weir (Torri Higginson) must deal with Goa'uld System Lords who want the Ancients weapon the Tau'ri used to destroy Anubis (David Palffy).
+- **Back again:** Jack O'Neill, last seen in S07E22: Lost City Part 2.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S07E22: Lost City Part 2; S08E01: New Order.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E22: Lost City Part 2; S08E01: New Order.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score.
+Story arcs: Anubis Ascendant; The Goa'uld War; The Replicator War.
+
+**Going in: what they want**
+
+- **The team:** As the Replicators overwhelm the new Asgard homeworld, SG-1 works to revive Jack, create an Ancients weapon to stop the invaders, and tries to find the missing Sam, who is held captive by the humanform Replicator Fifth (G. Patrick Currie) in a virtual reality.
+- **Jack O'Neill (Richard Dean Anderson):** After some time an alarm sounds because the Ancient knowledge must be erased and O'Neill is barely able to finish his work before he is woken up.
+- **Samantha Carter (Amanda Tapping):** Suddenly they are contacted by Penegal who informs them that the Replicators on Orilla seem to be controlled by a Human-form Replicator and so SG-1 hopes that Carter (Amanda Tapping) survived but it turns out that the Asgard found no life signs of her.
+- **Thor (Michael Shanks):** Thor is informed by Penegal of the Asgard High Council that several Replicator blocks rained down on Orilla and started to infest Asgard systems needed to save the minds and cloned bodies of the Asgard.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -667,6 +754,49 @@ Write your own summary, key moments and questions here.
 
 A Russian Air Force Colonel comes to join SGC, as an alien creature shows up at the same time. The creature starts taking over members of the SGC. General O'Neill orders SGC to be locked down until the creature can be contained.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Several months after the destruction of Anubis' fleet, Stargate Command gets a new member in the form of the Russian Colonel Alexi Vaselov (Gavin Hood), who promptly asks Brigadier General Jack O'Neill (Richard Dean Anderson) for a place on SG-1. After the General rejects this request Vaselov talks with Dr. Daniel Jackson (Michael Shanks) about this but suddenly collapses.
+
+- **Anubis (David Palffy)**: First seen in S05E22: Revelations.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 130 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 146 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 149 episodes before this one.
+
+**What to watch for**
+
+- The Ancients are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S08E02: New Order Part 2. As the Replicators overwhelm the new Asgard homeworld, SG-1 works to revive Jack, create an Ancients weapon to stop the invaders, and tries to find the missing Sam, who is held captive by the humanform Replicator Fifth in a virtual reality.
+- **Back again:** Anubis (David Palffy), last seen in S07E22: Lost City Part 2.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S08E01: New Order; S08E02: New Order Part 2.
+- **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S07E11: Evolution; S07E15: Chimera.
+
+**One to watch**
+
+Rated 7.3 out of 10 on TVMaze.
+Story arcs: Anubis Ascendant; Daniel Jackson and Ascension; The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** Several months after the destruction of Anubis' fleet, Stargate Command gets a new member in the form of the Russian Colonel Alexi Vaselov, who promptly asks Brigadier General Jack O'Neill for a place on SG-1.
+- **Anubis (David Palffy):** It is concluded that Anubis plans on leaving the base through the Stargate because he can't use his ascended powers, since this would alert the Ancients.
+- **Jack O'Neill (Richard Dean Anderson):** General O'Neill orders SGC (Dane MacFahden) to be locked down until the creature can be contained.
+- **Teal'c (Christopher Judge):** O'Neill orders the base to be shut off but Daniel, who wants to leave on a mission with SG-11, takes offense at being stopped and suddenly takes a weapon and nearest team member hostage, then shoots two gate guards before he is stopped by O'Neill and Teal'c (Christopher Judge).
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -920,6 +1050,46 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Five days in the life of SGC as Jack assumes full command of the base and has to deal with a rapidly growing alien plant, the capture of SG-1 by Ba'al, arguing alien delegates, and a tricky traitorous System Lord.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Brigadier General Jack O'Neill (Richard Dean Anderson) arrives at Stargate Command in the morning and is greeted by MSgt. (Peter Kufluk) Walter Harriman (Gary Jones), who informs him about his schedule. After briefly talking to John Prior (Michael Ryan) about the security of the base, O'Neill enters his office where he is greeted by a man named Mark (David Kaufman) Gilmor.
+
+- **Ba'al (Cliff Simon)**: First seen in S05E15: Summit.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 131 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 147 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 150 episodes before this one.
+
+**What to watch for**
+
+- What has been found in this opening, and what does it mean?
+
+**What you need to know**
+
+- **Last time:** S08E03: Lockdown. A Russian Air Force Colonel comes to join SGC, as an alien creature shows up at the same time. The creature starts taking over members of the SGC. General O'Neill orders SGC to be locked down until the creature can be contained.
+- **Back again:** Walter Harriman, last seen in S08E02: New Order Part 2.
+- **Back again:** Ba'al (Cliff Simon), last seen in S07E02: Homecoming.
+- **Open thread:** Anubis (David Palffy) Ascendant. Earlier chapters: S08E02: New Order Part 2; S08E03: Lockdown.
+- **Open thread:** The Goa'uld War. Earlier chapters: S08E02: New Order Part 2; S08E03: Lockdown.
+
+**One to watch**
+
+Rated 7.7 out of 10 on TVMaze.
+Story arcs: Anubis Ascendant; The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** Later SG-3 returns when suddenly Ba'al contacts them and tells O'Neill he has SG-1 and wants to exchange them with Camulus (Steve Bacic).
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -1210,6 +1380,44 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Daniel attempts to aid a battle-ravaged society when the team's appearance sparks a war.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** unbandages an injured Daniel Jackson (Michael Shanks). Doctor Daniel Jackson wakes up badly injured, stranded off world on the planet Tegalus, which has a somewhat advanced civilization similar to Earth's in the 1940s. Jackson is being tended to by Leda (Amy Sloan), an attractive young woman, who is now unwrapping the bandages around his head.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 132 episodes before this one.
+- **Leda (Amy Sloan)**
+- **Tegalan Rand Soldier (Marco Soriano)**
+- **Tegalan Rebel (Rick Pearce)**
+
+**What to watch for**
+
+- The opening puts Tegalus in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S08E04: Zero Hour. Five days in the life of SGC as Jack (Richard Dean Anderson) assumes full command of the base and has to deal with a rapidly growing alien plant, the capture of SG-1 by Ba'al (Cliff Simon), arguing alien delegates, and a tricky traitorous System Lord.
+- **Open thread:** The Goa'uld War. Earlier chapters: S08E03: Lockdown; S08E04: Zero Hour.
+
+**One to watch**
+
+Rated 7.1 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Gareth (Timothy Webber) hopes an alliance can be formed and further understand the purpose of the Stargate, which Jackson notes is used as a cultural motif (necklaces with the Stargate symbol can be seen worn by some of the Tegalans); they previously believed that the device was a source of...
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -1644,6 +1852,39 @@ Write your own summary, key moments and questions here.
 
 The SGC experiment with a virtual reality chair from the Gamekeeper's world (season 2), but Teal'c becomes trapped in a virtual loop against an undefeatable batch of Anubis drones.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** warrior invades Stargate Command, in what would turn out to be a simulation. Stargate Command is under attack by a Kull Warrior, one of Anubis' super soldiers, who wreaks havoc in the Embarkation room and even kills Brigadier General Jack O'Neill (Richard Dean Anderson). However, Teal'c (Christopher Judge) is able to destroy him with a Kull disruptor from a fallen soldier.
+
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 149 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 152 episodes before this one.
+- **Dr. Bill Lee (Bill Dow)**
+
+**What to watch for**
+
+- The opening puts P7J-989 in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S08E05: Icon. Daniel (Michael Shanks) attempts to aid a battle-ravaged society when the team's appearance sparks a war.
+- **Open thread:** Anubis (David Palffy) Ascendant. Earlier chapters: S08E03: Lockdown; S08E04: Zero Hour.
+- **Open thread:** The Goa'uld War. Earlier chapters: S08E04: Zero Hour; S08E05: Icon.
+
+**One to watch**
+
+Rated 7.6 out of 10 on TVMaze.
+Story arcs: Anubis Ascendant; The Goa'uld War.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -1918,6 +2159,41 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Teal'c moves into an apartment off-base where he becomes involved in a neighbor's problems. Meanwhile, Carter's boyfriend, Peter Shanahan, proposes and Carter tries to decide. Teal'c is then charged for murder and kidnapping and Daniel disappears while trying to prove Teal'c innocent.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** On a city street an incident involving several thugs and a man with whom they are trying to pick a fight occurs. As one of them threatens another driver he is suddenly stopped by Teal'c (Christopher Judge), who demands that they resolve the incident legally. The thugs refuse and try to attack Teal'c, and are subsequently easily dispatched.
+
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 150 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 153 episodes before this one.
+- **Col. Richard Kendrick (Michael Rogers)**
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S08E06: Avatar. The SGC experiment with a virtual reality chair from the Gamekeeper's world (season 2), but Teal'c becomes trapped in a virtual loop against an undefeatable batch of Anubis (David Palffy) drones.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **Samantha Carter (Amanda Tapping):** Meanwhile, Carter's boyfriend, Peter Shanahan (David DeLuise), proposes and Carter (Amanda Tapping) tries to decide.
+- **Teal'c (Christopher Judge):** Teal'c is then charged for murder and kidnapping and Daniel (Michael Shanks) disappears while trying to prove Teal'c innocent.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -2254,6 +2530,44 @@ Write your own summary, key moments and questions here.
 
 A rich industrialist has evidence to prove that there is alien life on other planets and gives the governments of the world 24 hours to reveal the truth or he's revealing it. The Air Force must decide how to handle the situation.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Alec Colson (Charles Shaughnessy), a wealthy and veritable aerospace entrepreneur, claims to the world he possesses evidence of extraterrestrial life, effectively exposing Stargate Command's various exploits over the years. He gives the United States of America 24 hours to reveal the truth, or he will. Lt. Colonel Samantha Carter (Amanda Tapping) and
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 135 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 154 episodes before this one.
+- **Alec Colson (Charles Shaughnessy)**
+
+**What to watch for**
+
+- The Asgard are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S08E07: Affinity. Teal'c (Christopher Judge) moves into an apartment off-base where he becomes involved in a neighbor's problems. Meanwhile, Carter's boyfriend, Peter Shanahan, proposes and Carter tries to decide. Teal'c is then charged for murder and kidnapping and Daniel (Michael Shanks) disappears while trying to prove Teal'c innocent.
+- **Back again:** Thor (Michael Shanks), last seen in S08E02: New Order Part 2.
+- **Open thread:** Anubis (David Palffy) Ascendant. Earlier chapters: S08E04: Zero Hour; S08E06: Avatar.
+
+**One to watch**
+
+Rated 7.5 out of 10 on TVMaze.
+Story arcs: Anubis Ascendant.
+
+**Going in: what they want**
+
+- **Thor (Michael Shanks):** Carter goes to Julia Donovan's (Kendall Cross) set insinuating Colson's materials are all realistic holograms, complete with a holo of Thor claiming it is merely a projection.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2495,6 +2809,47 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Teal'c is upset when his son Rya'c plans to marry a Jaffa woman of the Haktyl who he sees as not fit for him. Meanwhile, the Haktyl have been compromised, and Ishta is forced to move her people into the SGC until they find a suitable planet to move to.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) return from a visit with the Hak'tyl Resistance, the former in a foul mood. He has just discovered that Rya'c (Neil Denis) is in love and has pledged to marry a young Hak'tyl woman in three days time. Teal'c not only believes that he is far too young, but is also angered by not being consulted by Rya'c first.
+
+- **Bra'tac (Tony Amendola)**: A familiar face by now, in 16 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 152 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 155 episodes before this one.
+- **Ishta (Jolene Blalock)**
+
+**What to watch for**
+
+- The opening puts Hak'tyl in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S08E08: Covenant. A rich industrialist has evidence to prove that there is alien life on other planets and gives the governments of the world 24 hours to reveal the truth or he's revealing it. The Air Force must decide how to handle the situation.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S08E07: Affinity.
+- **Back again:** Bra'tac, last seen in S07E22: Lost City Part 2.
+- **Open thread:** The Goa'uld War. Earlier chapters: S08E05: Icon; S08E06: Avatar.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Daniel Jackson (Michael Shanks) that relocation will not change their wedding plans: they intend to marry among friends at the base.
+- **Teal'c (Christopher Judge):** Teal'c is upset when his son Rya'c plans to marry a Jaffa woman of the Haktyl who he sees as not fit for him.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -2835,6 +3190,45 @@ Write your own summary, key moments and questions here.
 
 The Trust is behind a plan to steal the Stargate and eliminate the Jaffa and the Goa'uld with the Tok'ra poison.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** When the Stargate disappears from the Embarkation room in Stargate Command, Lt. Colonel Samantha Carter (Amanda Tapping) and Dr. Daniel Jackson (Michael Shanks) investigate while Teal'c (Christopher Judge) is on an offworld mission to negotiate with rebel Jaffa.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 137 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 156 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 156 episodes before this one.
+- **Zarin's Jaffa (Ryan Booth)**
+
+**What to watch for**
+
+- The opening puts P4S-161 in front of you. What is happening there, and why now?
+- The Jaffa are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S08E09: Sacrifices. Teal'c is upset when his son Rya'c plans to marry a Jaffa woman of the Haktyl who he sees as not fit for him. Meanwhile, the Haktyl have been compromised, and Ishta is forced to move her people into the SGC until they find a suitable planet to move to.
+- **Open thread:** The Goa'uld War. Earlier chapters: S08E06: Avatar; S08E09: Sacrifices.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Daniel Jackson investigate while Teal'c is on an offworld mission to negotiate with rebel Jaffa.
+- **Teal'c (Christopher Judge):** Having received a "Do Not Proceed" response to his IDC, Teal'c travels to the Alpha site, where he discovers that they can't contact Earth either.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -3161,6 +3555,46 @@ Write your own summary, key moments and questions here.
 
 The Replicator Carter that Fifth created contacts the SGC and tells them that she wants to be destroyed. She also tells them that Fifth has made all Replicators immune to the disruptor. But does she have an ulterior motive...?
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Lt. Colonel Samantha Carter (Amanda Tapping) and Dr. Daniel Jackson (Michael Shanks) walk through a level of the SGC, discussing the Prometheus ' new assignment which is to go to find the lost Atlantis expedition. Jackson wants to go but Carter reveals that Brigadier General Jack O'Neill (Richard Dean Anderson) has turned down Jackson's request yet again with Carter quoting that O'Neill's exact words were "Over my dead body".
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 138 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 154 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 157 episodes before this one.
+- **Fifth (G. Patrick Currie)**
+
+**What to watch for**
+
+- What has been found in this opening, and what does it mean?
+
+**What you need to know**
+
+- **Last time:** S08E10: Endgame. The Trust is behind a plan to steal the Stargate and eliminate the Jaffa and the Goa'uld with the Tok'ra poison.
+- **Back again:** Thor (Michael Shanks), last seen in S08E08: Covenant.
+- **Open thread:** The Replicator War. Earlier chapters: S08E01: New Order; S08E02: New Order Part 2.
+
+**One to watch**
+
+Rated 7.6 out of 10 on TVMaze.
+Story arcs: The Replicator War.
+
+**Going in: what they want**
+
+- **Jack O'Neill (Richard Dean Anderson):** Jackson wants to go but Carter reveals that Brigadier General Jack O'Neill has turned down Jackson's request yet again with Carter quoting that O'Neill's exact words were "Over my dead body".
+- **Samantha Carter (Amanda Tapping):** The Replicator Carter that Fifth (G. Patrick Currie) created contacts the SGC and tells them that she wants to be destroyed.
+- **Teal'c (Christopher Judge):** Carter accepts the proposal, and with O'Neill's approval, goes to the Alpha Site with Teal'c (Christopher Judge) to work on the weapon with Replicator Carter herself soon arriving.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -3406,6 +3840,49 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 A Kull warrior manages to ring aboard the Proetheus on its way to Atlantis. It rings all of the crew off the ship except for Daniel, who must deal with the Kull warrior when he is left alone on the ship with it.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Dr. Daniel Jackson (Michael Shanks) and Brigadier General Jack O'Neill (Richard Dean Anderson) are arguing about whether or not Daniel can go on the upcoming mission to Atlantis. Daniel wants to go but Jack refuses, stating that he needs Daniel right here. They're surprised to find
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 139 episodes before this one.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 140 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 155 episodes before this one.
+- **Walter Harriman (Gary Jones)**: A familiar face by now, in 78 episodes before this one.
+
+**What to watch for**
+
+- A first appearance: watch for Vala Mal Doran (Claudia Black). What kind of person are they?
+
+**What you need to know**
+
+- **Last time:** S08E11: Gemini. The Replicator Carter that Fifth created contacts the SGC and tells them that she wants to be destroyed. She also tells them that Fifth has made all Replicators immune to the disruptor. But does she have an ulterior motive...?
+- **Back again:** George Hammond (Don S. Davis), last seen in S07E22: Lost City Part 2.
+- **Back again:** Lt. Gen. George Hammond (Don S. Davis), last seen in S07E22: Lost City Part 2.
+- **Open thread:** The Goa'uld War. Earlier chapters: S08E09: Sacrifices; S08E10: Endgame.
+
+**One to watch**
+
+- First appearance. One to watch: Vala Mal Doran is in 28 more episodes after this one.
+Rated 7.9 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-3 is sent to investigate; however, the team is stunned and a Kull Warrior transports over to the Prometheus (Brian McCaig).
+- **Daniel Jackson (Michael Shanks):** It rings all of the crew off the ship except for Daniel, who must deal with the Kull warrior when he is left alone on the ship with it.
+- **George Hammond (Don S. Davis):** On noting that he's missed it, O'Neill hopes he means he's returning to command the SGC, but Hammond dashes those hopes by clarifying that it's the actual chair he's missed and will be taking it for himself back to Homeworld Command (O'Neill can requisition a new one).
+- **Jack O'Neill (Richard Dean Anderson):** Daniel wants to go but Jack refuses, stating that he needs Daniel right here.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -3682,6 +4159,48 @@ Write your own summary, key moments and questions here.
 
 The planet that Harry Maybourne was relocated to by the Tok'ra is targeted by a System Lord and SG-1 must go to rescue him. They discover that Harry has made himself king using knowledge of the Ancients--knowledge that may give them access to the Ancients' time-travel technology.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 receives intelligence that the Goa'uld are now beginning to return to previously abandoned planets with the intent to turn them into new strongholds and hideouts. Even worse, they discover that the System Lord Ares is preparing to invade the planet which former Colonel Harold Maybourne (Tom McBeath) has retired to. Brigadier General Jack O'Neill (Richard Dean Anderson) sends SG-1 to bring Maybourne back to Earth.
+
+- **Harry Maybourne (Tom McBeath)**: A familiar face by now, in 10 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 156 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 158 episodes before this one.
+- **Col. Harry Maybourne (Tom McBeath)**
+
+**What to watch for**
+
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S08E12: Prometheus Unbound. A Kull warrior manages to ring aboard the Proetheus on its way to Atlantis. It rings all of the crew off the ship except for Daniel (Michael Shanks), who must deal with the Kull warrior when he is left alone on the ship with it.
+- **Back again:** Teal'c (Christopher Judge), last seen in S08E11: Gemini.
+- **Back again:** Samantha Carter (Amanda Tapping), last seen in S08E11: Gemini.
+- **Back again:** Harry Maybourne, last seen in S06E15: Paradise Lost.
+- **Open thread:** The Goa'uld War. Earlier chapters: S08E10: Endgame; S08E12: Prometheus Unbound.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** The planet that Harry Maybourne was relocated to by the Tok'ra is targeted by a System Lord and SG-1 must go to rescue him.
+- **Harry Maybourne (Tom McBeath):** But Maybourne refuses to go; he enjoys living with the civilization here and is confident that the prophecy will be fulfilled.
+- **Samantha Carter (Amanda Tapping):** When Lt. Colonel Samantha Carter tries to bring Maybourne up to speed, he reveals that he already knows the Goa'uld are on their way.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -3951,6 +4470,47 @@ Write your own summary, key moments and questions here.
 
 Robert Kinsey contacts General O'Neill and tells him that the Trust is trying to bring down the U.S. government, and want Kinsey's help. Kinsey and the Trust escape surveillance but when the trail leads to Russia, Daniel is captured when it is revealed that Kinsey tried to kill a leading Russian general.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Brigadier General Jack O'Neill (Richard Dean Anderson) returns from shopping to find his door open. Inside, he finds former Vice President Robert Kinsey (Ronny Cox). He considers calling his friend, the sheriff, but Kinsey offers help to defeat The Trust.
+
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 157 episodes before this one.
+- **Robert Kinsey (Ronny Cox)**: A familiar face by now, in 10 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 159 episodes before this one.
+- **Colonel Chernovshev (Mike Dopud)**
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S08E13: It's Good To Be King. The planet that Harry Maybourne (Tom McBeath) was relocated to by the Tok'ra is targeted by a System Lord and SG-1 must go to rescue him. They discover that Harry has made himself king using knowledge of the Ancients--knowledge that may give them access to the Ancients' time-travel technology.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S08E12: Prometheus Unbound.
+- **Back again:** Robert Kinsey, last seen in S07E22: Lost City Part 2.
+- **Open thread:** The Goa'uld War. Earlier chapters: S08E12: Prometheus Unbound; S08E13: It's Good To Be King.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Kinsey and the Trust escape surveillance but when the trail leads to Russia, Daniel (Michael Shanks) is captured when it is revealed that Kinsey tried to kill a leading Russian general.
+- **Robert Kinsey (Ronny Cox):** Robert Kinsey contacts General O'Neill and tells him that the Trust is trying to bring down the U.
+- **Teal'c (Christopher Judge):** Suspecting that the Trust is in their cloaked Al'kesh and taking precautions to avoid detection, Teal'c (Christopher Judge) is sent to the Prometheus, Carter (Amanda Tapping) works on a program to detect the Al'kesh and Dr.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4201,6 +4761,42 @@ Write your own summary, key moments and questions here.
 
 Jack is confronted in his home by an irate barber who claims to know everything about the Stargate project and SG-1.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The (Bill Croft) episode opens with Brigadier General Jack O'Neill (Richard Dean Anderson) walking into his kitchen, talking on the phone to Lt. Colonel Samantha Carter (Amanda Tapping) about his "world famous omelet" (the "secret ingredient" being beer), when a man O'Neill has never met bursts in with a gun claiming that O'Neill has ruined his life. The viewer is then taken to a flashback 7 years earlier where Joe Spencer (Dan Castellaneta), the man in O'Neill's house, is at a garage sale and picks up a mysterious black stone.
+
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 158 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 160 episodes before this one.
+- **Joe Spencer (Dan Castellaneta)**
+- **Charlene Spencer (Deborah Theaker)**
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S08E14: Full Alert. Robert Kinsey (Ronny Cox) contacts General O'Neill and tells him that the Trust is trying to bring down the U.S. government, and want Kinsey's help. Kinsey and the Trust escape surveillance but when the trail leads to Russia, Daniel (Michael Shanks) is captured when it is revealed that Kinsey tried to kill a leading Russian general.
+
+**One to watch**
+
+Rated 7.4 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **The team:** When he does, he receives a vision of SG-1 going through the Stargate against orders in the season 1 episode "Within the Serpent's Grasp".
+- **Jack O'Neill (Richard Dean Anderson):** At this point he tries to find evidence that what he has been seeing is real, collecting data on mysterious stellar phenomenon and unexplained deaths, but is unable to contact Colonel O'Neill.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4437,6 +5033,49 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 The Replicators threaten to overwhelm the galaxy, taking out the Goa'uld and then Earth. While Sam and Thor work to develop a weapon, Teal'c and Bra'tac lead the rebel Jaffa in taking a major temple and Jack and Jacob are forced to make an alliance with Ba'al.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Selkhet, an emissary of Ba'al (Cliff Simon), offers a "generous" term of surrender to the three remaining System Lords. The term is that the System Lords may continue to administer their domain, however they must pledge their allegiance to Ba'al. Suddenly, Lt. Colonel Samantha Carter (Amanda Tapping) is brought on board.
+
+- **Ba'al (Cliff Simon)**: First seen in S05E15: Summit.
+- **Jacob Carter (Carmen Argenziano)**: A familiar face by now, in 23 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 161 episodes before this one.
+- **Gen. Jacob Carter (Carmen Argenziano)**
+
+**What to watch for**
+
+- The opening puts Hasara in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S08E15: Citizen Joe. Jack (Richard Dean Anderson) is confronted in his home by an irate barber who claims to know everything about the Stargate project and SG-1.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S08E14: Full Alert.
+- **Back again:** Bra'tac (Tony Amendola), last seen in S08E09: Sacrifices.
+- **Back again:** Jacob Carter (Carmen Argenziano), last seen in S07E16: Death Knell.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S08E06: Avatar; S08E08: Covenant.
+- **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S07E15: Chimera; S08E03: Lockdown.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score.
+Story arcs: Anubis Ascendant; Daniel Jackson and Ascension; The Free Jaffa Nation; The Goa'uld War; The Replicator War.
+
+**Going in: what they want**
+
+- **Ba'al (Cliff Simon):** The term is that the System Lords may continue to administer their domain, however they must pledge their allegiance to Ba'al.
+- **Teal'c (Christopher Judge):** Teal'c (Christopher Judge) begins the mission by transmitting the security code to confirm they are allies, in an attempt to get the other ship to lower their shields for boarding.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -4827,6 +5466,47 @@ Write your own summary, key moments and questions here.
 
 Ba'al sends his fleet back to retake the planet Dakara, pitting his ships against Teal'c and the Jaffa. The RepliCarter tries to probe Daniel's mind to find all the Ancients' knowledge, while Jacob and Carter discover the Ancient weapon on Dakara and try to figure out how to use it to destroy the Replicators.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Lt. Colonel Samantha Carter (Amanda Tapping) and Jacob Carter (Carmen Argenziano) get inside the Temple, and find the Dakara superweapon. They quickly realize that it can be reprogrammed to decompile any specific type of matter, rather than just everything. Sam realizes that if she changes its wave-output to match that of an enhanced Replicator disruptor, the weapon can be used to destroy every Replicator in the galaxy simultaneously, giving them no time to adapt.
+
+- **Ba'al (Cliff Simon)**: First seen in S05E15: Summit.
+- **Jacob Carter (Carmen Argenziano)**: A familiar face by now, in 24 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 162 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 162 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Dakara in front of you. What is happening there, and why now?
+- The Replicators are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S08E16: Reckoning. The Replicators threaten to overwhelm the galaxy, taking out the Goa'uld and then Earth. While Sam and Thor (Michael Shanks (voice)) work to develop a weapon, Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) lead the rebel Jaffa in taking a major temple and Jack (Richard Dean Anderson) and Jacob are forced to make an alliance with Ba'al (Cliff Simon).
+- **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S08E03: Lockdown; S08E16: Reckoning.
+- **Open thread:** The Free Jaffa Nation. Earlier chapters: S06E08: The Other Guys; S08E16: Reckoning.
+
+**One to watch**
+
+Rated 8.2 out of 10 on TVMaze, a strong score.
+Story arcs: Daniel Jackson and Ascension; The Free Jaffa Nation; The Goa'uld War; The Replicator War.
+
+**Going in: what they want**
+
+- **Ba'al (Cliff Simon):** Ba'al refuses to listen, but Teal'c explains the situation anyway.
+- **Daniel Jackson (Michael Shanks):** The RepliCarter tries to probe Daniel's mind to find all the Ancients' knowledge, while Jacob and Carter discover the Ancient weapon on Dakara and try to figure out how to use it to destroy the Replicators.
+- **Teal'c (Christopher Judge):** Sam relays her plans to Teal'c, and Teal'c contacts Ba'al.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5143,6 +5823,46 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 While Daniel finds himself in a mysterious diner suspended between death and ascension, Jacob's fate takes an unexpected turn, Jack and Sam consider their romantic lives, and Anubis unleashes his plan for galactic destruction.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Ba'al (Cliff Simon) has escaped and is missing, but after millenia of slavery at the hands of false gods, finally, the Jaffa have claimed their freedom. Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) are knighted Blood Kin by the new Free Jaffa Nation, the highest honor that can be bestowed on a Jaffa, at the Temple of Dakara. When the Jaffa bow to them in respect, Bra'tac makes them stand, for he declares that no Jaffa shall ever bow before another person, and furthermore, never again bow before a false god.
+
+- **Anubis (David Palffy)**: A familiar face by now, in 11 episodes before this one.
+- **Ba'al (Cliff Simon)**: First seen in S05E15: Summit.
+- **Bra'tac (Tony Amendola)**: A familiar face by now, in 19 episodes before this one.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 145 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Dakara in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S08E17: Reckoning Part 2. Ba'al sends his fleet back to retake the planet Dakara, pitting his ships against Teal'c and the Jaffa. The RepliCarter tries to probe Daniel's (Michael Shanks) mind to find all the Ancients' knowledge, while Jacob (Carmen Argenziano) and Carter discover the Ancient weapon on Dakara and try to figure out how to use it to destroy the Replicators.
+- **Back again:** Oma Desala (Mel Harris), last seen in S08E16: Reckoning.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S08E08: Covenant; S08E16: Reckoning.
+- **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S08E16: Reckoning; S08E17: Reckoning Part 2.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: Anubis Ascendant; Daniel Jackson and Ascension; The Free Jaffa Nation; The Goa'uld War; The Replicator War.
+
+**Going in: what they want**
+
+- **Jack O'Neill (Richard Dean Anderson):** However, perhaps because it's too peaceful, Brigadier General Jack O'Neill (Richard Dean Anderson) refuses to accept that Dr.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -5497,6 +6217,34 @@ Write your own summary, key moments and questions here.
 
 SG-1 and General O'Neill use the time traveling puddlejumper to go to Ancient Egypt to recover a ZPM. They successfully steal it, but something is wrong and the future is altered to that the Stargate program never happened. Daniel, Sam, and Jack must find a way to save their reality despite never having met before.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** In her lab, Lt. Colonel Samantha Carter (Amanda Tapping) reveals to Teal'c (Christopher Judge) and Dr. Daniel Jackson (Michael Shanks) the existence of the Daedalus: a new Earth-built battlecruiser which is capable of reaching the Pegasus Galaxy and is also larger and much more advanced than the Prometheus.
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S08E18: Threads. While Daniel finds himself in a mysterious diner suspended between death and ascension, Jacob's fate takes an unexpected turn, Jack and Sam consider their romantic lives, and Anubis (David Palffy) unleashes his plan for galactic destruction.
+- **Back again:** George Hammond (Don S. Davis), last seen in S08E12: Prometheus Unbound.
+- **Back again:** Lt. Gen. George Hammond (Don S. Davis), last seen in S08E12: Prometheus Unbound.
+
+**One to watch**
+
+Rated 7.9 out of 10 on TVMaze.
+
+**The music**
+
+**Score by Joel Goldsmith, who shares the Moebius score credit with David Arnold.**
+
+Signature elements of Goldsmith's Children of the Gods score, not heard since the premiere, return here: the beginning of the series answering its ending of sorts.
+
+Source: Episode trivia, Stargate Wiki (via the Companion export). The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5810,6 +6558,47 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 The alternate SG-1 must go back to ancient Egypt to correct the past. They meet the original timeline Daniel who is the only survivor of a failed rebellion against Ra. Together, they must formulate a plan to steal the Stargate so that Ra cannot take it with him.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The scientists working on the recovered Puddle Jumper cannot make it work because they don't have the ATA gene. Major General Hammond (Don S. Davis) is assembling a military team to go through the Stargate and locate Teal'c (Christopher Judge). Jackson (Michael Shanks) and Carter are still arguing that they should also be allowed to go, but Hammond says they lack the necessary military experience.
+
+- **Charles Kawalsky (Jay Acovone)**: First seen in S01E01: Children of the Gods.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 142 episodes before this one.
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S08E19: Moebius. SG-1 and General O'Neill (Richard Dean Anderson) use the time traveling puddlejumper to go to Ancient Egypt to recover a ZPM. They successfully steal it, but something is wrong and the future is altered to that the Stargate program never happened. Daniel, Sam, and Jack must find a way to save their reality despite never having met before.
+- **Back again:** Apophis (Peter Williams), last seen in S06E19: The Changeling.
+- **Back again:** Charles Kawalsky (Jay Acovone), last seen in S03E06: Point of View.
+- **Open thread:** The Goa'uld War. Earlier chapters: S08E17: Reckoning Part 2; S08E18: Threads.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score. It is the Season 8 finale.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** The alternate SG-1 must go back to ancient Egypt to correct the past.
+- **Charles Kawalsky (Jay Acovone):** He has only agreed because Kawalsky asked him to.
+- **Lt. Gen. George Hammond (Don S. Davis):** Hammond agrees to let the team take the ship (which McKay (David Hewlett) names Gateship One) through the Beta Gate to find Teal'c, and agrees that Dr.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+**Score by Joel Goldsmith, who shares the Moebius score credit with David Arnold.**
+
+Signature elements of Goldsmith's Children of the Gods score return here, and the Puddle Jumper scenes carry hints of his themes from Stargate Atlantis.
+
+Source: Episode trivia, Stargate Wiki (via the Companion export). The full story is on the Music page of the site.
 
 ### Plot
 

@@ -21,6 +21,52 @@ Episodes in this pack: 20, in order.
 
 As the Ori gain power with their invasion of Chulak, Vala's daughter Adria ages years in a matter of hours and the secret of her conception is revealed.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** On board an Ori (Nicolas Von Zill) warship, Vala Mal Doran (Claudia Black) gives birth to her miracle child, a baby girl with a Prior (Doug Abrahams) proclaiming that the baby girl who is the chosen Champion of the Ori and also the Orici will lead the Ori to victory over and any all unbelievers. The four Ori warships then head into hyperspace.
+
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 20 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 180 episodes before this one.
+- **Vala Mal Doran (Claudia Black)**: First seen in S08E12: Prometheus Unbound.
+- **Col. Paul Emerson (Matthew Glave)**
+
+**What to watch for**
+
+- A first appearance: watch for Adria. What kind of person are they?
+- The opening puts P3Y-229 in front of you. What is happening there, and why now?
+- The Asgard are in this from the start. What do they want?
+
+**What you need to know**
+
+Season 10 starts here. This is where the story had reached by the end of Season 9.
+
+- **Last time:** S09E20: Camelot. The team learns of an ancient weapons system in the village of Camelot on an alien planet.
+- **And the episode before that:** S09E19: Crusade. Using an Ancient communication device, Vala contacts the SGC through Daniel (Michael Shanks) and informs them of what's been happening in the Ori's galaxy.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S09E19: Crusade.
+- **Back again:** Bra'tac (Tony Amendola), last seen in S09E14: Stronghold.
+- **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S09E18: Arthur's Mantle; S09E19: Crusade.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E19: Crusade; S09E20: Camelot.
+
+**One to watch**
+
+- First appearance. One to watch: Adria is in 5 more episodes after this one.
+Rated 7.8 out of 10 on TVMaze. It opens Season 10.
+Story arcs: Daniel Jackson and Ascension; The Ori Arc.
+
+**Going in: what they want**
+
+- **Vala Mal Doran (Claudia Black):** The girl, trying to get Vala's approval, wonders what Vala would have chosen for her name.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -341,6 +387,44 @@ Write your own summary, key moments and questions here.
 
 The team goes off-world seeking a weapon against the Ori and ends up in serious trouble. Meanwhile, Landry is faced with having to decide whether or not Vala can be trusted to remain at the SGC.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** After learning that the Ori have successfully invaded six more planets, SG-1 goes off-world to Vagonbrei in the hope of finding an Ancient weapon that Dr. Daniel Jackson (Michael Shanks) believes is the key to defeating the Ori. SG-1 and Red Team led by
+
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 21 episodes before this one.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 167 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 181 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 184 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Vagonbrei in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S10E01: Flesh and Blood. As the Ori gain power with their invasion of Chulak, Vala's (Claudia Black) daughter Adria (Morena Baccarin) ages years in a matter of hours and the secret of her conception is revealed.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E20: Camelot; S10E01: Flesh and Blood.
+
+**One to watch**
+
+Rated 7.4 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **Cameron Mitchell (Ben Browder):** Lt. Colonel Cameron Mitchell (Ben Browder) and Teal'c (Christopher Judge) set out to find any sort of cure or treatment for the disease that might exist in the natural environment of the planet, while Jackson and Lt.
+- **Vala Mal Doran (Claudia Black):** As Vala continues to worry about her future, she is visited by Richard Woolsey (Robert Picardo) who offers to ensure she passes her evaluation if she agrees to act as a spy by keeping the International Oversight Advisory informed of confidential goings-on at Stargate Command.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -593,6 +677,44 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Daniel and Vala travel to Atlantis in search of Merlin's anti-Ori weapon, while Sam and Mitchell join forces with Dr. McKay to lock out the Ori supergate.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** arriving at Atlantis (Chuck Campbell). With the threat of the Ori now pressing upon the Milky Way, SG-1 continues its desperate search for any way to stand up to them. Merlin (Matthew Walker) was once ascended, but chose to retake human form to create a weapon that can destroy ascended beings in order to fight the Ori, and to keep that work hidden from the others of his kind who have a strict rule of non-interference with un-ascended mortals.
+
+- **Merlin (Matthew Walker)**
+- **Atlantis Technician (Chuck Campbell)**
+
+**What to watch for**
+
+- What has been found in this opening, and what does it mean?
+
+**What you need to know**
+
+- **Last time:** S10E02: Morpheus. The team goes off-world seeking a weapon against the Ori and ends up in serious trouble. Meanwhile, Landry is faced with having to decide whether or not Vala (Claudia Black) can be trusted to remain at the SGC.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S10E01: Flesh and Blood.
+- **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S09E19: Crusade; S10E01: Flesh and Blood.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E01: Flesh and Blood; S10E02: Morpheus.
+
+**One to watch**
+
+Rated 8.4 out of 10 on TVMaze, a strong score.
+Story arcs: Daniel Jackson and Ascension; The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** Having been unsuccessful in dialing out with the Supergate the Ori used to invade the Milky Way galaxy, the team hopes to dial in from Pegasus since the Supergate was designed to be dialed from another galaxy.
+- **Cameron Mitchell (Ben Browder):** Colonel Cameron Mitchell (Ben Browder) join the Odyssey for a dangerous mission.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -915,6 +1037,38 @@ Write your own summary, key moments and questions here.
 
 Stargate Command faces off against their old nemesis Ba'al and his clones as Landry spars with the NID and Agent Barrett.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** An Al'kesh bomber heads for Earth. In the Briefing Room of Stargate Command, SG-1 composed of Lt. Colonels Cameron Mitchell (Ben Browder) and Samantha Carter (Amanda Tapping), Teal'c (Christopher Judge) and Vala Mal Doran (Claudia Black) are busy updating Major General Henry Landry on the search for Merlin's Sangraal that could defeat the Ori.
+
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 23 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 183 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 186 episodes before this one.
+- **Vala Mal Doran (Claudia Black)**: A familiar face by now, in 12 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Camelot in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S10E03: The Pegasus Project. Daniel and Vala travel to Atlantis in search of Merlin's anti-Ori weapon, while Sam and Mitchell join forces with Dr. McKay (Clayton Watmough) to lock out the Ori supergate.
+- **Back again:** Ba'al (Cliff Simon), last seen in S09E16: Off the Grid.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E02: Morpheus; S10E03: The Pegasus Project.
+
+**One to watch**
+
+Rated 7.5 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -1158,6 +1312,45 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 While assisting SG-3 on an offworld mission, Teal'c encounters a savage alien creature that is killing the inhabitants. SG-1 investigates and learns that a parasite is to blame. The team suspects that the Ori are responsible, but they are shocked when they find out the real cause.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Major General Henry Landry has ordered SG-1 and Vala Mal Doran (Claudia Black) to join him at O'Neill's (Richard Dean Anderson) cabin so they get to know one another better -- and to take a break from the constant pressure of the Ori. Driving his vintage black Mustang, Lt. Colonel Cameron Mitchell (Ben Browder) is the first to arrive despite getting lost.
+
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 24 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 184 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 187 episodes before this one.
+- **Vala Mal Doran (Claudia Black)**: A familiar face by now, in 13 episodes before this one.
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S10E04: Insiders. Stargate Command faces off against their old nemesis Ba'al (Cliff Simon) and his clones as Landry spars with the NID and Agent Barrett.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E03: The Pegasus Project; S10E04: Insiders.
+
+**One to watch**
+
+Rated 7.6 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** Major General Henry Landry has ordered SG-1 and Vala Mal Doran to join him at O'Neill's cabin so they get to know one another better -- and to take a break from the constant pressure of the Ori.
+- **Teal'c (Christopher Judge):** While assisting SG-3 on an offworld mission, Teal'c (Christopher Judge) encounters a savage alien creature that is killing the inhabitants.
+- **Vala Mal Doran (Claudia Black):** Vala volunteers her extensive experience hunting rare, deadly creatures.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -1460,6 +1653,49 @@ Write your own summary, key moments and questions here.
 
 Mitchell eagerly awaits the next off-world mission, which will be his 200th trip through the Stargate. However, Martin Lloyd returns and seeks help with his movie script. The Pentagon (and General Jack O'Neill specifically) orders SG-1 to assist, much to SG-1's chagrin.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Martin Lloyd (Willie Garson) returns to Stargate Command looking for assistance from SG-1 with his feature film script. The team is reluctant, especially Lt. Colonel Cameron Mitchell (Ben Browder), who is excited about his next off-world mission which marks his 200th trip through an event horizon.
+
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 25 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 164 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 185 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 188 episodes before this one.
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S10E05: Uninvited. While assisting SG-3 on an offworld mission, Teal'c encounters a savage alien creature that is killing the inhabitants. SG-1 investigates and learns that a parasite is to blame. The team suspects that the Ori are responsible, but they are shocked when they find out the real cause.
+- **Back again:** Daniel Jackson (Michael Shanks), last seen in S10E03: The Pegasus Project.
+- **Back again:** Jack O'Neill (Richard Dean Anderson), last seen in S09E03: Origin.
+- **Back again:** George Hammond (Don S. Davis), last seen in S09E11: The Fourth Horseman Part 2.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E04: Insiders; S10E05: Uninvited.
+
+**One to watch**
+
+Rated 7 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** The Pentagon (and General Jack O'Neill specifically) orders SG-1 to assist, much to SG-1's chagrin.
+- **Cameron Mitchell (Ben Browder):** Mitchell eagerly awaits the next off-world mission, which will be his 200th trip through the Stargate.
+- **Jack O'Neill (Richard Dean Anderson):** The notes session, however, quickly devolves into the team members pitching their own versions of a successful sci-fi film, including: a zombie invasion (from Mitchell); a previously unseen mission where Colonel Jack O'Neill became invisible (from Lt.
+- **Walter Harriman (Gary Jones):** SG-1, Jack, General Landry and Harriman (Gary Jones) all later head through the Stargate to P2C-106 with Cameron (Ben Browder) believing that they're going on a mission when in actuality, there's a party being for him to celebrate his 200th trip through the Stargate.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -1706,6 +1942,46 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 After Adria's followers on a planet are wiped out, she attempts to learn the location of this powerful new weapon.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** On an alien world, Adria (Morena Baccarin), the "Orici" and who is now a young woman in her mid twenties, addresses a gathering of the newest followers of Origin, a village of humans. SG-1, who are on a reconnaissance mission has secreted themselves amongst the crowd, posing as simple villagers. As the speech ends and Adria leaves, a massive radiation burst is emitted from the world's Stargate.
+
+- **Adria (Morena Baccarin)**: First seen in S10E01: Flesh and Blood.
+- **Col. Paul Emerson (Matthew Glave)**
+- **Kevin Marks (Martin Christopher)**
+- **Odyssey Crewman (Darren Hird)**
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S10E06: 200. Mitchell (Ben Browder) eagerly awaits the next off-world mission, which will be his 200th trip through the Stargate. However, Martin Lloyd returns and seeks help with his movie script. The Pentagon (and General Jack O'Neill (Richard Dean Anderson) specifically) orders SG-1 to assist, much to SG-1's chagrin.
+- **Back again:** Bra'tac (Tony Amendola), last seen in S10E01: Flesh and Blood.
+- **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E14: Stronghold; S09E20: Camelot.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E05: Uninvited; S10E06: 200.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score.
+Story arcs: The Free Jaffa Nation; The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** On board, Major Kevin Marks (Martin Christopher) is keeping an eye on things before he detects the approaching wave front of the radiation and as such, Colonel Paul Emerson (Matthew Glave), the Odyssey's (Darren Hird) commander orders SG-1 to be extracted.
+- **Teal'c (Christopher Judge):** Bo'rel (Richard Whiten), with a rigid mind set of the superiority of the Jaffa, will do whatever he believes is necessary to fight the Ori threat, and captures Teal'c (Christopher Judge) and Mitchell, telling them that he intends to seize the Ori warship for the Jaffa.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -2060,6 +2336,36 @@ Write your own summary, key moments and questions here.
 
 Vala finds herself alone in a city with no memory of her identity or past life. Meanwhile, Mitchell and Teal'c question a man named Weaver who may have information about Vala's whereabouts.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** For some reason, Vala Mal Doran (Claudia Black) is working as a waitress in Sol's Diner (Peter DeLuise). She gets along well with the customers and the cook. Suddenly, a pair of criminals attempt to rob the restaurant.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 171 episodes before this one.
+- **Vala Mal Doran (Claudia Black)**: A familiar face by now, in 16 episodes before this one.
+- **Diner visitor (Peter DeLuise)**
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S10E07: Counterstrike. After Adria's (Morena Baccarin) followers on a planet are wiped out, she attempts to learn the location of this powerful new weapon.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E06: 200; S10E07: Counterstrike.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2393,6 +2699,43 @@ Write your own summary, key moments and questions here.
 
 Mitchell attempts to infiltrate the Lucian Alliance in order to rescue members of the SG-1 team from the fallout of an Alliance civil war.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The Odyssey goes on a mission to explain the possibility of a second Supergate, only to fall into a trap organized by the Lucian Alliance. Three Goa'uld Ha'taks belonging to the Alliance begin attacking the Odyssey as it emerges from hyperspace and the Odyssey is eventually lured into a minefield with the effects leaving the Odyssey badly damaged and
+
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 188 episodes before this one.
+- **Major Escher (Michael Rogers)**
+- **Kevin Marks (Martin Christopher)**
+- **Lucian Officer (Greg Zach)**
+
+**What to watch for**
+
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S10E08: Memento Mori. Vala (Claudia Black) finds herself alone in a city with no memory of her identity or past life. Meanwhile, Mitchell (Ben Browder) and Teal'c (Christopher Judge) question a man named Weaver who may have information about Vala's whereabouts.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E07: Counterstrike; S10E08: Memento Mori.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **Samantha Carter (Amanda Tapping):** His right-hand man, Solek (Sean Campbell) threatens Emerson's life with Solek eventually shooting Emerson (Matthew Glave) dead and in cold blood in the hope that it will force Carter (Amanda Tapping) to follow Anateo's (Rudolf Martin) orders.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2686,6 +3029,44 @@ Write your own summary, key moments and questions here.
 
 The SG-1 team continues their quest for the Holy Grail, an Ancient device capable of killing the ascended Ori. They learn that an old nemesis is also looking for the device.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The Quest for the Holy Grail continues, as SG-1 hunts for the mythical "Sangraal" -- believed to actually be an Ancient device invented by Merlin, which can kill the ascended Ori. The Ori have launched a bloody crusade to convert our galaxy to forcible worship, and SG-1 hopes that if their "gods" are destroyed the followers will cease their campaign.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 173 episodes before this one.
+- **Vala Mal Doran (Claudia Black)**: A familiar face by now, in 18 episodes before this one.
+
+**What to watch for**
+
+- What has been found in this opening, and what does it mean?
+
+**What you need to know**
+
+- **Last time:** S10E09: Company of Thieves. Mitchell (Ben Browder) attempts to infiltrate the Lucian Alliance in order to rescue members of the SG-1 team from the fallout of an Alliance civil war.
+- **Back again:** Ba'al (Cliff Simon), last seen in S10E04: Insiders.
+- **Back again:** Adria (Morena Baccarin), last seen in S10E07: Counterstrike.
+- **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S10E01: Flesh and Blood; S10E03: The Pegasus Project.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E08: Memento Mori; S10E09: Company of Thieves.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score.
+Story arcs: Daniel Jackson and Ascension; The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** The Ori have launched a bloody crusade to convert our galaxy to forcible worship, and SG-1 hopes that if their "gods" are destroyed the followers will cease their campaign.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2957,6 +3338,45 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 SG-1, Adria, and Ba'al must defeat the dragon and continue their quest to search for Merlin's weapon.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The dragon attacks by breathing fire but Adria (Morena Baccarin) extends her personal shield to protect the team. SG-1 attempts to engage the dragon, but their firearms have no effect. The dragon swings its tail and knocks open an opening in the wall, through which the team escapes.
+
+- **Adria (Morena Baccarin)**: First seen in S10E01: Flesh and Blood.
+- **Ba'al (Cliff Simon)**: A familiar face by now, in 13 episodes before this one.
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 30 episodes before this one.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 174 episodes before this one.
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S10E10: The Quest. The SG-1 team continues their quest for the Holy Grail, an Ancient device capable of killing the ascended Ori (Steve Archer). They learn that an old nemesis is also looking for the device.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E09: Company of Thieves; S10E10: The Quest.
+
+**One to watch**
+
+Rated 8 out of 10 on TVMaze, a strong score.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** SG-1, Adria, and Ba'al (Cliff Simon) must defeat the dragon and continue their quest to search for Merlin's (Matthew Walker) weapon.
+- **Cameron Mitchell (Ben Browder):** Mitchell (Ben Browder) decides that since the prior attempt to fire on the dragon failed, that perhaps a different method of attack would be more successful.
+- **Daniel Jackson (Michael Shanks):** Vala (Claudia Black) looking around the cave a bit more, comments to the team about a fixture on the wall, Daniel (Michael Shanks) quickly tells Vala to watch out as the Ancient Repository of knowledge tries to grab Vala, she successfully evades.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -3318,6 +3738,44 @@ Write your own summary, key moments and questions here.
 
 Mitchell, Carter and Teal'c arrive on a planet being threatened by the Ori. They decide that a line needs to be drawn and that the Ori must not be allowed to advance any further. Carter attempts to use the Ancient Merlin's technology to prevent the Ori from taking over the planet.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 (sans Dr. Daniel Jackson (Michael Shanks)) return from a test run of a new device using Merlin's Arthur's Mantle to shift a person into a hidden dimension. In a debriefing the team learns that the planet P9C-882 (Tiffany Lyndall-Knight) has recently been visited by a Prior (Greg Anderson), and that he is returning soon. Major General Henry Landry informs the team,
+
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 191 episodes before this one.
+- **Vala Mal Doran (Claudia Black)**: A familiar face by now, in 20 episodes before this one.
+- **Thilana (Aisha Hinds)**
+- **Matar (Aaron Craven)**
+
+**What to watch for**
+
+- The opening puts P9C-882 in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S10E11: The Quest Part 2. SG-1, Adria (Morena Baccarin), and Ba'al (Cliff Simon) must defeat the dragon and continue their quest to search for Merlin's weapon.
+- **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S10E03: The Pegasus Project; S10E10: The Quest.
+- **Open thread:** The Ori (Sean Tyson) Arc. Earlier chapters: S10E10: The Quest; S10E11: The Quest Part 2.
+
+**One to watch**
+
+Rated 7.7 out of 10 on TVMaze.
+Story arcs: Daniel Jackson and Ascension; The Ori Arc.
+
+**Going in: what they want**
+
+- **Vala Mal Doran (Claudia Black):** Overjoyed with the situation, Vala Mal Doran (Claudia Black) agrees to save the villagers, to which Landry replies "good" and leaves despite Carter's (Amanda Tapping) doubts about testing the device on such a scale.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -3675,6 +4133,45 @@ Write your own summary, key moments and questions here.
 
 Carter ends up in an alternate universe and changes the course of things in that universe.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Lt. Colonel Samantha Carter (Amanda Tapping) is experimenting with Merlin's Arthur's Mantle in one of Stargate Command's isolation rooms in hopes of creating a larger phase-shifted field. Lt. Colonel Cameron Mitchell (Ben Browder) enters and informs her that a recent sighting of the MIA Dr. Daniel Jackson (Michael Shanks) was a false alarm.
+
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 32 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 192 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 195 episodes before this one.
+- **Dr. Bill Lee (Bill Dow)**
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S10E12: Line in the Sand. Mitchell (Ben Browder), Carter and Teal'c (Christopher Judge) arrive on a planet being threatened by the Ori. They decide that a line needs to be drawn and that the Ori must not be allowed to advance any further. Carter attempts to use the Ancient Merlin's technology to prevent the Ori from taking over the planet.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E11: The Quest Part 2; S10E12: Line in the Sand.
+
+**One to watch**
+
+Rated 7.2 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **Cameron Mitchell (Ben Browder):** Carter wants to run one more test, and tells Mitchell that he can watch from the observation room.
+- **Samantha Carter (Amanda Tapping):** Lt. Colonel Samantha Carter is experimenting with Merlin's Arthur's Mantle in one of Stargate Command's isolation rooms in hopes of creating a larger phase-shifted field.
+- **Teal'c (Christopher Judge):** Mitchell asks her to go to lunch with Teal'c and himself so they can discuss the mission report.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4021,6 +4518,49 @@ Write your own summary, key moments and questions here.
 
 The SG-1 team learns of yet another world that has been visited by a Prior of the Ori. However, this Prior hasn't issued any threats. The team waits for the Prior's return, only to be shocked by his identity.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 discovers a planet recently visited by an Ori Prior. They learn from Tevaris (Christopher Gaze), the leader of the village, that this Prior, oddly, made no threats whatsoever and spoke only of the merits of Origin. A villager alerts them to the return of the Prior and SG-1 requests that their presence remain hidden.
+
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 33 episodes before this one.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 175 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 196 episodes before this one.
+- **Tevaris (Christopher Gaze)**
+
+**What to watch for**
+
+- The opening puts Tevaris' planet in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S10E13: The Road Not Taken. Carter (Amanda Tapping) ends up in an alternate universe and changes the course of things in that universe.
+- **Back again:** Daniel Jackson (Michael Shanks), last seen in S10E11: The Quest Part 2.
+- **Back again:** Jack O'Neill (Richard Dean Anderson), last seen in S10E06: 200.
+- **Back again:** Adria (Morena Baccarin), last seen in S10E11: The Quest Part 2.
+- **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S10E10: The Quest; S10E12: Line in the Sand.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E12: Line in the Sand; S10E13: The Road Not Taken.
+
+**One to watch**
+
+Rated 7.6 out of 10 on TVMaze.
+Story arcs: Daniel Jackson and Ascension; The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** Daniel explains that, in order for the plan to succeed, the gate connection must be broken, albeit with the assistance of SG-1.
+- **Adria (Morena Baccarin):** Adria hoped that the weapon would lead to a swift end to the war with the Ancients.
+- **Daniel Jackson (Michael Shanks):** Daniel secretly planned to complete the weapon, pilot an Ori ship through the Supergate, and use the device to eliminate the Ori once and for all.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4329,6 +4869,38 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Col. Mitchell returns to Kansas to attend his high school reunion with Vala when Stargate Command learns of an attack on SG-1 team members.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Lt. Colonel Cameron Mitchell (Ben Browder) rings into a darkened room. Moving to the cargo he slices open a bag with his knife, finding kassa kernels inside. Lt. Colonel Samantha Carter (Amanda Tapping), Teal'c (Christopher Judge), and
+
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 34 episodes before this one.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 176 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 194 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 197 episodes before this one.
+
+**What to watch for**
+
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S10E14: The Shroud. The SG-1 team learns of yet another world that has been visited by a Prior of the Ori. However, this Prior hasn't issued any threats. The team waits for the Prior's return, only to be shocked by his identity.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S10E09: Company of Thieves.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E13: The Road Not Taken; S10E14: The Shroud.
+
+**One to watch**
+
+Rated 7.4 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -4686,6 +5258,40 @@ Write your own summary, key moments and questions here.
 
 SG-1 finds an alien museum on another planet but are mistaken for a bunch of rebels that have taken hostages.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The SG-1 team, minus Lt. Colonel Samantha Carter (Amanda Tapping), who has gone to The Pentagon to brief them on the consequences the alternate Earth had in revealing the Stargate program, set out to a planet in search of Clava Thessara Infinitas treasure (from the episode "Memento Mori"). Upon arriving at the planet they find they are in fact inside a museum, which is hosting a party.
+
+- **hostage (Giorgio Miyashita)**
+
+**What to watch for**
+
+- Watch the Dial-Home Device (DHD): what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S10E15: Bounty. Col. Mitchell (Ben Browder) returns to Kansas to attend his high school reunion with Vala (Claudia Black) when Stargate Command learns of an attack on SG-1 team members.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E14: The Shroud; S10E15: Bounty.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Two medics are sent into the museum and attack Daniel (Michael Shanks) with stun weapons, but are quickly subdued.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4940,6 +5546,42 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 After a terrorist attack on a Jaffa summit leaves many dead and Bra'tac seriously injured, Teal'c goes on a one-man quest for revenge.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Representatives of the Jaffa, including Teal'c (Christopher Judge) and Bra'tac (Tony Amendola), meet in a rare summit on Dar Eshkalon to determine the future of their people in the face of the Ori threat. But their enemies are many, and a terrorist attack on the summit leaves many dead, including women and children. A while later, SG-1 and SG-3 wander through the wreckage, discovering the corpses of numerous Jaffa.
+
+- **Bra'tac (Tony Amendola)**: A familiar face by now, in 26 episodes before this one.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 178 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 199 episodes before this one.
+- **Master Bra'tac (Tony Amendola)**
+
+**What to watch for**
+
+- The opening puts Dar Eshkalon in front of you. What is happening there, and why now?
+- The Jaffa are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S10E16: Bad Guys. SG-1 finds an alien museum on another planet but are mistaken for a bunch of rebels that have taken hostages.
+- **Back again:** Samantha Carter (Amanda Tapping), last seen in S10E15: Bounty.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S10E15: Bounty.
+- **Back again:** Bra'tac, last seen in S10E07: Counterstrike.
+- **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S10E12: Line in the Sand; S10E14: The Shroud.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E15: Bounty; S10E16: Bad Guys.
+
+**One to watch**
+
+Rated 6.8 out of 10 on TVMaze.
+Story arcs: Daniel Jackson and Ascension; The Ori Arc.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -5243,6 +5885,46 @@ Write your own summary, key moments and questions here.
 
 Vala's father Jacek contacts SGC claiming to have vital information that could impact the survival of Earth. Meanwhile, Gen. Landry's ex-wife pays a visit.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Lt. Colonel Samantha Carter (Amanda Tapping) and Vala Mal Doran (Claudia Black) arrive at Stargate Command wearing civilian clothing, carrying a lot of shopping bags. Carter says that they've just had a "Girls Day Out". Lt. Colonel Cameron Mitchell (Ben Browder) and MSgt. (Peter Kufluk)
+
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 37 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 196 episodes before this one.
+- **Vala Mal Doran (Claudia Black)**: A familiar face by now, in 26 episodes before this one.
+- **Jacek (Fred Willard)**
+
+**What to watch for**
+
+- The Jaffa are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S10E17: Talion. After a terrorist attack on a Jaffa summit leaves many dead and Bra'tac (Tony Amendola) seriously injured, Teal'c (Christopher Judge) goes on a one-man quest for revenge.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E16: Bad Guys; S10E17: Talion.
+
+**One to watch**
+
+Rated 7.3 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** SG-1 goes to the planet Jacek (Fred Willard) told them about, traveling on the Odyssey which is now under the command of Colonel Ian Davidson (Fulvio Cecere).
+- **Cameron Mitchell (Ben Browder):** When Mitchell (Ben Browder) asks what these are, Carter adds "pedicures, mochaccinos, and Victoria's Secret."
+- **Samantha Carter (Amanda Tapping):** Carter states that Arkad was killed; however, Jacek states that his plans are already in motion, with cloaked Tel'tak cargo ships carrying weapons grade Naquadah, awaiting the order for the strike.
+- **Vala Mal Doran (Claudia Black):** Landry agrees that Jacek is untrustworthy, but decides it's still in their best interest to take him up on his offer, against Vala's wishes.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5522,6 +6204,39 @@ Write your own summary, key moments and questions here.
 
 SG-1 gets caught in the middle when Ba'al and Adria compete for domination of the galaxy.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Because Adria (Morena Baccarin) is able to sense deception within others, Vala Mal Doran (Claudia Black) has hatched a plan: SG-1 implants false memories into Vala with the Galaran memory device, detailing her escaping from Stargate Command, as they had turned against her. Because Vala believes that these memories are entirely real, Adria does not realize that it is part of a deception.
+
+- **Adria (Morena Baccarin)**: First seen in S10E01: Flesh and Blood.
+- **Vala Mal Doran (Claudia Black)**: A familiar face by now, in 27 episodes before this one.
+- **Ba'al (Cliff Simon)**: A familiar face by now, in 14 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Osric's planet in front of you. What is happening there, and why now?
+- The Jaffa are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S10E18: Family Ties. Vala's father Jacek contacts SGC claiming to have vital information that could impact the survival of Earth. Meanwhile, Gen. Landry's ex-wife pays a visit.
+- **Back again:** Adria, last seen in S10E14: The Shroud.
+- **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S10E14: The Shroud; S10E17: Talion.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E17: Talion; S10E18: Family Ties.
+
+**One to watch**
+
+Rated 7.6 out of 10 on TVMaze.
+Story arcs: Daniel Jackson and Ascension; The Ori Arc.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5786,6 +6501,46 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 The SG-1 team extends a small time frame to several years to survive an attack of the Ori and tries to find a solution to solve their problem.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The Asgard contact Stargate Command to arrange a rendezvous at the Asgard homeworld because they have news of great importance to share. During the boring journey Vala Mal Doran (Claudia Black) arranges a surprise birthday party for Dr. Daniel Jackson (Michael Shanks), to which he responds with annoyance, since it is not his birthday (and she is only trying to alleviate her own boredom).
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 181 episodes before this one.
+- **Thor (Michael Shanks)**: A familiar face by now, in 15 episodes before this one.
+- **Vala Mal Doran (Claudia Black)**: A familiar face by now, in 28 episodes before this one.
+
+**What to watch for**
+
+- The Asgard are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S10E19: Dominion. SG-1 gets caught in the middle when Ba'al (Cliff Simon) and Adria (Morena Baccarin) compete for domination of the galaxy.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S10E18: Family Ties.
+- **Back again:** Thor (Michael Shanks), last seen in S08E16: Reckoning.
+- **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S10E17: Talion; S10E19: Dominion.
+- **Open thread:** The Ori Arc. Earlier chapters: S10E18: Family Ties; S10E19: Dominion.
+
+**One to watch**
+
+Rated 8.6 out of 10 on TVMaze, one of the highest rated episodes of the whole series. It is the Season 10 finale.
+Story arcs: Daniel Jackson and Ascension; The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** The SG-1 team extends a small time frame to several years to survive an attack of the Ori and tries to find a solution to solve their problem.
+- **Thor (Michael Shanks):** However, rather than allowing themselves to slowly die out and have their technology plundered, the Asgard people have decided to give their most sophisticated technology and their entire knowledge base to the Tau'ri, the only race they trust enough to do so, upon whom Thor finally bestows the...
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 

@@ -21,6 +21,51 @@ Episodes in this pack: 20, in order.
 
 Lt. Colonel Cameron Mitchell comes to the SGC to be the newest member of SG-1, but he soon learns from General Hank Landry, O'Neill's successor, that the team has disbanded. However, when Vala arrives on Earth with a tablet that supposedly tells the location of an Ancient treasure, Daniel cannot help but be intrigued.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Lt. Colonel Cameron Mitchell (Ben Browder) is at Stargate Command staring at the Stargate for the first time. He piloted one of the F-302 fighter-interceptor's in the defense of Earth against the attack fleet of Anubis (David Palffy) in the Battle of Antarctica. After his heroic efforts and recovery from injury, Brigadier General Jack O'Neill (Richard Dean Anderson) offered him any job he liked, and he wished to join SG-1.
+
+- **Cameron Mitchell (Ben Browder)**: A first appearance: this episode introduces them.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 142 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 162 episodes before this one.
+- **Wendy Mitchell (Donna Carroll White)**
+
+**What to watch for**
+
+- A first appearance: watch for Cameron Mitchell (Ben Browder). What kind of person are they?
+
+**What you need to know**
+
+Season 9 starts here. This is where the story had reached by the end of Season 8.
+
+- **Last time:** S08E20: Moebius Part 2. The alternate SG-1 must go back to ancient Egypt to correct the past. They meet the original timeline Daniel (Michael Shanks) who is the only survivor of a failed rebellion against Ra. Together, they must formulate a plan to steal the Stargate so that Ra cannot take it with him.
+- **And the episode before that:** S08E19: Moebius. SG-1 and General O'Neill use the time traveling puddlejumper to go to Ancient Egypt to recover a ZPM. They successfully steal it, but something is wrong and the future is altered to that the Stargate program never happened. Daniel, Sam, and Jack must find a way to save their reality despite never having met before.
+- **Back again:** Samantha Carter (Amanda Tapping), last seen in S08E18: Threads.
+- **Back again:** Daniel Jackson, last seen in S08E18: Threads.
+- **Back again:** Jack O'Neill, last seen in S08E18: Threads.
+- **Open thread:** The Free Jaffa (Hugo Steele) Nation. Earlier chapters: S08E17: Reckoning Part 2; S08E18: Threads.
+
+**One to watch**
+
+- First appearance. One to watch: Cameron Mitchell is in 39 more episodes after this one.
+Rated 8.2 out of 10 on TVMaze, a strong score. It opens Season 9.
+Story arcs: The Free Jaffa Nation; The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** As such, Mitchell who wanted to work with the best is determined to get SG-1 back together.
+- **Daniel Jackson (Michael Shanks):** They let her in and she immediately seeks out her "friend" Daniel to pester.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -305,6 +350,45 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Daniel Jackson and Vala are seemingly transported into the bodies of two people in a distant galaxy on a planet populated by worshippers of a strange authority.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Dr. Daniel Jackson (Michael Shanks) solves their puzzle, a logic/Ancient Proverb hybrid. He and Vala Mal Doran (Claudia Black) correctly assume that Lt. Colonel Cameron Mitchell (Ben Browder) and Teal'c (Christopher Judge) are facing a similar test.
+
+- **Cameron Mitchell (Ben Browder)**: First seen in S09E01: Avalon.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 147 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 164 episodes before this one.
+- **Vala Mal Doran (Claudia Black)**: First seen in S08E12: Prometheus Unbound.
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S09E01: Avalon. Lt. Colonel Cameron Mitchell (Ben Browder) comes to the SGC to be the newest member of SG-1, but he soon learns from General Hank Landry (Beau Bridges), O'Neill's (Richard Dean Anderson) successor, that the team has disbanded. However, when Vala arrives on Earth with a tablet that supposedly tells the location of an Ancient treasure, Daniel cannot help but be intrigued.
+- **Back again:** Teal'c, last seen in S08E18: Threads.
+- **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S08E17: Reckoning Part 2; S08E18: Threads.
+- **Open thread:** The Free Jaffa Nation. Earlier chapters: S08E18: Threads; S09E01: Avalon.
+
+**One to watch**
+
+Rated 8.3 out of 10 on TVMaze, a strong score.
+Story arcs: Daniel Jackson and Ascension; The Free Jaffa Nation; The Ori Arc.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Daniel immediately divines that Vala is the cause of the problem, and asks her what she has taken.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -617,6 +701,47 @@ Write your own summary, key moments and questions here.
 
 Stargate Command encounters missionaries for a race of "gods" known as the Ori, who have zero tolerance for disbelievers.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Dr. Daniel Jackson (Michael Shanks) and Vala Mal Doran (Claudia Black), still in the bodies of Harrid (Stephen Park) Cicera and Sallis (April Telek) Cicera, are taken by a Prior (Mark Houghton) of the Ori to the City of the Gods, on the Plains of Celestis. They are left in a dining room with a copy of the Book of Origin. Another Prior is sent to the Milky Way to convert the people there.
+
+- **Cameron Mitchell (Ben Browder)**: First seen in S09E01: Avalon.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 148 episodes before this one.
+- **Vala Mal Doran (Claudia Black)**: First seen in S08E12: Prometheus Unbound.
+- **Doci (Julian Sands)**
+
+**What to watch for**
+
+- The opening puts Celestis in front of you. What is happening there, and why now?
+- The Jaffa are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S09E02: Avalon Part 2. Daniel Jackson and Vala are seemingly transported into the bodies of two people in a distant galaxy on a planet populated by worshippers of a strange authority.
+- **Back again:** Jack O'Neill (Richard Dean Anderson), last seen in S09E01: Avalon.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S09E01: Avalon.
+- **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E01: Avalon; S09E02: Avalon Part 2.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E01: Avalon; S09E02: Avalon Part 2.
+
+**One to watch**
+
+Rated 8.4 out of 10 on TVMaze, a strong score.
+Story arcs: The Free Jaffa Nation; The Ori Arc.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** The Prior of the Ori returns, and asks Daniel and Vala who else in the village has strayed from the path of Origin.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -884,6 +1009,45 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 In order to free themselves of the bond created by the Kor mak bracelets, Daniel and Vala must locate and return the items she stole from the bracelets' previous owner.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Dr. Daniel Jackson (Michael Shanks) is seeing off Vala Mal Doran (Claudia Black), as she prepares to leave through the Stargate. Vala interprets this as concern on Daniel's part, Daniel instead tells her that it's to make sure she's "thoroughly searched." Sure enough, he discovers and takes back a gold artifact she has stolen.
+
+- **Cameron Mitchell (Ben Browder)**: First seen in S09E01: Avalon.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 149 episodes before this one.
+- **Vala Mal Doran (Claudia Black)**: First seen in S08E12: Prometheus Unbound.
+- **Dr. Bill Lee (Bill Dow)**
+
+**What to watch for**
+
+- What has been found in this opening, and what does it mean?
+
+**What you need to know**
+
+- **Last time:** S09E03: Origin. Stargate Command encounters missionaries for a race of "gods" known as the Ori, who have zero tolerance for disbelievers.
+- **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E02: Avalon Part 2; S09E03: Origin.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E02: Avalon Part 2; S09E03: Origin.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: The Free Jaffa Nation; The Ori Arc; The Replicator War.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** In order to free themselves of the bond created by the Kor mak bracelets, Daniel and Vala must locate and return the items she stole from the bracelets' previous owner.
+- **Vala Mal Doran (Claudia Black):** Bill Lee (Bill Dow) tries to run some tests on the two but Daniel stops him when he finds out that Vala knows a scientist who could help them.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -1168,6 +1332,39 @@ Write your own summary, key moments and questions here.
 
 SG-1 and Vala go to a planet where she is still worshipped as Qetesh, and in order to prove to the people that the Ori aren't truly gods, she tells them the truth about herself. However, she is then forced to stand trial and possibly be executed.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Because nothing but time will dissolve the link between them, Dr. Daniel Jackson (Michael Shanks) and Vala Mal Doran (Claudia Black) are forced to remain together at Stargate Command, much to both, but especially Daniel's, irritation. So they continue at each other's throats, as usual.
+
+- **Cameron Mitchell (Ben Browder)**: First seen in S09E01: Avalon.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 150 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 167 episodes before this one.
+- **Vala Mal Doran (Claudia Black)**: First seen in S08E12: Prometheus Unbound.
+
+**What to watch for**
+
+- The opening puts P8X-412 in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S09E04: The Ties That Bind. In order to free themselves of the bond created by the Kor mak bracelets, Daniel and Vala must locate and return the items she stole from the bracelets' previous owner.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E03: Origin; S09E04: The Ties That Bind.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -1440,6 +1637,44 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 When the Ori create a force field around a free Jaffa planet, General Landry orders Carter to use a weapon that she designed against the Ori's forces.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** On Kallana, a group of Jaffa meet a Prior (Ian Butcher) who wants to know about them joining the Ori and bowing to the teachings of Origin. The Jaffa refuse and attempt to attack, only for the Prior to strike them down and engulf the planet in a mysterious blue force field. In the Stargate Operations room, the Stargate activates with Major General Henry Landry learning that the message is in Goa'uld.
+
+- **Prior (Ian Butcher)**
+
+**What to watch for**
+
+- The opening puts Kallana in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S09E05: The Powers That Be. SG-1 and Vala (Claudia Black) go to a planet where she is still worshipped as Qetesh, and in order to prove to the people that the Ori aren't truly gods, she tells them the truth about herself. However, she is then forced to stand trial and possibly be executed.
+- **Back again:** Samantha Carter (Amanda Tapping), last seen in S09E01: Avalon.
+- **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E03: Origin; S09E04: The Ties That Bind.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E04: The Ties That Bind; S09E05: The Powers That Be.
+
+**One to watch**
+
+Rated 8 out of 10 on TVMaze, a strong score.
+Story arcs: The Free Jaffa Nation; The Ori Arc.
+
+**Going in: what they want**
+
+- **Samantha Carter (Amanda Tapping):** When the Ori create a force field around a free Jaffa planet, General Landry orders Carter to use a weapon that she designed against the Ori's forces.
+- **Vala Mal Doran (Claudia Black):** Vala warns them anyway, but Landry decides to risk inviting Nerus (Maury Chaykin) to Stargate Command.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -1771,6 +2006,46 @@ Write your own summary, key moments and questions here.
 
 A System Lord is found hiding on Earth, and he threatens to activate a naquadah bomb hidden somewhere in the United States if the SGC tries to go after him.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** With Vala Mal Doran (Claudia Black) missing in action after the incident at Kallana, Lt. Colonel Cameron Mitchell (Ben Browder) unites Lt. Colonel Samantha Carter (Amanda Tapping),
+
+- **Cameron Mitchell (Ben Browder)**: First seen in S09E01: Avalon.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 152 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 166 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 169 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Dakara in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S09E06: Beachhead. When the Ori create a force field around a free Jaffa planet, General Landry orders Carter to use a weapon that she designed against the Ori's forces.
+- **Back again:** Ba'al (Cliff Simon), last seen in S08E18: Threads.
+- **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E04: The Ties That Bind; S09E06: Beachhead.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E05: The Powers That Be; S09E06: Beachhead.
+
+**One to watch**
+
+Rated 7.5 out of 10 on TVMaze.
+Story arcs: The Free Jaffa Nation; The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** SG-1 hoped they'd solved that particular problem, but Daniel (Michael Shanks) and Carter now suspect that more Goa'uld might still be operating within Earth's highest circles of influence and power.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2050,6 +2325,44 @@ Write your own summary, key moments and questions here.
 
 Offworld, SG-1 is attacked by Jaffa of the Sodan, and Mitchell is wounded in a fight with one of them. Thinking that the Jaffa was killed, the other Jaffa take Mitchell back to their village to be trained for a fight to the death.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 goes in search of the Sodan (Chris Ang), a lost tribe of rebel Jaffa predating Teal'c's (Christopher Judge) defection by thousands of years. In an ambush by cloaked Sodan warriors, Lt. Colonel Cameron Mitchell (Ben Browder) manages to shoot one Sodan warrior who also wounds him.
+
+- **Cameron Mitchell (Ben Browder)**: First seen in S09E01: Avalon.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 170 episodes before this one.
+- **Lord Haikon (Tony Todd)**
+- **Prior Damaris (William B. Davis)**
+
+**What to watch for**
+
+- The Ancients are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S09E07: Ex Deus Machina. A System Lord (Tony Todd) is found hiding on Earth, and he threatens to activate a naquadah bomb hidden somewhere in the United States if the SGC tries to go after him.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E06: Beachhead; S09E07: Ex Deus Machina.
+
+**One to watch**
+
+Rated 7.7 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **Teal'c (Christopher Judge):** He recovers thanks to Tretonin, but refuses to tell them anything, even when interrogated by Teal'c.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2284,6 +2597,46 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 SG-1 finds a Goa'uld-Human hybrid in stasis in an abandoned Goa'uld lab and take it back to Earth to study, where they learn it was created using Anubis' DNA.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** While Major General Henry Landry walks through the corridors of Stargate Command, Lt. Colonel Samantha Carter (Amanda Tapping) catches up to him and tells him that the Tok'ra have found a gravitational disturbance, which may be an Ori incursion. Carter plans to investigate from a nearby planet, P3X-584, and Landry sends her there with SG-5 (Paul Jarrett).
+
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 168 episodes before this one.
+- **Walter Harriman (Gary Jones)**: A familiar face by now, in 90 episodes before this one.
+- **Sgt. Walter Harriman (Gary Jones)**
+- **Major Altman (Ivan Cermak)**
+
+**What to watch for**
+
+- The opening puts P3X-584 in front of you. What is happening there, and why now?
+- The Tok'ra are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S09E08: Babylon. Offworld, SG-1 is attacked by Jaffa of the Sodan, and Mitchell (Ben Browder) is wounded in a fight with one of them. Thinking that the Jaffa was killed, the other Jaffa take Mitchell back to their village to be trained for a fight to the death.
+- **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S08E18: Threads; S09E02: Avalon Part 2.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E07: Ex Deus Machina; S09E08: Babylon.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: Daniel Jackson and Ascension; The Ori Arc.
+
+**Going in: what they want**
+
+- **Samantha Carter (Amanda Tapping):** Carter plans to investigate from a nearby planet, P3X-584, and Landry sends her there with SG-5.
+- **Walter Harriman (Gary Jones):** Carter and Harriman (Gary Jones) find multiple "bumps" in the Stargate logs, and it is soon determined that these anomalies were the receiving gate sending out a request for a seven-code combination.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -2572,6 +2925,41 @@ Write your own summary, key moments and questions here.
 
 After an SGC officer returns to Earth after unknowingly being infected with the Ancient Plague, the virus quickly spreads throughout the United States. Not wanting the Ori to gain control of the Milky Way Galaxy, Orlin yet again descends to help Carter find a cure.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Colonel Barnes (Ty Olsson) and Lt. Fischer return from an undercover mission on P2X-885 that has fallen to the Ori. Lt. Colonel Samantha Carter (Amanda Tapping) proposes creating a machine that will emit a field that will cancel out the powers of a Prior (Greg Anderson).
+
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 169 episodes before this one.
+- **Dr. Bill Lee (Bill Dow)**
+- **Col. Barnes (Ty Olsson)**
+- **Prior (Greg Anderson)**
+
+**What to watch for**
+
+- The opening puts P2X-885 in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S09E09: Prototype. SG-1 finds a Goa'uld-Human hybrid in stasis in an abandoned Goa'uld lab and take it back to Earth to study, where they learn it was created using Anubis' DNA.
+- **Back again:** George Hammond (Don S. Davis), last seen in S09E01: Avalon.
+- **Back again:** Lt. Gen. George Hammond (Don S. Davis), last seen in S09E01: Avalon.
+- **Back again:** Bra'tac (Tony Amendola), last seen in S09E01: Avalon.
+- **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E06: Beachhead; S09E07: Ex Deus Machina.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E08: Babylon; S09E09: Prototype.
+
+**One to watch**
+
+Rated 7.9 out of 10 on TVMaze.
+Story arcs: The Free Jaffa Nation; The Ori Arc.
+
+**The music**
+
+The song Lee is listening to as Carter comes in is "Infinity", composed by Ronn L. Chick, Dennis Winslow and Robert J. Walsh.
+
+Source: Episode trivia, Stargate Wiki (via the Companion export). The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2842,6 +3230,46 @@ Write your own summary, key moments and questions here.
 
 Members of the SGC start to become infected while Mitchell and Daniel try to capture the Prior.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Gerak (Louis Gossett, Jr.) tries to convince the Jaffa High Council to follow the Ori as a Prior (William B. Davis) now. However Teal'c (Christopher Judge) plans to fight against him on Chulak. Lt. Colonel Cameron Mitchell (Ben Browder) and his team prepare to stop the Prior on the Sodan's (Brett Wise) homeworld.
+
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 10 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 170 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 173 episodes before this one.
+- **Gerak (Louis Gossett, Jr.)**
+
+**What to watch for**
+
+- The opening puts Chulak in front of you. What is happening there, and why now?
+- The Ancients are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S09E10: The Fourth Horseman. After an SGC officer returns to Earth after unknowingly being infected with the Ancient Plague, the virus quickly spreads throughout the United States. Not wanting the Ori to gain control of the Milky Way Galaxy, Orlin (Cameron Bright) yet again descends to help Carter (Amanda Tapping) find a cure.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E09: Prototype; S09E10: The Fourth Horseman.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** Once the Prior arrives, SG-1 and SG-22 manage to find the right frequency, stunning the Prior who is surprised that his powers are gone and extracting the blood sample Orlin needs to finish the cure.
+- **Cameron Mitchell (Ben Browder):** He begins quoting the Book of Origin and tries to capture Landry using his telekenetic powers only to be shot by Mitchell (Ben Browder).
+- **Teal'c (Christopher Judge):** However Teal'c plans to fight against him on Chulak.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -3082,6 +3510,45 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 When SG-1 travels to an Asgard protected planet, Colonel Mitchell is accused of a murder he did not commit--but has memories showing he did.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 establishes diplomatic relations with the Galarans, a moderately advanced human civilization that has enjoyed generations of peace under the Asgard Protected Planets Treaty. SG-1 discovers that the scientists of this world have recently built a device based on Goa'uld technology that can implant the memories of one person into another, remove memories, or even create new ones.
+
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 11 episodes before this one.
+- **Dr. Reya Varrick (Anna Galvin)**
+- **Young Mitchell (Maximillian Uhrin)**
+- **Colonel (John Treleaven)**
+
+**What to watch for**
+
+- The opening puts Galar in front of you. What is happening there, and why now?
+- The Asgard are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S09E11: The Fourth Horseman Part 2. Members of the SGC start to become infected while Mitchell and Daniel (Michael Shanks) try to capture the Prior.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E10: The Fourth Horseman; S09E11: The Fourth Horseman Part 2.
+
+**One to watch**
+
+Rated 7.1 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** When SG-1 travels to an Asgard protected planet, Colonel (John Treleaven) Mitchell is accused of a murder he did not commit--but has memories showing he did.
+- **Cameron Mitchell (Ben Browder):** Reya Varrick (Anna Galvin). This platonic relationship quickly becomes a romantic one when Cameron (Ben Browder) consoles her after she discovers that the military plans on taking over the project.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -3336,6 +3803,42 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Alternate realities coming together at Stargate Command create alternate versions of SG-1 and some of their fallen allies.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** An unscheduled offworld activation has summoned Major General Henry Landry and Dr. Carolyn Lam (Lexa Doig) to the control room. As the Stargate prepares to open, there is a brief, blinding flash of light and an odd noise.
+
+- **Dr. Carolyn Lam (Lexa Doig)**
+
+**What to watch for**
+
+- The Tok'ra are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S09E12: Collateral Damage. When SG-1 travels to an Asgard protected planet, Colonel Mitchell (Ben Browder) is accused of a murder he did not commit--but has memories showing he did.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S07E18: Heroes Part 2.
+- **Back again:** Martouf (JR Bourne), last seen in S04E05: Divide and Conquer.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E11: The Fourth Horseman Part 2; S09E12: Collateral Damage.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** As the green team Carter (Amanda Tapping) briefs Landry and the rest of the green team SG-1 -- she suggests the beachhead black hole the Ori tried to create is involved in bringing another SG-1 here from an alternate reality, there is another unscheduled offworld activation.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -3651,6 +4154,47 @@ Write your own summary, key moments and questions here.
 
 Ba'al kidnaps and brainwashes members of the Jaffa High Council in a bid to seize control of the Jaffa. Meanwhile, Mitchell debates whether to reveal the Stargate program to a dying friend who was once in line for his SG-1 position.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The Jaffa High Council is debating over a proposal to dissolve the Council and have free election for the new government, when one by one the supporters of this action turn against it. After Ka'lel (Simone Bailly) and Maz'rai (Dakin Matthews), the strongest campaigners for democracy turn against it, Bra'tac (Tony Amendola) and Teal'c (Christopher Judge) try to find out why this happened and to convince those yet undecided of their cause.
+
+- **Bra'tac (Tony Amendola)**: A familiar face by now, in 23 episodes before this one.
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 13 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 176 episodes before this one.
+- **Master Bra'tac (Tony Amendola)**
+
+**What to watch for**
+
+- The Jaffa are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S09E13: Ripple Effect. Alternate realities coming together at Stargate Command create alternate versions of SG-1 and some of their fallen allies.
+- **Back again:** Bra'tac, last seen in S09E11: The Fourth Horseman Part 2.
+- **Back again:** Ba'al (Cliff Simon), last seen in S09E07: Ex Deus Machina.
+- **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E07: Ex Deus Machina; S09E10: The Fourth Horseman.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E12: Collateral Damage; S09E13: Ripple Effect.
+
+**One to watch**
+
+Rated 7.3 out of 10 on TVMaze.
+Story arcs: The Free Jaffa Nation; The Ori Arc.
+
+**Going in: what they want**
+
+- **Cameron Mitchell (Ben Browder):** Mitchell (Ben Browder) asks Major General Henry Landry for a favor and Lt.
+- **Teal'c (Christopher Judge):** Teal'c resists Ba'al's brainwashing and the Goa'uld tries to convince him by telling him that he will help them against the Ori.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -3920,6 +4464,45 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 SG-1 and the Prometheus travel to Tegalus to stop the Rand Protectorate from using an Ori-supplied superweapon to destroy their enemies, the Caledonians. But things turn grim when Daniel is captured and the Prometheus is caught in a firefight.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Stargate Command is contacted by Jared Kane (Matthew Bennett) from Tegalus, who reveals to them that his nation, the Rand Protectorate, was given an Ori satellite weapon when they became followers of the Ori. The Caledonian (Chris Robson) Federation, which is engaged in a cold war with Rand, however, refuses to follow the Ori. He tells them what he knows about the weapon and SG-1 agrees to help and they also plan on using the Prometheus to destroy the satellite.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 160 episodes before this one.
+- **Jared Kane (Matthew Bennett)**
+- **President Nadal (John Aylward)**
+- **Rand Tech (Sage Brocklebank)**
+
+**What to watch for**
+
+- The opening puts Tegalus in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S09E14: Stronghold. Ba'al (Cliff Simon) kidnaps and brainwashes members of the Jaffa High Council in a bid to seize control of the Jaffa. Meanwhile, Mitchell (Ben Browder) debates whether to reveal the Stargate program to a dying friend who was once in line for his SG-1 position.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S09E13: Ripple Effect.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E13: Ripple Effect; S09E14: Stronghold.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** He tells them what he knows about the weapon and SG-1 agrees to help and they also plan on using the Prometheus to destroy the satellite.
+- **Daniel Jackson (Michael Shanks):** The Prometheus emerges from hyperspace and tries to rescue Daniel (Michael Shanks) by using an Asgard beam to beam Daniel directly to the Bridge, but they only end up getting Daniel's locator beacon which has Lt.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -4300,6 +4883,45 @@ Write your own summary, key moments and questions here.
 
 The SGC learns that the organization of traders and mercenaries known as the Lucian Alliance is distributing a highly-addictive drug and SG-1 goes to investigate. But the situation becomes complicated when the planet's Stargate disappears, and SG-1 is held responsible.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** While investigating the nature of an addictive corn-like crop grown on an P6G-452, found by accident by SG-3, SG-1 gets into a firefight with members of the Lucian (Brett Wise) Alliance. After SG-1 retreats to the gate, Dr. Daniel Jackson (Michael Shanks) tries to dial out only to witness the Stargate beamed away before he can finish.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 161 episodes before this one.
+- **Worrel (Vincent Corazza)**
+- **Lucian Alliance Officer (Brett Wise)**
+
+**What to watch for**
+
+- The opening puts P6G-452 in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S09E15: Ethon. SG-1 and the Prometheus travel to Tegalus to stop the Rand Protectorate from using an Ori-supplied superweapon to destroy their enemies, the Caledonians. But things turn grim when Daniel is captured and the Prometheus is caught in a firefight.
+- **Back again:** Ba'al (Cliff Simon), last seen in S09E14: Stronghold.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E14: Stronghold; S09E15: Ethon.
+
+**One to watch**
+
+Rated 7.6 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** The SGC learns that the organization of traders and mercenaries known as the Lucian Alliance is distributing a highly-addictive drug and SG-1 goes to investigate.
+- **Ba'al (Cliff Simon):** He suspects Ba'al but needs proof and turns to the imprisoned former follower of Ba'al, Nerus (Maury Chaykin).
+- **Daniel Jackson (Michael Shanks):** Daniel Jackson tries to dial out only to witness the Stargate beamed away before he can finish.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4614,6 +5236,44 @@ Write your own summary, key moments and questions here.
 
 While a group of foreign delegates are touring the Gamma Site, a swarm of alien bugs linked to the Ori escapes containment and adapt to become carnivorous.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 prepare for a mission off-world, only for Major General Henry Landry to cancel the mission. Landry then reveals that their new assignment is to "babysit" a group of foreign diplomats of the International Oversight Advisory, which is currently funding most of the Stargate program. The team, together with the representatives Richard Woolsey (Robert Picardo) (US), Shen Xiaoyi (Tamlyn Tomita) (China), Jean LaPierre (France) and Russel Chapman (United Kingdom), visits the "Gamma (Nickolas Baric) Site", one of Earth's off-world bases where scientists are currently, among other things, interested in an alien bug called R-75.
+
+- **Richard Woolsey (Robert Picardo)**
+- **Shen Xiaoyi (Tamlyn Tomita)**
+- **Chapman (Andy Maton)**
+- **Gamma Site serviceman (Nickolas Baric)**
+
+**What to watch for**
+
+- The opening puts Gamma Site in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S09E16: Off the Grid. The SGC learns that the organization of traders and mercenaries known as the Lucian Alliance is distributing a highly-addictive drug and SG-1 goes to investigate. But the situation becomes complicated when the planet's Stargate disappears, and SG-1 is held responsible.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E15: Ethon; S09E16: Off the Grid.
+
+**One to watch**
+
+Rated 7.9 out of 10 on TVMaze.
+Story arcs: The Ori Arc.
+
+**Going in: what they want**
+
+- **The team:** SG-1 prepare for a mission off-world, only for Major General Henry Landry to cancel the mission.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4867,6 +5527,47 @@ Write your own summary, key moments and questions here.
 
 Carter and Mitchell find themselves trapped on another plane, out of phase and invisible to everyone else. While Sam attempts to reverse the procedure, Mitchell goes after an assassin who is wiping out the Sodan.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Lt. Colonel Samantha Carter (Amanda Tapping) has been trying for weeks to find a way to access an Ancient device found in Merlin's cave in "Avalon", so far without success. Just as Lt. Colonel Cameron Mitchell (Ben Browder) joins her to offer some breakfast, she manages to access the device, shifting them both into an alternate dimension. After their attempt to contact
+
+- **Cameron Mitchell (Ben Browder)**: A familiar face by now, in 17 episodes before this one.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 163 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 177 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 180 episodes before this one.
+
+**What to watch for**
+
+- What has been found in this opening, and what does it mean?
+
+**What you need to know**
+
+- **Last time:** S09E17: The Scourge. While a group of foreign delegates are touring the Gamma Site, a swarm of alien bugs linked to the Ori escapes containment and adapt to become carnivorous.
+- **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S09E02: Avalon Part 2; S09E09: Prototype.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E16: Off the Grid; S09E17: The Scourge.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: Daniel Jackson and Ascension; The Ori Arc.
+
+**Going in: what they want**
+
+- **Cameron Mitchell (Ben Browder):** He goes to study the manuscripts from Merlin's cave and discovers that Mitchell (Ben Browder) and Carter have been shifted much as he was.
+- **Daniel Jackson (Michael Shanks):** On the base, Daniel finds out, by comparing security camera footage, that the device must be responsible for his colleagues' disappearance.
+- **Samantha Carter (Amanda Tapping):** Lt. Colonel Samantha Carter has been trying for weeks to find a way to access an Ancient device found in Merlin's cave in "Avalon", so far without success.
+- **Teal'c (Christopher Judge):** Haikon (Tony Todd) reveals that Volnek (Jarvis W. George) is using a Sodan cloak, and Teal'c (Christopher Judge) decides to use one himself in order to find Volnek.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5117,6 +5818,38 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Using an Ancient communication device, Vala contacts the SGC through Daniel and informs them of what's been happening in the Ori's galaxy.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** A very pregnant Vala Mal Doran (Claudia Black) makes contact with Stargate Command, using the Long-range communication device to speak through Dr. Daniel Jackson (Michael Shanks). She tells the surprised SG-1 what happened to her after the Battle of Kallana.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 164 episodes before this one.
+- **Vala Mal Doran (Claudia Black)**: First seen in S08E12: Prometheus Unbound.
+- **Tomin (Tim Guinee)**
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S09E18: Arthur's Mantle. Carter (Amanda Tapping) and Mitchell (Ben Browder) find themselves trapped on another plane, out of phase and invisible to everyone else. While Sam attempts to reverse the procedure, Mitchell goes after an assassin who is wiping out the Sodan.
+- **Back again:** Vala Mal Doran, last seen in S09E06: Beachhead.
+- **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S09E09: Prototype; S09E18: Arthur's Mantle.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E17: The Scourge; S09E18: Arthur's Mantle.
+
+**One to watch**
+
+Rated 7.9 out of 10 on TVMaze.
+Story arcs: Daniel Jackson and Ascension; The Ori Arc.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -5375,6 +6108,44 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 The team learns of an ancient weapons system in the village of Camelot on an alien planet.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** arrives at Camelot in search of Merlin's (Matthew Walker) weapon SG-1 has traveled to the planet Camelot, which is believed to be the hiding place of Merlin's weapon, despite not knowing precisely what it looks like or does. There, they find a village, complete with a Sword in the stone similar to the one found in the Avalon cave on Earth.
+
+- **Merlin (Matthew Walker)**
+- **Meurik (John Noble)**
+- **Camelot pedestrian (Raoul Ganeev)**
+- **Camelot Villager (Rob Hayter)**
+
+**What to watch for**
+
+- The opening puts Camelot in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S09E19: Crusade. Using an Ancient communication device, Vala (Claudia Black) contacts the SGC through Daniel (Michael Shanks) and informs them of what's been happening in the Ori's galaxy.
+- **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E10: The Fourth Horseman; S09E14: Stronghold.
+- **Open thread:** The Ori Arc. Earlier chapters: S09E18: Arthur's Mantle; S09E19: Crusade.
+
+**One to watch**
+
+Rated 8.2 out of 10 on TVMaze, a strong score. It is the Season 9 finale.
+Story arcs: The Free Jaffa Nation; The Ori Arc.
+
+**Going in: what they want**
+
+- **Cameron Mitchell (Ben Browder):** When Lt. Colonel Cameron Mitchell (Ben Browder) finds a secret passage, which leads to a chamber containing an Ancient control panel, Antonius (David Thomson) decides to leave, saying they have tempted fate enough for one night.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 

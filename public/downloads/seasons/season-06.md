@@ -21,6 +21,44 @@ Episodes in this pack: 22, in order.
 
 The SGC has come under attack from Anubis, who has a device that can use one Stargate to destroy another. With a wormhole dialed in to Earth's stargate, the SGC can not contact its off-world allies for help. Meanwhile Teal'c is off-world attending his wife's funeral. Bra'tac and Teal'c search for the planet Anubis is attacking Earth from and prepare to go into battle against him.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The peace of P2X-374 is shattered when Colonel Jack O'Neill (Richard Dean Anderson) being supported by Captain Hagman (Ivan Cermak) yells for someone to dial the Stargate. As Major Samantha Carter (Amanda Tapping) dials the Stargate, Teal'c (Christopher Judge) of Chulak rushes to assist Hagman with Jack.
+
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 109 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 109 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 109 episodes before this one.
+- **Cpt. Hagman (Ivan Cermak)**
+
+**What to watch for**
+
+- The opening puts Chulak in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+Season 6 starts here. This is where the story had reached by the end of Season 5.
+
+- **Last time:** S05E22: Revelations. SG-1 attempts to rescue an Asgard scientist from the Goa'uld.
+- **And the episode before that:** S05E21: Meridian. SG-1 returns from a planet with Daniel apparently dying from radiation poisoning.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S05E21: Meridian.
+- **Back again:** Bra'tac (Tony Amendola), last seen in S05E18: The Warrior.
+- **Open thread:** Anubis (David Palffy) Ascendant. Earlier chapters: S05E16: Last Stand; S05E22: Revelations.
+- **Open thread:** The Goa'uld War. Earlier chapters: S05E21: Meridian; S05E22: Revelations.
+
+**One to watch**
+
+- One to watch: Bra'tac keeps coming back, in 19 more episodes after this one.
+Rated 7.7 out of 10 on TVMaze. It opens Season 6.
+Story arcs: Anubis Ascendant; The Goa'uld War.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -649,6 +687,47 @@ Write your own summary, key moments and questions here.
 
 Rya'c insists that Teal'c allow him to join in battle, so he can see for himself what the war is all about. Together with Bra'tac, they deduce the planet Anubis is attacking Earth from, and set out to make a strike at his weapon. Meanwhile, on Earth, the efforts continue to find a way of preventing the destruction of the Stargate.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** A few hours later, Dr. Rodney McKay (David Hewlett) and Major Samantha Carter (Amanda Tapping) head up to the Embarkation Room while discussing about the situation including the Goa'uld and Anubis (David Palffy) with McKay regarding Anubis's performance as being "theatrical" although Carter assures that pretty much all the Goa'uld are like that. Both are listening to two scientists when McKay interrupts, having gotten the idea of using an Electromagnetic pulse.
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 102 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 110 episodes before this one.
+- **Dr. Rodney McKay (David Hewlett)**
+- **Major Wood (Martin Wood)**
+
+**What to watch for**
+
+- The opening puts Anubis' World in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S06E01: Redemption. The SGC has come under attack from Anubis, who has a device that can use one Stargate to destroy another. With a wormhole dialed in to Earth's stargate, the SGC can not contact its off-world allies for help. Meanwhile Teal'c (Christopher Judge) is off-world attending his wife's funeral. Bra'tac (Tony Amendola) and Teal'c search for the planet Anubis is attacking Earth from and prepare to go into battle against him.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S05E22: Revelations; S06E01: Redemption.
+- **Open thread:** The Goa'uld War. Earlier chapters: S05E22: Revelations; S06E01: Redemption.
+
+**One to watch**
+
+- One to watch: Bra'tac keeps coming back, in 18 more episodes after this one.
+Rated 8.4 out of 10 on TVMaze, a strong score.
+Story arcs: Anubis Ascendant; The Goa'uld War.
+
+**Going in: what they want**
+
+- **Bra'tac (Tony Amendola):** Together with Bra'tac, they deduce the planet Anubis is attacking Earth from, and set out to make a strike at his weapon.
+- **George Hammond (Don S. Davis):** She also presents the problems with that plan, but Hammond (Don S. Davis) orders her to work with McKay.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -1032,6 +1111,45 @@ Write your own summary, key moments and questions here.
 
 SG-1 is on a salvage mission for a Goa'uld mothership left behind by Anubis.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** A Tel'tak with SG-1, Jacob Carter (Carmen Argenziano), Major Paul Davis (Colin Cunningham) and Dr. Friesen on board flies to a Ha'tak which was detected near Earth. Jonas Quinn (Corin Nemec) is very joyful since he has never been in space before and Teal'c (Christopher Judge) agrees.
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 103 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 111 episodes before this one.
+- **Jacob Carter (Carmen Argenziano)**: A familiar face by now, in 15 episodes before this one.
+- **Jonas Quinn (Corin Nemec)**: First seen in S05E21: Meridian.
+
+**What to watch for**
+
+- The Jaffa (Gerald Wong) are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S06E02: Redemption Part 2. Rya'c insists that Teal'c allow him to join in battle, so he can see for himself what the war is all about. Together with Bra'tac (Tony Amendola), they deduce the planet Anubis (David Palffy) is attacking Earth from, and set out to make a strike at his weapon. Meanwhile, on Earth, the efforts continue to find a way of preventing the destruction of the Stargate.
+- **Back again:** Jacob Carter, last seen in S05E21: Meridian.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S06E01: Redemption; S06E02: Redemption Part 2.
+
+**One to watch**
+
+Rated 8.3 out of 10 on TVMaze, a strong score.
+Story arcs: Anubis Ascendant.
+
+**Going in: what they want**
+
+- **The team:** SG-1 is on a salvage mission for a Goa'uld mothership left behind by Anubis.
+- **Jonas Quinn (Corin Nemec):** Jonas Quinn is very joyful since he has never been in space before and Teal'c agrees.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -1284,6 +1402,43 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 The SGC's study of the Antarctic Gate site reveals a woman buried in the ice.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** In Antarctica, Dr. Francine Michaels (Venus Terzo) talks with Major Samantha Carter (Amanda Tapping), who is at Stargate Command, about their work at Antarctica. They talk about the Dial Home Device that was located in Antarctica and that the Stargate there is perhaps the oldest in existence ("50 million years," when the Antarctic plate "was not even at the South Pole").
+
+- **Janet Fraiser (Teryl Rothery)**: A familiar face by now, in 57 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 112 episodes before this one.
+- **Dr. Janet Fraiser (Teryl Rothery)**
+- **Dr. Francine Michaels (Venus Terzo)**
+
+**What to watch for**
+
+- Watch the Dial-Home Device (DHD): what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S06E03: Descent. SG-1 is on a salvage mission for a Goa'uld mothership left behind by Anubis (David Palffy).
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S05E21: Meridian.
+
+**One to watch**
+
+- One to watch: Janet Fraiser keeps coming back, in 17 more episodes after this one.
+Rated 7.4 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **Jonas Quinn (Corin Nemec):** Meanwhile, Jonas Quinn (Corin Nemec) decides to talk to Ayiana (Ona Grauer).
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -1551,6 +1706,44 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Carter, Teal'c and Jonas investigate the death of a scientist with connections to the Goa'uld, and find a small town whose inhabitants are part of a secret experiment.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** On a rainy night, a man named Dr. Richard Flemming (Peter Anderson) calls Major Samantha Carter (Amanda Tapping) while driving a car. He tells her that he knows about Adrian Conrad and what happened to her but suddenly there are crashing noises and the connection is terminated.
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 105 episodes before this one.
+- **Jonas Quinn (Corin Nemec)**: First seen in S05E21: Meridian.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 113 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 113 episodes before this one.
+
+**What to watch for**
+
+- The Tok'ra are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S06E04: Frozen. The SGC's study of the Antarctic Gate site reveals a woman buried in the ice.
+- **Open thread:** The Goa'uld War. Earlier chapters: S06E01: Redemption; S06E02: Redemption Part 2.
+
+**One to watch**
+
+Rated 7 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Samantha Carter (Amanda Tapping):** In their motel Carter tells her friends that Stofer and Flemming ordered materials on stem-cell research which could be used for cloning.
+- **Teal'c (Christopher Judge):** Carter, Teal'c (Christopher Judge) and Jonas Quinn (Corin Nemec) are ordered by Hammond (Don S. Davis) to drive to the city where Flemming worked, and there Carter questions Sheriff Knox (Blu Mankuma).
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -1835,6 +2028,53 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Jack is captured by a Goa'uld named Ba'al after a mission led by his symbiote goes wrong. His only chance of redemption lies in the hands of Daniel.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** On an unknown planet, a man and a woman run away from a number of Jaffa. The man, a Tok'ra, tells the woman to hide, while he tries to reach the Stargate. However, before he can activate it, he is shot down with a Staff weapon and the symbiote leaves his body.
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 106 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 113 episodes before this one.
+- **Thoran (Dorian Harewood)**
+- **Jaffa Commander (Patrick Gallagher)**
+
+**What to watch for**
+
+- The Jaffa are in this from the start. What do they want?
+- Watch the Sarcophagus: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S06E05: Nightwalkers. Carter (Amanda Tapping), Teal'c (Christopher Judge) and Jonas (Corin Nemec) investigate the death of a scientist with connections to the Goa'uld, and find a small town whose inhabitants are part of a secret experiment.
+- **Back again:** Daniel Jackson (Michael Shanks), last seen in S05E21: Meridian.
+- **Back again:** Dr. Daniel Jackson, last seen in S05E21: Meridian.
+- **Back again:** Jack O'Neill (Richard Dean Anderson), last seen in S06E04: Frozen.
+- **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S05E03: Ascension; S05E21: Meridian.
+- **Open thread:** The Goa'uld War. Earlier chapters: S06E02: Redemption Part 2; S06E05: Nightwalkers.
+
+**One to watch**
+
+- One to watch: Dr. Daniel Jackson keeps coming back, in 75 more episodes after this one.
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 16 more episodes after this one.
+Rated 7.7 out of 10 on TVMaze.
+Story arcs: Daniel Jackson and Ascension; The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** He later discusses Kanan's behavior with SG-1 but refuses to give them mission reports from Kanan.
+- **Ba'al (Cliff Simon):** Jack is captured by a Goa'uld named Ba'al (Cliff Simon) after a mission led by his symbiote goes wrong.
+- **Daniel Jackson (Michael Shanks):** Eventually, Jackson offers to help him ascend but O'Neill wants more information, which Daniel cannot give him.
+- **Dr. Daniel Jackson (Michael Shanks):** Instead, O'Neill wants Jackson to help him escape but he is unable to do this due to the Others' policy of non-interference.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -2128,6 +2368,44 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Jonas Quinn's mentor visits him to tell that their people are about to use a deadly bomb in their nation's war.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The Stargate is activated and Stargate Command is contacted by a member of the Kelownan government. Later, during a meeting, it is revealed that they want to re-establish trade relations with Earth; the SGC is interested so that they can obtain more naquadria. After the meeting, Teal'c (Christopher Judge) talks with Jonas Quinn (Corin Nemec), who feels uneasy about meeting his people again.
+
+- **Jonas Quinn (Corin Nemec)**: First seen in S05E21: Meridian.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 115 episodes before this one.
+- **Kelownan Soldier (Paul Schiele)**
+- **Kelownan Aide (Susie Wickstead)**
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S06E06: Abyss. Jack (Richard Dean Anderson) is captured by a Goa'uld named Ba'al (Cliff Simon) after a mission led by his symbiote goes wrong. His only chance of redemption lies in the hands of Daniel.
+- **Open thread:** The Goa'uld War. Earlier chapters: S06E05: Nightwalkers; S06E06: Abyss.
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 15 more episodes after this one.
+Rated 7.2 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **George Hammond (Don S. Davis):** Hammond (Don S. Davis) orders them to find out more about the situation (another nod to Earth's failed alliance with the Eurondans).
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -2424,6 +2702,44 @@ Write your own summary, key moments and questions here.
 
 While escorting physicists off-world, SG-1 is taken captive by a Goa'uld hoping to curry favor with Anubis. A pair of escaped physicists who revere SG-1 must rescue them.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** A Goa'uld named Khonsu (Adam J. Harrington) has learned of SG-1's location and orders his First Prime, Her'ak (Michael Adamthwaite), to capture the team. On another world, three scientists research a set of Transportation rings. One of them,
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 108 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 115 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 116 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 116 episodes before this one.
+
+**What to watch for**
+
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S06E07: Shadow Play. Jonas Quinn's (Corin Nemec) mentor visits him to tell that their people are about to use a deadly bomb in their nation's war.
+- **Open thread:** Anubis (David Palffy) Ascendant. Earlier chapters: S06E02: Redemption Part 2; S06E03: Descent.
+
+**One to watch**
+
+Rated 8 out of 10 on TVMaze, a strong score.
+Story arcs: Anubis Ascendant; The Free Jaffa Nation; The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** A pair of escaped physicists who revere SG-1 must rescue them.
+- **Jack O'Neill (Richard Dean Anderson):** O'Neill (Richard Dean Anderson) orders the scientists to stay put while he assists Carter (Amanda Tapping).
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2699,6 +3015,49 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 There is an assassin at the SGC's Alpha site, but is it a Jaffa or a Tok'ra?
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The Tau'ri Alpha Site prepares to receive several Tok'ra who have come through the Stargate fleeing an assault by Anubis' forces. The Tok'ra have suffered heavy losses; many are badly wounded or dead. One of the Tok'ra, named Malek (Peter Stebbings), comments about the Jaffa on the base and indicates that tension may arise.
+
+- **Malek (Peter Stebbings)**
+- **Jaffa Guard (Hugo Steele)**
+- **Free Jaffa (Loyd Bateman)**
+
+**What to watch for**
+
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S06E08: The Other Guys. While escorting physicists off-world, SG-1 is taken captive by a Goa'uld hoping to curry favor with Anubis (David Palffy). A pair of escaped physicists who revere SG-1 must rescue them.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S06E07: Shadow Play.
+- **Back again:** Bra'tac (Tony Amendola), last seen in S06E02: Redemption Part 2.
+- **Back again:** Jacob Carter (Carmen Argenziano), last seen in S06E03: Descent.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S06E03: Descent; S06E08: The Other Guys.
+- **Open thread:** The Goa'uld War. Earlier chapters: S06E07: Shadow Play; S06E08: The Other Guys.
+
+**One to watch**
+
+- One to watch: Bra'tac keeps coming back, in 17 more episodes after this one.
+- One to watch: Janet Fraiser keeps coming back, in 14 more episodes after this one.
+Rated 8.1 out of 10 on TVMaze, a strong score.
+Story arcs: Anubis Ascendant; The Goa'uld War.
+
+**Going in: what they want**
+
+- **Samantha Carter (Amanda Tapping):** A time later, Major Samantha Carter (Amanda Tapping) discovers that someone tried to sabotage a naquadah generator to overload and potentially destroy the entire base.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -3010,6 +3369,47 @@ Write your own summary, key moments and questions here.
 
 SG-1 is offered a deal for a miracle medicine from an alien world.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** On the planet Pangar (Andrew Moxham), several people stand in front of the Stargate. They talk about the visitors who will soon arrive (the leader expects an excellent and savvy negotiator) that may have more advanced technology than theirs; when the Stargate activates SG-1 comes through. The team is led into the city, where they talk with the representatives of Pangar about diplomatic negotiations.
+
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 117 episodes before this one.
+- **Jonas Quinn (Corin Nemec)**: A familiar face by now, in 10 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 118 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 118 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Pangar in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S06E09: Allegiance. There is an assassin at the SGC's Alpha site, but is it a Jaffa or a Tok'ra?
+- **Open thread:** The Goa'uld War. Earlier chapters: S06E08: The Other Guys; S06E09: Allegiance.
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 13 more episodes after this one.
+Rated 7.7 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** When SG-1 wants to know where the Pangarans got all the symbiotes, despite not knowing how to travel through the gate, they show a Goa'uld queen.
+- **Jonas Quinn (Corin Nemec):** Zenna (Allison Hossack) also wants to tell them something about the Tretonin, but when Jonas (Corin Nemec) later confronts her she doesn't want to talk.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -3262,6 +3662,38 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 During a tour of the new X-303 (codenamed Prometheus), the ship is taken over by rogue NID agents.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** While going to her car, Major Samantha Carter (Amanda Tapping) is stopped by a journalist named Julia Donovan (Kendall Cross), who questions her about a secret project dubbed "Prometheus." She catches Sam's attention after brandishing a sample of the metal, Trinium. Carter simply shrugs it off and drives away.
+
+- **Major Paul Davis (Colin Cunningham)**
+- **Julia Donovan (Kendall Cross)**
+- **Al Martell (George Wyner)**
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S06E10: Cure. SG-1 is offered a deal for a miracle medicine from an alien world.
+- **Back again:** Thor (Michael Shanks), last seen in S05E22: Revelations.
+- **Open thread:** The Goa'uld War. Earlier chapters: S06E09: Allegiance; S06E10: Cure.
+- **Open thread:** The Replicator War. Earlier chapters: S05E01: Enemies; S05E19: Menace.
+
+**One to watch**
+
+Rated 8.4 out of 10 on TVMaze, a strong score.
+Story arcs: The Goa'uld War; The Replicator War.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -3525,6 +3957,41 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Using the Prometheus, SG-1 heads to a Replicator-controlled planet, where time moves faster due to Asgard technology. They hope to reverse the machine to freeze the Replicators in time.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Thor (Michael Shanks), who has rescued SG-1, informs them that he needs their help to defeat the Replicators and because the Prometheus isn't very advanced (compared to Asgard standards), they could fly unchallenged into Replicator-controlled territory. In addition, he informs them that the Asgard were able to call all Replicators back to one point, their first colony world, Hala, by using a signal found in the android Reese.
+
+- **Thor (Michael Shanks)**: First seen in S01E09: Thor's Hammer.
+
+**What to watch for**
+
+- The Asgard are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S06E11: Prometheus. During a tour of the new X-303 (codenamed Prometheus), the ship is taken over by rogue NID agents.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S06E08: The Other Guys.
+- **Open thread:** The Replicator War. Earlier chapters: S05E19: Menace; S06E11: Prometheus.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score.
+Story arcs: The Replicator War.
+
+**Going in: what they want**
+
+- **The team:** Now he wants SG-1 to solve this problem but Colonel Jack O'Neill (Richard Dean Anderson) is by no means interested in this operation.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -3813,6 +4280,46 @@ Write your own summary, key moments and questions here.
 
 After SG-1 returns to Earth with an Ancient device, incorporeal bug like creatures begin appearing in the SGC.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 comes back to Stargate Command with a strange device which was built by the Ancients. While they talk about the device, Jonas Quinn (Corin Nemec) suddenly sees a large, flying, insect-like being, which seems to fly through the wall. However, no one else witnessed the being.
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 111 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 118 episodes before this one.
+- **Janet Fraiser (Teryl Rothery)**: A familiar face by now, in 62 episodes before this one.
+- **Jonas Quinn (Corin Nemec)**: A familiar face by now, in 11 episodes before this one.
+
+**What to watch for**
+
+- The Ancients are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S06E12: Unnatural Selection. Using the Prometheus, SG-1 heads to a Replicator-controlled planet, where time moves faster due to Asgard technology. They hope to reverse the machine to freeze the Replicators in time.
+- **Back again:** Teal'c (Christopher Judge), last seen in S06E10: Cure.
+- **Back again:** Samantha Carter (Amanda Tapping), last seen in S06E10: Cure.
+- **Back again:** Jack O'Neill (Richard Dean Anderson), last seen in S06E10: Cure.
+
+**One to watch**
+
+- One to watch: Janet Fraiser (Teryl Rothery) keeps coming back, in 12 more episodes after this one.
+Rated 7.6 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **George Hammond (Don S. Davis):** Hammond (Don S. Davis) orders the lock down of the base.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4079,6 +4586,42 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Jack becomes the lead suspect in an assassination attempt on Senator Kinsey, and the rest of the team works to clear him.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** As Senator Robert Kinsey (Ronny Cox) is leaving a building a sniper prepares a rifle. Before the Senator is able to enter his car, he is shot in the heart by the sniper, much to the shock of the crowd. Suddenly Colonel Jack O'Neill (Richard Dean Anderson) leaves a building.
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 112 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 119 episodes before this one.
+- **Robert Kinsey (Ronny Cox)**: First seen in S01E20: Politics.
+- **Major Paul Davis (Colin Cunningham)**
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S06E13: Sight Unseen. After SG-1 returns to Earth with an Ancient device, incorporeal bug like creatures begin appearing in the SGC.
+- **Back again:** Robert Kinsey, last seen in S05E10: 2001.
+
+**One to watch**
+
+Rated 7.9 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **Robert Kinsey (Ronny Cox):** At Stanton Park, Barrett (Peter Flemming) tells Carter (Amanda Tapping) that he was ordered by the White House to find out who belongs to the shadow organization inside the NID and that Kinsey was helping him.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -4362,6 +4905,48 @@ Write your own summary, key moments and questions here.
 
 Maybourne offers to reveal the location of an offworld weapon but only if he's allowed to go. Once there, Maybourne tricks SG-1 and, along with Jack, is teleported to what he thinks is "utopia." However, the civilization that was once utopia is now dead.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Colonel Jack O'Neill (Richard Dean Anderson) is visited by Harold Maybourne (Tom McBeath), a man notorious for his illegal NID operations. Maybourne tells O'Neill that he knows about the goal of Frank Simmons: when Simmons tried to steal the Prometheus, it was to find a planet with a cache of weapons. Maybourne tells O'Neill that he knows the Stargate address of that planet.
+
+- **Harry Maybourne (Tom McBeath)**: First seen in S01E16: Enigma.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 120 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 121 episodes before this one.
+- **Col. Harry Maybourne (Tom McBeath)**
+
+**What to watch for**
+
+- The opening puts P5X-777 in front of you. What is happening there, and why now?
+- The Furlings are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S06E14: Smoke & Mirrors. Jack becomes the lead suspect in an assassination attempt on Senator Kinsey (Ronny Cox), and the rest of the team works to clear him.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S06E13: Sight Unseen.
+- **Back again:** Harry Maybourne, last seen in S05E14: 48 Hours.
+- **Open thread:** The Goa'uld War. Earlier chapters: S06E10: Cure; S06E11: Prometheus.
+
+**One to watch**
+
+Rated 8.1 out of 10 on TVMaze, a strong score.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Harry Maybourne (Tom McBeath):** Maybourne tells O'Neill that he knows about the goal of Frank Simmons: when Simmons tried to steal the Prometheus, it was to find a planet with a cache of weapons.
+- **Jack O'Neill (Richard Dean Anderson):** The two adversaries are in the meantime spirited away to the planet's moon (though no one is yet aware of this) where Maybourne explains to O'Neill the significance of the moon, described in legend as an "alien utopia" where Maybourne had hoped to hide away from his checkered...
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4612,6 +5197,45 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 SG-1 discovers that Nirrti has continued her experiments to create a hok'taur (perfect human).
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The Russian SG-4 (Paul Lazenby), led by Lt. Colonel Sergei Evanov (Raoul Ganeev), returns ahead of schedule. They bring back from P3X-367 a sickly man named Alebran (Alejandro Rae), who informs Colonel Jack O'Neill (Richard Dean Anderson) that Nirrti (Jacqueline Samuda) is experimenting on his people.
+
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 121 episodes before this one.
+- **Janet Fraiser (Teryl Rothery)**: A familiar face by now, in 64 episodes before this one.
+- **Jonas Quinn (Corin Nemec)**: A familiar face by now, in 14 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 122 episodes before this one.
+
+**What to watch for**
+
+- The opening puts P3X-367 in front of you. What is happening there, and why now?
+- The Jaffa (Dan Payne) are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S06E15: Paradise Lost. Maybourne (Tom McBeath) offers to reveal the location of an offworld weapon but only if he's allowed to go. Once there, Maybourne tricks SG-1 and, along with Jack, is teleported to what he thinks is "utopia." However, the civilization that was once utopia is now dead.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S06E14: Smoke & Mirrors.
+- **Open thread:** The Goa'uld War. Earlier chapters: S06E11: Prometheus; S06E15: Paradise Lost.
+
+**One to watch**
+
+Rated 7.7 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-1 then plans to help, because Nirrti only has a small group of Jaffa to defend her (and because O'Neill let Nirrti go last time, and he won't do the same this time).
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -4902,6 +5526,46 @@ Write your own summary, key moments and questions here.
 
 The existence of the Stargate is disclosed to other major countries.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** During a meeting of permanent members of the United Nations Security Council at The Pentagon, Colonel Chekov speaks with the Chinese Ambassador (François Chau) about a sunken Russian (Olga Cramer) submarine, the Rostov. When Major (Darren Hird) General George S. Hammond (Don S. Davis) and Major Paul Davis (Colin Cunningham) arrive, they explain that this meeting is actually intended to inform the ambassadors about the Stargate Program.
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 115 episodes before this one.
+- **Thor (Michael Shanks)**: First seen in S01E09: Thor's Hammer.
+- **Major Paul Davis (Colin Cunningham)**
+- **Chinese Ambassador (François Chau)**
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S06E16: Metamorphosis. SG-1 discovers that Nirrti has continued her experiments to create a hok'taur (perfect human).
+- **Back again:** Thor (Michael Shanks), last seen in S06E12: Unnatural Selection.
+- **Back again:** Robert Kinsey (Ronny Cox), last seen in S06E14: Smoke & Mirrors.
+- **Open thread:** Anubis (David Palffy) Ascendant. Earlier chapters: S06E08: The Other Guys; S06E09: Allegiance.
+- **Open thread:** The Goa'uld War. Earlier chapters: S06E15: Paradise Lost; S06E16: Metamorphosis.
+
+**One to watch**
+
+Rated 7.3 out of 10 on TVMaze.
+Story arcs: Anubis Ascendant; The Goa'uld War; The Replicator War.
+
+**Going in: what they want**
+
+- **George Hammond (Don S. Davis):** Hammond and Major Paul Davis arrive, they explain that this meeting is actually intended to inform the ambassadors about the Stargate Program.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5171,6 +5835,42 @@ Write your own summary, key moments and questions here.
 
 Offworld, SG-1 discovers a crashed prison-transport ship, and find themselves caught between the guards and the prisoners.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 is on a planet for scientific research when Colonel Jack O'Neill (Richard Dean Anderson) suddenly finds a photo. O'Neill and Major Samantha Carter (Amanda Tapping) are then contacted by Jonas Quinn (Corin Nemec), who has found a crash-landed ship that cannot be identified. Suddenly, three people arrive and threaten SG-1 with weapons.
+
+- **Major Ben Pierce (Rob Lee)**
+- **Aden Corso (Martin Cummins)**
+- **Tanis Reynard (Sarah Deakins)**
+
+**What to watch for**
+
+- The opening puts Hebridan in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S06E17: Disclosure. The existence of the Stargate is disclosed to other major countries.
+- **Open thread:** The Goa'uld War. Earlier chapters: S06E16: Metamorphosis; S06E17: Disclosure.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-1 agrees to help repair the ship.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5418,6 +6118,48 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Teal'c begins having dreams in which he and the rest of SG-1 are firemen, and he can't decide which reality is real.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** In a hospital, a doctor visits a patient. The patient is Teal'c (Christopher Judge) and the doctor is Apophis (Peter Williams). Teal'c (who has no tattoo or symbiote pouch) wakes up and is asked how he is by Jonas Quinn (Corin Nemec), who calls him "Tee" and whom he in turn calls "Probie" (which is short for probationary fireman).
+
+- **Apophis (Peter Williams)**: A familiar face by now, in 19 episodes before this one.
+- **Bra'tac (Tony Amendola)**: A familiar face by now, in 10 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 122 episodes before this one.
+- **Jacob Carter (Carmen Argenziano)**: A familiar face by now, in 17 episodes before this one.
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S06E18: Forsaken. Offworld, SG-1 discovers a crashed prison-transport ship, and find themselves caught between the guards and the prisoners.
+- **Back again:** Teal'c, last seen in S06E16: Metamorphosis.
+- **Back again:** Samantha Carter (Amanda Tapping), last seen in S06E16: Metamorphosis.
+- **Back again:** Daniel Jackson (Michael Shanks), last seen in S06E06: Abyss.
+
+**One to watch**
+
+- One to watch: Dr. Daniel Jackson keeps coming back, in 74 more episodes after this one.
+- One to watch: Bra'tac (Tony Amendola) keeps coming back, in 16 more episodes after this one.
+Rated 7.1 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **The team:** Against the team's advice, he tries to free Brae, and continues despite Brae's urge to save only himself; moments later, both cars explode.
+- **Janet Fraiser (Teryl Rothery):** Dr. Janet Fraiser (Teryl Rothery) doesn't know what is happening, so she asks him to stay while she completes a more detailed check-up.
+- **Teal'c (Christopher Judge):** Teal'c (who has no tattoo or symbiote pouch) wakes up and is asked how he is by Jonas Quinn, who calls him "Tee" and whom he in turn calls "Probie" (which is short for probationary fireman).
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -5705,6 +6447,37 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 During a test flight of the Prometheus, the hyperdrive overloads, forcing SG-1 to go to a nearby planet to hopefully locate a Stargate. The only problem is that the gate has been buried in an unknown location.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** In orbit around Earth, the Prometheus, now finally having undergone upgrades and also been completed detects a Goa'uld Ha'tak vessel and prepares to attack it. Colonel William Ronson (John Novak), the ship's C. O. orders Major Erin Gant (Ingrid Kavelaars) to sound general quarters as the ship prepares for battle.
+
+- **Major Erin Gant (Ingrid Kavelaars)**
+- **Col. William Ronson (John Novak)**
+- **Navigator Major Peter DeLouise (Ray Galletti)**
+- **Prometheus Crew Member (Paul Lazenby)**
+
+**What to watch for**
+
+- The Goa'uld are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S06E19: The Changeling. Teal'c (Christopher Judge) begins having dreams in which he and the rest of SG-1 are firemen, and he can't decide which reality is real.
+- **Open thread:** The Goa'uld War. Earlier chapters: S06E17: Disclosure; S06E18: Forsaken.
+
+**One to watch**
+
+Rated 7.6 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -6042,6 +6815,50 @@ Write your own summary, key moments and questions here.
 
 On P4S-237, Jonas begins having visions of the future and Lord Mot destroying SG-1.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** SG-1 has a meal on the planet P4S-237 with the poor inhabitants. Their leader, Ellori (Thomas Kopache), tells them that their planet once belonged to Ba'al (Cliff Simon), who extracted naquadah from it until the deposits became scarce. However, the people still have to give naquadah to Ba'al's underlord, Mot (Victor Talmadge).
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 118 episodes before this one.
+- **Janet Fraiser (Teryl Rothery)**: A familiar face by now, in 66 episodes before this one.
+- **Jonas Quinn (Corin Nemec)**: A familiar face by now, in 17 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 125 episodes before this one.
+
+**What to watch for**
+
+- The opening puts P4S-237 in front of you. What is happening there, and why now?
+- The Tok'ra are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S06E20: Memento. During a test flight of the Prometheus, the hyperdrive overloads, forcing SG-1 to go to a nearby planet to hopefully locate a Stargate. The only problem is that the gate has been buried in an unknown location.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S06E19: The Changeling.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S06E19: The Changeling.
+- **Open thread:** Anubis (David Palffy) Ascendant. Earlier chapters: S06E09: Allegiance; S06E17: Disclosure.
+- **Open thread:** The Goa'uld War. Earlier chapters: S06E18: Forsaken; S06E20: Memento.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze.
+Story arcs: Anubis Ascendant; The Goa'uld War.
+
+**Going in: what they want**
+
+- **George Hammond (Don S. Davis):** Fraiser later informs Hammond (Don S. Davis) that she has possibly found a tumor in Jonas' brain, so Jonas (Corin Nemec) is suspended from the mission.
+- **Jonas Quinn (Corin Nemec):** Jonas sees that this happened in his vision and apologizes to Carter (Amanda Tapping), she quickly accepts his apology, knowing he was trying to keep her safe.
+- **Samantha Carter (Amanda Tapping):** It is logically decided that Carter will stay on base.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -6347,6 +7164,50 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 SG-1 must defend Abydos from Anubis, who has come to take the Eye of Ra, an object of fabled power.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** On Abydos, Skaara (Alexis Cruz) speaks with the Abydonian elders about Anubis (David Palffy), who will attack soon. In the middle of their council, Dr. Daniel Jackson (Michael Shanks) appears, telling them that they will not fight alone.
+
+- **Anubis (David Palffy)**: First seen in S05E22: Revelations.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 108 episodes before this one.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 119 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 125 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Abydos in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S06E21: Prophecy. On P4S-237, Jonas (Corin Nemec) begins having visions of the future and Lord Mot destroying SG-1.
+- **Back again:** Daniel Jackson, last seen in S06E19: The Changeling.
+- **Back again:** Dr. Daniel Jackson, last seen in S06E19: The Changeling.
+- **Back again:** Anubis, last seen in S06E01: Redemption.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S06E17: Disclosure; S06E21: Prophecy.
+- **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S05E21: Meridian; S06E06: Abyss.
+
+**One to watch**
+
+- One to watch: Dr. Daniel Jackson keeps coming back, in 73 more episodes after this one.
+Rated 8.5 out of 10 on TVMaze, one of the highest rated episodes of the whole series. It is the Season 6 finale.
+Story arcs: Anubis Ascendant; Daniel Jackson and Ascension; The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** Hammond (Don S. Davis) approves the mission, and SG-1 goes to Abydos where they meet up with Skaara, who brings them into an underground chamber, where they hope to find the Eye.
+- **Anubis (David Palffy):** Just as he tries to use the emergency phone, Daniel appears behind him and updates him on the situation with Anubis, who plans to get the "Eye of Ra" from Abydos, a key (along with five others) to using a superweapon.
+- **Skaara (Alexis Cruz):** While Sam and Jonas explore the chamber, Jack (Richard Dean Anderson) asks Skaara if he's seeing anyone, and Skaara tells him that he's betrothed.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 

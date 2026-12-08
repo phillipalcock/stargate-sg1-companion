@@ -21,6 +21,51 @@ Episodes in this pack: 22, in order.
 
 SG-1 searches a planet for the City of the Lost only to find Daniel, alive but without memory of his former life.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** On an alien planet with a mass of Ancient ruins, four humans are wandering the ruins. The older man, Shamda (George Touliatos) tells the younger three a tale he has already spoken to them not too long ago. Their conversation is interrupted by a nearby bright flash.
+
+- **Anubis (David Palffy)**: First seen in S05E22: Revelations.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 109 episodes before this one.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 120 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 126 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Abydos in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+Season 7 starts here. This is where the story had reached by the end of Season 6.
+
+- **Last time:** S06E22: Full Circle. SG-1 must defend Abydos from Anubis (David Palffy), who has come to take the Eye of Ra, an object of fabled power.
+- **And the episode before that:** S06E21: Prophecy. On P4S-237, Jonas (Corin Nemec) begins having visions of the future and Lord Mot destroying SG-1.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S06E21: Prophecy.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S06E21: Prophecy; S06E22: Full Circle.
+- **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S06E06: Abyss; S06E22: Full Circle.
+
+**One to watch**
+
+Rated 7.8 out of 10 on TVMaze. It opens Season 7.
+Story arcs: Anubis Ascendant; Daniel Jackson and Ascension; The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** In Stargate Command, Jonas Quinn is trying to translate the Ancient tablet SG-1 found on Abydos, when he is struck with an epiphany, and decides to run to Major (Darren Hird) Samantha Carter (Amanda Tapping) about his progress, finding her in Major General George (Don S. Davis) S.
+- **Anubis (David Palffy):** As Jackson enters his tent, O'Neill (Richard Dean Anderson) visits him and attempts to jog his memory about who he is, explaining that he once ascended, and must have De-ascended somehow after he wasn't able to use his powers to defeat Anubis.
+- **George Hammond (Don S. Davis):** Hammond finds the lead solid, and orders a MALP to be sent.
+- **Samantha Carter (Amanda Tapping):** Carter tries to get him to come back though he merely says he'll think about.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -373,6 +418,47 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Sam and Jack travel to Kelowna to oppose Anubis.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Major Samantha Carter (Amanda Tapping) and Colonel Jack O'Neill (Richard Dean Anderson) arrive back in Stargate Command from Vis Uban and reports to Major General George S. Hammond (Don S. Davis) that the mission was a partial success; Anubis' superweapon is disabled, but the ship has jumped into hyperspace, with Dr. Daniel Jackson (Michael Shanks) and Jonas Quinn (Corin Nemec) still on board, and they have no idea where Anubis (David Palffy) is heading.
+
+- **Anubis (David Palffy)**: First seen in S05E22: Revelations.
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 110 episodes before this one.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 121 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 127 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Langara in front of you. What is happening there, and why now?
+- The Tok'ra are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S07E01: Fallen. SG-1 searches a planet for the City of the Lost only to find Daniel, alive but without memory of his former life.
+- **Back again:** Ba'al (Cliff Simon), last seen in S06E06: Abyss.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S06E22: Full Circle; S07E01: Fallen.
+- **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S06E22: Full Circle; S07E01: Fallen.
+
+**One to watch**
+
+Rated 7.9 out of 10 on TVMaze.
+Story arcs: Anubis Ascendant; Daniel Jackson and Ascension; The Goa'uld War.
+
+**Going in: what they want**
+
+- **Anubis (David Palffy):** Hammond that the mission was a partial success; Anubis' superweapon is disabled, but the ship has jumped into hyperspace, with Dr.
+- **Daniel Jackson (Michael Shanks):** By using a Tok'ra Short range communicator, they are able to contact Jackson in the ship, where he learns that he is over Langara, and he is trying to find out where Jonas is being held, but has only three hours until the Radioactive Tok'ra isotope wears off.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -753,6 +839,38 @@ Write your own summary, key moments and questions here.
 
 SG-1 discovers that Jack has apparently regressed to the age of a teenager, and there is some mysterious connection to alien abductees and the Asgard.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Major Samantha Carter (Amanda Tapping) arrives at Stargate Command and meets up with Major General George S. Hammond (Don S. Davis), where she is informed of an intruder on the base. Hammond tells her that the intruder has used Colonel (Gregory Bennett) Jack O'Neill's (Richard Dean Anderson) ID card to enter the base.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 111 episodes before this one.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 122 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 128 episodes before this one.
+- **Jacob Carter (Carmen Argenziano)**: A familiar face by now, in 18 episodes before this one.
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S07E02: Homecoming. Sam and Jack travel to Kelowna to oppose Anubis (David Palffy).
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S07E01: Fallen.
+- **Back again:** Jacob Carter (Carmen Argenziano), last seen in S06E19: The Changeling.
+- **Back again:** Thor (Michael Shanks), last seen in S06E17: Disclosure.
+
+**One to watch**
+
+Rated 7.9 out of 10 on TVMaze.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -1100,6 +1218,50 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 eal'c's son Rya'c and Bra'tac are prisoners at a Jaffa death camp. SG-1, however, will not let their friends meet a lethal end and are determined to rescue them.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** At Stargate Command, the Stargate is dialed. SG-1 radios in and says that they are under fire and retreating. Major General George (Don S. Davis) S.
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 123 episodes before this one.
+- **Janet Fraiser (Teryl Rothery)**: A familiar face by now, in 69 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 130 episodes before this one.
+- **Dr. Janet Fraiser (Teryl Rothery)**
+
+**What to watch for**
+
+- The Jaffa are in this from the start. What do they want?
+- Watch the Iris: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S07E03: Fragile Balance. SG-1 discovers that Jack (Richard Dean Anderson) has apparently regressed to the age of a teenager, and there is some mysterious connection to alien abductees and the Asgard.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S07E02: Homecoming.
+- **Back again:** Bra'tac (Tony Amendola), last seen in S06E19: The Changeling.
+- **Open thread:** Anubis (David Palffy) Ascendant. Earlier chapters: S07E01: Fallen; S07E02: Homecoming.
+- **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S07E01: Fallen; S07E02: Homecoming.
+
+**One to watch**
+
+- One to watch: Bra'tac keeps coming back, in 15 more episodes after this one.
+Rated 7.2 out of 10 on TVMaze.
+Story arcs: Anubis Ascendant; Daniel Jackson and Ascension; The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-1, however, will not let their friends meet a lethal end and are determined to rescue them.
+- **Daniel Jackson (Michael Shanks):** Dr. Daniel Jackson later visits him, and asks about his son, Rya'c (Neil Denis), since he doesn't want to keep asking how Teal'c (Christopher Judge) is feeling.
+- **Teal'c (Christopher Judge):** Fraiser (Teryl Rothery) tells Teal'c he's lucky, since he was wounded in the symbiote pouch, and if he still had his symbiote, he'd be dead (which was likely the intended result of the Jaffa soldier aiming there); however, he is still on a long road to recovery.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -1530,6 +1692,43 @@ Write your own summary, key moments and questions here.
 
 On a toxic planet, SG-1 finds a dome that protects its inhabitants, which are all linked to a computer, and one by one people begin disappearing without anyone else noticing.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** finds a dome on P3X-289. Stargate Command sends a MALP through the Stargate to P3X-289, a planet with a highly toxic atmosphere, including finding Sulfur dioxide, Carbon monoxide, Methane and Ammonia. The MALP then sees a strange dome, around 2.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 113 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 130 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 131 episodes before this one.
+- **Walter Harriman (Gary Jones)**: A familiar face by now, in 60 episodes before this one.
+
+**What to watch for**
+
+- The opening puts P3X-289 in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S07E04: Orpheus. eal'c's son Rya'c and Bra'tac (Tony Amendola) are prisoners at a Jaffa death camp. SG-1, however, will not let their friends meet a lethal end and are determined to rescue them.
+
+**One to watch**
+
+Rated 7.7 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Jackson (Michael Shanks) asks about their history, and Evalla (Tiffany Lyndall-Knight) offers him a link, but Carter (Amanda Tapping) says it might not be compatible with Earth human physiology.
+- **Samantha Carter (Amanda Tapping):** Carter deduces that the resistance, and a slight electrical charge, must be there to prevent people from accidentally moving through and becoming exposed to the poison atmosphere.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -1873,6 +2072,37 @@ Write your own summary, key moments and questions here.
 
 Daniel is possessed by the personalities of dozens of different individuals after boarding a ship holding bodies in suspended animation.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** on P2A-347. While exploring P2A-347, SG-1 encounters a crashed alien space ship containing a plethora of Stasis pods. The team separates to cover more territory and see how many aliens are contained in the pods. Soon after Jack O'Neill (Richard Dean Anderson) finds a pod that has failed, SG-1 is attacked by an energy wave.
+
+- **Janet Fraiser (Teryl Rothery)**: A familiar face by now, in 70 episodes before this one.
+- **Dr. Janet Fraiser (Teryl Rothery)**
+- **Young Keenin (Ryan Drescher)**
+- **Tryan (Travis Webster)**
+
+**What to watch for**
+
+- The opening puts Ardena in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S07E05: Revisions. On a toxic planet, SG-1 finds a dome that protects its inhabitants, which are all linked to a computer, and one by one people begin disappearing without anyone else noticing.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S07E04: Orpheus.
+
+**One to watch**
+
+Rated 7.1 out of 10 on TVMaze.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2127,6 +2357,45 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 An abandoned Naquadah mine is found but the Unas on the planet refuse to surrender it because they consider it holy ground.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** After being on the planet P3X-403 for three months, Colonel Martin Edwards (Michael Rooker), who is in charge of the survey operation on the planet, is informed that they have found a significant amount of Naquadah deposits which could be mined to meet The Pentagon's need for the production of BC-303s and battle cruisers. However shortly after this discovery
+
+- **Col. Edwards (Michael Rooker)**
+- **Lt. Ritter (Kirk Caouette)**
+
+**What to watch for**
+
+- The opening puts P3X-403 in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S07E06: Lifeboat. Daniel (Michael Shanks) is possessed by the personalities of dozens of different individuals after boarding a ship holding bodies in suspended animation.
+- **Back again:** Teal'c (Christopher Judge), last seen in S07E05: Revisions.
+- **Back again:** Samantha Carter (Amanda Tapping), last seen in S07E05: Revisions.
+- **Back again:** Daniel Jackson, last seen in S07E05: Revisions.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E02: Homecoming; S07E04: Orpheus.
+
+**One to watch**
+
+Rated 7.9 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** SG-1 is called in to help with the search and rescue mission of the missing member.
+- **Daniel Jackson (Michael Shanks):** Edwards refuses to listen to Daniel's suggestion.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -2426,6 +2695,44 @@ Write your own summary, key moments and questions here.
 
 Carter joins an alien in a space race, but they soon learn that someone is sabotaging the ships.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Major Samantha Carter (Amanda Tapping) is called to Stargate Command to meet Warrick (Alex Zahara) Finn, the Serrakin SG-1 rescued from an uncharted planet. (See "Forsaken") He has flown in on the Sebrus to ask for her help to win a race in exchange for access to the Serrakin ion drive, and other technology. Warrick explains that it is called the Loop of Kon Garat hosted by the planet's largest corporation known as Tech Con Group.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 115 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 132 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 133 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 133 episodes before this one.
+
+**What to watch for**
+
+- The opening puts Hebridan in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S07E07: Enemy Mine. An abandoned Naquadah mine is found but the Unas on the planet refuse to surrender it because they consider it holy ground.
+- **Back again:** Jonas Quinn (Corin Nemec), last seen in S07E02: Homecoming.
+
+**One to watch**
+
+Rated 7.7 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Daniel Jackson (Michael Shanks) to the Hebridan capitol building while Teal'c (Christopher Judge), who claims Carter 'asked' him to help so he can avoid the boring politics, stays behind with Carter and Eamon (G. Patrick Currie) to check on the Sebrus.
+- **Samantha Carter (Amanda Tapping):** To his surprise, Carter asks to fly with him because the generators are precious to humans and they know how to hook it up, as he was expecting to just borrow one.
+- **Teal'c (Christopher Judge):** Back at the hanger, Eamon and Teal'c have finished all the other work the Sebrus needs.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2718,6 +3025,44 @@ Write your own summary, key moments and questions here.
 
 Dr. Felger creates a virus that will disable other gates, but after a test run, the virus spreads, disabling the entire gate network.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Dr. Jay Felger (Patrick McKenna) and his assistant Chloe Angstrom (Jocelyne Loewen) are working on some kind of Plasma weapon at Stargate Command. Felger tells his assistant about the time when he rescued SG-1 from Her'ak (see "The Other Guys"), when suddenly Colonel Jack (Richard Dean Anderson) O'Neill and Major Samantha Carter (Amanda Tapping) appear. He presents them his new weapon, which should be used one day on Prometheus as an energy weapon.
+
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 127 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 133 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 134 episodes before this one.
+- **Dr. Jay Felger (Patrick McKenna)**
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S07E08: Space Race. Carter joins an alien in a space race, but they soon learn that someone is sabotaging the ships.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S07E07: Enemy Mine.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E04: Orpheus; S07E07: Enemy Mine.
+
+**One to watch**
+
+Rated 7.9 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** Later, she decides not to take part on a mission with SG-1, although O'Neill is not interested in Felger's work.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -2984,6 +3329,40 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 SG-1 meets a group of female Jaffa who have rebelled against their System Lord, and due to the Jaffas' short supply of symbiotes, SG-1 offers to give them Tretonin.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** On an alien planet a Jaffa named Ryk'l (Nigel Vonas) walks through the forest and is confronted by SG-1. He wants to help them but they are ambushed and he is killed by attacking Jaffa. Suddenly, the ambushers are killed by several female Jaffa, who ask SG-1 to come with them.
+
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 135 episodes before this one.
+- **Teal'c (Christopher Judge)**: A familiar face by now, in 135 episodes before this one.
+- **Ishta (Jolene Blalock)**
+- **Fallen Jaffa (Cory Martin)**
+
+**What to watch for**
+
+- The opening puts Hak'tyl in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S07E09: Avenger 2.0. Dr. Felger creates a virus that will disable other gates, but after a test run, the virus spreads, disabling the entire gate network.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S07E06: Lifeboat.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E07: Enemy Mine; S07E09: Avenger 2.0.
+
+**One to watch**
+
+Rated 7.3 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -3340,6 +3719,48 @@ Write your own summary, key moments and questions here.
 
 Daniel is taken hostage when he goes to South America in search of an alien device, while Carter and Teal'c investigate the appearance of a powerful new enemy.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** On an unnamed planet, Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) visit a place where many dead Jaffa lie. They find a dead Goa'uld named Tilgath who wanted to forge an alliance with Ramius (Sean Whale), whom they think betrayed Tilgath. They find Ramius' First Prime (Todd Thomson) who tells them that they were attacked by a warrior, who then appears and kills the First Prime.
+
+- **Bra'tac (Tony Amendola)**: A familiar face by now, in 12 episodes before this one.
+- **George Hammond (Don S. Davis)**: A familiar face by now, in 129 episodes before this one.
+- **Jacob Carter (Carmen Argenziano)**: A familiar face by now, in 19 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 136 episodes before this one.
+
+**What to watch for**
+
+- The Ancients are in this from the start. What do they want?
+
+**What you need to know**
+
+- **Last time:** S07E10: Birthright. SG-1 meets a group of female Jaffa who have rebelled against their System Lord, and due to the Jaffas' short supply of symbiotes, SG-1 offers to give them Tretonin.
+- **Back again:** Bra'tac, last seen in S07E04: Orpheus.
+- **Back again:** Jacob Carter (Carmen Argenziano), last seen in S07E03: Fragile Balance.
+- **Open thread:** Anubis (David Palffy) Ascendant. Earlier chapters: S07E02: Homecoming; S07E04: Orpheus.
+- **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S07E02: Homecoming; S07E04: Orpheus.
+
+**One to watch**
+
+- One to watch: Bra'tac keeps coming back, in 14 more episodes after this one.
+Rated 7.7 out of 10 on TVMaze.
+Story arcs: Anubis Ascendant; Daniel Jackson and Ascension; The Goa'uld War.
+
+**Going in: what they want**
+
+- **Bra'tac (Tony Amendola):** It turns out that Ramius was killed trying to escape (leaving his Jaffa behind to die as Bra'tac predicted he would) and so the Jaffa guard leader releases them and lets the prisoners go, and at the invitation of O'Neill (Richard Dean Anderson) even joins them.
+- **Teal'c (Christopher Judge):** Daniel is taken hostage when he goes to South America in search of an alien device, while Carter and Teal'c investigate the appearance of a powerful new enemy.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -3615,6 +4036,46 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Jack is sent to rescue Daniel, while Carter and Teal'c investigate the appearance of a powerful new enemy intent on wiping out the System Lords one by one.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** In the guerrilla camp, Dr. Daniel Jackson (Michael Shanks) is questioned by their leader Rafael (Frank Roman) but refuses to tell him anything about the artifact. Rafael starts to torture Jackson with electricity.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 119 episodes before this one.
+- **Dr. Bill Lee (Bill Dow)**
+- **Rafael (Frank Roman)**
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S07E11: Evolution. Daniel is taken hostage when he goes to South America in search of an alien device, while Carter and Teal'c (Christopher Judge) investigate the appearance of a powerful new enemy.
+- **Back again:** Anubis (David Palffy), last seen in S07E02: Homecoming.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S07E04: Orpheus; S07E11: Evolution.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E10: Birthright; S07E11: Evolution.
+
+**One to watch**
+
+- One to watch: Bra'tac (Tony Amendola) keeps coming back, in 13 more episodes after this one.
+Rated 7.9 out of 10 on TVMaze.
+Story arcs: Anubis Ascendant; The Goa'uld War.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Daniel Jackson is questioned by their leader Rafael but refuses to tell him anything about the artifact.
+- **Teal'c (Christopher Judge):** Jack (Richard Dean Anderson) is sent to rescue Daniel, while Carter and Teal'c investigate the appearance of a powerful new enemy intent on wiping out the System Lords one by one.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -3943,6 +4404,42 @@ Write your own summary, key moments and questions here.
 
 When Carter goes on a mission to retrieve the Prometheus , she awakens to find herself alone on the ship and starts experiencing strange things.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The Prometheus (Charles Payne) is traveling back to Earth with a Hyperspace engine from an Al'kesh. Every couple of hours, the Prometheus has to drop out of hyperspace to cool down the Al'kesh hyperspace engine. Approximately five hyperspace jumps away from Earth, the Prometheus stops near a Nebula that Major Samantha Carter (Amanda Tapping) thinks doesn't conform to nebulae she has previously studied.
+
+- **Jacob Carter (Carmen Argenziano)**: A familiar face by now, in 21 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 138 episodes before this one.
+- **Gen. Jacob Carter (Carmen Argenziano)**
+- **Major Erin Gant (Ingrid Kavelaars)**
+
+**What to watch for**
+
+- The opening puts Interstellar cloud in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S07E12: Evolution Part 2. Jack (Richard Dean Anderson) is sent to rescue Daniel (Michael Shanks), while Carter and Teal'c (Christopher Judge) investigate the appearance of a powerful new enemy intent on wiping out the System Lords one by one.
+
+**One to watch**
+
+Rated 6.9 out of 10 on TVMaze.
+
+**Going in: what they want**
+
+- **Jacob Carter (Carmen Argenziano):** When Carter goes on a mission to retrieve the Prometheus , she awakens to find herself alone on the ship and starts experiencing strange things.
+- **Samantha Carter (Amanda Tapping):** Samantha Carter is knocked out when she tries to divert power from auxiliary to the hyperspace engine to make a small hyperspace jump into the cloud.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4204,6 +4701,46 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 The SGC team is reunited with Jonas Quinn, who asks for their assistance as he's discovered a naquadriah chain reaction threatens to destroy Kalowona.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Jonas Quinn (Corin Nemec) returns to Stargate Command, because there is a problem on Kelowna. He tells them that they found out how the Naquadria was created and that the process which transforms Naquadah into Naquadria is still going on. This process now works deeper and deeper into their planet and will soon destroy it.
+
+- **Jonas Quinn (Corin Nemec)**: A familiar face by now, in 22 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 139 episodes before this one.
+- **Kianna Cyr (Emily Holmes)**
+- **Major Wood (Martin Wood)**
+
+**What to watch for**
+
+- The opening puts Langara in front of you. What is happening there, and why now?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S07E13: Grace. When Carter (Amanda Tapping) goes on a mission to retrieve the Prometheus , she awakens to find herself alone on the ship and starts experiencing strange things.
+- **Back again:** Jonas Quinn, last seen in S07E08: Space Race.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E11: Evolution; S07E12: Evolution Part 2.
+
+**One to watch**
+
+Rated 7.1 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Samantha Carter (Amanda Tapping):** Major Samantha Carter goes to Kelowna where she is presented with Jonas' research.
+- **Teal'c (Christopher Judge):** Together with tunnel crystals from the Tok'ra they would be able to dig deep enough, so Teal'c (Christopher Judge) goes to the Tok'ra to bring some of them back.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -4492,6 +5029,45 @@ Write your own summary, key moments and questions here.
 
 Samantha Carter begins a relationship with a detective, from whom she must hide her life at Stargate Command. Daniel comes face to face with the Goa'uld who has taken his former girlfriend as a host.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Dr. Daniel Jackson (Michael Shanks) is sitting in a room full of artifacts and books, studying them. A woman appears in the room to help. She introduces herself as Sarah Gardner (Anna-Louise Plowman).
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 121 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 139 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 140 episodes before this one.
+- **Dr. Sarah Gardner (Anna-Louise Plowman)**
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S07E14: Fallout. The SGC team is reunited with Jonas Quinn (Corin Nemec), who asks for their assistance as he's discovered a naquadriah chain reaction threatens to destroy Kalowona.
+- **Back again:** Daniel Jackson, last seen in S07E13: Grace.
+- **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S07E04: Orpheus; S07E11: Evolution.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E12: Evolution Part 2; S07E14: Fallout.
+
+**One to watch**
+
+Rated 7.3 out of 10 on TVMaze.
+Story arcs: Daniel Jackson and Ascension; The Goa'uld War.
+
+**Going in: what they want**
+
+- **Samantha Carter (Amanda Tapping):** Samantha Carter (Amanda Tapping) begins a relationship with a detective, from whom she must hide her life at Stargate Command.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -4761,6 +5337,49 @@ Write your own summary, key moments and questions here.
 
 When Anubis's Kull warriors attack the Alpha site, the self destruct is initiated, but not everyone is evacuated safely. Teal'c and Jack scour the surrounding area for Major Carter. Meanwhile, unrest amongst the allies increases as the possibility of a mole emerges.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Major Samantha Carter (Amanda Tapping) and Jacob Carter (Carmen Argenziano) are at the Alpha Site working on the prototype of a weapon that would kill the Kull (Dan Payne) Warriors that Anubis (David Palffy) has built. Soon, an alarm sounds: the site has been compromised and is under Goa'uld attack. Evacuation is ordered.
+
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 140 episodes before this one.
+- **Jacob Carter (Carmen Argenziano)**: A familiar face by now, in 22 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 141 episodes before this one.
+- **Gen. Jacob Carter (Carmen Argenziano)**
+
+**What to watch for**
+
+- The opening puts Alpha Site in front of you. What is happening there, and why now?
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Staff weapon (Ma'Tok): what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S07E15: Chimera. Samantha Carter begins a relationship with a detective, from whom she must hide her life at Stargate Command. Daniel (Michael Shanks) comes face to face with the Goa'uld who has taken his former girlfriend as a host.
+- **Back again:** Walter Harriman (Gary Jones), last seen in S07E09: Avenger 2.0.
+- **Back again:** Jacob Carter, last seen in S07E13: Grace.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S07E11: Evolution; S07E12: Evolution Part 2.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E14: Fallout; S07E15: Chimera.
+
+**One to watch**
+
+Rated 7.3 out of 10 on TVMaze.
+Story arcs: Anubis Ascendant; The Goa'uld War.
+
+**Going in: what they want**
+
+- **The team:** When SG-1, without Carter, goes to the Alpha Site after the attack to see what has happened, they see that the Stargate is on its side and has dug "the perfect foxhole."
+- **Jack O'Neill (Richard Dean Anderson):** O'Neill (Richard Dean Anderson) orders everyone to begin searching the trees for survivors.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5012,6 +5631,46 @@ Write your own summary, key moments and questions here.
 
 A film crew comes to the SGC to document the normal functions of the SGC.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** It is revealed to the viewer that the President of the United States, nearing the end of his time in office, has grown concerned over how the public will react if the Stargate Program becomes public knowledge after he leaves office. Hoping that he will be able to put a positive spin on his association with the program, he has commissioned a reporter to create a documentary on the people within Stargate Command and their activities.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 123 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 141 episodes before this one.
+- **Janet Fraiser (Teryl Rothery)**: A familiar face by now, in 72 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 142 episodes before this one.
+
+**What to watch for**
+
+- The Goa'uld are in this from the start. What do they want?
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S07E16: Death Knell. When Anubis's (David Palffy) Kull warriors attack the Alpha site, the self destruct is initiated, but not everyone is evacuated safely. Teal'c and Jack (Richard Dean Anderson) scour the surrounding area for Major Carter (Amanda Tapping). Meanwhile, unrest amongst the allies increases as the possibility of a mole emerges.
+- **Back again:** Janet Fraiser (Teryl Rothery), last seen in S07E10: Birthright.
+- **Back again:** Robert Kinsey (Ronny Cox), last seen in S06E17: Disclosure.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E15: Chimera; S07E16: Death Knell.
+
+**One to watch**
+
+Rated 7.1 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Daniel Jackson (Michael Shanks) do participate in the interviews (unlike Teal'c (Christopher Judge), who simply stares silently at the camera, and Colonel Jack O'Neill, who goes to great pains to avoid the reporter completely), it is only Dr.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5258,6 +5917,37 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 SGC is wracked by tragedy when one of their own is killed in a Goa'uld ambush.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Led by Colonel O'Neill (Richard Dean Anderson), SG-1, SG-5 and SG-7 charge into a firestorm of combat on P3X-666 to back up the besieged SG-3 and SG-13 while at the same time providing cover for Dr. Janet Fraiser (Teryl Rothery) and the other field medics as they treat the wounded including Senior Airman Simon Wells (Julius Chapple) even as more and more Jaffa troops swarm the battlefield with air support from Al'Kesh and Death Gliders.
+
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 142 episodes before this one.
+- **Janet Fraiser (Teryl Rothery)**: A familiar face by now, in 73 episodes before this one.
+- **Dr. Janet Fraiser (Teryl Rothery)**
+- **Airman Shep Wickenhouse (Christopher Redman)**
+
+**What to watch for**
+
+- The opening puts P3X-666 in front of you. What is happening there, and why now?
+- The Jaffa are in this from the start. What do they want?
+- Watch the Staff weapon (Ma'Tok): what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S07E17: Heroes. A film crew comes to the SGC to document the normal functions of the SGC.
+
+**One to watch**
+
+Rated 7.5 out of 10 on TVMaze.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -5519,6 +6209,44 @@ Write your own summary, key moments and questions here.
 
 Sam, Teal'c, and Daniel head to a warehouse where they hope to find a rogue NID operation. Instead, they find a girl held prisoner there and a bigger mystery than they ever expected.
 
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Keffler (Brad Greenquist). SG-1 arrives at a warehouse in Los Angeles where a rogue element of the NID (Martin Novotny) was previously operating. Nearly everyone involved has been killed in a wholesale massacre. The only survivors are a scientist known as
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 125 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 144 episodes before this one.
+- **Agent Malcolm Barrett (Peter Flemming)**
+- **Anna / Sekhmet (Kristen Dalton)**
+
+**What to watch for**
+
+- What has gone wrong in this opening, and who is going to have to deal with it?
+
+**What you need to know**
+
+- **Last time:** S07E18: Heroes Part 2. SGC is wracked by tragedy when one of their own is killed in a Goa'uld ambush.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E16: Death Knell; S07E17: Heroes.
+
+**One to watch**
+
+Rated 7.1 out of 10 on TVMaze.
+Story arcs: The Goa'uld War.
+
+**Going in: what they want**
+
+- **Daniel Jackson (Michael Shanks):** Daniel Jackson (Michael Shanks) talks with Anna (Kristen Dalton), asking her what the NID wanted with her, and about the strange and disturbing charcoal drawings that decorate her cell.
+- **Teal'c (Christopher Judge):** Dr. Bill Lee (Bill Dow) and Teal'c (Christopher Judge) set to trying to defuse it, while Jackson tries to encourage Anna to remember how to defuse it through meditation.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
+
 ### Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
@@ -5734,6 +6462,47 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 The United States has a new President. Vice President (former Senator) Kinsey tries, once again, to take control of the Stargate Program, by persuading the new President that it is unsafe under Hammond's command.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** The newly-elected President (William Devane) of the United States, Henry Hayes, walks through the White House, followed by an aide who tells him about current events. However, Hayes pays him little attention and instead looks around, seemingly overwhelmed by his first day. He enters the Oval Office and is greeted by General Francis Maynard (James McDaniel), Chairman of the Joint Chiefs of Staff, who urgently wants to reveal the Stargate Program.
+
+- **Robert Kinsey (Ronny Cox)**: First seen in S01E20: Politics.
+- **President Henry Hayes (William Devane)**
+- **General Francis Maynard (James McDaniel)**
+- **Kinsey's Aide (Mikka Dargel)**
+
+**What to watch for**
+
+- Watch the Stargate: what does it do, and who controls it?
+
+**What you need to know**
+
+- **Last time:** S07E19: Resurrection. Sam, Teal'c (Christopher Judge), and Daniel head to a warehouse where they hope to find a rogue NID operation. Instead, they find a girl held prisoner there and a bigger mystery than they ever expected.
+- **Back again:** George Hammond (Don S. Davis), last seen in S07E18: Heroes Part 2.
+- **Back again:** Robert Kinsey (Ronny Cox), last seen in S07E17: Heroes.
+- **Open thread:** Anubis (David Palffy) Ascendant. Earlier chapters: S07E12: Evolution Part 2; S07E16: Death Knell.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E17: Heroes; S07E19: Resurrection.
+
+**One to watch**
+
+Rated 6.9 out of 10 on TVMaze.
+Story arcs: Anubis Ascendant; The Goa'uld War.
+
+**Going in: what they want**
+
+- **George Hammond (Don S. Davis):** Vice President (former Senator) Kinsey tries, once again, to take control of the Stargate Program, by persuading the new President that it is unsafe under Hammond's command.
+- **Robert Kinsey (Ronny Cox):** Afterwards Hayes angrily asks Vice President Robert Kinsey, why he wasn't informed although Kinsey was.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -5980,6 +6749,49 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 The SGC learns that Anubis is planning to attack Earth, so Jack once again downloads Ancient knowledge, hoping to find Ancient weapons capable of stopping the impending attack.
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** working on a crossword while shaving. Colonel Jack O'Neill (Richard Dean Anderson) is at home, shaving. On the bathroom mirror in front of him hangs an unfinished crossword puzzle which he is trying to solve.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 126 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 143 episodes before this one.
+- **Robert Kinsey (Ronny Cox)**: First seen in S01E20: Politics.
+- **Dr. Elizabeth Weir (Jessica Steen)**
+
+**What to watch for**
+
+- The opening puts Lost City of the Ancients in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S07E20: Inauguration. The United States has a new President (William Devane). Vice President (former Senator) Kinsey (Ronny Cox) tries, once again, to take control of the Stargate Program, by persuading the new President that it is unsafe under Hammond's (Don S. Davis) command.
+- **Back again:** Teal'c (Christopher Judge), last seen in S07E19: Resurrection.
+- **Back again:** Samantha Carter (Amanda Tapping), last seen in S07E19: Resurrection.
+- **Back again:** Daniel Jackson (Michael Shanks), last seen in S07E19: Resurrection.
+- **Open thread:** Anubis (David Palffy) Ascendant. Earlier chapters: S07E16: Death Knell; S07E20: Inauguration.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E19: Resurrection; S07E20: Inauguration.
+
+**One to watch**
+
+- One to watch: Bra'tac (Tony Amendola) keeps coming back, in 12 more episodes after this one.
+Rated 8.3 out of 10 on TVMaze, a strong score.
+Story arcs: Anubis Ascendant; The Goa'uld War; The Search for the Lost City.
+
+**Going in: what they want**
+
+- **George Hammond (Don S. Davis):** As the doors open at Level 28, he finds his teammates there waiting, who tell him that he is half an hour late for a mission briefing with General Hammond.
+- **Robert Kinsey (Ronny Cox):** However, Kinsey shows her a note saying "THIS IS NOT A JOKE" signed by the President, and he gives her a mission report.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
@@ -6430,6 +7242,45 @@ Write your own summary, key moments and questions here.
 ### Summary
 
 Using Jack's Ancient knowledge, SG-1 goes to a planet in search of Ancient weapons but soon learn that the weapons are actually hidden on Earth. Will SG-1 be able to make it back in time before Anubis' attack begins?
+
+### Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** Dr. Daniel Jackson (Michael Shanks) and Colonel Jack O'Neill (Richard Dean Anderson) sit in Dr. Jackson's lab. At a desk, O'Neill attempts to finish his crossword puzzle as Daniel thumbs through a book across the room. After several seconds, Daniel begins to approach O'Neill, asking if any of the words in the book look familiar to him, attempting to gauge how far the Ancient knowledge has progressed in his brain.
+
+- **Daniel Jackson (Michael Shanks)**: A familiar face by now, in 127 episodes before this one.
+- **Jack O'Neill (Richard Dean Anderson)**: A familiar face by now, in 144 episodes before this one.
+- **Samantha Carter (Amanda Tapping)**: A familiar face by now, in 146 episodes before this one.
+- **Major Erin Gant (Ingrid Kavelaars)**
+
+**What to watch for**
+
+- The opening puts Praclarush in front of you. What is happening there, and why now?
+
+**What you need to know**
+
+- **Last time:** S07E21: Lost City. The SGC learns that Anubis (David Palffy) is planning to attack Earth, so Jack once again downloads Ancient knowledge, hoping to find Ancient weapons capable of stopping the impending attack.
+- **Open thread:** Anubis Ascendant. Earlier chapters: S07E20: Inauguration; S07E21: Lost City.
+- **Open thread:** The Goa'uld War. Earlier chapters: S07E20: Inauguration; S07E21: Lost City.
+
+**One to watch**
+
+Rated 8.4 out of 10 on TVMaze, a strong score. It is the Season 7 finale.
+Story arcs: Anubis Ascendant; The Goa'uld War; The Search for the Lost City.
+
+**Going in: what they want**
+
+- **The team:** Using Jack's Ancient knowledge, SG-1 goes to a planet in search of Ancient weapons but soon learn that the weapons are actually hidden on Earth.
+- **Daniel Jackson (Michael Shanks):** Daniel thinks he understands what O'Neill is trying to say and proceeds to test his hypothesis; He searches for a blank page in his notebook in which he draws the glyph representing the constellation Orion.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+Series music: Joel Goldsmith was the series' principal composer, with Richard Band, Kevin Kiner and Dennis McCarthy also scoring episodes in the first two seasons. No score credit or released cue specific to this episode is documented in the Companion's sources.
+
+The full story is on the Music page of the site.
 
 ### Plot
 
