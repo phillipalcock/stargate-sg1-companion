@@ -6,6 +6,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildAiPrompts, assemblePromptInput } from '../src/lib/prompts.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const fails = [];
@@ -69,15 +70,49 @@ if (zero.length) {
 // Episode content files: required fields
 const epDir = path.join(root, 'src', 'content', 'episodes');
 let epFiles = 0;
+const epFmByCode = new Map();
 for (const name of readdirSync(epDir)) {
   if (!name.endsWith('.md') || name.startsWith('_')) continue;
   epFiles++;
   const fm = parseFrontmatter(path.join(epDir, name));
+  if (fm.code) epFmByCode.set(fm.code, fm);
   for (const field of ['title', 'code', 'season', 'episode']) {
     if (fm[field] === undefined || fm[field] === '') fails.push(`${name}: missing frontmatter field ${field}`);
   }
 }
 if (epFiles !== 213) fails.push(`Expected 213 episode content files, found ${epFiles}`);
+
+// AI recreation prompts: every episode must yield a scene, a map and a
+// NotebookLM prompt, plus at least one character or alien prompt.
+{
+  const libByName = new Map((exp.library || []).map((l) => [l.name, l]));
+  const libBySlug = new Map((exp.library || []).map((l) => [l.slug, l]));
+  const countsBySlug = new Map();
+  for (const name of readdirSync(libDir)) {
+    if (!name.endsWith('.md')) continue;
+    const fm = parseFrontmatter(path.join(libDir, name));
+    if (fm.slug) countsBySlug.set(fm.slug, fm.episodeCount || 0);
+  }
+  let sceneCount = 0, charCount = 0, mapCount = 0, nbCount = 0;
+  const noScene = [], noChar = [];
+  for (const e of exp.episodes) {
+    const fm = epFmByCode.get(e.code) || {};
+    const ai = buildAiPrompts(assemblePromptInput({
+      fm, ep: e, questions: questions[e.code] || [], libByName, libBySlug, countsBySlug, context: 'site',
+    }));
+    if (ai.scene.prompt && ai.scene.prompt.length > 100) sceneCount++;
+    else noScene.push(e.code);
+    charCount += ai.characters.length;
+    if (ai.characters.length === 0) noChar.push(e.code);
+    if (ai.map.prompt) mapCount++;
+    if (ai.notebook.prompt.includes(e.code)) nbCount++;
+  }
+  console.log(`AI prompts: ${sceneCount} scene, ${charCount} character/alien, ${mapCount} map, ${nbCount} NotebookLM across ${exp.episodes.length} episodes.`);
+  if (noScene.length) warns.push(`AI PROMPTS: episodes with no usable scene prompt: ${noScene.join(', ')}`);
+  if (noChar.length) warns.push(`AI PROMPTS: episodes with no character or alien prompt: ${noChar.join(', ')}`);
+  if (mapCount !== exp.episodes.length) warns.push(`AI PROMPTS: only ${mapCount} of ${exp.episodes.length} episodes produced a map prompt`);
+  if (nbCount !== exp.episodes.length) warns.push(`AI PROMPTS: only ${nbCount} of ${exp.episodes.length} episodes produced a NotebookLM prompt naming the episode`);
+}
 
 console.log('=== Companion validation ===');
 console.log(`Episodes: ${exp.episodes.length} in export, ${epFiles} content files.`);

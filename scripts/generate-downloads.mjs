@@ -12,6 +12,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildAiPrompts, assemblePromptInput } from '../src/lib/prompts.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const MONTHS = [
@@ -57,6 +58,19 @@ for (const name of readdirSync(contentDir)) {
   if (!name.endsWith('.md') || name.startsWith('_')) continue;
   const fm = parseFrontmatter(path.join(contentDir, name));
   if (fm.code) frontmatterByCode.set(fm.code, fm);
+}
+
+// Library lookups for the AI recreation prompts (same builder as the site).
+const libByName = new Map((exp.library || []).map((l) => [l.name, l]));
+const libBySlug = new Map((exp.library || []).map((l) => [l.slug, l]));
+const countsBySlug = new Map();
+{
+  const libDir = path.join(root, 'src', 'content', 'library');
+  for (const name of readdirSync(libDir)) {
+    if (!name.endsWith('.md')) continue;
+    const fm = parseFrontmatter(path.join(libDir, name));
+    if (fm.slug) countsBySlug.set(fm.slug, fm.episodeCount || 0);
+  }
 }
 
 const episodes = [...exp.episodes].sort((a, b) => a.season - b.season || a.number - b.number);
@@ -126,6 +140,20 @@ function episodeSheet(ep, level, standalone) {
   if (qs.length > 0) {
     out.push(`${S} Study questions`, '', ...qs.map((q, i) => `${i + 1}. ${q}`), '');
   }
+
+  // AI recreation prompts: identical to the episode page on the site.
+  const SS = '#'.repeat(level + 2);
+  const ai = buildAiPrompts(assemblePromptInput({
+    fm, ep, questions: qs, libByName, libBySlug, countsBySlug, context: 'sheet',
+  }));
+  out.push(`${S} AI recreation prompts`, '');
+  out.push('Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.', '');
+  out.push(`${SS} Scene image (Nano Banana Pro)`, '', ai.scene.prompt, '');
+  for (const c of ai.characters) {
+    out.push(`${SS} ${c.label} (Nano Banana Pro)`, '', c.prompt, '');
+  }
+  out.push(`${SS} ${ai.map.title} (Nano Banana Pro)`, '', ai.map.prompt, '');
+  out.push(`${SS} NotebookLM slide deck`, '', 'Steps:', '', ...ai.notebook.steps.map((s, i) => `${i + 1}. ${s}`), '', 'Prompt:', '', ai.notebook.prompt, '');
 
   out.push(`${S} My notes`, '', 'Write your own summary, key moments and questions here.', '');
   return out.join('\n');
