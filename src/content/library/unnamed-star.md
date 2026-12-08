@@ -1,7 +1,7 @@
 ---
 name: "Unnamed star"
 slug: "unnamed-star"
-category: "planet"
+category: "location"
 actor: ""
 faction: ""
 gateAddress: ""

@@ -1,7 +1,7 @@
 ---
 name: "Interstellar cloud"
 slug: "interstellar-cloud"
-category: "planet"
+category: "location"
 actor: ""
 faction: ""
 gateAddress: ""

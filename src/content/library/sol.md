@@ -1,7 +1,7 @@
 ---
 name: "Sol"
 slug: "sol"
-category: "planet"
+category: "location"
 actor: ""
 faction: ""
 gateAddress: ""

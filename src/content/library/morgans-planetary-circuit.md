@@ -1,7 +1,7 @@
 ---
 name: "Morgan's planetary circuit"
 slug: "morgans-planetary-circuit"
-category: "planet"
+category: "location"
 actor: ""
 faction: ""
 gateAddress: ""

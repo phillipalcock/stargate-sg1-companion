@@ -1,7 +1,7 @@
 ---
 name: "Astral Diner"
 slug: "astral-diner"
-category: "planet"
+category: "location"
 actor: ""
 faction: ""
 gateAddress: ""

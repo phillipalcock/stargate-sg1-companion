@@ -1,7 +1,7 @@
 ---
 name: "Junior"
 slug: "junior"
-category: "planet"
+category: "character"
 actor: ""
 faction: ""
 gateAddress: ""

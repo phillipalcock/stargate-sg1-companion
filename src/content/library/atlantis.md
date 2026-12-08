@@ -1,7 +1,7 @@
 ---
 name: "Atlantis"
 slug: "atlantis"
-category: "planet"
+category: "location"
 actor: ""
 faction: ""
 gateAddress: ""

@@ -1,7 +1,7 @@
 ---
 name: "Africa"
 slug: "africa"
-category: "planet"
+category: "location"
 actor: ""
 faction: ""
 gateAddress: ""

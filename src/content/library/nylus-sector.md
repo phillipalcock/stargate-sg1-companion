@@ -1,7 +1,7 @@
 ---
 name: "Nylus sector"
 slug: "nylus-sector"
-category: "planet"
+category: "location"
 actor: ""
 faction: ""
 gateAddress: ""

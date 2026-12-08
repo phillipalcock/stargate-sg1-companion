@@ -1,7 +1,7 @@
 ---
 name: "Vorash's sun"
 slug: "vorashs-sun"
-category: "planet"
+category: "location"
 actor: ""
 faction: ""
 gateAddress: ""

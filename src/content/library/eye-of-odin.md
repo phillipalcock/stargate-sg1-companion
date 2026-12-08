@@ -1,7 +1,7 @@
 ---
 name: "Eye of Odin"
 slug: "eye-of-odin"
-category: "planet"
+category: "location"
 actor: ""
 faction: ""
 gateAddress: ""

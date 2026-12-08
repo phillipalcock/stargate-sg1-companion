@@ -1,7 +1,7 @@
 ---
 name: "Shoran'ka quadrant"
 slug: "shoranka-quadrant"
-category: "planet"
+category: "location"
 actor: ""
 faction: ""
 gateAddress: ""
