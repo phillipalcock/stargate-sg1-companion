@@ -269,6 +269,35 @@ TO BE CONTINUED...
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+No references, memes or callbacks are documented for this episode in the sources checked: Stargate Wiki episode page New Order, Part 1 (Notes: Trivia, Production notes, Cast and crew, Goofs), read 2026-12-08; Repo export trivia field for S08E01, read 2026-12-08.
+
+### Production and details
+
+**Broadcast**
+
+- As the season premiere on Sci-Fi Channel, this episode and New Order, Part 2 aired as a single two hour event, preceded by From Stargate to Atlantis: A Sci-Fi Lowdown, an hour long feature on the series and its spinoff Stargate: Atlantis. For later repeats the two episodes were divided, each with its own pre and post credits sequences.
+  Source: Stargate Wiki episode page, Production notes
+- This is the first episode of the series to be completely shot and broadcast in HD. From Nemesis (S03E22) onward episodes were shot completely in 35 mm; earlier episodes were filmed in 16 mm apart from effects shots.
+  Source: Stargate Wiki episode page, Production notes
+- The title sequence uses slightly new footage, including a cast picture of Christopher Judge showing Teal'c with his new look, and Don S. Davis no longer appears in the credits.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- During the first briefing, at about 5:50 in the episode, a background monitor has its standby SGC logo animation frozen.
+  Source: Stargate Wiki episode page, Goofs
+- Fifth (Patrick Currie) says what Major Samantha Carter (Amanda Tapping) did gave him nothing but time to think, implying a long imprisonment, but the time dilation device would have made his perceived time much shorter than outside time, only a few hours on the scale Thor gave in Unnatural Selection (S06E12).
+  Source: Stargate Wiki episode page, Goofs
+- When Thor's ship malfunctions, an object can be seen near Thor's right elbow in close shots, possibly a stick used to control that arm.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Black hole:** A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it passes the boundary called the event horizon. Black holes can form when a very massive star collapses at the end of its life.
+  Source: Wikipedia
+
 ### Trivia
 
 - It is revealed that the Protected Planets Treaty concerns a total of 27 planets including Earth.
@@ -406,6 +435,11 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Jack O'Neill, last seen in S07E22: Lost City Part 2.
 - **Open thread:** Anubis Ascendant. Earlier chapters: S07E22: Lost City Part 2; S08E01: New Order.
 - **Open thread:** The Goa'uld War. Earlier chapters: S07E22: Lost City Part 2; S08E01: New Order.
+
+**You have seen this before**
+
+- **S02E15: The Fifth Race:** after the second download in Lost City, watch for Thor's part in O'Neill's recovery in New Order Part 2 (S08E02).
+- **S04E01: Small Victories:** Major Samantha Carter (Amanda Tapping) helps blow up the Asgard ship named the O'Neill here, so watch what name Thor gives his new ship in New Order, Part 2 (S08E02).
 
 **One to watch**
 
@@ -564,6 +598,8 @@ After some more applause, the ceremony resumes, with Carter raising her right ha
 
 On the Replicator ship which is traveling through space, Fifth (G. Patrick Currie) is busy making final preparations and as soon as it's finished, his Replicator brethren scurry away with Fifth telling the being in question not to be afraid. As it emerges from its makeshift area, the camera pans around to reveal that Fifth's creation is a Human-Form Replicator in the form of Carter.
 
+> **This comes back** [~56:51, estimate] This comes back: watch what happens when the Replicator copy of Carter that Fifth (Patrick Currie) built contacts Earth in Gemini (S08E11). (S08E11: Gemini)
+
 ### Characters
 
 - Daniel Jackson
@@ -642,6 +678,33 @@ On the Replicator ship which is traveling through space, Fifth (G. Patrick Curri
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **This comes back** [~56:51, estimate] This comes back: watch what happens when the Replicator copy of Carter that Fifth (Patrick Currie) built contacts Earth in Gemini (S08E11). (S08E11: Gemini)
+  Source: Stargate Wiki episode page, Production notes, and the Gemini episode's documented premise
+
+### Production and details
+
+**Broadcast**
+
+- The episode was nominated for a Gemini Award for Best Visual Effects, for Michelle Comens, James Halverson, Brett Keyes, Krista McLean, Bradley Mullennix, James Rorick, Craig Van Den Biggelaar and Karen Watson.
+  Source: Stargate Wiki episode page, Awards
+- The final reveal, that Fifth (Patrick Currie) had created a Replicator version of Major Samantha Carter (Amanda Tapping), was not part of the original story and was added at the draft stage by Robert C. Cooper.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- When communications between Thor's ship and the planet are disrupted, the error message is shown in Goa'uld hieroglyphs rather than Asgard runes.
+  Source: Stargate Wiki episode page, Goofs
+- During the change of command, Brigadier General Jack O'Neill (Richard Dean Anderson) walks into the gate room with his star placed at the end of the shoulder instead of centered as it should be.
+  Source: Stargate Wiki episode page, Goofs
+- In the promotion ceremony, SMSgt. Walter Harriman (Gary Jones) reads that Major Samantha Carter is promoted to the grade of lieutenant colonel. Major and lieutenant colonel are ranks, not grades, and promotion orders always refer to ranks.
+  Source: Stargate Wiki episode page, Goofs
+- Lt. Catherine Womack wears a captain's rank insignia, the pair of bars on her shoulder. A single bar would be correct for a lieutenant, the rank she is credited with in this and other episodes.
+  Source: Stargate Wiki episode page, Goofs
+- In the woods on Orilla, Dr. Daniel Jackson (Michael Shanks) wears a mismatched uniform, green tactical pants with a black tactical jacket, although he was wearing a green tactical jacket when beamed up from Stargate Command and just before beaming down.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -860,6 +923,8 @@ SGC (Dane MacFahden) responds with a plan to prevent any one person or location 
 
 Panic starts about Anubis (David Palffy) getting away, but Carter (Amanda Tapping) assures everyone not to worry. She explains that she couldn't stop the established dialing sequence, but at least managed to switch the destination address to KS7-535. On hearing the address, a pleased O'Neill (Richard Dean Anderson) says, "chilly!".
 
+> **This comes back** [~49:32, estimate] This comes back: Anubis is left trapped on the ice planet KS7-535 here, so watch for him when Daniel Jackson's story reaches Threads (S08E18). (S08E18: Threads)
+
 It then cuts to a close up of a deep snow blizzard, and as it pans away, it's shown that it's a freezing planet, and at the foot of the gate only a few steps away sits a now frozen Vaselov (Gavin Hood) which means that although Vaselov is now dead, Anubis is presumably trapped on the ice planet.
 
 ### Characters
@@ -935,6 +1000,32 @@ It then cuts to a close up of a deep snow blizzard, and as it pans away, it's sh
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **This comes back** (Teal'c tells Daniel and Carter he is moving into his own apartment on Tuesday) This comes back: watch what happens once Teal'c (Christopher Judge) is living in that apartment in Affinity (S08E07). (S08E07: Affinity)
+  Source: Stargate Wiki episode page, Trivia
+
+- **This comes back** [~49:32, estimate] This comes back: Anubis is left trapped on the ice planet KS7-535 here, so watch for him when Daniel Jackson's story reaches Threads (S08E18). (S08E18: Threads)
+  Source: Stargate Wiki episode page, Trivia
+
+### Production and details
+
+**Broadcast**
+
+- This episode and the Stargate: Atlantis episode Hide and Seek, which premiered on the same night, both feature a non-corporeal villain penetrating the heroes' headquarters, and both villains are defeated the same way, by being sent to another planet to be trapped.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- The patch on Cosmonaut Anatole Konstantinov's uniform says Mir, although he is supposed to be aboard the International Space Station at the time.
+  Source: Stargate Wiki episode page, Goofs
+- Colonel Alexi Vaselov (Gavin Hood) says he was honored with Russia's Gold Star, Hero of the Russian Federation, but he wears the Gold Star of the Soviet Union.
+  Source: Stargate Wiki episode page, Goofs
+- Teal'c (Christopher Judge) says Anubis was trapped in Earth's orbit millions of light years away from his power base. The Milky Way galaxy is only 100,000 to 120,000 light years in diameter.
+  Source: Stargate Wiki episode page, Goofs
+- There should be a hole carved out by the wormhole in the snow on KS7-535, since the gate there was partially buried by snow.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -1176,6 +1267,8 @@ Later O'Neill talks with Harriman about the bunting for the President Henry Haye
 
 Afterwards O'Neill meets Dr. Bill Lee (Bill Dow), who shows him an alien plant that grows very quickly. O'Neill is not impressed. Next he is informed by Major Paul Davis (Colin Cunningham) about the Amrans, visitors from another world with whom they want to start trade agreements, who quarrel the whole time. Thus O'Neill shows them a room in which the two delegates can stay but then locks them inside, much to their anger. After all this O'Neill starts to write a letter to Hammond.
 
+> **Reference** [~12:16, estimate] Dr. Bill Lee (Bill Dow) reports that the fast growing alien plant has not eaten anybody yet, and Brigadier General Jack O'Neill (Richard Dean Anderson) answers, Well thank you, Seymour. Points at **Little Shop of Horrors** by Frank Oz (1986). Little Shop of Horrors is a musical about a florist's assistant named Seymour who raises a plant that feeds on human blood. It began as a stage musical by Howard Ashman and Alan Menken and was filmed by Frank Oz in 1986.
+
 On the next morning O'Neill is greeted by Gilmor, who informs him about the latest happenings. Afterwards he says goodbye to SG-1, who go on the mission to Anubis' planet. They intend to use an old arm device to access a long abandoned base which might hold something of value. There, while SG-3 guards the Stargate, SG-1 looks around, attempting to use the arm device to gain access to the abandoned hidden base when suddenly they are transported away by Transportation rings. Meanwhile, at the gate an Al'kesh flies over. Afterwards Colonel Albert Reynolds (Eric Breker) reports back to SGC about this but even with another search party they don't find SG-1. Meanwhile, at SGC the plant that Lee was studying has started to grow extremely quickly and now covers much of the base. Later SG-3 returns when suddenly Ba'al contacts them and tells O'Neill he has SG-1 and wants to exchange them with Camulus (Steve Bacic).
 
 **Plot part 2 of 3 · Estimate ~29:10 to ~58:29**
@@ -1270,6 +1363,26 @@ On Jack O'Neill's (Richard Dean Anderson) desk is a letter of Resignation. As th
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** [~12:16, estimate] Dr. Bill Lee (Bill Dow) reports that the fast growing alien plant has not eaten anybody yet, and Brigadier General Jack O'Neill (Richard Dean Anderson) answers, Well thank you, Seymour. Points at **Little Shop of Horrors** by Frank Oz (1986) (name drop).
+  Little Shop of Horrors is a musical about a florist's assistant named Seymour who raises a plant that feeds on human blood. It began as a stage musical by Howard Ashman and Alan Menken and was filmed by Frank Oz in 1986.
+  Source: Stargate Wiki episode page, Cultural references
+
+### Production and details
+
+**Broadcast**
+
+- The bald gate technician seen as SG-1 comes through the gate at the end is Pierre Bernard, a graphics designer for Late Night with Conan O'Brien. He was offered the cameo, as a character named O'Brien, after a Late Night rant in which he said the show was better without Dr. Daniel Jackson (Michael Shanks), and a behind the scenes look at filming his part was later shown on Late Night.
+  Source: Stargate Wiki episode page, Production notes
+- Background lockers in the locker room scene carry crew names: M. Almas for Mairzee Almas, B. Prochaska for unit publicist Brigitte Prochaska, and M. Davidson for set dresser Mark Davidson. The fast growing alien plant was mostly a Heptapleurum actinophyllum, the amate or umbrella tree, a common houseplant.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- When Brigadier General Jack O'Neill (Richard Dean Anderson) talks to Camulus (Steve Bacic) in front of the open Stargate, a black lapel microphone is visible on Camulus's shirt.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -1592,6 +1705,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Icon/Transcri
 
 unbandages an injured Daniel Jackson (Michael Shanks).]] Doctor Daniel Jackson wakes up badly injured, stranded off world on the planet Tegalus, which has a somewhat advanced civilization similar to Earth's in the 1940s. Jackson is being tended to by Leda (Amy Sloan), an attractive young woman, who is now unwrapping the bandages around his head. When she is done, the two can see each other with their own eyes for the first time. They are "many miles" from "the city" in the house that once belonged to Leda's uncle. Jackson later remembers that a terrible event happened, resulting in many deaths, and he believes that he was at fault for what had transpired over the previous months.
 
+> **This comes back** [~0:00, estimate] This comes back: watch what happens when SG-1 returns to Tegalus in Ethon (S09E15), after the Ori reach the planet. (S09E15: Ethon)
+
 Three months ago, in a city on Tegalus, a group of Tegalan tourists are being guided in a museum, to one of its most well know artifacts, "The Great Ring of Avidan" (the Stargate), which was discovered over 150 years ago on the Kirellian wastelands. Though they have yet to discover its purpose as a portal to other planets, they believed that it was made by ancient worshipers to honour their gods. The tour is cut short when the Stargate activates and a Mobile Analytic Laboratory Probe emerges through the event horizon, leaving the group in bewilderment. One tourist even asks if this is part of the exhibit.
 
 > **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
@@ -1735,6 +1850,32 @@ Back at Stargate Command, Soren continues to talk about his gods, and how his pe
 
 Daniel passes a coded radio message using single Goa'uld words (kel'tesh, rin'kal'noc, lo'a'sac) inside English sentences; no passage of spoken Goa'uld occurs.
 
+### References and allusions
+
+- **This comes back** [~0:00, estimate] This comes back: watch what happens when SG-1 returns to Tegalus in Ethon (S09E15), after the Ori reach the planet. (S09E15: Ethon)
+  Source: Stargate Wiki episode page, Trivia
+
+### Production and details
+
+**Filming locations**
+
+- The house where the rebels are hiding is the same house used in The Gamekeeper (S02E04), where it stood in for the site of Captain Jack O'Neill's failed undercover mission in East Germany in 1982.
+  Source: Stargate Wiki episode page, Production notes
+- The door through which Dr. Daniel Jackson (Michael Shanks) and Jared Kane (Matthew Bennett) escape appears to be the same door used at Stargate Command, and Soren's Tegalan pistol prop, built for the film Timecop, was later reused as the Genii pistol in Stargate: Atlantis. Tegalus's small arms were real period weapons, including M1 Garands, Mauser Kar98ks, MP40s and AK-47s.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- A crewmember wearing modern day clothing can briefly be seen behind Leda while she and Dr. Daniel Jackson (Michael Shanks) talk outside in the garden, a few scenes before Soren's troops arrive.
+  Source: Stargate Wiki episode page, Goofs
+- Although the Rand Protectorate has a different alphabet from English, the tour guide's name tag is clearly written in the English alphabet, as is an exit sign visible when Jackson and Jared Kane (Matthew Bennett) escape.
+  Source: Stargate Wiki episode page, Trivia
+
+**The real world behind it**
+
+- **Caledonia:** Caledonia was the name the Romans gave to the land north of their province of Britannia, roughly the area of modern Scotland. The episode borrows the name for the Caledonian Federation, one of the two nations of Tegalus.
+  Source: Wikipedia
+
 ### Trivia
 
 - SG-1 would return to Tegalus in the Season Nine episode "Ethon", in an attempt to rescue the planet's inhabitants from the Ori.
@@ -1873,6 +2014,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Last time:** S08E05: Icon. Daniel (Michael Shanks) attempts to aid a battle-ravaged society when the team's appearance sparks a war.
 - **Open thread:** Anubis (David Palffy) Ascendant. Earlier chapters: S08E03: Lockdown; S08E04: Zero Hour.
 - **Open thread:** The Goa'uld War. Earlier chapters: S08E04: Zero Hour; S08E05: Icon.
+
+**You have seen this before**
+
+- **S02E04: The Gamekeeper:** watch what Stargate Command does with pods brought back from P7J-989 in Avatar (S08E06).
 
 **One to watch**
 
@@ -2050,6 +2195,46 @@ In the real world, an obviously exhausted Teal'c (Christopher Judge) weakly excl
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (Carter and Teal'c discuss video games around the virtual reality chair test) Lt. Colonel Samantha Carter (Amanda Tapping) asks Teal'c (Christopher Judge) if he has ever played Doom. He replies, I play Def Jam Vendetta. Points at **Doom** by id Software (1993) (name drop).
+  Doom is a 1993 first person shooter for the PC, developed by id Software, in which a space marine fights demons on Mars. It popularised the first person shooter genre.
+  Source: Stargate Wiki episode page, Cultural references
+
+- **Reference** (Carter and Teal'c discuss video games around the virtual reality chair test) Teal'c (Christopher Judge) answers Carter's Doom question with, I play Def Jam Vendetta. Points at **Def Jam Vendetta** by EA Canada and AKI Corporation (2003) (name drop).
+  Def Jam Vendetta is a 2003 hip hop themed fighting game for PlayStation 2, Xbox and GameCube. Christopher Judge, who plays Teal'c, voices its main villain, D-Mob.
+  Source: Stargate Wiki episode page, Cultural references
+
+- **Reference** (The team discusses how Teal'c's injuries inside the simulation are hurting his real body) Brigadier General Jack O'Neill (Richard Dean Anderson) compares Teal'c's situation in the chair to The Matrix, and later says all he heard was matrix, and that he found those films quite confusing. Points at **The Matrix** by The Wachowskis (1999) (paraphrase).
+  The Matrix is a series of science fiction films, beginning in 1999, about humans whose minds are linked to a simulated world, where harm to the mind can harm the real body.
+  Source: Stargate Wiki episode page, Cultural references
+
+- **This comes back** (Carter reads Teal'c's six year old brain imprint from the virtual reality chair) This comes back: the simulation exposes that Teal'c (Christopher Judge) never truly believed the Goa'uld could be defeated when he joined the SGC, so listen for what he tells Lt. Colonel Cameron Mitchell (Ben Browder) about that doubt in The Scourge (S09E17). (S09E17: The Scourge)
+  Source: Stargate Wiki episode page, Goofs
+
+### Production and details
+
+**Broadcast**
+
+- This episode was rated TV-14V instead of the usual TV-PG.
+  Source: Stargate Wiki episode page, Production notes
+- In the final scene, the glow of the overloading Naquadah generator seen in closeups is absent in wide shots. The scene was filmed on a day when the prop was being shared with Stargate: Atlantis and its battery was about to die.
+  Source: Stargate Wiki episode page, Production notes
+
+**Commentary**
+
+- According to the DVD commentary for this episode, the computer graphics were done by Perception, a Sydney based company that also worked on the cancelled game Stargate SG-1: The Alliance, the first officially licensed Stargate SG-1 video game.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- In the first simulation, when the Kull warrior is killed, the Vibram logo can be seen on the bottom of his boot. Vibram makes boot soles.
+  Source: Stargate Wiki episode page, Goofs
+- In an early run of the game, Teal'c's avatar scans his card at room 2067-95, labeled ARMOURY. That is the British spelling, used in Sydney, Australia, where the computer images were produced; the United States spelling is Armory.
+  Source: Stargate Wiki episode page, Goofs
+- When Teal'c (Christopher Judge) is about to throw the smoke grenade, it starts smoking as soon as he removes the safety pin, although the arming lever is still flush with the side of the grenade.
+  Source: Stargate Wiki episode page, Goofs
+
 ### Trivia
 
 - This is the only episode in which a Kull Warrior is seen firing both of its Plasma repeaters simultaneously—though this is just in the simulation/game that Teal'c plays.
@@ -2177,6 +2362,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 **What you need to know**
 
 - **Last time:** S08E06: Avatar. The SGC experiment with a virtual reality chair from the Gamekeeper's world (season 2), but Teal'c becomes trapped in a virtual loop against an undefeatable batch of Anubis (David Palffy) drones.
+
+**You have seen this before**
+
+- **S08E03: Lockdown:** watch what happens once Teal'c (Christopher Judge) is living in that apartment in Affinity (S08E07).
 
 **One to watch**
 
@@ -2408,6 +2597,37 @@ Later, Teal'c (Christopher Judge) packs his things, says goodbye to Eric and Kri
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+No references, memes or callbacks are documented for this episode in the sources checked: Stargate Wiki episode page Affinity (Notes: Trivia, Production notes, Cultural references, Cast and crew, Goofs, Awards), read 2026-12-08; Repo export trivia field for S08E07, read 2026-12-08.
+
+### Production and details
+
+**Filming locations**
+
+- The opening scene, where Teal'c (Christopher Judge) stops the thugs in front of his apartment, was filmed on the corner of Nicola St and Beach Ave in Vancouver, British Columbia.
+  Source: Stargate Wiki episode page, Production notes
+- The warehouse where The Trust takes Dr. Daniel Jackson (Michael Shanks) and Krista James (Erica Durance) is on Aukland St, New Westminster, British Columbia. The Trust building, New Westminster Boiler and Tank, is used by the Trust again in the season ten episode Memento Mori (S10E08).
+  Source: Stargate Wiki episode page, Production notes
+
+**Broadcast**
+
+- According to Joseph Mallozzi, this episode aired out of order. It should have aired after Covenant (S08E08), where the audience learns who The Trust are; here Dr. Daniel Jackson (Michael Shanks) already seems to know about them. On the initial airing the end credits were cut off and the show led directly into the next episode of Stargate: Atlantis.
+  Source: Stargate Wiki episode page, Production notes
+- Peter DeLuise was nominated for a Leo Award for Dramatic Series: Best Screenwriting for this episode.
+  Source: Stargate Wiki episode page, Awards
+- The Ancient text on Jackson's screen just before the NID contact reads, in the makers' own joke, Actual words are hard to deciph so this'll work. The playground scene carries cameos by writer and director Peter DeLuise carrying DJ, the son of executive producer Michael Greenburg, Greenburg's wife Nikki Smook waving behind the slide, and Amanda Tapping's mother in the red coat.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- In the scene starting at 25:28, Teal'c's (Christopher Judge) symbiote pouch is missing. Low lighting and short shots hide it at first, but it is easily visible once he turns on the hotel room lights and goes to answer the door.
+  Source: Stargate Wiki episode page, Goofs
+- When Hoskins (Peter Bryant) takes aim at Krista James's (Erica Durance) head, Jennings (Lucas Wolf) is standing right behind her, where a bullet exiting her body could hit him in the abdomen or leg.
+  Source: Stargate Wiki episode page, Goofs
+- When Jackson reaches for the clipboard and pen, Hoskins first lowers his gun, then aims at Jackson again as he hands the clipboard over, but when the camera cuts, his hand is down by his body, a continuity error between shots.
+  Source: Stargate Wiki episode page, Goofs
+
 ### Trivia
 
 - This episode takes place over the course of more than two weeks.
@@ -2631,6 +2851,8 @@ In response to the theft of his assets Colson prepares to fly to Washington, tho
 
 Upon Carter (Amanda Tapping) and Colson's return to Earth, news outlets report on Colson (Charles Shaughnessy) Industries' financial irregularities and claim Colson may have staged the alien reveal to divert from the fact that his company is going under. Brian Vogler (Tom O'Brien), one of Colson's most trusted employees, was the one responsible for cooking the books without Colson's knowledge, and subsequently commits suicide. Worse, SG-1 discovers that The Trust has targeted Colson for assassination. Carter visits Colson, who appears to be about to shoot himself, and tells him that his company and employees will be safe. She finally convinces him that the only way for him to avoid jail and avoid assassination is for him to go into hiding, not on Earth, but another planet.
 
+> **This comes back** [~45:51, estimate] This comes back: Brian Vogler (Tom O'Brien) jokes that Carter would need a time machine to go back and fix the cooked books, so watch what SG-1 finds in It's Good To Be King (S08E13). (S08E13: It's Good To Be King)
+
 ### Characters
 
 - Daniel Jackson
@@ -2691,6 +2913,38 @@ Upon Carter (Amanda Tapping) and Colson's return to Earth, news outlets report o
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** (Colson is taken through the gate to the Alpha Site) Alec Colson (Charles Shaughnessy) is introduced to Captain Mike Shefield when he goes off world, a near match for Maxwell Sheffield, the character Shaughnessy played on The Nanny. Points at **The Nanny** by Peter Marc Jacobson and Fran Drescher (1993) (name drop).
+  The Nanny is a sitcom that ran from 1993 to 1999, starring Fran Drescher as a nanny working for Broadway producer Maxwell Sheffield, played by Charles Shaughnessy.
+  Source: Stargate Wiki episode page, Cultural references
+
+- **This comes back** [~45:51, estimate] This comes back: Brian Vogler (Tom O'Brien) jokes that Carter would need a time machine to go back and fix the cooked books, so watch what SG-1 finds in It's Good To Be King (S08E13). (S08E13: It's Good To Be King)
+  Source: Stargate Wiki episode page, Trivia
+
+### Production and details
+
+**Broadcast**
+
+- The Colson Industries logo is a slightly distorted version of the old Sci-Fi Channel logo, inverted and upside down.
+  Source: Stargate Wiki episode page, Production notes
+- This episode was originally supposed to air before Affinity (S08E07). Because the order changed, dialogue of Carter telling Colson about The Trust before Vogler confesses was added; no such dialogue was in the original script.
+  Source: Stargate Wiki episode page, Production notes
+
+**Commentary**
+
+- The DVD commentary for the episode reveals that the Colson Industries Headquarters set is actually the Stargate: Atlantis set, and was also one of the sets used for Blade: Trinity.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- In the closeup of the gate spinning as Carter and Colson leave for the Alpha Site, the gate prop has parts chipped off it immediately above the pictured chevron, and the inner spinning ring, or possibly the main ring, is uneven.
+  Source: Stargate Wiki episode page, Goofs
+- Dr. Daniel Jackson (Michael Shanks) tells Colson that the President stopped trading in Colson's shares and that the market fell 500 points. A President has no power to stop trading on the New York Stock Exchange, and circuit breakers fitted after the last major crash would pause trading automatically at a fall of about 250 points.
+  Source: Stargate Wiki episode page, Goofs
+- Alec Colson (Charles Shaughnessy) says over 2,000 service members died in the attack on the USS Nimitz Carrier Strike Group. A Nimitz class aircraft carrier alone has a crew of approximately 5,000, so either he seriously understates the casualties or the carrier was not entirely destroyed.
+  Source: Stargate Wiki episode page, Trivia
 
 ### Trivia
 
@@ -2832,6 +3086,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Walter Harriman (Gary Jones), last seen in S08E07: Affinity.
 - **Back again:** Bra'tac, last seen in S07E22: Lost City Part 2.
 - **Open thread:** The Goa'uld War. Earlier chapters: S08E05: Icon; S08E06: Avatar.
+
+**You have seen this before**
+
+- **S07E10: Birthright:** watch what happens when Ishta (Jolene Blalock) and the Hak'tyl Resistance return in Sacrifices (S08E09).
 
 **One to watch**
 
@@ -3068,6 +3326,33 @@ At their ceremony, Rya'c (Neil Denis) and Kar'yn (Mercedes de la Zerda) give the
   Translation: No published translation
   Note: Moloc orders his Jaffa into position as the Gate opens in front of him. No dictionary entry matches 'kree-nok' as transcribed.
   Source: Stargate Wiki episode transcript (Sacrifices/Transcript)
+
+### References and allusions
+
+- **Reference** (Episode title, original working title) The episode's original title was My Big Fat Jaffa Wedding, a play on the film's title, for an episode built around the wedding of Rya'c (Neil Denis) and Kar'yn (Mercedes de la Zerda). Points at **My Big Fat Greek Wedding** by Nia Vardalos (2002) (title reference).
+  My Big Fat Greek Wedding is a 2002 romantic comedy written by Nia Vardalos, who also stars, about a Greek American woman whose large family takes over her wedding plans.
+  Source: Stargate Wiki episode page, Cultural references
+
+### Production and details
+
+**Broadcast**
+
+- The ramp leading to the Stargate looks different in the two scenes where horses walk through the gate. The ramp is padded and the two stairs at the bottom are replaced by another ramp, presumably to avoid damaging the set or the horses.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- During the ping pong game, Brigadier General Jack O'Neill (Richard Dean Anderson) serves the first two exchanges and Teal'c (Christopher Judge) serves the last. O'Neill misses completely and the ball falls on the floor, yet a second later Teal'c throws the ball to O'Neill although nobody was seen picking it up.
+  Source: Stargate Wiki episode page, Goofs
+- The scoring of the ping pong game is not correct. Teal'c is not returning the ball properly, but the scoring goes his way.
+  Source: Stargate Wiki episode page, Goofs
+- In the final scene with the women leaving, as the camera moves closer on them, a long vertical line can clearly be seen on the event horizon, possibly because the green screen was bent.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Fifth column:** A fifth column is a group inside a country or organization that works secretly for an outside enemy, undermining it from within. The term comes from the Spanish Civil War, and Dr. Daniel Jackson (Michael Shanks) uses it for Jaffa recruited to undermine the Goa'uld from inside.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -3439,6 +3724,30 @@ The Stargate is returned to its rightful position and devices are placed around 
   Note: Zarin's Jaffa guard prime their weapons and aim at Teal'c and M'zel as the poison takes hold. 'Kree' on its own means attention, but the phrase as transcribed has no dictionary entry, so no translation is claimed.
   Source: Stargate Wiki episode transcript (Endgame/Transcript)
 
+### References and allusions
+
+No references, memes or callbacks are documented for this episode in the sources checked: Stargate Wiki episode page Endgame (Notes: Trivia, Production notes, Cast and crew, Goofs), read 2026-12-08; Repo export trivia field for S08E10, read 2026-12-08.
+
+### Production and details
+
+**Broadcast**
+
+- This is the first and only mid season finale not to end on a cliffhanger since the tradition began when the series moved to the Sci-Fi Channel.
+  Source: Stargate Wiki episode page, Production notes
+- The establishing shot of P3S-114 is a reuse of Terella, with the mining operation digitally removed.
+  Source: Stargate Wiki episode page, Production notes
+
+**Goofs and errors**
+
+- When Teal'c (Christopher Judge) returns through the gate to the planet, one of the dead Jaffa can be seen breathing, just before M'zel (Mark Gibbon) arrives and says everyone was dead when he got there.
+  Source: Stargate Wiki episode page, Goofs
+- After Lt. Colonel Samantha Carter (Amanda Tapping) shoots Hoskins (Peter Bryant) with a Zat'nik'tel, her Zat closes without the usual sound.
+  Source: Stargate Wiki episode page, Goofs
+- Zarin's Jaffa commander calls the Stargate the Gate rather than the Chappa'ai.
+  Source: Stargate Wiki episode page, Goofs
+- At about 13:47, the Area 51 shot is old footage from the first time SG-1 arrived at Area 51 in Touchstone (S02E14). The then Major Albert Reynolds can be seen going down the stairs on the right hand side of the screen.
+  Source: Stargate Wiki episode page, Goofs
+
 ### Trivia
 
 - Although he previously appeared in "Death Knell", this is the first time that M'zel's name is given in dialogue.
@@ -3576,6 +3885,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Thor (Michael Shanks), last seen in S08E08: Covenant.
 - **Open thread:** The Replicator War. Earlier chapters: S08E01: New Order; S08E02: New Order Part 2.
 
+**You have seen this before**
+
+- **S08E02: New Order Part 2:** watch what happens when the Replicator copy of Carter that Fifth (Patrick Currie) built contacts Earth in Gemini (S08E11).
+
 **One to watch**
 
 Rated 7.6 out of 10 on TVMaze.
@@ -3648,6 +3961,8 @@ Lt. Colonel Samantha Carter (Amanda Tapping) and Dr. Daniel Jackson (Michael Sha
 
 As soon as Jackson has gone into the elevator, Stargate Command receives an unscheduled off world activation, and with it an old IDC that had been used by Carter. Then comes the message, "SEND M.A.L.P.," and when one is sent through, it reveals a second Carter. She identifies herself as a Human-form Replicator, designed by Fifth (G. Patrick Currie) with all of Carter's memories and thoughts. Her message is urgent: Fifth has discovered a way to overcome the Replicator disruptor O'Neill designed while he had the Ancient Repository of knowledge downloaded into his brain. The replicator version of Carter has rebelled against Fifth and offers her assistance in altering the weapon to work again.
 
+> **This comes back** [~9:03, estimate] This comes back: this is the fourth time Lt. Colonel Samantha Carter (Amanda Tapping) has faced another version of herself, so watch what happens when several more arrive at once in Ripple Effect (S09E13). (S09E13: Ripple Effect)
+
 Carter accepts the proposal, and with O'Neill's approval, goes to the Alpha Site with Teal'c (Christopher Judge) to work on the weapon with Replicator Carter herself soon arriving.
 
 To get an insight into what happened, Replicator Carter reluctantly probes the real Carter's mind, showing Carter one such training scenario of Replicator Carter arriving at the SGC before killing her original self's colleagues and friends in cold blood which left Replicator Carter in tears.
@@ -3657,6 +3972,8 @@ To get an insight into what happened, Replicator Carter reluctantly probes the r
 After connecting to the Replicator collective, Replicator Carter (Amanda Tapping) downloaded the cipher and after experimenting with the disruptor, they adjust the weapon and launch a Replicator disruptor satellite.
 
 However, it is eventually revealed that Fifth (G. Patrick Currie) had no immunity to the weapon, and in fact he had sent her to study the weapon and develop the very cipher she claimed to be trying to defeat. She destroys Fifth with the disruptor satellite that had worked all along and makes her way to the Stargate.
+
+> **This comes back** [~39:34, estimate] This comes back: Replicator Carter (Amanda Tapping) escapes with immunity to the disruptor here, so watch what happens when the Replicators launch their full scale attack on the Goa'uld Empire in Reckoning (S08E16). (S08E16: Reckoning)
 
 > **The Crisis** She destroys Fifth with the disruptor satellite that had worked all along and makes her way to the Stargate.
 
@@ -3728,6 +4045,43 @@ Later, in the lab, Jack (Richard Dean Anderson) and Teal'c try to assure Carter 
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **This comes back** [~39:34, estimate] This comes back: Replicator Carter (Amanda Tapping) escapes with immunity to the disruptor here, so watch what happens when the Replicators launch their full scale attack on the Goa'uld Empire in Reckoning (S08E16). (S08E16: Reckoning)
+  Source: Stargate Wiki episode page, Notes
+
+- **This comes back** [~9:03, estimate] This comes back: this is the fourth time Lt. Colonel Samantha Carter (Amanda Tapping) has faced another version of herself, so watch what happens when several more arrive at once in Ripple Effect (S09E13). (S09E13: Ripple Effect)
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Home media**
+
+- Broadcast in the USA as the eleventh episode of the season, Gemini is the twelfth episode on the Region 2 DVDs.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- The incoming message gives no indication of where the connection originates from, so Stargate Command had no way of knowing where to send the M.A.L.P.
+  Source: Stargate Wiki episode page, Goofs
+- When the gate is dialed, as the last chevron activates, the gate prop bends slightly.
+  Source: Stargate Wiki episode page, Goofs
+- Replicator Carter (Amanda Tapping) says she can upload data directly into the base mainframe, then puts her hand into a computer monitor. A monitor only displays output and cannot input data; later in the episode she interfaces through a keyboard, an actual input device.
+  Source: Stargate Wiki episode page, Goofs
+- Thor speaks of a geosynchronous orbit above the Alpha Site with an inclination of 0 and a set altitude. That describes a stationary orbit, possible at only one inclination and altitude for a given body, and the prefix Geo applies only to orbits around Earth.
+  Source: Stargate Wiki episode page, Goofs
+- After Replicator Carter contacts Stargate Command and Brigadier General Jack O'Neill (Richard Dean Anderson) orders the gate shut down, SMSgt. Walter Harriman (Gary Jones) presses the iris deactivation button.
+  Source: Stargate Wiki episode page, Goofs
+- Teal'c (Christopher Judge) should not have struggled to pull Replicator Carter back from the Stargate. Once she passed the event horizon she would have been converted to energy, and he could simply have held her until the wormhole reached its time limit and disconnected.
+  Source: Stargate Wiki episode page, Goofs
+- When Replicator Carter shuts down power on the base, an airman says the dialing computer is offline while standing next to the Dial Home Device, which normally needs no external computer input at all.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Gemini (constellation):** Gemini is Latin for twins. It is also the name of a constellation depicting the mythical twin brothers Castor and Pollux, which suits an episode about Carter meeting her exact double.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -3967,6 +4321,8 @@ Daniel (Michael Shanks) finds his way to the bridge, having grabbed a FN P90 Per
 
 Daniel wakes up on the bridge of the Prometheus, tied up in the command chair. Daniel attempts to make small talk until the Warrior removes "its" helmet, revealing Vala Mal Doran (Claudia Black). She attempts to extract the Prometheus command codes from Daniel, but he resists, eventually managing to break free of his bonds and regain control of the situation. However, the computers have been programmed to accept commands only from Vala, and an Al'kesh suddenly appears on their radar. (Unbeknownst to Daniel and Vala, it is the Al'kesh containing the Prometheus crew.) Vala explains that she has commandeered the vessel only as a means of helping her people, who are refugees because of rebellion against Goa'uld. She and Daniel struggle for control of the ship and Daniel gains the upper hand, but not before the Prometheus jumps into hyperspace.
 
+> **Reference** [~25:01, estimate] Vala Mal Doran (Claudia Black) reveals herself by removing the Kull warrior helmet, staged to mimic the first appearance of Aeryn Sun, Black's Farscape character, as noted on the episode's DVD audio commentary. Points at **Farscape** by Rockne S. O'Bannon (1999). Farscape is a science fiction series created by Rockne S. O'Bannon, first aired in 1999, in which Claudia Black played Aeryn Sun, a Peacekeeper officer introduced in concealing armor.
+
 arrives at its coordinates.]] Daniel puts Vala in the brig and returns to the bridge, but cannot figure out how to access the navigational controls. When she wakes up, he tries, unsuccessfully, to get her to tell him how to turn the ship around. When the ship arrives at the given coordinates, Daniel disembarks, only to find out that there are no refugees at all. Apparently, Vala instead planned to trade the Prometheus for a large quantity of refined, weapons-grade Naquadah. While Daniel attempts to explain the situation to Vala's trading partners (members of the Lucian Alliance), a pair of Death Glider begins strafing their position. Daniel Zats the two traders and returns to the Prometheus.
 
 Daniel is forced to allow Vala out of her cell so that she can fly the ship. They lift off, and attempt to go to hyperspace, but the hull has taken too much damage. They raise the shield and activate the automatic weaponry, but the shields soon fail when more Gliders and some Al'kesh arrive. As they are running out of ammunition, they notice that one of the Al'kesh is firing on the other ships. It proves to be the crew of the Prometheus. Daniel persuades Vala to unlock the Transportation rings, and the crew rings aboard.
@@ -3978,6 +4334,8 @@ Daniel is forced to allow Vala out of her cell so that she can fly the ship. The
 Vala (Claudia Black) asks Daniel (Michael Shanks) what he intends to do with her, and he admits that he's not sure. However, as she begins to make some conciliatory remarks, he shoots her with the Zat again.
 
 Finally, it turns out that the Prometheus (Brian McCaig) has sustained too much hull damage to make the trip to Atlantis. The crew plans to return to Earth to make repairs. As this discussion concludes, another alarm sounds: Vala has escaped. She rings to the Al'kesh and escapes into hyperspace.
+
+> **This comes back** [~56:07, estimate] This comes back: Vala Mal Doran (Claudia Black) makes her first appearance here and escapes at the end, so watch what happens when she turns up at Stargate Command in Avalon (S09E01). (S09E01: Avalon)
 
 ### Characters
 
@@ -4041,6 +4399,47 @@ Finally, it turns out that the Prometheus (Brian McCaig) has sustained too much 
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** (Jackson meets the two Lucian Alliance traders on the planet) Meeting Vala's trading partners, Dr. Daniel Jackson (Michael Shanks) introduces himself as Olo. Hans Olo, a soundalike for Han Solo. Points at **Star Wars** by George Lucas (1977) (name drop).
+  Star Wars is George Lucas's space opera film series, beginning in 1977. Han Solo, played by Harrison Ford, is its Corellian smuggler and captain of the Millennium Falcon.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (Episode title) The episode title borrows the name of Shelley's poem Prometheus Unbound. Points at **Prometheus Unbound** by Percy Bysshe Shelley (1820) (title reference).
+  Prometheus Unbound is Percy Bysshe Shelley's 1820 verse drama about the Titan Prometheus, who in Greek myth stole fire for humanity and was chained as punishment. The episode borrows the poem's title for a story about Earth's ship Prometheus being stolen.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** [~25:01, estimate] Vala Mal Doran (Claudia Black) reveals herself by removing the Kull warrior helmet, staged to mimic the first appearance of Aeryn Sun, Black's Farscape character, as noted on the episode's DVD audio commentary. Points at **Farscape** by Rockne S. O'Bannon (1999) (homage).
+  Farscape is a science fiction series created by Rockne S. O'Bannon, first aired in 1999, in which Claudia Black played Aeryn Sun, a Peacekeeper officer introduced in concealing armor.
+  Source: Stargate Wiki episode page, Notes
+
+- **This comes back** [~56:07, estimate] This comes back: Vala Mal Doran (Claudia Black) makes her first appearance here and escapes at the end, so watch what happens when she turns up at Stargate Command in Avalon (S09E01). (S09E01: Avalon)
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- This episode was aired before Gemini (S08E11) on the Russian channel TV-3, and it is the only episode of the series in which Teal'c (Christopher Judge) does not appear. It also features no Stargate.
+  Source: Stargate Wiki episode page, Notes
+- The Tel'tak interior is shown using a radically different set from all its other on screen appearances.
+  Source: Stargate Wiki episode page, Notes
+
+**Commentary**
+
+- As noted on the DVD audio commentary for the episode, Vala Mal Doran's first appearance mimics the first appearance of Aeryn Sun, Claudia Black's role on Farscape, with both characters revealing themselves by removing imposing armored helmets.
+  Source: Stargate Wiki episode page, Notes
+
+**Home media**
+
+- On the European and Australian DVD release of season 8, this is the eleventh episode, not the twelfth.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- When Dr. Daniel Jackson (Michael Shanks) is shown watching Vala Mal Doran (Claudia Black) eat, the screen behind him is showing news stories from Earth. The wiki notes it is unclear whether this was intentional or an oversight.
+  Source: Stargate Wiki episode page, Notes
 
 ### Trivia
 
@@ -4182,6 +4581,11 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Harry Maybourne, last seen in S06E15: Paradise Lost.
 - **Open thread:** The Goa'uld War. Earlier chapters: S08E10: Endgame; S08E12: Prometheus Unbound.
 
+**You have seen this before**
+
+- **S06E15: Paradise Lost:** watch what happens when Harold Maybourne (Tom McBeath) is found again in It's Good To Be King (S08E13).
+- **S08E08: Covenant:** Brian Vogler (Tom O'Brien) jokes that Carter would need a time machine to go back and fix the cooked books, so watch what SG-1 finds in It's Good To Be King (S08E13).
+
 **One to watch**
 
 Rated 7.8 out of 10 on TVMaze.
@@ -4268,9 +4672,13 @@ Carter says that SG-1 can't help and tells Maybourne that they have to take him 
 
 Dr. Daniel Jackson's (Michael Shanks) and Teal'c's (Christopher Judge) further investigation of the surrounding forest turns up the most interesting find of all: a Puddle Jumper that seems to be capable of time travel. But the ship requires the pilot to have the ATA gene. The only person they know of who has the gene is General O'Neill.
 
+> **This comes back** [~19:41, estimate] This comes back: the time capable Puddle Jumper SG-1 finds here is the ship they use again in Moebius (S08E19) and Moebius, Part 2 (S08E20), so watch what they do with it. (S08E19: Moebius)
+
 **Plot part 2 of 3 · Estimate ~24:25 to ~57:53**
 
 O'Neill (Richard Dean Anderson) arrives on the planet to much fanfare from Maybourne (Tom McBeath) and his minstrels, and proceeds to the ship after a tense reunion. Carter's (Amanda Tapping) repair attempts fail, and O'Neill can't even get the ship off the ground. With no other options, Maybourne steps down as king and is forced to reveal to his people that he's not a prophet like he claimed, and that the prophecies are written on the pillars for all to read. He tells them all that they must leave or risk being killed or captured.
+
+> **Reference** [~24:25, estimate] The song Maybourne has his minstrels play when Brigadier General Jack O'Neill (Richard Dean Anderson) arrives is a cover of the MacGyver theme. Points at **MacGyver** by Randy Edelman (1985). MacGyver is the action series created by Lee David Zlotoff, first aired in 1985, about a resourceful agent played by Richard Dean Anderson, who also plays Jack O'Neill. Its theme was composed by Randy Edelman.
 
 > **The Crisis** He tells them all that they must leave or risk being killed or captured.
 
@@ -4350,6 +4758,50 @@ As SG-1 leave, O'Neill (Richard Dean Anderson) offers Maybourne (Tom McBeath) a 
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** (Episode title) The episode title quotes King Louis XVI's repeated line in the film, it is good to be the king, for a story in which Harold Maybourne (Tom McBeath) has made himself a king. Points at **History of the World, Part I** by Mel Brooks (1981) (title reference).
+  History of the World, Part I is Mel Brooks's 1981 comedy film of sketches through history. Brooks plays King Louis XVI, who repeatedly says that it is good to be the king.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (Maybourne receives Trelak in his hall) Harold Maybourne (Tom McBeath) greets Ares' First Prime Trelak (Wayne Brady) by wishing him glad tidings of comfort and joy, comfort and joy, the refrain of the carol. Points at **God Rest Ye Merry, Gentlemen** by Traditional (1833) (direct quote).
+  God Rest Ye Merry, Gentlemen is a traditional English Christmas carol, in print since the 1830s, whose refrain wishes glad tidings of comfort and joy.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (SG-1 first arrives on Maybourne's planet) Arriving on Maybourne's low technology world, Dr. Daniel Jackson (Michael Shanks) comments, there's no phones, no lights, no motorcars, a line from the Gilligan's Island theme song. Points at **Gilligan's Island theme song** by Sherwood Schwartz and George Wyle (1964) (direct quote).
+  Gilligan's Island is a sitcom created by Sherwood Schwartz, first aired in 1964. Its theme song, The Ballad of Gilligan's Isle, lists what the castaways do without, and the same line is later quoted in Weird Al Yankovic's Amish Paradise (1996).
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (Carter and Jackson discuss Maybourne's prophecy) Behind and to the left of Lt. Colonel Samantha Carter's (Amanda Tapping) head, while she talks with Jackson about the prophecy, sits a replica of the helmet, crown and chainmail Graham Chapman wore as King Arthur. Points at **Monty Python and the Holy Grail** by Monty Python (1975) (visual gag).
+  Monty Python and the Holy Grail is the 1975 comedy film by the Monty Python troupe, a spoof of the King Arthur legend in which Graham Chapman plays Arthur.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** [~24:25, estimate] The song Maybourne has his minstrels play when Brigadier General Jack O'Neill (Richard Dean Anderson) arrives is a cover of the MacGyver theme. Points at **MacGyver** by Randy Edelman (1985) (music reference).
+  MacGyver is the action series created by Lee David Zlotoff, first aired in 1985, about a resourceful agent played by Richard Dean Anderson, who also plays Jack O'Neill. Its theme was composed by Randy Edelman.
+  Source: Stargate Wiki episode page, Notes
+
+- **This comes back** [~19:41, estimate] This comes back: the time capable Puddle Jumper SG-1 finds here is the ship they use again in Moebius (S08E19) and Moebius, Part 2 (S08E20), so watch what they do with it. (S08E19: Moebius)
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- When rebroadcast during the summer of 2005, this episode was shown on the same night as the Stargate: Atlantis episode Before I Sleep, which featured the original introduction of the Time Jumper.
+  Source: Stargate Wiki episode page, Notes
+- The ojen fruit, renamed guango in the episode, that Harold Maybourne (Tom McBeath) eats is represented by a sugar apple.
+  Source: Stargate Wiki episode page, Notes
+
+**Home media**
+
+- Only the Region 1 DVD set has a commentary for this episode.
+  Source: Stargate Wiki episode page, Notes
+
+**The real world behind it**
+
+- **Ares:** Ares is the Greek god of war, one of the twelve Olympians. The episode treats the Goa'uld Ares as a System Lord returning to reclaim old territory.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -4491,6 +4943,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Walter Harriman (Gary Jones), last seen in S08E12: Prometheus Unbound.
 - **Back again:** Robert Kinsey, last seen in S07E22: Lost City Part 2.
 - **Open thread:** The Goa'uld War. Earlier chapters: S08E12: Prometheus Unbound; S08E13: It's Good To Be King.
+
+**You have seen this before**
+
+- **S03E03: Fair Game:** Earth joins the Protected Planets Treaty here, and the Goa'uld later test its limits by trying to turn Earth's nations against each other in Full Alert (S08E14).
 
 **One to watch**
 
@@ -4652,6 +5108,39 @@ The SGC (Martin Blaiz) advises the Russian President of what they suspect, and t
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (The Trust conspirators Parker, Kent and Wayne are named) One of the three Trust conspirators is named Mr. Parker (Joey Aresco), after Peter Parker, Spider-Man's alter ego. Points at **Spider-Man** by Stan Lee and Steve Ditko (1962) (name drop).
+  Spider-Man is a Marvel Comics superhero created by Stan Lee and Steve Ditko, first appearing in 1962. His civilian identity is Peter Parker.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (The Trust conspirators Parker, Kent and Wayne are named) One of the three Trust conspirators is named Mr. Kent (Allan Gray), after Clark Kent, Superman's alter ego. Points at **Superman** by Jerry Siegel and Joe Shuster (1938) (name drop).
+  Superman is a DC Comics superhero created by Jerry Siegel and Joe Shuster, first appearing in 1938. His civilian identity is Clark Kent.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (The Trust conspirators Parker, Kent and Wayne are named) One of the three Trust conspirators is named Mr. Wayne (Hiro Kanagawa), after Bruce Wayne, Batman's alter ego. Points at **Batman** by Bob Kane and Bill Finger (1939) (name drop).
+  Batman is a DC Comics superhero created by Bob Kane and Bill Finger, first appearing in 1939. His civilian identity is Bruce Wayne.
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- The courier van in the episode is lettered Mikita Couriers, an in joke for the episode's director, Andy Mikita.
+  Source: Stargate Wiki episode page, Notes
+- This is the 76th appearance of Gary Jones as SMSgt. Walter Harriman. As of this episode he has appeared in more episodes than any other guest star, a distinction previously held by Teryl Rothery (Dr. Janet Fraiser).
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- The vehicle Jackson and Voronkova drive around Moscow is not a Russian vehicle at all, but a Volkswagen Iltis, in German Bundeswehr service from the 1970s to the end of the 1990s, still painted in standard German vehicle camouflage.
+  Source: Stargate Wiki episode page, Notes
+
+**The real world behind it**
+
+- **Salo:** Salo is a traditional Eastern European food of cured pork fat, eaten in slices, often with bread or vodka. It is a staple in Ukraine, where Captain Daria Voronkova (Francoise Robertson) promises Dr. Daniel Jackson (Michael Shanks) he will acquire the taste for it.
+  Source: Wikipedia
+
 ### Trivia
 
 - This episode marks the last appearance of Robert Kinsey. He is presumably killed when Osiris' Al'kesh is destroyed by the Prometheus. Although he does take the wrist device that had the transporter.
@@ -4779,6 +5268,25 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 **What you need to know**
 
 - **Last time:** S08E14: Full Alert. Robert Kinsey (Ronny Cox) contacts General O'Neill and tells him that the Trust is trying to bring down the U.S. government, and want Kinsey's help. Kinsey and the Trust escape surveillance but when the trail leads to Russia, Daniel (Michael Shanks) is captured when it is revealed that Kinsey tried to kill a leading Russian general.
+
+**You have seen this before**
+
+- **S01E13: Hathor:** watch characters pick over this episode's goofiest moments in Citizen Joe (S08E15).
+- **S01E21: Within the Serpent's Grasp:** watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.
+- **S02E01: The Serpent's Lair:** watch what Joe Spencer does with the official reports of the fireball over Earth in Citizen Joe (S08E15).
+- **S02E09: Secrets:** reporter Armin Selig (Chris Owens) dies in a hit and run here. Watch for another look at that death in Citizen Joe (S08E15).
+- **S02E15: The Fifth Race:** watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.
+- **S02E21: 1969:** watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.
+- **S03E17: A Hundred Days:** the closing shot of Laira on Edora is picked up again in Citizen Joe (S08E15), where the possibility it raised is briefly mentioned.
+- **S05E12: Wormhole X-Treme!:** Citizen Joe (S08E15) revisits Wormhole X-Treme! and reveals how the series fared after its launch.
+- **S05E17: Fail Safe:** the same joke about seeing a movie where the meteor hits Paris is made again in Citizen Joe (S08E15), by Fred in Joe Spencer's barber shop.
+- **S05E21: Meridian:** watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.
+- **S06E06: Abyss:** watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.
+- **S07E01: Fallen:** watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.
+- **S07E04: Orpheus:** watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.
+- **S07E12: Evolution Part 2:** watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.
+- **S07E18: Heroes Part 2:** watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.
+- **S07E22: Lost City Part 2:** watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.
 
 **One to watch**
 
@@ -4917,6 +5425,43 @@ It is then discovered that the reason Joe has been seeing the visions, flashes o
 ### Goa'uld in this episode
 
 Clip episode. The only Goa'uld word heard is 'Kel, Apophis', spoken by Klorel in a flashback to Within the Serpent's Grasp (S01E22); it belongs to that episode's record, so no line is recorded here.
+
+### References and allusions
+
+- **Reference** (Joe confronts O'Neill in his kitchen) Joe Spencer (Dan Castellaneta) tells O'Neill, Between you and me, I totally see the analogy: Burns as Goa'uld. The casting is the joke in reverse: Homer Simpson's voice actor is hero worshipping O'Neill, whose favourite show is The Simpsons. Points at **The Simpsons** by Matt Groening (1989) (homage).
+  The Simpsons is an animated sitcom created by Matt Groening, first aired in 1989. Dan Castellaneta, who plays Joe Spencer, is the voice of Homer Simpson, and Mr. Burns is the show's miserly power plant owner.
+  Source: Stargate Wiki episode page, Notes and Notable quotes
+
+- **This comes back** (The Ancient communication stones) This comes back: watch Lt. Colonel Cameron Mitchell (Ben Browder) walk into the SGC in Avalon having read this mission file cover to cover, stones and all. (S09E01: Avalon, Part 1)
+  Source: Stargate Wiki, Avalon episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Filming locations**
+
+- The park where Joe Spencer meets his wife Charlene Spencer (Deborah Theaker) to talk, and where he finally introduces her to Brigadier General Jack O'Neill (Richard Dean Anderson), is Charles Rummel Park in Burnaby, British Columbia.
+  Source: Stargate Wiki episode page, Notes
+
+**Broadcast**
+
+- This is the last clip show of the series, and the only SG-1 clip show in which Lt. General George S. Hammond (Don S. Davis) does not appear. The clips come from Within the Serpent's Grasp, The Serpent's Lair, The Fifth Race, 1969, A Hundred Days, Wormhole X-Treme!, Meridian, Abyss, Fallen, Orpheus, Evolution, Part 2, Heroes, Part 2 and Lost City, Part 2.
+  Source: Stargate Wiki episode page, Notes
+- Digital effects supervisor Bruce Woloshyn cameos as the garage sale homeowner who sells Joe Spencer the Ancient long range communication stone. In the brief flashback where O'Neill activates the stone, Dr. Daniel Jackson (Michael Shanks) has longer hair, but the style and shade differ noticeably from how Shanks wore it in the first two seasons, making it clear he is wearing a wig.
+  Source: Stargate Wiki episode page, Notes
+
+**Home media**
+
+- On the European and Australian DVD releases of season 8, this is the eighteenth episode, not the fifteenth. The previous episode is Threads and the next is Moebius, Part 1 on those DVDs. Only the Region 1 DVD set has a commentary for this episode.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- At the start, Brigadier General Jack O'Neill (Richard Dean Anderson) does not seem to recognize Joe Spencer (Dan Castellaneta), although O'Neill has been seeing visions of Joe's life for seven years. The visions would have been from Joe's perspective, so O'Neill may never have had a good look at Joe's face, even with Joe standing in front of mirrors as a barber.
+  Source: Stargate Wiki episode page, Goofs
+- O'Neill references meeting a Johnson from the CIA about the Kinsey affair, clearly Kerry Johnson, who he is shown in a relationship with at the start of Threads (S08E18). On DVD releases that place this episode after Threads, O'Neill acts as though he does not know her yet.
+  Source: Stargate Wiki episode page, Goofs
+- In the last scene, O'Neill is not wearing regulation shoes for the United States Air Force Service Dress Uniform, and his rank insignia is that of a Colonel, not a Brigadier General.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -5058,6 +5603,11 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Jacob Carter (Carmen Argenziano), last seen in S07E16: Death Knell.
 - **Open thread:** Anubis Ascendant. Earlier chapters: S08E06: Avatar; S08E08: Covenant.
 - **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S07E15: Chimera; S08E03: Lockdown.
+
+**You have seen this before**
+
+- **S03E20: Maternal Instinct:** Jackson repeats the monk's line, 'If you immediately know the candlelight is fire, then the meal has been cooked a long time ago', in Reckoning (S08E16), to a visitor he believes is Oma Desala.
+- **S08E11: Gemini:** Replicator Carter (Amanda Tapping) escapes with immunity to the disruptor here, so watch what happens when the Replicators launch their full scale attack on the Goa'uld Empire in Reckoning (S08E16).
 
 **One to watch**
 
@@ -5358,6 +5908,25 @@ TO BE CONTINUED...
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **This comes back** (The Replicator invasion and the fight for Dakara) This comes back: watch what happens when a Teal'c (Christopher Judge) from an alternate reality refers to these events in Ripple Effect (S09E13), showing they happened in his reality too. (S09E13: Ripple Effect)
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- This is the only episode of the series to feature all three of Earth's main off world allies together: Bra'tac (Tony Amendola) of the Jaffa, Jacob Carter/Selmak (Carmen Argenziano) of the Tok'ra and Thor (Michael Shanks) of the Asgard. Director Peter DeLuise is one of the soldiers holding a gun on Ba'al's hologram when Ba'al first speaks with Brigadier General Jack O'Neill (Richard Dean Anderson).
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- At 4:40 Teal'c (Christopher Judge) mentions a Jaffa contingent aboard their vessel, but they are never mentioned again. Minutes later, when the group discusses abandoning ship, nobody considers evacuating the other Jaffa or even mentions a way for them to leave.
+  Source: Stargate Wiki episode page, Goofs
+- The images of Ba'al's and Anubis's homeworld are stock footage of Delmak, Sokar's homeworld. Its moon Netu is clearly visible in the sky, although Netu was destroyed in The Devil You Know (S03E13).
+  Source: Stargate Wiki episode page, Goofs
+
 ### Trivia
 
 - Both Amanda Tapping and Michael Shanks play dual roles in this episode. Tapping plays Lt. Colonel Samantha Carter and the Replicator Carter and Shanks plays Dr. Daniel Jackson and provides the voice of Thor.
@@ -5487,6 +6056,13 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Last time:** S08E16: Reckoning. The Replicators threaten to overwhelm the galaxy, taking out the Goa'uld and then Earth. While Sam and Thor (Michael Shanks (voice)) work to develop a weapon, Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) lead the rebel Jaffa in taking a major temple and Jack (Richard Dean Anderson) and Jacob are forced to make an alliance with Ba'al (Cliff Simon).
 - **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S08E03: Lockdown; S08E16: Reckoning.
 - **Open thread:** The Free Jaffa Nation. Earlier chapters: S06E08: The Other Guys; S08E16: Reckoning.
+
+**You have seen this before**
+
+- **S05E18: The Warrior:** Rak'nor dismisses the P90 here as not a true weapon, but the Rebel Jaffa carry P90s into the Battle of Dakara in Reckoning Part 2 (S08E17). Watch what the Tau'ri guns do there.
+- **S06E22: Full Circle:** watch what happens when the truth about Dr. Daniel Jackson's (Michael Shanks) disappearance from Abydos is revisited in Reckoning Part 2 (S08E17).
+- **S07E09: Avenger 2.0:** watch what happens when Major Samantha Carter (Amanda Tapping) talks method with Ba'al in Reckoning Part 2 (S08E17).
+- **S07E21: Lost City:** watch what happens when Colonel Jack O'Neill (Richard Dean Anderson) talks wills with MSgt. Sylvester Siler (Dan Shea) in Reckoning Part 2 (S08E17).
 
 **One to watch**
 
@@ -5711,6 +6287,40 @@ Word of Ba'al's retreat spreads quickly, lending even more credence to the succe
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **This comes back** (The Dakara weapon firing through every Stargate in the galaxy) This comes back: watch what happens when a Teal'c (Christopher Judge) from an alternate reality refers to these events in Ripple Effect (S09E13), showing they happened in his reality too. (S09E13: Ripple Effect)
+  Source: Stargate Wiki episode page, Notes
+
+- **This comes back** (Whole episode) This comes back: watch Vala Mal Doran (Claudia Black) and Nerus trade on what happened here when the Ori force their way through the supergate in Beachhead. (S09E06: Beachhead)
+  Source: Stargate Wiki, Beachhead episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Broadcast**
+
+- The episode was nominated for a Leo Award for Dramatic Series: Best Visual Effects, and for a Primetime Emmy Award for Outstanding Special Visual Effects for a Series.
+  Source: Stargate Wiki episode page, Awards
+- Writers and producers Paul Mullie and Joseph Mallozzi cameo in a panning shot in an SGC corridor, shooting at the Replicators. The montage of gates activating at the end replays shots from earlier episodes: Juna from Double Jeopardy, Chulak from Family, Vyus from Past and Present, Hadante from Prisoners, the planet from Forever in a Day, and PJ2-445 from One False Step, that last shot flipped horizontally.
+  Source: Stargate Wiki episode page, Notes
+- The Dakara superweapon control panel appears to be the same prop as the Ancient control panel featured in Window of Opportunity (S04E06).
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- During the Replicator attack on Stargate Command, a reused shot from Menace (S05E19) shows Teal'c (Christopher Judge) against the wall with the other soldiers, although he is over Dakara in this episode.
+  Source: Stargate Wiki episode page, Goofs
+- Tolok states they control 5 Ha'tak, yet the previous scene clearly shows 6. After he sends 2 away, only 2 are left over the planet when Ba'al's fleet arrives, then 3 while Ba'al attacks, and 2 again when the Replicator fleet arrives.
+  Source: Stargate Wiki episode page, Goofs
+- All the muzzle flashes in the slow motion shots just before the Dakara superweapon fires use a single image overlay in each clip. Real muzzle flashes would be similar between shots, but not completely identical.
+  Source: Stargate Wiki episode page, Goofs
+- The visible energy wave from the superweapon that sweeps through Stargate Command would not stop at the base perimeter. Everyone on Earth with their eyes open would see it, effectively revealing the Stargate Program with no suitable cover story.
+  Source: Stargate Wiki episode page, Goofs
+- A blast door flexes when the C-4 sticks are pressed onto it.
+  Source: Stargate Wiki episode page, Goofs
+- When the Replicators are frozen in place on Dakara at about 34:30, a Replicator fixed to the side of the small wall next to the stairs can be seen and heard falling off.
+  Source: Stargate Wiki episode page, Notes
+
 ### Trivia
 
 - The gates depicted activating at the end were the following:
@@ -5847,6 +6457,11 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Open thread:** Anubis Ascendant. Earlier chapters: S08E08: Covenant; S08E16: Reckoning.
 - **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S08E16: Reckoning; S08E17: Reckoning Part 2.
 
+**You have seen this before**
+
+- **S04E16: 2010:** Colonel Jack O'Neill's (Richard Dean Anderson) line about the lack of fish in his pond is also featured in Threads (S08E18), so listen for it there.
+- **S08E03: Lockdown:** Anubis is left trapped on the ice planet KS7-535 here, so watch for him when Daniel Jackson's story reaches Threads (S08E18).
+
 **One to watch**
 
 Rated 7.8 out of 10 on TVMaze.
@@ -5979,9 +6594,13 @@ Daniel seats himself and talks to Oma. She explains that she has once again give
 
 The diner is full of other Ascended (Chic Gibson) Ancients, none of whom will talk to Daniel (Michael Shanks), because that's beneath them. One other man, however, a large, fat man, seems to be arguing with Oma (Mel Harris). Daniel talks to this man, who talks back, calling himself Jim (George Dzundza). The man seems some kind of rebel who doesn't take too much notice of the pedantic rules of the Others. Jim is reading a newspaper called The Ascended Times which details happenings in the mortal world. It describes that Anubis is tricking the new Free Jaffa (Fraser Aitcheson) Nation so that he can take back Dakara. If Anubis captures Dakara, the whole galaxy could be destroyed, as Anubis wishes to use the Dakara superweapon to kill all life in the galaxy. Daniel knows that he must help his friends out before it's too late, but can't work out how he can do it. He screams at the others, but they do not even turn.
 
+> **Reference** [~13:24, estimate] The Ascended Times credits pod creator Assiv Isomoc Points at **Isaac Asimov (name play)** by Isaac Asimov. In The Ascended Times, the creator of the telepathic enhancement pods is named Assiv Isomoc, an obvious play on the name of science fiction author Isaac Asimov. The article itself is bylined Mere Gartin, a play on Stargate writer Martin Gero.
+
 > **The Crisis** If Anubis captures Dakara, the whole galaxy could be destroyed, as Anubis wishes to use the Dakara superweapon to kill all life in the galaxy.
 
 The Free Jaffa Nation attacks an empty Tartarus with the majority of its forces leaving a weak force defending Dakara. Against warnings, they do not destroy the Dakara superweapon. Now Anubis attacks Dakara and takes it back. It is now only a small matter of time before he uses it to destroy all life in the galaxy.
+
+> **This comes back** [~20:10, estimate] This comes back: Bra'tac (Tony Amendola) says the Jaffa have agreed to destroy the Dakara superweapon. Watch what happens when the weapon is used in Counterstrike (S10E07). (S10E07: Counterstrike)
 
 In the meantime, Lt. Colonel Samantha Carter (Amanda Tapping) is questioning her decision to marry Pete Shanahan (David DeLuise), even going so far as to visit Jack (Richard Dean Anderson) unannounced to discuss it, only to find him there with Kerry Johnson (Clare Carey) (a CIA agent heading up the investigation into Goa'uld still at large after an incident with The Trust), with whom he is in a (secret) relationship. Her father, Jacob Carter (Carmen Argenziano), also informs her that Selmak is dying, and that he will have to die with him, apologizing because he will miss her wedding. He also tells her that he wants her to be happy, that she can still have everything she wants, and not to let rules stand in her way, implying that she should leave Pete for Jack.
 
@@ -6102,6 +6721,55 @@ The final scene is of Sam and Jack, fishing at Jack's cabin. She remarks on how 
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** (The Astral Diner, Anubis re-entering as Jim) Anubis whistles Amazing Grace as he re-enters the diner Points at **Amazing Grace** by John Newton (1779) (music reference).
+  Anubis (George Dzundza), disguised as the diner customer Jim, re-enters the Astral Diner whistling the hymn while Oma Desala (Mel Harris) sits across from Dr. Daniel Jackson (Michael Shanks).
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** [~13:24, estimate] The Ascended Times credits pod creator Assiv Isomoc Points at **Isaac Asimov (name play)** by Isaac Asimov (name drop).
+  In The Ascended Times, the creator of the telepathic enhancement pods is named Assiv Isomoc, an obvious play on the name of science fiction author Isaac Asimov. The article itself is bylined Mere Gartin, a play on Stargate writer Martin Gero.
+  Source: Stargate Wiki episode page, Notes
+
+- **This comes back** [~20:10, estimate] This comes back: Bra'tac (Tony Amendola) says the Jaffa have agreed to destroy the Dakara superweapon. Watch what happens when the weapon is used in Counterstrike (S10E07). (S10E07: Counterstrike)
+  Source: Stargate Wiki episode page, Notes
+
+- **This comes back** (Daniel in the Astral Diner and Anubis's last plan) This comes back: watch what happens when a Teal'c (Christopher Judge) from an alternate reality refers to these events in Ripple Effect (S09E13), showing they happened in his reality too. (S09E13: Ripple Effect)
+  Source: Stargate Wiki episode page, Notes
+
+- **This comes back** (Whole episode) This comes back: watch Vala Mal Doran (Claudia Black) and Nerus trade on what happened here when the Ori force their way through the supergate in Beachhead. (S09E06: Beachhead)
+  Source: Stargate Wiki, Beachhead episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Filming locations**
+
+- The restaurant used for the Astral Diner is the set used for Der Waffle Haus in the series Dead Like Me.
+  Source: Stargate Wiki episode page, Notes
+
+**Broadcast**
+
+- Amanda Tapping (Lt. Colonel Samantha Carter) won the Leo Award for Dramatic Series: Best Lead Performance by a Female for this episode. Michael Shanks (Dr. Daniel Jackson) was nominated for Best Lead Performance by a Male.
+  Source: Stargate Wiki episode page, Awards
+- This episode marks the final appearances of Jacob Carter and Selmak (Carmen Argenziano), Pete Shanahan (David DeLuise), Anubis and Oma Desala (Mel Harris). George Dzundza is the newest actor to play Anubis in this episode. Earlier portrayals were by David Palffy, by Dean Aylesworth and Rik Kiviaho in Reckoning, Part 1, and by Michael Shanks, Gavin Hood, Holly Ferguson, Amanda Tapping and Richard Dean Anderson in Lockdown (S08E03).
+  Source: Stargate Wiki episode page, Notes
+- The Ascended Times newspaper Daniel reads is full of crew jokes. Its article on telepathic enhancement pods credits their creator as Assiv Isomoc, and the article itself is bylined Mere Gartin.
+  Source: Stargate Wiki episode page, Notes
+
+**Home media**
+
+- The episode originally aired as a 63 minute piece, but an edited 45 minute version exists for syndication. The first DVD release of the season contained the shortened 45 minute version. After complaints, MGM offered a rebate: buyers could send the proof of purchase from the shortened episode to receive a DVD with the original episode. Later slimmer DVD releases of the season contained the full version.
+  Source: Stargate Wiki episode page, Notes
+- Neither version has a commentary on any of the Season 8 box sets. This is the only episode of season 8 that does not come with an audio commentary on the DVD.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- Several times, both Lt. Colonel Samantha Carter (Amanda Tapping) and Jacob Carter (Carmen Argenziano) refer to Jacob's near death in The Tok'ra, Part 2 (S02E12) as being four years ago. Either only four years have passed between the second and eighth seasons, or this is an error and it should be six to seven years.
+  Source: Stargate Wiki episode page, Goofs
+- Selmak was previously identified as female, but in this episode Selmak is referred to with male pronouns. The wiki notes that symbiotes do not really have a gender.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -6233,6 +6901,14 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** George Hammond (Don S. Davis), last seen in S08E12: Prometheus Unbound.
 - **Back again:** Lt. Gen. George Hammond (Don S. Davis), last seen in S08E12: Prometheus Unbound.
 
+**You have seen this before**
+
+- **S01E17: Solitudes:** watch this Antarctic gate appear in an alternate timeline in Moebius (S08E19).
+- **S02E01: The Serpent's Lair:** watch for Lt. Colonel Bert Samuels (Robert Wisden) turning up again in an alternate timeline in Moebius (S08E19).
+- **S02E09: Secrets:** Teal'c (Christopher Judge) infiltrates Heru'ur's force disguised as a Horus Guard here. Watch for him wearing that disguise again in Moebius (S08E19).
+- **S04E16: 2010:** this is the first episode in which Robert Kinsey (Ronny Cox) is President of the United States in an alternate timeline, so watch for him holding the office again in Moebius, Part 1 (S08E19).
+- **S08E13: It's Good To Be King:** the time capable Puddle Jumper SG-1 finds here is the ship they use again in Moebius (S08E19) and Moebius, Part 2 (S08E20), so watch what they do with it.
+
 **One to watch**
 
 Rated 7.9 out of 10 on TVMaze.
@@ -6335,6 +7011,8 @@ Unwilling to upset the future by fighting the Jaffa (Benjamin Easterday) to get 
 In this timeline, Dr. Daniel Jackson (Michael Shanks) is teaching English as a second language, Dr. Samantha Carter (Amanda Tapping), having never joined the military spends her time double-checking other scientists' work at the Department of Aerospace Research, Jack O'Neill (Richard Dean Anderson) is retired from the military and Teal'c (Christopher Judge) is still the First Prime of Apophis (Peter Williams). Daniel and Carter are contacted by the Air Force and brought to Cheyenne Mountain.
 
 O'Neill, retired from the military and working as a charter boat captain, is contacted by Major Bert Samuels (Robert Wisden) and asked to return to the United States Air Force, but he declines, and departs in his boat, Homer.
+
+> **Reference** [~23:58, estimate] O'Neill's boat is named Homer, painted in the Akbar font Points at **The Simpsons** by Matt Groening (1989). The boat the retired Jack O'Neill (Richard Dean Anderson) sails away in is named Homer, as a reference to The Simpsons. The name is painted on the stern in the Akbar font, which is also used for titles and on screen credits in the show.
 
 At Cheyenne Mountain, Brigadier General George (Don S. Davis) S. Hammond informs Carter and Jackson that archaeologists found a video camera in a vacuum-sealed canopic jar at a dig in Giza. The video contains a recording of the made by the original SG-1, explaining who they are and what they were doing, as well as a number of events and situations that are true in their timeline, such as recent political events, Presidents and personal details. Their plan is that if things have changed in the future, then SG-1's alternate selves will travel back in time and restore the timeline to its proper path. The details are slightly different (in the alternate timeline, Kinsey (Ronny Cox) is President while Henry Hayes is Secretary of the Interior), but the camera technology is also slightly different, and the Air Force are investigating. They also found the ZPM.
 
@@ -6445,6 +7123,64 @@ TO BE CONTINUED...
   Translation: No published translation
   Note: A Jaffa dismisses the pilgrims after Ra has Silatis shot for the inadequate offering.
   Source: Stargate Wiki episode transcript (Moebius, Part 1/Transcript)
+
+### References and allusions
+
+- **Reference** (Planning the trip back to Ancient Egypt) Carter fears stepping on a bug and changing the future Points at **A Sound of Thunder** by Ray Bradbury (1952) (name drop).
+  Lt. Colonel Samantha Carter (Amanda Tapping) says she is afraid to step on a bug and change the future. Bradbury's 1952 short story is about a man who travels back to prehistoric times, steps on a butterfly, and finds his future altered when he returns.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** [~23:58, estimate] O'Neill's boat is named Homer, painted in the Akbar font Points at **The Simpsons** by Matt Groening (1989) (visual gag).
+  The boat the retired Jack O'Neill (Richard Dean Anderson) sails away in is named Homer, as a reference to The Simpsons. The name is painted on the stern in the Akbar font, which is also used for titles and on screen credits in the show.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (Daniel receiving Catherine Langford's collection) Sabrina says she pictured Daniel as an Indiana Jones type Points at **Indiana Jones** by George Lucas (1981) (name drop).
+  Sabrina Gosling (Georgia Craig) tells Dr. Daniel Jackson (Michael Shanks) that her aunt talked about him all the time, and that she always pictured some Indiana Jones type with a bullwhip and a pistol chasing bad guys through an ancient temple. Jackson replies that he generally leaves the whip at home.
+  Source: Stargate Wiki episode page, Notable quotes
+
+### Production and details
+
+**Filming locations**
+
+- The restaurant Bridges is visible about 35 minutes in. It is a real restaurant in Vancouver, British Columbia, under the Granville Island bridge.
+  Source: Stargate Wiki episode page, Notes
+- The exterior scenes in Egypt were filmed at the Richmond Sand Dunes.
+  Source: Stargate Wiki episode page, Notes
+
+**Broadcast**
+
+- This is the first and only episode of Stargate SG-1 to feature Ra (Jay Williams) after his death in the film Stargate. The wiki notes he would later appear in Stargate: Continuum.
+  Source: Stargate Wiki episode page, Notes
+- This episode is the first to mention the Daedalus. After its completion the ship would be deployed to the Pegasus Galaxy, appearing in various episodes of Stargate: Atlantis and mentioned a few times in Stargate SG-1. It is also the first mention of the newly created team SG-22.
+  Source: Stargate Wiki episode page, Notes
+- Certain signature elements of the Moebius score had not been heard since the premiere, Children of the Gods, suggesting that where that episode was a beginning, Moebius is an ending of sorts. Joel Goldsmith shares credit for the Moebius score with David Arnold, who composed the original theatrical music for the Stargate film. Scenes featuring the Time Jumper also include hints of Goldsmith's themes from Stargate: Atlantis. Director Peter DeLuise appears uncredited as an SGC engineer.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- When the original SG-1 leaves the Time Jumper at Giza to look around, tire tracks can be seen in the sand.
+  Source: Stargate Wiki episode page, Goofs
+- At 24:40, as SG-1 walks into the distance, the camera lifts and can briefly see over the sand dunes, revealing trees, streetlights and a building.
+  Source: Stargate Wiki episode page, Goofs
+- At 26:02 Brigadier General George S. Hammond (Don S. Davis) explains that the camcorder was perfectly preserved in a vacuum sealed canopic jar and its tape could still be played after recharging. Even in a vacuum sealed environment, no tape based video camera from the early 2000s could last 5,000 years: the batteries would have corroded and the tape would have broken down or lost its magnetic charge.
+  Source: Stargate Wiki episode page, Goofs
+- In the final shot of the Beta Gate being lowered into position, the back of the gate looks the same as the front. Other episodes show that the front and back are different.
+  Source: Stargate Wiki episode page, Goofs
+- The schematic of the Daedalus that Lt. Colonel Samantha Carter (Amanda Tapping) displays looks more like the BC-303 class, such as Prometheus, than the BC-304 class the Daedalus belongs to.
+  Source: Stargate Wiki episode page, Goofs
+- When Teal'c (Christopher Judge) retrieves the Zero Point Module from Ra's treasure room at Giza, it is glowing. In other episodes, a ZPM that is not in use does not glow and looks identical to a depleted one.
+  Source: Stargate Wiki episode page, Goofs
+- The Great Pyramids in 3000 B.C. are shown covered in hieroglyphics. In the original film, part of Dr. Daniel Jackson's argument that the pyramids were not built by the Egyptians was that they had no hieroglyphics, and the few inscriptions found there were fake.
+  Source: Stargate Wiki episode page, Goofs
+- When Jackson and Carter are shown the Time Jumper, its windscreen has a matte film on it to stop the stage ceiling reflecting. Once they go inside, the view out is perfectly clear glass.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Moebius strip:** A Moebius strip is twisted in a way that makes its surface repeat back along itself in an infinite manner, which is the shape the two part story takes: the end loops back into the beginning.
+  Source: Wikipedia
+- **Butterfly effect:** In chaos theory, the butterfly effect is the idea that small differences in initial conditions can lead to unpredictably large differences in future outcomes. Carter's fear of stepping on a bug and changing the future is the episode's version of it.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -6727,6 +7463,8 @@ The original SG-1 of the present day receive the videotape and the ZPM left for 
 
 Realizing they are now living in an alternate timeline in which an Alternate-SG-1 lived out their lives circa 3,000 B.C. Jack O'Neill (Richard Dean Anderson) comments, as to the presence of fish in the pond (having been told there were supposed to be none by the Alternate-O'Neill speaking on the canopic jar videotape) - "Close enough".
 
+> **Reference** [~57:10, estimate] O'Neill says close enough about the fish in his pond Points at **The Simpsons, Treehouse of Horror V** by Matt Groening (1994). Per the DVD commentary, O'Neill's close enough line at the end, said when he finds fish in his pond in the restored timeline, references Treehouse of Horror V, where Homer time travels and makes numerous changes to history, then returns to a timeline where his family have snake tongues but everything else is normal, and says eh, close enough.
+
 ### Characters
 
 - Apophis
@@ -6816,6 +7554,60 @@ Realizing they are now living in an alternate timeline in which an Alternate-SG-
   Translation: No published translation
   Note: Alternate Teal'c's shout is the signal for Katep and the armed villagers to rise from behind the dunes. The Stargate Wiki dictionary lists Shal tek (return home, dial home), spelled without the apostrophe; that entry does not match the line as transcribed, so no translation is claimed.
   Source: Stargate Wiki episode transcript (Moebius, Part 2/Transcript)
+
+### References and allusions
+
+- **Reference** [~57:10, estimate] O'Neill says close enough about the fish in his pond Points at **The Simpsons, Treehouse of Horror V** by Matt Groening (1994) (paraphrase).
+  Per the DVD commentary, O'Neill's close enough line at the end, said when he finds fish in his pond in the restored timeline, references Treehouse of Horror V, where Homer time travels and makes numerous changes to history, then returns to a timeline where his family have snake tongues but everything else is normal, and says eh, close enough.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (The alternate timeline) Alternate Apophis wears a goatee and alternate Paul Davis a mustache Points at **Star Trek (mirror universe)** by Gene Roddenberry (1966) (visual gag).
+  In the alternate timeline, Apophis (Peter Williams) has a goatee and Major Paul Davis (Colin Cunningham) has a mustache, both references to the Star Trek mirror universe, where counterparts are marked out by facial hair. An alternate reality Apophis likewise had a goatee in Point of View (S03E06).
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Filming locations**
+
+- When Teal'c (Christopher Judge) takes Jackson before Apophis (Peter Williams), the set is very much recognizable as the same set previously seen as the Temple of Ra in Moebius, Part 1.
+  Source: Stargate Wiki episode page, Notes
+- The exterior scenes in Egypt were filmed at the Richmond Sand Dunes.
+  Source: Stargate Wiki episode page, Notes
+
+**Broadcast**
+
+- This is Don S. Davis's (Major General George S. Hammond) 150th episode, the final appearance of Major Charles Kawalsky (Jay Acovone), and the last episode to feature Richard Dean Anderson (Jack O'Neill) as a main cast member.
+  Source: Stargate Wiki episode page, Notes
+- Nathan Flaminio, winner of the 2004 Get in the Gate sweepstakes, appears in this episode as an Egyptian. He also played a scientist in the Stargate: Atlantis episode The Siege, Part 2, which aired the same night on the Sci Fi Channel.
+  Source: Stargate Wiki episode page, Notes
+- The episode won the Leo Award for Dramatic Series: Best Costume Design (Christine Mooney).
+  Source: Stargate Wiki episode page, Awards
+- This is the only episode of Stargate SG-1 showing a Puddle Jumper going through the Stargate. The Zero Point Module the team retrieves allows Stargate Command to contact the Atlantis expedition and render assistance via the gate in the Stargate: Atlantis episode The Siege, Part 2.
+  Source: Stargate Wiki episode page, Notes
+- As in Part 1, signature elements of the Moebius score had not been heard since the premiere, Children of the Gods. Joel Goldsmith shares credit for the score with David Arnold, who composed the original theatrical music for the Stargate film, and scenes featuring the Puddle Jumper include hints of Goldsmith's themes from Stargate: Atlantis.
+  Source: Stargate Wiki episode page, Notes
+- The story of this episode was picked up in the tie in novel Stargate SG-1: Moebius Squared, where SG-1 uses Ba'al's solar observation outpost to travel to 2942 BC to stop three rogue Tok'ra from changing the timeline.
+  Source: Stargate Wiki episode page, Notes
+
+**Commentary**
+
+- According to the DVD commentary, Colonel Jack O'Neill's (Richard Dean Anderson) closing line, close enough, is a deliberate reference to The Simpsons episode Treehouse of Horror V. The wiki adds that this is one of several references to The Simpsons on Stargate SG-1, all of them centered around O'Neill.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- When the alternate SG-1 arrives in the past, Teal'c (Christopher Judge) notes that the Ha'tak vessels have the mark of Ra. Only one ship is shown landed on the Great Pyramid, and it looks more like the Cheops class warship Ra used in the original film. Teal'c later refers to the ship as singular, and Ha'tak may simply mean warship rather than a specific class.
+  Source: Stargate Wiki episode page, Goofs
+- When the original Dr. Daniel Jackson (Michael Shanks) asks where the alternate Jackson is, Teal'c tells him that he killed his alternate self. Teal'c did shoot the alternate Jackson, but it was Colonel Jack O'Neill (Richard Dean Anderson) and Major Charles Kawalsky (Jay Acovone) who actually killed him.
+  Source: Stargate Wiki episode page, Goofs
+- When Dr. Samantha Carter (Amanda Tapping) fires a gun at the enemy from the Time Jumper, no gunshot is heard, only a special effect sound.
+  Source: Stargate Wiki episode page, Goofs
+- When Jackson starts dialing the Beta Gate, the Earth point of origin symbol, the pyramid, is seen, likely due to footage reuse. The proper symbol should be the Beta Gate symbol, a circle with a line under it.
+  Source: Stargate Wiki episode page, Goofs
+- When the Time Jumper exits the gate in 3000 BC, its drive pods are extended. The ship will not fit through the gate with the drive pods extended.
+  Source: Stargate Wiki episode page, Goofs
+- It is not explained what happened to the two Time Jumpers that travelled back to Ancient Egypt, the buried one from the previous episode and the damaged one used in this episode. Neither was found with the ZPM in the present and neither is mentioned again.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 

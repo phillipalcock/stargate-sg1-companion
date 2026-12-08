@@ -47,6 +47,12 @@ Season 9 starts here. This is where the story had reached by the end of Season 8
 - **Back again:** Jack O'Neill, last seen in S08E18: Threads.
 - **Open thread:** The Free Jaffa (Hugo Steele) Nation. Earlier chapters: S08E17: Reckoning Part 2; S08E18: Threads.
 
+**You have seen this before**
+
+- **S07E22: Lost City Part 2:** watch what happens when the pilot who led the squadron over Antarctica is named in Avalon (S09E01).
+- **S08E12: Prometheus Unbound:** Vala Mal Doran (Claudia Black) makes her first appearance here and escapes at the end, so watch what happens when she turns up at Stargate Command in Avalon (S09E01).
+- **S08E15: Citizen Joe:** watch Lt. Colonel Cameron Mitchell (Ben Browder) walk into the SGC in Avalon having read this mission file cover to cover, stones and all.
+
 **One to watch**
 
 - First appearance. One to watch: Cameron Mitchell is in 39 more episodes after this one.
@@ -123,6 +129,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avalon,_Part_
 
 Lt. Colonel Cameron Mitchell (Ben Browder) is at Stargate Command staring at the Stargate for the first time. He piloted one of the F-302 fighter-interceptor's in the defense of Earth against the attack fleet of Anubis (David Palffy) in the Battle of Antarctica. After his heroic efforts and recovery from injury, Brigadier General Jack O'Neill (Richard Dean Anderson) offered him any job he liked, and he wished to join SG-1. However, when he arrives at the base, he finds that SG-1 has been disbanded, a new general is in control, and he is set to pick and lead the new team which leaves Mitchell stunned and greatly dismayed.
 
+> **Reference** [~0:00, estimate] Lt. Colonel Cameron Mitchell's (Ben Browder) F-302 crash in the Battle of Antarctica flashback mirrors Luke Skywalker's crash, including the line, "Hang on back there." Points at **Star Wars: Episode V - The Empire Strikes Back** by Irvin Kershner (1980). The second Star Wars film, in which Luke Skywalker crash lands on Dagobah during his search for Yoda.
+
 > **The Crisis** He piloted one of the F-302 fighter-interceptor's in the defense of Earth against the attack fleet of Anubis in the Battle of Antarctica.
 
 The new general and commander of Stargate Command is Major General Henry Landry who is a friend of both Lt. General George S. Hammond (Don S. Davis) and O'Neill. Under his order, Mitchell begins the selection process for new members of SG-1 but can't stomach any of the terrible candidates. As such, Mitchell who wanted to work with the best is determined to get SG-1 back together.
@@ -136,6 +144,10 @@ The new general and commander of Stargate Command is Major General Henry Landry 
 Teal'c (Christopher Judge) is off world on the planet Dakara, which has been established as the capital of the newly founded Free Jaffa (Hugo Steele) Nation, the aftermath of the fall of the Goa'uld. Lt. Colonel Samantha Carter (Amanda Tapping) has been moved to Area 51, where she is aiding the research. Jack O'Neill has been promoted out of the SGC (hence the new general), and Dr. Daniel Jackson (Michael Shanks) is set to take a ride on board the Daedalus, the newest Earth intergalactic battlecruiser, to Atlantis, the now-found City of the Ancients.
 
 An unscheduled offworld activation admits to the SGC Vala Mal Doran (Claudia Black) who claims to have something they want. They let her in and she immediately seeks out her "friend" Daniel to pester. She has a tablet written in Ancient that leads to a trove of Ancient treasures hidden somewhere on Earth, and she needs Daniel to translate it. However, as soon as they are close together, she throws a pair of cuffs onto both his and her wrists. These are Kor mak bracelets (Teal'c explains, on his return), which link the two of them together such that they cannot be greatly separated without feeling pain and eventually death. Vala had known it would affect Daniel Jackson, but not that it would affect her, too. She promises she will take them off after they find the treasure and she gets her fair share. Mitchell suggests that the fastest way to solve the problem is to put together a team to find the treasure, and invites Teal'c to join them since the Jaffa High Council is in recess.
+
+> **Reference** [~22:19, estimate] Vala Mal Doran (Claudia Black) tells Lt. Colonel Cameron Mitchell (Ben Browder), in effect, that she would remember if they had met before. Points at **Farscape** by Rockne S. O'Bannon (1999). Farscape is a science fiction series in which Ben Browder played John Crichton and Claudia Black played Aeryn Sun. The line is documented on the wiki as an ironic nod to that earlier pairing.
+
+> **This comes back** [~22:19, estimate] This comes back: watch what happens when SG-1 follows the Holy Grail thread from Dr. Daniel Jackson's (Michael Shanks) Avalon account in Arthur's Mantle (S09E18). (S09E18: Arthur's Mantle)
 
 **Plot part 2 of 3 · Estimate ~37:57 to ~59:44**
 
@@ -236,6 +248,38 @@ TO BE CONTINUED...
   Translation: "Stargate"
   Note: On Dakara, Mitchell asks a passing Jaffa the way to the Stargate, trying the English word first and then the Goa'uld word on its own. The word also appears inside English sentences elsewhere in the episode; those uses are not counted as lines.
   Source: Stargate Wiki Goa'uld language page, entry: Chappa'ai
+
+### References and allusions
+
+- **Reference** [~22:19, estimate] Vala Mal Doran (Claudia Black) tells Lt. Colonel Cameron Mitchell (Ben Browder), in effect, that she would remember if they had met before. Points at **Farscape** by Rockne S. O'Bannon (1999) (paraphrase).
+  Farscape is a science fiction series in which Ben Browder played John Crichton and Claudia Black played Aeryn Sun. The line is documented on the wiki as an ironic nod to that earlier pairing.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **Reference** (Mitchell interview and reunion scenes) Lt. Colonel Cameron Mitchell (Ben Browder) says, "Did I mention I'm on a mission from God?" and "Doesn't look like we're gettin' the band back together." Points at **The Blues Brothers** by John Landis (1980) (direct quote).
+  The Blues Brothers is a musical comedy film about Jake and Elwood Blues reuniting their band, including the famous mission from God line.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **Reference** [~0:00, estimate] Lt. Colonel Cameron Mitchell's (Ben Browder) F-302 crash in the Battle of Antarctica flashback mirrors Luke Skywalker's crash, including the line, "Hang on back there." Points at **Star Wars: Episode V - The Empire Strikes Back** by Irvin Kershner (1980) (visual gag).
+  The second Star Wars film, in which Luke Skywalker crash lands on Dagobah during his search for Yoda.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** (SG-1 candidate interviews and Merlin vault discussion) This comes back: watch what happens when Major Bryce Ferguson experiences Lt. Colonel Cameron Mitchell's (Ben Browder) memories of this mission in Stronghold (S09E14). (S09E14: Stronghold)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** [~22:19, estimate] This comes back: watch what happens when SG-1 follows the Holy Grail thread from Dr. Daniel Jackson's (Michael Shanks) Avalon account in Arthur's Mantle (S09E18). (S09E18: Arthur's Mantle)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Broadcast**
+
+- Sci Fi Channel cut the opening title sequence for this episode and Stargate: Atlantis to about 10 seconds for the original United States broadcast, showing the logo and a Created by credit, with main cast credits moved into the teaser. Sky One used the short sequence for Part 1 and restored a full sequence for Part 2, and United States syndication used the full sequence.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+**The real world behind it**
+
+- **Avalon:** Avalon is a legendary island in Arthurian tradition, associated with King Arthur, the sword Excalibur and Arthur's final resting place. The episode treats Avalon as a real Ancient vault on Earth.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -495,13 +539,19 @@ Mitchell rings back down with the coin, and replaces the coin before the caverns
 
 Among the treasures, which the SGC sends a team to catalog, Daniel (Michael Shanks) finds a book which reveals more about the Ancients than was previously known. Apparently, the Ancients (originally called Alterans) actually originally came from another galaxy to the Milky Way. Daniel extrapolates from this that there may actually be Alterans living in some other galaxy in the present day - that perhaps not all Ancients ascended after they returned to the Milky Way from the Pegasus galaxy to flee the Wraith. It could mean that some non-ascended Ancients can share knowledge with them freely. Major General Henry Landry has no problem with Daniel's theory, but wants hard evidence and/or a plan of action. Daniel has hopes that one strange device found along with the treasure may be a method of intergalactic communication.
 
+> **This comes back** [~17:21, estimate] This comes back: watch what happens when Lt. Colonel Cameron Mitchell (Ben Browder) refers to the events of this mission in Camelot (S09E20). (S09E20: Camelot)
+
 Dr. Bill Lee (Bill Dow) has managed to figure out more about the device - it appears that in conjunction with the Ancient Long-range communication stones (which appeared in "Citizen Joe"), the device actually allows the user to see through the eyes of someone else. Daniel lays claim to one of the stones, on the grounds that he has already missed his chance to go to Atlantis because of the treasure hunt, and Vala (Claudia Black) takes the other spot, on the somewhat feeble grounds that the "separation" might be enough to activate the Kor mak bracelets they are wearing. They insert the stones next to each other on the device, and it emits a brief blue light, causing them both to collapse.
+
+> **This comes back** [~24:30, estimate] This comes back: watch what happens when Vala Mal Doran (Claudia Black) refers to the events of this mission in Crusade (S09E19). (S09E19: Crusade)
 
 > **The Crisis** They insert the stones next to each other on the device, and it emits a brief blue light, causing them both to collapse.
 
 They appear together in the same room, though Daniel appears as a skinnier man, and Vala appears as a somewhat shorter, blond-haired woman. They appear to be themselves in mind, but certainly not in body. Daniel further discovers that they are husband and wife. The general atmosphere of the house, coupled with their mode of dress seems very different from what either of them expected Ancient culture to be.
 
 Daniel and Vala (Harrid (Stephen Park) Cicera and Sallis (April Telek) Cicera) are apparently expected to attend something called "prostration," which they duly attend. They find that it is some sort of religious daily worship, a worship of gods called "the Ori". However, while at prostration, someone their inhabited bodies apparently know tells them it is necessary for them to meet by the "portico of light at the hour of bly."
+
+> **Reference** [~34:36, estimate] The villagers whose bodies Dr. Daniel Jackson (Michael Shanks) and Vala Mal Doran (Claudia Black) inhabit are named Harrid Cicera and Sallis Cicera. Points at **When Harry Met Sally...** by Rob Reiner (1989). When Harry Met Sally... is a romantic comedy film about Harry Burns and Sally Albright and their long friendship.
 
 **Plot part 3 of 4 · Estimate ~38:11 to ~53:14**
 
@@ -591,6 +641,25 @@ TO BE CONTINUED...
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** [~34:36, estimate] The villagers whose bodies Dr. Daniel Jackson (Michael Shanks) and Vala Mal Doran (Claudia Black) inhabit are named Harrid Cicera and Sallis Cicera. Points at **When Harry Met Sally...** by Rob Reiner (1989) (name drop).
+  When Harry Met Sally... is a romantic comedy film about Harry Burns and Sally Albright and their long friendship.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** [~24:30, estimate] This comes back: watch what happens when Vala Mal Doran (Claudia Black) refers to the events of this mission in Crusade (S09E19). (S09E19: Crusade)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** (Avalon vault and communication device scenes) This comes back: watch what happens when Major Bryce Ferguson experiences Lt. Colonel Cameron Mitchell's (Ben Browder) memories of this mission in Stronghold (S09E14). (S09E14: Stronghold)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** [~17:21, estimate] This comes back: watch what happens when Lt. Colonel Cameron Mitchell (Ben Browder) refers to the events of this mission in Camelot (S09E20). (S09E20: Camelot)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+No production details are documented for this episode in the sources checked: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08.
 
 ### Trivia
 
@@ -903,6 +972,18 @@ Vala meanwhile releases the Kor mak bracelets from her and Daniel. Daniel discus
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **This comes back** (SG-1 mission scenes retold through the communication device) This comes back: watch what happens when Major Bryce Ferguson experiences Lt. Colonel Cameron Mitchell's (Ben Browder) memories of this mission in Stronghold (S09E14). (S09E14: Stronghold)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Filming locations**
+
+- Exterior scenes on P3X-421 were filmed at the Richmond Sand Dunes.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
 
 ### Trivia
 
@@ -1224,6 +1305,15 @@ Daniel (Michael Shanks) tells Landry the bad news. Landry then informs Daniel th
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **This comes back** (Richard Woolsey's later review of Vala Mal Doran's dealings) This comes back: watch what happens when Richard Woolsey (Robert Picardo) refers to the events of this episode in Prototype (S09E09). (S09E09: Prototype)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+No production details are documented for this episode in the sources checked: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08.
+
 ### Trivia
 
 - This episode shows the state of the galaxy after the fall of the Goa'uld: some Jaffa have become politicians and businessmen and some still believe in the Goa'uld as gods. Several criminals, pirates, and marauders have organized themselves as the Lucian Alliance.
@@ -1353,6 +1443,11 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 
 - **Last time:** S09E04: The Ties That Bind. In order to free themselves of the bond created by the Kor mak bracelets, Daniel and Vala must locate and return the items she stole from the bracelets' previous owner.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E03: Origin; S09E04: The Ties That Bind.
+
+**You have seen this before**
+
+- **S01E15: Cor-ai:** watch Vala Mal Doran (Claudia Black) put on trial for her time as a host, in a premise this episode sets up, in The Powers That Be (S09E05).
+- **S06E04: Frozen:** watch what happens when Dr. Daniel Jackson (Michael Shanks) and SG-1 meet a Prior spreading a plague much like this one in The Powers That Be (S09E05).
 
 **One to watch**
 
@@ -1527,6 +1622,36 @@ It then cuts to Vala, Daniel and Teal'c (Christopher Judge) who silently watch a
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **This comes back** (Dr. Carolyn Lam and the Prior plague scenes) This comes back: watch what happens when Dr. Carolyn Lam (Lexa Doig) refers to the events of this episode in The Fourth Horseman (S09E10). (S09E10: The Fourth Horseman)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** (Mission scenes from this episode) This comes back: watch what happens when Major Bryce Ferguson experiences Lt. Colonel Cameron Mitchell's (Ben Browder) memories of this mission in Stronghold (S09E14). (S09E14: Stronghold)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Filming locations**
+
+- Exterior scenes on P8X-412 were filmed at the Richmond Sand Dunes.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+**Broadcast**
+
+- This was the 179th episode of Stargate SG-1, passing the 178 episode run of Star Trek: The Next Generation.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+**Commentary**
+
+- The DVD commentary for this episode confirms that all the alien characters in the story are named after characters in a Shakespeare play. The play name was stripped from the repo export, so no play title is stated here.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+**The real world behind it**
+
+- **Qetesh:** Qetesh is a goddess in ancient Egyptian religion, adopted from Canaanite religion and associated with love and beauty. The episode names Qetesh as the Goa'uld who once used Vala Mal Doran as a host.
+  Source: Wikipedia
+
 ### Trivia
 
 - This is the 179th episode of Stargate SG-1, surpassing the Star Trek: The Next Generation's 178 episode run, the longest running Star Trek series.
@@ -1658,6 +1783,12 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E03: Origin; S09E04: The Ties That Bind.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E04: The Ties That Bind; S09E05: The Powers That Be.
 
+**You have seen this before**
+
+- **S07E09: Avenger 2.0:** watch Vala Mal Doran (Claudia Black) and Nerus trade on what happened here when the Ori force their way through the supergate in Beachhead.
+- **S08E17: Reckoning Part 2:** watch Vala Mal Doran (Claudia Black) and Nerus trade on what happened here when the Ori force their way through the supergate in Beachhead.
+- **S08E18: Threads:** watch Vala Mal Doran (Claudia Black) and Nerus trade on what happened here when the Ori force their way through the supergate in Beachhead.
+
 **One to watch**
 
 Rated 8 out of 10 on TVMaze, a strong score.
@@ -1767,6 +1898,8 @@ In the Stargate Operations room, the Stargate activates with Major General Henry
 
 
 At the SGC, Lt. Colonel Cameron Mitchell (Ben Browder), Teal'c (Christopher Judge) of Chulak, Dr. Daniel Jackson (Michael Shanks) and Vala Mal Doran (Claudia Black) are all playing a game of basketball when Landry arrives in, asking about the minor Goa'uld, Nerus (Maury Chaykin).
+
+> **This comes back** [~4:43, estimate] This comes back: watch what happens when Lt. Colonel Samantha Carter (Amanda Tapping) refers to the events of this episode in Ex Deus Machina (S09E07). (S09E07: Ex Deus Machina)
 
 Vala warns them anyway, but Landry decides to risk inviting Nerus to Stargate Command.
 
@@ -1899,6 +2032,24 @@ Vala vanishes after the explosion, which puts Daniel (Michael Shanks) in danger,
   Note: Gerak barks the summons to his crew over the viewscreen as the Mark IX countdown runs, ordering his ships to raise shields before the detonation.
   Source: Stargate Wiki episode transcript
 
+### References and allusions
+
+- **This comes back** [~4:43, estimate] This comes back: watch what happens when Lt. Colonel Samantha Carter (Amanda Tapping) refers to the events of this episode in Ex Deus Machina (S09E07). (S09E07: Ex Deus Machina)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** (Beachhead mission briefing material) This comes back: watch what happens when Bra'tac (Tony Amendola) and Gerak (Louis Gossett Jr.) discuss the events of this episode in The Fourth Horseman (S09E10). (S09E10: The Fourth Horseman)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** (Vala Mal Doran's account of the Beachhead mission) This comes back: watch what happens when Vala Mal Doran (Claudia Black) refers to the events of this episode in Crusade (S09E19). (S09E19: Crusade)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Filming locations**
+
+- Exterior scenes on Kallana were filmed at the Richmond Sand Dunes.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
 ### Trivia
 
 - In this episode and the next, "Ex Deus Machina", Amanda Tapping is shown wearing an oversized uniform in an attempt to hide her remaining baby weight, but at times it is still visible.
@@ -2028,6 +2179,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Ba'al (Cliff Simon), last seen in S08E18: Threads.
 - **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E04: The Ties That Bind; S09E06: Beachhead.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E05: The Powers That Be; S09E06: Beachhead.
+
+**You have seen this before**
+
+- **S09E06: Beachhead:** watch what happens when Lt. Colonel Samantha Carter (Amanda Tapping) refers to the events of this episode in Ex Deus Machina (S09E07).
 
 **One to watch**
 
@@ -2219,6 +2374,18 @@ Carter, however, discovers that Ba'al had been experimenting with cloning techno
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **This comes back** (Destroyed building and Ba'al clone fallout) This comes back: watch what happens when Major Bryce Ferguson refers to the events of this episode, including the destroyed tower, in Stronghold (S09E14). (S09E14: Stronghold)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**The real world behind it**
+
+- **Deus ex machina:** Deus ex machina is a Latin phrase from classical theatre, literally god from the machine, for a plot device in which an unexpected power or event resolves a story problem. The episode title plays on the phrase and on Ba'al as a former god.
+  Source: Wikipedia
+
 ### Trivia
 
 - According to Joseph Mallozzi's production notes, the episode's title is a hyperbaton of " " (literally "God out of a Machine", meaning "God appearing on a crane", a literary device for a kind of turn of events) after he jokingly suggested to his writing partners a plot about Ba'al working undercover as a mechanic on Earth. The title also makes a reference to Ba'al as an ex-deus (a former god).
@@ -2401,9 +2568,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Babylon) at t
 
 .]] SG-1 goes in search of the Sodan (Chris Ang), a lost tribe of rebel Jaffa predating Teal'c's (Christopher Judge) defection by thousands of years. In an ambush by cloaked Sodan warriors, Lt. Colonel Cameron Mitchell (Ben Browder) manages to shoot one Sodan warrior who also wounds him. Mitchell is taken captive for killing the warrior while the fallen Sodan warrior, Volnek (Jarvis W. George), is taken to Stargate Command so that he may recover and be interrogated as to the location of Mitchell.
 
+> **This comes back** [~0:00, estimate] This comes back: watch what happens when Teal'c (Christopher Judge) returns to the Sodan homeworld in Arthur's Mantle (S09E18). (S09E18: Arthur's Mantle)
+
 > **The Crisis** In an ambush by cloaked Sodan warriors, Lt.
 
 Mitchell later awakens in the Sodan camp. They have tended to his wounds and work to restore him to health and prepare him for a match to the death. In the process, Mitchell learns that the Sodan regard the Ancients as their gods. One of his captors, Jolan (Jason George), trains Mitchell in the Sodan fighting technique of Kel shak lo in preparation for the match, but, during his training, Mitchell witnesses a Prior (William B. Davis) visiting the Sodan, and learns that the Sodan leader, Lord Haikon (Tony Todd), is considering converting to the way of Origin. Mitchell and the man come to respect one another during the training, and the warrior listens to Mitchell's warnings that the Ori should not be worshiped because of their power; it is what they would do with their power that makes them worthy of worship.
+
+> **Reference** [~13:12, estimate] Lt. Colonel Cameron Mitchell (Ben Browder), captured after wounding a Sodan warrior, is taken to the Sodan village, held for a long period, learns their ways and is drawn into their community. Points at **The Last Samurai** by Edward Zwick (2003). The Last Samurai is a film in which a captured American soldier, Nathan Algren, lives with a samurai community and learns its ways. The wiki trivia states the plot parallel directly.
+
+> **This comes back** [~13:12, estimate] This comes back: watch what happens when Lt. Colonel Cameron Mitchell (Ben Browder) refers to his Sodan training in Camelot (S09E20). (S09E20: Camelot)
 
 Meanwhile, at the SGC, Dr. Carolyn Lam (Lexa Doig) and her team save Volnek's life after a long operation. He recovers thanks to Tretonin, but refuses to tell them anything, even when interrogated by Teal'c. He refuses to believe the Ori are not true gods, even in front of evidence.
 
@@ -2411,6 +2584,8 @@ Meanwhile, at the SGC, Dr. Carolyn Lam (Lexa Doig) and her team save Volnek's li
 
 
 .]] Back on the Sodan planet, Mitchell and Jolan end up fighting in the match because Jolan is Volnek's brother. Jolan apparently kills Mitchell, but it turns out to be a ruse. The two of them fake Mitchell's death with a powerful elixir made by Jolan, who vows that he will tell his fellow Sodan of the threat the Ori pose to their people. Mitchell returns to Earth and a still unconvinced and resentful Volnek is allowed to return to his planet.
+
+> **Reference** [~45:34, estimate] After his apparent death is faked, Lt. Colonel Cameron Mitchell (Ben Browder) makes a reference to Dr. Leonard "Bones" McCoy and the Star Trek episode Amok Time, in which a substance makes a combatant appear temporarily dead. Points at **Amok Time (Star Trek: The Original Series)** by Theodore Sturgeon (1967). Amok Time is the Star Trek episode in which Spock must fight Captain Kirk, and Dr. McCoy uses a drug to make Kirk appear dead.
 
 ### Characters
 
@@ -2488,6 +2663,29 @@ Meanwhile, at the SGC, Dr. Carolyn Lam (Lexa Doig) and her team save Volnek's li
   Translation: No published translation
   Note: Haikon dismisses Mitchell from the night audience and two Jaffa rush forward at the word. The IMSDb production script spells the same utterance 'Dekeshan!'. Neither spelling matches a dictionary entry, so no translation is recorded.
   Source: Springfield episode script (aired subtitles), cross-checked against the IMSDb production script
+
+### References and allusions
+
+- **Reference** [~13:12, estimate] Lt. Colonel Cameron Mitchell (Ben Browder), captured after wounding a Sodan warrior, is taken to the Sodan village, held for a long period, learns their ways and is drawn into their community. Points at **The Last Samurai** by Edward Zwick (2003) (homage).
+  The Last Samurai is a film in which a captured American soldier, Nathan Algren, lives with a samurai community and learns its ways. The wiki trivia states the plot parallel directly.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **Reference** [~45:34, estimate] After his apparent death is faked, Lt. Colonel Cameron Mitchell (Ben Browder) makes a reference to Dr. Leonard "Bones" McCoy and the Star Trek episode Amok Time, in which a substance makes a combatant appear temporarily dead. Points at **Amok Time (Star Trek: The Original Series)** by Theodore Sturgeon (1967) (name drop).
+  Amok Time is the Star Trek episode in which Spock must fight Captain Kirk, and Dr. McCoy uses a drug to make Kirk appear dead.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** [~0:00, estimate] This comes back: watch what happens when Teal'c (Christopher Judge) returns to the Sodan homeworld in Arthur's Mantle (S09E18). (S09E18: Arthur's Mantle)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** [~13:12, estimate] This comes back: watch what happens when Lt. Colonel Cameron Mitchell (Ben Browder) refers to his Sodan training in Camelot (S09E20). (S09E20: Camelot)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Goofs and errors**
+
+- Lt. Colonel Cameron Mitchell (Ben Browder) describes airborne training at Fort Benning as six weeks. In reality the course is three weeks.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -2619,6 +2817,11 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Last time:** S09E08: Babylon. Offworld, SG-1 is attacked by Jaffa of the Sodan, and Mitchell (Ben Browder) is wounded in a fight with one of them. Thinking that the Jaffa was killed, the other Jaffa take Mitchell back to their village to be trained for a fight to the death.
 - **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S08E18: Threads; S09E02: Avalon Part 2.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E07: Ex Deus Machina; S09E08: Babylon.
+
+**You have seen this before**
+
+- **S06E16: Metamorphosis:** watch Teal'c (Christopher Judge), Lt. Colonel Cameron Mitchell (Ben Browder) and Richard Woolsey (Robert Picardo) argue over what Nirrti did here when another enhanced human turns up in Prototype.
+- **S09E04: The Ties That Bind:** watch what happens when Richard Woolsey (Robert Picardo) refers to the events of this episode in Prototype (S09E09).
 
 **One to watch**
 
@@ -2814,6 +3017,23 @@ At the end, Woolsey apologizes to Daniel, and although Daniel can't forgive him,
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **This comes back** (Khalek study material and the Prior disruptor project) This comes back: watch what happens when SG-1 and Major General Henry Landry (Beau Bridges) discuss the events of this episode in The Fourth Horseman (S09E10). (S09E10: The Fourth Horseman)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Commentary**
+
+- According to the DVD commentary, the bullets fired at the observation window where Richard Woolsey (Robert Picardo) is sitting are actually paintballs filled with vaseline, shot at short distance.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+**Goofs and errors**
+
+- The stated two week Prometheus journey to a Milky Way planet is inconsistent with earlier stated travel times, including three weeks to the Pegasus galaxy in Prometheus Unbound and 18 days for Daedalus to reach Atlantis.
+  Source: Stargate Wiki episode page, Goofs
+
 ### Trivia
 
 - In this episode a second DNA resequencer appears. The device first appeared in the Season Six episode "Metamorphosis" in which it was used by Nirrti to create an advanced human - something which she was not able to do. Anubis proves in this episode that the device is able to do so when used correctly. Lt. Colonel Cameron Mitchell mentions Nirrti's use of the machine, saying it was a "cool file".
@@ -2948,6 +3168,13 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Bra'tac (Tony Amendola), last seen in S09E01: Avalon.
 - **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E06: Beachhead; S09E07: Ex Deus Machina.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E08: Babylon; S09E09: Prototype.
+
+**You have seen this before**
+
+- **S05E03: Ascension:** Orlin returns in The Fourth Horseman (S09E10) to help Stargate Command, this time in the form of a young boy, when the Ori threaten Earth.
+- **S09E05: The Powers That Be:** watch what happens when Dr. Carolyn Lam (Lexa Doig) refers to the events of this episode in The Fourth Horseman (S09E10).
+- **S09E06: Beachhead:** watch what happens when Bra'tac (Tony Amendola) and Gerak (Louis Gossett Jr.) discuss the events of this episode in The Fourth Horseman (S09E10).
+- **S09E09: Prototype:** watch what happens when SG-1 and Major General Henry Landry (Beau Bridges) discuss the events of this episode in The Fourth Horseman (S09E10).
 
 **One to watch**
 
@@ -3121,6 +3348,30 @@ TO BE CONTINUED...
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (Episode title) The title The Fourth Horseman names the fourth rider in Revelation 6, associated with sickness and death over the world. Points at **Book of Revelation** by John of Patmos (95) (title reference).
+  The Book of Revelation is the final book of the New Testament, traditionally attributed to John of Patmos and written in the late first century.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** (Alternate reality account of the plague outbreak) This comes back: watch what happens when an alternate Dr. Janet Fraiser (Teryl Rothery) refers to the events of this episode in Ripple Effect (S09E13). (S09E13: Ripple Effect)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** (Prior plague and cure material) This comes back: watch what happens when Lt. Colonel Samantha Carter (Amanda Tapping) refers to the events of this episode in Crusade (S09E19). (S09E19: Crusade)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Filming locations**
+
+- The restaurant where Lt. Fischer spreads the infection is Elements Cafe at 3855 Henning Drive, Burnaby, British Columbia, across the street from Bridge Studios, where the series was filmed.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+**The real world behind it**
+
+- **Four Horsemen of the Apocalypse:** The Four Horsemen appear in the Book of Revelation, chapter 6, as riders associated with conquest, war, famine and death. The episode title refers to the fourth horseman, Death, in an episode about a spreading plague.
+  Source: Wikipedia
+
 ### Trivia
 
 - Earth scientists have studied Khalek enough to devise a weapon to use against the Priors, who are evolutionarily advanced human beings. The device, developed by Dr. Bill Lee and Lt. Colonel Samantha Carter, is a frequency generator that emits an omni-directional ultrasonic field in fluctuating frequencies. In theory it prevents the Prior from accessing the highly advanced part of his brain that gives him extraordinary abilities. Lee also hopes it will interfere with a Prior's connection to his staff. It has multiple frequency ranges, in case one does not work. It has not yet been tested.
@@ -3250,6 +3501,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 
 - **Last time:** S09E10: The Fourth Horseman. After an SGC officer returns to Earth after unknowingly being infected with the Ancient Plague, the virus quickly spreads throughout the United States. Not wanting the Ori to gain control of the Milky Way Galaxy, Orlin (Cameron Bright) yet again descends to help Carter (Amanda Tapping) find a cure.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E09: Prototype; S09E10: The Fourth Horseman.
+
+**You have seen this before**
+
+- **S05E03: Ascension:** Orlin's return continues in The Fourth Horseman Part 2 (S09E11), where the boy who was once the ascended being who loved Carter keeps working alongside the SGC.
 
 **One to watch**
 
@@ -3402,6 +3657,27 @@ Unfortunately, the effect has taken its toll on Orlin who soon becomes a normal 
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** (Episode title) The title The Fourth Horseman Part 2 continues the reference to the fourth rider in Revelation 6, associated with death and plague. Points at **Book of Revelation** by John of Patmos (95) (title reference).
+  The Book of Revelation is the final book of the New Testament, traditionally attributed to John of Patmos and written in the late first century.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** (Alternate reality account of the plague outbreak) This comes back: watch what happens when an alternate Dr. Janet Fraiser (Teryl Rothery) refers to the events of this episode in Ripple Effect (S09E13). (S09E13: Ripple Effect)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Broadcast**
+
+- The full 60 second title sequence was restored for United States broadcast with this episode. It had already been used in the United Kingdom and the Republic of Ireland from Avalon, Part 2 onward.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+**Home media**
+
+- The Previously on Stargate SG-1 segment is missing from the Region 2 and Region 4 DVDs of this episode.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
 
 ### Trivia
 
@@ -3614,6 +3890,8 @@ The authorities arrest Mitchell, but he's pardoned by Emissary (William Atherton
 
 Teal'c (Christopher Judge) and Dr. Daniel Jackson (Michael Shanks), meanwhile, are searching for clues in Dr. Varrick's records, but are frustrated that parts of it are censored. When Varta reveals the results of the memory scans and suggests the possibility of sending Mitchell back to Earth and covering up the murder, Daniel responds by threatening to prevent an alliance between Earth and Varta's world.
 
+> **This comes back** [~33:18, estimate] This comes back: watch what happens when the Galaran memory technology and Lt. Colonel Cameron Mitchell's (Ben Browder) memories return in Stronghold (S09E14), and when Mitchell refers to the events of this episode there. (S09E14: Stronghold)
+
 **Plot part 2 of 2 · Estimate ~38:20 to ~60:00**
 
 > **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
@@ -3694,6 +3972,15 @@ At the SGC, Mitchell talks with Major General Henry Landry who knows about his p
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **This comes back** [~33:18, estimate] This comes back: watch what happens when the Galaran memory technology and Lt. Colonel Cameron Mitchell's (Ben Browder) memories return in Stronghold (S09E14), and when Mitchell refers to the events of this episode there. (S09E14: Stronghold)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+No production details are documented for this episode in the sources checked: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08.
 
 ### Trivia
 
@@ -3822,6 +4109,23 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Janet Fraiser (Teryl Rothery), last seen in S07E18: Heroes Part 2.
 - **Back again:** Martouf (JR Bourne), last seen in S04E05: Divide and Conquer.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E11: The Fourth Horseman Part 2; S09E12: Collateral Damage.
+
+**You have seen this before**
+
+- **S01E19: There But for the Grace of God:** watch the Quantum Mirror considered, and set aside, when alternate SG-1 teams arrive in Ripple Effect (S09E13).
+- **S02E16: A Matter of Time:** watch for a Lt. Colonel Samantha Carter from an alternate reality referring to this black hole incident in Ripple Effect (S09E13).
+- **S02E22: Out of Mind:** watch for an alternate reality Cameron Mitchell (Ben Browder) referencing this episode in Ripple Effect (S09E13), a sign these events happened in his reality too.
+- **S03E06: Point of View:** the Quantum Mirror is confirmed destroyed on Major General George S. Hammond's (Don S. Davis) order when alternate SG-1 teams start arriving in Ripple Effect (S09E13).
+- **S04E05: Divide and Conquer:** watch for Martouf (JR Bourne) again as a member of an alternate reality SG-1 in Ripple Effect (S09E13).
+- **S05E04: The Fifth Man:** an alternate Teal'c carries the same staff cannon in Ripple Effect (S09E13).
+- **S05E05: Red Sky:** in Ripple Effect (S09E13), a Samantha Carter from an alternate reality refers to the events on K'tau, showing they happened in her reality too.
+- **S07E18: Heroes Part 2:** watch what happens when SG-1 meet a Dr. Janet Fraiser (Teryl Rothery) from an alternate reality in Ripple Effect (S09E13).
+- **S08E11: Gemini:** this is the fourth time Lt. Colonel Samantha Carter (Amanda Tapping) has faced another version of herself, so watch what happens when several more arrive at once in Ripple Effect (S09E13).
+- **S08E16: Reckoning:** watch what happens when a Teal'c (Christopher Judge) from an alternate reality refers to these events in Ripple Effect (S09E13), showing they happened in his reality too.
+- **S08E17: Reckoning Part 2:** watch what happens when a Teal'c (Christopher Judge) from an alternate reality refers to these events in Ripple Effect (S09E13), showing they happened in his reality too.
+- **S08E18: Threads:** watch what happens when a Teal'c (Christopher Judge) from an alternate reality refers to these events in Ripple Effect (S09E13), showing they happened in his reality too.
+- **S09E10: The Fourth Horseman:** watch what happens when an alternate Dr. Janet Fraiser (Teryl Rothery) refers to the events of this episode in Ripple Effect (S09E13).
+- **S09E11: The Fourth Horseman Part 2:** watch what happens when an alternate Dr. Janet Fraiser (Teryl Rothery) refers to the events of this episode in Ripple Effect (S09E13).
 
 **One to watch**
 
@@ -4042,6 +4346,20 @@ Finally, the last team assembles. After Carter, Jackson (Michael Shanks), and Te
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (Opening gate room exchange) Lt. Colonel Cameron Mitchell (Ben Browder) invokes Bizarro while asking why the team did not end up on an alternate version of the planet checking on the other SG-1. Points at **Bizarro (DC Comics)** by Otto Binder (1958) (name drop).
+  Bizarro is a DC Comics character created as an imperfect mirror image of Superman, first appearing in 1958.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **Reference** (Prometheus scene with the alternate SG-1) Lt. Colonel Cameron Mitchell (Ben Browder) notes that the alternate SG-1 members do not have beards, so they are not evil. Points at **Mirror, Mirror (Star Trek: The Original Series)** by Jerome Bixby (1967) (paraphrase).
+  Mirror, Mirror is the Star Trek episode that introduced the mirror universe, in which the alternate Spock has a beard.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+No production details are documented for this episode in the sources checked: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08.
+
 ### Trivia
 
 - This episode was originally entitled "Convergence", but it was changed because it sounded too similar to a Stargate: Atlantis episode entitled "Conversion".
@@ -4176,6 +4494,16 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Ba'al (Cliff Simon), last seen in S09E07: Ex Deus Machina.
 - **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E07: Ex Deus Machina; S09E10: The Fourth Horseman.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E12: Collateral Damage; S09E13: Ripple Effect.
+
+**You have seen this before**
+
+- **S05E02: Threshold:** watch this mission file come up again in Stronghold, when a dying airman's last wish pulls old missions into the room.
+- **S09E01: Avalon:** watch what happens when Major Bryce Ferguson experiences Lt. Colonel Cameron Mitchell's (Ben Browder) memories of this mission in Stronghold (S09E14).
+- **S09E02: Avalon Part 2:** watch what happens when Major Bryce Ferguson experiences Lt. Colonel Cameron Mitchell's (Ben Browder) memories of this mission in Stronghold (S09E14).
+- **S09E03: Origin:** watch what happens when Major Bryce Ferguson experiences Lt. Colonel Cameron Mitchell's (Ben Browder) memories of this mission in Stronghold (S09E14).
+- **S09E05: The Powers That Be:** watch what happens when Major Bryce Ferguson experiences Lt. Colonel Cameron Mitchell's (Ben Browder) memories of this mission in Stronghold (S09E14).
+- **S09E07: Ex Deus Machina:** watch what happens when Major Bryce Ferguson refers to the events of this episode, including the destroyed tower, in Stronghold (S09E14).
+- **S09E12: Collateral Damage:** watch what happens when the Galaran memory technology and Lt. Colonel Cameron Mitchell's (Ben Browder) memories return in Stronghold (S09E14), and when Mitchell refers to the events of this episode there.
 
 **One to watch**
 
@@ -4358,6 +4686,14 @@ On the SGC locker room, Teal'c thanks Mitchell, but he rebuffs the gesture, sayi
   Note: The same Jaffa gestures Mitchell forward onto the ring platform. 'Shel nok' appears in the dictionary only inside the longer phrase 'Kree shac, shel nok' ('Bite me'), which is a different line, so no translation is recorded for this utterance on its own.
   Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
 
+### References and allusions
+
+No references, memes or callbacks are documented for this episode in the sources checked: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08.
+
+### Production and details
+
+No production details are documented for this episode in the sources checked: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08.
+
 ### Trivia
 
 - When Lt. Colonel Cameron Mitchell and Major Bryce Ferguson were in the hospital room the video game they were playing was Killzone on the PlayStation 2.
@@ -4485,6 +4821,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Last time:** S09E14: Stronghold. Ba'al (Cliff Simon) kidnaps and brainwashes members of the Jaffa High Council in a bid to seize control of the Jaffa. Meanwhile, Mitchell (Ben Browder) debates whether to reveal the Stargate program to a dying friend who was once in line for his SG-1 position.
 - **Back again:** Walter Harriman (Gary Jones), last seen in S09E13: Ripple Effect.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E13: Ripple Effect; S09E14: Stronghold.
+
+**You have seen this before**
+
+- **S08E05: Icon:** watch what happens when SG-1 returns to Tegalus in Ethon (S09E15), after the Ori reach the planet.
 
 **One to watch**
 
@@ -4620,6 +4960,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ethon/Transcr
 
 Stargate Command is contacted by Jared Kane (Matthew Bennett) from Tegalus, who reveals to them that his nation, the Rand Protectorate, was given an Ori satellite weapon when they became followers of the Ori. The Caledonian (Chris Robson) Federation, which is engaged in a cold war with Rand, however, refuses to follow the Ori. He tells them what he knows about the weapon and SG-1 agrees to help and they also plan on using the Prometheus to destroy the satellite.
 
+> **This comes back** [~0:00, estimate] This comes back: watch what happens when Major General Henry Landry (Beau Bridges) refers to the events of this episode in Off the Grid (S09E16). (S09E16: Off the Grid)
+
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
 
@@ -4680,6 +5022,8 @@ Eventually, the Prometheus crew are evacuated to the surface of Caledonia while 
 **Plot part 6 of 8 · Estimate ~35:34 to ~44:02**
 
 The satellite strikes Prometheus again, hitting the very center of the ship, splitting it in half. While Pendergast (Barclay Hope) closes his eyes in acceptance of his fate, the ship ultimately explodes, killing him.
+
+> **This comes back** [~35:34, estimate] This comes back: watch what happens when the Prometheus appears again in an alternate reality in The Road Not Taken (S10E13). (S10E13: The Road Not Taken)
 
 As this happens, Mitchell (Ben Browder) and Teal'c (Christopher Judge) who are still in the X-302 can only watch in dismay as the ship is destroyed with Mitchell removing his mask and muttering, "Oh, Hell", obviously stunned at the sight with Teal'c taking off his own mask as well.
 
@@ -4772,6 +5116,18 @@ A while later, Mitchell (Ben Browder) visits Daniel (Michael Shanks) is his offi
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **This comes back** [~0:00, estimate] This comes back: watch what happens when Major General Henry Landry (Beau Bridges) refers to the events of this episode in Off the Grid (S09E16). (S09E16: Off the Grid)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** [~35:34, estimate] This comes back: watch what happens when the Prometheus appears again in an alternate reality in The Road Not Taken (S10E13). (S10E13: The Road Not Taken)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+No production details are documented for this episode in the sources checked: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08.
 
 ### Trivia
 
@@ -4902,6 +5258,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Last time:** S09E15: Ethon. SG-1 and the Prometheus travel to Tegalus to stop the Rand Protectorate from using an Ori-supplied superweapon to destroy their enemies, the Caledonians. But things turn grim when Daniel is captured and the Prometheus is caught in a firefight.
 - **Back again:** Ba'al (Cliff Simon), last seen in S09E14: Stronghold.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E14: Stronghold; S09E15: Ethon.
+
+**You have seen this before**
+
+- **S09E15: Ethon:** watch what happens when Major General Henry Landry (Beau Bridges) refers to the events of this episode in Off the Grid (S09E16).
 
 **One to watch**
 
@@ -5130,6 +5490,14 @@ As SG-1 go their separate ways, Mitchell stares at his gun and remarks that it w
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+No references, memes or callbacks are documented for this episode in the sources checked: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08.
+
+### Production and details
+
+No production details are documented for this episode in the sources checked: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08.
+
 ### Trivia
 
 - In a change from the usual weapons, SG-1 carries Heckler & Koch MP7 submachine guns instead of FN P90 Personal Defense Weapons. On Ba'al's Ha'tak, Lt. Colonel Cameron Mitchell uses a G36K. The latter appears in several other episodes throughout the Stargate franchise from this point on.
@@ -5256,6 +5624,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 
 - **Last time:** S09E16: Off the Grid. The SGC learns that the organization of traders and mercenaries known as the Lucian Alliance is distributing a highly-addictive drug and SG-1 goes to investigate. But the situation becomes complicated when the planet's Stargate disappears, and SG-1 is held responsible.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E15: Ethon; S09E16: Off the Grid.
+
+**You have seen this before**
+
+- **S08E06: Avatar:** the simulation exposes that Teal'c (Christopher Judge) never truly believed the Goa'uld could be defeated when he joined the SGC, so listen for what he tells Lt. Colonel Cameron Mitchell (Ben Browder) about that doubt in The Scourge (S09E17).
 
 **One to watch**
 
@@ -5418,6 +5790,19 @@ Thus SG-1 try to reach the research facility where Carter would be able to send 
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (Closing movie night discussion) Lt. Colonel Cameron Mitchell (Ben Browder) says he has chosen Starship Troopers for SG-1's movie night, after a mission against the insect like R-75. Points at **Starship Troopers** by Paul Verhoeven (1997) (name drop).
+  Starship Troopers is a film about a war between humans and an arachnid alien species, adapted from Robert A. Heinlein's 1959 novel.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Commentary**
+
+- In the DVD commentary, writer Joseph Mallozzi explains that Lt. Colonel Cameron Mitchell (Ben Browder) can recognize Mandarin and learned a retort for use when people talk about him in Mandarin.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
 ### Trivia
 
 - The working title of this episode was "The Blight."
@@ -5548,6 +5933,12 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S09E02: Avalon Part 2; S09E09: Prototype.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E16: Off the Grid; S09E17: The Scourge.
 
+**You have seen this before**
+
+- **S03E21: Crystal Skull:** watch the team reach back to the crystal skull and the giant aliens when Merlin's device phases them out in Arthur's Mantle.
+- **S09E01: Avalon:** watch what happens when SG-1 follows the Holy Grail thread from Dr. Daniel Jackson's (Michael Shanks) Avalon account in Arthur's Mantle (S09E18).
+- **S09E08: Babylon:** watch what happens when Teal'c (Christopher Judge) returns to the Sodan homeworld in Arthur's Mantle (S09E18).
+
 **One to watch**
 
 Rated 7.8 out of 10 on TVMaze.
@@ -5645,6 +6036,8 @@ On Earth at the same time, Daniel (Michael Shanks) has been shifted to the same 
 
 Back in the regular dimension, Dr. Lee is further tinkering with the device and accidentally drains nearly all of its power. Daniel succeeds in restoring himself and Carter, just as they learn the coordinates where Merlin stored his prototype. Unfortunately, Mitchell (Ben Browder), who is on the Sodan homeworld, suddenly becomes tangible. Mitchell loses sight of Volnek (Jarvis W. George), just before Volnek starts throwing him around. Teal'c (Christopher Judge) saves Mitchell, just in time, then gets Volnek to chase them both through the trap, which finally ends Volnek utterly. Thankfully, Mitchell managed to swipe the vital control crystal from Volnek's pocket before the mines detonated, so that the transport device could be repaired.
 
+> **This comes back** [~50:34, estimate] This comes back: watch what happens when SG-1 follows the lead from Merlin's library toward Camelot in Camelot (S09E20). (S09E20: Camelot)
+
 ### Characters
 
 - Cameron Mitchell
@@ -5711,6 +6104,23 @@ Back in the regular dimension, Dr. Lee is further tinkering with the device and 
 ### Goa'uld in this episode
 
 The only alien language in this episode is Ancient, in Merlin's written log on the device; no Goa'uld is spoken.
+
+### References and allusions
+
+- **This comes back** [~50:34, estimate] This comes back: watch what happens when SG-1 follows the lead from Merlin's library toward Camelot in Camelot (S09E20). (S09E20: Camelot)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Goofs and errors**
+
+- Lt. Colonel Samantha Carter (Amanda Tapping) states that M theory has eleven dimensions with the tenth and eleventh described in a way the wiki flags as wrong: in M theory there are nine spatial dimensions, plus time and an extra spatial dimension in the overview theory.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **M theory:** M theory is a framework in theoretical physics that unifies versions of string theory and is usually described as having eleven dimensions in total. The episode uses dimension shifting as the basis for Arthur's Mantle.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -5839,6 +6249,12 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Vala Mal Doran, last seen in S09E06: Beachhead.
 - **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S09E09: Prototype; S09E18: Arthur's Mantle.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E17: The Scourge; S09E18: Arthur's Mantle.
+
+**You have seen this before**
+
+- **S09E02: Avalon Part 2:** watch what happens when Vala Mal Doran (Claudia Black) refers to the events of this mission in Crusade (S09E19).
+- **S09E06: Beachhead:** watch what happens when Vala Mal Doran (Claudia Black) refers to the events of this episode in Crusade (S09E19).
+- **S09E10: The Fourth Horseman:** watch what happens when Lt. Colonel Samantha Carter (Amanda Tapping) refers to the events of this episode in Crusade (S09E19).
 
 **One to watch**
 
@@ -6002,6 +6418,22 @@ After hearing their argument, Landry eventually gives them the go-ahead, and SG-
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (Vala Mal Doran's questions to SG-1 about fatherless conceptions) Teal'c (Christopher Judge) immediately names Darth Vader when Vala Mal Doran (Claudia Black) asks about virginal births or fatherless conceptions in Earth culture. Points at **Star Wars: Episode I - The Phantom Menace** by George Lucas (1999) (name drop).
+  The Phantom Menace is the Star Wars film in which Shmi Skywalker says her son Anakin, the future Darth Vader, had no father.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** (Russian battlecruiser promised in this episode) This comes back: watch what happens when the Russians launch their new battlecruiser in Camelot (S09E20). (S09E20: Camelot)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+**Commentary**
+
+- According to the DVD audio commentary, a major thread of this storyline exists because Claudia Black (Vala Mal Doran) was pregnant at the time.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
 ### Trivia
 
 - All of Vala Mal Doran's voiceovers were filmed, so that the director could pick which parts would be voiceover and which parts would be shown.
@@ -6130,6 +6562,13 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E10: The Fourth Horseman; S09E14: Stronghold.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E18: Arthur's Mantle; S09E19: Crusade.
 
+**You have seen this before**
+
+- **S09E02: Avalon Part 2:** watch what happens when Lt. Colonel Cameron Mitchell (Ben Browder) refers to the events of this mission in Camelot (S09E20).
+- **S09E08: Babylon:** watch what happens when Lt. Colonel Cameron Mitchell (Ben Browder) refers to his Sodan training in Camelot (S09E20).
+- **S09E18: Arthur's Mantle:** watch what happens when SG-1 follows the lead from Merlin's library toward Camelot in Camelot (S09E20).
+- **S09E19: Crusade:** watch what happens when the Russians launch their new battlecruiser in Camelot (S09E20).
+
 **One to watch**
 
 Rated 8.2 out of 10 on TVMaze, a strong score. It is the Season 9 finale.
@@ -6235,6 +6674,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Camelot) at t
 
 arrives at Camelot in search of Merlin's (Matthew Walker) weapon]] SG-1 has traveled to the planet Camelot, which is believed to be the hiding place of Merlin's weapon, despite not knowing precisely what it looks like or does. There, they find a village, complete with a Sword in the stone similar to the one found in the Avalon cave on Earth. Soon they are greeted by the village leader, Meurik (John Noble), and welcomed to Camelot - the once and future home of Arthur and the Knights of the Round Table.
 
+> **Reference** [~0:00, estimate] Camelot described as the once and future home of Arthur. Points at **The Once and Future King** by T. H. White (1958). The Once and Future King is T. H. White's novel retelling the King Arthur story, published in 1958 and the source of the once and future king phrase in modern use.
+
 After some inquiries, during which they learn that Merlin is not remembered fondly in the town, SG-1 discovers that Merlin built a library in Camelot, but that it is protected by a powerful curse: the Black Knight (Nicholas Harrison), which SG-1 assumes is a holographic guardian similar to the one located in the Avalon cave.
 
 > **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
@@ -6271,6 +6712,8 @@ Supergate]] A large Jaffa fleet has already assembled at the Supergate by the ti
 Meanwhile, Teal'c flies an unmarked Tel'tak into Lucian Alliance territory, where he is captured and brought before Netan (Eric Steinberg). Teal'c implores Netan for assistance, but Netan would rather have Teal'c killed. However, after Teal'c overpowers his guards, takes one of their weapons and makes a point of not killing Netan, the Lucian Alliance leader reconsiders his request.
 
 In Camelot, Daniel and Mitchell search through the treasure for a stone pendant that Daniel believes to be Merlin's weapon, eventually being greeted by the villagers. Meurik (John Noble) identifies the pendant they seek as the Sangraal - the Holy Grail, in search of which Arthur departed the world long ago. He says there is no need to worry, however: since Valencia's pulling the sword from the stone, in his view, is a sign that Arthur will soon return. Daniel attempts to convince the villagers that nothing supernatural is at work here, but he and Mitchell are then beamed up by the Korolev (Oleg Palme) in the midst of Daniel's argument.
+
+> **This comes back** [~38:39, estimate] This comes back: watch what happens when the cliffhanger from this episode continues in Flesh and Blood (S10E01). (S10E01: Flesh and Blood)
 
 **Plot part 4 of 6 · Estimate ~44:16 to ~52:08**
 
@@ -6373,6 +6816,19 @@ Meanwhile, on board one of the Ori warships, Vala Mal Doran (Claudia Black) is s
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** [~0:00, estimate] Camelot described as the once and future home of Arthur. Points at **The Once and Future King** by T. H. White (1958) (paraphrase).
+  The Once and Future King is T. H. White's novel retelling the King Arthur story, published in 1958 and the source of the once and future king phrase in modern use.
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+- **This comes back** [~38:39, estimate] This comes back: watch what happens when the cliffhanger from this episode continues in Flesh and Blood (S10E01). (S10E01: Flesh and Blood)
+  Source: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08
+
+### Production and details
+
+No production details are documented for this episode in the sources checked: Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08.
 
 ### Trivia
 

@@ -49,6 +49,10 @@ Season 10 starts here. This is where the story had reached by the end of Season 
 - **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S09E18: Arthur's Mantle; S09E19: Crusade.
 - **Open thread:** The Ori Arc. Earlier chapters: S09E19: Crusade; S09E20: Camelot.
 
+**You have seen this before**
+
+- **S09E20: Camelot:** watch what happens when the cliffhanger from this episode continues in Flesh and Blood (S10E01).
+
 **One to watch**
 
 - First appearance. One to watch: Adria is in 5 more episodes after this one.
@@ -279,6 +283,28 @@ As SG-1 recuperates and discuss Adria, the Ori have complete superiority in the 
 ### Goa'uld in this episode
 
 The only non-English speech is the Prior's Latin-form Ori scripture at Adria's birth, translated on screen; no Goa'uld is spoken.
+
+### References and allusions
+
+No references, memes or callbacks are documented for this episode in the sources checked: Stargate Wiki episode page (Notes, Trivia, Goofs), read 8 December 2026; Repo export trivia field for S10E01, read 8 December 2026.
+
+### Production and details
+
+**Broadcast**
+
+- Beau Bridges (Major General Henry Landry), Robert Picardo (Richard Woolsey) and Gary Jones (CMSgt. Walter Harriman) all also guest starred in the Stargate: Atlantis episode No Man's Land, which was originally broadcast on the same day, July 14, 2006.
+  Source: Stargate Wiki episode page, Notes
+- This episode is Claudia Black's (Vala Mal Doran) first appearance as a series regular and her first appearance in the opening credits, after guest appearances in Prometheus Unbound and across Season 9.
+  Source: Stargate Wiki episode page, Notes
+- This is Gary Jones' (CMSgt. Walter Harriman) 100th episode of the series.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- During Lt. Colonel Cameron Mitchell's (Ben Browder) rescue of Lt. Colonel Samantha Carter (Amanda Tapping), the schematic shown on the display is of a BC-303, even though the Odyssey is a BC-304.
+  Source: Stargate Wiki episode page, Goofs
+- When Colonel Paul Emerson (Matthew Glave) and Mitchell are debriefing while walking down a corridor on the Odyssey, Emerson is called to the bridge, and as the two men walk off, the plywood backs of the set are briefly visible.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -566,6 +592,36 @@ The episode shifts back to Earth, where all of the team members seem to be perfe
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (Vala crams for her psychiatric evaluation at Stargate Command) Studying for her psychiatric evaluation, Vala Mal Doran (Claudia Black) reads out a question about a tortoise lying on its back in the hot sun and answers, "Because you are also a tortoise." Points at **Blade Runner** by Ridley Scott (1982) (paraphrase).
+  Blade Runner is a science fiction film about a detective hunting rogue androids called replicants. Its Voight-Kampff test uses empathy based questions, including one about a tortoise stranded in a desert, to tell replicants from humans.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (Briefing at Stargate Command, Jackson connects Sir Gawain to Vagonbrei) When Dr. Daniel Jackson (Michael Shanks) names Sir Gawain among the Knights of the Round Table, Lt. Colonel Cameron Mitchell (Ben Browder) asks, "Wasn't he one of the Knights who say Ni?" Points at **Monty Python and the Holy Grail** by Monty Python (1975) (direct quote).
+  Monty Python and the Holy Grail is the comedy troupe's Arthurian film, in which the Knights Who Say Ni demand a shrubbery from King Arthur and his knights.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** The episode title names Morpheus, the ancient Greek god of sleep and dreams. Points at **Morpheus, Greek god of sleep and dreams** by Ancient Greek tradition (title reference).
+  Morpheus is the god of sleep and dreams in Greek mythology, a fitting namesake for an episode about a parasite that kills its victims once they fall asleep.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (Stargate Command, Mitchell on his film viewing) Lt. Colonel Cameron Mitchell (Ben Browder) states that he regretted watching Deuce Bigalow: European Gigolo almost immediately. Points at **Deuce Bigalow: European Gigolo** by Mike Bigelow (2005) (name drop).
+  Deuce Bigalow: European Gigolo is a comedy sequel about a former male escort working in Europe.
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- Robert Picardo (Richard Woolsey) also guest starred in the Stargate: Atlantis episode Misbegotten, which was originally broadcast on the same day, July 21, 2006.
+  Source: Stargate Wiki episode page, Notes
+
+**The real world behind it**
+
+- **Klinefelter syndrome:** Klinefelter syndrome is a genetic condition in which a person has two X chromosomes along with a Y chromosome. It is associated with infertility and reduced sexual characteristics.
+  Source: Wikipedia
+
 ### Trivia
 
 - At the beginning of the episode, when SG-1 is walking into the corridor from the gate room, a technician can be seen wheeling the Replicator disruptor created by Colonel Jack O'Neill in "New Order, Part 2" on a cart.
@@ -845,6 +901,8 @@ Suddenly, on Teal'c's end, the Stargate emits a blast of energy and then the mat
 
 Meanwhile, Morgan (Sarah Strange) is persuaded by Daniel (Michael Shanks) to tell the group which planet they must go to and thus find Merlin's (Matthew Walker) weapon. However, just as she begins to mention something important about the weapon ("Merlin's weapon is not..."), she is stopped at the last moment by the Others. After the confrontation, Daniel comes to the realization that the SGC and their allies cannot expect any assistance from the Ascended.
 
+> **This comes back** [~56:21, estimate] This comes back: watch what happens when Dr. Daniel Jackson (Michael Shanks) and SG-1 return to Morgan Le Fay's interrupted words in The Quest (S10E10). (S10E10: The Quest)
+
 ### Characters
 
 - Cameron Mitchell
@@ -918,6 +976,46 @@ Meanwhile, Morgan (Sarah Strange) is persuaded by Daniel (Michael Shanks) to tel
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **This comes back** [~56:21, estimate] This comes back: watch what happens when Dr. Daniel Jackson (Michael Shanks) and SG-1 return to Morgan Le Fay's interrupted words in The Quest (S10E10). (S10E10: The Quest)
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- This episode is an SG-1 and Stargate: Atlantis crossover, featuring five characters from Atlantis, with variations of the Stargate: Atlantis theme heard throughout the episode.
+  Source: Stargate Wiki episode page, Notes
+- This is the only Stargate SG-1 episode to involve the Wraith, the main antagonists of Stargate: Atlantis, and the only appearance of the city of Atlantis outside Stargate: Atlantis.
+  Source: Stargate Wiki episode page, Notes
+- Joe Flanigan (Lt. Colonel John Sheppard), David Hewlett (Dr. Rodney McKay), Torri Higginson (Dr. Elizabeth Weir), David Nykl (Dr. Radek Zelenka) and Chuck Campbell (Chuck) all also appeared in the Stargate: Atlantis episode Irresistible, originally broadcast on the same day, July 28, 2006.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- The Stargate the Odyssey releases carries Earth's point of origin, and its ring pattern has only 6 unique glyphs, which repeat over and over.
+  Source: Stargate Wiki episode page, Goofs
+- The individual pieces of the Supergate are too big to fit through a standard Stargate.
+  Source: Stargate Wiki episode page, Goofs
+- As the Odyssey approaches Atlantis at the start of the episode, the superstructure at the ship's rear is on the right side of the ship instead of the left, where it actually resides.
+  Source: Stargate Wiki episode page, Goofs
+- When Atlantis turns off the gate after contacting Earth, what is shown is the Stargate shield turning off while the gate is not active at all.
+  Source: Stargate Wiki episode page, Goofs
+- When the Odyssey and Teal'c's Al'kesh communicate near the black hole, the audio transmissions are slowed down on both ends, when only the ship farther away would hear a slowed transmission and the closer ship would hear a faster one.
+  Source: Stargate Wiki episode page, Goofs
+- The accretion disc would not go down into the black hole as depicted: there is no up or down in space, and the mass would spiral on the same plane towards the centre.
+  Source: Stargate Wiki episode page, Goofs
+- Slingshotting around the black hole does not work as shown: orbiting a central mass moves a ship from one side to the opposite in all three directions, so the ships would have to pass through the accretion disc.
+  Source: Stargate Wiki episode page, Goofs
+- When Dr. Elizabeth Weir (Torri Higginson) dials Earth to have Stargate Command warn the Odyssey about the approaching Wraith Hive ship, there is no visible event horizon reflection in the window, even though flashing blue lights and lit chevrons indicate the gate is on.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Accretion disk:** An accretion disk is a structure of material spiralling in orbit around a massive central body, such as a black hole. Dr. Rodney McKay (David Hewlett) explains the term in the episode, noting that the visible disk is matter trapped in the gravity well and not the black hole itself.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -1132,6 +1230,8 @@ Realizing that Ba'al's clones might turn over the location of the Sangraal to th
 
 Ba'al forces Carter to download the list of all gate addresses in the SGC computer - including the addresses of Ancient worlds that was installed by Colonel Jack O'Neill when he had the information from the Ancient Repository of knowledge in his brain. While Dr. Bill Lee (Bill Dow) and MSgt. Sylvester Siler (Dan Shea) attempt to pump Symbiote poison into the ventilation system, Mitchell (Ben Browder), Teal'c and Vala (Claudia Black) lead teams to corner the clones. Unfortunately, the clones use their combined locator beacons to overcome the SGC's jamming signals and beam out of the SGC to a Tel'tak in orbit.
 
+> **This comes back** [~40:00, estimate] This comes back: watch what happens when SG-1 next crosses paths with the Ba'al clones (Cliff Simon) who beamed out of Stargate Command, in Dominion (S10E19). (S10E19: Dominion)
+
 After learning that Baal's plan worked only because of Barrett, they question him, believing and soon confirming he has been the victim of brainwashing by The Trust. He is taken into custody. Carter apologizes for giving Baal the list of Stargate addresses, but Landry says that she did the right thing.
 
 ### Characters
@@ -1200,6 +1300,39 @@ After learning that Baal's plan worked only because of Barrett, they question hi
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** (Mitchell escorts a captured Ba'al clone through the transportation rings) Grabbing a captured Ba'al clone, Lt. Colonel Cameron Mitchell (Ben Browder) says, "Let's go, Spartacus." Points at **Spartacus** by Stanley Kubrick (1960) (name drop).
+  Spartacus is the epic film about a slave revolt against Rome. In its famous climax, Spartacus's captured men each claim "I'm Spartacus" to protect their leader, the same move every Ba'al clone makes when each insists he is the real Ba'al.
+  Source: Stargate Wiki episode page, Notes
+
+- **This comes back** [~40:00, estimate] This comes back: watch what happens when SG-1 next crosses paths with the Ba'al clones (Cliff Simon) who beamed out of Stargate Command, in Dominion (S10E19). (S10E19: Dominion)
+  Source: Stargate Wiki Dominion episode page, Notes, counting the Ba'als beamed out of Stargate Command in Insiders
+
+### Production and details
+
+**Goofs and errors**
+
+- Carter and Mitchell say a routine gate trip took 3.2 seconds, but Carter established in Ripple Effect that a normal trip takes about 0.3 seconds on average, and the 3.4 second case she described there involved ripple effects.
+  Source: Stargate Wiki episode page, Goofs
+- At the 32 minute mark, Ba'al number 6 walks down a corridor towards Teal'c (Christopher Judge) alone, but after a cut to Teal'c and back, another clone is behind him, and that clone disappears in the next shot.
+  Source: Stargate Wiki episode page, Goofs
+- Despite each Ba'al carrying a symbiote that could change hosts, none of the Ba'als leaves his host to implant himself into Carter or another member of the SGC to obtain critical information.
+  Source: Stargate Wiki episode page, Goofs
+- Shortly before Ba'al and his clones beam aboard the Tel'tak, the face of Cliff Simon's (Ba'al) stand-in can be seen on Ba'al number 4, and the same is true for Ba'al number 5 in a wide shot at the 33 minute mark.
+  Source: Stargate Wiki episode page, Goofs
+- At the beginning of the episode, a hand belonging to a possible crew member can be seen correcting the empty chair beside Claudia Black (Vala Mal Doran).
+  Source: Stargate Wiki episode page, Goofs
+- While 16 Ba'als beam up from Stargate Command, only 13 are visible when they beam into the Tel'tak.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **CODIS and DNA markers:** CODIS is the United States DNA database system used to make positive identifications by comparing DNA markers. Dr. Sheffield tells Lt. Colonel Samantha Carter (Amanda Tapping) that all 13 DNA markers are identical across the Ba'al clones, matching the marker set used for a CODIS identification.
+  Source: Wikipedia
+- **Air Force Space Badge:** The Air Force Space Badge, colloquially known as space wings, is a United States Air Force qualification badge. This episode marks its introduction, seen on the uniform of Major General Henry Landry (Beau Bridges).
+  Source: Wikipedia
 
 ### Trivia
 
@@ -1542,6 +1675,30 @@ The next day Teal'c (Christopher Judge), Vala, Carter, and Mitchell play poker i
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (The creature hunt in the woods near the cabin in Minnesota) After Major General Henry Landry (Beau Bridges) says the last thing they need is for the hunt to turn into the O.K. Corral, Lt. Colonel Cameron Mitchell (Ben Browder) adds, "Or a vice presidential bird hunt." Points at **The Dick Cheney quail hunting incident** by Dick Cheney (2006) (paraphrase).
+  On February 11, 2006, six months before this episode aired, Vice President Dick Cheney accidentally shot his companion Harry Whittington while hunting quail in Texas. The incident was widely reported and widely joked about.
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Goofs and errors**
+
+- Landry tells Mitchell that Teal'c (Christopher Judge) and Vala Mal Doran (Claudia Black) are with SG-3 and SG-5, but Carter sent them with SG-3 and SG-25.
+  Source: Stargate Wiki episode page, Goofs
+- When SG-1, Colonel Albert Reynolds (Eric Breker) and Landry head into the forest, SG-1 are clearly not wearing their shoulder patches, apparently because they are in public on Earth, but when they fire on the first beast the patches suddenly appear on their uniforms.
+  Source: Stargate Wiki episode page, Goofs
+- At 19:36 the Zat'nik'tel blast from Teal'c stops the black parasite in mid air and knocks it back to the ground. Other Zat displays show no kinetic element, so the blast should have stunned the creature without cancelling its forward momentum.
+  Source: Stargate Wiki episode page, Goofs
+- Colorado license plates show up on Sheriff Wade Stokes' (John Murphy) truck and several other vehicles even though the episode is set in Minnesota.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Fulvous whistling duck:** Major General Henry Landry (Beau Bridges) hopes to see a fulvous whistling duck while birdwatching and claims the species is endangered. In reality, all eight whistling duck species inhabit tropical and subtropical areas and would not be found in Minnesota, and the only endangered one is the West Indian whistling duck, not the fulvous.
+  Source: Wikipedia
+
 ### Trivia
 
 - When Lt. Colonel Cameron Mitchell quips about not wanting a Vice Presidential bird hunt, he is referring to an where then Vice President Dick Cheney accidentally shot his companion while hunting quail in Texas. The incident happened on February 11, 2006, 6 months before this episode aired.
@@ -1676,6 +1833,13 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** George Hammond (Don S. Davis), last seen in S09E11: The Fourth Horseman Part 2.
 - **Open thread:** The Ori Arc. Earlier chapters: S10E04: Insiders; S10E05: Uninvited.
 
+**You have seen this before**
+
+- **S02E21: 1969:** watch for the joke Jackson, Carter and Teal'c make about O'Neill's time in 1969 in 200 (S10E06). The wiki notes the comments were made in jest.
+- **S04E11: Point of No Return:** watch for Martin Lloyd (Willie Garson) and his show within the show again in 200 (S10E06), the series' 200th episode.
+- **S05E12: Wormhole X-Treme!:** in 200 (S10E06), Martin Lloyd returns, now writing a Wormhole X-Treme! television film, and SG-1 are pulled back into his world.
+- **S05E16: Last Stand:** the Tel'tak crash from this episode is reused as footage for the Wizard of Oz sequence in 200 (S10E06).
+
 **One to watch**
 
 Rated 7 out of 10 on TVMaze.
@@ -1729,6 +1893,10 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/200/Transcrip
 
 Martin Lloyd (Willie Garson) returns to Stargate Command looking for assistance from SG-1 with his feature film script. The team is reluctant, especially Lt. Colonel Cameron Mitchell (Ben Browder), who is excited about his next off-world mission which marks his 200th trip through an event horizon. However, when technical glitches prevent the team from gating off-world, they are stuck in the briefing room under the orders of Major General Henry Landry, because The Pentagon believes a successful science fiction film about intergalactic wormhole travel will serve as a good cover story to keep the Stargate Program a secret.
 
+> **Reference** [~0:00, estimate] Dr. Daniel Jackson (Michael Shanks) asks who would make a movie out of a series that only lasted three episodes, and Teal'c (Christopher Judge) replies that it had strong DVD sales. Martin Lloyd (Willie Garson) also threatens to take the movie to another studio and insists it will not reuse footage from the series. Points at **Firefly** by Joss Whedon (2002). Firefly was cancelled after 11 aired episodes, but strong DVD sales led to the feature film Serenity, which Joss Whedon moved from Fox to Universal to make.
+
+> **Reference** [~0:00, estimate] In Martin Lloyd's (Willie Garson) pretend episode, the never before seen Furlings appear as four foot tall koala like beings with high pitched voices, living in a village similar to the Ewoks in Star Wars. Their look came from a joke photoshop session by art director James CD Robbins. Points at **Star Wars** by George Lucas (1977). Star Wars is George Lucas's space opera. Its Ewoks are small bear like inhabitants of the forest moon of Endor, introduced in Return of the Jedi, and the wiki compares the Furlings' village to theirs.
+
 > **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
 
 
@@ -1736,6 +1904,18 @@ Martin Lloyd (Willie Garson) returns to Stargate Command looking for assistance 
 
 
 The notes session, however, quickly devolves into the team members pitching their own versions of a successful sci-fi film, including: a zombie invasion (from Mitchell); a previously unseen mission where Colonel Jack O'Neill (Richard Dean Anderson) became invisible (from Lt. Colonel Samantha Carter (Amanda Tapping)); "tributes" to The Wizard of Oz and Farscape (from Vala Mal Doran (Claudia Black)); and Teal'c as a private investigator (from Teal'c himself). Additionally featured are a vignette of the team's mental image of a "younger and edgier" SG-1 (sparked by the studio's suggestion to replace the original Wormhole (Peter DeLuise) X-Treme! cast), a suggested scene by Martin that turns out to be both scientifically inaccurate and highly derivative of Star Trek, a version of the original movie where all the characters are marionettes, and even an imagined wedding that features the return of Major General Jack O'Neill. Also, there's a hint that O'Neill could have been Mitchell's father, as SG-1 had traveled back in time to 1969 in "1969", but it turns out to be just a joke. However, the planning session is all for naught, since the studio ultimately decides to cancel the movie in favor of renewing the series.
+
+> **Reference** [~15:32, estimate] Vala Mal Doran (Claudia Black) pitches the Wizard of Oz story with herself as Dorothy, Lt. Colonel Samantha Carter (Amanda Tapping) as the Good Witch of the North, Lt. Colonel Cameron Mitchell (Ben Browder) as the Scarecrow, Dr. Daniel Jackson (Michael Shanks) as the Cowardly Lion, Teal'c (Christopher Judge) as the Tin Man and Major General Henry Landry (Beau Bridges) as the Great and Powerful Oz. The writers based the sequence on a fan painting hanging in their office. Points at **The Wizard of Oz** by Victor Fleming (1939). The Wizard of Oz is the classic film of Dorothy's journey through Oz with the Scarecrow, the Tin Man and the Cowardly Lion. The wiki notes the film has been referenced in Stargate SG-1 many times since Season 1.
+
+> **Reference** [~15:32, estimate] Vala Mal Doran's (Claudia Black) pitch becomes a full Farscape parody: Claudia Black reprises her former role of Aeryn Sun, Lt. Colonel Samantha Carter (Amanda Tapping) plays Chiana, Teal'c (Christopher Judge) plays Ka D'Argo, Thor plays Rygel, and the sequence parodies the show's invented swearwords, with Ben Browder (Lt. Colonel Cameron Mitchell) putting on a heavy Australian accent. Points at **Farscape** by Rockne S. O'Bannon (1999). Farscape is the science fiction series that starred Ben Browder as John Crichton and Claudia Black as Aeryn Sun, filmed in Australia and known for its invented swearwords such as frell and hazmot.
+
+> **Reference** [~15:32, estimate] Martin Lloyd's (Willie Garson) suggested scene plays as an obvious Star Trek parody, shot on the Daedalus class bridge set in Star Trek style color coded uniforms, with the original series Enterprise engine room shown as a still, manned by series co-creator Brad Wright as a Scottish engineer, and Mitchell ordering Carter to reverse the polarity. Points at **Star Trek** by Gene Roddenberry (1966). Star Trek is Roddenberry's space exploration franchise. The parody borrows the bridge format of the original series and the uniforms of Star Trek: The Motion Picture, with Mitchell as a Kirk figure, Carter with an Uhura style earpiece, Jackson doing Spock's eyebrow and McCoy's speech patterns, and Teal'c at a Worf style weapons console in a Khan style open uniform.
+
+> **Reference** [~15:32, estimate] Trying to write down Lt. Colonel Samantha Carter's (Amanda Tapping) technobabble, Martin Lloyd (Willie Garson) mentions a flux capacitor, apparently mishearing her mention of the Gate's capacitors. Points at **Back to the Future** by Robert Zemeckis (1985). Back to the Future is the time travel film whose DeLorean time machine runs on a flux capacitor, a phrase that has become the standard shorthand for invented time travel technology.
+
+> **Reference** [~15:32, estimate] Lt. Colonel Cameron Mitchell (Ben Browder) suggests a Supermarionation version of the film, and the episode replays the plot of the original Stargate film with marionette versions of SG-1, ending with the puppets collapsing as their strings are cut when the Stargate shuts down. Points at **Team America: World Police** by Trey Parker (2004). Team America: World Police is a feature film performed entirely with marionettes in the Supermarionation style. Its puppets were made by the Chiodo Bros, who also made the puppets for this sequence, at about 25,000 US dollars per puppet according to Robert C. Cooper.
+
+> **Reference** [~15:32, estimate] Teal'c (Christopher Judge) pitches himself as a private investigator in a fake trailer for Teal'c P.I., announced by Isaac Hayes, who previously played Tolok on the series. Points at **Shaft** by Gordon Parks (1971). Shaft is the 1971 film about Black private detective John Shaft. Isaac Hayes wrote and recorded its theme, and Hayes provides the voice over for the Teal'c P.I. trailer.
 
 SG-1, Jack, General Landry and Harriman (Gary Jones) all later head through the Stargate to P2C-106 with Cameron believing that they're going on a mission when in actuality, there's a party being for him to celebrate his 200th trip through the Stargate.
 
@@ -1827,6 +2007,96 @@ At the end of the episode, the focus shifts ten years into the future into the y
 ### Goa'uld in this episode
 
 The only alien speech is untransliterated Furling chatter in the opening pitch sequence; no Goa'uld is spoken.
+
+### References and allusions
+
+- **Reference** [~15:32, estimate] Vala Mal Doran (Claudia Black) pitches the Wizard of Oz story with herself as Dorothy, Lt. Colonel Samantha Carter (Amanda Tapping) as the Good Witch of the North, Lt. Colonel Cameron Mitchell (Ben Browder) as the Scarecrow, Dr. Daniel Jackson (Michael Shanks) as the Cowardly Lion, Teal'c (Christopher Judge) as the Tin Man and Major General Henry Landry (Beau Bridges) as the Great and Powerful Oz. The writers based the sequence on a fan painting hanging in their office. Points at **The Wizard of Oz** by Victor Fleming (1939) (homage).
+  The Wizard of Oz is the classic film of Dorothy's journey through Oz with the Scarecrow, the Tin Man and the Cowardly Lion. The wiki notes the film has been referenced in Stargate SG-1 many times since Season 1.
+  Source: Stargate Wiki episode page, In-jokes and References (Wizard of Oz)
+
+- **Reference** [~15:32, estimate] Vala Mal Doran's (Claudia Black) pitch becomes a full Farscape parody: Claudia Black reprises her former role of Aeryn Sun, Lt. Colonel Samantha Carter (Amanda Tapping) plays Chiana, Teal'c (Christopher Judge) plays Ka D'Argo, Thor plays Rygel, and the sequence parodies the show's invented swearwords, with Ben Browder (Lt. Colonel Cameron Mitchell) putting on a heavy Australian accent. Points at **Farscape** by Rockne S. O'Bannon (1999) (homage).
+  Farscape is the science fiction series that starred Ben Browder as John Crichton and Claudia Black as Aeryn Sun, filmed in Australia and known for its invented swearwords such as frell and hazmot.
+  Source: Stargate Wiki episode page, In-jokes and References (Farscape parody)
+
+- **Reference** [~15:32, estimate] Martin Lloyd's (Willie Garson) suggested scene plays as an obvious Star Trek parody, shot on the Daedalus class bridge set in Star Trek style color coded uniforms, with the original series Enterprise engine room shown as a still, manned by series co-creator Brad Wright as a Scottish engineer, and Mitchell ordering Carter to reverse the polarity. Points at **Star Trek** by Gene Roddenberry (1966) (homage).
+  Star Trek is Roddenberry's space exploration franchise. The parody borrows the bridge format of the original series and the uniforms of Star Trek: The Motion Picture, with Mitchell as a Kirk figure, Carter with an Uhura style earpiece, Jackson doing Spock's eyebrow and McCoy's speech patterns, and Teal'c at a Worf style weapons console in a Khan style open uniform.
+  Source: Stargate Wiki episode page, In-jokes and References (Star Trek parody)
+
+- **Reference** [~0:00, estimate] Dr. Daniel Jackson (Michael Shanks) asks who would make a movie out of a series that only lasted three episodes, and Teal'c (Christopher Judge) replies that it had strong DVD sales. Martin Lloyd (Willie Garson) also threatens to take the movie to another studio and insists it will not reuse footage from the series. Points at **Firefly** by Joss Whedon (2002) (paraphrase).
+  Firefly was cancelled after 11 aired episodes, but strong DVD sales led to the feature film Serenity, which Joss Whedon moved from Fox to Universal to make.
+  Source: Stargate Wiki episode page, In-jokes and References (Precredits sequence)
+
+- **Reference** [~15:32, estimate] Trying to write down Lt. Colonel Samantha Carter's (Amanda Tapping) technobabble, Martin Lloyd (Willie Garson) mentions a flux capacitor, apparently mishearing her mention of the Gate's capacitors. Points at **Back to the Future** by Robert Zemeckis (1985) (name drop).
+  Back to the Future is the time travel film whose DeLorean time machine runs on a flux capacitor, a phrase that has become the standard shorthand for invented time travel technology.
+  Source: Stargate Wiki episode page, In-jokes and References (Cameron's 200th)
+
+- **Reference** (Briefing room, after Martin Lloyd explains hanging a lantern on a plot point) Asked where they were in the script, Teal'c (Christopher Judge) replies, "Scene 24." Points at **Monty Python and the Holy Grail** by Monty Python (1975) (paraphrase).
+  Monty Python and the Holy Grail is the troupe's Arthurian comedy. Its scenes are numbered in the script, and Scene 24 is one of its best known structural jokes.
+  Source: Stargate Wiki episode page, In-jokes and References (Broken Stargate)
+
+- **Reference** [~15:32, estimate] Lt. Colonel Cameron Mitchell (Ben Browder) suggests a Supermarionation version of the film, and the episode replays the plot of the original Stargate film with marionette versions of SG-1, ending with the puppets collapsing as their strings are cut when the Stargate shuts down. Points at **Team America: World Police** by Trey Parker (2004) (homage).
+  Team America: World Police is a feature film performed entirely with marionettes in the Supermarionation style. Its puppets were made by the Chiodo Bros, who also made the puppets for this sequence, at about 25,000 US dollars per puppet according to Robert C. Cooper.
+  Source: Stargate Wiki episode page, In-jokes and References (Puppet sequence)
+
+- **Reference** (Briefing room, after the puppet sequence pitch) Doubting a whole movie made with puppets, Martin Lloyd (Willie Garson) mentions jumping the shark. Points at **Happy Days** by Garry Marshall (1974) (name drop).
+  Jumping the shark takes its name from a Happy Days episode in which Fonzie water skis over a shark. The phrase is now used for the moment a show passes its creative peak.
+  Source: Stargate Wiki episode page, In-jokes and References (Puppet sequence)
+
+- **Reference** [~15:32, estimate] Teal'c (Christopher Judge) pitches himself as a private investigator in a fake trailer for Teal'c P.I., announced by Isaac Hayes, who previously played Tolok on the series. Points at **Shaft** by Gordon Parks (1971) (homage).
+  Shaft is the 1971 film about Black private detective John Shaft. Isaac Hayes wrote and recorded its theme, and Hayes provides the voice over for the Teal'c P.I. trailer.
+  Source: Stargate Wiki episode page, In-jokes and References (Teal'c P.I.)
+
+- **Reference** (Briefing room, leading into the Farscape parody) Vala Mal Doran (Claudia Black) suggests another film idea, which Martin Lloyd (Willie Garson) recognizes as Gilligan's Island, and he advises her that if she is going to rip something off, it should be something more obscure. Points at **Gilligan's Island** by Sherwood Schwartz (1964) (paraphrase).
+  Gilligan's Island is the sitcom about seven castaways stranded on an uncharted island after a three hour tour.
+  Source: Stargate Wiki episode page, In-jokes and References (Farscape parody)
+
+- **Reference** (Briefing room, the 1969 mission discussion) Told the team's joke theory that Major General Jack O'Neill (Richard Dean Anderson) fathered him during the 1969 mission, Lt. Colonel Cameron Mitchell (Ben Browder) refuses to believe it and says he is getting punk'd. Points at **Punk'd** by Ashton Kutcher (2003) (name drop).
+  Punk'd is the hidden camera television show in which Ashton Kutcher played elaborate practical jokes on celebrities.
+  Source: Stargate Wiki episode page, In-jokes and References (1969 mission)
+
+- **Reference** (The Star Trek parody sequence) During the Star Trek parody, when Lt. Colonel Samantha Carter (Amanda Tapping) is asked to reverse the polarity, she blinks with a boing, boing sound effect. Points at **Bewitched** by Sol Saks (1964) (visual gag).
+  Bewitched is the sitcom in which Samantha Stephens, played by Elizabeth Montgomery, works magic with a nose twitch accompanied by a boing sound effect. The wiki also notes a nod to I Dream of Jeannie, whose title character blinks to perform magic.
+  Source: Stargate Wiki episode page, In-jokes and References (Star Trek parody)
+
+- **Reference** [~0:00, estimate] In Martin Lloyd's (Willie Garson) pretend episode, the never before seen Furlings appear as four foot tall koala like beings with high pitched voices, living in a village similar to the Ewoks in Star Wars. Their look came from a joke photoshop session by art director James CD Robbins. Points at **Star Wars** by George Lucas (1977) (visual gag).
+  Star Wars is George Lucas's space opera. Its Ewoks are small bear like inhabitants of the forest moon of Endor, introduced in Return of the Jedi, and the wiki compares the Furlings' village to theirs.
+  Source: Stargate Wiki episode page, In-jokes and References (Precredits sequence)
+
+### Production and details
+
+**Filming locations**
+
+- The Wizard of Oz fantasy sequence, in which Vala Mal Doran (Claudia Black) imagines herself deciding to become a regular part of something, was filmed in the Atlantis gateroom.
+  Source: Stargate Wiki episode page, In-jokes and References
+- The Farscape parody sequence was filmed on the Stargate: Atlantis Wraith set.
+  Source: Stargate Wiki episode page, In-jokes and References
+- For the puppet sequence, director Martin Wood filmed the scenes with real actors first, and the puppets were then filmed against those background plates in front of green screens in Los Angeles.
+  Source: Stargate Wiki episode page, In-jokes and References
+
+**Broadcast**
+
+- The episode is named for being the 200th episode of Stargate SG-1, and it marks the first appearance of Major General Jack O'Neill (Richard Dean Anderson) since Origin at the beginning of Season 9. On Hulu it was given the alternate title Remember When.
+  Source: Stargate Wiki episode page, Notes
+- The episode was preceded by the hour long promotional documentary Sci Fi Inside: Stargate SG-1 200th Episode on the Sci Fi Channel, a look back at the previous 9 seasons with interviews with all the original regular cast except Don S. Davis (Lt. General George S. Hammond).
+  Source: Stargate Wiki episode page, Notes
+- This is the only episode of the entire series without the opening credits: the acting and writing credits were run during the Wormhole X-Treme! interview sequence instead.
+  Source: Stargate Wiki episode page, Notes
+- According to GateWorld, the Sci Fi Channel announced that it would not renew Stargate SG-1 for the coming year the day after this episode aired, while the cast and crew were celebrating the episode's airing.
+  Source: Stargate Wiki episode page, Notes, citing GateWorld
+- The episode was nominated for the Hugo Award for Best Dramatic Presentation, Short Form, and director Martin Wood was nominated for the SFX Award for Best TV Episode.
+  Source: Stargate Wiki episode page, Awards
+- Richard Dean Anderson (Major General Jack O'Neill) also guest starred in the Stargate: Atlantis episode The Real World, originally broadcast on the same day, August 18, 2006.
+  Source: Stargate Wiki episode page, Notes
+
+**Commentary**
+
+- Director Martin Wood revealed in the commentary that the events of this episode never actually happened and therefore are not considered canon.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- At 6:26, Amanda Tapping (Lt. Colonel Samantha Carter) can be seen holding back a laugh at the previous line uttered by Ben Browder (Lt. Colonel Cameron Mitchell).
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -1964,6 +2234,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Bra'tac (Tony Amendola), last seen in S10E01: Flesh and Blood.
 - **Open thread:** The Free Jaffa Nation. Earlier chapters: S09E14: Stronghold; S09E20: Camelot.
 - **Open thread:** The Ori Arc. Earlier chapters: S10E05: Uninvited; S10E06: 200.
+
+**You have seen this before**
+
+- **S08E18: Threads:** Bra'tac (Tony Amendola) says the Jaffa have agreed to destroy the Dakara superweapon. Watch what happens when the weapon is used in Counterstrike (S10E07).
 
 **One to watch**
 
@@ -2122,6 +2396,8 @@ On the Odyssey (Darren Hird), Marks's scans are coming up empty with Marks (Mart
 
 Adria tells Daniel (Michael Shanks) and Vala (Claudia Black), that soon the bulk of the Ori forces will arrive in this galaxy, and if all goes to plan, the Ori will completely control the entire Milky Way galaxy in less than a year. She also wants to keep both Daniel and Vala prisoner. She plans to turn Vala into an icon for the followers of Origin as the mother of the Orici, and states that the Ori have special plans for Daniel, but does not mention what they are.
 
+> **This comes back** [~40:45, estimate] This comes back: watch what Adria (Morena Baccarin) does with the plans she and the Ori say they have for Dr. Daniel Jackson (Michael Shanks) in The Shroud (S10E14). (S10E14: The Shroud)
+
 **Plot part 4 of 6 · Estimate ~44:23 to ~53:01**
 
 Carter (Amanda Tapping), Mitchell (Ben Browder) and Teal’c go to the bridge and find it unmanned, Carter remains to try and override the primary systems. Mitchell and Teal’c encounter Bo'rel (Richard Whiten) and convince him that the vessel is under the control of a common enemy. The ship arrives at Dakara and Mitchell decides to destroy the powercore using the C-4 they planted earlier. Unfortunately Adria (Morena Baccarin) has prevented the C-4 from detonating. The Jaffa attack the room she is holding Daniel (Michael Shanks) and Vala (Claudia Black) prisoner in, but she seals the door.
@@ -2227,6 +2503,37 @@ With the Dakara superweapon destroyed and the Ori continuing to convert countles
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** (Stargate Command, Mitchell, Teal'c and Landry trade quotations) Trading strategy lines, Lt. Colonel Cameron Mitchell (Ben Browder) says, "Winning shows strength. Winning without fighting shows true skill," then admits Major General Henry Landry (Beau Bridges) said it to him: "I think he was quoting Sun Tzu. Or... it could've been Dr. Phil." Points at **The Art of War** by Sun Tzu (paraphrase).
+  The Art of War is the ancient Chinese military treatise attributed to Sun Tzu, famous for the principle that the supreme skill is to subdue the enemy without fighting.
+  Source: Stargate Wiki episode page, Notable quotes and Appearances
+
+- **Reference** (Stargate Command, Mitchell, Teal'c and Landry trade quotations) When Major General Henry Landry (Beau Bridges) says, "Sometimes you make the right decision. Sometimes you make the decision right," CMSgt. Walter Harriman (Gary Jones) guesses Patton, and Landry corrects him: "That one's Dr. Phil." Points at **Dr. Phil** by Phil McGraw (2002) (name drop).
+  Dr. Phil is the television talk show hosted by psychologist Phil McGraw, known for plain spoken advice lines. The episode plays his name against Sun Tzu and General Patton as possible sources for Landry's sayings.
+  Source: Stargate Wiki episode page, Notable quotes and Appearances
+
+- **This comes back** [~40:45, estimate] This comes back: watch what Adria (Morena Baccarin) does with the plans she and the Ori say they have for Dr. Daniel Jackson (Michael Shanks) in The Shroud (S10E14). (S10E14: The Shroud)
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- This episode marks Teal'c's (Christopher Judge) 200th appearance on Stargate SG-1, as he did not appear in Prometheus Unbound.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- At 6:58, Lt. Evans reports that the radiation from the weapon only targeted living tissue, yet in all scenes of the village after the attack several live plants are clearly visible, and towards the end of the episode the Jaffa already killed by Adria also disappear.
+  Source: Stargate Wiki episode page, Goofs
+- At 18:45, the Jaffa marching sound effect is out of sync with the pace of the Jaffa actors.
+  Source: Stargate Wiki episode page, Goofs
+- The shot of the temple firing is partially reused stock footage from Reckoning, Part 2, as the gate is active.
+  Source: Stargate Wiki episode page, Goofs
+- When firing the Dakara superweapon, the Jaffa depresses one of the panels previously used to calibrate the weapon, but in Reckoning, Part 2 Jacob Carter activated it by pressing a single button on the left side of the device rather than any panel.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -2582,6 +2889,52 @@ When Daniel denies that it was a date, the team merely walks out the room withou
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (Police station, Vala is questioned by Detective J. Ryan) Detained at the police station, Vala Mal Doran (Claudia Black) tries to mislead Detective J. Ryan (Adrian Holmes) by inventing a fake name from the noticeboard behind him. Points at **The Usual Suspects** by Bryan Singer (1995) (paraphrase).
+  The Usual Suspects is the crime film in which Keyser Soze invents a story and names from items on a noticeboard behind the officer questioning him. Vala repeats the trick, though the name she picks from a child's drawing, To Dad, is not convincing.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (Vala's life away from Stargate Command) Vala Mal Doran (Claudia Black) mentions watching reruns of The X-Files. Points at **The X-Files** by Chris Carter (1993) (name drop).
+  The X-Files is the series about FBI agents investigating paranormal cases. Its Season 4 episode Memento Mori shares this episode's title, and Weaver actor Brendan Beiser played Agent Pendrell on The X-Files.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** The episode title is the Latin phrase Memento Mori. Points at **Memento mori** by Latin tradition (title reference).
+  Memento mori is a Latin phrase translated as remember your mortality, or remember you must die. It also names a genre of artworks, dating back to antiquity, whose shared purpose is to remind people of their mortality, a fitting title for an episode about lost and recovered memory and identity.
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Filming locations**
+
+- Sol's Diner is in fact The Corner Cafe, located at 1490 Pemberton Avenue in North Vancouver, British Columbia, where this episode was partially filmed.
+  Source: Stargate Wiki episode page, Notes
+- The episode was partially filmed in New Westminster, British Columbia. The Trust building, Westminster Boiler and Tank, is the same building the Trust used in the Season 8 episode Affinity.
+  Source: Stargate Wiki episode page, Notes
+- Surrey, British Columbia was a location of the production shooting, as shown by the Ladner and Surrey road sign visible during Mitchell's motorcycle chase.
+  Source: Stargate Wiki episode page, Notes
+
+**Broadcast**
+
+- Amanda Tapping (Lt. Colonel Samantha Carter) guest starred in the Stargate: Atlantis episode McKay and Mrs. Miller, which was originally broadcast on the same day, September 8, 2006.
+  Source: Stargate Wiki episode page, Notes
+
+**Commentary**
+
+- According to the audio commentary, the scene where Major General Henry Landry (Beau Bridges) is handed the police public information bulletin had to be reshot because a different photo of Vala Mal Doran (Claudia Black) had been used from the bulletin seen in the scenes immediately before and after. As CMSgt. Walter Harriman (Gary Jones) carries it in the corridor, it is still black and white and face on, whereas the copy Landry examines is in color and in slight profile.
+  Source: Stargate Wiki episode page, Notes, citing the audio commentary
+
+**Goofs and errors**
+
+- Detective J. Ryan (Adrian Holmes) says the car used to kidnap Vala Mal Doran (Claudia Black) had US Government license plates, but when the vehicle crashes it clearly has standard Colorado plates with no government markings.
+  Source: Stargate Wiki episode page, Goofs
+- During the second motel scene, Lt. Colonel Cameron Mitchell (Ben Browder), handcuffed to the bed, has his right hand holding the bar of the bed or dropped, depending on the camera view.
+  Source: Stargate Wiki episode page, Goofs
+- During the motorcycle chase, an exit sign for Ladner and Surrey, both Vancouver suburbs, can be seen.
+  Source: Stargate Wiki episode page, Goofs
+- In the car crash scene, when the vehicle comes to a stop the hood is closed. In the next scene, the hood is open.
+  Source: Stargate Wiki episode page, Goofs
+
 ### Trivia
 
 - The building used by The Trust in this episode, "Westminster Boiler & Tank", is also used by the Trust in the season eight episode "Affinity". New Westminster is also the location in British Columbia where this episode was partially filmed. Perhaps coincidentally, Westminster is also the name of a city in Colorado.
@@ -2719,6 +3072,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Last time:** S10E08: Memento Mori. Vala (Claudia Black) finds herself alone in a city with no memory of her identity or past life. Meanwhile, Mitchell (Ben Browder) and Teal'c (Christopher Judge) question a man named Weaver who may have information about Vala's whereabouts.
 - **Open thread:** The Ori Arc. Earlier chapters: S10E07: Counterstrike; S10E08: Memento Mori.
 
+**You have seen this before**
+
+- **S05E04: The Fifth Man:** the Reol chemical appears again in Company of Thieves (S10E09), years after it first rewrote SG-1's memories of Tyler.
+
 **One to watch**
 
 Rated 8.1 out of 10 on TVMaze, a strong score.
@@ -2814,6 +3171,8 @@ Three Goa'uld Ha'taks belonging to the Alliance begin attacking the Odyssey as i
 
 
 In desperation, Odyssey commander Colonel Paul Emerson (Matthew Glave) radios Stargate Command, informing them of the situation with Major General Henry Landry soon telling Lt. Colonel Cameron Mitchell (Ben Browder), Dr. Daniel Jackson (Michael Shanks) and Vala Mal Doran (Claudia Black) of what's happened.
+
+> **This comes back** [~5:47, estimate] This comes back: watch who takes command of the Odyssey after Colonel Paul Emerson (Matthew Glave) when the ship next appears in Family Ties (S10E18). (S10E18: Family Ties)
 
 Carter and Emerson soon meet the man responsible: Anateo (Rudolf Martin). His right-hand man, Solek (Sean Campbell) threatens Emerson's life with Solek eventually shooting Emerson dead and in cold blood in the hope that it will force Carter to follow Anateo's orders. Anateo believes that his victory will enable him to overthrow Netan (Eric Steinberg), who he believes has failed the Alliance.
 
@@ -2917,6 +3276,37 @@ As the Odyssey makes its way home, SG-1 reflects upon the fact that in addition 
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **This comes back** [~5:47, estimate] This comes back: watch who takes command of the Odyssey after Colonel Paul Emerson (Matthew Glave) when the ship next appears in Family Ties (S10E18). (S10E18: Family Ties)
+  Source: Stargate Wiki Family Ties episode page, Notes, and Company of Thieves episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- With this episode, Stargate SG-1 surpassed The X-Files as the longest running North American science fiction series at that time. Smallville later surpassed it in 2011, and The X-Files regained the record with its Season 11 in 2018.
+  Source: Stargate Wiki episode page, Notes
+- This is the first episode in which Vala Mal Doran (Claudia Black) is seen in the official SG-1 uniform joining the team through the gate at the end of the title sequence. The sequence ending was altered so Mitchell, Carter and Teal'c go through first, while Jackson hangs back to wait for Vala before they go through together.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- The lines delivered by Jacob Carter and Selmak in the Previously on Stargate SG-1 segment are erroneously attributed to Bra'tac (Tony Todd) in the closed captioning.
+  Source: Stargate Wiki episode page, Goofs
+- Anateo (Rudolf Martin) was stationary when he was beamed out, and nothing would have caused him to drift forwards: in space, motion is relative, so he should have remained stationary.
+  Source: Stargate Wiki episode page, Goofs
+- As Anateo fires his gun outside the ship, he should have moved backwards: every action has an equal and opposite reaction, and with no gravity holding him down the force of the shots should have pushed him back, slowly, given his mass compared to a bullet.
+  Source: Stargate Wiki episode page, Goofs
+- The damage at the beginning of the episode is attributed to the gravity field of a neutron star, but no neutron star outmasses a natural black hole, and BC-304s have been near black holes without similar ill effects, so a neutron star should have had no serious effect on the Odyssey.
+  Source: Stargate Wiki episode page, Goofs
+- When the Odyssey drops out of hyperspace at the beginning of the episode, the shot appears to be a recycled clip of the Daedalus from Stargate: Atlantis, as the hyperspace window is green where it is usually more of a purple shade in SG-1.
+  Source: Stargate Wiki episode page, Goofs
+- In the same scene the order is given to fire all railguns, but in the next shot of the passing Odyssey no railgun shots are visible.
+  Source: Stargate Wiki episode page, Goofs
+- Major Escher's (Michael Rogers) chart displays the logo of SG-1 in the top left corner, despite Escher being a member of SG-12.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -3050,6 +3440,11 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S10E01: Flesh and Blood; S10E03: The Pegasus Project.
 - **Open thread:** The Ori Arc. Earlier chapters: S10E08: Memento Mori; S10E09: Company of Thieves.
 
+**You have seen this before**
+
+- **S06E06: Abyss:** watch what happens when SG-1 and Adria confront Ba'al (Cliff Simon) and press him to give something up in The Quest (S10E10).
+- **S10E03: The Pegasus Project:** watch what happens when Dr. Daniel Jackson (Michael Shanks) and SG-1 return to Morgan Le Fay's interrupted words in The Quest (S10E10).
+
 **One to watch**
 
 Rated 8.1 out of 10 on TVMaze, a strong score.
@@ -3147,6 +3542,8 @@ The team finally has a solid lead on where the Merlin's anti-Ori weapon is, but 
 
 While moving closer to the forest, the team is surprised to find dozens of people frozen in time. Carter (Amanda Tapping) explains that the people are trapped in a time dilation field and a small corridor of real time leads further into the bubble. Using a special meter and by throwing rocks, the team manages to successfully navigate the maze. As they continue forward, they are greeted with a surprising sight: Ba'al, abandoned by his Jaffa and looking very put-out. The team confronts Ba'al, but fall into a trap. Ba'al reveals that he was lured here by a chest lying on the ground and was trapped for three days inside a powerful shield, and now the team is trapped inside as well. Daniel (Michael Shanks) then realizes that they must follow the five virtues literally. The team used prudence to navigate the time dilation maze, so the obvious answer is to use charity to escape. Each person places an item of value inside the chest and the shield deactivates. The team is about to kill Ba'al, but he informs them that he knows the dragon's true name, which may be an important password or access code, convincing the team to bring him along.
 
+> **This comes back** [~26:04, estimate] This comes back: watch what happens when SG-1 needs the dragon's true name that Ba'al (Cliff Simon) claims to know, in The Quest Part 2 (S10E11). (S10E11: The Quest Part 2)
+
 > **The Crisis** Carter explains that the people are trapped in a time dilation field and a small corridor of real time leads further into the bubble.
 
 > **Backstory: Adria:** Adria: Adria, the Orici: a human genetically engineered by the Ori, born to Vala Mal Doran, carrying the Ori's knowledge and power in mortal form.
@@ -3228,6 +3625,36 @@ TO BE CONTINUED...
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **This comes back** [~26:04, estimate] This comes back: watch what happens when SG-1 needs the dragon's true name that Ba'al (Cliff Simon) claims to know, in The Quest Part 2 (S10E11). (S10E11: The Quest Part 2)
+  Source: Stargate Wiki episode page, Notes and Plot
+
+### Production and details
+
+**Broadcast**
+
+- Beau Bridges (Major General Henry Landry) does not appear in this episode or the next. This was to make up for his appearances in the Stargate: Atlantis episodes The Return, Part 1 and The Return, Part 2.
+  Source: Stargate Wiki episode page, Notes
+- Starting with this episode, Adria has brown eyes instead of her original yellow. Lt. Colonel Cameron Mitchell (Ben Browder) points the change out in the episode; the contacts irritated Morena Baccarin's (Adria) eyes, so the feature was written out.
+  Source: Stargate Wiki episode page, Notes
+
+**Home media**
+
+- A deleted scene from the Charity trap shows Vala Mal Doran (Claudia Black) swapping out the hair dryer that Dr. Daniel Jackson (Michael Shanks) placed in the chest for a hair curler.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- When SG-1 walks into the time maze, right before Lt. Colonel Samantha Carter (Amanda Tapping) stops the group, a man can be seen slowly swinging back and forth between a woman and a tree.
+  Source: Stargate Wiki episode page, Goofs
+- Despite the fact that in the maze their footsteps should be very clear and easily retraceable, Vala Mal Doran (Claudia Black) says that she cannot retrace their steps.
+  Source: Stargate Wiki episode page, Goofs
+- Despite attention being drawn to Adria's eyes no longer being orange, her eyes change between Morena Baccarin's normal eyes and the orange contact lenses seen in Counterstrike after she reveals herself, up to and including the test of Wisdom. In two identical shots seconds apart near the portcullis, she appears with and without the contacts.
+  Source: Stargate Wiki episode page, Goofs
+- While searching for a way through the wall of flames, Lt. Colonel Cameron Mitchell (Ben Browder) presses twice against the supposed rock wall, and it visibly bends under his touch.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -3358,6 +3785,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 
 - **Last time:** S10E10: The Quest. The SG-1 team continues their quest for the Holy Grail, an Ancient device capable of killing the ascended Ori (Steve Archer). They learn that an old nemesis is also looking for the device.
 - **Open thread:** The Ori Arc. Earlier chapters: S10E09: Company of Thieves; S10E10: The Quest.
+
+**You have seen this before**
+
+- **S10E10: The Quest:** watch what happens when SG-1 needs the dragon's true name that Ba'al (Cliff Simon) claims to know, in The Quest Part 2 (S10E11).
 
 **One to watch**
 
@@ -3527,6 +3958,10 @@ The dragon attacks by breathing fire but Adria (Morena Baccarin) extends her per
 
 Mitchell decides that since the prior attempt to fire on the dragon failed, that perhaps a different method of attack would be more successful. He reasons that "bullets don't bounce off Holograms" and decides to use C-4, believing the dragon to be solid matter. They take cover in the tree line while preparing the attack, but Dr. Daniel Jackson (Michael Shanks) states that they have to defeat the Dragon as it is the final task, and that speaking the Dragon's true name will destroy it. Vala Mal Doran (Claudia Black) suggests it might be Darrell the Dragon, while Teal'c (Christopher Judge) suggests Puff. Ba'al (Cliff Simon) had previously stated that he knew the name of the guardian, but admits that this was a lie. Mitchell, having prepared the C-4, plans to run into the clearing and lure the dragon to the ground, giving him the opportunity to use the C-4 against the dragon's vulnerable underbelly. He prepares to run into the clearing, but is restrained by Teal'c, who silently convinces Mitchell that he should be the one to act as the bait. The plan is initially a success; the Dragon lands and Teal'c throws the C-4 into the dragon's mouth. Lt. Colonel Samantha Carter (Amanda Tapping) hits the detonator and a faint light is seen in and around the dragon's mouth but to the dismay of the team the dragon is unaffected, and proceeds to chase Teal'c.
 
+> **Reference** [~2:51, estimate] Guessing the dragon's name, Teal'c (Christopher Judge) suggests, "Puff." Points at **Puff, the Magic Dragon** by Peter Yarrow and Leonard Lipton (1963). Puff, the Magic Dragon is the folk song about a boy and his dragon friend, made famous by Peter, Paul and Mary. Teal'c offers the name while the team guesses at the guardian's true name.
+
+> **Reference** [~2:51, estimate] Guessing the dragon's name, Vala Mal Doran (Claudia Black) suggests, "Darrell the Dragon." Points at **Captain & Tennille** by Daryl Dragon and Toni Tennille (1975). Captain and Tennille were the husband and wife pop duo of Daryl Dragon, who performed as the Captain, and Toni Tennille. Vala's suggestion of Darrell the Dragon plays on the name of the duo's dragon named captain.
+
 > **The Crisis** Mitchell decides that since the prior attempt to fire on the dragon failed, that perhaps a different method of attack would be more successful.
 
 As Teal'c begins to run back, Daniel reasons that the guardian referenced in the scroll is not the dragon, but the individual who created the dragon: Morgan Le Fay. Vala runs out, with Daniel in pursuit, telling her to wait. Vala stops in front of the dragon and says "Morgan Le Fay" but the Dragon remains. In desperation, she questioningly states "Darrell?" which predictably has no effect. Daniel catches up and quickly says "Ganos Lal" (the Ancient name of Morgan Le Fay) and the Dragon disappears.
@@ -3630,6 +4065,47 @@ Aboard an Ori (Steve Archer) warship flying through hyperspace, Daniel sits on t
 ### Goa'uld in this episode
 
 The only alien language spoken is Ancient: Daniel dismisses the dragon by speaking Morgan Le Fay's name in Ancient, "Ganos Lal". No Goa'uld is spoken.
+
+### References and allusions
+
+- **Reference** [~2:51, estimate] Guessing the dragon's name, Teal'c (Christopher Judge) suggests, "Puff." Points at **Puff, the Magic Dragon** by Peter Yarrow and Leonard Lipton (1963) (music reference).
+  Puff, the Magic Dragon is the folk song about a boy and his dragon friend, made famous by Peter, Paul and Mary. Teal'c offers the name while the team guesses at the guardian's true name.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** [~2:51, estimate] Guessing the dragon's name, Vala Mal Doran (Claudia Black) suggests, "Darrell the Dragon." Points at **Captain & Tennille** by Daryl Dragon and Toni Tennille (1975) (name drop).
+  Captain and Tennille were the husband and wife pop duo of Daryl Dragon, who performed as the Captain, and Toni Tennille. Vala's suggestion of Darrell the Dragon plays on the name of the duo's dragon named captain.
+  Source: Stargate Wiki episode page, Notes
+
+- **This comes back** (Aboard the Ori warship, the final scene) This comes back: watch what Adria (Morena Baccarin) does with Dr. Daniel Jackson (Michael Shanks), last seen aboard her warship telling him there is much to be done, in The Shroud (S10E14). (S10E14: The Shroud)
+  Source: Stargate Wiki The Shroud episode page, Notes (Jackson refers to the events of The Quest, Part 2)
+
+### Production and details
+
+**Broadcast**
+
+- Part two had its world premiere on Sky One in the United Kingdom on January 9, 2007, three months before its airing in the United States on the Sci Fi Channel in April.
+  Source: Stargate Wiki episode page, Notes
+- The Sci Fi Channel aired the Behind the Mythology of Stargate SG-1 documentary after the conclusion of this episode.
+  Source: Stargate Wiki episode page, Notes
+- Matthew Walker (Merlin) was nominated for the Leo Award for Best Supporting Performance by a Male in a Dramatic Series for this episode.
+  Source: Stargate Wiki episode page, Awards
+- Beau Bridges (Major General Henry Landry) does not appear in this episode or the previous one. This was to make up for appearances in the Stargate: Atlantis episodes The Return, Part 1 and The Return, Part 2.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- Merlin calls Carter Guinevere, Mitchell Perceval, Jackson Galahad and Ba'al Mordred, the names from the modern retelling of the Arthurian myth. But Arthur was known in the series as Ambrosius Aurelianus and Merlin as Myrddin, and after 1,000 years in stasis Merlin had no way of knowing the modern names for the people he knew.
+  Source: Stargate Wiki episode page, Goofs
+- When Adria dials the gate from the ice planet, it sounds as if the gate is being dialed slowly, as with the Earth dialing computer.
+  Source: Stargate Wiki episode page, Goofs
+- After Carter punches Ba'al and he is on the ground, his plain clothes can be seen behind the shiny, reflective half shirt costume.
+  Source: Stargate Wiki episode page, Goofs
+- When Adria solves the address and the soldiers attack, one of the Ori soldiers stumbles through the gate with no weapon, though the force was prepared for the attack and he should have been armed and ready.
+  Source: Stargate Wiki episode page, Goofs
+- Ba'al was shown to be physically no match for Teal'c (Christopher Judge), but as a Goa'uld in a human host he should be at least as physically strong as a Jaffa.
+  Source: Stargate Wiki episode page, Goofs
+- When Merlin starts his work on the Ancient device, the entire pillar that is supposed to be solid rock can be seen moving.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -3917,6 +4393,8 @@ SG-1 (sans Dr. Daniel Jackson (Michael Shanks)) return from a test run of a new 
 
 Upon arriving on the planet, SG-1 is greeted by the villager's leader Thilana (Aisha Hinds), a strong and principled young leader. She and Matar (Aaron Craven), her right-hand man, are extremely grateful for SG-1's assistance. Carter hooks up three Naquadah generators for a test run. After a phase shift distortion the village cloaks. In a blinding flash of light witnessed by SG-3 guarding the gate the village vanishes. Believing their job done, SG-3 dials home.
 
+> **This comes back** [~4:31, estimate] This comes back: watch for Lt. Colonel Cameron Mitchell (Ben Browder) referring back to this mission in Unending (S10E20). (S10E20: Unending)
+
 Night falls and the villagers are celebrating with a feast. Thilana and the villagers thank the team for their good deeds. Unfortunately, a few seconds after another phase shift happens, decloaking the village. Carter reasons something is wrong with the generators and leaves to solve the problem. Back at the generator Carter tells the team that she built in a failsafe which, when the power supply is disrupted or fluctuates, causes the generators to shut down. She now has to find a way to feed the power more evenly but is not sure if she can do it on time.
 
 > **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
@@ -4038,6 +4516,29 @@ Back at Stargate Command, Carter is recuperating in infirmary and Mitchell appea
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (P9C-882, Carter learns the coffee is decaf) Told the quartermaster packed decaf coffee only, Lt. Colonel Samantha Carter (Amanda Tapping) says, in a low voice, "D'oh!" Points at **The Simpsons** by Matt Groening (1989) (direct quote).
+  The Simpsons is the animated sitcom created by Matt Groening. D'oh is the signature catchphrase of Homer Simpson, and the wiki notes the show is a favourite of Major General Jack O'Neill (Richard Dean Anderson), whose favourite pastime, fishing, is also Carter's laptop password in this episode.
+  Source: Stargate Wiki episode page, Note
+
+- **This comes back** [~4:31, estimate] This comes back: watch for Lt. Colonel Cameron Mitchell (Ben Browder) referring back to this mission in Unending (S10E20). (S10E20: Unending)
+  Source: Stargate Wiki Unending episode page, Notes
+
+### Production and details
+
+**Home media**
+
+- Dr. Daniel Jackson (Michael Shanks) is hardly mentioned in this episode after disappearing in The Quest, Part 2 because the first scene dealing specifically with Jackson's absence had to be cut for time.
+  Source: Stargate Wiki episode page, Note
+
+**Goofs and errors**
+
+- When the Prior returns to the ship, the planet below is in fact Earth: the Caspian Sea is prominently visible, alongside parts of the Mediterranean, the Red Sea and the Nile. Later, when the village is bombed, the target is clearly in south eastern China.
+  Source: Stargate Wiki episode page, Goofs
+- When Carter wakes to Mitchell working on her stitches, he tells her the device is on, they are the only ones inside the field, and that he tried to reach Vala and Teal'c by radio without luck, yet Mitchell himself stated earlier that radio contact is not possible unless others are within the field at the time of its activation.
+  Source: Stargate Wiki episode page, Goofs
+
 ### Study questions
 
 1. SG-1 travels to P9C-882 in "Line in the Sand". What do they find there, and why does the mission matter?
@@ -4152,6 +4653,11 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 
 - **Last time:** S10E12: Line in the Sand. Mitchell (Ben Browder), Carter and Teal'c (Christopher Judge) arrive on a planet being threatened by the Ori. They decide that a line needs to be drawn and that the Ori must not be allowed to advance any further. Carter attempts to use the Ancient Merlin's technology to prevent the Ori from taking over the planet.
 - **Open thread:** The Ori Arc. Earlier chapters: S10E11: The Quest Part 2; S10E12: Line in the Sand.
+
+**You have seen this before**
+
+- **S07E22: Lost City Part 2:** watch what happens when Lt. Colonel Samantha Carter (Amanda Tapping) lands in an alternate reality built on this battle in The Road Not Taken (S10E13).
+- **S09E15: Ethon:** watch what happens when the Prometheus appears again in an alternate reality in The Road Not Taken (S10E13).
 
 **One to watch**
 
@@ -4297,6 +4803,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Road_Not_
 
 Lt. Colonel Samantha Carter (Amanda Tapping) is experimenting with Merlin's Arthur's Mantle in one of Stargate Command's isolation rooms in hopes of creating a larger phase-shifted field. Lt. Colonel Cameron Mitchell (Ben Browder) enters and informs her that a recent sighting of the MIA Dr. Daniel Jackson (Michael Shanks) was a false alarm. Mitchell asks her to go to lunch with Teal'c (Christopher Judge) and himself so they can discuss the mission report. Carter wants to run one more test, and tells Mitchell that he can watch from the observation room.
 
+> **This comes back** [~0:00, estimate] This comes back: watch for Major General Henry Landry (Beau Bridges) referring back to the events of this episode in Bad Guys (S10E16). (S10E16: Bad Guys)
+
 Carter activates the device and phases. While phase-shifted, she hears a strange sound. The device emits a strange glow which quickly encompasses the phase-shifted isolation room. As the glow subsides Carter reappears to the sound of blaring sirens. Mitchell is not in the observation room, which now looks a bit different, and there are signs of an explosion on the floor. Carter lowers the force field as Dr. Bill Lee (Bill Dow) enters. He asks "Major Carter" if she is all right. Carter is further puzzled when Major Evan Lorne (Kavan Smith) enters the room. Upon asking him why he is here and not on Atlantis, he says he has no idea what she's talking about, and mentions that he is the "leader of SG-1."
 
 Carter suspects she has somehow entered an alternate reality. She asks to see the footage of the incident in the lab. Major General George S. Hammond (Don S. Davis), watching through video link, tells Lee to show her the footage. The video depicts Major Carter's power capacitor experiment. A sudden power spike in the experiment leads to an explosion and results in loss of the video feed. It is at that point that Lee entered the room and found Carter. Lee explains that Major Carter was drawing energy from parallel universes and storing them in power capacitors in order to power the Ancient Control chair. The explosion resulted in the death of Major Carter and, combined with Carter's phase-shifting experiment, resulted in her transfer to this parallel universe.
@@ -4401,6 +4909,38 @@ Back in Carter's world, Dr. Bill Lee (Bill Dow) uses a sound device to scan the 
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** The episode title is the same as Robert Frost's poem, for a story about an alternate Earth where the Stargate program was made public after Anubis' attack. Points at **The Road Not Taken** by Robert Frost (1916) (title reference).
+  The Road Not Taken is Robert Frost's poem about a traveller choosing between two roads in a wood, and reflecting on the choice. The wiki notes this episode is one of two in the Stargate canon named for a Frost poem, the other being the Stargate: Atlantis episode Before I Sleep, and that the title also alludes to the road the writers did not take in the original Lost City, Part 2 script, where the Stargate program was made public.
+  Source: Stargate Wiki episode page, Notes
+
+- **This comes back** [~0:00, estimate] This comes back: watch for Major General Henry Landry (Beau Bridges) referring back to the events of this episode in Bad Guys (S10E16). (S10E16: Bad Guys)
+  Source: Stargate Wiki Bad Guys episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- This episode is Amanda Tapping's (Lt. Colonel Samantha Carter) 200th episode.
+  Source: Stargate Wiki episode page, Notes
+- This episode marks the final appearance of Major General George S. Hammond (Don S. Davis) on the series. He had last appeared in 200.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- Major General George S. Hammond (Don S. Davis) is seen with both 1 and 2 stars on his uniform.
+  Source: Stargate Wiki episode page, Goofs
+- The DEFCON light in the SGC briefing room shows a readiness level of 5, however Hammond states that an Ori attack is expected within five days, which matches at least the definition of DEFCON 4: increased intelligence watch and strengthened security measures.
+  Source: Stargate Wiki episode page, Goofs
+- Carter's solution assumes that an out of phase Earth would lose its gravitational effect on the solar system, which would send the Moon and every satellite off their orbits, with severe effects when Earth returned to phase. The episode does not address this, and the wiki notes the assumption itself may not hold, since phased matter might still exert gravity.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Taoiseach:** The episode mentions an Irish Prime Minister. The Irish head of government is technically called the Taoiseach, pronounced TEE-shock. The role is analogous to a prime minister in other countries with a fused legislative and executive, and it is often referred to as such in international media.
+  Source: Wikipedia
 
 ### Trivia
 
@@ -4541,6 +5081,11 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Adria (Morena Baccarin), last seen in S10E11: The Quest Part 2.
 - **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S10E10: The Quest; S10E12: Line in the Sand.
 - **Open thread:** The Ori Arc. Earlier chapters: S10E12: Line in the Sand; S10E13: The Road Not Taken.
+
+**You have seen this before**
+
+- **S10E07: Counterstrike:** watch what Adria (Morena Baccarin) does with the plans she and the Ori say they have for Dr. Daniel Jackson (Michael Shanks) in The Shroud (S10E14).
+- **S10E11: The Quest Part 2:** watch what Adria (Morena Baccarin) does with Dr. Daniel Jackson (Michael Shanks), last seen aboard her warship telling him there is much to be done, in The Shroud (S10E14).
 
 **One to watch**
 
@@ -4762,6 +5307,41 @@ Daniel wakes in the infirmary of the Odyssey and convinces O'Neill he no longer 
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** (Aboard the Odyssey, O'Neill is beamed in by Jackson) After Dr. Daniel Jackson (Michael Shanks) beams him to the Odyssey, Major General Jack O'Neill (Richard Dean Anderson) comments that Daniel, in his Prior make up, looks like Marcel Marceau. Points at **Bip the Clown** by Marcel Marceau (1947) (name drop).
+  Marcel Marceau was a French actor and mime, most famous for his stage persona Bip the Clown, performed in classic white face make up. The wiki notes the line is also likely a nod to Richard Dean Anderson's own time working as a street mime.
+  Source: Stargate Wiki episode page, Notes
+
+- **This comes back** (The Ori warship enters the Supergate wormhole with Adria aboard) This comes back: watch what happens when Adria (Morena Baccarin), left behind aboard the Ori warship as it entered the wormhole, next crosses SG-1's path in Dominion (S10E19). (S10E19: Dominion)
+  Source: Stargate Wiki Dominion episode page, Plot (SG-1 move against Adria aboard Ba'al's ship)
+
+### Production and details
+
+**Broadcast**
+
+- This episode marks the final appearances of Richard Dean Anderson (Major General Jack O'Neill) and Robert Picardo (Richard Woolsey) on Stargate SG-1.
+  Source: Stargate Wiki episode page, Notes
+- This is the first episode depicting the actual Sangraal.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- In the first scene with Major General Jack O'Neill (Richard Dean Anderson) and Dr. Daniel Jackson (Michael Shanks) aboard the Odyssey, O'Neill's collar carries only one star, making him a Brigadier General rather than a Major General, though in the scenes before and after he has the two stars of his rank. The wiki notes the same mistake was made in the Stargate: Atlantis episodes The Return, Part 1 and The Return, Part 2, because the wardrobe department had not updated the piece since his promotion, and the mistake was caught during filming only after this scene was shot.
+  Source: Stargate Wiki episode page, Goofs
+- O'Neill also refers to Major General Henry Landry (Beau Bridges) as sir, despite the two holding the same rank and O'Neill holding an office above Landry.
+  Source: Stargate Wiki episode page, Goofs
+- When Jackson beams O'Neill aboard the Odyssey, O'Neill's hands are in his pockets, yet a second earlier his hands were freely by his side.
+  Source: Stargate Wiki episode page, Goofs
+- When O'Neill and Jackson talk, O'Neill goes to the back of the room to get a chair, and a TV showing a security camera feed of the room shows O'Neill already sitting down in the chair before he really does.
+  Source: Stargate Wiki episode page, Goofs
+- When the Odyssey is in hyperspace, the shot is mirrored, with the tower on the ship on the right side, not the left.
+  Source: Stargate Wiki episode page, Goofs
+- Jackson's aged Prior look make up, specifically the talc in his hair, rubs off on the chair he is restrained in.
+  Source: Stargate Wiki episode page, Goofs
+- As the Ori warships emerge from the Supergate at the end of the episode, the second Ori ship's trail disappears as the ship goes offscreen.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -5053,6 +5633,8 @@ The bounty hunter pulls out a gun and fires once into the air. The crowd panics 
 
 A bewildered Ventrell is surprised to find himself held at gunpoint in his own ship. Carter explains that they found the ship, and then used the holographic projection technology to create the illusion that they had beamed into the gym. Ventrell tells SG-1 that stopping him will not stop the bounty hunters. Mitchell replies that Netan's (Eric Steinberg) followers will see this incident as yet another failure on Netan's part.
 
+> **Reference** [~53:45, estimate] After Odai Ventrell (Mike Dopud) is caught, Dr. Daniel Jackson (Michael Shanks) improvises a line similar to the famous Scooby-Doo villain quote: And I might've gotten away with it, too, if it wasn't for you meddling kids. Points at **Scooby-Doo** by William Hanna and Joseph Barbera (1969). Scooby-Doo is the long running animated mystery series in which the teenage gang's captured villains traditionally blame meddling kids for foiling them.
+
 **Plot part 5 of 5 · Estimate ~56:45 to ~60:00**
 
 Later, on Netan's flagship, an intruder dispatches Netan's guards and enters his quarters, but is shot by Ventrell (Mike Dopud). Netan (Eric Steinberg) tells Ventrell he will be richly rewarded. Ventrell points his gun at Netan and says that he will be, but not for saving him.
@@ -5142,6 +5724,32 @@ Back in Kansas at the Mitchell (Ben Browder) family farm, Amy (Anne Marie DeLuis
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** [~53:45, estimate] After Odai Ventrell (Mike Dopud) is caught, Dr. Daniel Jackson (Michael Shanks) improvises a line similar to the famous Scooby-Doo villain quote: And I might've gotten away with it, too, if it wasn't for you meddling kids. Points at **Scooby-Doo** by William Hanna and Joseph Barbera (1969) (direct quote).
+  Scooby-Doo is the long running animated mystery series in which the teenage gang's captured villains traditionally blame meddling kids for foiling them.
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- At a run time of 43:19, Bounty has the shortest runtime in the Stargate franchise.
+  Source: Stargate Wiki episode page, Notes
+- Odai Ventrell's Tel'tak is shown firing staff cannons, the first Tel'tak seen to have weapons installed.
+  Source: Stargate Wiki episode page, Notes
+- During the scene in which Lt. Colonel Cameron Mitchell (Ben Browder) is looking for a land line telephone, two leaflets can be seen hanging on the wall: Peter DeLuise for class secretary, and Damian Kindler for class treasurer. Damian Kindler is the episode's writer, and Peter DeLuise is its director.
+  Source: Stargate Wiki episode page, Notes
+- The gun used by Odai Ventrell (Mike Dopud) is the same weapon used by Hannibal King and the Nightstalkers in Blade: Trinity, another item passed to the Stargate franchise from that film, the other being a set used to build several sets in Stargate: Atlantis.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- During the first attack on Teal'c (Christopher Judge), Teal'c fires from a closed staff weapon. Immediately afterward, when the camera changes, the staff weapon is open, and in the next shot it is closed again.
+  Source: Stargate Wiki episode page, Goofs
+- When Vala Mal Doran (Claudia Black) and Darrell Grimes (David Lovgren) are shooting cans, the last shot Vala takes can be heard a fraction before the hammer is seen firing.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -5274,6 +5882,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 
 - **Last time:** S10E15: Bounty. Col. Mitchell (Ben Browder) returns to Kansas to attend his high school reunion with Vala (Claudia Black) when Stargate Command learns of an attack on SG-1 team members.
 - **Open thread:** The Ori Arc. Earlier chapters: S10E14: The Shroud; S10E15: Bounty.
+
+**You have seen this before**
+
+- **S10E13: The Road Not Taken:** watch for Major General Henry Landry (Beau Bridges) referring back to the events of this episode in Bad Guys (S10E16).
 
 **One to watch**
 
@@ -5432,6 +6044,36 @@ Stargate Command makes two attempts to dial the (buried) gate but is unable to e
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** (The museum hostage negotiations) The episode contains many references to Die Hard, including the security guard on the inside who makes contact with the hostage negotiator, to whom Lt. Colonel Cameron Mitchell (Ben Browder) refers as John McClane, the name of Bruce Willis's character in the film. The suggestion by the chancellor that the team are thieves pretending to be terrorists is also a reference to Die Hard. Points at **Die Hard** by John McTiernan (1988) (homage).
+  Die Hard is the 1988 action film in which off duty New York detective John McClane, played by Bruce Willis, fights hostage takers in a Los Angeles tower while an inside contact feeds information to the police negotiator outside.
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- It was during the filming of this episode that the cast and crew learned that Stargate SG-1 had been canceled by the Sci Fi Channel.
+  Source: Stargate Wiki episode page, Notes
+- About 22 filmed minutes of the episode ended up on the cutting room floor, and Dr. Daniel Jackson actor Michael Shanks later wrote on his blog that a missing scene between Daniel's capture and his outburst at the hostages would have made the outburst, deliberately out of character, more sensible.
+  Source: Stargate Wiki episode page, Notes
+- The episode carries a story by credit for Ben Browder (Lt. Colonel Cameron Mitchell), with the assistance of Martin Gero. At a convention Browder denied actually penning lines for the episode but admitted pitching the idea to the writers, which the wiki notes explains the story by credit rather than a teleplay credit. Browder, Michael Shanks, Corin Nemec (Jonas Quinn) and Christopher Judge (Teal'c) are the only main cast members to write for the series.
+  Source: Stargate Wiki episode page, Notes
+- Amanda Tapping (Lt. Colonel Samantha Carter) does not appear in this episode, to make up for her appearance in the Stargate: Atlantis episode McKay and Mrs. Miller.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- On the museum's replica Dial Home Device, one of the glyphs is that of Earth's Point of Origin, but upside down. The wiki notes it could perhaps be P4M-328's Point of Origin, but this is unlikely given the general uniqueness of such glyphs, and when the team dials out manually the last glyph is a different one.
+  Source: Stargate Wiki episode page, Goofs
+- After Cicero (Joshua Malina) returns Vala Mal Doran (Claudia Black) and Lt. Colonel Cameron Mitchell's (Ben Browder) weapons and they leave to apprehend Jayem Seran (Alistair Abell), the reflection of one of the crew members, possibly a cameraman, can be seen in the display case as Cicero runs off and the camera focuses on the Naquadah bomb.
+  Source: Stargate Wiki episode page, Goofs
+- When SG-1 and Major General Henry Landry (Beau Bridges) walk through the hallways at the end of the episode, both elevators on the set are clearly visible in the background, though previous episodes established that each level of the facility has only one elevator entrance, with one level in the middle used as a transfer point between the two shafts, and on sub level 28 there should only be one elevator shaft.
+  Source: Stargate Wiki episode page, Goofs
+- When Vala and Mitchell are dialing out from the planet, the chevrons lock in the wrong order. Moreover, the first glyph Vala indicates is not part of Earth's address, and neither is the glyph the fifth chevron locks on.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
@@ -5774,6 +6416,40 @@ Bra'tac (Tony Amendola) and Teal'c (Christopher Judge) then embrace.
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** The title derives from the Latin phrase lex talionis, which refers to the concept of retributive justice, as Teal'c (Christopher Judge) hunts Arkad (Craig Fairbrass) to avenge the bombing and his mother. Points at **lex talionis** (title reference).
+  Lex talionis is the Latin name for the law of retaliation, the principle that a person who has injured another is to be injured in kind, commonly summed up by the phrase eye for an eye.
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- This episode marks the final appearance of Bra'tac (Tony Amendola).
+  Source: Stargate Wiki episode page, Notes
+- This is the last of twenty eight episodes of Stargate SG-1 and Stargate: Atlantis written by Damian Kindler.
+  Source: Stargate Wiki episode page, Notes
+- This is Lexa Doig's (Dr. Carolyn Lam) first episode since the Season 9 episode Ripple Effect. She had been on maternity leave for over a year.
+  Source: Stargate Wiki episode page, Notes
+- The shot of the Death Glider and the Pyramid on Arkad's World is a re-use from the Season 6 episode The Other Guys.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- Teal'c (Christopher Judge) is shot in the left arm, but when he is in the infirmary recovering, he has a bandage on his right arm.
+  Source: Stargate Wiki episode page, Goofs
+- When Teal'c leaves Earth, the dialing computer display shows an established wormhole before the dialing sequence completes.
+  Source: Stargate Wiki episode page, Goofs
+- On the way to stop Teal'c, when Lt. Colonel Cameron Mitchell (Ben Browder) loads a magazine in his FN P90 Personal Defense Weapon, there is no channel for the rounds to be fed into the action of the weapon, and no round is visible partway through the magazine's turn, which the wiki notes is typical of an airsoft P90, likely used for safety as there was no gunfire in the sequence aboard the Odyssey.
+  Source: Stargate Wiki episode page, Goofs
+- When Mitchell opens a Zat'nik'tel to attempt to stun Teal'c, the sound from it is part of the sound made when a Zat fires, not when it opens.
+  Source: Stargate Wiki episode page, Goofs
+- During his attack on Arkad (Craig Fairbrass), Teal'c uses two Tok'Kals which seem to materialize out of thin air. He is never seen carrying them, they are never seen anywhere on his person, and he carries no pouch, bag or pack of any kind.
+  Source: Stargate Wiki episode page, Goofs
+- When Arkad tells Teal'c about his mother, Teal'c punches him, then jump cuts to him kicking. Arkad also moves back considerably, a left arm punch to right leg kick, making the edit quite obvious.
+  Source: Stargate Wiki episode page, Goofs
+
 ### Trivia
 
 - This episode takes place over the course of more than two weeks.
@@ -5904,6 +6580,10 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 
 - **Last time:** S10E17: Talion. After a terrorist attack on a Jaffa summit leaves many dead and Bra'tac (Tony Amendola) seriously injured, Teal'c (Christopher Judge) goes on a one-man quest for revenge.
 - **Open thread:** The Ori Arc. Earlier chapters: S10E16: Bad Guys; S10E17: Talion.
+
+**You have seen this before**
+
+- **S10E09: Company of Thieves:** watch who takes command of the Odyssey after Colonel Paul Emerson (Matthew Glave) when the ship next appears in Family Ties (S10E18).
 
 **One to watch**
 
@@ -6091,6 +6771,44 @@ Vala (Claudia Black) inquires about what the "boys" are doing. Carter (Amanda Ta
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (SG-1 arrives to first meet Jacek) When SG-1 arrives to first meet Jacek (Fred Willard), Vala Mal Doran (Claudia Black) repeats the famous line from Star Wars: I've got a bad feeling about this. Points at **Star Wars** by George Lucas (1977) (direct quote).
+  Star Wars is the 1977 film that began the franchise, in which I've got a bad feeling about this became a running line repeated across the films.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (Carter's lab, Jacek's visit) In Lt. Colonel Samantha Carter's (Amanda Tapping) lab, Jacek (Fred Willard) says he is a bit disappointed in the facility and was expecting more, and Carter answers that the Stargate program just doesn't get the support it used to from the people in charge. They are interrupted by Dr. Bill Lee (Bill Dow), who exclaims Eureka! The wiki identifies this as a subtle, sneaky reference to Eureka, the replacement show that took SG-1's place in Syfy's lineup, and notes that Jacek's reply about the decision makers showing respect for what the program accomplished for this network of planets also plays on the word network, meaning the Syfy Channel. Points at **Eureka** by Andrew Cosby and Jaime Paglia (2006) (paraphrase).
+  Eureka is the Syfy series about a town of geniuses that took SG-1's place in the channel's lineup after SG-1's tenth and final season, a decision the wiki notes many fans disagreed with.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (Vala's quarters at Stargate Command) The painting above Vala Mal Doran's (Claudia Black) bed is Van Gogh's 1890 painting Wheatfield with Crows. Points at **Wheatfield with Crows** by Vincent van Gogh (1890) (visual gag).
+  Wheatfield with Crows is Vincent van Gogh's 1890 painting of a wheat field under a dark sky crossed by crows, commonly said to be his last painting.
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- This episode marks the first appearance of the Odyssey's new commander, Colonel Ian Davidson (Fulvio Cecere). Davidson replaces Colonel Paul Emerson (Matthew Glave), who was killed in Company of Thieves (S10E09). Lt. Colonel Samantha Carter (Amanda Tapping) temporarily commanded the vessel in The Shroud (S10E14).
+  Source: Stargate Wiki episode page, Notes
+- This episode marks the final appearances of Dr. Bill Lee (Bill Dow), Dr. Carolyn Lam (Lexa Doig) and MSgt. Sylvester Siler (Dan Shea) on the series, and it is the final episode of Stargate SG-1 to be directed by Peter DeLuise.
+  Source: Stargate Wiki episode page, Notes
+- At the start of the episode, Lt. Colonel Cameron Mitchell (Ben Browder) and MSgt. Sylvester Siler (Dan Shea) are discussing the cancellation of an unnamed TV show, another reference to the then recent cancellation of Stargate SG-1 itself.
+  Source: Stargate Wiki episode page, Notes
+- In one of the many references the Stargate franchise makes to the Vancouver area, where the shows are filmed, Jacek's (Fred Willard) apartment number is 604, which is also the telephone area code for Vancouver.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- In several scenes, Vala Mal Doran's (Claudia Black) SG-1 and Earth symbol patches are on the wrong sleeves. The wiki notes this would happen again in the next episode.
+  Source: Stargate Wiki episode page, Goofs
+- Lt. Colonel Cameron Mitchell (Ben Browder) asks Vala about Jacek's (Fred Willard) lack of an accent, despite the fact that Jacek has an American accent, in contrast to Vala's Received British Accent.
+  Source: Stargate Wiki episode page, Goofs
+- After shooting Teal'c (Christopher Judge) with a Zat'nik'tel, Vala Mal Doran is seen with it closed immediately afterward.
+  Source: Stargate Wiki episode page, Goofs
+- At one point during the dialing procedure, the computer shows five symbols to be encoded, CMSgt. Walter Harriman (Gary Jones) is saying six, and the Stargate has seven chevrons glowing, all at the same time.
+  Source: Stargate Wiki episode page, Goofs
+
 ### Trivia
 
 - In one of the many references the Stargate franchise makes to the Vancouver area, where the shows are filmed, Jacek's apartment number is 604, which is also the telephone area code for Vancouver.
@@ -6225,6 +6943,11 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Adria, last seen in S10E14: The Shroud.
 - **Open thread:** Daniel Jackson (Michael Shanks) and Ascension. Earlier chapters: S10E14: The Shroud; S10E17: Talion.
 - **Open thread:** The Ori Arc. Earlier chapters: S10E17: Talion; S10E18: Family Ties.
+
+**You have seen this before**
+
+- **S10E04: Insiders:** watch what happens when SG-1 next crosses paths with the Ba'al clones (Cliff Simon) who beamed out of Stargate Command, in Dominion (S10E19).
+- **S10E14: The Shroud:** watch what happens when Adria (Morena Baccarin), left behind aboard the Ori warship as it entered the wormhole, next crosses SG-1's path in Dominion (S10E19).
 
 **One to watch**
 
@@ -6391,6 +7114,50 @@ Vala (Claudia Black) says that, whether or not Ba'al and the Ori are still alive
 
 No Goa'uld is spoken in this episode.
 
+### References and allusions
+
+- **Reference** (Vala watches her own recorded message at Stargate Command) The scene where Vala Mal Doran (Claudia Black) watches a video of herself explaining the fake memories that were implanted in her is a clear reference to Total Recall, in which a character receives a message from his own earlier self. Points at **Total Recall** by Paul Verhoeven (1990) (homage).
+  Total Recall is the 1990 film in which Douglas Quaid, played by Arnold Schwarzenegger, receives a video message recorded by his earlier self explaining memories that were wiped and replaced.
+  Source: Stargate Wiki episode page, Notes
+
+- **Reference** (Vala's debrief at Stargate Command) The episode takes two overt shots at Dancing with the Stars. In Vala Mal Doran's (Claudia Black) false memories she believes there was a television program about dancing with supposed celebrities, and Dr. Daniel Jackson (Michael Shanks) tells her that part was real, which Vala calls very disturbing. Points at **Dancing with the Stars** (2005) (name drop).
+  Dancing with the Stars is the American reality competition series pairing celebrities with professional dancers, first broadcast in 2005.
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- This episode marks the return of the Tok'ra after an absence of forty episodes, two seasons. Their last appearance was during the defeat of Anubis in Threads (S08E18), and since then they had only been mentioned four times.
+  Source: Stargate Wiki episode page, Notes
+- This is the only episode where a person from the Alteran Home Galaxy, Adria (Morena Baccarin), becomes host to a Goa'uld and uses the symbiote voice.
+  Source: Stargate Wiki episode page, Notes
+- When SG-1 is freeing Adria from Ba'al's (Cliff Simon) ship, there is re-use of some footage of Jaffa rounding a corner and being shot from The Serpent's Lair (S01E22).
+  Source: Stargate Wiki episode page, Notes
+- In the teaser, when the first bar patron points a gun at Vala Mal Doran's (Claudia Black) back, the weapon is Det. Spooner's sidearm from the film I, Robot.
+  Source: Stargate Wiki episode page, Notes
+- This is the first of three episodes of Stargate SG-1 and Stargate: Atlantis written by Alex Levine.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- When SG-1 encounters the dead group of meeting Ba'al (Cliff Simon) clones, several supposedly dead Jaffa can be seen moving in the background.
+  Source: Stargate Wiki episode page, Goofs
+- The wires coming out of Adria's (Morena Baccarin) shirt disappear and reappear throughout the final confrontation.
+  Source: Stargate Wiki episode page, Goofs
+- For the second episode in a row, the SG-1 and Earth symbol patches on Vala Mal Doran's (Claudia Black) uniform are on the wrong sides, mainly in the scenes of her in the SGC briefing room, including the video she filmed for herself.
+  Source: Stargate Wiki episode page, Goofs
+- Just after Dr. Daniel Jackson (Michael Shanks) fires a staff weapon to free Adria from the cell, Carter (Amanda Tapping) can be seen in the background discharging her weapon, but in the very next scene, with the camera in front of her, she is clearly holding her gun in the ready position and peering around the corner looking for Jaffa guards.
+  Source: Stargate Wiki episode page, Goofs
+- When Ba'al's Ha'tak enters hyperspace, it speeds away and vanishes prior to a hyperspace window opening, with an effect similar to Star Trek's warp drive. The wiki notes the scene is actually stock footage of Cronus' Ha'tak leaving the Vorash system in the Season 4 finale Exodus.
+  Source: Stargate Wiki episode page, Goofs
+- The way the Prior disruptor device works changes in this episode. Previously, the device used subsonic sound waves to disable the advanced part of the Prior's, or Adria's, mind. In this episode the energy is referred to as EM or electromagnetic energy.
+  Source: Stargate Wiki episode page, Goofs
+- The Tok'ra doctor Ta'Seem (Jonathan Walker) is assisted in the surgery by Carter instead of the medical officer of the Odyssey. Further, the surgery team wears face shields but no face masks, which would make the field non sterile.
+  Source: Stargate Wiki episode page, Goofs
+- When first captured by Ba'al, Adria is wearing a long jacket or duster, but in the next scene this clothing piece is nowhere to be seen.
+  Source: Stargate Wiki episode page, Goofs
+
 ### Trivia
 
 - In Vala Mal Doran's false memory where she escapes from Stargate Command, the cupboard that contains the Sodan Invisibility device also contain the Ascendometer, an Asgard time dilation device and possibly a Mimic device. (It is unknown if the Tau'ri were actually in possession of an Asgard time dilation device as it has never been mentioned that they were given one, and the one used in "Ripple Effect" was only a loan by the High Council.)
@@ -6523,6 +7290,12 @@ Everything here is safe to read first: the catch-up uses only earlier episodes, 
 - **Back again:** Thor (Michael Shanks), last seen in S08E16: Reckoning.
 - **Open thread:** Daniel Jackson and Ascension. Earlier chapters: S10E17: Talion; S10E19: Dominion.
 - **Open thread:** The Ori Arc. Earlier chapters: S10E18: Family Ties; S10E19: Dominion.
+
+**You have seen this before**
+
+- **S02E06: Thor's Chariot:** watch for Thor returning to the question of what the Tau'ri are becoming in Unending (S10E20).
+- **S02E15: The Fifth Race:** the Asgard tell O'Neill here that his race has taken the first steps toward becoming the Fifth Race. Watch Thor return to that subject in Unending (S10E20).
+- **S10E12: Line in the Sand:** watch for Lt. Colonel Cameron Mitchell (Ben Browder) referring back to this mission in Unending (S10E20).
 
 **One to watch**
 
@@ -6675,6 +7448,8 @@ Vala, exasperated and energized (and seemingly quite elated with the turn of rec
 
 in the Odyssey's Asgard knowledge room]] Years pass, as each member of the team attempts to deal with their isolation. Landry develops a gardening hobby, as the plants shoot up around all around him. Carter (Amanda Tapping) finally learns how to play the cello, something she'd always wished she had time to learn; Daniel (Michael Shanks) continues translating information in the database and with his never ending studies. Teal'c (Christopher Judge) and Mitchell (Ben Browder) spar with each ever more vigorously, as always. Daniel and Vala (Claudia Black) develop their romance, falling cushily into an easy, comfortable relationship. Mitchell also spends much time jogging throughout the ship, growing more frustrated and angry as the years pass him by. Scenes show him wrecking his cabin, and sitting staring longingly in a F-302 fighter-interceptor, contemplating escape (certain death). In another scene, Daniel holds a frustrated crying Vala. After many years, Landry succumbs to old age and dies. Teal'c however, having an extended lifespan, changes very little, except for a shock of gray streak in his hair.
 
+> **Reference** [~35:18, estimate] The song that played during the montage sequence of the years passing aboard the Odyssey was Have You Ever Seen the Rain? by Creedence Clearwater Revival. Points at **Have You Ever Seen the Rain?** by John Fogerty (1970). Have You Ever Seen the Rain? is a song written by John Fogerty and recorded by Creedence Clearwater Revival, released on the 1970 album Pendulum.
+
 After fifty years, with everybody aging greatly (except for Teal'c), Carter finally figures out how to reverse time within an even smaller localized field. By reversing time back to slightly before the point of dilation (to avoid irresolvable paradoxes), they can stop the program being activated, and install a new program Carter has written onto a crystal to quickly disconnect the Asgard computer core from the hyperdrive. Unfortunately, in a last cruel irony, after maintaining the time dilation field for over 50 years, the ship's power supplies no longer have enough energy to complete the plan.
 
 However, Mitchell directs Carter's attention to the Ori energy beam weapon; he theorizes that by deactivating the dilation field and allowing the beam to hit, they can channel the beam's power to the core. If it indeed works, the dilation field would reverse, and they would go back in time; everything would be undone. However, there are two problems. First, the ship will be destroyed by the blast, and if the time reversal does not activate quickly enough, the destruction will not be reversed, killing everyone and squandering the Asgard's knowledge in the process. Second, the reversal of the time field will mean the loss of any and all memories of the past fifty years. Also, one person must remain behind, protected within a much smaller localized field, staying aged, so as to retain the memories necessary to perform the rescue attempt. Teal'c, who as a Jaffa has a much longer lifespan than the other members of the team, volunteers as the only logical choice. As the group prepares their plan, Vala and Daniel share their last embrace, assuring each other of the sincerity of their love as more than just mere chance. When everything is in place, they deactivate the time dilation field, and …
@@ -6746,6 +7521,42 @@ With that, SG-1 steps through the gate on their next mission.
 ### Goa'uld in this episode
 
 No Goa'uld is spoken in this episode.
+
+### References and allusions
+
+- **Reference** [~35:18, estimate] The song that played during the montage sequence of the years passing aboard the Odyssey was Have You Ever Seen the Rain? by Creedence Clearwater Revival. Points at **Have You Ever Seen the Rain?** by John Fogerty (1970) (music reference).
+  Have You Ever Seen the Rain? is a song written by John Fogerty and recorded by Creedence Clearwater Revival, released on the 1970 album Pendulum.
+  Source: Stargate Wiki episode page, Notes
+
+### Production and details
+
+**Broadcast**
+
+- At the end of the episode, Major General Henry Landry (Beau Bridges) uses the famous Godspeed phrase often said by Major General George S. Hammond (Don S. Davis) when SG-1 was going to a mission, a documented callback to the series' beginnings in the finale's closing moment.
+  Source: Stargate Wiki episode page, Notes
+- Dr. Daniel Jackson (Michael Shanks), Lt. Colonel Samantha Carter (Amanda Tapping), Teal'c (Christopher Judge) and CMSgt. Walter Harriman (Gary Jones) are the only characters to appear in both the pilot and the finale of the series. Daniel Jackson is the only character to appear in the pilot, the finale and all three Stargate films.
+  Source: Stargate Wiki episode page, Notes
+- Richard Dean Anderson (Jack O'Neill), Corin Nemec (Jonas Quinn) and Don S. Davis (George S. Hammond) are the only SG-1 regulars to not appear in this episode.
+  Source: Stargate Wiki episode page, Notes
+- At the end of the original airing of this episode on the Sci Fi Channel, a Good Bye commercial aired, thanking Stargate SG-1 for ten amazing seasons.
+  Source: Stargate Wiki episode page, Notes
+- When Thor beams aboard the Odyssey, Vala Mal Doran (Claudia Black) asks Dr. Daniel Jackson (Michael Shanks) how they can distinguish him from the other Asgard, and Jackson replies: It's the voice. Thor is voiced by Michael Shanks, who also plays Daniel Jackson in the series.
+  Source: Stargate Wiki episode page, Notes
+
+**Commentary**
+
+- On the commentary, Amanda Tapping (Lt. Colonel Samantha Carter) states that she and Christopher Judge (Teal'c) suggested that their characters become romantically involved during the 50 years.
+  Source: Stargate Wiki episode page, Notes
+
+**Home media**
+
+- In the making of feature on the DVD, Robert C. Cooper, who directed and wrote this episode, reveals that they originally intended for the crew to be stuck on the ship for far less than fifty years. He first saw the actors in their oldest makeup literally as they walked onto the set to film their scenes, was unhappy that the makeup made them look too old, like prunes, but by then it was too late to redo the makeup, so it was decided to change the script to increase the number of years they were on the ship.
+  Source: Stargate Wiki episode page, Notes
+
+**Goofs and errors**
+
+- The Asgard text Dr. Daniel Jackson (Michael Shanks) is reading, around 30:54, contains too few characters, and the same sequence seems to be repeated many times through the projected pages. The wiki notes that not only does the short text on Heliopolis contain more characters, but the text on the Asgard interface does as well.
+  Source: Stargate Wiki episode page, Goofs
 
 ### Trivia
 
