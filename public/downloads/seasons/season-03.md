@@ -825,6 +825,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fair_Game/Tra
 
 - **Hammond:** then announces that Jack is to speak but when Jack starts his speech, he is suddenly transported away, much to everyone's shock with Hammond announcing that the situation is a Code Nine.
 
+> **Major line** [~1:13, estimate] **George Hammond (Don S. Davis):** "Before we finish today, I have one other small bit of business. Please come to attention. "From the Vice Chief of Staff of the Air Force. In recognition of Captain Samantha Carter's outstanding work I hereby authorize her immediate promotion to the rank of Major.""
+
 **Part 2 of 4: Negotiations · Estimate ~6:54 to ~33:48**
 
 - **Jack:** finds himself aboard an **Asgard** (Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty) ship where he is greeted by **Thor** (Michael Shanks). Thor wastes no time in telling him that the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) System Lords plan an attack on **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) due to the killing of Hathor even though she tried to overthrow the System Lords.
@@ -854,6 +856,10 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fair_Game/Tra
 - **Jack:** and Daniel later talk with Thor, asking him why the Asgard haven't taken the Goa'uld out. Thor tells them that the Asgard are not proud of the situation but reveals to them that the Asgard have to constantly bluff their power with the Goa'uld because a much greater threat is at the forefront of their own galaxy.
 
 - Banished System Lords like Sokar would be thrown back by the System Lords if he were to attack Earth.
+
+> **Major line** [~11:51, estimate] **Thor (Michael Shanks):** "Three representatives from the System Lords will arrive by Stargate. You must be prepared to speak on behalf of all the inhabitants of Earth."
+
+> **Major line** [~22:37, estimate] **Thor (Michael Shanks):** "I have explained our position. To borrow from a human euphemism, it is not a perfect galaxy."
 
 **Part 3 of 4: The Escape · Estimate ~33:48 to ~53:59**
 
@@ -889,6 +895,8 @@ At Stargate Command, the U.S. Secretary (Michael David Simms) of Defense, Arthur
 
 After Simms has finished his speech, Major General George S. Hammond (Don S. Davis) tells all the military personnel to come to attention which they do before announcing that Captain Samantha Carter (Amanda Tapping) has been promoted to the rank of Major much to Sam's own surprise.
 
+> **Major line** [~1:13, estimate] **George Hammond (Don S. Davis):** "Before we finish today, I have one other small bit of business. Please come to attention. "From the Vice Chief of Staff of the Air Force. In recognition of Captain Samantha Carter's outstanding work I hereby authorize her immediate promotion to the rank of Major.""
+
 > **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
 
 
@@ -904,12 +912,16 @@ Jack finds himself aboard an Asgard ship where he is greeted by Thor (Michael Sh
 
 Back at SGC, SG-1 talks with Hammond (Don S. Davis) about the offer, when Thor appears and says that the System Lords will appear soon to negotiate, arriving via the SGC's Stargate and that O'Neill (Richard Dean Anderson) will represent Earth.
 
+> **Major line** [~11:51, estimate] **Thor (Michael Shanks):** "Three representatives from the System Lords will arrive by Stargate. You must be prepared to speak on behalf of all the inhabitants of Earth."
+
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
 
 A while later, during a briefing, Dr. Daniel Jackson (Michael Shanks) informs the people at SGC about the three System Lords who will be appearing on behalf of the System Lords: Cronus (Ron Halder), Yu, and Nirrti (Jacqueline Samuda). Cronus was the Goa'uld who banished Sokar. Yu was based on one of China's greatest emperors. Yu is most willing for Earth to join the Protected Planets, because his territories are located on the far side of the Goa'uld Empire and thus Earth's survival would destabilize his enemies with little adverse effect on himself. Nirrti was an Indian god of destruction and death and also the Goa'uld who destroyed Cassandra Fraiser's (Teryl Rothery) planet Hanka. The SGC takes immediate actions to follow the rules of the meeting as given them by the Asgard, which includes the removal of every weapon from the premises. During the removal, a soldier questions Carter (Amanda Tapping) about why they are not taking the Goa'uld healing device and she explains that it is not a weapon.
 
 Finally, the Goa'uld arrive and are quickly ushered away as Cronus seems to resentfully regard Teal'c (Christopher Judge). Daniel learns from Teal'c that his father, Ronac, was Cronus' First Prime and Cronus his executioner. Cronus sent his father to fight against a System Lord much more powerful than himself and when his father came back defeated, Cronus killed him, and Teal'c and his mother fled to Chulak. Teal'c then vowed to become Apophis' First Prime seeing as Apophis and Cronus were mortal enemies. The negotiations soon begin but O'Neill offends the visitors before the meeting even starts by talking without recognition, effectively ending it. Thor explains that he spoke out of turn and the System Lords don't like each other, which is the reason they didn't help Apophis. Jack and Daniel later talk with Thor, asking him why the Asgard haven't taken the Goa'uld out. Thor tells them that the Asgard are not proud of the situation but reveals to them that the Asgard have to constantly bluff their power with the Goa'uld because a much greater threat is at the forefront of their own galaxy. Banished System Lords like Sokar would be thrown back by the System Lords if he were to attack Earth.
+
+> **Major line** [~22:37, estimate] **Thor (Michael Shanks):** "I have explained our position. To borrow from a human euphemism, it is not a perfect galaxy."
 
 **Plot part 3 of 4 · Estimate ~33:48 to ~53:59**
 
@@ -1274,6 +1286,10 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Legacy/Transc
 
 - **Jackson:** then challenges MacKenzie to find out if Teal'c is sick. When MacKenzie discovers that Jackson is right, he releases Jackson back to the SGC.
 
+> **Major line** [~0:00, estimate] **Daniel Jackson (Michael Shanks):** "No, the nine Goa'uld that were using them as hosts. I translated a phrase on that tablet that I thought meant attack, but when I refined the translation I realized it means to enter by infiltration."
+
+> **Major line** [~7:27, estimate] **Daniel Jackson (Michael Shanks):** "When we were in the Linvris chamber, I felt something brush by me. And I've heard voices. And I keep seeing the dead Goa'uld from the massacre."
+
 **Part 2 of 2: On PY3-948 · Estimate ~43:18 to ~60:00**
 
 - One of the tablets similar to the one found on PY3-948 is brought to the SGC from Area 51 (where all of Ma'chello's (Michael Shanks) weapons were stored) in hopes of finding a cure. However, when the device is activated, the ten blue things inside it emerge, break out of containment, and infect Major **Samantha Carter** (Amanda Tapping) (astrophysicist and Air Force officer), Dr. Fraiser (Teryl Rothery) and O'Neill (Richard Dean Anderson).
@@ -1291,6 +1307,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Legacy/Transc
 
 On the planet PY3-948, SG-1 comes upon a closed chamber. Upon opening it, they discover the dead bodies of the Linvris, a group of nine lesser Goa'uld who fought against the System Lords. However the cause of their death is unclear. Dr. Daniel Jackson (Michael Shanks) looks at a Goa'uld tablet that one is holding and then takes it and a Page turning device for it back to Earth.
 
+> **Major line** [~0:00, estimate] **Daniel Jackson (Michael Shanks):** "No, the nine Goa'uld that were using them as hosts. I translated a phrase on that tablet that I thought meant attack, but when I refined the translation I realized it means to enter by infiltration."
+
 > **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
 
 
@@ -1298,6 +1316,8 @@ On the planet PY3-948, SG-1 comes upon a closed chamber. Upon opening it, they d
 
 
 Back at Stargate Command, Jackson suddenly starts having hallucinations. At first, he sees a member of an SG team as a Linvris and later he sees one of the dead bodies of the Linvris coming out of an activated Stargate in his closet. However, Dr. Janet Fraiser (Teryl Rothery) can't find anything physically wrong with him, and relieves him of duty, suspecting that he is developing hebephrenic schizophrenia (it is even believed that the cause for this may be the Stargate itself). While playing cards with Colonel Jack O'Neill (Richard Dean Anderson), Jackson suddenly sees a Goa'uld sneak up and then implant itself in O'Neill. Panicked, Jackson jumps on his friend and tries to stop the symbiote. This final outbreak causes Jackson to be sent into a nearby mental hospital, where he spends the next few days in a white cell, still having hallucinations.
+
+> **Major line** [~7:27, estimate] **Daniel Jackson (Michael Shanks):** "When we were in the Linvris chamber, I felt something brush by me. And I've heard voices. And I keep seeing the dead Goa'uld from the massacre."
 
 Sometime later the rest of SG-1 visits him, shocked at what is happening to their former comrade. During their visit, Jackson sees a Linvris walk into his cell and tries to attack it, but is stopped by Teal'c (Christopher Judge). However, when he comes in contact with Teal'c, he sees a small, glowing blue thing climb out of him and into the Jaffa. However, when he says this, it is thought to be just another hallucination. He is then stunned, and as he collapses, he says the name "Ma'chello (Michael Shanks)."
 
@@ -1902,6 +1922,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Point_of_View
 
 - Before he is able to do so the Asgard arrive, forcing most of the Jaffa to flee and resurrecting Hammond (Don S. Davis). The mission completed, the non-alternate team returns home, but not before O'Neill (Richard Dean Anderson) and the alternate Carter share a kiss.
 
+> **Major line** [~42:17, estimate] **Daniel Jackson (Michael Shanks):** "Well, this can't be the Dr. Carter I met in the alternate reality, she's... dead."
+
 ### Original plot text
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~42:17**
@@ -1928,6 +1950,8 @@ To prevent this a mission is planned in which O'Neill, the Dr. Carter and Kawals
 **Plot part 2 of 2 · Estimate ~42:17 to ~60:00**
 
 After the team goes through the mirror, they are able to capture the alternate Teal'c (Christopher Judge), who is then killed by the Teal'c of our reality. Teal'c then takes his place while the others activate the power generator and successfully dial the Stargate to get Dr. Carter (Amanda Tapping) to the Asgard homeworld. Apophis (Peter Williams) discovers Teal'c's betrayal and the team is captured. Apophis questions them and has the alternate Major General George S. Hammond (Don S. Davis) killed. Even after they then inform him of the alternate reality they come from, he threatens to kill Jackson (Michael Shanks). Before he is able to do so the Asgard arrive, forcing most of the Jaffa to flee and resurrecting Hammond. The mission completed, the non-alternate team returns home, but not before O'Neill (Richard Dean Anderson) and the alternate Carter share a kiss.
+
+> **Major line** [~42:17, estimate] **Daniel Jackson (Michael Shanks):** "Well, this can't be the Dr. Carter I met in the alternate reality, she's... dead."
 
 > **Reference** [~42:17, estimate] The alternate Teal'c (Christopher Judge) and the alternate Apophis (Peter Williams) both wear goatees, marking them as the mirror versions of the characters. Points at **Mirror, Mirror, Star Trek** by Jerome Bixby (writer) (1967). Mirror, Mirror introduced Star Trek's mirror universe, where the counterpart of Spock wears a goatee, and the goatee became the standard visual shorthand for an evil alternate double.
 
@@ -3233,6 +3257,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Forever_in_a_
 
 - **Jack:** is convinced that he will return to the team before too long, but Daniel claims otherwise. Before leaving, Daniel runs into Teal'c who attempts to apologize, but Daniel refuses to accept his apology.
 
+> **Major line** [~0:00, estimate] **Samantha Carter (Amanda Tapping):** "We were on P8X-873. We were freeing the Abydonians whom the Goa'uld had taken as slaves."
+
 **Part 2 of 2: The Gate Activates · Estimate ~36:27 to ~60:00**
 
 - As the days go by, Daniel (Michael Shanks) continues having dreams about Sha're (Vaitiare Bandera). In the dreams, she tells him that he must return to the SGC and continue traveling through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) to find the boy (Sha're's son), who is Harcesis, a human child of two Goa'uld who, therefore, knows all the secrets of the Goa'uld.
@@ -3251,6 +3277,10 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Forever_in_a_
 
 - Then, as the series of dreams finally ends, we are back in the beginning of the episode. Teal'c shoots Amaunet and Daniel says goodbye to Sha're.
 
+> **Major event** [~49:02, estimate] Sha're dies in this episode.
+
+> **Major event** [~49:02, estimate] First appearance: Kheb.
+
 ### Original plot text
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~36:27**
@@ -3262,6 +3292,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Forever_in_a_
 
 
 SG-1 and SG-3 are rescuing a group of Abydonians, including Kasuf (Erick Avari) (Dr. Daniel Jackson's (Michael Shanks) father-in-law). Around their prison we see a group of dead Jaffa (presumably killed by SG-1 just before the episode begins). Kasuf reveals that Amaunet (the Goa'uld possessing Sha're (Vaitiare Bandera)) has returned and taken back her son who was being hidden from the Goa'uld by Kasuf. Daniel spots Amaunet standing outside a tent some distance away. As she goes back inside it, the team are attacked by a large number of other Jaffa. While the rest of SG-1 try to fight off the Jaffa, Daniel slips away and follows Amaunet into the tent. He asks her where the boy is, but she refuses to tell him and then attempts to kill him with her Kara kesh. Just as he is about to die Teal'c (Christopher Judge) arrives in the tent.
+
+> **Major line** [~0:00, estimate] **Samantha Carter (Amanda Tapping):** "We were on P8X-873. We were freeing the Abydonians whom the Goa'uld had taken as slaves."
 
 mounted machinegun.]] The next thing we see is Daniel waking up in a bed in the infirmary back at Stargate Command. At first he can't remember what has happened. It is revealed that Sha're is dead, and that Teal'c killed her in order to save Daniel's life. He refuses to believe that his wife is really dead, but is taken to see her body which was taken back to the base so she could be buried according to Abydonian tradition. Daniel blames himself for not being able to save her, but he also blames Teal'c for acting too soon, even though Daniel had been only moments away from dying.
 
@@ -3281,6 +3313,10 @@ Eventually Daniel figures out that the dreams are a message which Sha're sent in
 
 
 In the end, Daniel forgives Teal'c and realizes his own importance in the team. He decides to return to the SGC, much to the delight of Colonel Jack O'Neill (Richard Dean Anderson) who highly disliked Robert Rothman (Jason Schombing), Daniel's replacement on SG-1. While the team is off-world exploring, the Stargate activates and Daniel disappears through it. He returns to the planet when Sha're died. There, he sees her one last time, and she tells him that the boy is hidden on a place called Kheb. He promises that he will find him. Then, as the series of dreams finally ends, we are back in the beginning of the episode. Teal'c shoots Amaunet and Daniel says goodbye to Sha're.
+
+> **Major event** [~49:02, estimate] Sha're dies in this episode.
+
+> **Major event** [~49:02, estimate] First appearance: Kheb.
 
 ### Characters
 
@@ -3865,6 +3901,10 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Jolinar's_Mem
 
 - **Na'onak declares that he:** will be known again by his true name—removing his helmet to show the horribly scarred face of **Apophis** (the serpent god) which leaves SG-1, Martouf and Jacob stunned.
 
+> **Major event** [~0:00, estimate] First appearance: Delmak.
+
+> **Major event** [~9:41, estimate] First appearance: Vorash.
+
 **Part 2 of 2: TO BE CONTINUED.. · Estimate ~59:40 to ~60:00**
 
 - TO BE CONTINUED...
@@ -3881,7 +3921,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Jolinar's_Mem
 
 Stargate Command is contacted by the Tok'ra and although Major Samantha Carter (Amanda Tapping) hopes that her father would come, Martouf (JR Bourne) visits them. He tells them that Jacob Carter (Carmen Argenziano)/Selmak was captured by Sokar (David Palffy) and sent to "hell"—actually Netu (Fraser Aitcheson), the moon of Sokar's homeworld Delmak. The moon is a heavily guarded penal colony, and only one person has ever escaped: Jolinar (Tanya Reid) of Malkshur. Sokar is gaining power in the galaxy, and as the rescue of Jacob might help undermine his power, SG-1 agrees to a rescue mission with Martouf.
 
+> **Major event** [~0:00, estimate] First appearance: Delmak.
+
 travels to Vorash.]] After going to Vorash using the Stargate, the team boards a Tel'tak to fly to Netu, since the moon doesn't have its own Stargate. The plan is for Teal'c (Christopher Judge) to stay on board and monitor them, as they'll have to take escape pods to reach the planet and the ship only has four. During their journey, Martouf uses a Memory recall device to help Carter recover Jolinar's memories, since Jolinar never told anyone how she escaped. While it's activated, Carter sees memories of her father telling her about her mother's death, a romantic moment between Jolinar and Martouf, and an image of Sokar torturing Jolinar. They don't find any memories of the escape.
+
+> **Major event** [~9:41, estimate] First appearance: Vorash.
 
 .]] Arriving at the moon, the team takes the escape pods to the surface, where they enter a cave system. There they are surrounded by prisoners led by a Goa'uld named Na'onak (Dion Johnstone). Recalling more of Jolinar's memories, Carter claims they're here to see Bynarr (Bob Dawson), the lord of Netu, who appears and has them imprisoned. Once locked in a cell, Carter explains that Bynarr is somehow the key to the escape. In the cell they also find Jacob, injured and weak from torture. Bynarr uses Transportation rings to Delmak where he meets up with Sokar and tells him about the new arrivals, whom he assumed were sent there by his lord. Sokar says he did nothing of the sort. On Netu Jacob reveals that Sokar has created a giant fleet to destroy the other System Lords two weeks after he was captured. SG-1 relays this to Teal'c; if they don't make it out, he can still pass the intel to the Tok'ra High Council. When Carter is taken to Bynarr, she has flashbacks about Jolinar, who seduced Bynarr in order to flee by using the Transportation rings in Bynarr's room. After a short interview he attempts to use his Kara kesh to kill her, but is unexpectedly shot by his First Prime Na'onak.
 
@@ -4179,6 +4223,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Devil_You
 
 - Despite Teal'c's protests, the Tok'ra launches the device into Netu. Apophis is grabbed by Sokar's men. Sokar explains that he already conquered **Entac** (World visited in S03E13 "The Devil You Know"), and his **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) starts to torture Apophis to death.
 
+> **Major line** [~0:00, estimate] **Apophis (Peter Williams):** "You used this to access the memories of Jolinar left in your mind. That is the only way you could have known how to escape. I will use it to get you to tell me everything you want to know."
+
 **Part 2 of 3: On Delmak · Estimate ~37:02 to ~55:09**
 
 - At a moment of distraction, Apophis (Peter Williams) draws a concealed blade and kills Sokar's First Prime by stabbing his chest before using the blade to slit the throat of a second Jaffa guard who has appeared to inform Sokar (David Palffy) of the moon erupting.
@@ -4201,6 +4247,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Devil_You
 
 
 SG-1 once again meet Apophis (Peter Williams). He throws them in the pit and brings Major Samantha Carter (Amanda Tapping) up for interrogation. Using the Tok'ra Memory recall device and a drug called "The Blood of Sokar (David Palffy)", he plunges Sam into a dream made up of old memories. She sees herself on the day of her mother's funeral, with Jacob asking for her forgiveness. Confused, Sam remembers that she forgave her father years ago, and if she didn't, she wouldn't have joined the Stargate Program. Out of the blue, Jacob Carter (Carmen Argenziano) starts asking her how to get to Earth, and what her IDC is. Sam refuses to give in, and Apophis puts her back in the pit.
+
+> **Major line** [~0:00, estimate] **Apophis (Peter Williams):** "You used this to access the memories of Jolinar left in your mind. That is the only way you could have known how to escape. I will use it to get you to tell me everything you want to know."
 
 Meanwhile, Teal'c (Christopher Judge) escapes the Death Gliders and returns to the Tok'ra. The Council decides to launch a device that would burrow to the center of Netu and destroy the moon within twelve minutes, while Sokar is in his ship and unable to escape the blast.
 
@@ -4495,6 +4543,12 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Foothold/Tran
 
 - Another device links the alien to the original person's thoughts.
 
+> **Major event** [~0:00, estimate] First appearance: Amaunet.
+
+> **Major event** [~0:00, estimate] First appearance: Junior.
+
+> **Major line** [~5:14, estimate] **Samantha Carter (Amanda Tapping):** "I don't know how far up the chain of command the infiltration goes. It may well be contained within the SGC, but if General Hammond was compromised..."
+
 **Part 2 of 3: The Escape · Estimate ~29:00 to ~55:18**
 
 - In the meantime, the real O'Neill (Richard Dean Anderson) and Davis (Colin Cunningham) wake up, hanging from an SGC ceiling in restraints. Other SGC personnel are suspended alongside them, unconscious. They observe the fake Fraiser (Teryl Rothery) scanning an SGC member through a device and imparting his appearance to an alien. O'Neill and Davis free themselves.
@@ -4521,10 +4575,16 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Foothold/Tran
 
 SG-1 returns from a mission and notices increased security at the base, but are told it is just a precaution due to a chemical tetrachloroethylene spill on Level 23. However, once in the infirmary, the team is promptly sedated.
 
+> **Major event** [~0:00, estimate] First appearance: Amaunet.
+
+> **Major event** [~0:00, estimate] First appearance: Junior.
+
 > **Backstory: Janet Fraiser:** Janet Fraiser: Dr. Janet Fraiser, the SGC's chief medical officer: small, formidable, and the person every team hopes is waiting in the infirmary.
 
 
 Teal'c (Christopher Judge) awakens some time later and sees Dr. Janet Fraiser (Teryl Rothery) and Major General George S. Hammond (Don S. Davis) speak with unfamiliar aliens about an invasion of Earth. He feigns unconsciousness, then overpowers MSgt. Sylvester Siler (Dan Shea) and frees Major Samantha Carter (Amanda Tapping). Their escape is detected and Teal'c is captured, but Carter escapes Cheyenne Mountain.
+
+> **Major line** [~5:14, estimate] **Samantha Carter (Amanda Tapping):** "I don't know how far up the chain of command the infiltration goes. It may well be contained within the SGC, but if General Hammond was compromised..."
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
@@ -5819,6 +5879,10 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Shades_of_Gre
 
 - Upon returning, Newman explains to O'Neill that they attempt to reverse engineer most of the technologies they find, while smaller items such as the invisibility device are secretly passed to a mole in the SGC. Maybourne gives them the drop-off address for the device, and O'Neill offers to run the mission himself, explaining it as a desire to do at least once every job his new command does.
 
+> **Major line** [~0:00, estimate] **Daniel Jackson (Michael Shanks):** "Actually, General, we didn't have to promise to give them anything."
+
+> **Major line** [~19:22, estimate] **George Hammond (Don S. Davis):** "So, what did you have to promise them in return, Dr. Jackson?"
+
 **Part 2 of 2: The Gate Activates · Estimate ~29:20 to ~60:00**
 
 - Arriving at the planet where the mole will soon be, O'Neill (Richard Dean Anderson) hides the Asgard device underneath a rock near the Dial Home Device. Just as he tries to dial back, the Stargate opens, and SG-1 comes through.
@@ -5851,6 +5915,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Shades_of_Gre
 
 SG-1 goes to Tollana to negotiate a treaty with the Tollan, asking for technology to help defend Earth against the Goa'uld. The Tollans have not changed their policy about sharing their technology, and refuse to give them anything. In response, an angry Colonel Jack O'Neill (Richard Dean Anderson) steals a device that disables weapons. After SG-1 returns to Earth, the diplomatic incident caused by the Tollan's discovery of the theft forces O'Neill into early retirement. When Dr. Daniel Jackson (Michael Shanks) visits him at home in an attempt to figure out what's going on, O'Neill insults him, telling him that apparently his teammates didn't really know him at all, and that he's finally acting like himself.
 
+> **Major line** [~0:00, estimate] **Daniel Jackson (Michael Shanks):** "Actually, General, we didn't have to promise to give them anything."
+
 Now retired and unaffiliated with Stargate Command, O'Neill is approached by Colonel Harold Maybourne (Tom McBeath) to take part in a secret operation regarding the Stargate. After accepting Maybourne's proposal, O'Neill joins a rogue SG team whose standing orders are to acquire technology from other worlds, through trade or by theft. One member (Alexander Kalugin), Major Dean Newman (Christian Bocher), is one of the men who fled through the second gate when SG-1 re-captured it in Utah. O'Neill's first mission as a member of the rogue SG team is to steal an Asgard invisibility device on a protected world.
 
 > **The Crisis** One member, Major Dean Newman, is one of the men who fled through the second gate when SG-1 re-captured it in Utah.
@@ -5859,6 +5925,8 @@ Now retired and unaffiliated with Stargate Command, O'Neill is approached by Col
 
 
 SG-1 is informed that a new commander will be taking O'Neill's place, and that Major General George S. Hammond (Don S. Davis) has chosen Colonel Robert Makepeace (Steve Makaj) over Daniel Jackson's desire to have the team led by Major Samantha Carter (Amanda Tapping).
+
+> **Major line** [~19:22, estimate] **George Hammond (Don S. Davis):** "So, what did you have to promise them in return, Dr. Jackson?"
 
 Upon returning, Newman explains to O'Neill that they attempt to reverse engineer most of the technologies they find, while smaller items such as the invisibility device are secretly passed to a mole in the SGC. Maybourne gives them the drop-off address for the device, and O'Neill offers to run the mission himself, explaining it as a desire to do at least once every job his new command does.
 
@@ -6149,6 +6217,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/New_Ground/Tr
 
 - **Though Teal'c:** has proven all his beliefs to be wrong, Nyan helps Teal'c with a device that restores his vision partially, recognizing that, as a scientist, it is just as exciting to be proven wrong as it is to be proven right.
 
+> **Major line** [~0:00, estimate] **Samantha Carter (Amanda Tapping):** "Fine, the Stargate then, but that's what we came through."
+
 **Part 2 of 2: The Gate Activates · Estimate ~43:20 to ~60:00**
 
 - Rigar's (Daryl Shuttleworth) people uncover the DHD, simplifying SG-1's effort to get home. While SG-1 is confined to cages inside a tent, the gate activates and Major General **George** S.
@@ -6167,6 +6237,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/New_Ground/Tr
 
 
 .]] The team goes to a new planet where two rival factions, Bedrosians and Optricans, each living on different continents, fight over their rival theories. Bedrosians believe that they were created by Nefertum (a Goa'uld). Optricans believe that they were brought through a "gateway" by Nefertum as slaves. Stargate Command makes contact through the newly uncovered Stargate which, according to Major Samantha Carter (Amanda Tapping), previously could not be connected to, presumably because it was buried. Carter created a "cold-dialing" program to redial these Stargates in case they become uncovered again.
+
+> **Major line** [~0:00, estimate] **Samantha Carter (Amanda Tapping):** "Fine, the Stargate then, but that's what we came through."
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
@@ -6476,6 +6548,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Maternal_Inst
 
 - **Carter:** (astrophysicist and Air Force officer) is convinced that there is some hidden technology, but Daniel interrupts and asks if there's even a small part of her that believes someone can achieve a higher level.
 
+> **Major event** [~0:00, estimate] The Daniel Jackson and Ascension story arc opens in this episode.
+
 **Part 2 of 2: A Discovery · Estimate ~37:31 to ~60:00**
 
 **Meanwhile**
@@ -6496,6 +6570,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Maternal_Inst
 
 - The monk's body meanwhile vanishes in a bright light as he ascends. Then, Oma appears in her Ascended form and carries the Harcesis through the Stargate to destinations unknown.
 
+> **Major event** [~49:28, estimate] The Daniel and Sha're story arc closes in this episode.
+
 ### Original plot text
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~37:31**
@@ -6504,6 +6580,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Maternal_Inst
 
 
 Stargate Command is visited by Bra'tac (Tony Amendola), who has barely survived an attack on Chulak, which claimed the life of Moac (Aaron Douglas). Bra'tac is upset, stating that the rebellion should be led by someone younger since he fears he is becoming too old to be effective in battle. Bra'tac then tells them that Apophis (Peter Williams) is still alive and is now commanding the dead Sokar's forces, making him in fact the most powerful Goa'uld. He was the one who attacked Chulak in his search for the Harcesis child, which Sha're (Vaitiare Bandera) hid on Kheb, a legendary planet on which, according to Earth legends, Osiris hid from Setesh. With Bra'tac's help (who has also heard of the planet in Jaffa legends) they locate the planet, something SGC was unable to do in the last months. So SG-1, SG-2 and Bra'tac travel to the planet to get the child, since it hosts the whole knowledge of all Goa'uld and could be the undoing of all the Goa'uld.
+
+> **Major event** [~0:00, estimate] The Daniel Jackson and Ascension story arc opens in this episode.
 
 While SG-2 guards the Stargate, they come across a group of footprints. Teal'c (Christopher Judge) explains that six Jaffa stopped there, and Bra'tac continues, stating that an additional two more went scouting and brought back a woman before heading into the forest. In their search of the forest, they find the Jaffa bodies, sizzled to a crisp although it appears as nothing has touched them. Bra'tac finds the woman who was possibly carrying the Harcesis child since her hands aren't bound. She tried to run, and the Jaffa shot her low enough to ensure that they did not accidently hit the child. Then someone or something took out the Jaffa.
 
@@ -6522,6 +6600,8 @@ Daniel begins to learn about how to access the hidden powers of telekinesis and 
 Meanwhile, the others become more and more impatient since they know that Apophis (Peter Williams) will send another strike force to the planet. However, Daniel (Michael Shanks) convinces them to stay and continues his training so that he can protect the child. Nevertheless, the fears of the others become true when they discover that a Goa'uld assault force is on the planet. So, SG-1 sets up a defense at the temple while Daniel sees an ethereal being which leads him to the Harcesis. When he is about to leave with the child, he realizes that he doesn't have any powers. It was the being herself, trying to communicate to Daniel that Oma only wanted him to realize that the child would be safer with her. He lets the being take the child, although he knows that the boy would give them a great strategic advantage against the Goa'uld.
 
 Meanwhile, SG-1 and the Jaffa are at a standoff, both sides unwilling to bow to the other. The monk, saying they are not welcome, is shot and killed by the Jaffa. Suddenly, Daniel arrives and tells SG-1 to drop their weapons, because using them would anger Oma Desala (Carla Boudreau), the ascended being who is guarding the temple. SG-1 surrenders, but before the Jaffa can execute them, the shots from the staff weapons are dispelled much to the amazement of Bra'tac (Tony Amendola) and Teal'c (Christopher Judge) while seconds later, a bolt of lightning shoots from the clouds above and kills all the Jaffa. The monk's body meanwhile vanishes in a bright light as he ascends. Then, Oma appears in her Ascended form and carries the Harcesis through the Stargate to destinations unknown.
+
+> **Major event** [~49:28, estimate] The Daniel and Sha're story arc closes in this episode.
 
 > **The Crisis** SG-1 surrenders, but before the Jaffa can execute them, the shots from the staff weapons are dispelled much to the amazement of Bra'tac and Teal'c while seconds later, a bolt of lightning shoots from the clouds above and kills all...
 
@@ -6831,6 +6911,12 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Crystal_Skull
 
 - **Tests on the skull:** find nothing to help them locate Daniel, so Sam suggests they visit Nick Ballard. Fraiser admits she checked on Nick and found he had committed himself to a after suffering a caused by being unable to have the skull teleport him.
 
+> **Major line** [~0:00, estimate] **Samantha Carter (Amanda Tapping):** "Well, that means something inside this pyramid is slowing down neutrinos. Normally, neutrinos pass right through ordinary matter, no matter how dense. I mean, something like 500 million billion just passed through you."
+
+> **Major line** [~7:24, estimate] **Janet Fraiser (Teryl Rothery):** "Colonel I can only guess at the effect this type of radiation may have on the human body. I recommend limited exposure. Ten, 15 minutes at the most."
+
+> **Major line** [~14:11, estimate] **Daniel Jackson (Michael Shanks):** "Wait a minute, that's not enough time. I mean there has to be some sort of radiation suit, or a..."
+
 **Part 2 of 2: Visions and Dreams · Estimate ~31:56 to ~60:00**
 
 - **SG-1:** visits Ballard (Jan Rubeš) in the hospital. An invisible Daniel (Michael Shanks) attends, encouraging his oblivious grandfather to help them.
@@ -6867,12 +6953,18 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Crystal_Skull
 
 The members of SG-1 are watching MALP telemetry of a giant Mayan pyramid. The MALP proceeds into the pyramid, but comes to a span which is too narrow for it to traverse. Major Samantha Carter (Amanda Tapping) pans the MALP camera across the cavern and realizes that the pyramid contains leptons, which means a material is slowing Neutrinos, a significant scientific find. Dr. Daniel Jackson (Michael Shanks) has Sam zoom in on the object at the other end. Daniel informs them that it is a crystal skull, identical to the one Daniel's grandfather Nicholas (Jan Rubeš) Ballard discovered in 1971 in Belize.
 
+> **Major line** [~0:00, estimate] **Samantha Carter (Amanda Tapping):** "Well, that means something inside this pyramid is slowing down neutrinos. Normally, neutrinos pass right through ordinary matter, no matter how dense. I mean, something like 500 million billion just passed through you."
+
 > **Backstory: Janet Fraiser:** Janet Fraiser: Dr. Janet Fraiser, the SGC's chief medical officer: small, formidable, and the person every team hopes is waiting in the infirmary.
 
 
 Daniel briefs SG-1, Major General George S. Hammond (Don S. Davis) and Dr. Janet Fraiser (Teryl Rothery) on the skull that his grandfather found, explaining that his grandfather believed the skull transported him to another planet where he met aliens. His grandfather never managed to repeat the event and was scorned by the academic community. General Hammond authorizes a recon mission to the planet, but Dr Fraiser warns that she is unsure what effect the radiation caused by the leptons might have, and recommends no more than ten to fifteen minutes of exposure.
 
+> **Major line** [~7:24, estimate] **Janet Fraiser (Teryl Rothery):** "Colonel I can only guess at the effect this type of radiation may have on the human body. I recommend limited exposure. Ten, 15 minutes at the most."
+
 SG-1 travels to the planet and enters the pyramid, where Carter finds high, but safe, levels of radiation. The team finds the crystal skull, which Daniel immediately becomes entranced with. Radiation levels begin to increase, and Teal'c (Christopher Judge) notices a form of energy surrounding Daniel. Teal'c, unable to get Daniel's attention, fires his Zat'nik'tel at the skull. The energy dissipates, but SG-1 can no longer see Daniel, who is now unconscious. Carter warns O'Neill (Richard Dean Anderson) that the radiation levels are dangerously high before passing out. SG-1 returns to Stargate Command, without Daniel.
+
+> **Major line** [~14:11, estimate] **Daniel Jackson (Michael Shanks):** "Wait a minute, that's not enough time. I mean there has to be some sort of radiation suit, or a..."
 
 O'Neill and Carter are treated for radiation exposure while Hammond uses the MALP to scan for Daniel, but finds nothing. Teal'c, who is partially protected by his symbiote and consequently in full health, returns to retrieve the skull so that it can be studied in an attempt to learn how rescue Daniel, who they believe was teleported to an unknown location. As Teal'c removes the skull, Daniel regains consciousness and asks what has happened, but Teal'c does not hear Daniel and runs straight through him. Daniel follows Teal'c through the Stargate back to the SGC. Tests on the skull find nothing to help them locate Daniel, so Sam suggests they visit Nick Ballard. Fraiser admits she checked on Nick and found he had committed himself to a after suffering a caused by being unable to have the skull teleport him.
 
@@ -7183,6 +7275,12 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Nemesis/Trans
 
 - However Hammond (Don S. Davis) overrules the order and sends them anyway much to Jack's anger. Carter explains that a shuttle is ready to launch and can reach them in a matter of hours as long as they have the correct coordinates.
 
+> **Major event** [~0:00, estimate] The Replicator War story arc opens in this episode.
+
+> **Major event** [~0:00, estimate] First appearance: Replicators.
+
+> **Major line** [~0:00, estimate] **Thor (Michael Shanks):** "Under my command, the Biliskner was called into battle against an enemy we have named "Replicators." During the battle, this ship became infested by the technology. The Replicators accessed the computer which contained information about your planet and plotted a course here. The crew was transported off the ship. I destroyed the outbound transporter technology to prevent the Replicators from escap"
+
 **Part 2 of 3: Arrival · Estimate ~26:04 to ~52:23**
 
 - After more discussion with Thor (Michael Shanks), SG-1 must try to retake the bridge and crash the ship in the atmosphere to burn it up. However, when Teal'c (Christopher Judge) and O'Neill (Richard Dean Anderson) reach the bridge it is completely overrun with Replicators and there is no chance of even reaching the navicomputer let alone putting in a new course.
@@ -7205,6 +7303,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Nemesis/Trans
 
 - **SG-1:** transports the Alpha gate, the gate at Stargate Command, on board with Hammond (Don S. Davis) later ordering that the Beta gate be brought out of storage and set up.
 
+> **Major line** [~26:04, estimate] **Thor (Michael Shanks):** "The replicators were brought upon an Asgard ship, for study, before the danger could be fully comprehended."
+
 **Part 3 of 3: The Plan · Estimate ~52:23 to ~60:00**
 
 - Back on the ship, SG-1 plan to gate to **P3X-234** (World visited in S03E22 "Nemesis") and then home to the Beta gate. However the energy output of the transporter has attracted the Replicators to the Gate. Teal'c (Christopher Judge) activates the gate manually while O'Neill (Richard Dean Anderson) and Carter (Amanda Tapping) cover him from a huge swarm of Replicators.
@@ -7214,6 +7314,8 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Nemesis/Trans
 - However while the ship sinks, one surviving Replicator crawls to the surface, revealing that the Replicator threat lives on.
 
 - TO BE CONTINUED...
+
+> **Major event** [~59:44, estimate] The Season 3 finale.
 
 ### Original plot text
 
@@ -7230,6 +7332,12 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Nemesis/Trans
 
 Dr. Daniel Jackson (Michael Shanks) is resting in the infirmary because his appendix has been removed. Thus, the rest of SG-1 gets leave time. Teal'c (Christopher Judge) is off world visiting his son and Colonel Jack O'Neill (Richard Dean Anderson) tries to invite Major Samantha Carter (Amanda Tapping) to a fishing trip in Minnesota. Carter follows O'Neill halfway through the base to wish him a good time when he disappears in a flash of light. O'Neill finds himself on an Asgard ship orbiting Earth. He encounters the Replicators who have infested the Biliskner, Thor's ship. Thor (Michael Shanks) is on board and explains that the Replicators took over his ship. The navicomputer contained the coordinates for Earth and they set a course for it. Thor is also dying but has made recordings about the technical specifications of the Biliskner so that O'Neill might find a way to stop the Replicators from landing on Earth. Thor also disabled the outbound transporter beams to prevent the Replicators from escaping.
 
+> **Major event** [~0:00, estimate] The Replicator War story arc opens in this episode.
+
+> **Major event** [~0:00, estimate] First appearance: Replicators.
+
+> **Major line** [~0:00, estimate] **Thor (Michael Shanks):** "Under my command, the Biliskner was called into battle against an enemy we have named "Replicators." During the battle, this ship became infested by the technology. The Replicators accessed the computer which contained information about your planet and plotted a course here. The crew was transported off the ship. I destroyed the outbound transporter technology to prevent the Replicators from escap"
+
 Back on Earth, Stargate Command has been trying to locate the ship in orbit but the Asgard cloaking device prevents such detection. O'Neill sends a real-time holographic image into the SGC conference room where Major General George S. Hammond (Don S. Davis), Carter and Teal'c were discussing the situation. O'Neill needs 10 pounds of PBX, a Franchi SPAS-12 shotgun, USAS-12 automatic shotgun shotgun, and a BF-8 at the foot of the Stargate.
 
 O'Neill explains that he needs the ordnance to destroy the ship. He also explains that no one is going to get off the ship and orders Carter and Teal'c not to come on board.
@@ -7239,6 +7347,8 @@ However Hammond overrules the order and sends them anyway much to Jack's anger. 
 **Plot part 2 of 3 · Estimate ~26:04 to ~52:23**
 
 After more discussion with Thor (Michael Shanks), SG-1 must try to retake the bridge and crash the ship in the atmosphere to burn it up. However, when Teal'c (Christopher Judge) and O'Neill (Richard Dean Anderson) reach the bridge it is completely overrun with Replicators and there is no chance of even reaching the navicomputer let alone putting in a new course. They must make a new plan.
+
+> **Major line** [~26:04, estimate] **Thor (Michael Shanks):** "The replicators were brought upon an Asgard ship, for study, before the danger could be fully comprehended."
 
 Carter (Amanda Tapping) and Thor then suggest putting an elementary Naquadah enhanced bomb (BF-8) on the deceleration drive and detonate it when the ship enters the atmosphere. SG-1 has to place it on the outside of the hull, as Thor explained that the ship's internal systems included explosion suppressors. Teal'c volunteers to place the bomb because his Goa'uld symbiote will protect him from possible radiation around the ship.
 
@@ -7257,6 +7367,8 @@ O'Neill blows the bomb and the ship tumbles out of control and crashes in the Pa
 However while the ship sinks, one surviving Replicator crawls to the surface, revealing that the Replicator threat lives on.
 
 TO BE CONTINUED...
+
+> **Major event** [~59:44, estimate] The Season 3 finale.
 
 ### Characters
 
