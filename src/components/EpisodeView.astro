@@ -189,7 +189,7 @@ const explained = explainedRaw
               let marker: string | null = null;
               if (!seenPara.has(b.paraIndex)) {
                 seenPara.add(b.paraIndex);
-                marker = fmtClock(timings.paraStart[b.paraIndex] || 0);
+                marker = fmtClock(timings.paraStart[b.paraIndex] || 0) + (timings.paraBasis && timings.paraBasis[b.paraIndex] === 'estimate' ? ' Estimate' : '');
               }
               return { lead: b.lead, html: mdInline(annotatedTexts[bi++]), marker, paraIndex: b.paraIndex, paraEnd: b.paraEnd };
             }),
@@ -656,7 +656,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
         <div class="plot">
           {chunk.map((p, j) => (
             <>
-              <p><span class="para-time">~{fmtClock(timings.paraStart[i * CHUNK + j])}</span><span set:html={annotatedChunks[i][j]} /></p>
+              <p><span class="para-time">~{fmtClock(timings.paraStart[i * CHUNK + j])}{timings.paraBasis && timings.paraBasis[i * CHUNK + j] === 'estimate' ? ' Estimate' : ''}</span><span set:html={annotatedChunks[i][j]} /></p>
               {goauldForPara(i * CHUNK + j).map(({ l }: any) => (
                 <aside class="goa-callout">
                   <span class="goa-tag">In Goa'uld</span>{' '}

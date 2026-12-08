@@ -413,6 +413,18 @@ console.log(`Transcripts: ${direct} direct transcript links and ${fb} episode pa
     const tdir = path.join(root, 'src', 'data', 'timings');
     const anchored = existsSync(tdir) ? readdirSync(tdir).filter((n) => /^S\d{2}E\d{2}\.json$/.test(n)).length : 0;
     console.log(`Plot timings anchored vs estimated: ${anchored} episodes subtitle anchored, ${exp.episodes.length - anchored} episodes on estimates.`);
+    try {
+      const s1t = JSON.parse(readFileSync(path.join(root, 'src', 'data', 'timings', 'S01E01.json'), 'utf8'));
+      if (Array.isArray(s1t.paraBasis)) {
+        const counts = {};
+        for (const b of s1t.paraBasis) counts[b] = (counts[b] || 0) + 1;
+        console.log(`S01E01 beat markers: ${s1t.paraBasis.length} beats, ${counts.subtitle || 0} subtitle matched, ${counts.scene || 0} scene anchored, ${counts.estimate || 0} labelled Estimate on the marker.`);
+      } else {
+        warns.push('TIMINGS: S01E01 override has no paraBasis array; beat markers cannot be audited.');
+      }
+    } catch (e) {
+      warns.push(`TIMINGS: S01E01 beat audit failed: ${e.message}`);
+    }
   }
 } catch (e) {
   warns.push(`transcript/timing validation failed: ${e.message}`);

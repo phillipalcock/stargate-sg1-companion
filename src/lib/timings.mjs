@@ -42,7 +42,10 @@ export function computeTimings(paragraphs, runtimeMinutes, override) {
       paraStart: Array.isArray(override.paraStart) && override.paraStart.length === paragraphs.length
         ? override.paraStart
         : paraStart,
+      paraBasis: Array.isArray(override.paraBasis) && override.paraBasis.length === paragraphs.length
+        ? override.paraBasis
+        : null,
     };
   }
-  return { source: 'guide', estimated: true, chunks, paraStart };
+  return { source: 'guide', estimated: true, chunks, paraStart, paraBasis: null };
 }
