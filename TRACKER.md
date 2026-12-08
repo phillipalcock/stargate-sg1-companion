@@ -20,7 +20,7 @@ Site: https://stargate-sg1-companion.vercel.app · Repo: phillipalcock/stargate-
 | Sidelines (8 series threads) | Done | 104 of 213 episodes rule tagged; /sidelines/ index and per-sideline pages live |
 | The Crisis (one per episode) | Done | 1 hand flagged (S01E01), 200 rule derived, 12 documented exceptions |
 | Backstory inserts | Done | 632 inserts (3 hand written for S01E01, 629 generated from library first appearances) |
-| Goa'uld full pass (all 213) | In progress | S01E01 complete (24 lines, 12 translated, 12 no published translation) and the film checked; 212 episodes still unchecked |
+| Goa'uld full pass (all 213) | In progress | 44 of 214 units checked (82 lines: 30 with a sourced translation, 52 with no published translation; 29 units checked with none spoken); Seasons 1 and 2 complete, Seasons 3 to 10 in progress. S01E22 does not exist in the export (Season 1 runs to S01E21) |
 | Before You Watch briefing (cold open, catch-up, one to watch, motivations, music) | Queued | Not started. Standing rule: the briefing never names the episode's Crisis |
 | Library deep enrichment (kills the stub debt) | Queued | 279 stub planets and 14 zero-link entries still outstanding |
 | Production files, References, Memes, This Comes Back callbacks | Queued | One combined fieldwork pass, not started |
@@ -57,7 +57,7 @@ Site: https://stargate-sg1-companion.vercel.app · Repo: phillipalcock/stargate-
 | 6 | "guard (Carlos Lauchu)s" on the film page | Verification sweep, 2026-12-08 | Cast string "Anubis, captain of Ra's guard" registered the surname "guard" | Cast names are cut at the first comma before registering. Verified clean on /movie/ |
 | 7 | Highlight reading button inert on the live site | Phil, live, 2026-12-07 | Probable stale external module bundle in a tab held open across six deployments; the logic itself passed in a real browser | Highlight code moved to an inline classic script with a current-word readout and a no-text fallback message. Puppeteer acceptance passed 18 of 18 on built S01E01 |
 | 8 | Character face images could not be pushed (27 JPEGs) | Faces batch | The connector push route accepts UTF-8 text only | Faces are served from their recorded TVMaze source URLs (the same pattern as episode stills); downloaded masters are kept locally and the data file records both. Placeholder for Junior ships as a text SVG |
-| 9 | Two push interruptions (service restart; one HTTP 413) | 2026-12-08 | Platform restart; season packs too large in one push | Remote head checked before every retry; nothing double pushed. Packs now always split at 5 per push |
+| 9 | Two push interruptions (service restart; one HTTP 413) | 2026-12-08 | Platform restart; season packs too large in one push | Remote head checked before every retry; nothing double pushed. Packs now always split at 5 per push. Follow-up 2026-12-08 (restart run): the two season pack pushes that timed out on approval in the previous run (packs 1-5 and 6-10 carrying the actor annotation fixes) were pushed with Phil's approval: packs 1-5 at remote commit 26dd495f, packs 6-10 at 3c75bcbd (new head, verified by list_commits). Live check: season-02 pack on the live site shows "Samantha Carter (Amanda Tapping)" and every Carmen Argenziano mention is attached to Jacob Carter; the wrong pairing "Samantha Carter (Carmen Argenziano)" is absent live and in the local packs (0 in all 10) |
 | 10 | Downloads sidelines section silently missing in its first commit | Self-check, 2026-12-08 | Insertion anchor string did not exist; the replace no-opped | Inserted against the real anchor and verified in the output files (106 sheets carry the section) |
 
 ## Open items and debts
@@ -65,7 +65,7 @@ Site: https://stargate-sg1-companion.vercel.app · Repo: phillipalcock/stargate-
 - Truncated plots in source data (shown to the last complete sentence, noted on the page): S01E01, S07E21, S07E22, S08E05.
 - 14 zero-link library entries hidden from the public index until enrichment gives them real content: Al'kesh, Daedalus, Death glider, F-302, GDO, Ha'tak, MALP, Naquadah, Naquadria, Orilla, Prometheus, Ribbon device, Ring transporter, Tel'tak. Plus 279 stub planet entries awaiting the enrichment batch.
 - Timings: 1 episode subtitle anchored (S01E01, all 23 parts; beats 19 subtitle, 22 scene, 51 labelled Estimate), 212 episodes on labelled estimates, film on estimates.
-- Goa'uld: 2 of 214 units checked (S01E01, the film), 212 unchecked. Validator lists them.
+- Goa'uld: 44 of 214 units checked (Seasons 1 and 2 plus the film), 170 unchecked (Seasons 3 to 10, in progress). Validator lists them.
 - Crisis exceptions (no derivable crisis beat; documented, not forced): S01E08, S02E13, S02E14, S02E17, S03E05, S03E09, S03E11, S06E13, S07E20, S08E15, S08E19, S10E06.
 - Sideline coverage: diplomacy 56 episodes, secrecy 16, humanity-machines 16, science-vs-military 15, false-gods 11, power 11, family-loss 7, gender-military 0 rule based (it grows from flagged moments; S01E01 carries it).
 - Explained part titles: some rule titles are blunt (for example S01E01 Part 3, "As she grabs it despite her colleagues"). Titles are generated, not hand written.

@@ -1,0 +1,22 @@
+{
+  "code": "S01E13",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Hathor (episode)/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Ring'tel nok)"
+  ],
+  "lines": [
+    {
+      "chunk": 3,
+      "para": 11,
+      "time": 2703,
+      "timeBasis": "guide",
+      "speaker": "Hathor",
+      "text": "Ring'tel nok.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Hathor speaks from the hot tub in the locker room as Carter's team surrounds her. The language page lists the similar 'Rin tel nok' as 'Protect me now!', but the transcript spelling is 'Ring'tel nok', so the line is recorded without a translation rather than assumed to be the same phrase."
+    }
+  ]
+}

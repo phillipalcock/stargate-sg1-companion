@@ -1,0 +1,34 @@
+{
+  "code": "S01E11",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Bloodlines/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Obi tan, Shree and Tek matte)"
+  ],
+  "lines": [
+    {
+      "chunk": 2,
+      "para": 4,
+      "time": 1155,
+      "timeBasis": "guide",
+      "speaker": "Bra'tac",
+      "text": "Obi tan! Shree! Shree! Shree!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Bra'tac appears behind O'Neill outside Teal'c's burned out house and holds a staff weapon to his neck. No published translation for the line as transcribed."
+    },
+    {
+      "chunk": 2,
+      "para": 4,
+      "time": 1155,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Tek matte Bra'tac.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c greets his old master. The language page lists 'Tek'ma'te' as 'Friend, greeting of respect', but the transcript spelling is 'Tek matte', so the line is recorded without a translation rather than assumed to be the same phrase."
+    }
+  ]
+}

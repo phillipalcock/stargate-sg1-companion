@@ -1,0 +1,22 @@
+{
+  "code": "S01E20",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Politics/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Kal shak)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 2,
+      "time": 1322,
+      "timeBasis": "guide",
+      "speaker": "Kawalsky",
+      "text": "Jaffa kal shak.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Heard in the flashback to The Enemy Within that Senator Kinsey's hearing reviews: the Goa'uld in Kawalsky confronts Teal'c on the gate ramp. The language page lists 'kel shak' as 'What is going on', but the transcript spelling is 'kal shak', so the line is recorded without a translation. The same line is recorded for The Enemy Within itself, spelled there 'Jaffa! Kal Shak!'."
+    }
+  ]
+}

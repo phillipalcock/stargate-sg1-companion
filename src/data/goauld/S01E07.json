@@ -1,0 +1,128 @@
+{
+  "code": "S01E07",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (The Nox/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Kree, Shol'va, Tal shaka mel, Niss trah and the other lines as transcribed)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 290,
+      "timeBasis": "guide",
+      "speaker": "Apophis",
+      "text": "Jaffa.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript",
+      "translatedInEpisode": false,
+      "note": "Apophis speaks the word in the forest and his First Prime Shak'l steps forward to study a track on the ground."
+    },
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 290,
+      "timeBasis": "guide",
+      "speaker": "Apophis",
+      "text": "Kree ta'k.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Apophis has just caught a staff weapon thrown to him in the ambush. The language page lists 'Kree tak?' as 'Is this a trick?', but the transcript spelling is 'Kree ta'k', so the line is recorded without a translation. 'Kree' on its own is the call to attention."
+    },
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 290,
+      "timeBasis": "guide",
+      "speaker": "Apophis",
+      "text": "Teal'c. Jaffa Shol'va!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Apophis denounces Teal'c in front of the fallen SG-1. Word note from the language page: shol'va means traitor or heretic. The full phrase has no published translation."
+    },
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 290,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Tal shakka mel. I die free.",
+      "translation": "I die free.",
+      "source": "The episode itself: Teal'c gives the English straight after the Goa'uld",
+      "translatedInEpisode": true,
+      "note": "The language page lists the near-identical 'Tal shaka mel' with the same meaning, 'I die free!'."
+    },
+    {
+      "chunk": 1,
+      "para": 3,
+      "time": 971,
+      "timeBasis": "guide",
+      "speaker": "Apophis",
+      "text": "Jaffa! Jot'keen! Tee'ka!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript",
+      "translatedInEpisode": false,
+      "note": "Apophis gives the order and the Jaffa guard behind him leaves promptly. No published translation."
+    },
+    {
+      "chunk": 1,
+      "para": 3,
+      "time": 971,
+      "timeBasis": "guide",
+      "speaker": "A Jaffa",
+      "text": "Apophis. Kree. Shal'tak.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "A Jaffa runs up to report to Apophis that the search has been made. Word note from the language page: kree is the call to attention. The rest of the line has no published translation."
+    },
+    {
+      "chunk": 1,
+      "para": 3,
+      "time": 971,
+      "timeBasis": "guide",
+      "speaker": "Apophis",
+      "text": "Jaffa! Ma'kree?",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript",
+      "translatedInEpisode": false,
+      "note": "Apophis questions a Jaffa on the forest path; the Jaffa answers in English that he cannot find the Stargate. No published translation."
+    },
+    {
+      "chunk": 2,
+      "para": 5,
+      "time": 1537,
+      "timeBasis": "guide",
+      "speaker": "Shak'l",
+      "text": "Keest'ra! Keest'ra!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript",
+      "translatedInEpisode": false,
+      "note": "Shak'l, escaped from the Nox hut, calls out in the forest and Apophis sends a Jaffa to find him. No published translation."
+    },
+    {
+      "chunk": 2,
+      "para": 5,
+      "time": 1537,
+      "timeBasis": "guide",
+      "speaker": "Shak'l",
+      "text": "Niss Trah! Niss Trah!",
+      "translation": "I am here! I am here!",
+      "source": "Stargate Wiki Goa'uld language page, entry: Niss trah (I am here!)",
+      "translatedInEpisode": false
+    },
+    {
+      "chunk": 2,
+      "para": 5,
+      "time": 1537,
+      "timeBasis": "guide",
+      "speaker": "Shak'l",
+      "text": "Niss Trah!",
+      "translation": "I am here!",
+      "source": "Stargate Wiki Goa'uld language page, entry: Niss trah (I am here!)",
+      "translatedInEpisode": false
+    }
+  ]
+}

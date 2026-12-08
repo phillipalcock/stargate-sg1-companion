@@ -1,0 +1,46 @@
+{
+  "code": "S01E19",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (There But for the Grace of God/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Kree Shak, Hagga shak and Ha're kree)"
+  ],
+  "lines": [
+    {
+      "chunk": 2,
+      "para": 7,
+      "time": 1967,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Kree Shak!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "The Teal'c of the alternate reality challenges O'Neill as the Jaffa invade the base. The language page lists 'kel shak' as 'What is going on', but the first word here is transcribed 'Kree', so the line is recorded without a translation."
+    },
+    {
+      "chunk": 2,
+      "para": 7,
+      "time": 1967,
+      "timeBasis": "guide",
+      "speaker": "Jaffa Warrior",
+      "text": "Hagga shak!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript",
+      "translatedInEpisode": false,
+      "note": "One of the invading Jaffa shouts this as Teal'c confronts O'Neill. No published translation."
+    },
+    {
+      "chunk": 2,
+      "para": 7,
+      "time": 1967,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Ha're kree.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c holds up a hand to stop the warrior and speaks this line before O'Neill begins his story. Word note from the language page: kree is the call to attention. The full line has no published translation."
+    }
+  ]
+}
