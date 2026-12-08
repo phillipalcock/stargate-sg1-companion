@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+// @ts-ignore plain JS data accessors shared with the briefing builder
+import { musicSeries, musicEpisodeNotes } from '../lib/briefing.mjs';
+
+const series: any = musicSeries;
+const episodeEntries = Object.entries(musicEpisodeNotes as Record<string, any>)
+  .filter(([, v]) => v && (v.credit || (v.notes && v.notes.length)))
+  .sort(([a], [b]) => a.localeCompare(b));
+const hrefFor = (code: string) => (code === 'MOVIE' ? '/movie/' : `/episodes/${code.toLowerCase()}/`);
+---
+
+<style>
+  .step-card {
+    border: 1.5px solid var(--line); border-radius: var(--radius);
+    padding: 0.9rem 1.1rem; margin: 1rem 0; background: #fff; box-shadow: var(--shadow);
+  }
+  .step-card h2 { margin-top: 0; }
+  .step-card ol, .step-card ul { margin: 0.4rem 0; padding-left: 1.3rem; }
+  .step-card li { margin-bottom: 0.45rem; }
+  .step-card.gold { border: 2px solid var(--gold); background: #fffaf0; }
+  .step-card.gold h2 { color: #8a5c07; }
+  .step-card.teal { border: 2px solid var(--teal); background: #f4fbfa; }
+  .step-card.teal h2 { color: #0a5f5e; }
+  .src-list { font-size: 0.9rem; }
+</style>
+
+<Base title="The music of Stargate SG-1" description="How Stargate sounds: David Arnold's 1994 film score, Joel Goldsmith's series music, the other composers of the first two seasons, and the five soundtrack albums, with the documented score credits for individual episodes.">
+  <h1>The music of Stargate SG-1</h1>
+
+  <section class="step-card teal">
+    <h2>From the film score to the series sound</h2>
+    {series.paragraphs.map((p: string) => <p>{p}</p>)}
+  </section>
+
+  <section class="step-card gold">
+    <h2>The soundtrack albums</h2>
+    <ul>
+      {series.albums.map((a: any) => (
+        <li>
+          <strong>{a.title}</strong> ({a.label}). {a.note}
+          <br /><span class="meta">Source: {a.source}.</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="step-card">
+    <h2>Episode score notes</h2>
+    <p>
+      Most episodes have no score credit or released cue documented in published sources, and the
+      Companion does not guess at them: those episode pages carry the series credit line instead.
+      The episodes below are the ones with something documented.
+    </p>
+    <ul>
+      {episodeEntries.map(([code, v]: [string, any]) => (
+        <li>
+          <a href={hrefFor(code)}>{code}</a>
+          {v.credit && <>: <strong>{v.credit}</strong></>}
+          {(v.notes || []).map((n: string) => <> {n}</>)}
+          <br /><span class="meta">Source: {v.source}.</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="step-card">
+    <h2>Sources</h2>
+    <ul class="src-list">
+      {series.sources.map((s: any) => (
+        <li><a href={s.url} rel="noopener">{s.label}</a></li>
+      ))}
+    </ul>
+  </section>
+</Base>

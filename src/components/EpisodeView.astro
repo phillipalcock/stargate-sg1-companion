@@ -1,8 +1,11 @@
 ---
 import {
   exportByCode, questionsByCode, humanDate, firstSentence, cleanPlot,
-  curatedGuestCast, flatQuotes, triviaItems, NAME_ALIASES,
+  curatedGuestCast, flatQuotes, triviaItems, NAME_ALIASES, briefingContext,
 } from '../lib/companion';
+// @ts-ignore plain JS briefing builder shared with the downloads script
+import { buildBriefing, setMovieSummary } from '../lib/briefing.mjs';
+import movieJson from '../data/movie.json';
 import { exportLibraryBySlug } from '../lib/companion';
 // @ts-ignore plain JS prompt builder shared with the downloads script
 import { buildAiPrompts } from '../lib/prompts.mjs';
@@ -122,6 +125,51 @@ const actorData = buildActorForms({
   extraCast: isMovie && movieData ? movieData.cast : [],
   priorityNames: d.characters || [],
 });
+
+// Before You Watch briefing: cold open, catch-up (prior episodes only),
+// one to watch, going-in motivations, and the music. Built by
+// src/lib/briefing.mjs under strict spoiler discipline; actor names are
+// annotated here with one seen-set for the whole section.
+setMovieSummary(briefingContext, (movieJson as any).summary || '');
+const briefingRaw = buildBriefing({
+  ...promptInput,
+  rating: d.tvmazeRating || 0,
+  season: d.season || 0,
+  number: d.episode || 0,
+  seasonTotal,
+  guestNames: guests.map((g: any) => g.character),
+}, briefingContext);
+const bSeen = new Set<string>();
+// The briefing annotates people only: a cast form whose name is also a
+// race or a device in this episode ("Jaffa") must not bracket prose.
+const briefingForms = actorData.forms.filter(
+  (f: any) => ![...(d.races || []), ...(d.technology || [])].includes(f.full)
+);
+const bAnn = (t: string) => annotateActors(t, briefingForms, bSeen);
+const briefing = {
+  coldOpen: {
+    happening: bAnn(briefingRaw.coldOpen.happening),
+    people: briefingRaw.coldOpen.people.map((p: any) => ({
+      label: speakerWithActor(p.name, actorData.byFull),
+      note: p.note,
+    })),
+    watchFor: briefingRaw.coldOpen.watchFor.map((w: string) => bAnn(w)),
+  },
+  catchUp: {
+    opener: briefingRaw.catchUp.opener ? bAnn(briefingRaw.catchUp.opener) : null,
+    items: briefingRaw.catchUp.items.map((it: any) => ({ label: it.label, text: bAnn(it.text), link: it.link })),
+  },
+  oneToWatch: {
+    watch: briefingRaw.oneToWatch.watch.map((w: any) => ({ name: w.name, line: bAnn(w.line) })),
+    stakes: bAnn(briefingRaw.oneToWatch.stakes),
+    arcsLine: briefingRaw.oneToWatch.arcsLine || '',
+  },
+  motivations: briefingRaw.motivations.map((m: any) => ({
+    who: speakerWithActor(m.who, actorData.byFull),
+    text: bAnn(m.text),
+  })),
+  music: briefingRaw.music,
+};
 const momentModules = import.meta.glob('../data/moments/*.json', { eager: true, import: 'default' }) as Record<string, any>;
 const momentsData: any = (Object.values(momentModules).find((m: any) => m && m.code === d.code) as any) || null;
 const momentsList: any[] = momentsData && Array.isArray(momentsData.moments) ? momentsData.moments : [];
@@ -262,6 +310,18 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   }
   .why h2 { margin: 0 0 0.25rem; font-size: 1rem; }
   .why p { margin: 0; }
+  .briefing {
+    border: 2px solid var(--teal); border-radius: var(--radius);
+    padding: 0.9rem 1.1rem; margin: 1.2rem 0; background: #f4fbfa;
+  }
+  .briefing > h2 { margin: 0 0 0.3rem; color: #0a5f5e; }
+  .briefing h3 { margin: 1rem 0 0.3rem; font-size: 1rem; color: var(--horizon-dark); }
+  .briefing p { margin: 0.3rem 0; }
+  .briefing ul { margin: 0.3rem 0 0.5rem; padding-left: 1.25rem; }
+  .briefing li { margin: 0.3rem 0; line-height: 1.5; }
+  .briefing .b-label { font-weight: 800; }
+  .briefing .b-note { color: var(--muted); font-size: 0.92rem; }
+  .briefing .b-source { color: var(--muted); font-size: 0.82rem; margin-top: 0.2rem; }
   .focus-row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0.8rem 0; }
   .plot { font-family: var(--font-read); font-size: 1.06rem; }
   details.plot-chunk {
@@ -535,6 +595,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
 
 <nav class="jumpnav focus-hide" aria-label="On this page">
   <a href="#summary">Summary</a>
+  <a href="#before-you-watch">Before you watch</a>
   <a href="#plot">Plot</a>
   {quotes.length > 0 && <a href="#quotes">Quotes</a>}
   {trivia.length > 0 && <a href="#trivia">Trivia</a>}
@@ -605,6 +666,64 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
     ))}
   </div>
 )}
+
+<section class="briefing" id="before-you-watch" aria-label="Before you watch">
+  <h2>Before you watch</h2>
+  <p class="b-note">Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.</p>
+
+  <h3>The cold open</h3>
+  <p>{briefing.coldOpen.happening}</p>
+  {briefing.coldOpen.people.length > 0 && (
+    <ul>
+      {briefing.coldOpen.people.map((p: any) => (
+        <li><span class="b-label">{p.label}</span>{p.note ? <>: {p.note}</> : null}</li>
+      ))}
+    </ul>
+  )}
+  <p><span class="b-label">What to watch for</span></p>
+  <ul>
+    {briefing.coldOpen.watchFor.map((w: string) => <li>{w}</li>)}
+  </ul>
+
+  <h3>What you need to know</h3>
+  {briefing.catchUp.opener && <p>{briefing.catchUp.opener}</p>}
+  {briefing.catchUp.items.map((it: any) => (
+    <p>
+      <span class="b-label">{it.label}:</span> {it.text}
+      {it.link && <> <a href={it.link}>Open the film page</a>.</>}
+    </p>
+  ))}
+
+  {(briefing.oneToWatch.watch.length > 0 || briefing.oneToWatch.stakes) && (
+    <>
+      <h3>One to watch</h3>
+      {briefing.oneToWatch.watch.map((w: any) => <p>{w.line}</p>)}
+      {briefing.oneToWatch.stakes && <p>{briefing.oneToWatch.stakes}</p>}
+      {briefing.oneToWatch.arcsLine && <p>{briefing.oneToWatch.arcsLine}</p>}
+    </>
+  )}
+
+  {briefing.motivations.length > 0 && (
+    <>
+      <h3>Going in: what they want</h3>
+      <ul>
+        {briefing.motivations.map((m: any) => (
+          <li><span class="b-label">{m.who}:</span> {m.text}</li>
+        ))}
+      </ul>
+      <p class="b-note">Drawn from the episode's premise and opening, not from how it ends.</p>
+    </>
+  )}
+
+  <h3>The music</h3>
+  {briefing.music.credit && <p><span class="b-label">{briefing.music.credit}</span></p>}
+  {briefing.music.notes.map((n: string) => <p>{n}</p>)}
+  {briefing.music.defaultLine && <p>{briefing.music.defaultLine}</p>}
+  <p class="b-source">
+    {briefing.music.source && <>Source: {briefing.music.source}. </>}
+    <a href="/music/">The music of SG-1</a>: the film score, the series sound and the soundtrack albums.
+  </p>
+</section>
 
 <section id="plot">
   <h2>Plot, in short chunks</h2>
@@ -1104,7 +1223,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
 
     function hlTargets() {
       return Array.from(document.querySelectorAll(
-        '#summary p, .tldr p, #plot .plot p, #plot .expl-list li, #quotes blockquote, #study li'
+        '#summary p, .tldr p, #before-you-watch p, #before-you-watch li, #plot .plot p, #plot .expl-list li, #quotes blockquote, #study li'
       ));
     }
     function hlWrap() {

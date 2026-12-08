@@ -3,6 +3,13 @@
 // data/stargate-sg1-companion-export.json and src/data/questions.json.
 import exp from '../../data/stargate-sg1-companion-export.json';
 import questionsJson from '../data/questions.json';
+// @ts-ignore plain JS briefing builder shared with the downloads script
+import { buildBriefingContext } from './briefing.mjs';
+
+// Series-wide context for the Before You Watch briefing (prior
+// summaries, appearance and arc data). The film summary is patched in
+// by EpisodeView from src/data/movie.json via setMovieSummary.
+export const briefingContext = buildBriefingContext(exp as any);
 
 export interface ExportEpisode {
   code: string; season: number; number: number; title: string;

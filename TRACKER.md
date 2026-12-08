@@ -1,7 +1,7 @@
 # Stargate SG-1 Companion: build tracker
 
-**Run completion: about 58 percent.** Updated at every commit from 2026-12-08.
-Site: https://stargate-sg1-companion.vercel.app · Repo: phillipalcock/stargate-sg1-companion · 595 pages, build passing, validator passing with only the standing warnings logged below.
+**Run completion: about 63 percent.** Updated at every commit from 2026-12-08.
+Site: https://stargate-sg1-companion.vercel.app · Repo: phillipalcock/stargate-sg1-companion · 596 pages, build passing, validator passing with only the standing warnings logged below.
 
 ## Batches
 
@@ -21,7 +21,7 @@ Site: https://stargate-sg1-companion.vercel.app · Repo: phillipalcock/stargate-
 | The Crisis (one per episode) | Done | 1 hand flagged (S01E01), 200 rule derived, 12 documented exceptions |
 | Backstory inserts | Done | 632 inserts (3 hand written for S01E01, 629 generated from library first appearances) |
 | Goa'uld full pass (all 213) | Done | All 214 units checked (validator: 56 units with lines, 279 lines: 88 with a sourced translation, 191 with no published translation; 158 checked with none spoken; 0 unchecked). Every transcript read in full or by a stated fallback (GateWorld for S09E03 and S09E18, IMSDb for S05E12 and S09E08). Spelling variants never counted as dictionary matches; near entries explained in line notes. Two coordinator fixes during verification: S07E04 chunk labels corrected to the plot part convention, and S05E17 sourcesChecked reworded to state its actual partial-read method |
-| Before You Watch briefing (cold open, catch-up, one to watch, motivations, music) | Queued | Not started. Standing rule: the briefing never names the episode's Crisis |
+| Before You Watch briefing (cold open, catch-up, one to watch, motivations, music) | Done | Validator: cold open 214 of 214 units, catch-up 214, one to watch on 99 episodes (124 flags), motivations on 183 episodes (371 lines), music documented for 19 units, series default line on the other 195. Catch-up built from prior episodes' summaries, returning faces and prior arc chapters only; the validator leak guard found no catch-up citing a later episode, and no briefing names the episode's Crisis. Spoiler acceptance read of S01E01, S05E11 and S10E20 briefings passed. New /music/ page (Arnold film score, Goldsmith series sound, five sourced albums, 19 documented episode score entries) linked from every briefing and the header nav. Briefing also at the top of every .md download sheet |
 | Library deep enrichment (kills the stub debt) | Queued | 279 stub planets and 14 zero-link entries still outstanding |
 | Production files, References, Memes, This Comes Back callbacks | Queued | One combined fieldwork pass, not started |
 | Watch-along mode shell, major events in gold, major lines auto-placement | Queued | Time chips and crisis/moments layers it depends on are in |

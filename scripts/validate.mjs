@@ -13,6 +13,7 @@ import { tagEpisode } from '../src/lib/sidelines.mjs';
 import sidelinesData from '../src/data/sidelines.json' with { type: 'json' };
 import { pickCrisis } from '../src/lib/crisis.mjs';
 import { buildBackstoryInserts } from '../src/lib/backstory.mjs';
+import { buildBriefingContext, buildBriefing, setMovieSummary, musicEpisodeNotes } from '../src/lib/briefing.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const fails = [];
@@ -390,6 +391,69 @@ try {
   if (unchecked > 0) warns.push(`GOAULD: ${unchecked} units not yet checked: ${uncheckedCodes.slice(0, 12).join(', ')}${uncheckedCodes.length > 12 ? ', ...' : ''}`);
 } catch (e) {
   warns.push(`goauld validation failed: ${e.message}`);
+}
+
+// ---- Before You Watch briefing coverage ----
+try {
+  const bCtx = buildBriefingContext(exp);
+  const movieV = JSON.parse(readFileSync(path.join(root, 'src/data/movie.json'), 'utf8'));
+  setMovieSummary(bCtx, movieV.summary);
+  const libByNameB = new Map((exp.library || []).map((l) => [l.name, l]));
+  const libBySlugB = new Map((exp.library || []).map((l) => [l.slug, l]));
+  const countsB = new Map();
+  for (const name of readdirSync(libDir)) {
+    if (!name.endsWith('.md')) continue;
+    const fm = parseFrontmatter(path.join(libDir, name));
+    if (fm.slug) countsB.set(fm.slug, fm.episodeCount || 0);
+  }
+  const seasonTotalsB = new Map();
+  for (const e of exp.episodes) seasonTotalsB.set(e.season, (seasonTotalsB.get(e.season) || 0) + 1);
+  let bCold = 0, bCatch = 0, bWatchEps = 0, bWatchLines = 0, bMotivEps = 0, bMotivLines = 0, bMusicDoc = 0;
+  const bNoCold = [], bNoCatch = [], bLeaks = [];
+  const checkBriefing = (input, epLike) => {
+    const b = buildBriefing({
+      ...input,
+      rating: epLike.tvmazeRating || 0, season: epLike.season || 0, number: epLike.number || 0,
+      seasonTotal: seasonTotalsB.get(epLike.season) || 1,
+      guestNames: (epLike.guestCast || []).map((g) => g.character),
+    }, bCtx);
+    if (b.coldOpen.happening) bCold++; else bNoCold.push(epLike.code);
+    if (b.catchUp.opener || b.catchUp.items.length) bCatch++; else bNoCatch.push(epLike.code);
+    if (b.oneToWatch.watch.length) { bWatchEps++; bWatchLines += b.oneToWatch.watch.length; }
+    if (b.motivations.length) { bMotivEps++; bMotivLines += b.motivations.length; }
+    if (b.music.credit || b.music.notes.length) bMusicDoc++;
+    // Leak guard: catch-up text must never cite an episode that comes
+    // after this one in series order.
+    const myIdx = bCtx.idx.get(epLike.code) ?? 0;
+    for (const it of b.catchUp.items) {
+      for (const m of String(it.text).matchAll(/S\d{2}E\d{2}/g)) {
+        if ((bCtx.idx.get(m[0]) ?? -1) > myIdx) bLeaks.push(`${epLike.code} catch-up cites later episode ${m[0]}`);
+      }
+    }
+    return b;
+  };
+  for (const ep of exp.episodes) {
+    const fm = epFmByCode.get(ep.code) || {};
+    const input = assemblePromptInput({ fm, ep, questions: questions[ep.code] || [], libByName: libByNameB, libBySlug: libBySlugB, countsBySlug: countsB, context: 'sheet' });
+    checkBriefing(input, ep);
+  }
+  const movieFmB = { code: 'MOVIE', characters: movieV.characters, planet: movieV.planets, races: movieV.races, technology: movieV.technology, arc: movieV.arcs };
+  const movieEpB = {
+    code: 'MOVIE', title: movieV.title, summary: movieV.summary, longPlot: movieV.longPlot,
+    quotes: movieV.quotes, guestCast: movieV.cast.map((c) => ({ character: c.character, actor: c.actor })),
+    season: 0, number: 0, tvmazeRating: 0,
+  };
+  const movieInputB = assemblePromptInput({ fm: movieFmB, ep: movieEpB, questions: questions['MOVIE'] || [], libByName: libByNameB, libBySlug: libBySlugB, countsBySlug: countsB, context: 'sheet' });
+  movieInputB.plotParagraphs = cleanPlotParagraphs(movieV.longPlot);
+  checkBriefing(movieInputB, movieEpB);
+  const totalUnits = exp.episodes.length + 1;
+  const documented = Object.keys(musicEpisodeNotes).length;
+  console.log(`Briefing: cold open on ${bCold} of ${totalUnits} units, catch-up on ${bCatch}, one to watch on ${bWatchEps} episodes (${bWatchLines} flags), motivations on ${bMotivEps} episodes (${bMotivLines} lines), music documented for ${bMusicDoc} units (${documented} entries in music.json) and the series default line on the other ${totalUnits - bMusicDoc}.`);
+  if (bNoCold.length) warns.push(`BRIEFING: units with no cold open: ${bNoCold.join(', ')}`);
+  if (bNoCatch.length) warns.push(`BRIEFING: units with no catch-up: ${bNoCatch.join(', ')}`);
+  if (bLeaks.length) warns.push(`BRIEFING SPOILER LEAKS: ${bLeaks.slice(0, 6).join('; ')}`);
+} catch (e) {
+  warns.push(`briefing validation failed: ${e.message}`);
 }
 
 // ---- The Movie (1994 film, reported separately from the 213) ----

@@ -19,6 +19,7 @@ import { buildActorForms, annotateActors, annotateActorsGroup, speakerWithActor 
 import { tagEpisode } from '../src/lib/sidelines.mjs';
 import { pickCrisis } from '../src/lib/crisis.mjs';
 import { buildBackstoryInserts } from '../src/lib/backstory.mjs';
+import { buildBriefingContext, buildBriefing, setMovieSummary } from '../src/lib/briefing.mjs';
 import sidelinesData from '../src/data/sidelines.json' with { type: 'json' };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -115,6 +116,13 @@ const countsBySlug = new Map();
 
 const episodes = [...exp.episodes].sort((a, b) => a.season - b.season || a.number - b.number);
 
+// Before You Watch briefing context (prior summaries, appearances, arcs).
+const movieDataEarly = JSON.parse(readFileSync(path.join(root, 'src', 'data', 'movie.json'), 'utf8'));
+const briefingCtx = buildBriefingContext(exp);
+setMovieSummary(briefingCtx, movieDataEarly.summary);
+const seasonTotalsD = new Map();
+for (const e of episodes) seasonTotalsD.set(e.season, (seasonTotalsD.get(e.season) || 0) + 1);
+
 function listSection(heading, items) {
   if (!items || items.length === 0) return [];
   return [heading, '', ...items.map((i) => `- ${i}`), ''];
@@ -181,6 +189,60 @@ function episodeSheet(ep, level, standalone) {
 
   const summary = ep.summary || ep.wikiSynopsis || '';
   if (summary) out.push(`${S} Summary`, '', summary.trim(), '');
+
+  // Before You Watch briefing, at the top of the sheet, before the plot.
+  {
+    const bInput = assemblePromptInput({
+      fm, ep, questions: questions[ep.code] || [], libByName, libBySlug, countsBySlug, context: 'sheet',
+    });
+    const bRaw = buildBriefing({
+      ...bInput,
+      rating: ep.tvmazeRating || 0,
+      season: ep.season || 0,
+      number: ep.number || 0,
+      seasonTotal: seasonTotalsD.get(ep.season) || 1,
+      guestNames: (ep.guestCast || []).map((g) => g.character),
+    }, briefingCtx);
+    const bSeen = new Set();
+    const briefingForms = actorData.forms.filter(
+      (f) => ![...(fm.races || []), ...(fm.technology || [])].includes(f.full)
+    );
+    const bAnn = (t) => annotateActors(t, briefingForms, bSeen);
+    out.push(`${S} Before you watch`, '');
+    out.push('Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.', '');
+    out.push(`**The cold open.** ${bAnn(bRaw.coldOpen.happening)}`, '');
+    for (const p of bRaw.coldOpen.people) {
+      out.push(`- **${speakerWithActor(p.name, actorData.byFull)}**${p.note ? `: ${p.note}` : ''}`);
+    }
+    if (bRaw.coldOpen.people.length) out.push('');
+    out.push('**What to watch for**', '');
+    for (const w of bRaw.coldOpen.watchFor) out.push(`- ${bAnn(w)}`);
+    out.push('');
+    out.push('**What you need to know**', '');
+    if (bRaw.catchUp.opener) out.push(bAnn(bRaw.catchUp.opener), '');
+    for (const it of bRaw.catchUp.items) {
+      out.push(`- **${it.label}:** ${bAnn(it.text)}${it.link ? ' (The film has its own page on the site.)' : ''}`);
+    }
+    if (bRaw.catchUp.items.length) out.push('');
+    if (bRaw.oneToWatch.watch.length || bRaw.oneToWatch.stakes || bRaw.oneToWatch.arcsLine) {
+      out.push('**One to watch**', '');
+      for (const w of bRaw.oneToWatch.watch) out.push(`- ${bAnn(w.line)}`);
+      if (bRaw.oneToWatch.stakes) out.push(bAnn(bRaw.oneToWatch.stakes));
+      if (bRaw.oneToWatch.arcsLine) out.push(bRaw.oneToWatch.arcsLine);
+      out.push('');
+    }
+    if (bRaw.motivations.length) {
+      out.push('**Going in: what they want**', '');
+      for (const m of bRaw.motivations) out.push(`- **${speakerWithActor(m.who, actorData.byFull)}:** ${bAnn(m.text)}`);
+      out.push('', 'Drawn from the episode\'s premise and opening, not from how it ends.', '');
+    }
+    out.push('**The music**', '');
+    if (bRaw.music.credit) out.push(`**${bRaw.music.credit}**`, '');
+    for (const n of bRaw.music.notes) out.push(n, '');
+    if (bRaw.music.defaultLine) out.push(bRaw.music.defaultLine, '');
+    out.push(`${bRaw.music.source ? `Source: ${bRaw.music.source}. ` : ''}The full story is on the Music page of the site.`, '');
+  }
+
   if (ep.longPlot && ep.longPlot.trim()) {
     const plotParas = cleanPlotParagraphs(ep.longPlot);
     const t = computeTimings(plotParas, ep.runtime || 0, timingOverrides.get(ep.code) || null);
@@ -345,7 +407,7 @@ for (const ep of episodes) {
 }
 
 // The 1994 film: a study sheet like an episode sheet, kept out of the 213.
-const movieData = JSON.parse(readFileSync(path.join(root, 'src', 'data', 'movie.json'), 'utf8'));
+const movieData = movieDataEarly;
 frontmatterByCode.set('MOVIE', {
   code: 'MOVIE',
   characters: movieData.characters,
