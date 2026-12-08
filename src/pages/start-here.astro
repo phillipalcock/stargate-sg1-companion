@@ -1,0 +1,92 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { exportByCode, firstSentence, humanDate } from '../lib/companion';
+
+const episodes = (await getCollection('episodes')).sort(
+  (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
+);
+
+// The 20 essential episodes, chosen only from data in this repo:
+// 1. The series premiere and the series finale are always in.
+// 2. For each of the library's story arcs, the highest TVMaze rated
+//    episode of that arc is added, so every major arc is covered.
+// 3. Any remaining places go to the highest rated episodes overall.
+const picked = new Map<string, any>();
+picked.set(episodes[0].data.code, episodes[0]);
+picked.set(episodes[episodes.length - 1].data.code, episodes[episodes.length - 1]);
+const arcs = [...new Set(episodes.flatMap((e) => e.data.arc))];
+for (const arc of arcs) {
+  const best = episodes
+    .filter((e) => e.data.arc.includes(arc) && e.data.tvmazeRating > 0)
+    .sort((a, b) => b.data.tvmazeRating - a.data.tvmazeRating)[0];
+  if (best) picked.set(best.data.code, best);
+}
+for (const e of [...episodes].sort((a, b) => b.data.tvmazeRating - a.data.tvmazeRating)) {
+  if (picked.size >= 20) break;
+  if (e.data.tvmazeRating > 0) picked.set(e.data.code, e);
+}
+const essential = episodes.filter((e) => picked.has(e.data.code));
+---
+
+<Base title="Start Here: The 20 Essential Episodes" description="New to Stargate SG-1? The 20 essential episodes, chosen from the Companion data by TVMaze rating and story arc coverage, in series order.">
+  <style>
+    .path-list { display: grid; gap: 0.7rem; margin-top: 1rem; }
+    .path-card {
+      display: flex; gap: 0.8rem; align-items: center;
+      border: 1.5px solid var(--line); border-radius: var(--radius);
+      padding: 0.6rem; background: #fff; box-shadow: var(--shadow);
+    }
+    .path-card img { width: 110px; height: 72px; object-fit: cover; border-radius: 8px; flex: none; }
+    .path-card .n {
+      font-size: 1.3rem; font-weight: 800; color: var(--gold);
+      min-width: 2rem; text-align: center; flex: none;
+    }
+    .path-card .ttl { font-weight: 700; }
+    .path-card .ttl a { color: var(--ink); text-decoration: none; }
+    .path-card .ttl a:hover { color: var(--horizon); text-decoration: underline; }
+    .path-card .why { font-size: 0.88rem; color: var(--muted); }
+    .criteria { background: var(--mist); border: 1.5px solid var(--line); border-radius: var(--radius); padding: 0.8rem 1rem; }
+  </style>
+
+  <h1>New to SG-1? Start here</h1>
+  <p>
+    Ten seasons is a lot. This page picks the 20 essential episodes, so you can taste the whole
+    series first, then go back and watch everything in order from S01E01.
+  </p>
+  <div class="criteria">
+    <strong>How these 20 were chosen, from this site's own data only:</strong>
+    <p style="margin:0.4rem 0 0">
+      The series premiere and the series finale are always in. Then, for each story arc in the
+      library, the highest rated episode of that arc on TVMaze is added, so every major arc is
+      covered. Any places left go to the highest rated episodes overall. The list is then put
+      back into series order, which is the order to watch them in.
+    </p>
+  </div>
+
+  <div class="path-list">
+    {essential.map((e, i) => {
+      const exp = exportByCode.get(e.data.code);
+      const oneLine = exp ? firstSentence(exp.summary || '') : '';
+      return (
+        <article class="path-card">
+          <span class="n">{i + 1}</span>
+          {e.data.image && <img src={e.data.image} alt="" loading="lazy" />}
+          <div>
+            <div class="ttl"><a href={`/episodes/${e.id}/`}>{e.data.code}: {e.data.title}</a></div>
+            <div class="why">
+              {humanDate(e.data.airDate)} · TVMaze ★ {e.data.tvmazeRating}
+              {e.data.arc.length > 0 && <> · {e.data.arc.join(' · ')}</>}
+            </div>
+            {oneLine && <div class="why">{oneLine}</div>}
+          </div>
+        </article>
+      );
+    })}
+  </div>
+
+  <p style="margin-top:1.4rem">
+    Ready for the full journey?
+    <a class="btn btn-primary" href="/episodes/s01e01/" style="margin-left:0.5rem">Start at S01E01, Children of the Gods</a>
+  </p>
+</Base>
