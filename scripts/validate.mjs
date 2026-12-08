@@ -6,7 +6,8 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildAiPrompts, assemblePromptInput } from '../src/lib/prompts.mjs';
+import { buildAiPrompts, assemblePromptInput, cleanPlotParagraphs } from '../src/lib/prompts.mjs';
+import { buildExplainedPlot } from '../src/lib/explained.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const fails = [];
@@ -128,6 +129,68 @@ if (epFiles !== 213) fails.push(`Expected 213 episode content files, found ${epF
 
 console.log('=== Companion validation ===');
 console.log(`Episodes: ${exp.episodes.length} in export, ${epFiles} content files.`);
+// Transcripts and plot timings coverage.
+try {
+  const tr = JSON.parse(readFileSync(path.join(root, 'src', 'data', 'transcripts.json'), 'utf8'));
+  let direct = 0;
+  let fb = 0;
+  const missingTr = [];
+  for (const ep of exp.episodes) {
+    const t = tr[ep.code];
+    if (!t) missingTr.push(ep.code);
+    else if (t.fallback) fb++;
+    else direct++;
+  }
+  // Explained plot coverage: every episode must produce titled parts.
+try {
+  const fmByCode = new Map();
+  const epDir = path.join(root, 'src', 'content', 'episodes');
+  for (const name of readdirSync(epDir)) {
+    if (!name.endsWith('.md') || name.startsWith('_')) continue;
+    const text = readFileSync(path.join(epDir, name), 'utf8');
+    const end = text.indexOf('\n---', 3);
+    const data = {};
+    for (const line of text.slice(3, end).trim().split('\n')) {
+      const idx = line.indexOf(':');
+      if (idx === -1) continue;
+      const key = line.slice(0, idx).trim();
+      const raw = line.slice(idx + 1).trim();
+      try { data[key] = JSON.parse(raw); } catch { data[key] = raw; }
+    }
+    if (data.code) fmByCode.set(data.code, data);
+  }
+  const libByNameV = new Map((exp.library || []).map((l) => [l.name, l]));
+  const libBySlugV = new Map((exp.library || []).map((l) => [l.slug, l]));
+  let exParts = 0, exBullets = 0, exLeads = 0, exDefs = 0, exIntros = 0;
+  const titleSources = { rule: 0, entity: 0, headline: 0, override: 0 };
+  const noExplained = [];
+  for (const ep of exp.episodes) {
+    const fm = fmByCode.get(ep.code) || {};
+    const input = assemblePromptInput({ fm, ep, questions: questions[ep.code] || [], libByName: libByNameV, libBySlug: libBySlugV, countsBySlug: new Map(), context: 'sheet' });
+    const ex = buildExplainedPlot(input, (name) => libByNameV.get(name) || null);
+    if (!ex || !ex.parts.length || ex.parts.some((pt) => !pt.title)) { noExplained.push(ep.code); continue; }
+    exParts += ex.stats.parts; exBullets += ex.stats.bullets; exLeads += ex.stats.bulletsWithLead;
+    exDefs += ex.stats.definitions; exIntros += ex.stats.intros;
+    for (const k of Object.keys(titleSources)) titleSources[k] += ex.stats.titles[k] || 0;
+  }
+  console.log(`Explained plot: ${exParts} titled parts, ${exBullets} bullets (${exLeads} with bold leads, ${Math.round((exLeads / Math.max(1, exBullets)) * 100)}%), ${exDefs} first-use definitions, ${exIntros} character introductions across ${exp.episodes.length} episodes. Part titles: ${titleSources.rule} by rule, ${titleSources.entity} by place, ${titleSources.headline} by headline, ${titleSources.override} hand-written override.`);
+  if (noExplained.length) warns.push(`EXPLAINED PLOT: episodes with no explained version or an untitled part: ${noExplained.join(', ')}`);
+} catch (e) {
+  warns.push(`explained plot validation failed: ${e.message}`);
+}
+
+console.log(`Transcripts: ${direct} direct transcript links and ${fb} episode page fallbacks across ${exp.episodes.length} episodes (Stargate Wiki).`);
+  if (missingTr.length) warns.push(`episodes with no transcript entry: ${missingTr.join(', ')}`);
+  let chunkTotal = 0;
+  for (const ep of exp.episodes) {
+    const n = cleanPlotParagraphs(ep.longPlot || '').length;
+    chunkTotal += Math.ceil(n / 4);
+  }
+  console.log(`Plot timings: guide time chips on all ${chunkTotal} plot chunks across ${exp.episodes.length} episodes.`);
+} catch (e) {
+  warns.push(`transcript/timing validation failed: ${e.message}`);
+}
+
 console.log(`Library: ${seenNames.size} entries, ${zero.length} with zero links.`);
 for (const w of warns) console.log(`VALIDATION WARNING: ${w}`);
 for (const f of fails) console.log(`VALIDATION FAILURE: ${f}`);

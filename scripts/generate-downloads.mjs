@@ -12,9 +12,12 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildAiPrompts, assemblePromptInput } from '../src/lib/prompts.mjs';
+import { buildAiPrompts, assemblePromptInput, cleanPlotParagraphs } from '../src/lib/prompts.mjs';
+import { buildExplainedPlot } from '../src/lib/explained.mjs';
+import { computeTimings, fmtClock } from '../src/lib/timings.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const transcripts = JSON.parse(readFileSync(path.join(root, 'src/data/transcripts.json'), 'utf8'));
 const MONTHS = [
   'January', 'February', 'March', 'April', 'May', 'June',
   'July', 'August', 'September', 'October', 'November', 'December',
@@ -107,7 +110,38 @@ function episodeSheet(ep, level, standalone) {
   const summary = ep.summary || ep.wikiSynopsis || '';
   if (summary) out.push(`${S} Summary`, '', summary.trim(), '');
   if (ep.longPlot && ep.longPlot.trim()) {
-    out.push(`${S} Plot`, '', ...ep.longPlot.trim().split(/\n{2,}/).flatMap((p) => [p.trim(), '']));
+    const plotParas = cleanPlotParagraphs(ep.longPlot);
+    const t = computeTimings(plotParas, ep.runtime || 0, null);
+    out.push(`${S} Plot`, '');
+    out.push('Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.', '');
+    const tr = transcripts[ep.code];
+    if (tr) out.push(`Transcript: [Read the transcript](${tr.url}) at the Stargate Wiki${tr.fallback ? ' (link goes to the episode page, which links to its transcript)' : ''}.`, '');
+
+    // Explained plot (Phil's template) as the main plot section.
+    const sheetInput = assemblePromptInput({
+      fm, ep, questions: questions[ep.code] || [], libByName, libBySlug, countsBySlug, context: 'sheet',
+    });
+    sheetInput.plotParagraphs = plotParas;
+    const explained = buildExplainedPlot(sheetInput, (name) => libByName.get(name) || null);
+    if (explained) {
+      explained.parts.forEach((part, i) => {
+        const c = t.chunks[i];
+        out.push(`**Part ${i + 1} of ${explained.parts.length}: ${part.title} · Guide time ~${fmtClock(c.start)} to ~${fmtClock(c.end)}**`, '');
+        for (const g of part.groups) {
+          if (g.heading) out.push(`**${g.heading}**`, '');
+          for (const b of g.bullets) out.push(`- ${b.lead ? `**${b.lead}:** ` : ''}${b.text}`, '');
+        }
+      });
+    }
+
+    out.push(`${S} Original plot text`, '');
+    plotParas.forEach((p, i) => {
+      if (i % 4 === 0) {
+        const c = t.chunks[i / 4];
+        out.push(`**Plot part ${i / 4 + 1} of ${t.chunks.length} · Guide time ~${fmtClock(c.start)} to ~${fmtClock(c.end)}**`, '');
+      }
+      out.push(p, '');
+    });
   }
 
   out.push(...listSection(`${S} Characters`, fm.characters));

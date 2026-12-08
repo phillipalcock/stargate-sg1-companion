@@ -6,6 +6,13 @@ import {
 import { exportLibraryBySlug } from '../lib/companion';
 // @ts-ignore plain JS prompt builder shared with the downloads script
 import { buildAiPrompts } from '../lib/prompts.mjs';
+// @ts-ignore plain JS timing helpers shared with the downloads script
+import { computeTimings, fmtClock } from '../lib/timings.mjs';
+// @ts-ignore plain JS explained plot generator shared with the downloads script
+import { buildExplainedPlot } from '../lib/explained.mjs';
+import transcriptsData from '../data/transcripts.json';
+
+const timingOverrideModules = import.meta.glob('/src/data/timings/*.json', { eager: true });
 
 export interface LibInfo { slug: string; count: number; category: string }
 interface Props {
@@ -69,7 +76,7 @@ function libEntryFor(name: string) {
   const info = libFor(name);
   return info ? exportLibraryBySlug.get(info.slug) : undefined;
 }
-const aiPrompts = buildAiPrompts({
+const promptInput = {
   code: d.code,
   title: d.title,
   summary,
@@ -94,7 +101,9 @@ const aiPrompts = buildAiPrompts({
   questions,
   focusName: focusChar ? focusChar.name : null,
   context: 'site',
-});
+};
+const aiPrompts = buildAiPrompts(promptInput);
+
 
 // Why this episode matters, built only from position and arc data.
 const whyBits: string[] = [];
@@ -108,6 +117,44 @@ const why = whyBits.join(' ');
 const CHUNK = 4;
 const plotChunks: string[][] = [];
 for (let i = 0; i < plot.paragraphs.length; i += CHUNK) plotChunks.push(plot.paragraphs.slice(i, i + CHUNK));
+
+// Guide times for following along (proportional to plot position), or
+// real times when a per-episode timings override file exists.
+const timingOverride = (timingOverrideModules[`/src/data/timings/${d.code}.json`] as any)?.default || null;
+const timings = computeTimings(plot.paragraphs, d.runtime, timingOverride);
+const transcript = (transcriptsData as Record<string, { url: string; fallback?: string }>)[d.code] || null;
+// Explained plot: Phil's template (titled parts, sub-headings, labelled
+// bullets, first-use definitions and character introductions), generated
+// from the same data. The Original plot view keeps the raw chunks.
+function mdInline(text: string): string {
+  const esc = String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  return esc.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+}
+const explainedRaw = buildExplainedPlot(promptInput, (name: string) => {
+  const lib: any = libEntryFor(name);
+  return lib ? { description: lib.description, category: lib.category } : null;
+});
+const explained = explainedRaw
+  ? {
+      parts: explainedRaw.parts.map((part) => {
+        const seenPara = new Set<number>();
+        return {
+          title: part.title,
+          groups: part.groups.map((g) => ({
+            heading: g.heading,
+            bullets: g.bullets.map((b) => {
+              let marker: string | null = null;
+              if (!seenPara.has(b.paraIndex)) {
+                seenPara.add(b.paraIndex);
+                marker = fmtClock(timings.paraStart[b.paraIndex] || 0);
+              }
+              return { lead: b.lead, html: mdInline(b.text), marker };
+            }),
+          })),
+        };
+      }),
+    }
+  : null;
 
 const seasonPct = Math.round((d.episode / seasonTotal) * 100);
 const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : '';
@@ -143,6 +190,15 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
     border: 1.5px solid var(--line); border-radius: var(--radius);
     padding: 0.4rem 1rem 0.8rem; margin: 0.7rem 0; background: #fff;
   }
+  .plot-note { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--horizon); border-radius: 0.5rem; padding: 0.6rem 0.8rem; font-size: 0.94rem; }
+  .time-chip { display: inline-block; margin-left: 0.45rem; background: #ffe9a8; border: 1px solid #b97f06; color: #4a3200; font-weight: 700; font-size: 0.8rem; border-radius: 999px; padding: 0.05rem 0.55rem; white-space: nowrap; }
+  .plot-view-toggle { display: flex; gap: 0.5rem; margin: 0.6rem 0 0.9rem; }
+  .plot-view-toggle button { font: inherit; font-weight: 700; font-size: 0.92rem; border: 1.5px solid var(--horizon); background: var(--surface); color: var(--horizon-dark); border-radius: 999px; padding: 0.4rem 1rem; cursor: pointer; }
+  .plot-view-toggle button[aria-pressed="true"] { background: var(--horizon); color: #fff; }
+  .expl-group { font-weight: 800; color: var(--horizon-dark); margin: 0.9rem 0 0.3rem; font-size: 1.02rem; }
+  .expl-list { margin: 0.3rem 0 0.6rem; padding-left: 1.25rem; }
+  .expl-list li { margin: 0.32rem 0; line-height: 1.5; }
+  .para-time { display: inline-block; color: var(--horizon-dark); background: #e8f1f8; font-weight: 700; font-size: 0.8em; border-radius: 0.3rem; padding: 0 0.32rem; margin-right: 0.4rem; white-space: nowrap; vertical-align: 0.08em; }
   details.plot-chunk summary {
     cursor: pointer; font-weight: 800; color: var(--horizon-dark);
     font-family: var(--font-ui); padding: 0.45rem 0;
@@ -261,6 +317,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   #hl-bar button:hover { background: #3a5872; }
   #hl-bar button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
   #hl-bar .hl-speed-label { font-size: 0.82rem; font-weight: 700; min-width: 4.6rem; text-align: center; }
+  #hl-bar .hl-now { font-size: 0.85rem; font-weight: 800; color: #ffd75e; max-width: 12rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   body.hl-on #to-top { bottom: 5.6rem; }
   #hl-btn[aria-pressed="true"] { background: var(--horizon); border-color: var(--horizon); color: #fff; }
 </style>
@@ -313,6 +370,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   <button type="button" id="hl-next">Next word</button>
   <button type="button" id="hl-slower">Slower</button>
   <span class="hl-speed-label" id="hl-speed-label">Speed: Steady</span>
+  <span class="hl-now" id="hl-now" aria-live="polite"></span>
   <button type="button" id="hl-faster">Faster</button>
   <button type="button" id="hl-off">Done</button>
 </div>
@@ -368,14 +426,57 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
 
 <section id="plot">
   <h2>Plot, in short chunks</h2>
-  {plotChunks.map((chunk, i) => (
-    <details class="plot-chunk" open={i === 0}>
-      <summary>Plot part {i + 1} of {plotChunks.length}{i === 0 ? ' (open)' : ''}</summary>
-      <div class="plot">
-        {chunk.map((p) => <p>{p}</p>)}
-      </div>
-    </details>
-  ))}
+  <p class="plot-note">
+    {timings.estimated
+      ? 'Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.'
+      : 'Times for each part come from a timed source file for this episode.'}
+    {transcript && (
+      <> <a href={transcript.url} rel="noopener">Read the transcript</a> at the Stargate Wiki{transcript.fallback ? ' (link goes to the episode page, which links to its transcript)' : ''}.</>
+    )}
+  </p>
+  {explained && (
+    <div class="plot-view-toggle" role="group" aria-label="Choose plot view">
+      <button type="button" id="plot-view-explained" aria-pressed="true">Explained</button>
+      <button type="button" id="plot-view-original" aria-pressed="false">Original plot</button>
+    </div>
+  )}
+  {explained && (
+    <div id="plot-explained">
+      {explained.parts.map((part, i) => (
+        <details class="plot-chunk" open={i === 0}>
+          <summary>Part {i + 1} of {explained.parts.length}: {part.title} <span class="time-chip">{timings.estimated ? 'Guide time ' : ''}~{fmtClock(timings.chunks[i].start)} to ~{fmtClock(timings.chunks[i].end)}</span></summary>
+          <div class="plot">
+            {part.groups.map((g) => (
+              <>
+                {g.heading && <p class="expl-group">{g.heading}</p>}
+                <ul class="expl-list">
+                  {g.bullets.map((b) => (
+                    <li>
+                      {b.marker && <span class="para-time">~{b.marker}</span>}
+                      {b.lead && <strong>{b.lead}:</strong>}{' '}
+                      <span set:html={b.html} />
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ))}
+          </div>
+        </details>
+      ))}
+    </div>
+  )}
+  <div id="plot-original" hidden={explained ? true : undefined}>
+    {plotChunks.map((chunk, i) => (
+      <details class="plot-chunk" open={i === 0}>
+        <summary>Plot part {i + 1} of {plotChunks.length}{i === 0 ? ' (open)' : ''} <span class="time-chip">{timings.estimated ? 'Guide time ' : ''}~{fmtClock(timings.chunks[i].start)} to ~{fmtClock(timings.chunks[i].end)}</span></summary>
+        <div class="plot">
+          {chunk.map((p, j) => (
+            <p><span class="para-time">~{fmtClock(timings.paraStart[i * CHUNK + j])}</span>{p}</p>
+          ))}
+        </div>
+      </details>
+    ))}
+  </div>
   {plot.truncated && (
     <p class="src">Note: the plot text in the source data for this episode is incomplete, so it is shown here to its last complete sentence.</p>
   )}
@@ -432,6 +533,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
       Sources:
       {ep?.tvmazeUrl && <> <a href={ep.tvmazeUrl}>TVMaze episode page</a></>}
       {ep?.wikiUrl && <> · <a href={ep.wikiUrl}>Stargate Wiki episode page</a></>}
+      {transcript && <> · <a href={transcript.url} rel="noopener">Read the transcript</a></>}
     </p>
   )}
 </aside>
@@ -611,173 +713,214 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
     });
   });
 
-  // Highlight reading: wrap the words of the big text blocks in spans so
-  // the reader can shadow one word at a time. Words exist only while the
-  // mode is on; switching off restores the original text nodes.
-  const hlBtn = document.getElementById('hl-btn');
-  const hlPlayBtn = document.getElementById('hl-play');
-  const hlSpeedLabel = document.getElementById('hl-speed-label');
-  const HL_SPEEDS = [
-    { label: 'Speed: Slow', ms: 700 },
-    { label: 'Speed: Steady', ms: 450 },
-    { label: 'Speed: Brisk', ms: 280 },
-    { label: 'Speed: Fast', ms: 170 },
-  ];
-  let hlOn = false;
-  let hlWords = [];
-  let hlCurrent = -1;
-  let hlTimer = null;
-  let hlSpeedIdx = 1;
+</script>
 
-  function hlTargets() {
-    return Array.from(document.querySelectorAll(
-      '#summary p, .tldr p, #plot .plot p, #quotes blockquote, #study li'
-    ));
-  }
-  function hlWrap() {
-    hlWords = [];
-    for (const el of hlTargets()) {
-      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
-        acceptNode: (n) => (n.nodeValue && n.nodeValue.trim()
-          ? NodeFilter.FILTER_ACCEPT
-          : NodeFilter.FILTER_REJECT),
-      });
-      const textNodes = [];
-      while (walker.nextNode()) textNodes.push(walker.currentNode);
-      for (const node of textNodes) {
-        const frag = document.createDocumentFragment();
-        for (const part of node.nodeValue.split(/(\s+)/)) {
-          if (!part) continue;
-          if (/^\s+$/.test(part) || !/[A-Za-z0-9]/.test(part)) {
-            frag.appendChild(document.createTextNode(part));
-          } else {
-            const s = document.createElement('span');
-            s.className = 'hl-word';
-            s.textContent = part;
-            frag.appendChild(s);
-            hlWords.push(s);
+<script is:inline>
+  // Highlight reading, inlined on purpose: it must work even if the
+  // page's bundled module script fails to load. No imports, no deps.
+  (function () {
+  // Highlight reading: wrap the words of the big text blocks in spans so
+    // the reader can shadow one word at a time. Words exist only while the
+    // mode is on; switching off restores the original text nodes.
+    const hlBtn = document.getElementById('hl-btn');
+    const hlPlayBtn = document.getElementById('hl-play');
+    const hlSpeedLabel = document.getElementById('hl-speed-label');
+    const HL_SPEEDS = [
+      { label: 'Speed: Slow', ms: 700 },
+      { label: 'Speed: Steady', ms: 450 },
+      { label: 'Speed: Brisk', ms: 280 },
+      { label: 'Speed: Fast', ms: 170 },
+    ];
+    let hlOn = false;
+    let hlWords = [];
+    let hlCurrent = -1;
+    let hlTimer = null;
+    let hlSpeedIdx = 1;
+
+    function hlTargets() {
+      return Array.from(document.querySelectorAll(
+        '#summary p, .tldr p, #plot .plot p, #plot .expl-list li, #quotes blockquote, #study li'
+      ));
+    }
+    function hlWrap() {
+      hlWords = [];
+      for (const el of hlTargets()) {
+        const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+          acceptNode: (n) => {
+            if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+            if (n.parentElement && n.parentElement.closest('.para-time')) return NodeFilter.FILTER_REJECT;
+            return NodeFilter.FILTER_ACCEPT;
+          },
+        });
+        const textNodes = [];
+        while (walker.nextNode()) textNodes.push(walker.currentNode);
+        for (const node of textNodes) {
+          const frag = document.createDocumentFragment();
+          for (const part of node.nodeValue.split(/(\s+)/)) {
+            if (!part) continue;
+            if (/^\s+$/.test(part) || !/[A-Za-z0-9]/.test(part)) {
+              frag.appendChild(document.createTextNode(part));
+            } else {
+              const s = document.createElement('span');
+              s.className = 'hl-word';
+              s.textContent = part;
+              frag.appendChild(s);
+              hlWords.push(s);
+            }
           }
+          node.parentNode.replaceChild(frag, node);
         }
-        node.parentNode.replaceChild(frag, node);
       }
     }
-  }
-  function hlUnwrap() {
-    for (const el of hlTargets()) {
-      el.querySelectorAll('.hl-word').forEach((s) => {
-        s.replaceWith(document.createTextNode(s.textContent || ''));
-      });
-      el.normalize();
+    function hlUnwrap() {
+      for (const el of hlTargets()) {
+        el.querySelectorAll('.hl-word').forEach((s) => {
+          s.replaceWith(document.createTextNode(s.textContent || ''));
+        });
+        el.normalize();
+      }
+      hlWords = [];
+      hlCurrent = -1;
     }
-    hlWords = [];
-    hlCurrent = -1;
-  }
-  function hlVisible(w) {
-    return !!(w && (w.offsetParent !== null || w.getClientRects().length > 0));
-  }
-  function hlOpenChunk(w) {
-    const det = w && w.closest ? w.closest('details') : null;
-    if (det && !det.open) det.open = true;
-  }
-  function hlSetCurrent(i, scroll) {
-    if (i < 0 || i >= hlWords.length) return;
-    if (hlCurrent >= 0 && hlWords[hlCurrent]) {
-      hlWords[hlCurrent].classList.remove('hl-current');
-      if (i > hlCurrent) hlWords[hlCurrent].classList.add('hl-done');
-      else hlWords[hlCurrent].classList.remove('hl-done');
+    function hlVisible(w) {
+      return !!(w && (w.offsetParent !== null || w.getClientRects().length > 0));
     }
-    hlCurrent = i;
-    const w = hlWords[i];
-    hlOpenChunk(w);
-    w.classList.add('hl-current');
-    w.classList.remove('hl-done');
-    if (scroll) {
-      const r = w.getBoundingClientRect();
-      if (r.top < 90 || r.bottom > window.innerHeight - 130) {
-        w.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    function hlOpenChunk(w) {
+      const det = w && w.closest ? w.closest('details') : null;
+      if (det && !det.open) det.open = true;
+    }
+    function hlSetCurrent(i, scroll) {
+      if (i < 0 || i >= hlWords.length) return;
+      if (hlCurrent >= 0 && hlWords[hlCurrent]) {
+        hlWords[hlCurrent].classList.remove('hl-current');
+        if (i > hlCurrent) hlWords[hlCurrent].classList.add('hl-done');
+        else hlWords[hlCurrent].classList.remove('hl-done');
+      }
+      hlCurrent = i;
+      const w = hlWords[i];
+      hlOpenChunk(w);
+      w.classList.add('hl-current');
+      w.classList.remove('hl-done');
+      const nowEl = document.getElementById('hl-now');
+      if (nowEl) nowEl.textContent = 'Now: "' + w.textContent + '"';
+      if (scroll) {
+        const r = w.getBoundingClientRect();
+        if (r.top < 90 || r.bottom > window.innerHeight - 130) {
+          w.scrollIntoView({ block: 'center', behavior: 'smooth' });
+        }
       }
     }
-  }
-  function hlStep(dir, scroll) {
-    let i = hlCurrent + dir;
-    while (i >= 0 && i < hlWords.length && !hlVisible(hlWords[i])) i += dir;
-    if (i < 0 || i >= hlWords.length) { hlPause(); return; }
-    hlSetCurrent(i, scroll);
-  }
-  function hlPause() {
-    if (hlTimer) { clearInterval(hlTimer); hlTimer = null; }
-    if (hlPlayBtn) {
-      hlPlayBtn.textContent = 'Play';
-      hlPlayBtn.setAttribute('aria-pressed', 'false');
+    function hlStep(dir, scroll) {
+      let i = hlCurrent + dir;
+      while (i >= 0 && i < hlWords.length && !hlVisible(hlWords[i])) i += dir;
+      if (i < 0 || i >= hlWords.length) { hlPause(); return; }
+      hlSetCurrent(i, scroll);
     }
-  }
-  function hlPlay() {
-    if (!hlWords.length) return;
-    if (hlCurrent < 0) hlStep(1, false);
-    hlTimer = setInterval(() => hlStep(1, true), HL_SPEEDS[hlSpeedIdx].ms);
-    if (hlPlayBtn) {
-      hlPlayBtn.textContent = 'Pause';
-      hlPlayBtn.setAttribute('aria-pressed', 'true');
+    function hlPause() {
+      if (hlTimer) { clearInterval(hlTimer); hlTimer = null; }
+      if (hlPlayBtn) {
+        hlPlayBtn.textContent = 'Play';
+        hlPlayBtn.setAttribute('aria-pressed', 'false');
+      }
     }
-  }
-  function hlApplySpeed() {
-    if (hlSpeedLabel) hlSpeedLabel.textContent = HL_SPEEDS[hlSpeedIdx].label;
-    if (hlTimer) { hlPause(); hlPlay(); }
-  }
-  function hlEnable() {
-    hlWrap();
-    hlOn = true;
-    document.body.classList.add('hl-on');
-    if (hlBtn) {
-      hlBtn.setAttribute('aria-pressed', 'true');
-      hlBtn.textContent = 'Highlight reading is on: tap to stop';
+    function hlPlay() {
+      if (!hlWords.length) return;
+      if (hlCurrent < 0) hlStep(1, false);
+      if (hlCurrent >= 0 && hlWords[hlCurrent]) {
+        hlWords[hlCurrent].scrollIntoView({ block: 'center', behavior: 'smooth' });
+      }
+      hlTimer = setInterval(() => hlStep(1, true), HL_SPEEDS[hlSpeedIdx].ms);
+      if (hlPlayBtn) {
+        hlPlayBtn.textContent = 'Pause';
+        hlPlayBtn.setAttribute('aria-pressed', 'true');
+      }
     }
-    if (hlSpeedLabel) hlSpeedLabel.textContent = HL_SPEEDS[hlSpeedIdx].label;
-    const first = hlWords.findIndex((w) => hlVisible(w));
-    if (first >= 0) hlSetCurrent(first, false);
-  }
-  function hlDisable() {
-    hlPause();
-    hlUnwrap();
-    hlOn = false;
-    document.body.classList.remove('hl-on');
-    if (hlBtn) {
-      hlBtn.setAttribute('aria-pressed', 'false');
-      hlBtn.textContent = 'Highlight reading: track word by word';
+    function hlApplySpeed() {
+      if (hlSpeedLabel) hlSpeedLabel.textContent = HL_SPEEDS[hlSpeedIdx].label;
+      if (hlTimer) { hlPause(); hlPlay(); }
     }
-  }
-  if (hlBtn) hlBtn.addEventListener('click', () => { hlOn ? hlDisable() : hlEnable(); });
-  const hlOffBtn = document.getElementById('hl-off');
-  if (hlOffBtn) hlOffBtn.addEventListener('click', hlDisable);
-  const hlPrevBtn = document.getElementById('hl-prev');
-  if (hlPrevBtn) hlPrevBtn.addEventListener('click', () => { hlPause(); hlStep(-1, true); });
-  const hlNextBtn = document.getElementById('hl-next');
-  if (hlNextBtn) hlNextBtn.addEventListener('click', () => { hlPause(); hlStep(1, true); });
-  if (hlPlayBtn) hlPlayBtn.addEventListener('click', () => { hlTimer ? hlPause() : hlPlay(); });
-  const hlSlowerBtn = document.getElementById('hl-slower');
-  if (hlSlowerBtn) hlSlowerBtn.addEventListener('click', () => {
-    if (hlSpeedIdx > 0) { hlSpeedIdx--; hlApplySpeed(); }
-  });
-  const hlFasterBtn = document.getElementById('hl-faster');
-  if (hlFasterBtn) hlFasterBtn.addEventListener('click', () => {
-    if (hlSpeedIdx < HL_SPEEDS.length - 1) { hlSpeedIdx++; hlApplySpeed(); }
-  });
-  document.addEventListener('click', (e) => {
-    if (!hlOn) return;
-    const t = e.target;
-    const w = t && t.closest ? t.closest('.hl-word') : null;
-    if (!w) return;
-    const idx = hlWords.indexOf(w);
-    if (idx >= 0) {
-      hlWords.forEach((x, xi) => x.classList.toggle('hl-done', xi < idx));
-      hlSetCurrent(idx, false);
+    function hlEnable() {
+      hlWrap();
+      if (!hlWords.length) {
+        // Never fail silently: show the bar with an explanation.
+        document.body.classList.add('hl-on');
+        if (hlSpeedLabel) hlSpeedLabel.textContent = 'No text found: reload the page';
+        hlOn = true;
+        return;
+      }
+      hlOn = true;
+      document.body.classList.add('hl-on');
+      if (hlBtn) {
+        hlBtn.setAttribute('aria-pressed', 'true');
+        hlBtn.textContent = 'Highlight reading is on: tap to stop';
+      }
+      if (hlSpeedLabel) hlSpeedLabel.textContent = HL_SPEEDS[hlSpeedIdx].label;
+      const first = hlWords.findIndex((w) => hlVisible(w));
+      if (first >= 0) hlSetCurrent(first, false);
     }
-  });
-  document.addEventListener('keydown', (e) => {
-    if (!hlOn) return;
-    const t = e.target;
-    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT')) return;
-    if (e.key === 'ArrowRight') { e.preventDefault(); hlPause(); hlStep(1, true); }
-    if (e.key === 'ArrowLeft') { e.preventDefault(); hlPause(); hlStep(-1, true); }
-  });
+    function hlDisable() {
+      hlPause();
+      hlUnwrap();
+      hlOn = false;
+      document.body.classList.remove('hl-on');
+      if (hlBtn) {
+        hlBtn.setAttribute('aria-pressed', 'false');
+        hlBtn.textContent = 'Highlight reading: track word by word';
+      }
+    }
+    if (hlBtn) hlBtn.addEventListener('click', () => { hlOn ? hlDisable() : hlEnable(); });
+    const hlOffBtn = document.getElementById('hl-off');
+    if (hlOffBtn) hlOffBtn.addEventListener('click', hlDisable);
+    const hlPrevBtn = document.getElementById('hl-prev');
+    if (hlPrevBtn) hlPrevBtn.addEventListener('click', () => { hlPause(); hlStep(-1, true); });
+    const hlNextBtn = document.getElementById('hl-next');
+    if (hlNextBtn) hlNextBtn.addEventListener('click', () => { hlPause(); hlStep(1, true); });
+    if (hlPlayBtn) hlPlayBtn.addEventListener('click', () => { hlTimer ? hlPause() : hlPlay(); });
+    const hlSlowerBtn = document.getElementById('hl-slower');
+    if (hlSlowerBtn) hlSlowerBtn.addEventListener('click', () => {
+      if (hlSpeedIdx > 0) { hlSpeedIdx--; hlApplySpeed(); }
+    });
+    const hlFasterBtn = document.getElementById('hl-faster');
+    if (hlFasterBtn) hlFasterBtn.addEventListener('click', () => {
+      if (hlSpeedIdx < HL_SPEEDS.length - 1) { hlSpeedIdx++; hlApplySpeed(); }
+    });
+    document.addEventListener('click', (e) => {
+      if (!hlOn) return;
+      const t = e.target;
+      const w = t && t.closest ? t.closest('.hl-word') : null;
+      if (!w) return;
+      const idx = hlWords.indexOf(w);
+      if (idx >= 0) {
+        hlWords.forEach((x, xi) => x.classList.toggle('hl-done', xi < idx));
+        hlSetCurrent(idx, false);
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (!hlOn) return;
+      const t = e.target;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT')) return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); hlPause(); hlStep(1, true); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); hlPause(); hlStep(-1, true); }
+    });
+    // Plot view toggle: Explained (default) or Original plot.
+    const pvE = document.getElementById('plot-view-explained');
+    const pvO = document.getElementById('plot-view-original');
+    const plotE = document.getElementById('plot-explained');
+    const plotO = document.getElementById('plot-original');
+    function setPlotView(v) {
+      const showExplained = v !== 'original';
+      if (plotE) plotE.hidden = !showExplained;
+      if (plotO) plotO.hidden = showExplained;
+      if (pvE) pvE.setAttribute('aria-pressed', showExplained ? 'true' : 'false');
+      if (pvO) pvO.setAttribute('aria-pressed', showExplained ? 'false' : 'true');
+      try { localStorage.setItem('sg1-plot-view', showExplained ? 'explained' : 'original'); } catch (err) {}
+    }
+    if (pvE && pvO && plotO) {
+      let saved = null;
+      try { saved = localStorage.getItem('sg1-plot-view'); } catch (err) {}
+      if (saved === 'original') setPlotView('original');
+      pvE.addEventListener('click', () => setPlotView('explained'));
+      pvO.addEventListener('click', () => setPlotView('original'));
+    }
+  })();
 </script>
