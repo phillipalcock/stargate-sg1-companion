@@ -299,7 +299,12 @@ console.log(`Transcripts: ${direct} direct transcript links and ${fb} episode pa
     const n = cleanPlotParagraphs(ep.longPlot || '').length;
     chunkTotal += Math.ceil(n / 4);
   }
-  console.log(`Plot timings: guide time chips on all ${chunkTotal} plot chunks across ${exp.episodes.length} episodes.`);
+  console.log(`Plot timings: time chips on all ${chunkTotal} plot chunks across ${exp.episodes.length} episodes.`);
+  {
+    const tdir = path.join(root, 'src', 'data', 'timings');
+    const anchored = existsSync(tdir) ? readdirSync(tdir).filter((n) => /^S\d{2}E\d{2}\.json$/.test(n)).length : 0;
+    console.log(`Plot timings anchored vs estimated: ${anchored} episodes subtitle anchored, ${exp.episodes.length - anchored} episodes on estimates.`);
+  }
 } catch (e) {
   warns.push(`transcript/timing validation failed: ${e.message}`);
 }

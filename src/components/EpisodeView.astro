@@ -527,8 +527,8 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   <h2>Plot, in short chunks</h2>
   <p class="plot-note">
     {timings.estimated
-      ? 'Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.'
-      : 'Times for each part come from a timed source file for this episode.'}
+      ? 'Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.'
+      : 'Times for each part are anchored to the episode subtitle file, matched to the dialogue.'}
     {transcript && (
       <> <a href={transcript.url} rel="noopener">Read the transcript</a> at the Stargate Wiki{transcript.fallback ? ' (link goes to the episode page, which links to its transcript)' : ''}.</>
     )}
@@ -543,7 +543,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
     <div id="plot-explained">
       {explained.parts.map((part, i) => (
         <details class="plot-chunk" open={i === 0}>
-          <summary>Part {i + 1} of {explained.parts.length}: {part.title} <span class="time-chip">{timings.estimated ? 'Guide time ' : ''}~{fmtClock(timings.chunks[i].start)} to ~{fmtClock(timings.chunks[i].end)}</span></summary>
+          <summary>Part {i + 1} of {explained.parts.length}: {part.title} <span class="time-chip">{timings.estimated ? 'Estimate ' : ''}~{fmtClock(timings.chunks[i].start)} to ~{fmtClock(timings.chunks[i].end)}</span></summary>
           <div class="plot">
             {part.groups.map((g) => (
               <>
@@ -560,7 +560,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
                         <li class="goa-li">
                           <aside class="goa-callout" id={`goa-line-${idx}`}>
                             <span class="goa-tag">In Goa'uld</span>{' '}
-                            <span class="goa-time">~{fmtClock(l.time)} · {l.timeBasis === 'subtitle' ? 'Subtitle time' : 'Guide time'}</span>
+                            <span class="goa-time">~{fmtClock(l.time)} · {l.timeBasis === 'subtitle' ? 'Subtitle time' : 'Estimate'}</span>
                             <p class="goa-text">&ldquo;{l.text}&rdquo;</p>
                             <p class="goa-meta">{l.speaker} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</p>
                           </aside>
@@ -579,7 +579,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   <div id="plot-original" hidden={explained ? true : undefined}>
     {plotChunks.map((chunk, i) => (
       <details class="plot-chunk" open={i === 0}>
-        <summary>Plot part {i + 1} of {plotChunks.length}{i === 0 ? ' (open)' : ''} <span class="time-chip">{timings.estimated ? 'Guide time ' : ''}~{fmtClock(timings.chunks[i].start)} to ~{fmtClock(timings.chunks[i].end)}</span></summary>
+        <summary>Plot part {i + 1} of {plotChunks.length}{i === 0 ? ' (open)' : ''} <span class="time-chip">{timings.estimated ? 'Estimate ' : ''}~{fmtClock(timings.chunks[i].start)} to ~{fmtClock(timings.chunks[i].end)}</span></summary>
         <div class="plot">
           {chunk.map((p, j) => (
             <>
@@ -587,7 +587,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
               {goauldForPara(i * CHUNK + j).map(({ l }: any) => (
                 <aside class="goa-callout">
                   <span class="goa-tag">In Goa'uld</span>{' '}
-                  <span class="goa-time">~{fmtClock(l.time)} · {l.timeBasis === 'subtitle' ? 'Subtitle time' : 'Guide time'}</span>
+                  <span class="goa-time">~{fmtClock(l.time)} · {l.timeBasis === 'subtitle' ? 'Subtitle time' : 'Estimate'}</span>
                   <p class="goa-text">&ldquo;{l.text}&rdquo;</p>
                   <p class="goa-meta">{l.speaker} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</p>
                 </aside>
@@ -629,7 +629,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
             <ol class="goa-list">
               {goauldLines.filter((l: any) => l.para === null || l.para === undefined).map((l: any) => (
                 <li>
-                  <p class="goa-text"><span class="goa-time">~{fmtClock(l.time)} · {l.timeBasis === 'subtitle' ? 'Subtitle time' : 'Guide time'}</span> &ldquo;{l.text}&rdquo;</p>
+                  <p class="goa-text"><span class="goa-time">~{fmtClock(l.time)} · {l.timeBasis === 'subtitle' ? 'Subtitle time' : 'Estimate'}</span> &ldquo;{l.text}&rdquo;</p>
                   <p class="goa-meta">
                     {l.speaker}
                     {l.scene && <> · {l.scene}</>}

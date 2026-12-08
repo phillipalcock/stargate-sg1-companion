@@ -18,6 +18,16 @@ import { computeTimings, fmtClock } from '../src/lib/timings.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const transcripts = JSON.parse(readFileSync(path.join(root, 'src/data/transcripts.json'), 'utf8'));
+const timingOverrides = new Map();
+{
+  const tdir = path.join(root, 'src', 'data', 'timings');
+  if (existsSync(tdir)) {
+    for (const name of readdirSync(tdir)) {
+      if (!/^S\d{2}E\d{2}\.json$/.test(name)) continue;
+      timingOverrides.set(name.replace('.json', ''), JSON.parse(readFileSync(path.join(tdir, name), 'utf8')));
+    }
+  }
+}
 const goauldByCode = new Map();
 {
   const gdir = path.join(root, 'src', 'data', 'goauld');
@@ -122,9 +132,9 @@ function episodeSheet(ep, level, standalone) {
   if (summary) out.push(`${S} Summary`, '', summary.trim(), '');
   if (ep.longPlot && ep.longPlot.trim()) {
     const plotParas = cleanPlotParagraphs(ep.longPlot);
-    const t = computeTimings(plotParas, ep.runtime || 0, null);
+    const t = computeTimings(plotParas, ep.runtime || 0, timingOverrides.get(ep.code) || null);
     out.push(`${S} Plot`, '');
-    out.push('Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.', '');
+    out.push(t.estimated ? 'Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.' : 'Times for each part are anchored to the episode subtitle file, matched to the dialogue.', '');
     const tr = transcripts[ep.code];
     if (tr) out.push(`Transcript: [Read the transcript](${tr.url}) at the Stargate Wiki${tr.fallback ? ' (link goes to the episode page, which links to its transcript)' : ''}.`, '');
 
@@ -137,7 +147,7 @@ function episodeSheet(ep, level, standalone) {
     if (explained) {
       explained.parts.forEach((part, i) => {
         const c = t.chunks[i];
-        out.push(`**Part ${i + 1} of ${explained.parts.length}: ${part.title} · Guide time ~${fmtClock(c.start)} to ~${fmtClock(c.end)}**`, '');
+        out.push(`**Part ${i + 1} of ${explained.parts.length}: ${part.title} · ${t.estimated ? 'Estimate ' : ''}~${fmtClock(c.start)} to ~${fmtClock(c.end)}**`, '');
         for (const g of part.groups) {
           if (g.heading) out.push(`**${g.heading}**`, '');
           for (const b of g.bullets) out.push(`- ${b.lead ? `**${b.lead}:** ` : ''}${b.text}`, '');
@@ -149,7 +159,7 @@ function episodeSheet(ep, level, standalone) {
     plotParas.forEach((p, i) => {
       if (i % 4 === 0) {
         const c = t.chunks[i / 4];
-        out.push(`**Plot part ${i / 4 + 1} of ${t.chunks.length} · Guide time ~${fmtClock(c.start)} to ~${fmtClock(c.end)}**`, '');
+        out.push(`**Plot part ${i / 4 + 1} of ${t.chunks.length} · ${t.estimated ? 'Estimate ' : ''}~${fmtClock(c.start)} to ~${fmtClock(c.end)}**`, '');
       }
       out.push(p, '');
     });
@@ -182,7 +192,7 @@ function episodeSheet(ep, level, standalone) {
     if (Array.isArray(goa.lines) && goa.lines.length > 0) {
       for (const l of goa.lines) {
         const where = l.scene ? l.scene : l.chunk ? `Plot part ${l.chunk}` : '';
-        out.push(`- **${l.speaker}**: "${l.text}"${where ? ` (${where})` : ''}${typeof l.time === 'number' ? ` [~${fmtClock(l.time)}, ${l.timeBasis === 'subtitle' ? 'subtitle time' : 'guide time'}]` : ''}`);
+        out.push(`- **${l.speaker}**: "${l.text}"${where ? ` (${where})` : ''}${typeof l.time === 'number' ? ` [~${fmtClock(l.time)}, ${l.timeBasis === 'subtitle' ? 'subtitle time' : 'estimate'}]` : ''}`);
         out.push(`  Translation: ${l.translation ? `"${l.translation}"` : 'No published translation'}${l.translatedInEpisode ? ' (translated in the episode itself)' : ''}`);
         if (l.note) out.push(`  Note: ${l.note}`);
         out.push(`  Source: ${l.source}`, '');
