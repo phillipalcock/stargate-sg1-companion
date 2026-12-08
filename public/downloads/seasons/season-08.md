@@ -220,6 +220,10 @@ TO BE CONTINUED...
 
 - **Diplomacy versus force:** Weir is then authorized by President Henry Hayes to start negotiations and Daniel informs her about the System Lords, their behavior and their representatives, especially Lord Yu.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - It is revealed that the Protected Planets Treaty concerns a total of 27 planets including Earth.
@@ -548,6 +552,10 @@ On the Replicator ship which is traveling through space, Fifth (G. Patrick Curri
 
 - **Humanity and machines:** Thor is informed by Penegal of the Asgard High Council that several Replicator blocks rained down on Orilla and started to infest Asgard systems needed to save the minds and cloned bodies of the Asgard.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - Colonel Jack O'Neill is promoted to Brigadier General in this episode and assumes command over Stargate Command. Richard Dean Anderson requested a somewhat smaller role in the show so he would have to spend less time on location shoots, allowing him to spend more time with his family.
@@ -793,6 +801,10 @@ It then cuts to a close up of a deep snow blizzard, and as it pans away, it's sh
 > **Carter:** How uncharacteristically cautious of you.
 
 > **Carter:** (talking about Daniel) The members of SG-11 insisted he seemed perfectly normal. Did you notice anything peculiar about him, sir?
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -1084,6 +1096,10 @@ On Jack O'Neill's (Richard Dean Anderson) desk is a letter of Resignation. As th
 > (Referring to Jack O'Neill)
 
 > **Gilmor:** He's not like other generals.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -1507,6 +1523,10 @@ Back at Stargate Command, Soren continues to talk about his gods, and how his pe
 
 - **Diplomacy versus force:** Gareth hopes an alliance can be formed and further understand the purpose of the Stargate, which Jackson notes is used as a cultural motif (necklaces with the Stargate symbol can be seen worn by some of the Tegalans); they previously believed that...
 
+### Goa'uld in this episode
+
+Daniel passes a coded radio message using single Goa'uld words (kel'tesh, rin'kal'noc, lo'a'sac) inside English sentences; no passage of spoken Goa'uld occurs.
+
 ### Trivia
 
 - SG-1 would return to Tegalus in the Season Nine episode "Ethon", in an attempt to rescue the planet's inhabitants from the Ori.
@@ -1784,6 +1804,10 @@ In the real world, an obviously exhausted Teal'c (Christopher Judge) weakly excl
 > **Jackson:** Well that's not fair. You can't win a race if someone keeps moving the finish line.
 
 > **Lee:** He said he wanted it to be harder—more realistic.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -2104,6 +2128,10 @@ Later, Teal'c (Christopher Judge) packs his things, says goodbye to Eric and Kri
 
 > **Jackson:** How's things?
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode takes place over the course of more than two weeks.
@@ -2345,6 +2373,10 @@ Upon Carter (Amanda Tapping) and Colson's return to Earth, news outlets report o
 > **Jackson:** Without actually telling him anything?
 
 > **Colson:** I'm a big fan. Pyramids as landing pads for alien ships? Fascinating.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -2659,6 +2691,28 @@ At their ceremony, Rya'c (Neil Denis) and Kar'yn (Mercedes de la Zerda) give the
 > (Moloc has been killed and Ishta rescued)
 
 > **Ishta:** (barely able to believe it) Is it true that Moloc is dead?
+
+### Goa'uld in this episode
+
+- **A Jaffa**: "Jaffa, Shel-na-kree! Kree noc Jaffa!" (Plot part 3) [~38:09, estimate]
+  Translation: No published translation
+  Note: One of Moloc's Jaffa orders the others to seize Teal'c at the downed UAV. No dictionary entry matches the phrase as transcribed.
+  Source: Stargate Wiki episode transcript (Sacrifices/Transcript)
+
+- **Teal'c**: "Shel-kek-nem-ron." (Plot part 3) [~38:09, estimate]
+  Translation: No published translation
+  Note: Teal'c answers with the rebel Jaffa passcode. The dictionary entry is spelled 'Shel kek nem ron' (I die free), which does not match the hyphenated spelling in this transcript, so no translation is claimed.
+  Source: Stargate Wiki episode transcript (Sacrifices/Transcript)
+
+- **A Jaffa**: "Re-nok-Sholva!" (Plot part 3) [~38:09, estimate]
+  Translation: No published translation
+  Note: The Jaffa answers the passcode with an insult. The word is spelled 'Sholva' here; the dictionary entry 'Shol'va' (traitor) is spelled differently, and the full phrase has no entry, so no translation is claimed.
+  Source: Stargate Wiki episode transcript (Sacrifices/Transcript)
+
+- **Moloc**: "Jaffa, kree-nok!" (Plot part 3) [~45:57, estimate]
+  Translation: No published translation
+  Note: Moloc orders his Jaffa into position as the Gate opens in front of him. No dictionary entry matches 'kree-nok' as transcribed.
+  Source: Stargate Wiki episode transcript (Sacrifices/Transcript)
 
 ### Trivia
 
@@ -2984,6 +3038,13 @@ The Stargate is returned to its rightful position and devices are placed around 
 
 - **Diplomacy versus force:** Daniel Jackson investigate while Teal'c is on an offworld mission to negotiate with rebel Jaffa.
 
+### Goa'uld in this episode
+
+- **A Jaffa**: "Kree! An'oc." (Plot part 3) [~35:44, estimate]
+  Translation: No published translation
+  Note: Zarin's Jaffa guard prime their weapons and aim at Teal'c and M'zel as the poison takes hold. 'Kree' on its own means attention, but the phrase as transcribed has no dictionary entry, so no translation is claimed.
+  Source: Stargate Wiki episode transcript (Endgame/Transcript)
+
 ### Trivia
 
 - Although he previously appeared in "Death Knell", this is the first time that M'zel's name is given in dialogue.
@@ -3229,6 +3290,10 @@ Later, in the lab, Jack (Richard Dean Anderson) and Teal'c try to assure Carter 
 ### Sidelines in this episode
 
 - **Humanity and machines:** She identifies herself as a Human-form Replicator, designed by Fifth with all of Carter's memories and thoughts.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -3496,6 +3561,10 @@ Finally, it turns out that the Prometheus (Brian McCaig) has sustained too much 
 
 - **Diplomacy versus force:** While Daniel attempts to explain the situation to Vala's trading partners (members of the Lucian Alliance), a pair of Death Glider begins strafing their position.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode reveals that, since becoming head of the Homeworld Security, George S. Hammond has been promoted to the rank of Lt. General.
@@ -3759,6 +3828,10 @@ As SG-1 leave, O'Neill (Richard Dean Anderson) offers Maybourne (Tom McBeath) a 
 
 > **Maybourne:** I like that. (Stands on the bench) People. Henceforth, ojen fruit shall be called guango!
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode marks the death of Ares, the fourteenth powerful Goa'uld who is killed by SG-1. The previous were Ra, Hathor, Setesh, Sokar, Heru'ur, Cronus, Apophis, Tanith, Svarog, Mot, Osiris and Moloc.
@@ -4015,6 +4088,10 @@ The SGC (Martin Blaiz) advises the Russian President of what they suspect, and t
 
 > **Jackson:** I had something on the plane.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode marks the last appearance of Robert Kinsey. He is presumably killed when Osiris' Al'kesh is destroyed by the Prometheus. Although he does take the wrist device that had the transporter.
@@ -4240,6 +4317,10 @@ It is then discovered that the reason Joe has been seeing the visions, flashes o
 ### Sidelines in this episode
 
 - **Science versus military thinking:** When he does, he receives a vision of SG-1 going through the Stargate against orders in the season 1 episode "Within the Serpent's Grasp".
+
+### Goa'uld in this episode
+
+Clip episode. The only Goa'uld word heard is 'Kel, Apophis', spoken by Klorel in a flashback to Within the Serpent's Grasp (S01E22); it belongs to that episode's record, so no line is recorded here.
 
 ### Trivia
 
@@ -4634,6 +4715,10 @@ TO BE CONTINUED...
 
 - **Humanity and machines:** Unfortunately, it is not the real Carter but in fact her psychopathic doppelganger, Replicator Carter.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - Both Amanda Tapping and Michael Shanks play dual roles in this episode. Tapping plays Lt. Colonel Samantha Carter and the Replicator Carter and Shanks plays Dr. Daniel Jackson and provides the voice of Thor.
@@ -4941,6 +5026,10 @@ Word of Ba'al's retreat spreads quickly, lending even more credence to the succe
 ### Sidelines in this episode
 
 - **Humanity and machines:** Sam realizes that if she changes its wave-output to match that of an enhanced Replicator disruptor, the weapon can be used to destroy every Replicator in the galaxy simultaneously, giving them no time to adapt.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -5290,6 +5379,10 @@ The final scene is of Sam and Jack, fishing at Jack's cabin. She remarks on how 
 
 - **Humanity and machines:** With the Replicators destroyed and the Goa'uld defeated, Stargate Command is a little more peaceful.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - The restaurant used for the Astral Diner is the set used for "Der Waffle Haus" in the hit series .
@@ -5577,6 +5670,33 @@ TO BE CONTINUED...
 > **Dr. Carter:** Just because my reproductive organs are on the inside instead of the outside, doesn't— God, that's horrible! Who would ever say that?
 
 > **Dr. Jackson:** What's this?
+
+### Goa'uld in this episode
+
+- **Jaffa**: "Kree! Tal lok!" (Plot part 1) [~9:48, estimate]
+  Translation: No published translation
+  Note: A Jaffa orders the pilgrims to kneel as Ra enters his temple in Giza, 3000 BC.
+  Source: Stargate Wiki episode transcript (Moebius, Part 1/Transcript)
+
+- **Jaffa**: "Shal'ta!" (Plot part 1) [~9:48, estimate]
+  Translation: No published translation
+  Note: A Jaffa announces the presentation of the brothers' offering to Ra.
+  Source: Stargate Wiki episode transcript (Moebius, Part 1/Transcript)
+
+- **Ra**: "Vash'nel. Vash'nel jal'na." (Plot part 1) [~9:48, estimate]
+  Translation: No published translation
+  Note: Ra rejects the brothers' offering of beaded and gold jewellery.
+  Source: Stargate Wiki episode transcript (Moebius, Part 1/Transcript)
+
+- **Ra**: "To'na a'kel no'tar. Zoya noc shom." (Plot part 1) [~9:48, estimate]
+  Translation: "He will not tolerate such disrespect from his followers" (translated in the episode itself)
+  Note: Ra condemns the offering; Daniel translates the sense of the line for O'Neill immediately afterwards.
+  Source: The episode itself: Daniel translates the line on screen in the scene that follows
+
+- **Jaffa**: "Kree! Ree a'noc." (Plot part 1) [~9:48, estimate]
+  Translation: No published translation
+  Note: A Jaffa dismisses the pilgrims after Ra has Silatis shot for the inadequate offering.
+  Source: Stargate Wiki episode transcript (Moebius, Part 1/Transcript)
 
 ### Trivia
 
@@ -5875,6 +5995,38 @@ Realizing they are now living in an alternate timeline in which an Alternate-SG-
 > **Dr. Carter:** Those I like a little better.
 
 > **Jackson:** Well this can't be a good sign.
+
+### Goa'uld in this episode
+
+- **Jaffa**: "Kree! Lok'nel!" (Plot part 3) [~36:37, estimate]
+  Translation: No published translation
+  Note: A Jaffa calls to the others while searching Katep's tent in the Egyptian village, 2995 BC, unaware the team is hidden in the weapons chamber below.
+  Source: Stargate Wiki episode transcript (Moebius, Part 2/Transcript)
+
+- **Jaffa**: "Shak'na kree!" (Plot part 3) [~49:10, estimate]
+  Translation: No published translation
+  Note: A Jaffa orders Alternate O'Neill and Carter out after the Puddle Jumper uncloaks in the desert; the patrol then opens fire on the ship.
+  Source: Stargate Wiki episode transcript (Moebius, Part 2/Transcript)
+
+- **Alternate Teal'c**: "Jaffa!" (Plot part 3) [~49:10, estimate]
+  Translation: No published translation
+  Note: Alternate Teal'c calls out to halt the Jaffa patrol firing on the Jumper, then drops his staff weapon and appeals to them. Recorded as a one word summons, following the worked examples.
+  Source: Stargate Wiki episode transcript (Moebius, Part 2/Transcript)
+
+- **Jaffa**: "A'kek, shol'va!" (Plot part 3) [~49:10, estimate]
+  Translation: No published translation
+  Note: The Jaffa leader rejects Alternate Teal'c's appeal. The dictionary entry Shol'va (traitor) covers the second word alone; the phrase as transcribed has no entry.
+  Source: Stargate Wiki episode transcript (Moebius, Part 2/Transcript)
+
+- **Jaffa**: "Kel'tek trey! Lo ta'nak!" (Plot part 3) [~49:10, estimate]
+  Translation: No published translation
+  Note: The Jaffa leader refuses Alternate Teal'c's demand that the patrol surrender its weapons.
+  Source: Stargate Wiki episode transcript (Moebius, Part 2/Transcript)
+
+- **Alternate Teal'c**: "Shal'tek!" (Plot part 3) [~49:10, estimate]
+  Translation: No published translation
+  Note: Alternate Teal'c's shout is the signal for Katep and the armed villagers to rise from behind the dunes. The Stargate Wiki dictionary lists Shal tek (return home, dial home), spelled without the apostrophe; that entry does not match the line as transcribed, so no translation is claimed.
+  Source: Stargate Wiki episode transcript (Moebius, Part 2/Transcript)
 
 ### Trivia
 

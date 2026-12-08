@@ -519,6 +519,18 @@ TO BE CONTINUED...
 
 - **Family, loss and what the job costs:** Bra'tac tells Rya'c that while he has become a skilled warrior, a true Jaffa warrior does not let grief cloud their judgment.
 
+### Goa'uld in this episode
+
+- **Teal'c**: "Tek ma te, Master Bra'tac." (Plot part 6) [~20:07, estimate]
+  Translation: No published translation
+  Note: Teal'c greets Bra'tac with the Jaffa greeting of respect as Bra'tac arrives at the SGC, adding the English word Master. The language page lists the differently spelled Tek'ma'te as 'Friend, greeting of respect', which is not a match for this spelling, and no one translates the phrase in this episode, so no translation is recorded.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Teal'c**: "Shel Mak. Shel Assah." (Plot part 13) [~43:30, estimate]
+  Translation: No published translation
+  Note: Teal'c speaks the words over Drey'auc's funeral pyre on Chulak as he lights it, with the assembled Jaffa watching. No source translates them; the language page's 'Shel kek nem ron' is a different phrase.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
 ### Trivia
 
 - The events of this episode take place three months after the events of "Meridian" and "Revelations".
@@ -902,6 +914,13 @@ A while later, SG-1 leave on a new mission and after saying their goodbyes to Ha
 
 - **Science versus military thinking:** In the main room, Carter tells the scientists that they should use the X-302 hyperspace fighter to bring the Stargate through hyperspace despite many scientists being in disbelief and McKay calling the idea "crazy" but Carter insists that they have a chance...
 
+### Goa'uld in this episode
+
+- **Shaq'rel**: "Chel'nok." (Plot part 2) [~6:54, estimate]
+  Translation: No published translation
+  Note: Shaq'rel says the word in the cargo ship as Teal'c, Bra'tac and Rya'c stand on the ring platform to transport down to Anubis's planet. The language page lists the differently spelled 'Chel nok' as 'Good luck, very well wishes', which is not a match for this spelling, so no translation is recorded.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
 ### Trivia
 
 - Spoiler: From this episode onwards, Russia is given periodic cash payments and the plans to the X-302 hyperspace fighter in exchange for leasing the gate to the United States of America. On-screen, Russia has never made any use of these plans. However, in Season 9, they use their ownership of the Stargate to pressure the United States into giving them the ownership of a BC-304. They name it the Korolev after Soviet rocket engineer .
@@ -1144,6 +1163,10 @@ While Jacob and Davis escape with the submarine, Jonas tries to activate the for
 > **Davis:** What's our status?
 
 > **Carter:** The ship should be just a few hundred kilometers dead ahead. There.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -1414,6 +1437,10 @@ A while later, Carter, Teal'c (Christopher Judge), Jonas (Corin Nemec), Thoran a
 > **Carter:** They're fish.
 
 > **Fraiser:** Given enough time, evolution can do some pretty amazing things.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -1687,6 +1714,10 @@ Back at SGC Carter (Amanda Tapping) reveals that the substance in the syringe pr
 > **Jonas:** Sure.
 
 > **Carter:** (walks over to Teal'c) Keep an eye on Jonas.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -1982,6 +2013,13 @@ Daniel once again visits O'Neill in his cell, explaining his absence as having h
 
 - **Diplomacy versus force:** Since the SGC doesn't have one, they make a temporary alliance with the System Lord Yu and give him the plans of the base so that Yu can destroy its power generator.
 
+### Goa'uld in this episode
+
+- **Jaffa**: "Shek'mal, Tok'ra. Kree! Jaffa…Shal Kek." (Plot part 1) [~0:00, estimate]
+  Translation: No published translation
+  Note: One of Ba'al's Jaffa stands over the captured O'Neill, whose symbiote has just fled, and speaks the line as another Jaffa rolls him over. Word notes from the language page: kree is the call to attention, and 'Shal kek' is listed there as 'Dismissed' with a lowercase k, which does not match the capital K spelling here. Shek'mal has no entry. No translation of the whole line is recorded.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
 ### Trivia
 
 - Spoiler: In the season 10 episode "The Quest, Part 1", when SG-1 and Adria (although in disguise) meet up with Ba'al, and each are forced to give up a possession, Ba'al unwillingly gives up one of the knives that he tortured Colonel Jack O'Neill with, saying "that particular item holds great sentimental value."
@@ -2275,6 +2313,10 @@ Back on Earth, SG-1 talks about the situation of Kieran and the danger of the na
 
 - **Diplomacy versus force:** delegation arrives on Earth.]] Later, three Kelownans come to the base: Commander Hale, Ambassador Dreylock, and Dr.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - By now the Tau'ri have adopted a definite policy on the sharing of technology to alien races. This is similar to the Tollans' policy, but not as strict. While the Tollan refuse to share any technology at all, (even "harmless" technology that would only benefit Earth and has no potential to be abused) Earth only refuses to give military technology to less advanced cultures. It is agreed that humanitarian technology can be offered, such as radiation safety protocols, antibiotics, and vaccines. Even Colonel Jack O'Neill, formerly a staunch advocate in giving away military technology in exchange f
@@ -2533,6 +2575,13 @@ Back at the base, Felger and Coombs are honored in a ceremony as heroes by Hammo
 > **Coombs:** They'll be back, Felger. Can't you see they're just having fun with you.
 
 > **Felger:** What are you talking about? There's something going on out there!
+
+### Goa'uld in this episode
+
+- **Jaffa**: "Shol'va!" (Plot part 1) [~15:22, estimate]
+  Translation: "Traitor!"
+  Note: Aboard Khonsu's ha'tak, one of Anubis's Jaffa kicks the fallen Dol'ok and spits the insult after he and his companions have been shot as traitors to Anubis. Felger and Coombs witness it from behind the cargo bay crates.
+  Source: Stargate Wiki Goa'uld language page, entry: Shol'va (Traitor)
 
 ### Trivia
 
@@ -2823,6 +2872,28 @@ Bra'tac takes the Ashrak's blade and states that it did what everyone could not�
 
 > **Artok:** I asked a question of this Tok'ra.
 
+### Goa'uld in this episode
+
+- **Malek**: "Arik tre-ac te kek." (Plot part 1) [~4:18, estimate]
+  Translation: "We do not surrender, even in death." (translated in the episode itself)
+  Note: Malek speaks the words over the three dead Tok'ra at the Alpha Site funeral, before their bodies are given to the Stargate vortex. Teal'c translates quietly for O'Neill. The language page lists the phrase with the spelling 'Arik tree-ac te kek' and the same translation.
+  Source: Stargate Wiki episode transcript
+
+- **Jacob Carter**: "Tak mal arik tiak." (Plot part 1) [~4:18, estimate]
+  Translation: "You will not be forgotten." (translated in the episode itself)
+  Note: Jacob answers Malek with the second funeral line, and Teal'c translates it for O'Neill as 'You will not be forgotten'. The language page lists the shorter 'Tak mal tiak' as a greeting meaning 'You are remembered', a different phrase without 'arik'.
+  Source: Stargate Wiki episode transcript
+
+- **Ocker**: "Nemeth kree!" (Plot part 1) [~4:18, estimate]
+  Translation: "You dare touch me!"
+  Note: Ocker strides towards Artok after the Jaffa speaks during the funeral ritual, and shouts the line. The language page gives the identical translation for the phrase exactly as transcribed.
+  Source: Stargate Wiki Goa'uld language page, entry: Nemeth kree (You dare touch me)
+
+- **Teal'c**: "Jaffa." (Plot part 1) [~4:18, estimate]
+  Translation: No published translation
+  Note: Teal'c says the single word to Artok after Artok says the Tok'ra are no different than the Goa'uld, calling him to order by his caste name. Artok walks away. No translation is given and none is recorded.
+  Source: Stargate Wiki episode transcript
+
 ### Trivia
 
 - This episode takes place several months after the events of "The Warrior".
@@ -3079,6 +3150,10 @@ Jonas (Corin Nemec) in the meantime talks with Zenna (Allison Hossack) about his
 
 - **Diplomacy versus force:** They talk about the visitors who will soon arrive (the leader expects an excellent and savvy negotiator) that may have more advanced technology than theirs; when the Stargate activates SG-1 comes through.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - We meet Egeria, Mother of all Tok'ra, who was first mentioned by Anise/Freya in the episode "Crossroads".
@@ -3334,6 +3409,10 @@ TO BE CONTINUED...
 ### Sidelines in this episode
 
 - **Humanity and machines:** He explains that the Asgard have been monitoring all hyperspace activity around Earth and tracked them and pleads for their help … to defeat the Replicators who have overrun the Asgard homeworld.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -3613,6 +3692,10 @@ Back on Hala, Fifth (G. Patrick Currie) and the other Human-Form Replicators sta
 
 - **Humanity and machines:** Thor, who has rescued SG-1, informs them that he needs their help to defeat the Replicators and because the Prometheus isn't very advanced (compared to Asgard standards), they could fly unchallenged into Replicator-controlled territory.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - Thor described Hala as the "first planet settled by the Asgard."
@@ -3875,6 +3958,10 @@ Vernon arrives at the airport and unsuccessfully tries to board a plane before t
 ### Sidelines in this episode
 
 - **The secrecy of the program and its ethics:** Several military personnel are stationed in the nearby area, using the cover story of a chemical spill that can cause hallucinogenic side effects.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -4161,6 +4248,10 @@ Later, O'Neill (Richard Dean Anderson) is released and visits the recovered Kins
 
 - **Diplomacy versus force:** The committee tells him to try to negotiate with Hammond, and if that fails, to kill him.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - When Jonas Quinn inquires as to who taught Teal'c how to drive a car, Teal'c replies: "Daniel Jackson instructed me." Jonas goes on to ask when this happened; Teal'c replies: "I believe the year was 1969," referring to the Season 2 episode "1969".
@@ -4406,6 +4497,10 @@ and Maybourne are rescued by the Tok'ra.]] Back at the SGC, Carter (Amanda Tappi
 ### Sidelines in this episode
 
 - **Diplomacy versus force:** There they find out that the writings on the planet aren't of Ancient origin but instead belong to the Furlings, another one of the Alliance of Four Great Races.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -4675,6 +4770,18 @@ Shortly thereafter, Wodan (Dion Johnstone) and Eggar bring in Evanov (Raoul Gane
 > **Nirrti:** (to Jonas) Those few thousand years on another planet have changed you more than you know.
 
 > **Nirrti:** I can make you more powerful than you could imagine. The powers you have seen in Wodan and the others are a fraction of what I could give you.
+
+### Goa'uld in this episode
+
+- **Jaffa**: "Kree, Jaffa!" (Plot part 1) [~9:13, estimate]
+  Translation: "Attention, Jaffa!"
+  Note: One of Nirrti's Jaffa shouts the alert as Carter's diversion detonates outside the fortress and the firefight begins.
+  Source: Stargate Wiki Goa'uld language page, entry: Kree (attention, yoo-hoo, listen up)
+
+- **Nirrti**: "Jaffa, kree!" (Plot part 2) [~40:26, estimate]
+  Translation: "Jaffa, attention!"
+  Note: Nirrti calls her Jaffa to attention in the lab after Egar reads her mind and denounces her. Her Jaffa raise their weapons, but Wodan disarms them and breaks their necks before killing Nirrti herself.
+  Source: Stargate Wiki Goa'uld language page, entry: Kree (attention, yoo-hoo, listen up)
 
 ### Trivia
 
@@ -4949,6 +5056,10 @@ Senator Kinsey (Ronny Cox) finally concedes defeat to General Hammond (Don S. Da
 
 - **Diplomacy versus force:** During a meeting of permanent members of the United Nations Security Council at The Pentagon, Colonel Chekov speaks with the Chinese Ambassador about a sunken Russian submarine, the Rostov.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - The countries being informed of the Stargate are the three previously unaware permanent members of the United Nations Security Council: China, United Kingdom and France.
@@ -5200,6 +5311,10 @@ SG-1 gather for Warrick's departure, they ask Jonas how he knew to plant the 'fa
 > **Corso:** I'll show you the engine room. You know, my department's more telling people what to do. "Fly this way," "fix that." "Don't crash." Sometimes it works, sometimes it doesn't. This is the main power coupling.
 
 > **Carter:** Well, this will do the trick. We'll have to jerry-rig something, but it should work.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -5468,6 +5583,10 @@ When Teal'c (Christopher Judge) wakes up later, Daniel (Michael Shanks) appears 
 > **Jackson:** Hi.
 
 > **Jackson:** I'm, uh, I'm Dr. Daniel Jackson, I'm one of the resident psychologists here. I heard you might like to talk.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -5798,6 +5917,10 @@ SG-1 uses the Stargate to bring back equipment from Earth to repair the Promethe
 
 > **Kalfas:** It's a myth.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - When Jonas Quinn asks how many planets SG-1 has been to, Teal'c says "133." This was actually the 130th episode broadcast, implying that SG-1 has been to very few planets (several of those unseen planets being P3A-575, P3X-595, P2J-3X1, the first trip to Madrona, and the first trip to Juna) not shown on-screen (although SG-1 does not visit a new planet in every episode).
@@ -6107,6 +6230,10 @@ SG-1 later visits the recovering Jonas (Corin Nemec) and tells him of their succ
 > **Jonas:** 'Fraid not.
 
 > **Jonas:** We changed the way things played out, which would seem to indicate the future isn't predetermined. But by doing so we fulfilled an ancient prophecy. A thousand years ago someone in that village predicted that this would happen. Now how do you explain that?
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -6424,6 +6551,13 @@ SG-1 goes through the gate and discovers Skaara (Alexis Cruz) and his people. As
 ### Sidelines in this episode
 
 - **Science versus military thinking:** Carter and Walter continue dialing Abydos, as Carter refuses to believe that the planet is gone.
+
+### Goa'uld in this episode
+
+- **Herak**: "Jaffa! Kree!" (Plot part 3) [~39:49, estimate]
+  Translation: "Jaffa, attention!"
+  Note: Herak, Anubis's First Prime, calls his Jaffa to attention in the pyramid chamber the moment O'Neill hands over the Eye of Ra, and the Jaffa withdraw. The transcript credits him as Herak.
+  Source: Stargate Wiki Goa'uld language page, entry: Kree (attention, yoo-hoo, listen up)
 
 ### Trivia
 

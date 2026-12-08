@@ -230,6 +230,10 @@ As SG-1 recuperates and discuss Adria, the Ori have complete superiority in the 
 
 - **Diplomacy versus force:** Elsewhere, the Odyssey squares off against the sole remaining ship of the Lucian Alliance fleet, whose crew, more importantly the leader Netan have decided that Teal'c talked them into joining the battle against the Ori ships to weaken the Lucian fleet.
 
+### Goa'uld in this episode
+
+The only non-English speech is the Prior's Latin-form Ori scripture at Adria's birth, translated on screen; no Goa'uld is spoken.
+
 ### Trivia
 
 - This episode marks the final appearance of Chulak and Garry Chalk (Colonel Chekov) on the series.
@@ -473,6 +477,10 @@ The episode shifts back to Earth, where all of the team members seem to be perfe
 > **Hutchinson:** Vala. I'm Dr. Hutchinson. Have a seat. So, how are you feeling?
 
 > **Vala:** Very well. Very well. Well you know all things considered. I mean you'd assume I'd be a prime candidate for acculturation difficulty, enduring feelings of displacement and alienation. Perhaps even a little paranoid ideation. The truth is I was able to adopt an abstract attitude, which allowed me to release some of my repressed feelings, ultimately providing me with a cathartic actualization. How a
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -785,6 +793,10 @@ Meanwhile, Morgan (Sarah Strange) is persuaded by Daniel (Michael Shanks) to tel
 
 > **McKay:** I just wanted to thank you for being there for me in a time of great personal need. Well ... actually, you weren't there, I was alone in the dark, but um ... um, it sure seemed like you were.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode acts as a Stargate SG-1/Stargate: Atlantis crossover episode, featuring five characters from Atlantis.
@@ -1030,6 +1042,10 @@ After learning that Baal's plan worked only because of Barrett, they question hi
 > **Mitchell:** That was Anubis' plan.
 
 > (Lee clicks a button on the remote in his hand, making the screen display dots indicating the locations of planets while the team watches)
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -1329,6 +1345,10 @@ The next day Teal'c (Christopher Judge), Vala, Carter, and Mitchell play poker i
 
 - **Diplomacy versus force:** Vala is thrilled; Teal'c is not, especially when Vala tries to negotiate splitting the money if they sell the captured creature.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - When Lt. Colonel Cameron Mitchell quips about not wanting a Vice Presidential bird hunt, he is referring to an where then Vice President Dick Cheney accidentally shot his companion while hunting quail in Texas. The incident happened on February 11, 2006, 6 months before this episode aired.
@@ -1567,6 +1587,10 @@ At the end of the episode, the focus shifts ten years into the future into the y
 ### Sidelines in this episode
 
 - **The secrecy of the program and its ethics:** However, when technical glitches prevent the team from gating off-world, they are stuck in the briefing room under the orders of Major General Henry Landry, because The Pentagon believes a successful science fiction film about intergalactic wormhole travel will serve as a...
+
+### Goa'uld in this episode
+
+The only alien speech is untransliterated Furling chatter in the opening pitch sequence; no Goa'uld is spoken.
 
 ### Trivia
 
@@ -1924,6 +1948,10 @@ With the Dakara superweapon destroyed and the Ori continuing to convert countles
 
 > **Vala:** Listen, we're not rejoining the fleet. You're coming with me.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - Initial reports on Gateworld stated that Adria would reveal that the Goa'uld Staff weapons were based on Ancient design and would have commented on how the Goa'uld stole much of their knowledge from the Ancients.
@@ -2244,6 +2272,10 @@ When Daniel denies that it was a date, the team merely walks out the room withou
 
 > **Weaver:** How are you feeling?
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - The building used by The Trust in this episode, "Westminster Boiler & Tank", is also used by the Trust in the season eight episode "Affinity". New Westminster is also the location in British Columbia where this episode was partially filmed. Perhaps coincidentally, Westminster is also the name of a city in Colorado.
@@ -2539,6 +2571,10 @@ As the Odyssey makes its way home, SG-1 reflects upon the fact that in addition 
 
 - **Diplomacy versus force:** The Odyssey goes on a mission to explain the possibility of a second Supergate, only to fall into a trap organized by the Lucian Alliance.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode marks Stargate SG-1 surpassing The X-Files as the longest running North American science fiction series at that time. This was later surpassed by Smallville in 2011. The X-Files then regained the record with season 11 in 2018.
@@ -2807,6 +2843,10 @@ TO BE CONTINUED...
 > **Mitchell:** Well, that's better.
 
 > **Barmaid:** Although it need be said that in the many thousands of years that adventurers have been seeking the Sangraal, not one has succeeded.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -3166,6 +3206,10 @@ Aboard an Ori (Steve Archer) warship flying through hyperspace, Daniel sits on t
 > (Carter punches him.)
 
 > **Carter:** You know, if you're not going to help then you're really not much use to us. And if you're not much use to us then there's really no point in keeping you alive any longer. wouldn't you agree?
+
+### Goa'uld in this episode
+
+The only alien language spoken is Ancient: Daniel dismisses the dragon by speaking Morgan Le Fay's name in Ancient, "Ganos Lal". No Goa'uld is spoken.
 
 ### Trivia
 
@@ -3532,6 +3576,10 @@ Back at Stargate Command, Carter is recuperating in infirmary and Mitchell appea
 
 - **Power and what it does to people:** Thilana is resolute; she and her people were formerly slaves of the Goa'uld, and she will not be enslaved to false gods once again.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Study questions
 
 1. SG-1 travels to P9C-882 in "Line in the Sand". What do they find there, and why does the mission matter?
@@ -3853,6 +3901,10 @@ Back in Carter's world, Dr. Bill Lee (Bill Dow) uses a sound device to scan the 
 
 - **The secrecy of the program and its ethics:** In the universe Carter is now in, when Anubis attacked Earth three years earlier, the President of the United States was forced to reveal the existence of the Stargate Program to the world.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - The piano music playing at the reception for Lt. Colonel Samantha Carter and President Henry Landry, prior to the protester's invasion, is the Stargate SG-1 theme in a simple melody.
@@ -4166,6 +4218,10 @@ Daniel wakes in the infirmary of the Odyssey and convinces O'Neill he no longer 
 > **Woolsey:** I assure you, this may be the hardest decision I'll ever make, but I take full responsibility for it. Based on my recommendation, the IOA has proposed to the President that Daniel Jackson's life be terminated immediately.
 
 > **Jackson:** (to Vala) I thought Teal'c believed me.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -4511,6 +4567,10 @@ Back in Kansas at the Mitchell (Ben Browder) family farm, Amy (Anne Marie DeLuis
 
 - **Diplomacy versus force:** The transport flies away as the Lucian Alliance freighter explodes.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - Odai Ventrell's Tel'tak is shown firing Staff cannons. This is the first Tel'tak seen to have weapons installed.
@@ -4762,6 +4822,10 @@ Stargate Command makes two attempts to dial the (buried) gate but is unable to e
 - **The secrecy of the program and its ethics:** The military commander begins a cover-up and buries the Stargate, creating a cover story that a night guard killed four rebels and saved several hostages.
 
 - **Diplomacy versus force:** After "negotiations" begin, Dr.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -5064,6 +5128,10 @@ Bra'tac (Tony Amendola) and Teal'c (Christopher Judge) then embrace.
 
 - **Power and what it does to people:** A human, Lizan's people were once enslaved at the hands of the Jaffa and he doesn't mind seeing them now killing one another.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode takes place over the course of more than two weeks.
@@ -5337,6 +5405,10 @@ Vala (Claudia Black) inquires about what the "boys" are doing. Carter (Amanda Ta
 
 > **Landry:** Uh hum.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - In one of the many references the Stargate franchise makes to the Vancouver area, where the shows are filmed, Jacek's apartment number is 604, which is also the telephone area code for Vancouver.
@@ -5599,6 +5671,10 @@ Vala (Claudia Black) says that, whether or not Ba'al and the Ori are still alive
 > **Vala:** Sorry. Um, seriously, though, substituting our memories was my idea. Brilliant, I know and incredibly brave! But it was the only way for the plan to work. So, if you are watching this, you have obviously made it back. And let me be the first to say, "well done," and enjoy the substantial pay rise that's been promised to you if the mission succeeds.
 
 > **Jackson:** (off screen) Okay, that's enough. Thank you. Thanks, I got it. Good.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -5911,6 +5987,10 @@ With that, SG-1 steps through the gate on their next mission.
 > **Carter:** I promise we will do our very best not to let you down.
 
 > **Thor:** You are the Fifth Race. Your role is clear. If there is any hope in preserving the future, it lies with you and your people.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 

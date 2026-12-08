@@ -185,6 +185,13 @@ TO BE CONTINUED...
 
 > **Landry:** You know, the thing that's hardest to get used to around here is how good everybody is at their job. The fact is, I like yelling at people! Never get the damn chance.
 
+### Goa'uld in this episode
+
+- **Cameron Mitchell**: "Chappa'ai?" (Plot part 1) [~14:40, estimate]
+  Translation: "Stargate"
+  Note: On Dakara, Mitchell asks a passing Jaffa the way to the Stargate, trying the English word first and then the Goa'uld word on its own. The word also appears inside English sentences elsewhere in the episode; those uses are not counted as lines.
+  Source: Stargate Wiki Goa'uld language page, entry: Chappa'ai
+
 ### Trivia
 
 - "Avalon" marked the beginning of a "new" Stargate SG-1 that continued after the total closure and possible ending of the previous season. Despite seeing the departure of Richard Dean Anderson's Major General Jack O'Neill, it sees the introduction of Ben Browder as Lt. Colonel Cameron Mitchell, Beau Bridges as Major General Henry Landry, and Lexa Doig as Dr. Carolyn Lam. They also bring in Claudia Black's character Vala Mal Doran as a recurring character, later to become a regular in Season 10, and introduce entire new storylines including further information about the Ancients, their links to
@@ -497,6 +504,10 @@ TO BE CONTINUED...
 
 > **Landry:** I thought they ascended.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - "Avalon, Part 2" is the first episode of the series to feature only two members of the original cast: Michael Shanks (Dr. Daniel Jackson) and Christopher Judge (Teal'c). Amanda Tapping as Lt. Colonel Samantha Carter does not appear in the episode, despite being listed in the cast credits.
@@ -763,6 +774,10 @@ Vala meanwhile releases the Kor mak bracelets from her and Daniel. Daniel discus
 - **Science versus military thinking:** Daniel insists on talking to the Doci, the chief Prior and mouth of the Ori.
 
 - **Diplomacy versus force:** Landry in the meantime meets with Gerak of the new Free Jaffa Nation because he wants to make a treaty with the Jaffa nation.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -1041,6 +1056,10 @@ Daniel (Michael Shanks) tells Landry the bad news. Landry then informs Daniel th
 
 - **Diplomacy versus force:** Meanwhile, somewhere else two aliens named Tenat and Jup meet up with a fleet mainly consisting of Al'kesh and inform a human man that they plan to bring back Vala since she defied the Lucian Alliance.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode shows the state of the galaxy after the fall of the Goa'uld: some Jaffa have become politicians and businessmen and some still believe in the Goa'uld as gods. Several criminals, pirates, and marauders have organized themselves as the Lucian Alliance.
@@ -1306,6 +1325,10 @@ It then cuts to Vala, Daniel and Teal'c (Christopher Judge) who silently watch a
 - **Science versus military thinking:** As Daniel argues against Azdak that Vala deserves mercy for at least bringing the truth to them, the Prior of the Ori returns.
 
 - **False gods, faith and religion:** Mitchell, Daniel and Teal'c accompany Vala to the planet, where they discover the real reason for Vala's special interest - the villagers there worship her as a god, the Goa'uld Qetesh.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -1629,6 +1652,18 @@ Vala vanishes after the explosion, which puts Daniel (Michael Shanks) in danger,
 
 - **Diplomacy versus force:** They try to negotiate with the Prior, threatening to use the Mark IX in 30 "earth minutes", but even the threat of imminent nuclear vaporization doesn't budge him.
 
+### Goa'uld in this episode
+
+- **Latal**: "Jaffa!" (Plot part 1) [~0:00, estimate]
+  Translation: No published translation
+  Note: Latal calls his Jaffa to open fire on the Prior on Kallana. The single word is a summons, as in the S01E01 pattern, and is recorded without a translation.
+  Source: Stargate Wiki episode transcript
+
+- **Gerak**: "Jaffa!" (Plot part 3) [~29:30, estimate]
+  Translation: No published translation
+  Note: Gerak barks the summons to his crew over the viewscreen as the Mark IX countdown runs, ordering his ships to raise shields before the detonation.
+  Source: Stargate Wiki episode transcript
+
 ### Trivia
 
 - In this episode and the next, "Ex Deus Machina", Amanda Tapping is shown wearing an oversized uniform in an attempt to hide her remaining baby weight, but at times it is still visible.
@@ -1905,6 +1940,10 @@ Carter, however, discovers that Ba'al had been experimenting with cloning techno
 
 > **Jackson:** Why? Where are you gonna be?
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - According to Joseph Mallozzi's production notes, the episode's title is a hyperbaton of " " (literally "God out of a Machine", meaning "God appearing on a crane", a literary device for a kind of turn of events) after he jokingly suggested to his writing partners a plot about Ba'al working undercover as a mechanic on Earth. The title also makes a reference to Ba'al as an ex-deus (a former god).
@@ -2124,6 +2163,18 @@ Meanwhile, at the SGC, Dr. Carolyn Lam (Lexa Doig) and her team save Volnek's li
 ### Sidelines in this episode
 
 - **False gods, faith and religion:** In the process, Mitchell learns that the Sodan regard the Ancients as their gods.
+
+### Goa'uld in this episode
+
+- **Haikon**: "Shal' Kree!" (Plot part 1) [~0:00, estimate]
+  Translation: No published translation
+  Note: Haikon gives the order as the Sodan carry the wounded Mitchell away and SG-22 arrives. The IMSDb production script spells the same order 'Shell Kree'. No dictionary entry matches the phrase as aired; 'kree' on its own is the call to attention.
+  Source: Springfield episode script (aired subtitles), cross-checked against the IMSDb production script
+
+- **Haikon**: "Tek'Hel'Shee!" (Plot part 1) [~13:12, estimate]
+  Translation: No published translation
+  Note: Haikon dismisses Mitchell from the night audience and two Jaffa rush forward at the word. The IMSDb production script spells the same utterance 'Dekeshan!'. Neither spelling matches a dictionary entry, so no translation is recorded.
+  Source: Springfield episode script (aired subtitles), cross-checked against the IMSDb production script
 
 ### Trivia
 
@@ -2406,6 +2457,10 @@ At the end, Woolsey apologizes to Daniel, and although Daniel can't forgive him,
 
 > **Mitchell:** Hey, you touched that!
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - In this episode a second DNA resequencer appears. The device first appeared in the Season Six episode "Metamorphosis" in which it was used by Nirrti to create an advanced human - something which she was not able to do. Anubis proves in this episode that the device is able to do so when used correctly. Lt. Colonel Cameron Mitchell mentions Nirrti's use of the machine, saying it was a "cool file".
@@ -2674,6 +2729,10 @@ TO BE CONTINUED...
 
 > **Orlin:** You're so close.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - Earth scientists have studied Khalek enough to devise a weapon to use against the Priors, who are evolutionarily advanced human beings. The device, developed by Dr. Bill Lee and Lt. Colonel Samantha Carter, is a frequency generator that emits an omni-directional ultrasonic field in fluctuating frequencies. In theory it prevents the Prior from accessing the highly advanced part of his brain that gives him extraordinary abilities. Lee also hopes it will interfere with a Prior's connection to his staff. It has multiple frequency ranges, in case one does not work. It has not yet been tested.
@@ -2911,6 +2970,10 @@ Unfortunately, the effect has taken its toll on Orlin who soon becomes a normal 
 > **Jackson:** That warm, fuzzy feeling you're experiencing may be the effects of a device that's inhibiting your ability to concentrate and focus your powers.
 
 > **Mitchell:** Symptoms may include: dizziness, irritability—
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -3160,6 +3223,10 @@ At the SGC, Mitchell talks with Major General Henry Landry who knows about his p
 ### Sidelines in this episode
 
 - **Diplomacy versus force:** SG-1 establishes diplomatic relations with the Galarans, a moderately advanced human civilization that has enjoyed generations of peace under the Asgard Protected Planets Treaty.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -3468,6 +3535,10 @@ Finally, the last team assembles. After Carter, Jackson (Michael Shanks), and Te
 
 > **Landry:** Excuse me, Colonel Carter? (a room full of Carters turn their attention to Landry) My Colonel Carter.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode was originally entitled "Convergence", but it was changed because it sounded too similar to a Stargate: Atlantis episode entitled "Conversion".
@@ -3730,6 +3801,18 @@ On the SGC locker room, Teal'c thanks Mitchell, but he rebuffs the gesture, sayi
 > **Mitchell:** Sleeping.
 
 > **Ferguson:** I think you're fighting aliens.
+
+### Goa'uld in this episode
+
+- **A Jaffa**: "Shel kree!" (Plot part 2) [~44:19, estimate]
+  Translation: No published translation
+  Note: One of Ba'al's Jaffa orders Mitchell to stop in the ring room of the pyramid platform during the rescue assault. No dictionary entry matches the phrase as transcribed; 'kree' on its own is the call to attention.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **A Jaffa**: "Shel nok!" (Plot part 2) [~44:19, estimate]
+  Translation: No published translation
+  Note: The same Jaffa gestures Mitchell forward onto the ring platform. 'Shel nok' appears in the dictionary only inside the longer phrase 'Kree shac, shel nok' ('Bite me'), which is a different line, so no translation is recorded for this utterance on its own.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
 
 ### Trivia
 
@@ -4103,6 +4186,10 @@ A while later, Mitchell (Ben Browder) visits Daniel (Michael Shanks) is his offi
 
 - **Diplomacy versus force:** To buy Carter some time, Pendergast attempts to negotiate for surrender but eventually his efforts are in vain with Pendergast informing Carter who's still working on the generator that it's over and to give him power for the Asgard transporters before announcing...
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode acts as a sequel to the Season 8 episode "Icon".
@@ -4417,6 +4504,10 @@ As SG-1 go their separate ways, Mitchell stares at his gun and remarks that it w
 
 - **Diplomacy versus force:** While investigating the nature of an addictive corn-like crop grown on an P6G-452, found by accident by SG-3, SG-1 gets into a firefight with members of the Lucian Alliance.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - In a change from the usual weapons, SG-1 carries Heckler & Koch MP7 submachine guns instead of FN P90 Personal Defense Weapons. On Ba'al's Ha'tak, Lt. Colonel Cameron Mitchell uses a G36K. The latter appears in several other episodes throughout the Stargate franchise from this point on.
@@ -4662,6 +4753,10 @@ Thus SG-1 try to reach the research facility where Carter would be able to send 
 ### Sidelines in this episode
 
 - **Diplomacy versus force:** Landry then reveals that their new assignment is to "babysit" a group of foreign diplomats of the International Oversight Advisory, which is currently funding most of the Stargate program.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -4911,6 +5006,10 @@ Back in the regular dimension, Dr. Lee is further tinkering with the device and 
 > **Mitchell:** Roast Beef. The one time I can't eat, they serve roast beef, (shouting at the chef) do YOU know how many times I've requested roast beef!? This is torture.
 
 > **Carter:** It's only been a few hours.
+
+### Goa'uld in this episode
+
+The only alien language in this episode is Ancient, in Merlin's written log on the device; no Goa'uld is spoken.
 
 ### Trivia
 
@@ -5165,6 +5264,10 @@ After hearing their argument, Landry eventually gives them the go-ahead, and SG-
 > **Mitchell:** Don't think I've ever heard you call it that before.
 
 > **Carter:** Really?
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -5495,6 +5598,10 @@ Meanwhile, on board one of the Ori warships, Vala Mal Doran (Claudia Black) is s
 ### Sidelines in this episode
 
 - **Diplomacy versus force:** Meanwhile, Teal'c flies an unmarked Tel'tak into Lucian Alliance territory, where he is captured and brought before Netan.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 

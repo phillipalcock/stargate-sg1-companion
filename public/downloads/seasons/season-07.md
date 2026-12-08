@@ -257,6 +257,10 @@ TO BE CONTINUED...
 
 - **The secrecy of the program and its ethics:** Jackson enters the room, despite the fact that the meeting is classified, and Hammond allows him to stay even if the reason is merely a feeling Jackson has.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - The people who found Dr. Daniel Jackson referred to him as "Arrom" which means "naked" in Hebrew.
@@ -600,6 +604,38 @@ is destroyed.]] Fortunately, Ba'al's fleet exits hyperspace over Langara, and im
 
 - **Diplomacy versus force:** The Stargate then activates, where they receive a radio signal, from Ambassador Dreylock.
 
+### Goa'uld in this episode
+
+- **A Jaffa**: "Sholva!" (Plot part 1) [~7:24, estimate]
+  Translation: No published translation
+  Note: A Jaffa guard spits the word at Teal'c in the holding cell on Yu's ship. The language page lists 'Shol'va' as 'Traitor/heretic', but the transcript spelling is 'Sholva', without the apostrophe, so the line is recorded without a translation rather than assumed to be the same word.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Oshu**: "Jaffa!" (Plot part 1) [~7:24, estimate]
+  Translation: No published translation
+  Note: Oshu, Yu's First Prime, dismisses the guard from Teal'c's cell with this summons (transcript stage direction: he orders the Jaffa to leave).
+  Source: Stargate Wiki episode transcript
+
+- **A Jaffa**: "Kree!" (Plot part 2) [~29:55, estimate]
+  Translation: "Attention!"
+  Note: Shouted aboard Anubis' ship as explosions break out during the naquadria weapon test.
+  Source: Stargate Wiki Goa'uld language page, entry: Kree
+
+- **Jaffa Voice**: "Jaffa Kree! Two unauthorised personnel detected on sensors approaching your sector." (Plot part 3) [~38:16, estimate]
+  Translation: "Jaffa, attention!"
+  Note: A shipboard announcement as Daniel and Jonas reach the ring transporter. Only the opening words are Goa'uld; the rest of the announcement is given in English in the transcript. The translation covers the Goa'uld opening only.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page, entry: Kree
+
+- **Her'ak**: "Jaffa, Kree!" (Plot part 3) [~42:33, estimate]
+  Translation: "Jaffa, attention!"
+  Note: Her'ak, Anubis' First Prime, calls his Jaffa to attention as they surround Carter, Teal'c and Dreylock in the Kelownan warehouse.
+  Source: Stargate Wiki Goa'uld language page, entry: Kree
+
+- **Her'ak**: "Jaffa!" (Plot part 3) [~42:33, estimate]
+  Translation: No published translation
+  Note: Her'ak summons his Jaffa in the command bunker after taking the crystal from Hale.
+  Source: Stargate Wiki episode transcript
+
 ### Trivia
 
 - Yu-huang Shang Ti is the oldest of the (current) System Lords. In this episode, we first learn that Yu's health is declining and that he is unable to change his host. The show elaborates on his condition in Season 8.
@@ -942,6 +978,10 @@ Some time later, O'Neill drops his clone off outside Mountain Springs High Schoo
 ### Sidelines in this episode
 
 - **The secrecy of the program and its ethics:** After the team leaves, Hammond wonders how the boy could have access to such classified information.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -1336,6 +1376,43 @@ In the end, Teal'c has gained his confidence back, and is able to kelno'reem aga
 
 - **Power and what it does to people:** Meanwhile, SG-1 and SG-3 notice that the enemy Jaffa are heading towards the Gate, so in order to ensure the success of the mission to free the enslaved Jaffa, O'Neill needs to create a big distraction: disabling the anti-gravity platform on the...
 
+### Goa'uld in this episode
+
+- **Teal'c**: "Kek!" (Plot part 2) [~17:44, estimate]
+  Translation: "Death" (translated in the episode itself)
+  Note: Teal'c answers O'Neill's question about what Jaffa children are taught. Daniel translates the word as 'Death' straight after, and Teal'c explains that Jaffa use one word for death and weakness.
+  Source: The episode itself: Daniel Jackson translates the word immediately, and Teal'c explains it
+
+- **Albino Jaffa**: "Kek kel-shak. You're through!" (Plot part 2) [~26:11, estimate]
+  Translation: No published translation
+  Note: The camp commander on Erebus dismisses a group of worn out prisoners, who are then lined up for execution. The language page lists 'Kel shak' as 'What is going on', but the transcript spells the second word 'kel-shak', hyphenated, and pairs it with 'Kek' (weakness, dead), so the phrase as transcribed has no matching entry and is recorded without a translation. The English sentence that follows it is part of the same transcript line.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Albino Jaffa**: "Kree ka!" (Plot part 2) [~26:11, estimate]
+  Translation: No published translation
+  Note: Shouted by the camp commander as the prisoners are lined up. The words are 'kree' (attention) and 'ka' (no), both in the language page dictionary, but no entry covers the phrase as spoken, so no translation is given.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Albino Jaffa**: "Kree!" (Plot part 2) [~26:11, estimate]
+  Translation: "Attention!"
+  Note: Shouted by the camp commander as a prisoner tries to escape and is killed.
+  Source: Stargate Wiki Goa'uld language page, entry: Kree
+
+- **Albino Jaffa**: "Kek." (Plot part 2) [~26:11, estimate]
+  Translation: "Kill"
+  Note: The commander's one word order as the remaining prisoners are executed. The dictionary entry for 'Kek' covers kill, dead and weakness; in this scene it is spoken as the order to kill.
+  Source: Stargate Wiki Goa'uld language page, entry: Kek
+
+- **Bra'tac**: "Tek'ma'te." (Plot part 3) [~41:11, estimate]
+  Translation: "Friend (a greeting of respect)"
+  Note: Bra'tac greets Teal'c in the prisoners' tent at night, when Teal'c and Rak'nor sneak in to reach him.
+  Source: Stargate Wiki Goa'uld language page, entry: Tek'ma'te
+
+- **Rak'nor**: "Tek'ma'te, Master Bra'tac." (Plot part 3) [~41:11, estimate]
+  Translation: "Friend, Master Bra'tac (a greeting of respect)"
+  Note: Rak'nor returns the greeting to Bra'tac in the same scene. Only the first word is Goa'uld; the rest of the line is the English form of address as the transcript gives it.
+  Source: Stargate Wiki Goa'uld language page, entry: Tek'ma'te
+
 ### Trivia
 
 - Teal'c and Dr. Daniel Jackson refer of the events of "The Changeling".
@@ -1680,6 +1757,10 @@ Some time later, the SGC sends more people and by outfitting them two or three a
 
 > **Nevin:** More than 40?
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode takes place over the course of two days.
@@ -1932,6 +2013,10 @@ Daniel Jackson (Michael Shanks) are removed.]] SG-1 provides a Naquadah generato
 > **Hammond:** Is his condition life-threatening?
 
 > **Fraiser:** Couldn't even guess.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -2216,6 +2301,10 @@ They immediately head back to the camp and start preparing to evacuate through t
 ### Sidelines in this episode
 
 - **Diplomacy versus force:** The General reluctantly agrees, but tells Daniel that if the negotiations fail, Edwards is permitted to use lethal force to get the Naquadah.
+
+### Goa'uld in this episode
+
+The only alien language spoken in this episode is Unas; no Goa'uld is spoken.
 
 ### Trivia
 
@@ -2519,6 +2608,10 @@ Later, at the SGC, Carter receives word that Warrick has been hired by Montrose 
 
 - **Diplomacy versus force:** He's arranged for a small group from Earth to come on a diplomatic visit, there are no race rules saying they can't help him win, and if they just so happen to learn about Serrakin technology, it can't be helped.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - Near the end of the episode the announcer mentions "Corso's Temporal Eatery" - The antagonist in "Forsaken", the episode where the Serrakin are first encountered, is named Aden Corso.
@@ -2771,6 +2864,10 @@ Later, Felger daydreams how Chloe kisses him passionately. While they are making
 ### Sidelines in this episode
 
 - **Diplomacy versus force:** Later O'Neill reports and tells them that the negotiations in which they were taking part went awry but then they are attacked and the contact breaks down.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -3073,6 +3170,63 @@ Just as they do so, Teal'c (Christopher Judge) and Ishta (Jolene Blalock) kiss p
 
 - **Diplomacy versus force:** At the village they meet the leader Ishta, who knows about Teal'c and wants an alliance with Earth.
 
+### Goa'uld in this episode
+
+- **Ryk'l**: "Shal'kek nem'ron." (Plot part 1) [~0:00, estimate]
+  Translation: "I die free" (translated in the episode itself)
+  Note: The rebel Jaffa passcode, spoken by Ryk'l as he meets SG-1 in the forest. Teal'c answers it in English straight after: 'I too will die free, brother.' The language page lists the passcode in a different spelling, 'Shel kek nem ron'.
+  Source: The episode itself: Teal'c gives the English sense of the passcode in his reply
+
+- **Teal'c**: "Shal'kek Nem'ron!" (Plot part 1) [~0:00, estimate]
+  Translation: "I die free" (translated in the episode itself)
+  Note: Teal'c shouts the rebel passcode across the clearing after the ambush, calling on the hidden attackers to show whether they are rebels.
+  Source: The episode itself: Teal'c gives the English sense of the passcode in the meeting with Ryk'l moments earlier
+
+- **Teal'c**: "Shal'kek Nem'ron!" (Plot part 1) [~0:00, estimate]
+  Translation: "I die free" (translated in the episode itself)
+  Note: Teal'c shouts the passcode a second time as the female warriors emerge from the smoke.
+  Source: The episode itself: Teal'c gives the English sense of the passcode in the meeting with Ryk'l moments earlier
+
+- **Mala**: "Shal'kek, tal'kree." (Plot part 1) [~0:00, estimate]
+  Translation: No published translation
+  Note: Mala sends the warrior beside her away as a death glider passes overhead. No dictionary entry covers the line; the first word matches the opening of the rebel passcode above.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Neith**: "Kel ma lek!" (Plot part 1) [~0:00, estimate]
+  Translation: No published translation
+  Note: Neith objects in Goa'uld as Mala argues for taking SG-1 to Ha'ktyl. Teal'c sums the exchange up for O'Neill: Mala believes they should return to her planet, Neith believes it would not be wise. That is a summary of the argument, not a translation of this line.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Mala**: "Kree shak nel." (Plot part 1) [~0:00, estimate]
+  Translation: No published translation
+  Note: Mala answers Neith in the same argument. No dictionary entry matches the line as transcribed; the page lists the different phrase 'Kree shac, shel nok' as 'Bite me', which is not assumed to be the same line.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Ishta**: "Shal kree!" (Plot part 1) [~0:00, estimate]
+  Translation: No published translation
+  Note: Ishta silences Neith in front of SG-1 at the Ha'ktyl settlement (transcript: Neith folds her arms but bites her tongue). No dictionary entry covers 'Shal kree' as spoken; the page lists the separate entries 'Shal kek' (Dismissed) and 'Kree' (Attention).
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Ishta**: "Kree shal Moloc!" (Plot part 2) [~41:28, estimate]
+  Translation: No published translation
+  Note: Ishta's order as her warriors take Teal'c and Daniel prisoner after the news of Mala's death. No dictionary entry covers the phrase; 'kree' on its own is the call to attention.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **Ishta**: "Shel nok anree!" (Plot part 2) [~47:01, estimate]
+  Translation: No published translation
+  Note: Ishta calls to her warriors on the ridge behind her after the battle on the raided planet. No dictionary entry matches the line as transcribed.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **A Warrior**: "En vada!" (Plot part 2) [~47:01, estimate]
+  Translation: No published translation
+  Note: A warrior answers Ishta's call after the battle. No dictionary entry matches the line as transcribed.
+  Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
+
+- **A Jaffa**: "Shal…k-kek…nem ron" (Plot part 2) [~47:01, estimate]
+  Translation: "I die free" (translated in the episode itself)
+  Note: A dying Jaffa of Moloc speaks the rebel passcode to Ishta as she is about to take his symbiote, his words broken by pain. Ishta then tells Neith: 'This Jaffa has the same wish for freedom as do we.' The meaning follows the passcode as Teal'c gives it in the teaser.
+  Source: The episode itself: the passcode and its meaning are established in the teaser exchange between Ryk'l and Teal'c
+
 ### Trivia
 
 - Spoiler: The plot of the episode is revisited in "Sacrifices" where the Hak'tyl Resistance, the Rebel Jaffa and Stargate Command team up to take out Moloc once and for all.
@@ -3339,6 +3493,18 @@ TO BE CONTINUED...
 - **False gods, faith and religion:** Teal'c and Bra'tac tell the guards that Ramius is a false god and the warrior will kill him, but the guard's leader says Ramius is invincible.
 
 - **Diplomacy versus force:** They find a dead Goa'uld named Tilgath who wanted to forge an alliance with Ramius, whom they think betrayed Tilgath.
+
+### Goa'uld in this episode
+
+- **Ramius**: "Jaffa!" (Plot part 1) [~25:08, estimate]
+  Translation: No published translation
+  Note: Ramius calls out off screen as he arrives at the cell holding SG-1 and the rebel Jaffa on his pyramid ship.
+  Source: Stargate Wiki episode transcript
+
+- **Ramius**: "Jaffa! Kree!" (Plot part 1) [~25:08, estimate]
+  Translation: "Jaffa, attention!"
+  Note: Ramius gives the order after O'Neill's attempt to talk his way out of the cell fails, and leaves in disgust.
+  Source: Stargate Wiki Goa'uld language page, entry: Kree
 
 ### Trivia
 
@@ -3657,6 +3823,10 @@ Back at SGC, SG-1 is reunited. Carter tells Hammond (Don S. Davis) that all they
 
 > **Burke:** Okay, my name is Burke and I'll be your guide. Today we'll be looking at indigenous vegetation of Central America. Watch your step ladies--we're not in Minnesota.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This is one of only two episodes of Season Seven, besides "Fallen", "Homecoming" and "Fallout", in which Jonas Quinn (Corin Nemec) is mentioned. The other is "Death Knell". However, his picture does appear, along with the rest of SG-1, in a news report during the episode "Space Race".
@@ -3917,6 +4087,10 @@ Carter contacts the alien ship and offers them the solution to escaping the nebu
 > **Jackson:** Yep, I'd say you're stuck all right. (Sam ignores the Daniel hallucination) Oh come on, Sam. You've been running the same diagnostic program for four hours now. What makes you think the results are suddenly going to change? Sam? Hello!
 
 > **Carter:** Were you this annoying when you were ascended?
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -4203,6 +4377,10 @@ After this mission the team returns to SGC where Kianna gets medical treatment, 
 
 > **Kianna:** Which is no doubt why the Shol'va will be accompanying us. And why all of you are armed.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode marks the final appearance of Corin Nemec (Jonas Quinn) in the Stargate franchise though he would be continued to be referenced in later episodes.
@@ -4464,6 +4642,10 @@ At the SGC, Sarah (Anna-Louise Plowman) wakes up with a start; Daniel (Michael S
 
 > (After Carter hums the "Stargate" theme in the elevator)
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode marks the death of Osiris, the twelfth powerful Goa'uld who is killed by SG-1. The previous were Ra, Hathor, Setesh, Sokar, Heru'ur, Cronus, Apophis, Tanith, Svarog and Mot.
@@ -4714,6 +4896,10 @@ Delek announces that the Tok'ra will not come to the new Alpha Site since they c
 
 > **Hammond:** There is no way to know if the DHD survived the attack.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - This episode takes place one month after the events of "Evolution, Part 2".
@@ -4955,6 +5141,10 @@ TO BE CONTINUED...
 > **Jackson:** Oh... I-I just wanted to see if you'd chase me.
 
 > **Balinsky:** (after SG-13 discovers Ancient built ruins) This place was built by the Ancients.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -5206,6 +5396,10 @@ It is revealed that Wells, who was saved by Janet, had a newly born baby daughte
 
 > **Carter:** She's a strong kid, she survives, you know...
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - Spoiler: In one of the alternate realities featured in the Season 9 episode "Ripple Effect", the events of this episode proceeded differently than in our reality. Dr. Janet Fraiser was not killed on P3X-666 while treating Senior Airman Simon Wells. After helping her to stabilize Simon, Dr. Daniel Jackson managed to get her out of the path of the staff weapon blast.
@@ -5426,6 +5620,10 @@ Ark bomb.]] Anna manages to escape her cell, as does Keffler (Brad Greenquist) w
 > **Barrett:** Sounds like a real sweetheart. What happened to her?
 
 > **Jackson:** We also believe that she lived here for most of his dynasty. I didn't realize this stuff had been recovered.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -5668,6 +5866,10 @@ In secret, Woolsey (Robert Picardo) meets with General Maynard to reveal his sus
 ### Sidelines in this episode
 
 - **The secrecy of the program and its ethics:** He enters the Oval Office and is greeted by General Francis Maynard, Chairman of the Joint Chiefs of Staff, who urgently wants to reveal the Stargate Program.
+
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
 
 ### Trivia
 
@@ -6107,6 +6309,10 @@ That Monday, Jackson walks into the briefing room where he finds it filled with 
 
 - **Diplomacy versus force:** Elizabeth Weir, someone Jackson is familiar with; she does high level negotiations for the United Nations.
 
+### Goa'uld in this episode
+
+No Goa'uld is spoken in this episode.
+
 ### Trivia
 
 - It seems the episode starts on a Friday, as Colonel Jack O'Neill requests the weekend off, as well as the team reporting back on Monday. With this information, Anubis would invade Earth on a Thursday.
@@ -6498,6 +6704,10 @@ Carter (Amanda Tapping) then questions why they had to come all the way to Pracl
 > **Weir:** Well, have you got everything you need? I think there's still a sink in the kitchen.
 
 > **Weir:** Perhaps... a bad one.
+
+### Goa'uld in this episode
+
+The only alien language spoken in this episode is Ancient, spoken by O'Neill after the repository download; no Goa'uld is spoken.
 
 ### Trivia
 
