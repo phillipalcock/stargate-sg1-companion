@@ -23,11 +23,11 @@ Lt. Colonel Cameron Mitchell comes to the SGC to be the newest member of SG-1, b
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avalon,_Part_1/Transcript) at the Stargate Wiki.
 
-**Part 1 of 3: Arrival · Guide time ~0:00 to ~37:57**
+**Part 1 of 3: Arrival · Estimate ~0:00 to ~37:57**
 
 - **Lt. Colonel Cameron Mitchell:** is at Stargate Command staring at the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) for the first time. He piloted one of the F-302 fighter-interceptor's in the defense of **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) against the attack fleet of Anubis in the Battle of Antarctica.
 
@@ -49,7 +49,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avalon,_Part_
 
 - She promises she will take them off after they find the treasure and she gets her fair share. Mitchell suggests that the fastest way to solve the problem is to put together a team to find the treasure, and invites Teal'c to join them since the Jaffa High Council is in recess.
 
-**Part 2 of 3: Since Jackson can't be separated from Vala · Guide time ~37:57 to ~59:44**
+**Part 2 of 3: Since Jackson can't be separated from Vala · Estimate ~37:57 to ~59:44**
 
 - Since Jackson can't be separated from Vala for the time being, he has to miss his trip on the Daedalus to Atlantis, meaning that he won't make his much-desired trip there.
 
@@ -65,13 +65,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avalon,_Part_
 
 - Just when they think it can't get any worse, the ceiling begins to lower to crush them, and they must solve the puzzles in time before they are crushed to death.
 
-**Part 3 of 3: TO BE CONTINUED.. · Guide time ~59:44 to ~60:00**
+**Part 3 of 3: TO BE CONTINUED.. · Estimate ~59:44 to ~60:00**
 
 - TO BE CONTINUED...
 
 ### Original plot text
 
-**Plot part 1 of 3 · Guide time ~0:00 to ~37:57**
+**Plot part 1 of 3 · Estimate ~0:00 to ~37:57**
 
 Lt. Colonel Cameron Mitchell is at Stargate Command staring at the Stargate for the first time. He piloted one of the F-302 fighter-interceptor's in the defense of Earth against the attack fleet of Anubis in the Battle of Antarctica. After his heroic efforts and recovery from injury, Brigadier General Jack O'Neill offered him any job he liked, and he wished to join SG-1. However, when he arrives at the base, he finds that SG-1 has been disbanded, a new general is in control, and he is set to pick and lead the new team which leaves Mitchell stunned and greatly dismayed.
 
@@ -81,7 +81,7 @@ Teal'c is off world on the planet Dakara, which has been established as the capi
 
 An unscheduled offworld activation admits to the SGC Vala Mal Doran who claims to have something they want. They let her in and she immediately seeks out her "friend" Daniel to pester. She has a tablet written in Ancient that leads to a trove of Ancient treasures hidden somewhere on Earth, and she needs Daniel to translate it. However, as soon as they are close together, she throws a pair of cuffs onto both his and her wrists. These are Kor mak bracelets (Teal'c explains, on his return), which link the two of them together such that they cannot be greatly separated without feeling pain and eventually death. Vala had known it would affect Daniel Jackson, but not that it would affect her, too. She promises she will take them off after they find the treasure and she gets her fair share. Mitchell suggests that the fastest way to solve the problem is to put together a team to find the treasure, and invites Teal'c to join them since the Jaffa High Council is in recess.
 
-**Plot part 2 of 3 · Guide time ~37:57 to ~59:44**
+**Plot part 2 of 3 · Estimate ~37:57 to ~59:44**
 
 Since Jackson can't be separated from Vala for the time being, he has to miss his trip on the Daedalus to Atlantis, meaning that he won't make his much-desired trip there. Meanwhile, however, he translates the tablet and who wrote it: an Ancient fleeing Atlantis after the war with the Wraith, named Myrddin, who Jackson says is Merlin, the wizard associated with King Arthur and his Knights of the Round Table. After further research, Jackson concludes that the treasure is located beneath Glastonbury Tor in England. Mitchell wants to have Carter join the expedition as well, but she's busy at Area 51. However, if they do find something, she'll want to see it.
 
@@ -91,7 +91,7 @@ Both parties find rooms which light up upon entry. In both rooms, the parties en
 
 Just when they think it can't get any worse, the ceiling begins to lower to crush them, and they must solve the puzzles in time before they are crushed to death.
 
-**Plot part 3 of 3 · Guide time ~59:44 to ~60:00**
+**Plot part 3 of 3 · Estimate ~59:44 to ~60:00**
 
 TO BE CONTINUED...
 
@@ -290,11 +290,11 @@ Daniel Jackson and Vala are seemingly transported into the bodies of two people 
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avalon,_Part_2/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: Arrival · Guide time ~0:00 to ~17:21**
+**Part 1 of 4: Arrival · Estimate ~0:00 to ~17:21**
 
 - Dr. **Daniel Jackson** solves their puzzle, a logic/Ancient Proverb hybrid. He and **Vala Mal Doran** (con artist) correctly assume that Lt. Colonel **Cameron Mitchell** and **Teal'c** (former First Prime of Apophis) are facing a similar test.
 
@@ -314,7 +314,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avalon,_Part_
 
 - **Mitchell:** rings back down with the coin, and replaces the coin before the caverns collapse. On a hunch, he replaces the sword into the stone, and upon doing so, a massive amount of treasure appears in the cavern.
 
-**Part 2 of 4: A Discovery · Guide time ~17:21 to ~38:11**
+**Part 2 of 4: A Discovery · Estimate ~17:21 to ~38:11**
 
 - Among the treasures, which the SGC sends a team to catalog, Daniel finds a book which reveals more about the **Ancients** (The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence) than was previously known. Apparently, the Ancients (originally called Alterans) actually originally came from another galaxy to the Milky Way.
 
@@ -336,7 +336,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avalon,_Part_
 
 - However, while at prostration, someone their inhabited bodies apparently know tells them it is necessary for them to meet by the "portico of light at the hour of bly."
 
-**Part 3 of 4: Back at the SGC · Guide time ~38:11 to ~53:14**
+**Part 3 of 4: Back at the SGC · Estimate ~38:11 to ~53:14**
 
 - **Daniel:** and Vala arrive back at "home" after what was apparently six hours of "prostration". Upstairs in the house, Vala discovers a fake "Book of Origin" (the sacred text of the religion of Origin), which actually contains Ancient communication stones.
 
@@ -356,7 +356,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avalon,_Part_
 
 - **Daniel:** tries to explain, but he is restrained and is forced to watch as some sort of burning liquid is poured into channels which guide the liquid across the altar to where Vala is chained. Vala reveals to Daniel that she did not recite some type of blessing, which caused the priest's wife to accuse her of heresy.
 
-**Part 4 of 4: While Vala is ignited by the burning · Guide time ~53:14 to ~60:00**
+**Part 4 of 4: While Vala is ignited by the burning · Estimate ~53:14 to ~60:00**
 
 - While Vala is ignited by the burning liquid, on Earth, her body goes into cardiac arrest. Dr. Lee cannot remove the stones, and Daniel's attempts at explaining the circumstances to the priest go unheeded. Vala is burned to a crisp. On Earth, Dr. Carolyn Lam pronounces her dead. of the Ori.
 
@@ -370,7 +370,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avalon,_Part_
 
 ### Original plot text
 
-**Plot part 1 of 4 · Guide time ~0:00 to ~17:21**
+**Plot part 1 of 4 · Estimate ~0:00 to ~17:21**
 
 Dr. Daniel Jackson solves their puzzle, a logic/Ancient Proverb hybrid. He and Vala Mal Doran correctly assume that Lt. Colonel Cameron Mitchell and Teal'c are facing a similar test. They arrive in time for Daniel to translate one word of the Ancient text on the other puzzle, and Mitchell barely manages to rearrange the 8 blocks (corresponding to the numbers 1 through 8) in the correct order.
 
@@ -380,7 +380,7 @@ Nothing happens after he defeats the knight, so Daniel hypothesizes that perhaps
 
 Mitchell rings back down with the coin, and replaces the coin before the caverns collapse. On a hunch, he replaces the sword into the stone, and upon doing so, a massive amount of treasure appears in the cavern.
 
-**Plot part 2 of 4 · Guide time ~17:21 to ~38:11**
+**Plot part 2 of 4 · Estimate ~17:21 to ~38:11**
 
 Among the treasures, which the SGC sends a team to catalog, Daniel finds a book which reveals more about the Ancients than was previously known. Apparently, the Ancients (originally called Alterans) actually originally came from another galaxy to the Milky Way. Daniel extrapolates from this that there may actually be Alterans living in some other galaxy in the present day - that perhaps not all Ancients ascended after they returned to the Milky Way from the Pegasus galaxy to flee the Wraith. It could mean that some non-ascended Ancients can share knowledge with them freely. Major General Henry Landry has no problem with Daniel's theory, but wants hard evidence and/or a plan of action. Daniel has hopes that one strange device found along with the treasure may be a method of intergalactic communication.
 
@@ -390,7 +390,7 @@ They appear together in the same room, though Daniel appears as a skinnier man, 
 
 Daniel and Vala (Harrid Cicera and Sallis Cicera) are apparently expected to attend something called "prostration," which they duly attend. They find that it is some sort of religious daily worship, a worship of gods called "the Ori". However, while at prostration, someone their inhabited bodies apparently know tells them it is necessary for them to meet by the "portico of light at the hour of bly."
 
-**Plot part 3 of 4 · Guide time ~38:11 to ~53:14**
+**Plot part 3 of 4 · Estimate ~38:11 to ~53:14**
 
 Daniel and Vala arrive back at "home" after what was apparently six hours of "prostration". Upstairs in the house, Vala discovers a fake "Book of Origin" (the sacred text of the religion of Origin), which actually contains Ancient communication stones.
 
@@ -400,7 +400,7 @@ Back on Dakara, the site of the new government which is to govern all the newly 
 
 Outside Harrid and Sallis's house, a crowd gathers around some sort of altar in the middle of the street. Daniel goes outside to find out what is happening, and Vala is brought to the altar. Daniel tries to explain, but he is restrained and is forced to watch as some sort of burning liquid is poured into channels which guide the liquid across the altar to where Vala is chained. Vala reveals to Daniel that she did not recite some type of blessing, which caused the priest's wife to accuse her of heresy.
 
-**Plot part 4 of 4 · Guide time ~53:14 to ~60:00**
+**Plot part 4 of 4 · Estimate ~53:14 to ~60:00**
 
 While Vala is ignited by the burning liquid, on Earth, her body goes into cardiac arrest. Dr. Lee cannot remove the stones, and Daniel's attempts at explaining the circumstances to the priest go unheeded. Vala is burned to a crisp. On Earth, Dr. Carolyn Lam pronounces her dead. of the Ori.]]
 
@@ -586,11 +586,11 @@ Stargate Command encounters missionaries for a race of "gods" known as the Ori, 
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Origin) at the Stargate Wiki (link goes to the episode page, which links to its transcript).
 
-**Part 1 of 2: Back at the SGC · Guide time ~0:00 to ~38:20**
+**Part 1 of 2: Back at the SGC · Estimate ~0:00 to ~38:20**
 
 - Dr. **Daniel Jackson** and **Vala Mal Doran** (con artist), still in the bodies of Harrid Cicera and Sallis Cicera, are taken by a Prior of the **Ori** (Ascended beings, kin to the Ancients, who demand worship from mortals to feed their power) to the City of the Gods, on the Plains of **Celestis** (Home of the Ori in their home galaxy, and seat of the Doci and the City of the Gods). They are left in a dining room with a copy of the Book of Origin.
 
@@ -618,7 +618,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Origin) at th
 
 - Back at Stargate Command, Mitchell and a team of guards go to confront the Prior meeting with Gerak, who demands an explanation. They take the staff from the Prior, but he takes it back and destroys himself in flames.
 
-**Part 2 of 2: On Celestis · Guide time ~38:20 to ~60:00**
+**Part 2 of 2: On Celestis · Estimate ~38:20 to ~60:00**
 
 - As Daniel and Vala's heart rates rise when they are tied to the Ara, Mitchell and **Teal'c** (former First Prime of Apophis) dial the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) and throw the Ancient long-range communication device into the unstable vortex, which destroys it and breaks the link. Daniel and Vala are returned, leaving Harrid and Sallis to most likely to be burned to death in their place.
 
@@ -638,7 +638,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Origin) at th
 
 ### Original plot text
 
-**Plot part 1 of 2 · Guide time ~0:00 to ~38:20**
+**Plot part 1 of 2 · Estimate ~0:00 to ~38:20**
 
 Dr. Daniel Jackson and Vala Mal Doran, still in the bodies of Harrid Cicera and Sallis Cicera, are taken by a Prior of the Ori to the City of the Gods, on the Plains of Celestis. They are left in a dining room with a copy of the Book of Origin. Another Prior is sent to the Milky Way to convert the people there. Daniel meanwhile begins to read the Book of Origin. The Prior of the Ori returns, and asks Daniel and Vala who else in the village has strayed from the path of Origin. Daniel insists on talking to the Doci, the chief Prior and mouth of the Ori. He is taken there while Vala is left behind. The Doci takes him to the Flames of Enlightenment, where he is possessed by an Ori who says, "All will know the power of the Ori".
 
@@ -648,7 +648,7 @@ Daniel returns to Vala, telling her the Ori believe that their ascension entitle
 
 Back at Stargate Command, Mitchell and a team of guards go to confront the Prior meeting with Gerak, who demands an explanation. They take the staff from the Prior, but he takes it back and destroys himself in flames.
 
-**Plot part 2 of 2 · Guide time ~38:20 to ~60:00**
+**Plot part 2 of 2 · Estimate ~38:20 to ~60:00**
 
 As Daniel and Vala's heart rates rise when they are tied to the Ara, Mitchell and Teal'c dial the Stargate and throw the Ancient long-range communication device into the unstable vortex, which destroys it and breaks the link. Daniel and Vala are returned, leaving Harrid and Sallis to most likely to be burned to death in their place.
 
@@ -833,11 +833,11 @@ In order to free themselves of the bond created by the Kor mak bracelets, Daniel
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Ties_That_Bind/Transcript) at the Stargate Wiki.
 
-**Part 1 of 3: In the Infirmary · Guide time ~0:00 to ~21:15**
+**Part 1 of 3: In the Infirmary · Estimate ~0:00 to ~21:15**
 
 - **Dr. Daniel Jackson:** is seeing off **Vala Mal Doran** (con artist), as she prepares to leave through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address). Vala interprets this as concern on Daniel's part, Daniel instead tells her that it's to make sure she's "thoroughly searched."
 
@@ -857,7 +857,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Ties_That
 
 - To change this decision, Landry has to talk to the committee himself.
 
-**Part 2 of 3: Captured · Guide time ~21:15 to ~55:13**
+**Part 2 of 3: Captured · Estimate ~21:15 to ~55:13**
 
 - When Arlos sees Vala again, she lies to him about why she left him, and he tells her that he will only help her if she will bring him back his mother's necklace. Vala, however, has already sold it.
 
@@ -885,7 +885,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Ties_That
 
 - They then trade everything back to its "rightful" owners until they bring back Arlos the necklace. Though pleased, the scientist admits that he can't sever the bond and believes that the effect will wear off by itself after some time, something which doesn't make Daniel happy.
 
-**Part 3 of 3: On Dakara · Guide time ~55:13 to ~60:00**
+**Part 3 of 3: On Dakara · Estimate ~55:13 to ~60:00**
 
 - **Daniel:** tells Landry the bad news. Landry then informs Daniel that he has agreed to give the International Oversight Advisory, a civilian watchdog, oversight of the SGC in exchange for them funding the Stargate program further, to make up for the withdrawal of almost all federal funding by the Senate Appropriations Committee.
 
@@ -893,7 +893,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Ties_That
 
 ### Original plot text
 
-**Plot part 1 of 3 · Guide time ~0:00 to ~21:15**
+**Plot part 1 of 3 · Estimate ~0:00 to ~21:15**
 
 Dr. Daniel Jackson is seeing off Vala Mal Doran, as she prepares to leave through the Stargate. Vala interprets this as concern on Daniel's part, Daniel instead tells her that it's to make sure she's "thoroughly searched." Sure enough, he discovers and takes back a gold artifact she has stolen. Vala then leaves. One hour later, when Daniel is talking with Lt. Colonel Cameron Mitchell he suddenly collapses and awakens in the infirmary.
 
@@ -903,7 +903,7 @@ So Daniel and Mitchell travel to another planet and meet the scientist, named Ar
 
 Meanwhile, at Stargate Command, Landry is visited by Major Gibson who tells him that the Senate Appropriations Committee plans to cut the budget of the SGC by 70% due to wanting to spend more money on making Daedalus-class ships, as the SGC does not in its opinion need as big a budget anymore (now that the Goa'uld and Replicators have been defeated). To change this decision, Landry has to talk to the committee himself.
 
-**Plot part 2 of 3 · Guide time ~21:15 to ~55:13**
+**Plot part 2 of 3 · Estimate ~21:15 to ~55:13**
 
 ]] When Arlos sees Vala again, she lies to him about why she left him, and he tells her that he will only help her if she will bring him back his mother's necklace. Vala, however, has already sold it. Mitchell insists they will get it back. So they travel to another planet where they meet a Jaffa named Inago, who has the necklace but who wants back a useless power coil from an obsolete Tel'tak. They agree to trade and then travel to another planet to get the power coil from a monk named Caius, who set it up as a religious device. It turns out that Caius was once a smuggler and only would give back the coil if he gets back his modified Tel'tak, which Vala stole. Meanwhile, somewhere else two aliens named Tenat and Jup meet up with a fleet mainly consisting of Al'kesh and inform a human man that they plan to bring back Vala since she defied the Lucian Alliance.
 
@@ -913,7 +913,7 @@ The next day, Daniel, Landry, Teal'c and Vala are at the committee in hopes of g
 
 Mitchell, Daniel, Teal'c and Vala travel to a planet to meet Tenat and Jup, who now own the Tel'tak, pretending that Daniel and Vala were captured by Mitchell and Teal'c. The two aliens fall for the ruse and the team gets back the Tel'tak while Tenat and Jup remain on the planet. However the two then contact the Lucian Alliance, who ambush the Tel'tak with a large fleet when it leaves the planet. Thanks to Caius' modifications to the ship, the team is able to escape. They then trade everything back to its "rightful" owners until they bring back Arlos the necklace. Though pleased, the scientist admits that he can't sever the bond and believes that the effect will wear off by itself after some time, something which doesn't make Daniel happy.
 
-**Plot part 3 of 3 · Guide time ~55:13 to ~60:00**
+**Plot part 3 of 3 · Estimate ~55:13 to ~60:00**
 
 Daniel tells Landry the bad news. Landry then informs Daniel that he has agreed to give the International Oversight Advisory, a civilian watchdog, oversight of the SGC in exchange for them funding the Stargate program further, to make up for the withdrawal of almost all federal funding by the Senate Appropriations Committee. In the end Teal'c leaves again for Dakara but Mitchell is sure that he will come back.
 
@@ -1095,11 +1095,11 @@ SG-1 and Vala go to a planet where she is still worshipped as Qetesh, and in ord
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Powers_That_Be/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: On Trial · Guide time ~0:00 to ~30:35**
+**Part 1 of 2: On Trial · Estimate ~0:00 to ~30:35**
 
 - **Why:** Because nothing but time will dissolve the link between them, Dr. **Daniel Jackson** and **Vala Mal Doran** (con artist) are forced to remain together at Stargate Command, much to both, but especially Daniel's, irritation. So they continue at each other's throats, as usual.
 
@@ -1121,7 +1121,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Powers_Th
 
 - As Daniel argues against Azdak that Vala deserves mercy for at least bringing the truth to them, the Prior of the Ori returns. He debates with Daniel, and it's obvious that some of the villagers are buying his claims and are all to ready to worship as he demands, whilst few others believe Daniel's explanation that the 'power' of the Ori arises from understanding and technology, not magic or 'godhood'.
 
-**Part 2 of 2: Loss · Guide time ~30:35 to ~60:00**
+**Part 2 of 2: Loss · Estimate ~30:35 to ~60:00**
 
 - They finally deliberate on Vala's fate, they tell her that they have decided they will not sentence her to death, BUT will be imprisoned for life. As she and Daniel attempt to change Azdak's mind on the whole 'life imprisonment' thing, they are informed that Vachna has fallen ill again.
 
@@ -1147,7 +1147,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Powers_Th
 
 ### Original plot text
 
-**Plot part 1 of 2 · Guide time ~0:00 to ~30:35**
+**Plot part 1 of 2 · Estimate ~0:00 to ~30:35**
 
 Because nothing but time will dissolve the link between them, Dr. Daniel Jackson and Vala Mal Doran are forced to remain together at Stargate Command, much to both, but especially Daniel's, irritation. So they continue at each other's throats, as usual. But when Vala learns that P8X-412 is one of 43 planets already visited by a Prior of the Ori, she persuades Lt. Colonel Cameron Mitchell to help the villagers of that primitive world resist this new danger.
 
@@ -1157,7 +1157,7 @@ Daniel and the rest of the team doubt her assumption. The Prior's powers are ver
 
 Unfortunately, the revelation of Vala's true identity doesn't go over so well. The outraged villagers, led by Azdak, toss her in prison and put her on trial for her life (Vala actually implemented the trial system herself, when she previously ruled on the planet, and she called it a 'Mal Doran', her own surname). As Daniel argues against Azdak that Vala deserves mercy for at least bringing the truth to them, the Prior of the Ori returns. He debates with Daniel, and it's obvious that some of the villagers are buying his claims and are all to ready to worship as he demands, whilst few others believe Daniel's explanation that the 'power' of the Ori arises from understanding and technology, not magic or 'godhood'.
 
-**Plot part 2 of 2 · Guide time ~30:35 to ~60:00**
+**Plot part 2 of 2 · Estimate ~30:35 to ~60:00**
 
 They finally deliberate on Vala's fate, they tell her that they have decided they will not sentence her to death, BUT will be imprisoned for life. As she and Daniel attempt to change Azdak's mind on the whole 'life imprisonment' thing, they are informed that Vachna has fallen ill again. So Daniel has an idea and gets Vala to heal him using a Goa'uld healing device. This demonstration forces many villagers, including Vachna, to question the validity of the Prior's claims... until more people collapse with the same illness. A plague ensues, and Daniel postulates that it could have been the Ori that dealt the plague to the Ancients that led to their extinction. This leaves Vala with little hope of being able to cure it with just one hand-device, and indeed, the disease spreads too fast for her to keep up. A medical team is sent from the SGC, led by Dr. Carolyn Lam, but their efforts ultimately also fail. Worse, those Vala had healed fall sick again afterwards. Soon, even Mitchell succumbs.
 
@@ -1347,11 +1347,11 @@ When the Ori create a force field around a free Jaffa planet, General Landry ord
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Beachhead/Transcript) at the Stargate Wiki.
 
-**Part 1 of 5: The Gate Activates · Guide time ~0:00 to ~7:57**
+**Part 1 of 5: The Gate Activates · Estimate ~0:00 to ~7:57**
 
 **On Kallana**
 
@@ -1363,7 +1363,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Beachhead/Tra
 
 - **Vala:** warns them anyway, but Landry decides to risk inviting Nerus to Stargate Command.
 
-**Part 2 of 5: Arrival · Guide time ~7:57 to ~22:38**
+**Part 2 of 5: Arrival · Estimate ~7:57 to ~22:38**
 
 - A while later, after going through the security checks, Nerus arrives at the SGC and greets them. He explains that a mysterious force field has appeared on the planet Kallana.
 
@@ -1381,7 +1381,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Beachhead/Tra
 
 - They eventually arrive at Kallana with Colonel Lionel Pendergast, the Prometheus's commanding officer ordering that a subspace message be sent to Stargate Command: they've arrived at the enemy beachhead.
 
-**Part 3 of 5: Negotiations · Guide time ~22:38 to ~34:37**
+**Part 3 of 5: Negotiations · Estimate ~22:38 to ~34:37**
 
 - **Mitchell:** Daniel, Teal'c, and Vala manage to transport down to the planet's surface with the Mark IX. They try to negotiate with the Prior, threatening to use the Mark IX in 30 "earth minutes", but even the threat of imminent nuclear vaporization doesn't budge him.
 
@@ -1393,7 +1393,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Beachhead/Tra
 
 - Soon it will engulf the entire planet, and they have no idea what will happen next. Gerak resolves to continue his bombardment of the surface, threatening to target the Prometheus once he has dispatched the Ori if the Tau'ri do not join him in his attack.
 
-**Part 4 of 5: Mitchell gives the order to attack · Guide time ~34:37 to ~45:35**
+**Part 4 of 5: Mitchell gives the order to attack · Estimate ~34:37 to ~45:35**
 
 - **Mitchell:** gives the order to attack. Before long, Carter notes that their attacks are only making the force field bigger: The force field is using their attacks to power and increase itself, and as Nerus, who reveals he has been working with the Ori all along, informs Landry, the Ori would have been unable to get this far without **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command)'s Mark IX.
 
@@ -1407,7 +1407,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Beachhead/Tra
 
 - **SG-1:** gapes in awe as the first Supergate forms before their eyes. The Supergate, between 300 and 400 meters in radius, powered by a black hole, is large enough to allow an Ori armada to enter the Milky Way galaxy.
 
-**Part 5 of 5: Back at the SGC · Guide time ~45:35 to ~60:00**
+**Part 5 of 5: Back at the SGC · Estimate ~45:35 to ~60:00**
 
 - **Carter:** notices that the pieces of the Supergate are becoming interconnected by a common energy signature. Vala, who deduces that Gerak has left behind a cloaked Tel'tak to spy on them, uses the Transportation rings to board the ship, then uses a zat'nik'tel to subdue the single Jaffa aboard.
 
@@ -1423,7 +1423,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Beachhead/Tra
 
 ### Original plot text
 
-**Plot part 1 of 5 · Guide time ~0:00 to ~7:57**
+**Plot part 1 of 5 · Estimate ~0:00 to ~7:57**
 
 On Kallana, a group of Jaffa meet a Prior who wants to know about them joining the Ori and bowing to the teachings of Origin. The Jaffa refuse and attempt to attack, only for the Prior to strike them down and engulf the planet in a mysterious blue force field.
 
@@ -1433,7 +1433,7 @@ At the SGC, Lt. Colonel Cameron Mitchell, Teal'c of Chulak, Dr. Daniel Jackson a
 
 Vala warns them anyway, but Landry decides to risk inviting Nerus to Stargate Command.
 
-**Plot part 2 of 5 · Guide time ~7:57 to ~22:38**
+**Plot part 2 of 5 · Estimate ~7:57 to ~22:38**
 
 A while later, after going through the security checks, Nerus arrives at the SGC and greets them. He explains that a mysterious force field has appeared on the planet Kallana. The field surrounds Kallana's Stargate and periodically increases in size. The Stargate hasn't shut down for two days, which violates all known laws of physics but worst of all, there's a Prior of the Ori on the scene. The team is forced to agree with Nerus's frightening conclusion: The Ori must be establishing a beachhead from which to launch their invasion of the Milky Way galaxy.
 
@@ -1443,7 +1443,7 @@ After dialing the planet has failed, Landry and SG-1 revise their plan: they're 
 
 They eventually arrive at Kallana with Colonel Lionel Pendergast, the Prometheus's commanding officer ordering that a subspace message be sent to Stargate Command: they've arrived at the enemy beachhead.
 
-**Plot part 3 of 5 · Guide time ~22:38 to ~34:37**
+**Plot part 3 of 5 · Estimate ~22:38 to ~34:37**
 
 Mitchell, Daniel, Teal'c, and Vala manage to transport down to the planet's surface with the Mark IX. They try to negotiate with the Prior, threatening to use the Mark IX in 30 "earth minutes", but even the threat of imminent nuclear vaporization doesn't budge him.
 
@@ -1453,7 +1453,7 @@ Gerak, the leader of the Free Jaffa Nation, has learned of the Ori incursion and
 
 Humans and Jaffa alike brace for impact as the Mark IX detonates below. As the shockwave dissipates, they are stunned to discover that the force field has only gotten bigger. Soon it will engulf the entire planet, and they have no idea what will happen next. Gerak resolves to continue his bombardment of the surface, threatening to target the Prometheus once he has dispatched the Ori if the Tau'ri do not join him in his attack.
 
-**Plot part 4 of 5 · Guide time ~34:37 to ~45:35**
+**Plot part 4 of 5 · Estimate ~34:37 to ~45:35**
 
 Mitchell gives the order to attack. Before long, Carter notes that their attacks are only making the force field bigger: The force field is using their attacks to power and increase itself, and as Nerus, who reveals he has been working with the Ori all along, informs Landry, the Ori would have been unable to get this far without Earth's Mark IX. The Tau'ri plan has backfired.
 
@@ -1463,7 +1463,7 @@ Meanwhile, the force field begins to collapse the entire planet into a micro-sin
 
 SG-1 gapes in awe as the first Supergate forms before their eyes. The Supergate, between 300 and 400 meters in radius, powered by a black hole, is large enough to allow an Ori armada to enter the Milky Way galaxy.
 
-**Plot part 5 of 5 · Guide time ~45:35 to ~60:00**
+**Plot part 5 of 5 · Estimate ~45:35 to ~60:00**
 
 Carter notices that the pieces of the Supergate are becoming interconnected by a common energy signature. Vala, who deduces that Gerak has left behind a cloaked Tel'tak to spy on them, uses the Transportation rings to board the ship, then uses a zat'nik'tel to subdue the single Jaffa aboard. She then moves the ship into the path and position of the last piece of the Supergate, disrupting its energy signature. When the planet finally collapses and the micro-singularity forms, the shockwave destroys the Tel'tak and disperses the now-inert pieces of the Supergate. The Ori beachhead is then destroyed, much to the joy of the Prometheus crew, with Sam astonished that Vala's plan worked.
 
@@ -1650,11 +1650,11 @@ A System Lord is found hiding on Earth, and he threatens to activate a naquadah 
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ex_Deus_Machina/Transcript) at the Stargate Wiki.
 
-**Part 1 of 3: On Dakara · Guide time ~0:00 to ~22:52**
+**Part 1 of 3: On Dakara · Estimate ~0:00 to ~22:52**
 
 - With Vala Mal Doran missing in action after the incident at Kallana, Lt. Colonel **Cameron Mitchell** unites Lt. Colonel **Samantha Carter** (astrophysicist and Air Force officer), Dr. **Daniel Jackson** and **Teal'c** (former First Prime of Apophis) under his command at last — and not a moment too soon. A **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) warrior belonging to the warlord Gerak turns up dead by the side of a rural Virginia road, and the team has to figure out why.
 
@@ -1672,7 +1672,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ex_Deus_Machi
 
 - Left alone, he promises to cause no trouble. But if anyone — human or Jaffa — tries to capture him again, he'll detonate a Naquadah bomb somewhere in the United States.
 
-**Part 2 of 3: The Plan · Guide time ~22:52 to ~46:02**
+**Part 2 of 3: The Plan · Estimate ~22:52 to ~46:02**
 
 - Letting a former system lord treat Earth as his personal playground is, of course, not an option. Mitchell and Teal'c struggle to restrain Gerak's Jaffa from making further attacks while Carter and Daniel track down Ba'al with the help of Agent Malcolm Barrett and the NID.
 
@@ -1696,7 +1696,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ex_Deus_Machi
 
 - It turns out that the skyscraper, built just one month ago, was constructed with Naqahdah laced throughout its internal structure; the bomb isn't in the building: the bomb is the building.
 
-**Part 3 of 3: Captured · Guide time ~46:02 to ~60:00**
+**Part 3 of 3: Captured · Estimate ~46:02 to ~60:00**
 
 - With only a few minutes left, Mitchell contacts Colonel Lionel Pendergast on the Prometheus, which transports the entire building into space. It harmlessly explodes. Ba'al, however, has disappeared.
 
@@ -1706,7 +1706,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ex_Deus_Machi
 
 ### Original plot text
 
-**Plot part 1 of 3 · Guide time ~0:00 to ~22:52**
+**Plot part 1 of 3 · Estimate ~0:00 to ~22:52**
 
 With Vala Mal Doran missing in action after the incident at Kallana, Lt. Colonel Cameron Mitchell unites Lt. Colonel Samantha Carter, Dr. Daniel Jackson and Teal'c under his command at last — and not a moment too soon. A Jaffa warrior belonging to the warlord Gerak turns up dead by the side of a rural Virginia road, and the team has to figure out why.
 
@@ -1716,7 +1716,7 @@ Back on Dakara, Ka'lel, another Jaffa leader, privately confides in Teal'c and M
 
 After Gerak's Jaffa conduct an unsuccessful raid on Farrow-Marshall's headquarters, Ba'al himself steps openly into the game. He sends a videotaped message to Stargate Command, announcing that he wishes only to conduct his businesses on Earth in peace. Left alone, he promises to cause no trouble. But if anyone — human or Jaffa — tries to capture him again, he'll detonate a Naquadah bomb somewhere in the United States.
 
-**Plot part 2 of 3 · Guide time ~22:52 to ~46:02**
+**Plot part 2 of 3 · Estimate ~22:52 to ~46:02**
 
 Letting a former system lord treat Earth as his personal playground is, of course, not an option. Mitchell and Teal'c struggle to restrain Gerak's Jaffa from making further attacks while Carter and Daniel track down Ba'al with the help of Agent Malcolm Barrett and the NID. They hope to kill him quickly and quietly, denying him time to detonate the bomb. Their plans are foiled, however, when Ba'al goes public at a TV news conference. Posing as a human businessman, he proudly announces his acquisition of Hammel Technologies, a major corporation.
 
@@ -1726,7 +1726,7 @@ Ba'al does not even bother hiding. Having received information about the Air For
 
 beams the building into space]]
 
-**Plot part 3 of 3 · Guide time ~46:02 to ~60:00**
+**Plot part 3 of 3 · Estimate ~46:02 to ~60:00**
 
 Carter is transported to Seattle by the Prometheus to meet with the team that is trying to find the bomb. They have evacuated a five block radius, but they cannot find the bomb, as Naqahdah readings appear to be coming from multiple locations throughout the building. It turns out that the skyscraper, built just one month ago, was constructed with Naqahdah laced throughout its internal structure; the bomb isn't in the building: the bomb is the building.
 
@@ -1914,11 +1914,11 @@ Offworld, SG-1 is attacked by Jaffa of the Sodan, and Mitchell is wounded in a f
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Babylon) at the Stargate Wiki (link goes to the episode page, which links to its transcript).
 
-**Part 1 of 1: Under Attack · Guide time ~0:00 to ~60:00**
+**Part 1 of 1: Under Attack · Estimate ~0:00 to ~60:00**
 
 - **SG-1:** goes in search of the Sodan, a lost tribe of rebel **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) predating **Teal'c** (former First Prime of Apophis)'s defection by thousands of years. In an ambush by cloaked Sodan warriors, Lt. Colonel **Cameron Mitchell** manages to shoot one Sodan warrior who also wounds him.
 
@@ -1940,7 +1940,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Babylon) at t
 
 ### Original plot text
 
-**Plot part 1 of 1 · Guide time ~0:00 to ~60:00**
+**Plot part 1 of 1 · Estimate ~0:00 to ~60:00**
 
 .]] SG-1 goes in search of the Sodan, a lost tribe of rebel Jaffa predating Teal'c's defection by thousands of years. In an ambush by cloaked Sodan warriors, Lt. Colonel Cameron Mitchell manages to shoot one Sodan warrior who also wounds him. Mitchell is taken captive for killing the warrior while the fallen Sodan warrior, Volnek, is taken to Stargate Command so that he may recover and be interrogated as to the location of Mitchell.
 
@@ -2122,11 +2122,11 @@ SG-1 finds a Goa'uld-Human hybrid in stasis in an abandoned Goa'uld lab and take
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Prototype/Transcript) at the Stargate Wiki.
 
-**Part 1 of 3: Arrival · Guide time ~0:00 to ~13:58**
+**Part 1 of 3: Arrival · Estimate ~0:00 to ~13:58**
 
 - While Major General Henry Landry walks through the corridors of Stargate Command, Lt. Colonel **Samantha Carter** (astrophysicist and Air Force officer) catches up to him and tells him that the **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years) have found a gravitational disturbance, which may be an **Ori** (Ascended beings, kin to the Ancients, who demand worship from mortals to feed their power) incursion. Carter plans to investigate from a nearby planet, **P3X-584** (World visited in S09E09 "Prototype"), and Landry sends her there with SG-5.
 
@@ -2138,7 +2138,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Prototype/Tra
 
 - **Carter:** devises a program to crack the combination, and during the next try a bacterial culture has been placed in the M.A.L.P.'s cargo compartment. The cipher works and the probe arrives on 584. SG-1 and SG-5 follow.
 
-**Part 2 of 3: A Discovery · Guide time ~13:58 to ~34:44**
+**Part 2 of 3: A Discovery · Estimate ~13:58 to ~34:44**
 
 - **SG-1:** and SG-5 arrive on the correct planet, where Carter finds a device connected to the Dial Home Device. Meanwhile, **Teal'c** (former First Prime of Apophis) and Dr. **Daniel Jackson** find a set of Transportation rings, which transports them, along with Lt. Colonel **Cameron Mitchell**, to an underground laboratory with a DNA resequencer and a person in an Ancient Stasis pod.
 
@@ -2158,7 +2158,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Prototype/Tra
 
 - When Daniel later questions Khalek, he reveals that he intends to Ascend, and from there succeed where Anubis failed; he also taunts Daniel as he talks about the genetic memories he inherited from Anubis (Including Daniel's confrontation with Anubis) and the many lives Anubis has taken, knowing that nothing will match the sweetness Khalek will feel when he kills for the first time.
 
-**Part 3 of 3: On P3X-584 · Guide time ~34:44 to ~60:00**
+**Part 3 of 3: On P3X-584 · Estimate ~34:44 to ~60:00**
 
 - **Richard Woolsey:** arrives at the SGC and announces that the International Oversight Advisory plans to study Khalek to find a weapon against the Priors, since they share similarities. Landry and Daniel protest, to no avail.
 
@@ -2186,7 +2186,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Prototype/Tra
 
 ### Original plot text
 
-**Plot part 1 of 3 · Guide time ~0:00 to ~13:58**
+**Plot part 1 of 3 · Estimate ~0:00 to ~13:58**
 
 While Major General Henry Landry walks through the corridors of Stargate Command, Lt. Colonel Samantha Carter catches up to him and tells him that the Tok'ra have found a gravitational disturbance, which may be an Ori incursion. Carter plans to investigate from a nearby planet, P3X-584, and Landry sends her there with SG-5. The team returns unexpectedly: they were on the wrong planet. Suspecting that something's wrong with the Gate, Landry suspends all Stargate activity.
 
@@ -2196,7 +2196,7 @@ Carter and Harriman find multiple "bumps" in the Stargate logs, and it is soon d
 
 Carter devises a program to crack the combination, and during the next try a bacterial culture has been placed in the M.A.L.P.'s cargo compartment. The cipher works and the probe arrives on 584. SG-1 and SG-5 follow.
 
-**Plot part 2 of 3 · Guide time ~13:58 to ~34:44**
+**Plot part 2 of 3 · Estimate ~13:58 to ~34:44**
 
 SG-1 and SG-5 arrive on the correct planet, where Carter finds a device connected to the Dial Home Device. Meanwhile, Teal'c and Dr. Daniel Jackson find a set of Transportation rings, which transports them, along with Lt. Colonel Cameron Mitchell, to an underground laboratory with a DNA resequencer and a person in an Ancient Stasis pod. When Mitchell presses a button (against Daniel's protests), the capsule releases and the man revives.
 
@@ -2206,7 +2206,7 @@ However, when Daniel searches through the database at the lab, he finds out that
 
 During a meeting, the team discusses what to do with Khalek, and Daniel suggests that since Khalek has the powers of an advanced human and the personality of a Goa'uld, they have to evaluate the possibility of killing him. When Daniel later questions Khalek, he reveals that he intends to Ascend, and from there succeed where Anubis failed; he also taunts Daniel as he talks about the genetic memories he inherited from Anubis (Including Daniel's confrontation with Anubis) and the many lives Anubis has taken, knowing that nothing will match the sweetness Khalek will feel when he kills for the first time.
 
-**Plot part 3 of 3 · Guide time ~34:44 to ~60:00**
+**Plot part 3 of 3 · Estimate ~34:44 to ~60:00**
 
 Richard Woolsey arrives at the SGC and announces that the International Oversight Advisory plans to study Khalek to find a weapon against the Priors, since they share similarities. Landry and Daniel protest, to no avail. The team uses the Ascendometer found by Major Altman in the alien laboratory on Khalek to scan his brain and determine how advanced he really is. Even as they watch, Khalek's brain advances further, and he uses telekinesis to steal Mitchell's Zat'nik'tel. Mitchell shoots him twice in the chest with his sidearm, but Khalek just heals the wounds, which advances his brain even more. The senior staff again discusses what to do with him. Since Woolsey still wants to study him, all they can do is take further security measures, including using a hormone to paralyze him.
 
@@ -2394,11 +2394,11 @@ After an SGC officer returns to Earth after unknowingly being infected with the 
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Fourth_Horseman,_Part_1/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: Back at the SGC · Guide time ~0:00 to ~29:49**
+**Part 1 of 2: Back at the SGC · Estimate ~0:00 to ~29:49**
 
 - Colonel Barnes and Lt. Fischer return from an undercover mission on **P2X-885** (World visited in S09E10 "The Fourth Horseman") that has fallen to the **Ori** (Ascended beings, kin to the Ancients, who demand worship from mortals to feed their power).
 
@@ -2416,7 +2416,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Fourth_Ho
 
 - **Also because he:** is the carrier of the plague he isn't sick. However the plague begins to spread wildly throughout the country, until the President Henry Hayes is forced to put the entire nation under quarantine.
 
-**Part 2 of 2: A Discovery · Guide time ~29:49 to ~60:00**
+**Part 2 of 2: A Discovery · Estimate ~29:49 to ~60:00**
 
 - While Carter is still working on the device, a young boy suddenly appears. It's Orlin, an Ancient who returned to make some startling revelations about the Ori and their true intentions.
 
@@ -2436,7 +2436,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Fourth_Ho
 
 ### Original plot text
 
-**Plot part 1 of 2 · Guide time ~0:00 to ~29:49**
+**Plot part 1 of 2 · Estimate ~0:00 to ~29:49**
 
 Colonel Barnes and Lt. Fischer return from an undercover mission on P2X-885 that has fallen to the Ori.
 
@@ -2446,7 +2446,7 @@ Gerak is visited by a Prior on Dakara. He tells him that he has read in the Book
 
 Fisher returns to Earth as a carrier of the Prior Plague, which appears to be both airborne and persistent. When he listens to a speech of Lt. General George S. Hammond at an Air Force base he is taken captive and brought back to Stargate Command. At the base he reveals that he was 'blessed' by a Prior during a Prostration, who seemingly was aware that he was from Earth. Also because he is the carrier of the plague he isn't sick. However the plague begins to spread wildly throughout the country, until the President Henry Hayes is forced to put the entire nation under quarantine.
 
-**Plot part 2 of 2 · Guide time ~29:49 to ~60:00**
+**Plot part 2 of 2 · Estimate ~29:49 to ~60:00**
 
 While Carter is still working on the device, a young boy suddenly appears. It's Orlin, an Ancient who returned to make some startling revelations about the Ori and their true intentions. He reveals that the Ori won't give the secret of Ascension to their followers. Instead they suck the life force from them which gives them more power. Not wanting the Ori to gain control of the Milky Way Galaxy, he descended yet again to help Carter find a cure.
 
@@ -2649,11 +2649,11 @@ Members of the SGC start to become infected while Mitchell and Daniel try to cap
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Fourth_Horseman,_Part_2/Transcript) at the Stargate Wiki.
 
-**Part 1 of 1: Captured · Guide time ~0:00 to ~60:00**
+**Part 1 of 1: Captured · Estimate ~0:00 to ~60:00**
 
 - **Gerak:** tries to convince the **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) High Council to follow the **Ori** (Ascended beings, kin to the Ancients, who demand worship from mortals to feed their power) as a Prior now. However **Teal'c** (former First Prime of Apophis) plans to fight against him on **Chulak** (Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement).
 
@@ -2683,7 +2683,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Fourth_Ho
 
 ### Original plot text
 
-**Plot part 1 of 1 · Guide time ~0:00 to ~60:00**
+**Plot part 1 of 1 · Estimate ~0:00 to ~60:00**
 
 Gerak tries to convince the Jaffa High Council to follow the Ori as a Prior now. However Teal'c plans to fight against him on Chulak. Lt. Colonel Cameron Mitchell and his team prepare to stop the Prior on the Sodan's homeworld. There, Lord Haikon reveals that he and the rest of the Sodan have renounced Origin, having been ordered to slaughter a community of simple farmers who rejected the Ori, and having found that another civilization who rejected the Ori was wiped out by a plague. The Sodan agree to help SG-1 capture the Prior, who was the one to start the plague on Earth, by using the Prior disruptor Dr. Bill Lee and Lt. Colonel Samantha Carter constructed. Once the Prior arrives, SG-1 and SG-22 manage to find the right frequency, stunning the Prior who is surprised that his powers are gone and extracting the blood sample Orlin needs to finish the cure.
 
@@ -2875,11 +2875,11 @@ When SG-1 travels to an Asgard protected planet, Colonel Mitchell is accused of 
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Collateral_Damage/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: A Wedding · Guide time ~0:00 to ~38:20**
+**Part 1 of 2: A Wedding · Estimate ~0:00 to ~38:20**
 
 - **SG-1:** establishes diplomatic relations with the Galarans, a moderately advanced human civilization that has enjoyed generations of peace under the **Asgard** (Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty) Protected Planets Treaty. SG-1 discovers that the scientists of this world have recently built a device based on **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) technology that can implant the memories of one person into another, remove memories, or even create new ones.
 
@@ -2903,7 +2903,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Collateral_Da
 
 - **Teal'c:** (former First Prime of Apophis) and Dr. **Daniel Jackson**, meanwhile, are searching for clues in Dr. Varrick's records, but are frustrated that parts of it are censored. When Varta reveals the results of the memory scans and suggests the possibility of sending Mitchell back to Earth and covering up the murder, Daniel responds by threatening to prevent an alliance between Earth and Varta's world.
 
-**Part 2 of 2: A Discovery · Guide time ~38:20 to ~60:00**
+**Part 2 of 2: A Discovery · Estimate ~38:20 to ~60:00**
 
 - Back in the lab, Mitchell undergoes the memory scan again, this time using a memory with similar emotional content to the murder so as to compare the results. They use a memory of him using a F-16 Fighting Falcon to eliminate a convoy that, according to a local intelligence source, was carrying a hostile target, only to learn that they were innocent refugees immediately after dropping his bomb.
 
@@ -2921,7 +2921,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Collateral_Da
 
 ### Original plot text
 
-**Plot part 1 of 2 · Guide time ~0:00 to ~38:20**
+**Plot part 1 of 2 · Estimate ~0:00 to ~38:20**
 
 SG-1 establishes diplomatic relations with the Galarans, a moderately advanced human civilization that has enjoyed generations of peace under the Asgard Protected Planets Treaty. SG-1 discovers that the scientists of this world have recently built a device based on Goa'uld technology that can implant the memories of one person into another, remove memories, or even create new ones. They believe that the device could revolutionize their society with the knowledge of one generation quickly and easily passed on to the next, reducing the time and cost of educating a new generation of people.
 
@@ -2931,7 +2931,7 @@ The authorities arrest Mitchell, but he's pardoned by Emissary Varta, in an atte
 
 Teal'c and Dr. Daniel Jackson, meanwhile, are searching for clues in Dr. Varrick's records, but are frustrated that parts of it are censored. When Varta reveals the results of the memory scans and suggests the possibility of sending Mitchell back to Earth and covering up the murder, Daniel responds by threatening to prevent an alliance between Earth and Varta's world.
 
-**Plot part 2 of 2 · Guide time ~38:20 to ~60:00**
+**Plot part 2 of 2 · Estimate ~38:20 to ~60:00**
 
 Back in the lab, Mitchell undergoes the memory scan again, this time using a memory with similar emotional content to the murder so as to compare the results. They use a memory of him using a F-16 Fighting Falcon to eliminate a convoy that, according to a local intelligence source, was carrying a hostile target, only to learn that they were innocent refugees immediately after dropping his bomb. With the comparison of two occasions where Mitchell has killed innocent people available to them, the scans are able to discover an inaccuracy in the memory, proving that Mitchell is indeed innocent. At Mitchell's insistence, Marell scans deeper to try and uncover the identity of the real killer. In the memory, Cameron sees his reflection in a mirror, but the face is blurry, an indication that his mind is having trouble processing seeing a face that isn't his in the mirror. Going even deeper, the face is soon revealed - it's Marell's. Disconnecting from the memory device, Mitchell reveals his discovery, but he, Lt. Colonel Samantha Carter, and Amuro find that Marell erased his own memory of killing Reya after implanting it in Cameron's mind.
 
@@ -3110,11 +3110,11 @@ Alternate realities coming together at Stargate Command create alternate version
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ripple_Effect/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: An unscheduled offworld activation has summoned Major · Guide time ~0:00 to ~15:26**
+**Part 1 of 4: An unscheduled offworld activation has summoned Major · Estimate ~0:00 to ~15:26**
 
 - **An unscheduled offworld activation:** has summoned Major General Henry Landry and Dr. Carolyn Lam to the control room. As the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) prepares to open, there is a brief, blinding flash of light and an odd noise. SG-1, dressed in their black uniforms, comes through the gate. Landry notes that they are early.
 
@@ -3134,7 +3134,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ripple_Effect
 
 - **Landry:** orders all gate travel restricted.
 
-**Part 2 of 4: While Dr. Bill Lee discusses the situation · Guide time ~15:26 to ~30:12**
+**Part 2 of 4: While Dr. Bill Lee discusses the situation · Estimate ~15:26 to ~30:12**
 
 - While Dr. Bill Lee discusses the situation with the green team Carter, the black team Carter joins them. As they work, more SG-1 teams arrive.
 
@@ -3152,7 +3152,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ripple_Effect
 
 - Armed with Zat'nik'tels, they capture the green team Mitchell and take him to the bridge just as the Prometheus is in position to launch its **Asgard** (Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty)-primed weapon to close the breach.
 
-**Part 3 of 4: A Discovery · Guide time ~30:12 to ~52:54**
+**Part 3 of 4: A Discovery · Estimate ~30:12 to ~52:54**
 
 - **The green team:** is taken to a brig while the black team re-routes the Prometheus to Atlantis in the Pegasus Galaxy. Their intent is to steal Atlantis' Zero Point Module and drop off the green team on a habitable planet.
 
@@ -3176,7 +3176,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ripple_Effect
 
 - **The black team:** is taken to a holding cell where the door cannot be hotwired; black team Mitchell is dressed only in T-shirt, underwear and boots. Green team Mitchell, similarly clad, locks the door on them.
 
-**Part 4 of 4: Green team Carter works out a plan · Guide time ~52:54 to ~60:00**
+**Part 4 of 4: Green team Carter works out a plan · Estimate ~52:54 to ~60:00**
 
 - **Green team Carter:** works out a plan for returning the many SG-1s to their respective universes, and upon the return of the Prometheus to Earth orbit she requests the use of an Asgard directed energy weapon. They fire it into the open Stargate, recreating the conditions the black team used to cause the breach.
 
@@ -3186,7 +3186,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ripple_Effect
 
 ### Original plot text
 
-**Plot part 1 of 4 · Guide time ~0:00 to ~15:26**
+**Plot part 1 of 4 · Estimate ~0:00 to ~15:26**
 
 An unscheduled offworld activation has summoned Major General Henry Landry and Dr. Carolyn Lam to the control room. As the Stargate prepares to open, there is a brief, blinding flash of light and an odd noise. SG-1, dressed in their black uniforms, comes through the gate. Landry notes that they are early.
 
@@ -3196,7 +3196,7 @@ In need of more information, a series of interviews takes place. Black team Jack
 
 As the green team Carter briefs Landry and the rest of the green team SG-1 -- she suggests the beachhead black hole the Ori tried to create is involved in bringing another SG-1 here from an alternate reality—there is another unscheduled offworld activation. Assembled in the control room, the green team and Landry watch as another SG-1 team, taking fire and dressed in blue tiger camo, rush through the gate. Landry orders all gate travel restricted.
 
-**Plot part 2 of 4 · Guide time ~15:26 to ~30:12**
+**Plot part 2 of 4 · Estimate ~15:26 to ~30:12**
 
 While Dr. Bill Lee discusses the situation with the green team Carter, the black team Carter joins them. As they work, more SG-1 teams arrive. Eventually, Landry takes the green team Jackson and Teal'c to a room where Dr. Janet Fraiser awaits them. They are stunned, as our universe's Fraiser was killed two years ago. She reveals that her Earth is suffering from the Ori plague. Also on this team is Martouf, who Landry takes to see the green team Carter, now working on the problem with at least 16 other Carters. As green team Carter sits talking to Martouf—who she was forced to kill several years ago, black team Carter approaches and delineates the problem and a potential solution.
 
@@ -3206,7 +3206,7 @@ Fraiser visits Landry to ask for more time to find a better solution. Landry fee
 
 at a Black hole]] Staffed only by the green and black SG-1s, the Prometheus heads off. But the black team soon launches a plot to take command of the ship by breaking into the armory. Armed with Zat'nik'tels, they capture the green team Mitchell and take him to the bridge just as the Prometheus is in position to launch its Asgard-primed weapon to close the breach.
 
-**Plot part 3 of 4 · Guide time ~30:12 to ~52:54**
+**Plot part 3 of 4 · Estimate ~30:12 to ~52:54**
 
 The green team is taken to a brig while the black team re-routes the Prometheus to Atlantis in the Pegasus Galaxy. Their intent is to steal Atlantis' Zero Point Module and drop off the green team on a habitable planet. As soon as Teal'c destroys the camera in the cell, the green team hatches a counterplot.
 
@@ -3216,7 +3216,7 @@ Once the green team Mitchell is back in the cell with the green team, Carter hot
 
 But before they can touch Teal'c, green team Carter and green team Jackson arrive and Zat black team Jackson and Teal'c. Our SG-1 anticipated the trap from their other selves, and set one of their own. The black team is taken to a holding cell where the door cannot be hotwired; black team Mitchell is dressed only in T-shirt, underwear and boots. Green team Mitchell, similarly clad, locks the door on them.
 
-**Plot part 4 of 4 · Guide time ~52:54 to ~60:00**
+**Plot part 4 of 4 · Estimate ~52:54 to ~60:00**
 
 Green team Carter works out a plan for returning the many SG-1s to their respective universes, and upon the return of the Prometheus to Earth orbit she requests the use of an Asgard directed energy weapon. They fire it into the open Stargate, recreating the conditions the black team used to cause the breach.
 
@@ -3409,11 +3409,11 @@ Ba'al kidnaps and brainwashes members of the Jaffa High Council in a bid to seiz
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Stronghold/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: A Discovery · Guide time ~0:00 to ~33:30**
+**Part 1 of 2: A Discovery · Estimate ~0:00 to ~33:30**
 
 - The **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) High Council is debating over a proposal to dissolve the Council and have free election for the new government, when one by one the supporters of this action turn against it. After Ka'lel and Maz'rai, the strongest campaigners for democracy turn against it, **Bra'tac** (Jaffa master and Teal'c's mentor) and **Teal'c** (former First Prime of Apophis) try to find out why this happened and to convince those yet undecided of their cause.
 
@@ -3433,7 +3433,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Stronghold/Tr
 
 - **Mitchell:** asks Major General Henry Landry for a favor and Lt. Colonel **Samantha Carter** (astrophysicist and Air Force officer) delivers him the Galaran memory device that will allow Ferguson to experience some of Mitchell's memories from the last two years.
 
-**Part 2 of 2: Captured · Guide time ~33:30 to ~60:00**
+**Part 2 of 2: Captured · Estimate ~33:30 to ~60:00**
 
 **On Dakara**
 
@@ -3453,7 +3453,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Stronghold/Tr
 
 ### Original plot text
 
-**Plot part 1 of 2 · Guide time ~0:00 to ~33:30**
+**Plot part 1 of 2 · Estimate ~0:00 to ~33:30**
 
 The Jaffa High Council is debating over a proposal to dissolve the Council and have free election for the new government, when one by one the supporters of this action turn against it. After Ka'lel and Maz'rai, the strongest campaigners for democracy turn against it, Bra'tac and Teal'c try to find out why this happened and to convince those yet undecided of their cause.
 
@@ -3463,7 +3463,7 @@ At the same time, Teal'c gets kidnapped on Dakara. Bra'tac and Dr. Daniel Jackso
 
 On Earth, it turns out Ferguson has correctly deduced what Mitchell really does, based on some information he got when consulting for one of the SGC civilian contractors. Unluckily, Dr. Kelly tells Mitchell that there's no way to help Ferguson. Mitchell asks Major General Henry Landry for a favor and Lt. Colonel Samantha Carter delivers him the Galaran memory device that will allow Ferguson to experience some of Mitchell's memories from the last two years.
 
-**Plot part 2 of 2 · Guide time ~33:30 to ~60:00**
+**Plot part 2 of 2 · Estimate ~33:30 to ~60:00**
 
 On Dakara, Bra'tac confronts Maz'rai about the brainwashing. Once alone, Maz'rai removes his symbiote to attempt the dangerous Rite of M'al Sharran. Shamed by his failure, he dies in the attempt but leaves a note leading them to Ka'lel. On his stronghold, Ba'al tries to blackmail Teal'c by withholding Tretonin.
 
@@ -3656,11 +3656,11 @@ SG-1 and the Prometheus travel to Tegalus to stop the Rand Protectorate from usi
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ethon/Transcript) at the Stargate Wiki.
 
-**Part 1 of 8: On Trial · Guide time ~0:00 to ~10:07**
+**Part 1 of 8: On Trial · Estimate ~0:00 to ~10:07**
 
 - **Stargate Command:** is contacted by Jared Kane from **Tegalus** (World visited in S08E05 "Icon"), who reveals to them that his nation, the Rand Protectorate, was given an **Ori** (Ascended beings, kin to the Ancients, who demand worship from mortals to feed their power) satellite weapon when they became followers of the Ori. The Caledonian Federation, which is engaged in a cold war with Rand, however, refuses to follow the Ori.
 
@@ -3674,7 +3674,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ethon/Transcr
 
 - Captain Kevin Marks then confirms that they're being targeted with Colonel Lionel Pendergast, the Prometheus's commanding officer giving the order to fire missiles at the satellite but the missiles themselves are destroyed in seconds which has Lt. Colonel **Samantha Carter** (astrophysicist and Air Force officer) realizing that defensive capabilities have been added.
 
-**Part 2 of 8: The Escape · Guide time ~10:07 to ~17:05**
+**Part 2 of 8: The Escape · Estimate ~10:07 to ~17:05**
 
 - The satellite then attacks, breaching Prometheus's shields while also dealing an incredible amount of damage. This has everyone on board the ship scrambling to limit the damage as they prepare themselves for the possibility of another devastating shot from the laser.
 
@@ -3684,7 +3684,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ethon/Transcr
 
 - On board Prometheus, there's chaos as everyone struggles with the aftermath of the first attack with Carter and Marks heading off to an upper level in the hope of getting the sublight engines back online.
 
-**Part 3 of 8: Marks heads for an elevator · Guide time ~17:05 to ~21:22**
+**Part 3 of 8: Marks heads for an elevator · Estimate ~17:05 to ~21:22**
 
 - Marks heads for an elevator, only for Carter to stop him and say that the elevators aren't safe. Marks apologizes and states that he doesn't know what he was thinking before he and Carter move on.
 
@@ -3694,7 +3694,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ethon/Transcr
 
 - In the F-302, a frustrated Mitchell states that the damn thing's shield is not weakening.
 
-**Part 4 of 8: Seconds later · Guide time ~21:22 to ~28:08**
+**Part 4 of 8: Seconds later · Estimate ~21:22 to ~28:08**
 
 - Seconds later, the second shot from the satellite hits the ship, dealing even more damage than the first shot.
 
@@ -3706,7 +3706,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ethon/Transcr
 
 - Commander Goran Pernaux wonders if they should broadcast a call for surrender but President Nadal is adamant, stating that the Book of Origin states enemies of the Ori show no mercy in attempts to draw others away from the path, with Nadal insisting that they need to face this with all the strength they've been given before telling a Tegalan Technician to finish it.
 
-**Part 5 of 8: Negotiations · Guide time ~28:08 to ~35:34**
+**Part 5 of 8: Negotiations · Estimate ~28:08 to ~35:34**
 
 - **Mitchell:** radios the Prometheus for a status report. Pendergast tells him that it's not looking good right now. Mitchell wonders if they can assist but Pendergast states that it isn't possible before telling Mitchell to stand by for further orders. Mitchell agrees to do that.
 
@@ -3718,7 +3718,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ethon/Transcr
 
 - Eventually, the Prometheus crew are evacuated to the surface of Caledonia while Nadal soon gives the order to destroy the ship which leaves Daniel and Kane horrified.
 
-**Part 6 of 8: The Plan · Guide time ~35:34 to ~44:02**
+**Part 6 of 8: The Plan · Estimate ~35:34 to ~44:02**
 
 - The satellite strikes Prometheus again, hitting the very center of the ship, splitting it in half. While Pendergast closes his eyes in acceptance of his fate, the ship ultimately explodes, killing him.
 
@@ -3734,7 +3734,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ethon/Transcr
 
 - **Carter:** walks in, much to the relief of Mitchell and Teal'c. After a quick reunion, the team begins to hatch a new plan to destroy Rand's satellite weapon.
 
-**Part 7 of 8: A Discovery · Guide time ~44:02 to ~54:53**
+**Part 7 of 8: A Discovery · Estimate ~44:02 to ~54:53**
 
 **Meanwhile**
 
@@ -3756,7 +3756,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ethon/Transcr
 
 - When SG-1 leaves, both nations agree to try and solve their problems peacefully.
 
-**Part 8 of 8: On Tegalus · Guide time ~54:53 to ~60:00**
+**Part 8 of 8: On Tegalus · Estimate ~54:53 to ~60:00**
 
 - A while later, Mitchell visits Daniel is his office after having personally delivered a letter to Pendergast's family about his death. Mitchell notes that it was thanks to Daniel and Pendergast's leadership that they survived, and Daniel realizes that Mitchell hasn't heard the news: shortly after SG-1 and the Prometheus crew returned to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command), the SGC lost contact with Tegalus.
 
@@ -3766,7 +3766,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Ethon/Transcr
 
 ### Original plot text
 
-**Plot part 1 of 8 · Guide time ~0:00 to ~10:07**
+**Plot part 1 of 8 · Estimate ~0:00 to ~10:07**
 
 Stargate Command is contacted by Jared Kane from Tegalus, who reveals to them that his nation, the Rand Protectorate, was given an Ori satellite weapon when they became followers of the Ori. The Caledonian Federation, which is engaged in a cold war with Rand, however, refuses to follow the Ori. He tells them what he knows about the weapon and SG-1 agrees to help and they also plan on using the Prometheus to destroy the satellite.
 
@@ -3776,7 +3776,7 @@ The Prometheus emerges from hyperspace and tries to rescue Daniel by using an As
 
 Captain Kevin Marks then confirms that they're being targeted with Colonel Lionel Pendergast, the Prometheus's commanding officer giving the order to fire missiles at the satellite but the missiles themselves are destroyed in seconds which has Lt. Colonel Samantha Carter realizing that defensive capabilities have been added.
 
-**Plot part 2 of 8 · Guide time ~10:07 to ~17:05**
+**Plot part 2 of 8 · Estimate ~10:07 to ~17:05**
 
 The satellite then attacks, breaching Prometheus's shields while also dealing an incredible amount of damage. This has everyone on board the ship scrambling to limit the damage as they prepare themselves for the possibility of another devastating shot from the laser.
 
@@ -3786,7 +3786,7 @@ Mitchell and Teal'c, along with a group of F-302 fighter-interceptors, leave the
 
 On board Prometheus, there's chaos as everyone struggles with the aftermath of the first attack with Carter and Marks heading off to an upper level in the hope of getting the sublight engines back online.
 
-**Plot part 3 of 8 · Guide time ~17:05 to ~21:22**
+**Plot part 3 of 8 · Estimate ~17:05 to ~21:22**
 
 Marks heads for an elevator, only for Carter to stop him and say that the elevators aren't safe. Marks apologizes and states that he doesn't know what he was thinking before he and Carter move on.
 
@@ -3796,7 +3796,7 @@ Pendergast then activates the intercom system and tells everyone on board to bra
 
 In the F-302, a frustrated Mitchell states that the damn thing's shield is not weakening.
 
-**Plot part 4 of 8 · Guide time ~21:22 to ~28:08**
+**Plot part 4 of 8 · Estimate ~21:22 to ~28:08**
 
 Seconds later, the second shot from the satellite hits the ship, dealing even more damage than the first shot. It tears through a small area of the ship, sending debris into space with the impact severely shaking the ship and causing two crew members to be thrown out in space, killing both of them in the process while Marks who's climbing a ladder injures his left arm with Carter saving him.
 
@@ -3806,7 +3806,7 @@ Back on the Bridge, Wormack tells Carter that's a negative because the Control R
 
 Commander Goran Pernaux wonders if they should broadcast a call for surrender but President Nadal is adamant, stating that the Book of Origin states enemies of the Ori show no mercy in attempts to draw others away from the path, with Nadal insisting that they need to face this with all the strength they've been given before telling a Tegalan Technician to finish it.
 
-**Plot part 5 of 8 · Guide time ~28:08 to ~35:34**
+**Plot part 5 of 8 · Estimate ~28:08 to ~35:34**
 
 Mitchell radios the Prometheus for a status report. Pendergast tells him that it's not looking good right now. Mitchell wonders if they can assist but Pendergast states that it isn't possible before telling Mitchell to stand by for further orders. Mitchell agrees to do that.
 
@@ -3816,7 +3816,7 @@ Nedal insists that Kane is a Caledonian spy and demands to know who else is work
 
 Eventually, the Prometheus crew are evacuated to the surface of Caledonia while Nadal soon gives the order to destroy the ship which leaves Daniel and Kane horrified.
 
-**Plot part 6 of 8 · Guide time ~35:34 to ~44:02**
+**Plot part 6 of 8 · Estimate ~35:34 to ~44:02**
 
 The satellite strikes Prometheus again, hitting the very center of the ship, splitting it in half. While Pendergast closes his eyes in acceptance of his fate, the ship ultimately explodes, killing him.
 
@@ -3826,7 +3826,7 @@ In the bunker, Daniel can only watch in silent dismay and horror as a tech confi
 
 In Caledonia, with Mitchell and Teal'c meet up with Minister Chaska who tells them that they were monitoring the entire exchange and have recovered 76 people of the crew in Caledonian territory. Mitchell states that there were over 115 people aboard the ship and Chaska asks if they have a manifest that they can compare names to the people who were rescued. Mitchell tells her that he doesn't then asks where their people are. Chaska states that the transport with the rescued crew has just arrived. Carter walks in, much to the relief of Mitchell and Teal'c. After a quick reunion, the team begins to hatch a new plan to destroy Rand's satellite weapon.
 
-**Plot part 7 of 8 · Guide time ~44:02 to ~54:53**
+**Plot part 7 of 8 · Estimate ~44:02 to ~54:53**
 
 Meanwhile, Daniel continues to try and convince President Nadal to solve the issue peacefully.
 
@@ -3836,7 +3836,7 @@ Realizing what will happen, Nadal finally decides to make a deal with Caledonia,
 
 When the control systems reactivate, Nadal goes back on his word and orders the space weapon to destroy the Caledonian capital building. However, Commander Goran doesn't agree and shoots Nadal, killing him. In turn, Goran is shot by Nadal's bodyguards. Jared steps in and convinces the Rand soldiers to accept Pernaux's order to stand down and deactivate the space weapon. When SG-1 leaves, both nations agree to try and solve their problems peacefully.
 
-**Plot part 8 of 8 · Guide time ~54:53 to ~60:00**
+**Plot part 8 of 8 · Estimate ~54:53 to ~60:00**
 
 A while later, Mitchell visits Daniel is his office after having personally delivered a letter to Pendergast's family about his death. Mitchell notes that it was thanks to Daniel and Pendergast's leadership that they survived, and Daniel realizes that Mitchell hasn't heard the news: shortly after SG-1 and the Prometheus crew returned to Earth, the SGC lost contact with Tegalus. To discover what happened, the Daedalus was diverted to Tegalus on its way back from Atlantis. The Daedalus discovered that the Caledonians were apparently not content to leave the planet and talks broke down, leading to a war between the two sides. Both the Rand Protectorate and the Caledonian Federation were decimated. All the Daedalus discovered was a planet full of rubble, with the Stargate presumably buried in the aftermath.
 
@@ -4016,11 +4016,11 @@ The SGC learns that the organization of traders and mercenaries known as the Luc
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Off_the_Grid/Transcript) at the Stargate Wiki.
 
-**Part 1 of 5: Captured · Guide time ~0:00 to ~15:05**
+**Part 1 of 5: Captured · Estimate ~0:00 to ~15:05**
 
 - While investigating the nature of an addictive corn-like crop grown on an **P6G-452** (World visited in S09E16 "Off the Grid"), found by accident by SG-3, SG-1 gets into a firefight with members of the Lucian Alliance. After SG-1 retreats to the gate, Dr. **Daniel Jackson** tries to dial out only to witness the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) beamed away before he can finish.
 
@@ -4032,7 +4032,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Off_the_Grid/
 
 - At the same time, the newly commissioned Odyssey, with Colonel Paul Emerson commanding, receives a call from Landry who informs him of the development. Despite the Odyssey being on her shakedown mission, Emerson agrees to take on the mission and orders Major Kevin Marks to set a course for P6G-452.
 
-**Part 2 of 5: Negotiations · Guide time ~15:05 to ~38:03**
+**Part 2 of 5: Negotiations · Estimate ~15:05 to ~38:03**
 
 - Nerus confirms Landry's suspicions and tells him that Ba'al is likely trying to establish a new empire with the gates. Following a sizable feast provided by Landry, Nerus admits to having developed a way to disable a Stargate's correlative update system, effectively rendering one undetectable to the network.
 
@@ -4050,7 +4050,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Off_the_Grid/
 
 - **Not everything:** goes smoothly as the Lucian Alliance has located Ba'al as well, and three Ha'taks begin firing on Ba'al's defenseless vessel. Ba'al quickly manages to restore his shields, preventing Odyssey from beaming out SG-1 and the final gate.
 
-**Part 3 of 5: With Jaffa closing in · Guide time ~38:03 to ~42:23**
+**Part 3 of 5: With Jaffa closing in · Estimate ~38:03 to ~42:23**
 
 - With **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) closing in, SG-1 launch a final attack.
 
@@ -4060,7 +4060,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Off_the_Grid/
 
 - **Emerson:** orders the Odyssey to jump to hyperspace, stunned at the possibility that SG-1 may be dead.
 
-**Part 4 of 5: The Escape · Guide time ~42:23 to ~53:19**
+**Part 4 of 5: The Escape · Estimate ~42:23 to ~53:19**
 
 - As such, the Odyssey jumps into hyperspace while back on the Lucian Alliance ship, Netan is furious, his chance at attacking the Odyssey having been denied.
 
@@ -4070,7 +4070,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Off_the_Grid/
 
 - **Mitchell:** expresses hope that the Odyssey managed to get all the Stargates off Ba'al's ship before it was destroyed. Landry welcomes them home and tells them that it's been an eventful few days before announcing that they'll debrief in one hour.
 
-**Part 5 of 5: Mitchell remarks to his teammates that they've · Guide time ~53:19 to ~60:00**
+**Part 5 of 5: Mitchell remarks to his teammates that they've · Estimate ~53:19 to ~60:00**
 
 - **Mitchell:** remarks to his teammates that they've got the best jobs but Daniel and Carter don't share his joy with Carter stating that she's going to hit the shower while Daniel states he's going to find a doctor.
 
@@ -4080,7 +4080,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Off_the_Grid/
 
 ### Original plot text
 
-**Plot part 1 of 5 · Guide time ~0:00 to ~15:05**
+**Plot part 1 of 5 · Estimate ~0:00 to ~15:05**
 
 While investigating the nature of an addictive corn-like crop grown on an P6G-452, found by accident by SG-3, SG-1 gets into a firefight with members of the Lucian Alliance. After SG-1 retreats to the gate, Dr. Daniel Jackson tries to dial out only to witness the Stargate beamed away before he can finish.
 
@@ -4090,7 +4090,7 @@ Meanwhile, on Earth, Major General Henry Landry learns from the Tok'ra that some
 
 At the same time, the newly commissioned Odyssey, with Colonel Paul Emerson commanding, receives a call from Landry who informs him of the development. Despite the Odyssey being on her shakedown mission, Emerson agrees to take on the mission and orders Major Kevin Marks to set a course for P6G-452.
 
-**Plot part 2 of 5 · Guide time ~15:05 to ~38:03**
+**Plot part 2 of 5 · Estimate ~15:05 to ~38:03**
 
 Nerus confirms Landry's suspicions and tells him that Ba'al is likely trying to establish a new empire with the gates. Following a sizable feast provided by Landry, Nerus admits to having developed a way to disable a Stargate's correlative update system, effectively rendering one undetectable to the network. Ba'al plans to establish a network of Stargates on the planets within his domain, isolating himself from the wider network.
 
@@ -4100,7 +4100,7 @@ SG-1 beams aboard Ba'al's ship, makes their way to the cargo hold where the stol
 
 Not everything goes smoothly as the Lucian Alliance has located Ba'al as well, and three Ha'taks begin firing on Ba'al's defenseless vessel. Ba'al quickly manages to restore his shields, preventing Odyssey from beaming out SG-1 and the final gate.
 
-**Plot part 3 of 5 · Guide time ~38:03 to ~42:23**
+**Plot part 3 of 5 · Estimate ~38:03 to ~42:23**
 
 With Jaffa closing in, SG-1 launch a final attack.
 
@@ -4110,7 +4110,7 @@ On the Lucian Alliance ship, Netan orders an attack on the Odyssey.
 
 Emerson orders the Odyssey to jump to hyperspace, stunned at the possibility that SG-1 may be dead.
 
-**Plot part 4 of 5 · Guide time ~42:23 to ~53:19**
+**Plot part 4 of 5 · Estimate ~42:23 to ~53:19**
 
 As such, the Odyssey jumps into hyperspace while back on the Lucian Alliance ship, Netan is furious, his chance at attacking the Odyssey having been denied.
 
@@ -4120,7 +4120,7 @@ Carter suggests that they let the Odyssey know that they're OK with Daniel agree
 
 Mitchell expresses hope that the Odyssey managed to get all the Stargates off Ba'al's ship before it was destroyed. Landry welcomes them home and tells them that it's been an eventful few days before announcing that they'll debrief in one hour.
 
-**Plot part 5 of 5 · Guide time ~53:19 to ~60:00**
+**Plot part 5 of 5 · Estimate ~53:19 to ~60:00**
 
 Mitchell remarks to his teammates that they've got the best jobs but Daniel and Carter don't share his joy with Carter stating that she's going to hit the shower while Daniel states he's going to find a doctor.
 
@@ -4311,11 +4311,11 @@ While a group of foreign delegates are touring the Gamma Site, a swarm of alien 
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Scourge/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: Back at the SGC · Guide time ~0:00 to ~31:27**
+**Part 1 of 2: Back at the SGC · Estimate ~0:00 to ~31:27**
 
 - **SG-1:** prepare for a mission off-world, only for Major General Henry Landry to cancel the mission. Landry then reveals that their new assignment is to "babysit" a group of foreign diplomats of the International Oversight Advisory, which is currently funding most of the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) program.
 
@@ -4333,7 +4333,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Scourge/T
 
 - Although one soldier is lost, the team retreats to a cave; the bugs are unable to burrow up from underneath, and the team is able to use gunfire to hold the entrance.
 
-**Part 2 of 2: Loss · Guide time ~31:27 to ~60:00**
+**Part 2 of 2: Loss · Estimate ~31:27 to ~60:00**
 
 **Meanwhile**
 
@@ -4351,7 +4351,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Scourge/T
 
 ### Original plot text
 
-**Plot part 1 of 2 · Guide time ~0:00 to ~31:27**
+**Plot part 1 of 2 · Estimate ~0:00 to ~31:27**
 
 SG-1 prepare for a mission off-world, only for Major General Henry Landry to cancel the mission. Landry then reveals that their new assignment is to "babysit" a group of foreign diplomats of the International Oversight Advisory, which is currently funding most of the Stargate program.
 
@@ -4361,7 +4361,7 @@ However the scientists discover soon that after being deprived of food, the bugs
 
 Following emergency routine, SG-1 and the diplomats are sent to the surface and try to make their way to a research station, at which point they are attacked by the bugs, who escaped the base and burrowed through the earth. Although one soldier is lost, the team retreats to a cave; the bugs are unable to burrow up from underneath, and the team is able to use gunfire to hold the entrance.
 
-**Plot part 2 of 2 · Guide time ~31:27 to ~60:00**
+**Plot part 2 of 2 · Estimate ~31:27 to ~60:00**
 
 Meanwhile, on Earth, the SGC is partially aware of the situation. Since they believe all people at the Gamma Site are dead, General Landry sends the Odyssey to the planet with instructions to destroy the bugs from orbit "As per Protocol CR-91."
 
@@ -4545,11 +4545,11 @@ Carter and Mitchell find themselves trapped on another plane, out of phase and i
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Arthur's_Mantle) at the Stargate Wiki (link goes to the episode page, which links to its transcript).
 
-**Part 1 of 2: A Discovery · Guide time ~0:00 to ~39:44**
+**Part 1 of 2: A Discovery · Estimate ~0:00 to ~39:44**
 
 - Lt. Colonel **Samantha Carter** (astrophysicist and Air Force officer) has been trying for weeks to find a way to access an Ancient device found in Merlin's cave in "Avalon", so far without success. Just as Lt. Colonel **Cameron Mitchell** joins her to offer some breakfast, she manages to access the device, shifting them both into an alternate dimension.
 
@@ -4575,7 +4575,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Arthur's_Mant
 
 - **Mitchell:** and Teal'c cooperate to lure Volnek into an explosive trap, using A-M18A1 Claymore mines that will hopefully completely obliterate his body.
 
-**Part 2 of 2: On Earth at the same time · Guide time ~39:44 to ~60:00**
+**Part 2 of 2: On Earth at the same time · Estimate ~39:44 to ~60:00**
 
 **On Earth at the same time**
 
@@ -4593,7 +4593,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Arthur's_Mant
 
 ### Original plot text
 
-**Plot part 1 of 2 · Guide time ~0:00 to ~39:44**
+**Plot part 1 of 2 · Estimate ~0:00 to ~39:44**
 
 Lt. Colonel Samantha Carter has been trying for weeks to find a way to access an Ancient device found in Merlin's cave in "Avalon", so far without success. Just as Lt. Colonel Cameron Mitchell joins her to offer some breakfast, she manages to access the device, shifting them both into an alternate dimension. After their attempt to contact Dr. Daniel Jackson fails (they expected him to have the ability to see them, as he had experienced something very similar in a previous episode - "crystal Skull"), they wait for the base personnel to detect them. Meanwhile, the SGC learns that the Sodan homeworld has been attacked and, as Mitchell is missing, Teal'c takes SG-12 to find out what happened.
 
@@ -4603,7 +4603,7 @@ Meanwhile, on the Sodan homeworld, Teal'c learns that Volnek (a Jaffa nearly mor
 
 In the meantime, Major General Henry Landry sends SG-3 and SG-22 to support Teal'c's team when he does not report in; Mitchell, still invisible and intangible to the rest of the base, decides to tag along to help. Volnek, apparently retaining some measure of intelligence despite his madness, has disabled the Eye of the Gods to reach the Stargate from their lofty mountain village and has trapped Teal'c and SG-12 with him. Mitchell discovers that while Teal'c and Volnek are cloaked, Mitchell is visible and audible, yet intangible to them both. Mitchell and Teal'c cooperate to lure Volnek into an explosive trap, using A-M18A1 Claymore mines that will hopefully completely obliterate his body.
 
-**Plot part 2 of 2 · Guide time ~39:44 to ~60:00**
+**Plot part 2 of 2 · Estimate ~39:44 to ~60:00**
 
 On Earth at the same time, Daniel has been shifted to the same dimension by a mistake of Dr. Lee. They learn from the device's logs that Merlin used the device to hide his latest invention from his fellow Ascended Beings. Carter is shocked to learn that he willingly gave up Ascension, until she learns what he was hiding from the Others - a weapon capable of killing ascended beings. Daniel explains that Merlin perceived the threat posed by the Ori to the people of the Milky Way and anticipated the inaction of the Ancients. As far as Daniel can determine, Merlin completed the weapon. Carter and Daniel learn that the weapon is on another planet, and the log contains the Stargate address.
 
@@ -4781,11 +4781,11 @@ Using an Ancient communication device, Vala contacts the SGC through Daniel and 
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Crusade/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: A Wedding · Guide time ~0:00 to ~33:38**
+**Part 1 of 2: A Wedding · Estimate ~0:00 to ~33:38**
 
 - A very pregnant **Vala Mal Doran** (con artist) makes contact with Stargate Command, using the Long-range communication device to speak through Dr. **Daniel Jackson**. She tells the surprised SG-1 what happened to her after the Battle of Kallana.
 
@@ -4809,7 +4809,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Crusade/Trans
 
 - In the meantime, on Earth, Landry finds out that the Russians do not really want their gate back, but are merely using it as a bargaining chip. In exchange for the gate, the Americans are forced to give them the next Daedalus-class battlecruiser under production (the third in the series after the Daedalus and Odyssey).
 
-**Part 2 of 2: A Discovery · Guide time ~33:38 to ~60:00**
+**Part 2 of 2: A Discovery · Estimate ~33:38 to ~60:00**
 
 - surrounded by Ori followers. Meanwhile, on the Ori homeworld, a Prior visits Tomin and informs him that the same ailment he was born with, and which he had recently healed him from, had also made it impossible for Tomin to father a child.
 
@@ -4831,7 +4831,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Crusade/Trans
 
 ### Original plot text
 
-**Plot part 1 of 2 · Guide time ~0:00 to ~33:38**
+**Plot part 1 of 2 · Estimate ~0:00 to ~33:38**
 
 A very pregnant Vala Mal Doran makes contact with Stargate Command, using the Long-range communication device to speak through Dr. Daniel Jackson. She tells the surprised SG-1 what happened to her after the Battle of Kallana. She materialised on an Ori homeworld in their galaxy - how, she does not know - and awakened in the bed of the man who found her, who thought that she was a gift from the gods. She learned that the town where he lives is one of dozens building ships and providing troops for the Ori invasion fleet. To stay undercover, she decided to take a role as homemaker to the crippled Tomin, the man who found her. When she learned of her inexplicable pregnancy, she quickly married Tomin to make him think it was his. However Vala had no clue who the father really was since she'd had no relations with anyone. She later found out that the child is in fact "the will of the Ori."
 
@@ -4841,7 +4841,7 @@ Back in the interrogation room, Vala tells the rest of SG-1 that she was suspect
 
 In the meantime, on Earth, Landry finds out that the Russians do not really want their gate back, but are merely using it as a bargaining chip. In exchange for the gate, the Americans are forced to give them the next Daedalus-class battlecruiser under production (the third in the series after the Daedalus and Odyssey).
 
-**Plot part 2 of 2 · Guide time ~33:38 to ~60:00**
+**Plot part 2 of 2 · Estimate ~33:38 to ~60:00**
 
 surrounded by Ori followers.]] Meanwhile, on the Ori homeworld, a Prior visits Tomin and informs him that the same ailment he was born with, and which he had recently healed him from, had also made it impossible for Tomin to father a child. When he asks if his wife has therefore deceived him, he is told by the Prior that the child is the will of the Ori and that he will be rewarded for going along with it. Upstairs Vala overhears that her pregnancy is indeed 'immaculate' as she suspected/feared, and that the Ori are responsible.
 
@@ -5024,11 +5024,11 @@ The team learns of an ancient weapons system in the village of Camelot on an ali
 
 ### Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Camelot) at the Stargate Wiki (link goes to the episode page, which links to its transcript).
 
-**Part 1 of 6: Under Attack · Guide time ~0:00 to ~15:41**
+**Part 1 of 6: Under Attack · Estimate ~0:00 to ~15:41**
 
 - **SG-1:** has traveled to the planet **Camelot** (World visited in S09E19 "Crusade"), which is believed to be the hiding place of Merlin's weapon, despite not knowing precisely what it looks like or does. There, they find a village, complete with a Sword in the stone similar to the one found in the Avalon cave on **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command).
 
@@ -5044,7 +5044,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Camelot) at t
 
 - If the Knight only killed those in Merlin's library, there would always be someone else willing to risk it. By having the Knight kill someone in the village, the entire town would try to prevent anyone entering the library.
 
-**Part 2 of 6: On Camelot · Guide time ~15:41 to ~26:42**
+**Part 2 of 6: On Camelot · Estimate ~15:41 to ~26:42**
 
 - **The team:** tries to convince the villagers that the Knight is just a security device, but is unexpectedly beamed aboard by the Odyssey which leaves all the villagers shocked.
 
@@ -5056,7 +5056,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Camelot) at t
 
 - Nonetheless, Daniel and Mitchell return to Camelot, in the hopes of finding a way to defeat the Black Knight (Merlin's Curse) and find the weapon before being picked up by the Korolev.
 
-**Part 3 of 6: Captured · Guide time ~26:42 to ~44:16**
+**Part 3 of 6: Captured · Estimate ~26:42 to ~44:16**
 
 - Since the villagers remain unhappy with SG-1, the Odyssey beams them directly into Merlin's library, where Daniel searches for the means to deactivate the knight hologram. His first attempts are unsuccessful, and the knight again appears in the village.
 
@@ -5078,7 +5078,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Camelot) at t
 
 - He says there is no need to worry, however: since Valencia's pulling the sword from the stone, in his view, is a sign that Arthur will soon return. Daniel attempts to convince the villagers that nothing supernatural is at work here, but he and Mitchell are then beamed up by the Korolev in the midst of Daniel's argument.
 
-**Part 4 of 6: Arrival · Guide time ~44:16 to ~52:08**
+**Part 4 of 6: Arrival · Estimate ~44:16 to ~52:08**
 
 - Despite the failure to find the weapon, Carter convinces Emerson that dialing out from the Supergate is still worthwhile, as it would at least prevent the Ori from sending any ships through. Therefore, she undertakes a spacewalk to replace the Supergate's dialing crystal with one she and Kvasir have modified.
 
@@ -5088,7 +5088,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Camelot) at t
 
 - The Korolev then drops out of hyperspace and arrives at the site with Mitchell and Daniel on board. Colonel Emerson advises the Korolev to prepare for battle with the Korolev bracing itself as Mitchell grimly states that the Ori are coming.
 
-**Part 5 of 6: Negotiations · Guide time ~52:08 to ~57:42**
+**Part 5 of 6: Negotiations · Estimate ~52:08 to ~57:42**
 
 - As that happens, four Ori warships arrive through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address), facing off against the allied forces.
 
@@ -5098,7 +5098,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Camelot) at t
 
 - Eventually, with their victory clear, the four Ori warships head off, leaving behind a trail of destruction and damage.
 
-**Part 6 of 6: A Discovery · Guide time ~57:42 to ~60:00**
+**Part 6 of 6: A Discovery · Estimate ~57:42 to ~60:00**
 
 **Meanwhile**
 
@@ -5106,7 +5106,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Camelot) at t
 
 ### Original plot text
 
-**Plot part 1 of 6 · Guide time ~0:00 to ~15:41**
+**Plot part 1 of 6 · Estimate ~0:00 to ~15:41**
 
 arrives at Camelot in search of Merlin's weapon]] SG-1 has traveled to the planet Camelot, which is believed to be the hiding place of Merlin's weapon, despite not knowing precisely what it looks like or does. There, they find a village, complete with a Sword in the stone similar to the one found in the Avalon cave on Earth. Soon they are greeted by the village leader, Meurik, and welcomed to Camelot - the once and future home of Arthur and the Knights of the Round Table.
 
@@ -5116,7 +5116,7 @@ Still persistent on finding the weapon, Dr. Daniel Jackson convinces the village
 
 The village leader, Meurik, discovers that the five of them had entered the library, and demands that SG-1 leave the village. Jackson realizes that Merlin designed this Black Knight to attack the village specifically to generate this type of reaction. If the Knight only killed those in Merlin's library, there would always be someone else willing to risk it. By having the Knight kill someone in the village, the entire town would try to prevent anyone entering the library.
 
-**Plot part 2 of 6 · Guide time ~15:41 to ~26:42**
+**Plot part 2 of 6 · Estimate ~15:41 to ~26:42**
 
 The team tries to convince the villagers that the Knight is just a security device, but is unexpectedly beamed aboard by the Odyssey which leaves all the villagers shocked.
 
@@ -5126,7 +5126,7 @@ Emerson also explains that his orders were to pick up SG-1 and to proceed direct
 
 Nonetheless, Daniel and Mitchell return to Camelot, in the hopes of finding a way to defeat the Black Knight (Merlin's Curse) and find the weapon before being picked up by the Korolev.
 
-**Plot part 3 of 6 · Guide time ~26:42 to ~44:16**
+**Plot part 3 of 6 · Estimate ~26:42 to ~44:16**
 
 Since the villagers remain unhappy with SG-1, the Odyssey beams them directly into Merlin's library, where Daniel searches for the means to deactivate the knight hologram. His first attempts are unsuccessful, and the knight again appears in the village. Mitchell attempts to fight it, but does not fare well - even after a local girl, Valencia, manages to draw the sword from the stone and gives it to him. Eventually, though Daniel does manage to make a room full of treasure appear, along with a hologram of Merlin, he shoots the device's control crystal in order to stop the knight.
 
@@ -5136,7 +5136,7 @@ Meanwhile, Teal'c flies an unmarked Tel'tak into Lucian Alliance territory, wher
 
 In Camelot, Daniel and Mitchell search through the treasure for a stone pendant that Daniel believes to be Merlin's weapon, eventually being greeted by the villagers. Meurik identifies the pendant they seek as the Sangraal - the Holy Grail, in search of which Arthur departed the world long ago. He says there is no need to worry, however: since Valencia's pulling the sword from the stone, in his view, is a sign that Arthur will soon return. Daniel attempts to convince the villagers that nothing supernatural is at work here, but he and Mitchell are then beamed up by the Korolev in the midst of Daniel's argument.
 
-**Plot part 4 of 6 · Guide time ~44:16 to ~52:08**
+**Plot part 4 of 6 · Estimate ~44:16 to ~52:08**
 
 Despite the failure to find the weapon, Carter convinces Emerson that dialing out from the Supergate is still worthwhile, as it would at least prevent the Ori from sending any ships through. Therefore, she undertakes a spacewalk to replace the Supergate's dialing crystal with one she and Kvasir have modified.
 
@@ -5146,7 +5146,7 @@ As the Supergate comes online, signalling that the Ori are ready, Sam can only m
 
 The Korolev then drops out of hyperspace and arrives at the site with Mitchell and Daniel on board. Colonel Emerson advises the Korolev to prepare for battle with the Korolev bracing itself as Mitchell grimly states that the Ori are coming.
 
-**Plot part 5 of 6 · Guide time ~52:08 to ~57:42**
+**Plot part 5 of 6 · Estimate ~52:08 to ~57:42**
 
 As that happens, four Ori warships arrive through the Stargate, facing off against the allied forces.
 
@@ -5156,7 +5156,7 @@ Even Teal'c's last-minute arrival with three Lucian Alliance vessels proves to b
 
 Eventually, with their victory clear, the four Ori warships head off, leaving behind a trail of destruction and damage.
 
-**Plot part 6 of 6 · Guide time ~57:42 to ~60:00**
+**Plot part 6 of 6 · Estimate ~57:42 to ~60:00**
 
 Meanwhile, on board one of the Ori warships, Vala Mal Doran is similarly helpless as she witnesses the battle through a large observation window and contemplates her soon-to-be-born child, before realizing seconds later - to her horror - that her labor has started …
 
