@@ -323,6 +323,38 @@ At a palace and under the command of Apophis'
 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "One year after the original mission to Abydos, Earth's Stargate activates unexpectedly." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E01, "Children of the Gods": The System Lord Apophis launches an attack through the Stargate, tucked away by the military after the events of the movie, and the SGC program is reactivated and given a new objective, seek out and find the alien invaders and defeat them. Jack O'Neill is called out of retirement and sent to locate Daniel Jackson on Abydos. Setting: Abydos, Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. In the scene: Apophis, Charles Kawalsky, Daniel Jackson, George Hammond, Jack O'Neill, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E01, "Children of the Gods", on Abydos. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Character study: Apophis (the antagonist) (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Apophis, a fictional character from Stargate SG-1: Apophis, the serpent god, first and most personal of SG-1's System Lord enemies, whose attack through the gate opens the series. Shown as they appear around the events of S01E01, "Children of the Gods", on Abydos. Affiliation in the story: System Lords. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Map of Abydos (Nano Banana Pro)
+
+Stylised illustrated map of Abydos, the world from Stargate SG-1 S01E01, "Children of the Gods", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 27 · 07 · 15 · 32 · 12 · 30. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E01, "Children of the Gods", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E01: Children of the Gods, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) One year previously, Colonel Jack O'Neill led a team through the Stargate to the planet Abydos. (2) Suddenly, the Abydos Stargate opens, causing everyone to run for cover and hide while a few of the Abydonians along with some members of the SGC teams prepare themselves for battle. (3) He then takes another sip of beer and the two sit there in silence. Slide 5, main characters: Apophis, Charles Kawalsky, Daniel Jackson, George Hammond, Jack O'Neill. Slide 6, the world: Abydos. Story arcs to draw out: Daniel and Sha're, The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Abydos in "Children of the Gods". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "One year after the original mission to Abydos, Earth's Stargate activates unexpectedly." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -469,6 +501,38 @@ For a second, SG-1 stand there, examining the Stargate before they head through 
 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "While Stargate Command and the military decide Teal'c's fate and unbeknownst to the team, a nearly-mature Goa'uld is slowly taking control of Major Charles Kawalsky." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E02, "The Enemy Within": While the U. S. government determines the fate of Teal'c, SGC must deal with one of its own that has been taken over by a Goa'uld. Setting: Abydos, Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. In the scene: Charles Kawalsky, Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Iris, Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E02, "The Enemy Within", on Abydos. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S01E02, "The Enemy Within", on Abydos. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Abydos (Nano Banana Pro)
+
+Stylised illustrated map of Abydos, the world from Stargate SG-1 S01E02, "The Enemy Within", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 27 · 07 · 15 · 32 · 12 · 30. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E02, "The Enemy Within", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E02: The Enemy Within, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) In the Stargate Operations room of Stargate Command, Major General George S. (2) Teal'c also informs them that the Goa'uld will kill its host if attempts are made to remove it from him. (3) For a second, SG-1 stand there, examining the Stargate before they head through the wormhole, ready to embark on their first ever mission as a four-man team thanks to Teal'c having finally been accepted as a member of both the SGC and SG-1. Slide 5, main characters: Charles Kawalsky, Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter. Slide 6, the world: Abydos. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Abydos in "The Enemy Within". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "While Stargate Command and the military decide Teal'c's fate and unbeknownst to the team, a nearly-mature Goa'uld is slowly taking control of Major Charles Kawalsky." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -586,6 +650,38 @@ In celebration of Carter's bravery, Moughal, as an example to other clans and tr
 1. SG-1 travels to Simarka in "Emancipation". What do they find there, and why does the mission matter?
 2. This episode forms part of Skirmish on Simarka. What leads into it, and what has changed by the end?
 3. The synopsis opens: "On the seemingly-peaceful planet of Simarka, the team encounter a race of Mongol-like Humans whose women have no rights whatsoever." What causes this situation, and how is it resolved — or left open?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E03, "Emancipation": SG-1 visits a planet settled by the ancient Mongols, where women are treated as second-class citizens. Setting: Chalcis, the world SG-1 visits in this episode. In the scene: Daniel Jackson, Jack O'Neill, Samantha Carter, Teal'c, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E03, "Emancipation", on Chalcis. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S01E03, "Emancipation", on Chalcis. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Chalcis (Nano Banana Pro)
+
+Stylised illustrated map of Chalcis, the world from Stargate SG-1 S01E03, "Emancipation", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: SG-1 visits a planet settled by the ancient Mongols, where women are treated as second-class citizens. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E03, "Emancipation", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E03: Emancipation, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) On a routine trip through the Stargate, SG-1 finds a beautiful planet, named Simarka, with no apparent signs of technology. (2) Turghan lusts for Carter and debases her, studying her appearance as if she were an animal; her resulting sarcasm and attitude make Turghan behave violently. (3) In celebration of Carter's bravery, Moughal, as an example to other clans and tribes, abolishes the old laws regarding women allowing them to walk freely about the camp with their faces revealed. Slide 5, main characters: Daniel Jackson, Jack O'Neill, Samantha Carter, Teal'c. Slide 6, the world: Chalcis. Themes and philosophy to draw out: Cultural Relativism. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Simarka in "Emancipation". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish on Simarka. What leads into it, and what has changed by the end? 3. The synopsis opens: "On the seemingly-peaceful planet of Simarka, the team encounter a race of Mongol-like Humans whose women have no rights whatsoever." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -731,6 +827,38 @@ SG-1 follows and witnesses a moving moment of reunions as the former Touched, no
 2. This episode forms part of Touch outbreak. What leads into it, and what has changed by the end?
 3. The synopsis opens: "After visiting P3X-797, SG-1 discovers The Touched, a race of humans infected by a disease that seems to devolve them into animal-like creatures." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E04, "The Broca Divide": SG-1 investigates a planet divided into a light and dark side, and ends up bringing back a plague that threatens to decimate SGC. Setting: Abydos, Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. In the scene: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E04, "The Broca Divide", on Abydos. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S01E04, "The Broca Divide", on Abydos. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Abydos (Nano Banana Pro)
+
+Stylised illustrated map of Abydos, the world from Stargate SG-1 S01E04, "The Broca Divide", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 27 · 07 · 15 · 32 · 12 · 30. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E04, "The Broca Divide", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E04: The Broca Divide, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) After a briefing in which Major General George S. Hammond reveals that the refugees the SGC teams including SG-1 brought back from Chulak, SG-1 and SG-3 head to the planet designated P3X-797. (2) As Jack falls asleep, Fraiser tells Teal'c that they have to wait with Teal'c later lying Jack down and placing a blanket over him. (3) SG-1 follows and witnesses a moving moment of reunions as the former Touched, now cured of the "disease" reunite with their loved ones. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter. Slide 6, the world: Abydos. Themes and philosophy to draw out: Cultural Relativism. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to P3X-797 in "The Broca Divide". What do they find there, and why does the mission matter? 2. This episode forms part of Touch outbreak. What leads into it, and what has changed by the end? 3. The synopsis opens: "After visiting P3X-797, SG-1 discovers The Touched, a race of humans infected by a disease that seems to devolve them into animal-like creatures." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -853,6 +981,38 @@ As SG-1 and Conner leave, Jamala stares at the Stargate, stunned at the sight be
 1. SG-1 travels to Avnil in "The First Commandment". What do they find there, and why does the mission matter?
 2. This episode forms part of Skirmish on Avnil. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1 is on a mission to retrieve SG-9, who have been declared MIA on Avnil." What causes this situation, and how is it resolved — or left open?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E05, "The First Commandment": SG-1 goes in search of the missing SG-9, but discovers that its leader has set himself up as a god on a planet of primitives. Setting: Abydos, Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. In the scene: Daniel Jackson, Jack O'Neill, Samantha Carter, Teal'c, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Iris, Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E05, "The First Commandment", on Abydos. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S01E05, "The First Commandment", on Abydos. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Abydos (Nano Banana Pro)
+
+Stylised illustrated map of Abydos, the world from Stargate SG-1 S01E05, "The First Commandment", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 27 · 07 · 15 · 32 · 12 · 30. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E05, "The First Commandment", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E05: The First Commandment, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Two members of SG-9 are running while being pursued by natives wielding spears and wearing imposing domed masks. One member of SG-9 is captured and shot by a soldier with a gun and then set on fire. (2) The rest of SG-1 is informed of Hanson's plan by Jamala. (3) As SG-1 and Conner leave, Jamala stares at the Stargate, stunned at the sight before him before the camera pans up to show the sky which is now orange. Slide 5, main characters: Daniel Jackson, Jack O'Neill, Samantha Carter, Teal'c. Slide 6, the world: Abydos. Themes and philosophy to draw out: False Gods. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Avnil in "The First Commandment". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish on Avnil. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 is on a mission to retrieve SG-9, who have been declared MIA on Avnil." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -992,6 +1152,38 @@ Lastly, Crystal-Charlie is brought back to the SGC, and he and the rest of his c
 2. The synopsis opens: "While searching a yellow desert planet, the SG-1 team finds a pit filled with broken blue crystals." What causes this situation, and how is it resolved — or left open?
 3. What is the central problem in "Cold Lazarus", and which character's choice decides how it ends?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E06, "Cold Lazarus": During an off-world assignment, Jack is struck down by energy from a blue crystal... which creates a duplicate of him that returns to Earth in Jack's place. Setting: P3X-562, the world SG-1 visits in this episode. In the scene: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Iris, Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E06, "Cold Lazarus", on P3X-562. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S01E06, "Cold Lazarus", on P3X-562. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of P3X-562 (Nano Banana Pro)
+
+Stylised illustrated map of P3X-562, the world from Stargate SG-1 S01E06, "Cold Lazarus", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: During an off-world assignment, Jack is struck down by energy from a blue crystal... which creates a duplicate of him that returns to Earth in Jack's place. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E06, "Cold Lazarus", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E06: Cold Lazarus, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) On an exploratory mission of P3X-562, SG-1 find a strange planet of bright-yellow sand dunes littered with smashed blue crystals. None appear to be intact. (2) Meanwhile, back at Stargate Command, Carter analyzes the smashed crystals they brought back, and she and Teal'c confirm that the damage was done by Goa'uld Staff weapons. (3) Lastly, Crystal-Charlie is brought back to the SGC, and he and the rest of his crystalline race are to be returned to his planet so that he won't die. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter. Slide 6, the world: P3X-562. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to P3X-562 in "Cold Lazarus". What do they find there, and why does the mission matter? 2. The synopsis opens: "While searching a yellow desert planet, the SG-1 team finds a pit filled with broken blue crystals." What causes this situation, and how is it resolved, or left open? 3. What is the central problem in "Cold Lazarus", and which character's choice decides how it ends? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -1124,6 +1316,38 @@ SG-1 return to where the Stargate was, and are greeted by Anteaus and Nafrayu, w
 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "After increased pressure to acquire advanced technology from their missions, SG-1 travel to the planet Gaia in order to capture a creature apparently capable of rendering itself invisible." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E07, "The Nox": SG-1 travels to a planet with a creature that possesses the power of invisibility, but run afoul of Apophis and meet the mysterious Nox. Setting: Gaia, the world SG-1 visits in this episode. In the scene: Apophis, Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E07, "The Nox", on Gaia. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Character study: Apophis (the antagonist) (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Apophis, a fictional character from Stargate SG-1: Apophis, the serpent god, first and most personal of SG-1's System Lord enemies, whose attack through the gate opens the series. Shown as they appear around the events of S01E07, "The Nox", on Gaia. Affiliation in the story: System Lords. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Map of Gaia (Nano Banana Pro)
+
+Stylised illustrated map of Gaia, the world from Stargate SG-1 S01E07, "The Nox", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: SG-1 travels to a planet with a creature that possesses the power of invisibility, but run afoul of Apophis and meet the mysterious Nox. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 09 · 19 · 26 · 17 · 22 · 05. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E07, "The Nox", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E07: The Nox, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) SG-1 travels to the planet Gaia in search of a being with the ability to appear and disappear at will; such abilities would give a great tactical advantage against the Goa'uld. (2) Teal'c offers Shak'l a chance to join them, but he refuses to believe that Apophis is a false god. He feigns an injury and attracts the attention of Lya, who he kills after stabbing Teal'c. (3) SG-1 return to where the Stargate was, and are greeted by Anteaus and Nafrayu, who wishes to bid them farewell. The Nox make the Stargate appear again, and promise to bury it once their guests leave. Slide 5, main characters: Apophis, Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter. Slide 6, the world: Gaia. Themes and philosophy to draw out: Non-Interference. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Gaia in "The Nox". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "After increased pressure to acquire advanced technology from their missions, SG-1 travel to the planet Gaia in order to capture a creature apparently capable of rendering itself invisible." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -1237,6 +1461,38 @@ The transmitter is discovered in the statue of Pelops, which O'Neill convinced t
 1. SG-1 travels to Argos in "Brief Candle". What do they find there, and why does the mission matter?
 2. The synopsis opens: "On a visit to Argos, SG-1 discover that a Goa'uld, Pelops, engineered the Argosian race to live for only 100 days." What causes this situation, and how is it resolved — or left open?
 3. What is the central problem in "Brief Candle", and which character's choice decides how it ends?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E08, "Brief Candle": After being greeted with open arms by the people of Argos, SG-1 discovers that not only do the Argosians suffer from rapid aging, but O'Neill has been somehow infected and will die in a few short days if they don't find a cure. Setting: Argos, the world SG-1 visits in this episode. In the scene: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E08, "Brief Candle", on Argos. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S01E08, "Brief Candle", on Argos. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Argos (Nano Banana Pro)
+
+Stylised illustrated map of Argos, the world from Stargate SG-1 S01E08, "Brief Candle", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: After being greeted with open arms by the people of Argos, SG-1 discovers that not only do the Argosians suffer from rapid aging, but O'Neill has been somehow infected and will die in a few short days if they don't find a cure. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E08, "Brief Candle", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E08: Brief Candle, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) SG-1 arrive at a beautiful planet, Argos, and immediately Dr. Daniel Jackson has to deliver a baby for two of its inhabitants, Alekos and Thetys. (2) Returning to Stargate Command, Carter and Dr. Janet Fraiser identify Nanites in O'Neill and the Argosians' blood which is responsible for making them grow old at this fast rate. (3) The transmitter is discovered in the statue of Pelops, which O'Neill convinced the Argosians to destroy earlier, and with the return of SG-1, the Nanites are stopped. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter. Slide 6, the world: Argos. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Argos in "Brief Candle". What do they find there, and why does the mission matter? 2. The synopsis opens: "On a visit to Argos, SG-1 discover that a Goa'uld, Pelops, engineered the Argosian race to live for only 100 days." What causes this situation, and how is it resolved, or left open? 3. What is the central problem in "Brief Candle", and which character's choice decides how it ends? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -1360,6 +1616,38 @@ Before SG-1 leaves the planet, they leave the Sagan Institute Box made of a spec
 1. What is the central problem in "Thor's Hammer", and which character's choice decides how it ends?
 2. What does "Thor's Hammer" change for the team or the galaxy — what is different afterwards?
 3. Which moment in "Thor's Hammer" best shows what this series is about, and why?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E09, "Thor's Hammer": Traveling to a planet quarantined by the Goa'uld, Jack and Teal'c are trapped in an underground labyrinth. Setting: Cimmeria, the world SG-1 visits in this episode. In the scene: Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, Teal'c, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E09, "Thor's Hammer", on Cimmeria. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S01E09, "Thor's Hammer", on Cimmeria. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Cimmeria (Nano Banana Pro)
+
+Stylised illustrated map of Cimmeria, the world from Stargate SG-1 S01E09, "Thor's Hammer", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: Traveling to a planet quarantined by the Goa'uld, Jack and Teal'c are trapped in an underground labyrinth. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 11 · 35 · 22 · 17 · 06 · 26. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E09, "Thor's Hammer", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E09: Thor's Hammer, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Through examining and comparing Norse mythology to that of the Egyptians, Dr. (2) Inside the Labyrinth, O'Neill and Teal'c realize that they are not alone in the cave. (3) Before SG-1 leaves the planet, they leave the Sagan Institute Box made of a special alloy for Kendra to give to Thor if he ever returns to the planet, in hopes that they will be able to make contact with him at some point in the future. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, Teal'c. Slide 6, the world: Cimmeria. Story arcs to draw out: Daniel and Sha're, The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Thor's Hammer", and which character's choice decides how it ends? 2. What does "Thor's Hammer" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Thor's Hammer" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -1494,6 +1782,38 @@ After this, Catherine and Ernest finally share an emotional embrace with Jack an
 2. This episode forms part of Rescue of Ernest Littlefield. What leads into it, and what has changed by the end?
 3. What is the central problem in "The Torment of Tantalus", and which character's choice decides how it ends?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E10, "The Torment of Tantalus": Daniel discovers that there was a previous Stargate explorer, Dr. Ernest Littlefield, who went through the Gate in 1945. But he never returned, so SG-1 sets out to recover him. Setting: Abydos, Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. In the scene: Catherine Langford, Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E10, "The Torment of Tantalus", on Abydos. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Asgard (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Asgard, from Stargate SG-1: Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty. Shown as they appear around the events of S01E10, "The Torment of Tantalus", on Abydos. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Abydos (Nano Banana Pro)
+
+Stylised illustrated map of Abydos, the world from Stargate SG-1 S01E10, "The Torment of Tantalus", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 27 · 07 · 15 · 32 · 12 · 30. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E10, "The Torment of Tantalus", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E10: The Torment of Tantalus, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) In 1945, a group of scientists are busy Trying to make the Stargate work. (2) Carter discovers that the Dial Home Device is broken, and hence they are stranded. (3) After this, Catherine and Ernest finally share an emotional embrace with Jack and Daniel looking on. Slide 5, main characters: Catherine Langford, Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter. Slide 6, the world: Abydos. Themes and philosophy to draw out: Knowledge and Power. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Abydos in "The Torment of Tantalus". What do they find there, and why does the mission matter? 2. This episode forms part of Rescue of Ernest Littlefield. What leads into it, and what has changed by the end? 3. What is the central problem in "The Torment of Tantalus", and which character's choice decides how it ends? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -1622,6 +1942,38 @@ After a brief reconciliation, Drey'auc leaves with Rya'c, and Bra'tac takes them
 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "In order to learn more about Goa'uld symbiotes, SG-1 returns to Chulak to retrieve one." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E11, "Bloodlines": Teal'c reveals that he has a son who is due to receive a Goa'uld larva, and asks the team to help him save his child. Setting: Chulak, Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement. In the scene: Apophis, Bra'tac, Daniel Jackson, George Hammond, Jack O'Neill, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E11, "Bloodlines", on Chulak. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Character study: Apophis (the antagonist) (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Apophis, a fictional character from Stargate SG-1: Apophis, the serpent god, first and most personal of SG-1's System Lord enemies, whose attack through the gate opens the series. Shown as they appear around the events of S01E11, "Bloodlines", on Chulak. Affiliation in the story: System Lords. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Map of Chulak (Nano Banana Pro)
+
+Stylised illustrated map of Chulak, the world from Stargate SG-1 S01E11, "Bloodlines", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 09 · 02 · 23 · 15 · 37 · 20. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E11, "Bloodlines", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E11: Bloodlines, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) After an experiment to remove Teal'c's symbiote and maintain his body with drugs fails, he reluctantly asks Major General George S. Hammond and the others for assistance. (2) fights the priest. Teal'c interrupts the implantation ceremony, the prim'ta, and rescues his son. (3) After a brief reconciliation, Drey'auc leaves with Rya'c, and Bra'tac takes them to the Gate, pretending he has taken SG-1 prisoner. Slide 5, main characters: Apophis, Bra'tac, Daniel Jackson, George Hammond, Jack O'Neill. Slide 6, the world: Chulak. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Chulak in "Bloodlines". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "In order to learn more about Goa'uld symbiotes, SG-1 returns to Chulak to retrieve one." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -1734,6 +2086,38 @@ Jackson has agreed to undergo the memory-retrieval technique, and reveals that t
 1. SG-1 travels to Abydos in "Fire and Water". What do they find there, and why does the mission matter?
 2. This episode forms part of Skirmish on Oannes. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1 returns to Earth, convinced that Dr." What causes this situation, and how is it resolved — or left open?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E12, "Fire and Water": After an expedition to the planet Oannes, Jack, Teal'c and Sam return... to reveal that Daniel died on the mission. Setting: Abydos, Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. In the scene: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Iris, Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E12, "Fire and Water", on Abydos. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S01E12, "Fire and Water", on Abydos. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Abydos (Nano Banana Pro)
+
+Stylised illustrated map of Abydos, the world from Stargate SG-1 S01E12, "Fire and Water", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 27 · 07 · 15 · 32 · 12 · 30. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E12, "Fire and Water", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E12: Fire and Water, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Colonel Jack O'Neill, Captain Samantha Carter and Teal'c of Chulak return prematurely from their mission to Oannes, completely drenched and agitated, reporting that Dr. Daniel Jackson is dead. (2) On Earth, all members of SG-1 can't stop thinking about Jackson's apparent death and especially O'Neill reacts very angrily as he dwells on it. He is considering retiring. (3) Jackson has agreed to undergo the memory-retrieval technique, and reveals that the alien is an Ohnes, and that the Goa'uld Belus killed Omoroca. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter. Slide 6, the world: Abydos. Themes and philosophy to draw out: Reality and Perception. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Abydos in "Fire and Water". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish on Oannes. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 returns to Earth, convinced that Dr." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -1873,6 +2257,38 @@ She dials the Stargate to Chulak and leaves. The second she leaves Earth, all th
 1. What is the central problem in "Hathor", and which character's choice decides how it ends?
 2. What does "Hathor" change for the team or the galaxy — what is different afterwards?
 3. Which moment in "Hathor" best shows what this series is about, and why?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E13, "Hathor": The ancient Egyptian goddess and Goa'uld, Hathor, is awakened and immediately takes over SGC and all of its men. Setting: Abydos, Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. In the scene: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Sarcophagus, Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E13, "Hathor", on Abydos. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S01E13, "Hathor", on Abydos. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Abydos (Nano Banana Pro)
+
+Stylised illustrated map of Abydos, the world from Stargate SG-1 S01E13, "Hathor", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 27 · 07 · 15 · 32 · 12 · 30. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E13, "Hathor", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E13: Hathor, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) kills the archaeologists after realizing they aren't Goa'uld. In Mexico, archaeologists Dr. Kleinhouse and Dr. Cole investigate a Mayan pyramid, which houses an ancient tomb. (2) In an armory, Carter, Fraiser and the females of the SGC arm themselves in order to kill Hathor. They are interrupted by Teal'c, who believe him to be under Hathor's control. (3) She dials the Stargate to Chulak and leaves. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter. Slide 6, the world: Abydos. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Hathor", and which character's choice decides how it ends? 2. What does "Hathor" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Hathor" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -2026,6 +2442,38 @@ The episode closes with Daniel, Carter, and Teal'c walking through a park with C
 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1 arrives on the planet Hanka and learns that everyone, natives and Stargate Command personnel alike, has died from a mysterious disease." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E14, "Singularity": SG-1 rescues a little girl, Cassandra, but it soon turns out she is a pawn in a scheme to destroy Earth's Stargate. Setting: Hanka, the world SG-1 visits in this episode. In the scene: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Iris, Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E14, "Singularity", on Hanka. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S01E14, "Singularity", on Hanka. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Hanka (Nano Banana Pro)
+
+Stylised illustrated map of Hanka, the world from Stargate SG-1 S01E14, "Singularity", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: SG-1 rescues a little girl, Cassandra, but it soon turns out she is a pawn in a scheme to destroy Earth's Stargate. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 21 · 13 · 26 · 17 · 05 · 37. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E14, "Singularity", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E14: Singularity, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) SG-1 is leaving Stargate Command through the Stargate, traveling to a planet called Hanka, where SG-7 has established the Douglas Mclean Memorial Observatory, which SG-1 is now visiting in hope of seeing a black hole. (2) Back on Hanka, Teal'c tries to understand what exactly a black hole is. O'Neill attempts to explain, describing it as a “really big thing,” or a “massive hole” that is “out there.” (3) The episode closes with Daniel, Carter, and Teal'c walking through a park with Cassandra. O'Neill approaches, carrying a dog (a shiba inu). Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter. Slide 6, the world: Hanka. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Hanka in "Singularity". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 arrives on the planet Hanka and learns that everyone, natives and Stargate Command personnel alike, has died from a mysterious disease." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -2132,6 +2580,38 @@ The next day, before the execution, the planet is again attacked by Apophis. Tea
 1. What is the central problem in "Cor-ai", and which character's choice decides how it ends?
 2. What does "Cor-ai" change for the team or the galaxy — what is different afterwards?
 3. Which moment in "Cor-ai" best shows what this series is about, and why?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E15, "Cor-ai": Teal'c is put on trial by the inhabitants of a planet where he and the Goa'uld collected humans from the planet. If he is found guilty, he will be executed. Setting: Cartago, the world SG-1 visits in this episode. In the scene: Apophis, Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E15, "Cor-ai", on Cartago. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Character study: Apophis (the antagonist) (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Apophis, a fictional character from Stargate SG-1: Apophis, the serpent god, first and most personal of SG-1's System Lord enemies, whose attack through the gate opens the series. Shown as they appear around the events of S01E15, "Cor-ai", on Cartago. Affiliation in the story: System Lords. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Map of Cartago (Nano Banana Pro)
+
+Stylised illustrated map of Cartago, the world from Stargate SG-1 S01E15, "Cor-ai", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: Teal'c is put on trial by the inhabitants of a planet where he and the Goa'uld collected humans from the planet. If he is found guilty, he will be executed. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E15, "Cor-ai", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E15: Cor-ai, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) SG-1 arrives on a grassy, mountainous planet and ventures forth into what looks like the central building to a village. Shortly after entering, they are surrounded by villagers with crossbows. (2) While talking with the rest of SG-1, Teal'c reveals the reason for killing Himilco. The villagers on the planet had no defenses from the Goa'uld, so they always ran to nearby caves to hide from them. (3) The next day, before the execution, the planet is again attacked by Apophis. Slide 5, main characters: Apophis, Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter. Slide 6, the world: Cartago. Themes and philosophy to draw out: Cultural Relativism, Justice and Vengeance. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Cor-ai", and which character's choice decides how it ends? 2. What does "Cor-ai" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Cor-ai" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -2246,6 +2726,38 @@ Maybourne intervenes and says that if Dr. Jackson allows them to leave, he will 
 2. This episode forms part of Rescue of the Tollan. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1 rescues a group of technologically advanced Humans, the Tollans, whom they find near death on a volcanically unstable planet." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E16, "Enigma": SG-1 rescues a group of survivors from a dying planet, but finds that it must deal with its own people when military intelligence wants access to their advanced technology. Setting: Gaia, the world SG-1 visits in this episode. In the scene: Daniel Jackson, George Hammond, Harry Maybourne, Jack O'Neill, Janet Fraiser, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Iris, Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E16, "Enigma", on Gaia. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Character study: Harry Maybourne (the antagonist) (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Harry Maybourne, a fictional character from Stargate SG-1: Colonel Harry Maybourne of the NID: schemer, blackmailer, and eventual exile, who somehow keeps being useful to SG-1. Shown as they appear around the events of S01E16, "Enigma", on Gaia. Affiliation in the story: NID. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Map of Gaia (Nano Banana Pro)
+
+Stylised illustrated map of Gaia, the world from Stargate SG-1 S01E16, "Enigma", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: SG-1 rescues a group of survivors from a dying planet, but finds that it must deal with its own people when military intelligence wants access to their advanced technology. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 09 · 19 · 26 · 17 · 22 · 05. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E16, "Enigma", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E16: Enigma, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) SG-1 reaches a planet which is at the brink of destruction, something which happened only recently. (2) Daniel Jackson and Omoc contact the Nox. Because SG-1 and Major General George S. Hammond are unhappy about how Maybourne is treating the Tollan, they decide to help Omoc and his people through Dr. (3) Maybourne intervenes and says that if Dr. Slide 5, main characters: Daniel Jackson, George Hammond, Harry Maybourne, Jack O'Neill, Janet Fraiser. Slide 6, the world: Gaia. Themes and philosophy to draw out: Non-Interference. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Tollan in "Enigma". What do they find there, and why does the mission matter? 2. This episode forms part of Rescue of the Tollan. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 rescues a group of technologically advanced Humans, the Tollans, whom they find near death on a volcanically unstable planet." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -2358,6 +2870,38 @@ Back in the cave, O'Neill and Carter have fallen unconscious, only to be re-awak
 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "After fleeing from a planet full of Jaffa, a mysterious power surge from the Stargate separates Dr." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E17, "Solitudes": During a Stargate malfunction, Jack and Sam are redirected to an icy planet where they face a frozen death unless Stargate Command can determine their location. Setting: P4A-771, the world SG-1 visits in this episode. In the scene: Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, Teal'c, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Iris, Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E17, "Solitudes", on P4A-771. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S01E17, "Solitudes", on P4A-771. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of P4A-771 (Nano Banana Pro)
+
+Stylised illustrated map of P4A-771, the world from Stargate SG-1 S01E17, "Solitudes", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: During a Stargate malfunction, Jack and Sam are redirected to an icy planet where they face a frozen death unless Stargate Command can determine their location. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E17, "Solitudes", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E17: Solitudes, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Just as Stargate Command has an unscheduled activation and receive a GDO signal, Dr. Daniel Jackson and Teal'c come flying through the Stargate. (2) attempts to dial Earth. Meanwhile, in the icy cave, Carter finds the gate's Dial Home Device embedded in ice, and starts to dig for it. (3) Back in the cave, O'Neill and Carter have fallen unconscious, only to be re-awakened to the sight of SGC members, who rescue Carter and O'Neill and give them immediate medical attention. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, Teal'c. Slide 6, the world: P4A-771. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to P4A-771 in "Solitudes". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "After fleeing from a planet full of Jaffa, a mysterious power surge from the Stargate separates Dr." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -2463,6 +3007,38 @@ After a small period of confusion between the real and robot SG-1 team, the robo
 1. SG-1 travels to Altair in "Tin Man". What do they find there, and why does the mission matter?
 2. This episode forms part of Skirmish on Altair. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1 arrive on the seemingly-abandoned planet of Altair and are soon knocked out." What causes this situation, and how is it resolved — or left open?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E18, "Tin Man": SG-1 arrives on P3X-989 and is knocked unconscious, they wake up and return to Earth only to find that they are robots. Setting: Altair, the world SG-1 visits in this episode. In the scene: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E18, "Tin Man", on Altair. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S01E18, "Tin Man", on Altair. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Altair (Nano Banana Pro)
+
+Stylised illustrated map of Altair, the world from Stargate SG-1 S01E18, "Tin Man", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: SG-1 arrives on P3X-989 and is knocked unconscious, they wake up and return to Earth only to find that they are robots. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 29 · 08 · 18 · 22 · 04 · 25. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E18, "Tin Man", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E18: Tin Man, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) SG-1 arrives on P3X-989 and finds themselves in a huge complex and are, moments later, knocked unconscious by a mysterious light. (2) Harlan himself is in fact also an android, the last member of an extinct race called the Altairan that was programmed to keep the giant facility on P3X-989 running. (3) After a small period of confusion between the real and robot SG-1 team, the robot team decides to stay with Harlan and bury the Stargate while the real SG-1 team returns home, despite the hesitancy of the robot Jack O'Neill, who naturally sees himself as human even though he knows he is not. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter. Slide 6, the world: Altair. Themes and philosophy to draw out: Identity and Personhood. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Altair in "Tin Man". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish on Altair. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 arrive on the seemingly-abandoned planet of Altair and are soon knocked out." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -2609,6 +3185,38 @@ As they prepare to take Daniel back to the SGC, Daniel suddenly awakens and fran
 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. What is the central problem in "There But for the Grace of God", and which character's choice decides how it ends?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E19, "There But for the Grace of God": While investigating P3R-233, Daniel stumbles across a device that projects him into a parallel dimension. The parallel SGC (known as the SGA) must somehow dial out of their Stargate and get Daniel back to the planet so he can return to "his" universe. Setting: Abydos, Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. In the scene: Catherine Langford, Daniel Jackson, Jack O'Neill, Samantha Carter, Teal'c, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Iris. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E19, "There But for the Grace of God", on Abydos. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S01E19, "There But for the Grace of God", on Abydos. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Abydos (Nano Banana Pro)
+
+Stylised illustrated map of Abydos, the world from Stargate SG-1 S01E19, "There But for the Grace of God", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 27 · 07 · 15 · 32 · 12 · 30. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E19, "There But for the Grace of God", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E19: There But for the Grace of God, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) SG-1 is exploring an alien complex on the planet P3R-233. (2) Before O'Neill confronts Teal'c, Carter fondly embraces him. Catherine remarks to a confused Daniel, "I take it they're not engaged in your reality." (3) As they prepare to take Daniel back to the SGC, Daniel suddenly awakens and frantically tells his team that they're all in very big trouble before remarking that "They are coming." Slide 5, main characters: Catherine Langford, Daniel Jackson, Jack O'Neill, Samantha Carter, Teal'c. Slide 6, the world: Abydos. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Abydos in "There But for the Grace of God". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. What is the central problem in "There But for the Grace of God", and which character's choice decides how it ends? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -2721,6 +3329,38 @@ TO BE CONTINUED...
 1. SG-1 travels to Argos in "Politics". What do they find there, and why does the mission matter?
 2. This episode forms part of Senate Expense Review. What leads into it, and what has changed by the end?
 3. The synopsis opens: "After experiencing a Goa'uld invasion in an alternate reality, Dr." What causes this situation, and how is it resolved — or left open?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E20, "Politics": The Stargate program faces an immediate threat,, from Senator Kinsey, a man who sees the program as wasteful. Even Daniel's desperate warning of an imminent attack won't sway the Senator, who is determined to bury the gate and put the program out of business. Setting: Argos, the world SG-1 visits in this episode. In the scene: Daniel Jackson, George Hammond, Jack O'Neill, Robert Kinsey, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E20, "Politics", on Argos. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Character study: Robert Kinsey (the antagonist) (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Robert Kinsey, a fictional character from Stargate SG-1: Senator (later Vice President) Robert Kinsey, the Stargate program's most persistent political enemy, convinced it should be under his control or shut down. Shown as they appear around the events of S01E20, "Politics", on Argos. Affiliation in the story: Earth Politics. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Map of Argos (Nano Banana Pro)
+
+Stylised illustrated map of Argos, the world from Stargate SG-1 S01E20, "Politics", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: The Stargate program faces an immediate threat,, from Senator Kinsey, a man who sees the program as wasteful. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E20, "Politics", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E20: Politics, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) attempts to convince SG-1. SG-1 returns to Earth after a mission to P3R-233 and Dr. (2) After Senator Kinsey and his staff leave, Samuels apologizes but Hammond orders him to leave. (3) TO BE CONTINUED... Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Robert Kinsey, Samantha Carter. Slide 6, the world: Argos. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Argos in "Politics". What do they find there, and why does the mission matter? 2. This episode forms part of Senate Expense Review. What leads into it, and what has changed by the end? 3. The synopsis opens: "After experiencing a Goa'uld invasion in an alternate reality, Dr." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -2856,6 +3496,38 @@ TO BE CONTINUED...
 1. SG-1 travels to Abydos in "Within the Serpent's Grasp". What do they find there, and why does the mission matter?
 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "The Stargate Program is shut down after Senator Robert Kinsey's visit, but SG-1 still plans to stop the Goa'uld invasion." What causes this situation, and how is it resolved — or left open?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S01E21, "Within the Serpent's Grasp": With the Stargate being shut down, SG-1 decide to take one last trip through the 'gate to stop the Goa'uld attack that is imminent. Setting: Abydos, Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. In the scene: Apophis, Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD). Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S01E21, "Within the Serpent's Grasp", on Abydos. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Character study: Apophis (the antagonist) (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Apophis, a fictional character from Stargate SG-1: Apophis, the serpent god, first and most personal of SG-1's System Lord enemies, whose attack through the gate opens the series. Shown as they appear around the events of S01E21, "Within the Serpent's Grasp", on Abydos. Affiliation in the story: System Lords. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Map of Abydos (Nano Banana Pro)
+
+Stylised illustrated map of Abydos, the world from Stargate SG-1 S01E21, "Within the Serpent's Grasp", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 27 · 07 · 15 · 32 · 12 · 30. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S01E21, "Within the Serpent's Grasp", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S01E21: Within the Serpent's Grasp, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Senator Robert Kinsey has shut down the Stargate program. Major General George S. Hammond went to him twice, and the second time he was thrown out of Kinsey's office. (2) Sneaking back into the cargo room, they watch a large meeting in which they overhear Apophis state that they are getting closer to Earth before unveiling his son, Klorel, who is inhabiting Skaara, the leader of this ship until Apophis rejoins them. (3) TO BE CONTINUED... Slide 5, main characters: Apophis, Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter. Slide 6, the world: Abydos. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Abydos in "Within the Serpent's Grasp". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "The Stargate Program is shut down after Senator Robert Kinsey's visit, but SG-1 still plans to stop the Goa'uld invasion." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
