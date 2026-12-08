@@ -9,6 +9,8 @@ import { fileURLToPath } from 'node:url';
 import { buildAiPrompts, assemblePromptInput, cleanPlotParagraphs } from '../src/lib/prompts.mjs';
 import { buildExplainedPlot } from '../src/lib/explained.mjs';
 import { buildActorForms, annotateActors, annotateActorsGroup } from '../src/lib/actors.mjs';
+import { tagEpisode } from '../src/lib/sidelines.mjs';
+import sidelinesData from '../src/data/sidelines.json' with { type: 'json' };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const fails = [];
@@ -245,6 +247,45 @@ try {
   console.log(`Actor names: cast data gives annotation forms for ${covered} of ${exp.episodes.length} episodes; S01E01 Parts 1 and 6 spot checks ${missing1.length + missing6.length === 0 ? 'pass' : 'FAILED'}.`);
 } catch (e) {
   warns.push(`moments/actor validation failed: ${e.message}`);
+}
+
+// ---- Sidelines coverage ----
+try {
+  const defsS = sidelinesData.sidelines;
+  const perS = new Map();
+  const libByNameS = new Map((exp.library || []).map((l) => [l.name, l]));
+  const libBySlugS = new Map((exp.library || []).map((l) => [l.slug, l]));
+  let epsTagged = 0;
+  const fmByCodeS = new Map();
+  {
+    const epDir = path.join(root, 'src', 'content', 'episodes');
+    for (const name of readdirSync(epDir)) {
+      if (!name.endsWith('.md')) continue;
+      const text = readFileSync(path.join(epDir, name), 'utf8');
+      const end = text.indexOf('\n---', 3);
+      const data = {};
+      for (const line of text.slice(3, end).trim().split('\n')) {
+        const idx = line.indexOf(':');
+        if (idx === -1) continue;
+        const key = line.slice(0, idx).trim();
+        const raw = line.slice(idx + 1).trim();
+        try { data[key] = JSON.parse(raw); } catch { data[key] = raw; }
+      }
+      if (data.code) fmByCodeS.set(data.code, data);
+    }
+  }
+  for (const ep of exp.episodes) {
+    const fm = fmByCodeS.get(ep.code) || {};
+    const input = assemblePromptInput({ fm, ep, questions: questions[ep.code] || [], libByName: libByNameS, libBySlug: libBySlugS, countsBySlug: new Map(), context: 'sheet' });
+    const tags = tagEpisode({ plotParagraphs: input.plotParagraphs, summary: ep.summary || '', races: fm.races || [] }, defsS);
+    if (tags.length) epsTagged++;
+    for (const t of tags) perS.set(t.id, (perS.get(t.id) || 0) + 1);
+  }
+  const parts = defsS.map((d) => `${d.id} ${perS.get(d.id) || 0}`);
+  const thin = defsS.filter((d) => (perS.get(d.id) || 0) < 5).map((d) => d.id);
+  console.log(`Sidelines: ${epsTagged} of ${exp.episodes.length} episodes carry at least one rule based tag (${parts.join(', ')}). Manual moment tags add more on episode pages.${thin.length ? ` Thin coverage: ${thin.join(', ')}.` : ''}`);
+} catch (e) {
+  warns.push(`sidelines validation failed: ${e.message}`);
 }
 
 // ---- Goa'uld language coverage ----

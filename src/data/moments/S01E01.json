@@ -45,6 +45,28 @@
       "note": "Flagged by Phil at about 19:30 as another key part. As the gate dials Abydos, O'Neill explains the tissue box: Daniel Jackson has allergies, so a box of tissues tells him the message is from Jack and can be trusted. The gate engages around the flag point and the box goes through.",
       "source": "Flagged by Phil while watching (about 19:30, no description given); beat identified from the subtitle file: the allergy explanation runs 19:18 to 19:24, the dialling whir is at 19:30 and chevron seven locks at 19:47.",
       "philFlag": true
+    },
+    {
+      "para": 26,
+      "time": 1231,
+      "timeBasis": "subtitle",
+      "kind": "line",
+      "speaker": "Bert Samuels",
+      "quote": "What if the aliens get it?",
+      "note": "Flagged by Phil at about 20:31: they are waiting. The tissue box is through the gate and now the gate room holds its breath. O'Neill says it plainly at 20:27: \"Now we wait. If Daniel's still around, he'll know what the message means.\" Samuels asks the fear out loud: what if the aliens get it instead? The waiting is the beat: everything now depends on whether Daniel Jackson is still alive on Abydos and understands the message.",
+      "source": "Flagged by Phil while watching (about 20:31, 'they are waiting'); identified from the subtitle file: 'Now we wait' at 20:27, Samuels' line at 20:31, during the wait for the tissue box to return from Abydos.",
+      "philFlag": true
+    },
+    {
+      "para": 27,
+      "time": 1493,
+      "timeBasis": "subtitle",
+      "kind": "character",
+      "speaker": "Samantha Carter",
+      "sideline": "gender-military",
+      "note": "This sets up Carter: a captain who has studied the gate for two years, walks into a room of men who assumed Carter was a man ('She is transferring from the Pentagon', 22:58), and refuses to be diminished. Her line at 24:53: 'Just because my reproductive organs are on the inside instead of the outside doesn't mean I can't handle whatever you can handle.' Phil flagged this beat: he loves that she shows up the men, and it starts the sideline of Carter as a woman in a man's service.",
+      "source": "Flagged by Phil while watching S01E01; line and times from the subtitle file (entrance exchange from 22:44, the reproductive organs line at 24:53 to 24:57).",
+      "philFlag": true
     }
   ]
 }

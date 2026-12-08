@@ -1,0 +1,55 @@
+---
+import Base from '../../layouts/Base.astro';
+import sidelinesData from '../../data/sidelines.json';
+import { tagEpisode } from '../../lib/sidelines.mjs';
+import { cleanPlotParagraphs } from '../../lib/prompts.mjs';
+import { exportByCode } from '../../lib/companion';
+import { getCollection } from 'astro:content';
+
+export function getStaticPaths() {
+  const defs: any[] = (sidelinesData as any).sidelines || [];
+  return defs.map((d: any) => ({ params: { id: d.id }, props: { def: d } }));
+}
+
+const { def } = Astro.props as any;
+const episodes = (await getCollection('episodes')).sort(
+  (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
+);
+const momentModules = import.meta.glob('../../data/moments/*.json', { eager: true, import: 'default' }) as Record<string, any>;
+const momentsByCode = new Map<string, any[]>();
+for (const m of Object.values(momentModules)) {
+  if (m && m.code) momentsByCode.set(m.code, m.moments || []);
+}
+const rows: any[] = [];
+for (const e of episodes) {
+  const exp: any = exportByCode.get(e.data.code);
+  if (!exp) continue;
+  const tags = tagEpisode({
+    plotParagraphs: cleanPlotParagraphs(exp.longPlot),
+    summary: exp.summary || '',
+    races: e.data.races || [],
+    manualTags: (momentsByCode.get(e.data.code) || []).filter((m: any) => m.sideline).map((m: any) => ({ id: m.sideline, note: m.note, para: m.para })),
+  }, [(sidelinesData as any).sidelines.find((x: any) => x.id === def.id)]);
+  const tag = tags.find((t: any) => t.id === def.id);
+  if (tag) rows.push({ code: e.data.code, title: e.data.title, note: tag.note });
+}
+---
+
+<Base title={`${def.title}: Sidelines`}>
+  <p class="meta"><a href="/sidelines/">All sidelines</a></p>
+  <h1>{def.title}</h1>
+  <p>{def.description}</p>
+  <p class="meta">{rows.length} episodes tagged, in series order. Each note describes only that episode's own treatment of the thread.</p>
+  <ol class="sideline-rows">
+    {rows.map((r: any) => (
+      <li>
+        <a href={`/episodes/${r.code.toLowerCase()}/`}>{r.code}: {r.title}</a>
+        <p>{r.note}</p>
+      </li>
+    ))}
+  </ol>
+  <style>
+    .sideline-rows { display: grid; gap: 0.8rem; padding-left: 1.2rem; }
+    .sideline-rows p { margin: 0.25rem 0 0; }
+  </style>
+</Base>

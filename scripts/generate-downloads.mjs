@@ -16,6 +16,8 @@ import { buildAiPrompts, assemblePromptInput, cleanPlotParagraphs } from '../src
 import { buildExplainedPlot } from '../src/lib/explained.mjs';
 import { computeTimings, fmtClock } from '../src/lib/timings.mjs';
 import { buildActorForms, annotateActors, annotateActorsGroup, speakerWithActor } from '../src/lib/actors.mjs';
+import { tagEpisode } from '../src/lib/sidelines.mjs';
+import sidelinesData from '../src/data/sidelines.json' with { type: 'json' };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const transcripts = JSON.parse(readFileSync(path.join(root, 'src/data/transcripts.json'), 'utf8'));
@@ -231,6 +233,21 @@ function episodeSheet(ep, level, standalone) {
     }
   }
   if (quoteLines.length > 0) out.push(`${S} Quotes`, '', ...quoteLines);
+
+  // Sidelines in this episode.
+  {
+    const tags = tagEpisode({
+      plotParagraphs: cleanPlotParagraphs(ep.longPlot),
+      summary: fm.summary || '',
+      races: fm.races || [],
+      manualTags: sheetMoments.filter((m) => m.sideline).map((m) => ({ id: m.sideline, note: m.note, para: m.para })),
+    }, sidelinesData.sidelines);
+    if (tags.length) {
+      out.push(`${S} Sidelines in this episode`, '');
+      const byId = new Map(sidelinesData.sidelines.map((d) => [d.id, d]));
+      for (const t of tags) out.push(`- **${byId.get(t.id)?.title}:** ${t.note}`, '');
+    }
+  }
 
   const goa = goauldByCode.get(ep.code);
   if (goa) {
