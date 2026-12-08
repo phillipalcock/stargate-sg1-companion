@@ -13,6 +13,44 @@ Source data exported 8 December 2026. Take this file and study it in any notes o
 
 An interstellar teleportation device known as a Stargate, found in Egypt in 1928, leads to a planet with humans resembling ancient Egyptians who worship the god Ra. In 1994 the Egyptologist Daniel Jackson decodes the device, and Colonel Jack O'Neil leads the first team through it to the desert world of Abydos. This is the 1994 film that starts the whole story, one year before Children of the Gods.
 
+## Before you watch
+
+Everything here is safe to read first: the catch-up uses only earlier episodes, and nothing in this briefing gives away what happens in this one.
+
+**The cold open.** In Giza, Egypt, in 1928, an archaeological dig led by Professor Paul Langford discovers an artifact under coverstones: a large metal ring with symbols all along its edge and nine chevrons. His young daughter Catherine (Viveca Lindfors) acquires an amulet from the dig, a gold medallion bearing the Eye of Ra.
+
+- **Catherine Langford (Viveca Lindfors)**: Introduced here, before the series.
+- **Daniel Jackson (James Spader)**: Introduced here, before the series.
+
+**What to watch for**
+
+- What has been found in this opening, and what does it mean?
+
+**What you need to know**
+
+Nothing comes before this film. It is where the whole story starts, and the series builds on everything it sets up.
+
+**One to watch**
+
+- One to watch for the series: Daniel Jackson (James Spader) appears in 182 episodes of SG-1 after this film.
+- One to watch for the series: Jack O'Neill (Richard Dean Anderson) appears in 166 episodes of SG-1 after this film.
+- One to watch for the series: Skaara (Alexis Cruz) appears in 6 episodes of SG-1 after this film.
+The film that started it all: it took 196.6 million dollars worldwide on a 55 million dollar budget, and launched a ten season television series (Wikipedia figures, via the film's trivia).
+
+**Going in: what they want**
+
+- **Daniel Jackson (James Spader):** Jackson travels to the Air Force installation in Colorado, built inside a former nuclear missile silo at Creek Mountain.
+
+Drawn from the episode's premise and opening, not from how it ends.
+
+**The music**
+
+**Score by David Arnold.**
+
+Arnold's film score was released on CD by Milan Records in 1994, and its main theme became the musical signature of the whole franchise.
+
+Source: Discogs, David Arnold discography; Wikipedia, Stargate SG-1. The full story is on the Music page of the site.
+
 ## Plot
 
 Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
