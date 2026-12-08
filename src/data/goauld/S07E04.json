@@ -1,0 +1,94 @@
+{
+  "checked": true,
+  "code": "S07E04",
+  "lines": [
+    {
+      "chunk": 2,
+      "note": "Teal'c answers O'Neill's question about what Jaffa children are taught. Daniel translates the word as 'Death' straight after, and Teal'c explains that Jaffa use one word for death and weakness.",
+      "para": 5,
+      "source": "The episode itself: Daniel Jackson translates the word immediately, and Teal'c explains it",
+      "speaker": "Teal'c",
+      "text": "Kek!",
+      "time": 1064,
+      "timeBasis": "guide",
+      "translatedInEpisode": true,
+      "translation": "Death"
+    },
+    {
+      "chunk": 2,
+      "note": "The camp commander on Erebus dismisses a group of worn out prisoners, who are then lined up for execution. The language page lists 'Kel shak' as 'What is going on', but the transcript spells the second word 'kel-shak', hyphenated, and pairs it with 'Kek' (weakness, dead), so the phrase as transcribed has no matching entry and is recorded without a translation. The English sentence that follows it is part of the same transcript line.",
+      "para": 7,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "speaker": "Albino Jaffa",
+      "text": "Kek kel-shak. You're through!",
+      "time": 1571,
+      "timeBasis": "guide",
+      "translatedInEpisode": false,
+      "translation": null
+    },
+    {
+      "chunk": 2,
+      "note": "Shouted by the camp commander as the prisoners are lined up. The words are 'kree' (attention) and 'ka' (no), both in the language page dictionary, but no entry covers the phrase as spoken, so no translation is given.",
+      "para": 7,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "speaker": "Albino Jaffa",
+      "text": "Kree ka!",
+      "time": 1571,
+      "timeBasis": "guide",
+      "translatedInEpisode": false,
+      "translation": null
+    },
+    {
+      "chunk": 2,
+      "note": "Shouted by the camp commander as a prisoner tries to escape and is killed.",
+      "para": 7,
+      "source": "Stargate Wiki Goa'uld language page, entry: Kree",
+      "speaker": "Albino Jaffa",
+      "text": "Kree!",
+      "time": 1571,
+      "timeBasis": "guide",
+      "translatedInEpisode": false,
+      "translation": "Attention!"
+    },
+    {
+      "chunk": 2,
+      "note": "The commander's one word order as the remaining prisoners are executed. The dictionary entry for 'Kek' covers kill, dead and weakness; in this scene it is spoken as the order to kill.",
+      "para": 7,
+      "source": "Stargate Wiki Goa'uld language page, entry: Kek",
+      "speaker": "Albino Jaffa",
+      "text": "Kek.",
+      "time": 1571,
+      "timeBasis": "guide",
+      "translatedInEpisode": false,
+      "translation": "Kill"
+    },
+    {
+      "chunk": 3,
+      "note": "Bra'tac greets Teal'c in the prisoners' tent at night, when Teal'c and Rak'nor sneak in to reach him.",
+      "para": 11,
+      "source": "Stargate Wiki Goa'uld language page, entry: Tek'ma'te",
+      "speaker": "Bra'tac",
+      "text": "Tek'ma'te.",
+      "time": 2471,
+      "timeBasis": "guide",
+      "translatedInEpisode": false,
+      "translation": "Friend (a greeting of respect)"
+    },
+    {
+      "chunk": 3,
+      "note": "Rak'nor returns the greeting to Bra'tac in the same scene. Only the first word is Goa'uld; the rest of the line is the English form of address as the transcript gives it.",
+      "para": 11,
+      "source": "Stargate Wiki Goa'uld language page, entry: Tek'ma'te",
+      "speaker": "Rak'nor",
+      "text": "Tek'ma'te, Master Bra'tac.",
+      "time": 2471,
+      "timeBasis": "guide",
+      "translatedInEpisode": false,
+      "translation": "Friend, Master Bra'tac (a greeting of respect)"
+    }
+  ],
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Orpheus/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Kek, Kel shak, Kree, Ka and Tek'ma'te)"
+  ]
+}
