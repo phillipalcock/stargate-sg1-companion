@@ -16,6 +16,10 @@ import sidelinesData from '../data/sidelines.json';
 import { tagEpisode } from '../lib/sidelines.mjs';
 import { pickCrisis } from '../lib/crisis.mjs';
 import { buildBackstoryInserts } from '../lib/backstory.mjs';
+// @ts-ignore plain JS major event derivation shared with the downloads script
+import { deriveMajorEvents } from '../lib/events.mjs';
+// @ts-ignore plain JS major line derivation shared with the downloads script
+import { deriveMajorLines } from '../lib/majorlines.mjs';
 // @ts-ignore plain JS explained plot generator shared with the downloads script
 import { buildExplainedPlot } from '../lib/explained.mjs';
 import transcriptsData from '../data/transcripts.json';
@@ -325,6 +329,59 @@ const explained = explainedRaw
 const annotatedChunks = plotChunks.map((chunk) =>
   annotateActorsGroup(chunk.map((p) => p.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')), actorData.forms)
 );
+
+// Major events in gold and derived Major lines, both rule based from
+// this episode's own data (src/lib/events.mjs, src/lib/majorlines.mjs;
+// the rules are written into TRACKER.md). Deaths arrive as a prop from
+// the page, parsed from the library character pages' Fate statements.
+const deathsData: any[] = (Astro.props as any).deaths || [];
+const eventEntries: any[] = [];
+const eventLinked = new Set<string>();
+const pushEventEntry = (rawName: string) => {
+  const info = libFor(rawName);
+  const lib: any = info ? exportLibraryBySlug.get(info.slug) : undefined;
+  const name = lib?.name || rawName;
+  eventLinked.add(name);
+  if (lib) {
+    eventEntries.push({
+      name, category: lib.category,
+      firstEpisode: lib.firstEpisode, lastEpisode: lib.lastEpisode,
+      count: info?.count || 0,
+    });
+  }
+};
+(d.characters || []).forEach(pushEventEntry);
+(d.planet || []).forEach(pushEventEntry);
+(d.races || []).forEach(pushEventEntry);
+(d.technology || []).forEach(pushEventEntry);
+for (const g of guests) eventLinked.add(g.character);
+const eventArcs = (d.arc || []).map((a: string) => {
+  const info = libFor(a);
+  const lib: any = info ? exportLibraryBySlug.get(info.slug) : undefined;
+  return { name: lib?.name || a, firstEpisode: lib?.firstEpisode ?? null, lastEpisode: lib?.lastEpisode ?? null };
+});
+const majorEvents: any[] = deriveMajorEvents({
+  code: d.code, season: d.season || 0, number: d.episode || 0, seasonTotal,
+  plotParagraphs: plot.paragraphs, entries: eventEntries, arcs: eventArcs,
+  deaths: deathsData, linkedNames: [...eventLinked],
+});
+const eventsForPara = (paraIdx: number) => majorEvents.filter((e: any) => e.para === paraIdx);
+const lineCounts = new Map<string, number>([...libraryIndex].map(([name, info]) => [name, info.count]));
+const derivedLineResult = deriveMajorLines({
+  quotes,
+  plotParagraphs: plot.paragraphs,
+  linkedNames: [...(d.characters || []), ...guests.map((g: any) => g.character)],
+  counts: lineCounts,
+  momentTexts: momentsList.flatMap((m: any) => [m.quote, m.note, m.characterNote].filter(Boolean)),
+});
+const derivedLines: any[] = derivedLineResult.placed.map((l: any) => ({
+  ...l,
+  time: timings.paraStart[l.para] || 0,
+  timeBasis: timings.paraBasis
+    ? (timings.paraBasis[l.para] === 'subtitle' ? 'subtitle' : 'estimate')
+    : (timings.estimated ? 'estimate' : 'subtitle'),
+}));
+const linesForPara = (paraIdx: number) => derivedLines.filter((l: any) => l.para === paraIdx);
 const seasonPct = Math.round((d.episode / seasonTotal) * 100);
 const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : '';
 ---
@@ -471,6 +528,24 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   .jumpnav a:hover { background: var(--mist-2); }
   body.focus-mode .focus-hide { display: none !important; }
   .src { font-size: 0.88rem; color: var(--muted); }
+  .legend {
+    display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; align-items: center;
+    border: 1px solid var(--line); border-radius: var(--radius);
+    background: var(--surface); padding: 0.55rem 0.8rem; margin: 0.7rem 0;
+    font-size: 0.85rem; font-weight: 600;
+  }
+  .legend .legend-title { font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.75rem; color: var(--muted); }
+  .legend .sw { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 3px; margin-right: 0.3rem; vertical-align: -0.08em; }
+  .sw-event { background: #fdf0d3; border: 2px solid var(--gold); }
+  .sw-line { background: #eef6fd; border-left: 4px solid var(--horizon); }
+  .sw-char { background: #f6f1fb; border-left: 4px solid #7a4fa3; }
+  .sw-crisis { background: #fdf1f1; border-left: 4px solid #8f1d1d; }
+  .sw-goa { background: #fffaf0; border-left: 4px solid var(--gold); }
+  .sw-ref { background: #eef4fa; border-left: 4px solid #2e6da4; }
+  .sw-meme { background: #f4effa; border-left: 4px solid #7a4fa3; }
+  .sw-cb { background: #eef7f5; border-left: 4px solid var(--teal); }
+  .sw-bs { background: #eef7f5; border-left: 4px solid var(--teal); }
+  .sw-side { background: #fdf3ec; border-left: 4px solid #b3541e; }
 </style>
 
 <style is:global>
@@ -547,6 +622,46 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   .callback-callout { border-left: 4px solid var(--teal); background: #eef7f5; border-radius: 0 8px 8px 0; padding: 0.55rem 0.8rem; margin: 0.7rem 0 0.2rem; }
   .callback-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: #0f5f56; }
   .goa-li .ref-marker, .goa-li .meme-marker, .goa-li .callback-callout { margin: 0; }
+  .event-callout { border: 2px solid var(--gold); background: linear-gradient(180deg, #fdf0d3, #fff6dd); border-radius: 8px; padding: 0.55rem 0.8rem; margin: 0.7rem 0 0.2rem; }
+  .event-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: #fff; background: #8a5c07; border-radius: 4px; padding: 0.1rem 0.45rem; }
+  .event-callout .goa-note { font-weight: 600; }
+  .goa-li .event-callout { margin: 0; }
+  /* Watch-along mode: the page becomes the watching companion. */
+  #wa-bar {
+    position: fixed; left: 50%; transform: translateX(-50%); bottom: 0.9rem;
+    z-index: 124; display: none; align-items: center; gap: 0.5rem; flex-wrap: wrap;
+    justify-content: center; max-width: min(94vw, 42rem);
+    background: #4a3200; color: #fff; border-radius: 999px;
+    padding: 0.45rem 0.7rem; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  }
+  body.watch-mode #wa-bar { display: flex; }
+  body.hl-on #wa-bar { bottom: 5.6rem; }
+  #wa-bar button {
+    font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer;
+    background: #6e4a02; color: #fff; border: 1.5px solid #c99b2e;
+    border-radius: 999px; padding: 0.3rem 0.75rem;
+  }
+  #wa-bar button:hover { background: #86600a; }
+  #wa-bar button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  #wa-bar .wa-label { font-size: 0.9rem; font-weight: 800; color: #ffd75e; }
+  #wa-bar .wa-time { font-size: 0.82rem; font-weight: 700; }
+  body.watch-mode .wa-hide,
+  body.watch-mode #summary, body.watch-mode #before-you-watch,
+  body.watch-mode #goauld, body.watch-mode #references,
+  body.watch-mode #production, body.watch-mode #quotes,
+  body.watch-mode #trivia, body.watch-mode #mission-file,
+  body.watch-mode #study, body.watch-mode #sidelines,
+  body.watch-mode #ai-studio, body.watch-mode .pn-cards,
+  body.watch-mode .jumpnav, body.watch-mode .tldr,
+  body.watch-mode .still-fig, body.watch-mode .why,
+  body.watch-mode .themes, body.watch-mode .backstory-box,
+  body.watch-mode .next-big { display: none !important; }
+  body.watch-mode .plot { font-size: 1.3rem; line-height: 1.65; }
+  body.watch-mode details.plot-chunk { scroll-margin-top: 84px; }
+  details.plot-chunk.wa-current { outline: 3px solid var(--gold); outline-offset: 2px; box-shadow: 0 0 0 5px rgba(232, 163, 61, 0.25); }
+  body.watch-mode #to-top { bottom: 5.6rem; }
+  body.watch-mode.hl-on #to-top { bottom: 10.8rem; }
+  #wa-btn[aria-pressed="true"] { background: var(--horizon); border-color: var(--horizon); color: #fff; }
   .prod-list { padding-left: 1.2rem; }
   .prod-list li { margin: 0.45rem 0; line-height: 1.5; }
   .prod-src { display: block; font-size: 0.8rem; color: var(--muted, #5a6a76); }
@@ -631,6 +746,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
 <div class="focus-row">
   <button class="btn" id="focus-btn" type="button" aria-pressed="false">Focus mode: just the story</button>
   <button class="btn" id="hl-btn" type="button" aria-pressed="false">Highlight reading: track word by word</button>
+  <button class="btn" id="wa-btn" type="button" aria-pressed="false">Watch along: follow part by part</button>
   <a class="btn btn-gold" href={`/downloads/episodes/${d.code}.md`} download>{isMovie ? "Download the film sheet (.md)" : "Download this episode (.md)"}</a>
   <span class="meta">Free study sheet for your notes app.</span>
 </div>
@@ -644,6 +760,14 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   <span class="hl-now" id="hl-now" aria-live="polite"></span>
   <button type="button" id="hl-faster">Faster</button>
   <button type="button" id="hl-off">Done</button>
+</div>
+
+<div id="wa-bar" role="group" aria-label="Watch along controls">
+  <button type="button" id="wa-prev">Previous part</button>
+  <span class="wa-label" id="wa-label">Watch along</span>
+  <span class="wa-time" id="wa-time"></span>
+  <button type="button" id="wa-next">Next part</button>
+  <button type="button" id="wa-off">Done</button>
 </div>
 
 <nav class="jumpnav focus-hide" aria-label="On this page">
@@ -803,6 +927,19 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
       <> <a href={transcript.url} rel="noopener">Read the transcript</a> at the Stargate Wiki{transcript.fallback ? ' (link goes to the episode page, which links to its transcript)' : ''}.</>
     )}
   </p>
+  <div class="legend" aria-label="Plot marker legend">
+    <span class="legend-title">In the plot</span>
+    <span><i class="sw sw-event"></i>Major event</span>
+    <span><i class="sw sw-line"></i>Major line</span>
+    <span><i class="sw sw-char"></i>Character moment</span>
+    <span><i class="sw sw-crisis"></i>The Crisis</span>
+    <span><i class="sw sw-goa"></i>In Goa'uld</span>
+    <span><i class="sw sw-ref"></i>Reference</span>
+    <span><i class="sw sw-meme"></i>Meme</span>
+    <span><i class="sw sw-cb"></i>This comes back</span>
+    <span><i class="sw sw-bs"></i>Backstory</span>
+    <span><i class="sw sw-side"></i>Sideline</span>
+  </div>
   {explained && (
     <div class="plot-view-toggle" role="group" aria-label="Choose plot view">
       <button type="button" id="plot-view-explained" aria-pressed="true">Explained</button>
@@ -870,6 +1007,25 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
                             </li>
                           )}
                         </>
+                      ))}
+                      {b.paraEnd && eventsForPara(b.paraIndex).map((e: any) => (
+                        <li class="goa-li">
+                          <aside class="event-callout">
+                            <span class="event-tag">Major event</span>{' '}
+                            <span class="goa-time">{paraTimeLabel(b.paraIndex)}</span>
+                            <p class="goa-note">{e.note}</p>
+                          </aside>
+                        </li>
+                      ))}
+                      {b.paraEnd && linesForPara(b.paraIndex).map((l: any) => (
+                        <li class="goa-li">
+                          <aside class="line-callout">
+                            <span class="line-tag">Major line</span>{' '}
+                            <span class="goa-time">~{fmtClock(l.time)} · {l.timeBasis === 'subtitle' ? 'Subtitle time' : 'Estimate'}</span>
+                            <p class="goa-text">&ldquo;{l.quote}&rdquo;</p>
+                            <p class="goa-meta">{speakerWithActor(l.speaker, actorData.byFull)}</p>
+                          </aside>
+                        </li>
                       ))}
                       {b.paraEnd && goauldForPara(b.paraIndex).map(({ l, idx }: any) => (
                         <li class="goa-li">
@@ -966,6 +1122,21 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
                     </aside>
                   )}
                 </>
+              ))}
+              {eventsForPara(i * CHUNK + j).map((e: any) => (
+                <aside class="event-callout">
+                  <span class="event-tag">Major event</span>{' '}
+                  <span class="goa-time">{paraTimeLabel(i * CHUNK + j)}</span>
+                  <p class="goa-note">{e.note}</p>
+                </aside>
+              ))}
+              {linesForPara(i * CHUNK + j).map((l: any) => (
+                <aside class="line-callout">
+                  <span class="line-tag">Major line</span>{' '}
+                  <span class="goa-time">~{fmtClock(l.time)} · {l.timeBasis === 'subtitle' ? 'Subtitle time' : 'Estimate'}</span>
+                  <p class="goa-text">&ldquo;{l.quote}&rdquo;</p>
+                  <p class="goa-meta">{speakerWithActor(l.speaker, actorData.byFull)}</p>
+                </aside>
               ))}
               {refsForPara(i * CHUNK + j).map((r: any) => (
                 <p class="ref-marker"><span class="ref-tag">Reference</span>{' '}
@@ -1190,7 +1361,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
 </aside>
 
 {guests.length > 0 && (
-  <section class="card focus-hide">
+  <section class="card focus-hide wa-hide">
     <h2>Guest cast</h2>
     <ul class="guest-grid">
       {guests.map((g) => {
@@ -1593,6 +1764,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
       if (pvE) pvE.setAttribute('aria-pressed', showExplained ? 'true' : 'false');
       if (pvO) pvO.setAttribute('aria-pressed', showExplained ? 'false' : 'true');
       try { localStorage.setItem('sg1-plot-view', showExplained ? 'explained' : 'original'); } catch (err) {}
+      document.dispatchEvent(new CustomEvent('sg1-plot-view-changed'));
     }
     if (pvE && pvO && plotO) {
       let saved = null;
@@ -1601,5 +1773,82 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
       pvE.addEventListener('click', () => setPlotView('explained'));
       pvO.addEventListener('click', () => setPlotView('original'));
     }
+    // Watch-along mode: the page becomes the watching companion. Plot
+    // text grows, non-plot sections hide (CSS under body.watch-mode),
+    // and a bar at the bottom steps through the plot parts of the
+    // visible plot view, opening and highlighting the current part.
+    // The on/off choice persists in localStorage like Focus mode; the
+    // current part persists per page in sessionStorage.
+    const waBtn = document.getElementById('wa-btn');
+    const waLabel = document.getElementById('wa-label');
+    const waTime = document.getElementById('wa-time');
+    let waOn = false;
+    let waIdx = 0;
+    function waParts() {
+      const container = (plotE && !plotE.hidden) ? plotE : plotO;
+      if (!container) return [];
+      return Array.from(container.querySelectorAll('details.plot-chunk'));
+    }
+    function waKey() { return 'sg1-watch-part:' + location.pathname; }
+    function waSet(i, scroll) {
+      const parts = waParts();
+      if (!parts.length) {
+        if (waLabel) waLabel.textContent = 'Watch along: no plot parts on this page';
+        return;
+      }
+      waIdx = Math.max(0, Math.min(i, parts.length - 1));
+      parts.forEach((p, pi) => p.classList.toggle('wa-current', pi === waIdx));
+      const cur = parts[waIdx];
+      if (!cur.open) cur.open = true;
+      if (waLabel) waLabel.textContent = 'You are on part ' + (waIdx + 1) + ' of ' + parts.length;
+      const chip = cur.querySelector('summary .time-chip');
+      if (waTime) waTime.textContent = chip ? chip.textContent.trim() : '';
+      try { sessionStorage.setItem(waKey(), String(waIdx)); } catch (err) {}
+      if (scroll) cur.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    }
+    function waEnable() {
+      waOn = true;
+      document.body.classList.add('watch-mode');
+      if (waBtn) {
+        waBtn.setAttribute('aria-pressed', 'true');
+        waBtn.textContent = 'Watch along is on: tap to stop';
+      }
+      let saved = 0;
+      try { saved = parseInt(sessionStorage.getItem(waKey()) || '0', 10) || 0; } catch (err) {}
+      waSet(saved, false);
+    }
+    function waDisable() {
+      waOn = false;
+      document.body.classList.remove('watch-mode');
+      waParts().forEach((p) => p.classList.remove('wa-current'));
+      if (waBtn) {
+        waBtn.setAttribute('aria-pressed', 'false');
+        waBtn.textContent = 'Watch along: follow part by part';
+      }
+    }
+    if (waBtn) {
+      let savedWa = null;
+      try { savedWa = localStorage.getItem('sg1-watch'); } catch (err) {}
+      if (savedWa === '1') waEnable();
+      waBtn.addEventListener('click', () => {
+        if (waOn) {
+          try { localStorage.setItem('sg1-watch', '0'); } catch (err) {}
+          waDisable();
+        } else {
+          try { localStorage.setItem('sg1-watch', '1'); } catch (err) {}
+          waEnable();
+        }
+      });
+    }
+    const waPrevBtn = document.getElementById('wa-prev');
+    const waNextBtn = document.getElementById('wa-next');
+    const waOffBtn = document.getElementById('wa-off');
+    if (waPrevBtn) waPrevBtn.addEventListener('click', () => waSet(waIdx - 1, true));
+    if (waNextBtn) waNextBtn.addEventListener('click', () => waSet(waIdx + 1, true));
+    if (waOffBtn) waOffBtn.addEventListener('click', () => {
+      try { localStorage.setItem('sg1-watch', '0'); } catch (err) {}
+      waDisable();
+    });
+    document.addEventListener('sg1-plot-view-changed', () => { if (waOn) waSet(waIdx, false); });
   })();
 </script>

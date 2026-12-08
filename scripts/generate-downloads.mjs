@@ -20,6 +20,8 @@ import { tagEpisode } from '../src/lib/sidelines.mjs';
 import { pickCrisis } from '../src/lib/crisis.mjs';
 import { buildBackstoryInserts } from '../src/lib/backstory.mjs';
 import { buildBriefingContext, buildBriefing, setMovieSummary } from '../src/lib/briefing.mjs';
+import { deriveMajorEvents, parseDeaths } from '../src/lib/events.mjs';
+import { deriveMajorLines } from '../src/lib/majorlines.mjs';
 import sidelinesData from '../src/data/sidelines.json' with { type: 'json' };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -134,6 +136,24 @@ const countsBySlug = new Map();
     if (fm.slug) countsBySlug.set(fm.slug, fm.episodeCount || 0);
   }
 }
+
+// Character deaths parsed once from the library pages' Fate statements
+// (same rule as the site), plus an appearance count per library name,
+// for the Major event and Major line markers in the sheets.
+const deathsAll = (() => {
+  const libDir = path.join(root, 'src', 'content', 'library');
+  const entries = [];
+  for (const name of readdirSync(libDir)) {
+    if (!name.endsWith('.md')) continue;
+    const file = path.join(libDir, name);
+    const fm = parseFrontmatter(file);
+    const text = readFileSync(file, 'utf8');
+    const end = text.indexOf('\n---', 3);
+    entries.push({ name: fm.name, category: fm.category, body: end === -1 ? '' : text.slice(end + 4) });
+  }
+  return parseDeaths(entries, exp.episodes.map((e) => ({ code: e.code, season: e.season, title: e.title })));
+})();
+const countsByName = new Map([...libByName.values()].map((l) => [l.name, countsBySlug.get(l.slug) || 0]));
 
 const episodes = [...exp.episodes].sort((a, b) => a.season - b.season || a.number - b.number);
 
@@ -277,6 +297,62 @@ function episodeSheet(ep, level, standalone) {
   if (ep.longPlot && ep.longPlot.trim()) {
     const plotParas = cleanPlotParagraphs(ep.longPlot);
     const t = computeTimings(plotParas, ep.runtime || 0, timingOverrides.get(ep.code) || null);
+    // Major events in gold and derived Major lines, the same rule based
+    // derivations as the site (src/lib/events.mjs, src/lib/majorlines.mjs).
+    const sheetEntries = [];
+    const sheetLinked = new Set();
+    const pushSheetEntry = (rawName) => {
+      const lib = libByName.get(rawName);
+      const name = lib?.name || rawName;
+      sheetLinked.add(name);
+      if (lib) {
+        sheetEntries.push({
+          name, category: lib.category,
+          firstEpisode: lib.firstEpisode ?? null, lastEpisode: lib.lastEpisode ?? null,
+          count: countsBySlug.get(lib.slug) || 0,
+        });
+      }
+    };
+    (fm.characters || []).forEach(pushSheetEntry);
+    (fm.planet || []).forEach(pushSheetEntry);
+    (fm.races || []).forEach(pushSheetEntry);
+    (fm.technology || []).forEach(pushSheetEntry);
+    for (const g of ep.guestCast || []) sheetLinked.add(g.character);
+    const sheetArcs = (fm.arc || []).map((a) => {
+      const lib = libByName.get(a);
+      return { name: lib?.name || a, firstEpisode: lib?.firstEpisode ?? null, lastEpisode: lib?.lastEpisode ?? null };
+    });
+    const sheetEvents = deriveMajorEvents({
+      code: ep.code, season: ep.season || 0, number: ep.number || 0,
+      seasonTotal: seasonTotalsD.get(ep.season) || 1,
+      plotParagraphs: plotParas, entries: sheetEntries, arcs: sheetArcs,
+      deaths: deathsAll, linkedNames: [...sheetLinked],
+    });
+    const flatSheetQuotes = [];
+    for (const group of Array.isArray(ep.quotes) ? ep.quotes : []) {
+      for (const q of Array.isArray(group) ? group : [group]) {
+        if (q && q.line) flatSheetQuotes.push({ speaker: q.speaker || '', line: String(q.line) });
+      }
+    }
+    const sheetLines = deriveMajorLines({
+      quotes: flatSheetQuotes,
+      plotParagraphs: plotParas,
+      linkedNames: [...(fm.characters || []), ...(ep.guestCast || []).map((g) => g.character)],
+      counts: countsByName,
+      momentTexts: sheetMoments.flatMap((m) => [m.quote, m.note, m.characterNote].filter(Boolean)),
+    });
+    const flowLines = (paraIdx) => {
+      const lines = [];
+      const est = t.paraBasis ? t.paraBasis[paraIdx] === 'estimate' : t.estimated;
+      const when = ` [~${fmtClock(t.paraStart[paraIdx] || 0)}, ${est ? 'estimate' : 'subtitle time'}]`;
+      for (const e of sheetEvents.filter((x) => x.para === paraIdx)) {
+        lines.push(`> **Major event**${when} ${e.note}`, '');
+      }
+      for (const l of sheetLines.placed.filter((x) => x.para === paraIdx)) {
+        lines.push(`> **Major line**${when} **${speakerWithActor(l.speaker, actorData.byFull)}:** "${l.quote}"`, '');
+      }
+      return lines;
+    };
     out.push(`${S} Plot`, '');
     out.push(t.estimated ? 'Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.' : 'Times for each part are anchored to the episode subtitle file, matched to the dialogue.', '');
     const tr = transcripts[ep.code];
@@ -300,7 +376,10 @@ function episodeSheet(ep, level, standalone) {
           for (const b of g.bullets) out.push(`- ${b.lead ? `**${b.lead}:** ` : ''}${annB[bi2++]}`, '');
         }
         const partParas = new Set(part.groups.flatMap((g) => g.bullets.map((b) => b.paraIndex)));
-        for (const pi of [...partParas].sort((a, b) => a - b)) out.push(...momentLines(pi));
+        for (const pi of [...partParas].sort((a, b) => a - b)) {
+          out.push(...momentLines(pi));
+          out.push(...flowLines(pi));
+        }
       });
     }
 
@@ -318,6 +397,7 @@ function episodeSheet(ep, level, standalone) {
         for (const bl of backstoryLines(i)) out.push(bl, '');
         out.push(annParas[i], '');
         out.push(...momentLines(i));
+        out.push(...flowLines(i));
         {
           const rd = referencesByCode.get(ep.code);
           if (rd) {

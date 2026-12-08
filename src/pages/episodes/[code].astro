@@ -3,6 +3,8 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import EpisodeView from '../../components/EpisodeView.astro';
 import { exportByCode, firstSentence } from '../../lib/companion';
+// @ts-ignore plain JS death parsing shared with the validator
+import { parseDeaths } from '../../lib/events.mjs';
 
 export async function getStaticPaths() {
   const episodes = (await getCollection('episodes')).sort(
@@ -25,7 +27,14 @@ export async function getStaticPaths() {
 }
 
 const { entry, prev, next, seasonTotal, overallPos, overallTotal } = Astro.props;
+const allEpisodes = (await getCollection('episodes')).sort(
+  (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
+);
 const library = await getCollection('library');
+const deaths = parseDeaths(
+  library.map((e) => ({ name: e.data.name, category: e.data.category, body: (e as any).body || '' })),
+  allEpisodes.map((e) => ({ code: e.data.code, season: e.data.season, title: e.data.title }))
+);
 const libraryIndex = new Map(
   library.map((e) => [e.data.name, { slug: e.data.slug, count: e.data.episodeCount, category: e.data.category }])
 );
@@ -48,5 +57,5 @@ const jsonLd = {
 ---
 
 <Base title={`${entry.data.code} ${entry.data.title}`} description={description} image={entry.data.image} jsonLd={jsonLd} progressBar={true}>
-  <EpisodeView entry={entry} prev={prev} next={next} libraryIndex={libraryIndex} seasonTotal={seasonTotal} overallPos={overallPos} overallTotal={overallTotal} />
+  <EpisodeView entry={entry} prev={prev} next={next} libraryIndex={libraryIndex} seasonTotal={seasonTotal} overallPos={overallPos} overallTotal={overallTotal} deaths={deaths} />
 </Base>

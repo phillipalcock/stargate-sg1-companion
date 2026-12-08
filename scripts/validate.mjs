@@ -14,6 +14,8 @@ import sidelinesData from '../src/data/sidelines.json' with { type: 'json' };
 import { pickCrisis } from '../src/lib/crisis.mjs';
 import { buildBackstoryInserts } from '../src/lib/backstory.mjs';
 import { buildBriefingContext, buildBriefing, setMovieSummary, musicEpisodeNotes } from '../src/lib/briefing.mjs';
+import { deriveMajorEvents, parseDeaths } from '../src/lib/events.mjs';
+import { deriveMajorLines } from '../src/lib/majorlines.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const fails = [];
@@ -351,6 +353,95 @@ try {
   console.log(`Backstory inserts: ${backManual + backGenerated} across ${backEpisodes} episodes (${backManual} hand written, ${backGenerated} generated from library first appearances).`);
 } catch (e) {
   warns.push(`crisis/backstory validation failed: ${e.message}`);
+}
+
+// ---- Major events (gold) and derived Major lines: rule based counts ----
+try {
+  const libByNameE = new Map((exp.library || []).map((l) => [l.name, l]));
+  const countsBySlugE = new Map();
+  const libEntriesE = [];
+  for (const name of readdirSync(libDir)) {
+    if (!name.endsWith('.md')) continue;
+    const file = path.join(libDir, name);
+    const fm = parseFrontmatter(file);
+    if (fm.slug) countsBySlugE.set(fm.slug, fm.episodeCount || 0);
+    const text = readFileSync(file, 'utf8');
+    const end = text.indexOf('\n---', 3);
+    libEntriesE.push({ name: fm.name, category: fm.category, body: end === -1 ? '' : text.slice(end + 4) });
+  }
+  const countsByNameE = new Map([...libByNameE.values()].map((l) => [l.name, countsBySlugE.get(l.slug) || 0]));
+  const deathsE = parseDeaths(libEntriesE, exp.episodes.map((e) => ({ code: e.code, season: e.season, title: e.title })));
+  const seasonTotalsE = new Map();
+  for (const e of exp.episodes) seasonTotalsE.set(e.season, (seasonTotalsE.get(e.season) || 0) + 1);
+  const mdirE = path.join(root, 'src', 'data', 'moments');
+  const momentsByCodeE = new Map();
+  if (existsSync(mdirE)) {
+    for (const name of readdirSync(mdirE)) {
+      if (!name.endsWith('.json')) continue;
+      const m = JSON.parse(readFileSync(path.join(mdirE, name), 'utf8'));
+      if (m.code) momentsByCodeE.set(m.code, m.moments || []);
+    }
+  }
+  const kindCounts = {};
+  let evTotal = 0, evEpisodes = 0;
+  const evNone = [];
+  let qTotal = 0, qEligible = 0, qPlaced = 0, qUnplaced = 0;
+  const detail = {};
+  for (const ep of exp.episodes) {
+    const fm = epFmByCode.get(ep.code) || {};
+    const plotParas = cleanPlotParagraphs(ep.longPlot);
+    const entries = [];
+    const linked = new Set();
+    const pushE = (rawName) => {
+      const lib = libByNameE.get(rawName);
+      const name = lib?.name || rawName;
+      linked.add(name);
+      if (lib) entries.push({ name, category: lib.category, firstEpisode: lib.firstEpisode ?? null, lastEpisode: lib.lastEpisode ?? null, count: countsBySlugE.get(lib.slug) || 0 });
+    };
+    (fm.characters || []).forEach(pushE);
+    (fm.planet || []).forEach(pushE);
+    (fm.races || []).forEach(pushE);
+    (fm.technology || []).forEach(pushE);
+    for (const g of ep.guestCast || []) linked.add(g.character);
+    const arcs = (fm.arc || []).map((a) => {
+      const lib = libByNameE.get(a);
+      return { name: lib?.name || a, firstEpisode: lib?.firstEpisode ?? null, lastEpisode: lib?.lastEpisode ?? null };
+    });
+    const events = deriveMajorEvents({
+      code: ep.code, season: ep.season || 0, number: ep.number || 0,
+      seasonTotal: seasonTotalsE.get(ep.season) || 1,
+      plotParagraphs: plotParas, entries, arcs, deaths: deathsE, linkedNames: [...linked],
+    });
+    evTotal += events.length;
+    for (const e of events) kindCounts[e.kind] = (kindCounts[e.kind] || 0) + 1;
+    if (events.length) evEpisodes++;
+    else evNone.push(ep.code);
+    const flatQ = [];
+    for (const group of Array.isArray(ep.quotes) ? ep.quotes : []) {
+      for (const q of Array.isArray(group) ? group : [group]) {
+        if (q && q.line) flatQ.push({ speaker: q.speaker || '', line: String(q.line) });
+      }
+    }
+    const ms = momentsByCodeE.get(ep.code) || [];
+    const res = deriveMajorLines({
+      quotes: flatQ, plotParagraphs: plotParas,
+      linkedNames: [...(fm.characters || []), ...(ep.guestCast || []).map((g) => g.character)],
+      counts: countsByNameE,
+      momentTexts: ms.flatMap((m) => [m.quote, m.note, m.characterNote].filter(Boolean)),
+    });
+    qTotal += res.totalQuotes;
+    qEligible += res.eligible;
+    qPlaced += res.placed.length;
+    qUnplaced += res.unplaced.length;
+    if (['S01E01', 'S05E11', 'S10E20'].includes(ep.code)) {
+      detail[ep.code] = { events: events.length, quotes: res.totalQuotes, eligible: res.eligible, placed: res.placed.length, unplaced: res.unplaced.length };
+    }
+  }
+  console.log(`Major events: ${evTotal} derived across ${evEpisodes} episodes (${Object.entries(kindCounts).map(([k, v]) => `${k} ${v}`).join(', ')}); ${evNone.length} episodes with no derivable major event, reported not padded: ${evNone.slice(0, 12).join(', ')}${evNone.length > 12 ? ', ...' : ''}.`);
+  console.log(`Deaths parsed from library Fate statements: ${deathsE.length} (${deathsE.map((d) => `${d.name} @ ${d.code}`).join('; ')}).`);
+  console.log(`Major lines: ${qTotal} attributed quotes, ${qEligible} eligible under the rules, ${qPlaced} placed as callouts, ${qUnplaced} selected but unplaced (Quotes section only). Spot checks: ${Object.entries(detail).map(([c, d]) => `${c} ${d.events} events, ${d.placed} of ${d.eligible} eligible lines placed`).join('; ')}.`);
+} catch (e) {
+  warns.push(`major events/lines validation failed: ${e.message}`);
 }
 
 // ---- Goa'uld language coverage ----

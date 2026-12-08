@@ -3,6 +3,8 @@ import { getCollection, getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import EpisodeView from '../components/EpisodeView.astro';
 import movie from '../data/movie.json';
+// @ts-ignore plain JS death parsing shared with the validator
+import { parseDeaths } from '../lib/events.mjs';
 
 const episodes = (await getCollection('episodes')).sort(
   (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
@@ -11,6 +13,10 @@ const first = await getEntry('episodes', 's01e01');
 const library = await getCollection('library');
 const libraryIndex = new Map(
   library.map((e) => [e.data.name, { slug: e.data.slug, count: e.data.episodeCount, category: e.data.category }])
+);
+const deaths = parseDeaths(
+  library.map((e) => ({ name: e.data.name, category: e.data.category, body: (e as any).body || '' })),
+  episodes.map((e) => ({ code: e.data.code, season: e.data.season, title: e.data.title }))
 );
 
 const entry = {
@@ -58,5 +64,5 @@ const jsonLd = {
 ---
 
 <Base title="Stargate: the 1994 film" description="The original 1994 Stargate film as a full study unit: plot, Explained plot, cast, quotes, trivia, study questions and AI prompts. It comes before all 213 episodes of SG-1." jsonLd={jsonLd}>
-  <EpisodeView entry={entry} prev={null} next={first} libraryIndex={libraryIndex} seasonTotal={1} overallPos={0} overallTotal={episodes.length} epOverride={epOverride} />
+  <EpisodeView entry={entry} prev={null} next={first} libraryIndex={libraryIndex} seasonTotal={1} overallPos={0} overallTotal={episodes.length} epOverride={epOverride} deaths={deaths} />
 </Base>
