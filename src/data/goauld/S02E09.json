@@ -1,0 +1,93 @@
+{
+  "code": "S02E09",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Secrets/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Kel shak, Kel, Shal tek, Kree and Tel ma tiak)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 0,
+      "time": 0,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Tel ma tiak. Mal we-ai.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c greets Kasuf on Abydos and bows his head, then adds in English: 'I am honoured.' The language page lists 'Tak mal tiak' as a greeting, 'You are remembered', but the wording here differs, so the line is recorded without a translation. Kasuf's reply, 'Bai ah kawk ma tee', is Abydonian, not Goa'uld, and is not recorded."
+    },
+    {
+      "chunk": 2,
+      "para": 4,
+      "time": 1190,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Jaffa!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript",
+      "translatedInEpisode": false,
+      "note": "Teal'c bursts into Kasuf's tent, where a Horus guard is beating Kasuf, and challenges the guard before zatting him."
+    },
+    {
+      "chunk": 3,
+      "para": 10,
+      "time": 2710,
+      "timeBasis": "guide",
+      "speaker": "Heru'ur",
+      "text": "Kel shak, Jaffa?",
+      "translation": "What is it, Jaffa?",
+      "source": "Stargate Wiki Goa'uld language page, entry: Kel shak (What, what is it, what is going on)",
+      "translatedInEpisode": false,
+      "note": "Heru'ur questions the disguised Teal'c, who has brought Daniel before him as a prisoner."
+    },
+    {
+      "chunk": 3,
+      "para": 10,
+      "time": 2710,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Kel shak, Heru-ur.",
+      "translation": "What is it, Heru'ur?",
+      "source": "Stargate Wiki Goa'uld language page, entry: Kel shak (What, what is it, what is going on)",
+      "translatedInEpisode": false,
+      "note": "Teal'c answers Heru'ur in Goa'uld, then continues his report in English: the Serpent guards of Apophis have taken the child."
+    },
+    {
+      "chunk": 3,
+      "para": 11,
+      "time": 2868,
+      "timeBasis": "guide",
+      "speaker": "Heru'ur",
+      "text": "Tau'ri, kree!",
+      "translation": "Tau'ri, attention!",
+      "source": "Stargate Wiki Goa'uld language page, entries: Kree and Tau'ri (the people of Earth)",
+      "translatedInEpisode": false,
+      "note": "Heru'ur raises his ribbon device as O'Neill and Carter emerge from the Stargate."
+    },
+    {
+      "chunk": 4,
+      "para": 13,
+      "time": 3288,
+      "timeBasis": "guide",
+      "speaker": "Apophis",
+      "text": "Jaffa. Kel Amaunet.",
+      "translation": "Jaffa. Where is Amaunet?",
+      "source": "The episode itself: Amaunet answers straight after, 'I am here, my pharaoh'; word note from the Stargate Wiki Goa'uld language page, entry: Kel (where, what is)",
+      "translatedInEpisode": true
+    },
+    {
+      "chunk": 4,
+      "para": 13,
+      "time": 3288,
+      "timeBasis": "guide",
+      "speaker": "Apophis",
+      "text": "Jaffa! Shal tek!",
+      "translation": "Jaffa! Dial home!",
+      "source": "Stargate Wiki Goa'uld language page, entry: Shal tek (Return home, dial home)",
+      "translatedInEpisode": false,
+      "note": "Apophis gives the order and a Jaffa goes back to dial the Stargate."
+    }
+  ]
+}

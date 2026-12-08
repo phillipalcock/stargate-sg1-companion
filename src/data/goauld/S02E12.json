@@ -1,0 +1,34 @@
+{
+  "code": "S02E12",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (The Tok'ra, Part 2/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Chel nak, Kree and Tal shak)"
+  ],
+  "lines": [
+    {
+      "chunk": 2,
+      "para": 4,
+      "time": 1440,
+      "timeBasis": "guide",
+      "speaker": "Garshaw",
+      "text": "Tok'ra kree! Tal shak Cordesh, kree!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Garshaw storms off to arrest Cordesh after O'Neill reveals he has a long range communication device. Word notes from the language page: kree is the call to attention and tal shak means attack. The full line has no published translation."
+    },
+    {
+      "chunk": 2,
+      "para": 6,
+      "time": 1935,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Chel nak.",
+      "translation": "Very cool.",
+      "source": "The episode itself: Daniel gives the direct translation straight after, 'Direct translation: very cool'",
+      "translatedInEpisode": true,
+      "note": "Teal'c says it as the group watch a Tok'ra tunnel close in on itself during the evacuation. The language page entry 'Chel Nak' gives the same meaning."
+    }
+  ]
+}

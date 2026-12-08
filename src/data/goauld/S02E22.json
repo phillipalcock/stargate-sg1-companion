@@ -1,0 +1,34 @@
+{
+  "code": "S02E22",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Out of Mind/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for both lines as transcribed)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 3,
+      "time": 2364,
+      "timeBasis": "guide",
+      "speaker": "Trofsky",
+      "text": "Kelmac kree, mak’tel’a!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript",
+      "translatedInEpisode": false,
+      "note": "O'Neill, waking in the cryogenics room, hears Trofsky and Raully arguing in Goa'uld; the transcript stage direction says so. Word note from the language page: kree is the call to attention. The line as transcribed has no published translation."
+    },
+    {
+      "chunk": 1,
+      "para": 3,
+      "time": 2364,
+      "timeBasis": "guide",
+      "speaker": "Raully",
+      "text": "Roc’kree’no. Ma’tal!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript",
+      "translatedInEpisode": false,
+      "note": "Raully answers Trofsky in the same argument before both men leave the room. No published translation."
+    }
+  ]
+}

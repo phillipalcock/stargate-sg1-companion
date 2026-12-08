@@ -1,0 +1,22 @@
+{
+  "code": "S02E02",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (In the Line of Duty/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Kree shak)"
+  ],
+  "lines": [
+    {
+      "chunk": 3,
+      "para": 10,
+      "time": 2947,
+      "timeBasis": "guide",
+      "speaker": "Ashrak",
+      "text": "Kree shak, Jolinar.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "The Ashrak opens the cell door and addresses Jolinar in Carter. The rest of his speech is given in English in the transcript: 'By decree of the Goa'uld System Lords you will die with dishonor by the power of the Hara'kash.' The language page lists 'kel shak' as 'What is going on', but the first word here is transcribed 'Kree', so the line is recorded without a translation."
+    }
+  ]
+}
