@@ -73,11 +73,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fallen/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: Arrival · Estimate ~0:00 to ~18:33**
+**Part 1 of 4: Arrival · ~0:16 to ~16:12**
 
 - On an alien planet with a mass of Ancient ruins, four humans are wandering the ruins. The older man, Shamda (George Touliatos) tells the younger three a tale he has already spoken to them not too long ago.
 
@@ -111,7 +111,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fallen/Transc
 
 - Before she leaves, Jackson wonders if there was something between them, to which Carter replies that they are just good friends.
 
-**Part 2 of 4: Back at the SGC · Estimate ~18:33 to ~42:08**
+**Part 2 of 4: Back at the SGC · ~16:12 to ~33:55**
 
 **Meanwhile**
 
@@ -147,7 +147,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fallen/Transc
 
 - However, this won't destroy the ship, only its primary weapon, while the shields and secondary weapons will remain active; so Teal'c would use Yu's (Jay Williams) help, since he's the most co-operative System Lord for the Tau'ri to send his fleet to wipe out Anubis once and for all. O'Neill points out that this is "the wackiest plan we've ever come up with".
 
-**Part 3 of 4: Captured · Estimate ~42:08 to ~57:07**
+**Part 3 of 4: Captured · ~33:55 to ~42:06**
 
 - With their plan ready, the Tau'ri decides to set up a temporary base on Vis Uban and set up a runway for the F-302 fighter-interceptor. Teal'c (Christopher Judge) comes to Yu, where he agrees at the opportunity to defeat Anubis (David Palffy).
 
@@ -169,7 +169,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fallen/Transc
 
 - **Jackson:** makes it, while Jonas has to hold off the Jaffa, but is shot with a Zat'nik'tel and is captured, while Jackson closes the vent in order to not get spotted as well. In the F-302, O'Neill targets the co-ordinates and fires two missiles, which overloads the superweapon and destroys it, shaking the ship violently and angering Anubis.
 
-**Part 4 of 4: visits a captured and restrained Jonas · Estimate ~57:07 to ~60:00**
+**Part 4 of 4: visits a captured and restrained Jonas · ~42:06 to ~42:52**
 
 - visits a captured and restrained Jonas (Corin Nemec). The F-302 exits Anubis' ship and the occupants make contact with Jackson (Michael Shanks), who congratulates them, but then gives them the bad news of not being able to meet them.
 
@@ -179,7 +179,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fallen/Transc
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~18:33**
+**Plot part 1 of 4 · ~0:16 to ~16:12**
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
@@ -198,11 +198,11 @@ sees Daniel Jackson.]] Some time later, SG-1, along with SG-3 and SG-5 arrive on
 
 As Jackson enters his tent, O'Neill visits him and attempts to jog his memory about who he is, explaining that he once ascended, and must have De-ascended somehow after he wasn't able to use his powers to defeat Anubis. However, Jackson still does not remember anything and wishes to be left alone. O'Neill exits the tent, where Carter soon joins in. Jackson seems less defensive when Carter enters, who again attempts to jog his memory on who he is. She tells him that he was one of the most caring, passionate people she ever knew, and he would give his own life to save someone he doesn't even know, and would be torn apart if his help didn't make a difference. Carter tries to get him to come back though he merely says he'll think about. Before she leaves, Jackson wonders if there was something between them, to which Carter replies that they are just good friends.
 
-**Plot part 2 of 4 · Estimate ~18:33 to ~42:08**
+**Plot part 2 of 4 · ~16:12 to ~33:55**
 
 Meanwhile, since the ruins of Vis Uban are quite extensive, they recommend using an Unmanned Aerial Vehicle to examine the ruins further. They decide to return to Earth. When Teal'c (Christopher Judge) of Chulak wonders what is to be of Jackson (Michael Shanks). Jackson himself interrupts by telling them that he will come with them. The team reunites after a year and returns to Earth. Dr. Janet Fraiser (Teryl Rothery) examines Jackson, where she gives him a clean bill of health, with one minor exception: his glasses would make a real difference.
 
-> **Reference** [~18:33, estimate] Dr. Daniel Jackson (Michael Shanks), trying on his glasses, comments on Colonel Jack O'Neill (Richard Dean Anderson) and his hair, a nod to the different hair of Kurt Russell in the Stargate film and Richard Dean Anderson in the series Points at **Stargate (film)** by Roland Emmerich (1994). The 1994 feature film starred Kurt Russell as Jack O'Neil, with one l in the surname, before Richard Dean Anderson took the role for television.
+> **Reference** [~16:12, subtitle time] Dr. Daniel Jackson (Michael Shanks), trying on his glasses, comments on Colonel Jack O'Neill (Richard Dean Anderson) and his hair, a nod to the different hair of Kurt Russell in the Stargate film and Richard Dean Anderson in the series Points at **Stargate (film)** by Roland Emmerich (1994). The 1994 feature film starred Kurt Russell as Jack O'Neil, with one l in the surname, before Richard Dean Anderson took the role for television.
 
 he is starting to remember.]] He is then taken to his old quarters, which is still much like he left it, even though Jackson still has no recollection of anything: even the picture of a woman next to his bed is unfamiliar to him. O'Neill (Richard Dean Anderson) lets him figure it out for himself. He falls asleep, but wakes up again soon, and brings the picture with him to Teal'c, who is attempting to Kelno'reem, but is unable to do so since he took Tretonin. Jackson explains that the picture is of Sha're (Vaitiare Bandera), and that he remembered by himself after dreaming about her. However, he is devastated by the fact that she died, and wonders why Oma Desala (Mel Harris) made him forget while still allowing him to be able to partially remember. Teal'c explains that Jackson once said that there are rules you had to obey when being ascended and that Oma may have erased his memories by laws of the Others, but wished that they would one day return. Jackson then wants Teal'c to explain to him about Anubis (David Palffy).
 
@@ -212,7 +212,7 @@ has the plans of Anubis' mothership.]] Later, Jonas visits Jackson in his quarte
 
 > **The Crisis** While Anubis will verify if it is the lost city, his ship's super-weapon might be vulnerable to an F-302 fighter-interceptor attack.
 
-**Plot part 3 of 4 · Estimate ~42:08 to ~57:07**
+**Plot part 3 of 4 · ~33:55 to ~42:06**
 
 With their plan ready, the Tau'ri decides to set up a temporary base on Vis Uban and set up a runway for the F-302 fighter-interceptor. Teal'c (Christopher Judge) comes to Yu, where he agrees at the opportunity to defeat Anubis (David Palffy). Hammond (Don S. Davis) and MSgt. (Dan Shea) Walter Harriman (Gary Jones) join in on the base, and it seems Anubis is heading straight for Vis Uban. Carter (Amanda Tapping) and O'Neill (Richard Dean Anderson) take off with the F-302 and fly it into space, while Anubis' mothership exits hyperspace and arrives over the planet.
 
@@ -220,11 +220,11 @@ Jonas (Corin Nemec) and Jackson (Michael Shanks) find a Transportation rings pla
 
 through two destroyed gliders.]] After Jonas and Jackson arrive at a section where they can access the plan of the ship, they lock it down from Anubis' Jaffa, while Carter and O'Neill fly the F-302 towards the ship, encountering a squadron of four Death Gliders zeroing in on their position. Destroying half of it and eluding the rest prompts Anubis to send another squadron, so Carter works on opening the planned short-lived hyperspace window to allow the F-302 to pass inside Anubis' shields. Her'ak (Michael Adamthwaite) detects a Human base on the planet, but Anubis is not interested in targeting it; instead, he seems to be activate his weapon to destroy the Stargate. As the weapon powers up, Jackson and Jonas eventually manage to acquire the target co-ordinates to give to Carter, while the F-302 eludes Anubis' secondary weapons. While the team below gets word that the Stargate is targeted by Anubis, they start evacuating.
 
-> **Reference** [~48:25, estimate] The F-302 attack on the power core of Anubis' mothership, briefed and flown like a Death Star run, with O'Neill asking for the callsign Red Leader Points at **Star Wars: Episode IV A New Hope** by George Lucas (1977). Luke Skywalker flies with Red Squadron in the attack on the first Death Star, whose leader Garven Dreis used the callsign Red Leader. The wiki also compares the mothership power core and exhaust port, and the busier briefing, to A New Hope and Return of the Jedi (1983).
+> **Reference** [~38:48, subtitle time] The F-302 attack on the power core of Anubis' mothership, briefed and flown like a Death Star run, with O'Neill asking for the callsign Red Leader Points at **Star Wars: Episode IV A New Hope** by George Lucas (1977). Luke Skywalker flies with Red Squadron in the attack on the first Death Star, whose leader Garven Dreis used the callsign Red Leader. The wiki also compares the mothership power core and exhaust port, and the busier briefing, to A New Hope and Return of the Jedi (1983).
 
 Meanwhile, Jonas and Jackson have to exit the room another way, since the door is being forced open by Jaffa. They find a vent and attempt to make their way through. Jackson makes it, while Jonas has to hold off the Jaffa, but is shot with a Zat'nik'tel and is captured, while Jackson closes the vent in order to not get spotted as well. In the F-302, O'Neill targets the co-ordinates and fires two missiles, which overloads the superweapon and destroys it, shaking the ship violently and angering Anubis.
 
-**Plot part 4 of 4 · Estimate ~57:07 to ~60:00**
+**Plot part 4 of 4 · ~42:06 to ~42:52**
 
 visits a captured and restrained Jonas (Corin Nemec).]] The F-302 exits Anubis' ship and the occupants make contact with Jackson (Michael Shanks), who congratulates them, but then gives them the bad news of not being able to meet them. Meanwhile, Anubis (David Palffy) enters the room where Jonas is restrained, who gloats to him that his advantage over the other System Lords is gone, and that he will not tell Anubis anything; Anubis calmly replies that he will, showing Jonas his mind probe.
 
@@ -317,7 +317,7 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **Reference** [~18:33, estimate] Dr. Daniel Jackson (Michael Shanks), trying on his glasses, comments on Colonel Jack O'Neill (Richard Dean Anderson) and his hair, a nod to the different hair of Kurt Russell in the Stargate film and Richard Dean Anderson in the series Points at **Stargate (film)** by Roland Emmerich (1994) (homage).
+- **Reference** [~16:12, subtitle time] Dr. Daniel Jackson (Michael Shanks), trying on his glasses, comments on Colonel Jack O'Neill (Richard Dean Anderson) and his hair, a nod to the different hair of Kurt Russell in the Stargate film and Richard Dean Anderson in the series Points at **Stargate (film)** by Roland Emmerich (1994) (homage).
   The 1994 feature film starred Kurt Russell as Jack O'Neil, with one l in the surname, before Richard Dean Anderson took the role for television.
   Source: Stargate Wiki episode page, Production notes
 
@@ -325,7 +325,7 @@ No Goa'uld is spoken in this episode.
   In the Star Trek films, James T. Kirk has to remind a resurrected Spock of the nickname Jim, and the wiki reads Jackson's use of Jim as a parallel for a friend returned from the dead.
   Source: Stargate Wiki episode page, Cultural references
 
-- **Reference** [~48:25, estimate] The F-302 attack on the power core of Anubis' mothership, briefed and flown like a Death Star run, with O'Neill asking for the callsign Red Leader Points at **Star Wars: Episode IV A New Hope** by George Lucas (1977) (homage).
+- **Reference** [~38:48, subtitle time] The F-302 attack on the power core of Anubis' mothership, briefed and flown like a Death Star run, with O'Neill asking for the callsign Red Leader Points at **Star Wars: Episode IV A New Hope** by George Lucas (1977) (homage).
   Luke Skywalker flies with Red Squadron in the attack on the first Death Star, whose leader Garven Dreis used the callsign Red Leader. The wiki also compares the mothership power core and exhaust port, and the busier briefing, to A New Hope and Return of the Jedi (1983).
   Source: Stargate Wiki episode page, Cultural references
 
@@ -498,11 +498,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Homecoming/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: A Discovery · Estimate ~0:00 to ~15:56**
+**Part 1 of 4: A Discovery · ~1:57 to ~24:03**
 
 - Major **Samantha Carter** (Amanda Tapping) (astrophysicist and Air Force officer) and Colonel **Jack O'Neill** (Richard Dean Anderson) arrive back in Stargate Command from Vis Uban and reports to Major General George S. **Hammond** (Don S. Davis) that the mission was a partial success; **Anubis (David Palffy)**' superweapon is disabled, but the ship has jumped into hyperspace, with Dr. **Daniel Jackson** (Michael Shanks) and **Jonas Quinn** (Corin Nemec) still on board, and they have no idea where Anubis is heading.
 
@@ -524,9 +524,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Homecoming/Tr
 
 - They soon learn that Anubis came to Langara to get his hands on Naquadria, and had several Kelownans killed before they complied, and give him the entire stockpile.
 
-> **Major line** [~11:24, estimate] **Daniel Jackson (Michael Shanks):** "Yeah, look at us - lousy hours, constant peril."
+> **Major line** [~13:34, subtitle time] **Daniel Jackson (Michael Shanks):** "Yeah, look at us - lousy hours, constant peril."
 
-**Part 2 of 4: The Escape · Estimate ~15:56 to ~34:17**
+**Part 2 of 4: The Escape · ~24:03 to ~37:48**
 
 - and Oshu (Kevan Ohtsji) make contact with **Ba'al** (Cliff Simon) (the most pragmatic and charming of the System Lords). Meanwhile, Teal'c (Christopher Judge) and Oshu flies Yu's Ha'tak, where Oshu has objections to Teal'c's idea.
 
@@ -558,7 +558,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Homecoming/Tr
 
 - Their next step to escape is to get on board a Tel'tak.
 
-**Part 3 of 4: On Langara · Estimate ~34:17 to ~53:22**
+**Part 3 of 4: On Langara · ~37:48 to ~42:17**
 
 - On the planets surface, Hammond (Don S. Davis) reluctantly sends SGs 11 and 15 as technical advisers. Meanwhile, Carter (Amanda Tapping) figures out why Anubis (David Palffy) has not left yet: he is ransacking the Museum of Antiquities, and in that museum is a Data Crystal, that may contain the Goa'uld Thanos' knowledge about Naquadria's instability and secrets to its control.
 
@@ -586,7 +586,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Homecoming/Tr
 
 - In the bunker, they have the crystal, and Her'ak leaves, empty handed. With the Jaffa gone, they team check on Jonas, who needs medical attention.
 
-**Part 4 of 4: On Langara · Estimate ~53:22 to ~60:00**
+**Part 4 of 4: On Langara · ~42:17 to ~42:22**
 
 - Sometime later in the SGC, Jonas (Corin Nemec) has recovered from his injury, and is prepared to move back to Langara, as Dreylock (Gillian Barber) announces that he is no longer a traitor, and his experience with SG-1 the past year will prove vital to defend the planet from any possible future attacks. Jonas says goodbye to everyone, including O'Neill (Richard Dean Anderson), whose respect he has finally gained.
 
@@ -598,7 +598,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Homecoming/Tr
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~15:56**
+**Plot part 1 of 4 · ~1:57 to ~24:03**
 
 > **Backstory: Anubis:** Anubis: Anubis, the half-ascended System Lord exiled by the others a thousand years ago, returned with Ancient knowledge no Goa'uld should have.
 
@@ -608,7 +608,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Homecoming/Tr
 
 Major Samantha Carter (Amanda Tapping) and Colonel Jack O'Neill (Richard Dean Anderson) arrive back in Stargate Command from Vis Uban and reports to Major General George S. Hammond (Don S. Davis) that the mission was a partial success; Anubis' superweapon is disabled, but the ship has jumped into hyperspace, with Dr. Daniel Jackson (Michael Shanks) and Jonas Quinn (Corin Nemec) still on board, and they have no idea where Anubis (David Palffy) is heading. Meanwhile, in Anubis' mothership, Jonas is sent to the Pel'tak, where Anubis tells him that he learned about Naquadria, the powerful variation of Naquadah, which he got from probing Jonas' mind, and know of only one place in the galaxy they can find the compound, Jonas' homeworld, Langara. Anubis informs Jonas that his mothership is over the Kelowna capital.
 
-> **Reference** [~0:00, estimate] Anubis' mothership hanging over the Kelowna capital, staged like the city ships arriving over Earth cities Points at **Independence Day** by Roland Emmerich (1996). Independence Day (1996) was written by Dean Devlin and Roland Emmerich and directed by Emmerich, the same team behind the Stargate film, and its alien ships looming over cities are the comparison the wiki draws.
+> **Reference** [~1:57, subtitle time] Anubis' mothership hanging over the Kelowna capital, staged like the city ships arriving over Earth cities Points at **Independence Day** by Roland Emmerich (1996). Independence Day (1996) was written by Dean Devlin and Roland Emmerich and directed by Emmerich, the same team behind the Stargate film, and its alien ships looming over cities are the comparison the wiki draws.
 
 In the SGC, Hammond reports nothing from the latest Tok'ra intelligence about the whereabouts of Anubis' ship, and they still haven't heard anything from Teal'c (Christopher Judge). The Stargate then activates, where they receive a radio signal, from Ambassador Dreylock (Gillian Barber). Expecting to hear that there has been some political development on Langara, they learn instead that Anubis' mothership is over the Kelowna capital.
 
@@ -616,9 +616,9 @@ In Yu's Ha'tak vessel, Teal'c is being detained in a holding cell, where Yu's Fi
 
 Carter and O'Neill arrive in Langara, where they learn that Anubis' Jaffa are taking the capital building, and that they are currently located in a secret bunker deep underground the outskirts of the city. By using a Tok'ra Short range communicator, they are able to contact Jackson in the ship, where he learns that he is over Langara, and he is trying to find out where Jonas is being held, but has only three hours until the Radioactive Tok'ra isotope wears off. They soon learn that Anubis came to Langara to get his hands on Naquadria, and had several Kelownans killed before they complied, and give him the entire stockpile.
 
-> **Major line** [~11:24, estimate] **Daniel Jackson (Michael Shanks):** "Yeah, look at us - lousy hours, constant peril."
+> **Major line** [~13:34, subtitle time] **Daniel Jackson (Michael Shanks):** "Yeah, look at us - lousy hours, constant peril."
 
-**Plot part 2 of 4 · Estimate ~15:56 to ~34:17**
+**Plot part 2 of 4 · ~24:03 to ~37:48**
 
 > **Backstory: Ba'al:** Ba'al: Ba'al, the most pragmatic and charming of the System Lords, who survives the empire's fall by cloning himself and going into business.
 
@@ -633,7 +633,7 @@ Dreylock presents the team Ambassadors Noor (Glynis Davies) and Sevaarin (Jan Bo
 
 Inside Anubis' ship, Daniel is cornered by Jaffa. Meanwhile, Anubis' Goa'uld Lieutenant believes he is ready to start a test to power the superweapon. However, despite this, this causes an overload, and an explosion rocks the ship. Anubis has his First Prime Her'ak (Michael Adamthwaite) kill him. Jaffa leaves the storage room, and Jackson is able to reach Jonas, who attempts an escape, since there isn't enough power to maintain the Goa'uld force field, and it is flickering on and off. For a split second, the force field shuts down, and Jonas manages to jump through. Their next step to escape is to get on board a Tel'tak.
 
-**Plot part 3 of 4 · Estimate ~34:17 to ~53:22**
+**Plot part 3 of 4 · ~37:48 to ~42:17**
 
 On the planets surface, Hammond (Don S. Davis) reluctantly sends SGs 11 and 15 as technical advisers. Meanwhile, Carter (Amanda Tapping) figures out why Anubis (David Palffy) has not left yet: he is ransacking the Museum of Antiquities, and in that museum is a Data Crystal, that may contain the Goa'uld Thanos' knowledge about Naquadria's instability and secrets to its control. With this knowledge, Anubis could easily and successfully power up the super-weapon again. Carter, Teal'c (Christopher Judge) and Dreylock (Gillian Barber) go to the warehouse where the crystal is stored. There, they find the crystal in a box, but Jaffa (Daniel Cudmore) quickly surround them in the storage room.
 
@@ -643,9 +643,9 @@ However, as they arrive, Hale (Doug Abrahams) wants the crystal, and then insist
 
 is destroyed.]] Fortunately, Ba'al's fleet exits hyperspace over Langara, and immediately starts bombarding Anubis' mothership. As stray Ha'tak weapons fire hits the surface, shaking the bunker, O'Neill (Richard Dean Anderson) manages to get his hands on a side arm, and starts killing Jaffa, and Teal'c who also gets a weapon and kills more Jaffa. Her'ak receives an order to retreat through the Stargate, and takes the crystal with him. As he dials the address, Carter attempts to get the crystal off him. Daniel gets the crystal, but a Jaffa is firing his staff weapon at him; the shot meant for Daniel is instead intercepted by Jonas. Meanwhile, Ba'al (Cliff Simon) contacts Anubis and tells him to surrender, but he is not on the bridge. Instead, he uses an escape pod and jumps into hyperspace as his mothership is destroyed over the planet. In the bunker, they have the crystal, and Her'ak leaves, empty handed. With the Jaffa gone, they team check on Jonas, who needs medical attention.
 
-> **This comes back** [~46:42, estimate] This comes back: watch what the team finds on Tartarus in Evolution Part 2 (S07E12), built on what Anubis learned when he probed Jonas Quinn (Corin Nemec) in this episode. (S07E12: Evolution Part 2)
+> **This comes back** [~37:48, estimate] This comes back: watch what the team finds on Tartarus in Evolution Part 2 (S07E12), built on what Anubis learned when he probed Jonas Quinn (Corin Nemec) in this episode. (S07E12: Evolution Part 2)
 
-**Plot part 4 of 4 · Estimate ~53:22 to ~60:00**
+**Plot part 4 of 4 · ~42:17 to ~42:22**
 
 .]] Sometime later in the SGC, Jonas (Corin Nemec) has recovered from his injury, and is prepared to move back to Langara, as Dreylock (Gillian Barber) announces that he is no longer a traitor, and his experience with SG-1 the past year will prove vital to defend the planet from any possible future attacks. Jonas says goodbye to everyone, including O'Neill (Richard Dean Anderson), whose respect he has finally gained. He promises to keep in touch, and asks Jackson (Michael Shanks) to feed his fish. As he approaches the Gate, he turns to look at his team once again, before walking through. In the end, O'Neill welcomes Jackson back as a member of SG-1 and tells him to get ready for dinner by seven o'clock, since Teal'c (Christopher Judge) gets "cranky" from low blood sugar if he is to be late. Jackson then tells him; "not that I mind rejoining SG-1 and exploring the galaxy, meeting new cultures, jeopardy, saving the world, that kind of thing. We get paid for this, right?".
 
@@ -768,11 +768,11 @@ is destroyed.]] Fortunately, Ba'al's fleet exits hyperspace over Langara, and im
 
 ### References and allusions
 
-- **Reference** [~0:00, estimate] Anubis' mothership hanging over the Kelowna capital, staged like the city ships arriving over Earth cities Points at **Independence Day** by Roland Emmerich (1996) (visual gag).
+- **Reference** [~1:57, subtitle time] Anubis' mothership hanging over the Kelowna capital, staged like the city ships arriving over Earth cities Points at **Independence Day** by Roland Emmerich (1996) (visual gag).
   Independence Day (1996) was written by Dean Devlin and Roland Emmerich and directed by Emmerich, the same team behind the Stargate film, and its alien ships looming over cities are the comparison the wiki draws.
   Source: Stargate Wiki episode page, Cultural references
 
-- **This comes back** [~46:42, estimate] This comes back: watch what the team finds on Tartarus in Evolution Part 2 (S07E12), built on what Anubis learned when he probed Jonas Quinn (Corin Nemec) in this episode. (S07E12: Evolution Part 2)
+- **This comes back** [~37:48, estimate] This comes back: watch what the team finds on Tartarus in Evolution Part 2 (S07E12), built on what Anubis learned when he probed Jonas Quinn (Corin Nemec) in this episode. (S07E12: Evolution Part 2)
   Source: Stargate Wiki episode page, Trivia
 
 ### Production and details
@@ -943,11 +943,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fragile_Balance/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: Arrival · Estimate ~0:00 to ~13:03**
+**Part 1 of 4: Arrival · ~0:11 to ~11:49**
 
 - Major **Samantha Carter** (Amanda Tapping) (astrophysicist and Air Force officer) arrives at Stargate Command and meets up with Major General George S. **Hammond** (Don S. Davis), where she is informed of an intruder on the base.
 
@@ -973,9 +973,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fragile_Balan
 
 - While doing some more investigating, O'Neill receives a short flashback with floating lights, and an alien head peering down on him. He tells the team his flashback; he believes that last night, he may have been visited by an **Asgard** (Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty).
 
-> **Major line** [~0:00, estimate] **George Hammond (Don S. Davis):** "Are you saying Colonel O'Neill has somehow regressed more than 30 years overnight?"
+> **Major line** [~0:11, subtitle time] **George Hammond (Don S. Davis):** "Are you saying Colonel O'Neill has somehow regressed more than 30 years overnight?"
 
-**Part 2 of 4: The Escape · Estimate ~13:03 to ~27:59**
+**Part 2 of 4: The Escape · ~11:49 to ~22:42**
 
 **Back in Stargate Command**
 
@@ -1005,7 +1005,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fragile_Balan
 
 - **Hammond:** calls the local authorities to search for him.
 
-**Part 3 of 4: The Plan · Estimate ~27:59 to ~47:54**
+**Part 3 of 4: The Plan · ~22:42 to ~30:43**
 
 - Soon, O'Neill (Richard Dean Anderson) attempts to buy beer from a store, but is quickly kicked out for being too young. He then spots Lt. Colonel Harlan Beck (Gregory Bennett), who used to serve with O'Neill during Operation Prove Force in the Gulf War.
 
@@ -1035,9 +1035,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fragile_Balan
 
 - **Result:** As a result, Loki wondered if he may hold the key to end the Asgard cloning problem. He made clones so as not to arouse the suspicion of the public, but made them in a way that they would not live for long, though even Loki doesn't know why the clone has not reached the target age of 51.
 
-> **Major line** [~31:02, estimate] **Daniel Jackson (Michael Shanks):** "Well, there was the time he got really old, the time he became a caveman, the time we all swapped bodies..."
+> **Major line** [~26:04, subtitle time] **Daniel Jackson (Michael Shanks):** "Well, there was the time he got really old, the time he became a caveman, the time we all swapped bodies..."
 
-**Part 4 of 4: To Loki's alarm · Estimate ~47:54 to ~60:00**
+**Part 4 of 4: To Loki's alarm · ~30:43 to ~41:12**
 
 - To Loki's alarm, O'Neill (Richard Dean Anderson) decides to have Carter contact **Thor** (Michael Shanks). After a few seconds, Thor manages to beam himself on board; he angrily confronts Loki (Peter DeLuise).
 
@@ -1057,16 +1057,16 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fragile_Balan
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~13:03**
+**Plot part 1 of 4 · ~0:11 to ~11:49**
 
 > **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
 
 
 Major Samantha Carter (Amanda Tapping) arrives at Stargate Command and meets up with Major General George S. Hammond (Don S. Davis), where she is informed of an intruder on the base. Hammond tells her that the intruder has used Colonel (Gregory Bennett) Jack O'Neill's ID card to enter the base. When they walk to the holding room the intruder is being held, Carter is surprised to learn that the intruder is a 15-year-old boy wearing clothes that are obviously too big for him. The boy claims that despite appearances, he is Jack O'Neill (Richard Dean Anderson).
 
-> **Major line** [~0:00, estimate] **George Hammond (Don S. Davis):** "Are you saying Colonel O'Neill has somehow regressed more than 30 years overnight?"
+> **Major line** [~0:11, subtitle time] **George Hammond (Don S. Davis):** "Are you saying Colonel O'Neill has somehow regressed more than 30 years overnight?"
 
-> **Reference** [~0:00, estimate] The young Colonel Jack O'Neill (Michael Welch) plays Gran Turismo 3 on a PlayStation 2 Points at **Gran Turismo 3: A-Spec** by Kazunori Yamauchi (2001). Gran Turismo 3 is a racing game in the long running Gran Turismo series, built around collecting and tuning production cars.
+> **Reference** [~0:11, subtitle time] The young Colonel Jack O'Neill (Michael Welch) plays Gran Turismo 3 on a PlayStation 2 Points at **Gran Turismo 3: A-Spec** by Kazunori Yamauchi (2001). Gran Turismo 3 is a racing game in the long running Gran Turismo series, built around collecting and tuning production cars.
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
@@ -1077,7 +1077,7 @@ Some time later, Hammond and SG-1, except O'Neill, are in the Briefing Room with
 
 Later, the team arrives at O'Neill's house to investigate what might have caused his youth. They find some food, which they plan on taking back to the SGC for analysis. While doing some more investigating, O'Neill receives a short flashback with floating lights, and an alien head peering down on him. He tells the team his flashback; he believes that last night, he may have been visited by an Asgard.
 
-**Plot part 2 of 4 · Estimate ~13:03 to ~27:59**
+**Plot part 2 of 4 · ~11:49 to ~22:42**
 
 Back in Stargate Command, the team reports to Hammond (Don S. Davis) about the findings. Hammond is skeptical, but he allows Jackson (Michael Shanks) and Teal'c (Christopher Judge) to investigate past alien abductions with accounts similar to O'Neill's flashback. Meanwhile, Carter is to give a presentation on how to fly F-302 (Nickolas Baric) fighter-interceptors to a group of pilots, even though it was originally O'Neill (Richard Dean Anderson) who was to give the presentation, until circumstances changed. Jackson and Teal'c manage to narrow the database for all alien abduction accounts that match O'Neill's description, and they find eight known claims in the United States of America alone, with them going on for the past 19 years, so they decide to visit the eight people.
 
@@ -1092,21 +1092,21 @@ Jackson and Teal'c talk to the eight people who claimed they were abducted by Al
 
 Fraiser explains to O'Neill that his degeneration may take days or weeks. The side effects will include fatigue and the shut down of vital internal organs. With the Asgard not coming, they seek help from the Tok'ra, who send Selmak/Jacob Carter (Carmen Argenziano) to Earth. They give him a solution: instead of implanting him with a Tok'ra symbiote like last time, they could send him in a stasis pod until they can find a way to halt his cellular degeneration. A reluctant O'Neill asks for five minutes to think about it. Hammond gives him ten minutes. While the rest of the team wonders if he will do it, they detect a security breach. Young (Michael Welch) O'Neill is actually behind this, and since he knows the SGC plans very well, he quickly manages to escape Stargate Command. Hammond calls the local authorities to search for him.
 
-**Plot part 3 of 4 · Estimate ~27:59 to ~47:54**
+**Plot part 3 of 4 · ~22:42 to ~30:43**
 
 Soon, O'Neill (Richard Dean Anderson) attempts to buy beer from a store, but is quickly kicked out for being too young. He then spots Lt. Colonel Harlan Beck (Gregory Bennett), who used to serve with O'Neill during Operation Prove Force in the Gulf War. Young (Michael Welch) O'Neill tells Harlan that he is O'Neill's nephew, and wants him to buy some beer for the boy, though Harlan refuses to do so. In the SGC, Fraiser (Teryl Rothery) and Selmak discover what the small abnormality from his DNA's test might be; the young O'Neill is a clone.
 
 Jackson (Michael Shanks) thinks he knows why he's a clone (being aware of the Asgard's 'degeneration' problem): the Asgard must have cloned the abducted to not arouse any suspicion, so the Asgard could do tests on the abducted, until he is finished, and then switch the bodies back again. In that case, the real O'Neill would return again soon, but in order for the plan to succeed, they need to recapture "Duplicate O'Neill". They then get a phone call from Harlan Beck, concerning O'Neill's "nephew". With that information, they are able to find Duplicate O'Neill in a wooded area by a stream, where they tell him that he's been cloned by an Asgard, and he doesn't have to go into stasis. Instead, they can work on a plan to apprehend the Asgard responsible. O'Neill ultimately agrees to this (though he's not impressed with their apparent disregard for his predicament, just as long as they can get the 'original' O'Neill back), and they plan to send him back to his cabin, where the Asgard would beam the original O'Neill back and take Duplicate O'Neill; he hopes to stop the Asgard, and beam the others on board. Hammond (Don S. Davis) agrees to give O'Neill a Zat'nik'tel, when he insists he's the only one who can do it.
 
-> **Major line** [~31:02, estimate] **Daniel Jackson (Michael Shanks):** "Well, there was the time he got really old, the time he became a caveman, the time we all swapped bodies..."
+> **Major line** [~26:04, subtitle time] **Daniel Jackson (Michael Shanks):** "Well, there was the time he got really old, the time he became a caveman, the time we all swapped bodies..."
 
 That night, Duplicate O'Neill is on his bed, with his team outside the house, when suddenly he is beamed away by an Asgard transporter. The rest of the team rush to his house, where they see the original O'Neill, lying in bed, waking up, wondering what the rest of his team is doing in his bedroom. Meanwhile, Duplicate O'Neill is on board an Asgard science vessel, where an Asgard tells him not to be afraid. However, he is then stunned by O'Neill's Zat. Duplicate O'Neill goes down and finds a console, where he manages to beam the rest of his team on board. The unconscious Asgard is restrained.
 
 The team informs the real O'Neill that he has been abducted by an Asgard for seven days, and that for that time, a clone of him has been made. The Asgard wakes up, and tells the team that his name is Loki (Peter DeLuise), the Norse god of Mischief. Loki tells them that he is a scientist, and for two decades has been abducting humans to conduct research on them. Since the Asgard's cells are degenerating due to excessive cloning, the Asgard will soon die out, and experimenting on humans may hold the solution; he discovered about O'Neill's reputation, as he is "legendary" among the Asgard. As a result, Loki wondered if he may hold the key to end the Asgard cloning problem. He made clones so as not to arouse the suspicion of the public, but made them in a way that they would not live for long, though even Loki doesn't know why the clone has not reached the target age of 51.
 
-> **Reference** [~42:12, estimate] Young O'Neill: Seems he's been playing Dr. Moreau behind your back, about Loki's cloning work Points at **The Island of Doctor Moreau** by H. G. Wells (1896). H. G. Wells's novel is about a scientist on an isolated island who creates animal and human hybrids, and the line compares Loki's secret genetic work to Moreau's.
+> **Reference** [~30:43, estimate] Young O'Neill: Seems he's been playing Dr. Moreau behind your back, about Loki's cloning work Points at **The Island of Doctor Moreau** by H. G. Wells (1896). H. G. Wells's novel is about a scientist on an isolated island who creates animal and human hybrids, and the line compares Loki's secret genetic work to Moreau's.
 
-**Plot part 4 of 4 · Estimate ~47:54 to ~60:00**
+**Plot part 4 of 4 · ~30:43 to ~41:12**
 
 To Loki's alarm, O'Neill (Richard Dean Anderson) decides to have Carter contact Thor (Michael Shanks). After a few seconds, Thor manages to beam himself on board; he angrily confronts Loki (Peter DeLuise). Duplicate O'Neill starts to feel the effects of his degeneration. Thor explains that O'Neill's DNA was altered by the Asgard, a marker added as a tamper-proof safety against illicit research like that conducted by Loki, which resulted in the premature state of O'Neill's clone. He explains that while O'Neill is genetically advanced, research on his DNA did not result in anything that could help them. He assures them that Loki will be punished for his crimes, and after some convincing from O'Neill, Thor agrees to try repairing the clone's DNA, so he will no longer degenerate. He predicts that if he succeeds, the clone will be able to age at the normal rate.
 
@@ -1185,7 +1185,7 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **Reference** [~0:00, estimate] The young Colonel Jack O'Neill (Michael Welch) plays Gran Turismo 3 on a PlayStation 2 Points at **Gran Turismo 3: A-Spec** by Kazunori Yamauchi (2001) (name drop).
+- **Reference** [~0:11, subtitle time] The young Colonel Jack O'Neill (Michael Welch) plays Gran Turismo 3 on a PlayStation 2 Points at **Gran Turismo 3: A-Spec** by Kazunori Yamauchi (2001) (name drop).
   Gran Turismo 3 is a racing game in the long running Gran Turismo series, built around collecting and tuning production cars.
   Source: Stargate Wiki episode page, Cultural references
 
@@ -1193,7 +1193,7 @@ No Goa'uld is spoken in this episode.
   Mini-Me is the small clone of Dr. Evil in the Austin Powers films, introduced in the second film, and O'Neill applies the name to his own young clone.
   Source: Stargate Wiki episode page, Cultural references
 
-- **Reference** [~42:12, estimate] Young O'Neill: Seems he's been playing Dr. Moreau behind your back, about Loki's cloning work Points at **The Island of Doctor Moreau** by H. G. Wells (1896) (name drop).
+- **Reference** [~30:43, estimate] Young O'Neill: Seems he's been playing Dr. Moreau behind your back, about Loki's cloning work Points at **The Island of Doctor Moreau** by H. G. Wells (1896) (name drop).
   H. G. Wells's novel is about a scientist on an isolated island who creates animal and human hybrids, and the line compares Loki's secret genetic work to Moreau's.
   Source: Stargate Wiki episode page, Cultural references
 
@@ -1373,11 +1373,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Orpheus/Transcript) at the Stargate Wiki.
 
-**Part 1 of 5: The Escape · Estimate ~0:00 to ~14:28**
+**Part 1 of 5: The Escape · ~0:20 to ~9:24**
 
 **At Stargate Command**
 
@@ -1409,9 +1409,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Orpheus/Trans
 
 - )
 
-> **Major line** [~9:52, estimate] **Samantha Carter (Amanda Tapping):** "So they fly half-way across the galaxy in a highly advanced spaceship, but they don't use their technology to take over the planet. You know what their weakness turned out to be? Water. I mean, if that's true, why go to all the trouble to invade a planet that's two-thirds water? Not to mention the rain."
+> **Major line** [~7:12, subtitle time] **Samantha Carter (Amanda Tapping):** "So they fly half-way across the galaxy in a highly advanced spaceship, but they don't use their technology to take over the planet. You know what their weakness turned out to be? Water. I mean, if that's true, why go to all the trouble to invade a planet that's two-thirds water? Not to mention the rain."
 
-**Part 2 of 5: The Gate Activates · Estimate ~14:28 to ~28:40**
+**Part 2 of 5: The Gate Activates · ~9:24 to ~19:14**
 
 - **Jackson:** and Carter (Amanda Tapping) find a computer, where they are looking for any anomalies from any incoming wormholes, even though Jackson (Michael Shanks) admits that he doesn't know what to look for, since he still has lost a lot of his memories. Carter leaves him alone so he can continue looking through any anomalies.
 
@@ -1439,9 +1439,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Orpheus/Trans
 
 - **The other three:** are later executed as well.
 
-> **Major line** [~21:23, estimate] **Daniel Jackson (Michael Shanks):** "Why do you watch those movies if all you're gonna do is cut 'em up?"
+> **Major line** [~13:21, subtitle time] **Daniel Jackson (Michael Shanks):** "Why do you watch those movies if all you're gonna do is cut 'em up?"
 
-**Part 3 of 5: On Alpha Site · Estimate ~28:40 to ~44:41**
+**Part 3 of 5: On Alpha Site · ~19:14 to ~41:12**
 
 - **Rak'nor:** is in Stargate Command, where Jackson (Michael Shanks) wonders if he knows of any planets that match the description (two moons, slave labor, and a levitated Ha'tak). Rak'nor (Obi Ndefo) says that there is: Erebus, which Jackson says in Greek mythology is a place where condemned souls pass when they die.
 
@@ -1471,7 +1471,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Orpheus/Trans
 
 - **Teal'c:** is then taken outside and restrained, where he is repeatedly whipped by the Jaffa leader, and the teams can only watch.
 
-**Part 4 of 5: The Plan · Estimate ~44:41 to ~56:30**
+**Part 4 of 5: The Plan · ~41:12 to ~41:17**
 
 - The next morning, Teal'c (Christopher Judge) has returned to the tent, where Bra'tac (Tony Amendola) has improved his health, and Teal'c tells the Jaffa the rescue is coming. He, however, is unable to fight, because he says he is not the Jaffa he once was.
 
@@ -1497,7 +1497,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Orpheus/Trans
 
 - **Teal'c:** manages to snap the leader's neck, killing him.
 
-**Part 5 of 5: On Alpha Site · Estimate ~56:30 to ~60:00**
+**Part 5 of 5: On Alpha Site · ~41:13 to ~42:10**
 
 - **Teal'c:** Rak'nor (Obi Ndefo) and Bra'tac (Tony Amendola) pick up staff weapons, and aim at some more oncoming Jaffa.
 
@@ -1509,7 +1509,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Orpheus/Trans
 
 ### Original plot text
 
-**Plot part 1 of 5 · Estimate ~0:00 to ~14:28**
+**Plot part 1 of 5 · ~0:20 to ~9:24**
 
 At Stargate Command, the Stargate is dialed. SG-1 radios in and says that they are under fire and retreating. Major General George S. Hammond (Don S. Davis) instructs the platoon of guards to prepare for any unwanted visitors. As the Iris is opened, they are bombarded by Staff weapons fire. All of SG-1 but Teal'c (Christopher Judge) manages to get through, where he catches up a few seconds later. However, he is quickly followed by a Jaffa, who tries to shoot, but is quickly gunned down by the platoon. Unfortunately, the Jaffa manages to shoot Teal'c in the abdomen, who collapses to the floor. He is quickly taken to the infirmary.
 
@@ -1525,11 +1525,11 @@ Fraiser then walks in and tells them about Teal'c's recovery progress, and that 
 
 Jackson and Major Samantha Carter (Amanda Tapping) then work out in the gym, where she discusses a movie she recently saw when Aliens invade Earth, but they had a weakness of water. They are then overlooking Teal'c's physical therapy session, where the therapist tells him that he has passed his session for the day. However, Teal'c does not listen, and continues anyway, even ignoring Carter and Jackson, who says that overdoing his recovery could make his recovery last longer. After Teal'c tells them to leave him alone, Jackson hears the same voices again, thinking they were left over memories during his ascension. (He has recovered almost all of his memories from before he died, but is frustrated because he cannot remember anything from the time when he was ascended, not even whether he chose to return to physical form or was forced to. He also wonders whether he would have done more good if he had stayed ascended.)
 
-> **Major line** [~9:52, estimate] **Samantha Carter (Amanda Tapping):** "So they fly half-way across the galaxy in a highly advanced spaceship, but they don't use their technology to take over the planet. You know what their weakness turned out to be? Water. I mean, if that's true, why go to all the trouble to invade a planet that's two-thirds water? Not to mention the rain."
+> **Major line** [~7:12, subtitle time] **Samantha Carter (Amanda Tapping):** "So they fly half-way across the galaxy in a highly advanced spaceship, but they don't use their technology to take over the planet. You know what their weakness turned out to be? Water. I mean, if that's true, why go to all the trouble to invade a planet that's two-thirds water? Not to mention the rain."
 
-> **Reference** [~9:52, estimate] Major Samantha Carter (Amanda Tapping) tears apart a recent film about advanced aliens invading Earth whose weakness is water, while working out with Dr. Daniel Jackson (Michael Shanks) Points at **Signs** by M. Night Shyamalan (2002). Signs is a film about a family facing an alien invasion, in which water proves harmful to the aliens.
+> **Reference** [~7:12, subtitle time] Major Samantha Carter (Amanda Tapping) tears apart a recent film about advanced aliens invading Earth whose weakness is water, while working out with Dr. Daniel Jackson (Michael Shanks) Points at **Signs** by M. Night Shyamalan (2002). Signs is a film about a family facing an alien invasion, in which water proves harmful to the aliens.
 
-**Plot part 2 of 5 · Estimate ~14:28 to ~28:40**
+**Plot part 2 of 5 · ~9:24 to ~19:14**
 
 Jackson (Michael Shanks) and Carter (Amanda Tapping) find a computer, where they are looking for any anomalies from any incoming wormholes, even though Jackson admits that he doesn't know what to look for, since he still has lost a lot of his memories. Carter leaves him alone so he can continue looking through any anomalies. Some time later, Fraiser (Teryl Rothery) tells Teal'c (Christopher Judge) that he has finished his recovery, and has lifted more weights than anyone else, "alien technology not withstanding" (a reference to the Season 4 episode "Upgrades"). However, Teal'c goes to another machine and continues his exercise, despite the fact that he is cleared for active duty. Teal'c tells Fraiser that he is not ready.
 
@@ -1540,13 +1540,13 @@ Colonel Jack O'Neill (Richard Dean Anderson) decides to pay Teal'c a visit, wond
 
 However, despite this, Jackson wants Teal'c to teach him how to kelno'reem, since he keeps hearing voices, and thinks that he is unable to remember because his memories were stripped after he de-ascended. He tells Teal'c that humans meditate even though they also still need sleep. Teal'c agrees to teach him and they begin kelno'reem. While Jackson meditates, he sees a vision where Rya'c (Neil Denis) and Bra'tac (Tony Amendola) are forced to work as slaves, and sees Rya'c being whipped by Jaffa, until Bra'tac offers to take his place. Jackson then tells Teal'c what he has seen. Teal'c says he believes the vision is true because when Jackson had ascended, Jackson watched over Teal'c after he and Bra'tac were the only survivors on the ambush of Kresh'ta. They tell Hammond (Don S. Davis) about this, where the rest of the teem fear that Bra'tac's tretonin supply must almost be depleted. While they cannot determine which planet they are on, Teal'c requests the help of Rak'nor (Obi Ndefo), which Hammond agrees to.
 
-> **Major line** [~21:23, estimate] **Daniel Jackson (Michael Shanks):** "Why do you watch those movies if all you're gonna do is cut 'em up?"
+> **Major line** [~13:21, subtitle time] **Daniel Jackson (Michael Shanks):** "Why do you watch those movies if all you're gonna do is cut 'em up?"
 
 > **The Crisis** Teal'c says he believes the vision is true because when Jackson had ascended, Jackson watched over Teal'c after he and Bra'tac were the only survivors on the ambush of Kresh'ta.
 
 , overlooked by an almost complete Ha'tak.]] Meanwhile, Rya'c and Bra'tac are working as slave miners, where they both hope that rescue is forthcoming, despite the fact that Bra'tac is growing weaker everyday. They then witness four Jaffa unable to pick up a crate of rock then lined up for execution for being too weak to work. Just as they are to be executed, one attempts to flee, only to be killed by the Erebus Commander (David Richmond-Peck). The other three are later executed as well.
 
-**Plot part 3 of 5 · Estimate ~28:40 to ~44:41**
+**Plot part 3 of 5 · ~19:14 to ~41:12**
 
 Rak'nor (Obi Ndefo) is in Stargate Command, where Jackson (Michael Shanks) wonders if he knows of any planets that match the description (two moons, slave labor, and a levitated Ha'tak). Rak'nor says that there is: Erebus, which Jackson says in Greek mythology is a place where condemned souls pass when they die. Rak'nor also tells them that the planet was recently taken by Ba'al (Cliff Simon), and he uses the planet for Jaffa slaves to mine Naquadah to build Ha'tak vessels, until the gases would eventually kill them. The Jaffa are ones who refused to shift allegiance to a new master after theirs was conquered. Rya'c and Bra'tac (Tony Amendola) went there to recruit rebels, but were captured. However, the Tau'ri can not go there, since the Stargate is protected by a shield, and they do not know what the code is to deactivate it. Jackson is then given a flashback where he was ascended and witnessed Rya'c (Neil Denis) and Bra'tac approaching the Stargate after recruiting rebels, and sending the deactivation code with a Goa'uld GDO, but were captured before they could flee.
 
@@ -1556,7 +1556,7 @@ The SG teams activate the Stargate, and send the code to deactivate the shield. 
 
 At night, Teal'c and Rak'nor sneak into the tents without detection, where Teal'c reunites with his son, and see a dying Bra'tac. Teal'c gives him some tretonin, which is helping. Rya'c attempts to convince Teal'c that he shouldn't just come to Erebus to rescue Rya'c and Bra'tac, and they should free all the slaves. Rak'nor says there are too many, but Rya'c says the slaves will fight for their freedom. Unfortunately, the conversation is cut short when O'Neill radios him and tells him to get out, since he has been made. Both Rak'nor and Teal'c are caught. Teal'c is then taken outside and restrained, where he is repeatedly whipped by the Jaffa leader, and the teams can only watch.
 
-**Plot part 4 of 5 · Estimate ~44:41 to ~56:30**
+**Plot part 4 of 5 · ~41:12 to ~41:17**
 
 The next morning, Teal'c (Christopher Judge) has returned to the tent, where Bra'tac (Tony Amendola) has improved his health, and Teal'c tells the Jaffa the rescue is coming. He, however, is unable to fight, because he says he is not the Jaffa he once was. Meanwhile, SG-1 and SG-3 notice that the enemy Jaffa are heading towards the Gate, so in order to ensure the success of the mission to free the enslaved Jaffa, O'Neill (Richard Dean Anderson) needs to create a big distraction: disabling the anti-gravity platform on the half-built Ha'tak.
 
@@ -1566,7 +1566,7 @@ Back at the tent, Bra'tac has recovered much of his strength. He notices Teal'c'
 
 and SG-3 firing on Jaffa.]] Meanwhile, with the SG teams gunning down the Jaffa, the slaves start a revolt and fight against the masters. Teal'c takes the leader and fights him in hand-to-hand combat. Though Rak'nor (Obi Ndefo) is about to shoot the leader, Rya'c tells him to stop, to allow Teal'c to finish this battle on his own. Teal'c manages to snap the leader's neck, killing him.
 
-**Plot part 5 of 5 · Estimate ~56:30 to ~60:00**
+**Plot part 5 of 5 · ~41:13 to ~42:10**
 
 Teal'c (Christopher Judge), Rak'nor (Obi Ndefo) and Bra'tac (Tony Amendola) pick up staff weapons, and aim at some more oncoming Jaffa.
 
@@ -1574,7 +1574,7 @@ Sometime later, SG-1 returns through the Stargate back to Earth, where they give
 
 In the end, Teal'c has gained his confidence back, and is able to kelno'reem again, despite it no longer being necessary. Teal'c tells Jackson (Michael Shanks) that O'Neill (Richard Dean Anderson) declared that Teal'c has his "mojo" back. Teal'c and Daniel meditate together and converse about Daniel's ascension. Both agree that for the first time they feel that they are involved in something important and that they belong in the SGC.
 
-> **Reference** [~58:03, estimate] Colonel Jack O'Neill (Richard Dean Anderson), on Teal'c: If he's really lost his mojo Points at **Austin Powers: The Spy Who Shagged Me** by Mike Myers (1999). In the second Austin Powers film, Austin Powers has his mojo stolen and has to recover it, and O'Neill borrows the word for Teal'c's lost confidence.
+> **Reference** [~42:05, subtitle time] Colonel Jack O'Neill (Richard Dean Anderson), on Teal'c: If he's really lost his mojo Points at **Austin Powers: The Spy Who Shagged Me** by Mike Myers (1999). In the second Austin Powers film, Austin Powers has his mojo stolen and has to recover it, and O'Neill borrows the word for Teal'c's lost confidence.
 
 ### Characters
 
@@ -1697,11 +1697,11 @@ In the end, Teal'c has gained his confidence back, and is able to kelno'reem aga
 
 ### References and allusions
 
-- **Reference** [~9:52, estimate] Major Samantha Carter (Amanda Tapping) tears apart a recent film about advanced aliens invading Earth whose weakness is water, while working out with Dr. Daniel Jackson (Michael Shanks) Points at **Signs** by M. Night Shyamalan (2002) (paraphrase).
+- **Reference** [~7:12, subtitle time] Major Samantha Carter (Amanda Tapping) tears apart a recent film about advanced aliens invading Earth whose weakness is water, while working out with Dr. Daniel Jackson (Michael Shanks) Points at **Signs** by M. Night Shyamalan (2002) (paraphrase).
   Signs is a film about a family facing an alien invasion, in which water proves harmful to the aliens.
   Source: Stargate Wiki episode page, Cultural references
 
-- **Reference** [~58:03, estimate] Colonel Jack O'Neill (Richard Dean Anderson), on Teal'c: If he's really lost his mojo Points at **Austin Powers: The Spy Who Shagged Me** by Mike Myers (1999) (name drop).
+- **Reference** [~42:05, subtitle time] Colonel Jack O'Neill (Richard Dean Anderson), on Teal'c: If he's really lost his mojo Points at **Austin Powers: The Spy Who Shagged Me** by Mike Myers (1999) (name drop).
   In the second Austin Powers film, Austin Powers has his mojo stolen and has to recover it, and O'Neill borrows the word for Teal'c's lost confidence.
   Source: Stargate Wiki episode page, Cultural references
 
@@ -1893,11 +1893,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Revisions/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: Arrival · Estimate ~0:00 to ~20:12**
+**Part 1 of 4: Arrival · ~0:16 to ~21:37**
 
 - finds a dome on **P3X-289** (World visited in S07E05 "Revisions"). Stargate Command sends a MALP through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) to P3X-289, a planet with a highly toxic atmosphere, including finding Sulfur dioxide, Carbon monoxide, Methane and Ammonia.
 
@@ -1933,7 +1933,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Revisions/Tra
 
 - **Pallan:** offers to show Carter the generators the next day. Meanwhile, the female member of the council wakes up from her sleep and then walks out of her home and through the barrier into the toxic area outside.
 
-**Part 2 of 4: A Discovery · Estimate ~20:12 to ~35:13**
+**Part 2 of 4: A Discovery · ~21:37 to ~39:26**
 
 - The next morning, Jackson (Michael Shanks) still wants to know about the past of their civilization, and Evalla (Tiffany Lyndall-Knight) shows him to a room full of old books, and helps him translate them, since Jackson does not wish to access the Link. She says that once the people started using the Link, they didn't really need books any more.
 
@@ -1963,7 +1963,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Revisions/Tra
 
 - **Carter:** radios O'Neill and tells him its happening again, everybody's freezing. The team meets up inside a house, where they agree that the culprit this is the Link; every time the power levels drop, everyone is in some sort of trance, and then continue as if everything is normal, because the Link wants them to believe everything is normal.
 
-**Part 3 of 4: A Wedding · Estimate ~35:13 to ~51:34**
+**Part 3 of 4: A Wedding · ~39:26 to ~41:53**
 
 - **Their plan:** is to convince people that the Link is lying to them, and to reprogram it, while Jackson (Michael Shanks) continues to read in the old books to find proof that not everything was as it is now. O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) then plan to leave to retrieve their suits to make contact with Earth.
 
@@ -1989,7 +1989,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Revisions/Tra
 
 - **Carter:** realizes that the Link is compensating for energy loss by shrinking the dome--and sacrificing some of the population so the remainder can survive. Asking him to trust her, Carter gently reaches out to Pallan's forehead and removes the device, which does not kill him.
 
-**Part 4 of 4: The Story Continues · Estimate ~51:34 to ~60:00**
+**Part 4 of 4: The Story Continues · ~41:53 to ~42:56**
 
 - Pallan (Christopher Heyerdahl), now realizing the Link is false, helps Carter (Amanda Tapping) in trying to reprogram it. However, in the process, the Link updates itself again.
 
@@ -2009,7 +2009,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Revisions/Tra
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~20:12**
+**Plot part 1 of 4 · ~0:16 to ~21:37**
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
@@ -2026,11 +2026,11 @@ SG-1 is dispatched to retrieve the probe and investigate the inside of the dome.
 
 arrives inside the dome.]] The team then notices a young boy peering at them from behind a tree. He tells them that his name is Nevin (Liam Ranger), and that he can take them to the village to meet his people, but only if he can have a Hazmat suit, which SG-1 obliges to. They soon arrive at the village, and meet Nevin's father, Kendrick (Peter LaCroix) who, as well as other villagers haven't seen any visitors before. They all wear silver devices on their left temples. SG-1 is then taken to the Council, where they are greeted by four councilors. SG-1 explains that they avoided the toxic atmosphere through the Hazmat suits, and came from Earth by Stargate. At first, the councilors do not know what it is, until the entire village pauses for a moment, and then remembers the Stargate as the "Gate of Magh Mar". The councilors then explain to them the devices on their heads, known as the "Link", which gives everyone the same information whenever they need it.
 
-> **Reference** [~8:50, estimate] Colonel Jack O'Neill (Richard Dean Anderson) greets the boy with a drawn out Hello, Nevin Points at **Seinfeld** by Larry David and Jerry Seinfeld (1989). In Seinfeld, Jerry Seinfeld greets his neighbour Newman with a contemptuous Hello, Newman, and the wiki reads O'Neill's greeting to Nevin as the same joke.
+> **Reference** [~6:42, subtitle time] Colonel Jack O'Neill (Richard Dean Anderson) greets the boy with a drawn out Hello, Nevin Points at **Seinfeld** by Larry David and Jerry Seinfeld (1989). In Seinfeld, Jerry Seinfeld greets his neighbour Newman with a contemptuous Hello, Newman, and the wiki reads O'Neill's greeting to Nevin as the same joke.
 
 Afterward, O'Neill and Teal'c (Christopher Judge) manage to move the MALP in a way that they could make contact with the SGC. Major General George S. Hammond (Don S. Davis) is pleased with the situation, and gives O'Neill another 24 hours until the next scheduled contact, meaning SG-1 is to stay the night in the village. O'Neill and Teal'c stay the night in Nevin and Kendrick's home, while Carter and Jackson stay in another house, belonging to Pallan (Christopher Heyerdahl) and his wife Evalla (Tiffany Lyndall-Knight). The couple tells them that a few hundred years ago, their advanced technology slowly poisoned their world, and started creating the dome by using Geothermal energy, and seriously cut back on their advanced technological lifestyle, and have been for 400 years. Jackson asks about their history, and Evalla offers him a link, but Carter says it might not be compatible with Earth human physiology. Pallan offers to show Carter the generators the next day. Meanwhile, the female member of the council wakes up from her sleep and then walks out of her home and through the barrier into the toxic area outside.
 
-**Plot part 2 of 4 · Estimate ~20:12 to ~35:13**
+**Plot part 2 of 4 · ~21:37 to ~39:26**
 
 The next morning, Jackson (Michael Shanks) still wants to know about the past of their civilization, and Evalla (Tiffany Lyndall-Knight) shows him to a room full of old books, and helps him translate them, since Jackson does not wish to access the Link. She says that once the people started using the Link, they didn't really need books any more.
 
@@ -2042,7 +2042,7 @@ Carter believes the Link might be responsible for this, but they continue with t
 
 walks away, and Jackson chases after her.]] Carter then notices everybody freezing again. Jackson witnesses Evalla walking away. Jackson tries to stop her, but she walks round a corner. Jackson runs after her, but when he turns the corner, it's a dead end. He walks to the end and realizes he is approaching the barrier and stops himself. Carter radios O'Neill and tells him its happening again, everybody's freezing. The team meets up inside a house, where they agree that the culprit this is the Link; every time the power levels drop, everyone is in some sort of trance, and then continue as if everything is normal, because the Link wants them to believe everything is normal.
 
-**Plot part 3 of 4 · Estimate ~35:13 to ~51:34**
+**Plot part 3 of 4 · ~39:26 to ~41:53**
 
 Their plan is to convince people that the Link is lying to them, and to reprogram it, while Jackson (Michael Shanks) continues to read in the old books to find proof that not everything was as it is now. O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) then plan to leave to retrieve their suits to make contact with Earth. However, on the way to Nevin (Liam Ranger) and Kendrick's house, Nevin stops them and tells them that their home is somewhere else, but insists he lived in the current location for his whole life. After they make it to their "home" and retrieve their Hazmat suits, they tell Kendrick (Peter LaCroix) that they will make contact with Earth, and re-iterates their desire to leave the dome. However, Kendrick appears to change his mind, and denies making the request, as well as finding out that Nevin no longer wishes to become an explorer, but a gardener instead, like his father. Knowing the Link is manipulating their minds, O'Neill wishes for Kendrick to remove it. However, he says he can't as removing the Link would cause "instant death", something they never said before.
 
@@ -2052,7 +2052,7 @@ Daniel continues to look through the library, and then finds something to back C
 
 Back in the control room, Carter tries to convince Pallan that removing the Link would not be fatal, because Evalla removed hers at dinner last night to offer it to Daniel. Now, though, the Link has updated everyone's memories so that they will think removing the link device will kill them. Carter realizes that the Link is compensating for energy loss by shrinking the dome--and sacrificing some of the population so the remainder can survive. Asking him to trust her, Carter gently reaches out to Pallan's forehead and removes the device, which does not kill him.
 
-**Plot part 4 of 4 · Estimate ~51:34 to ~60:00**
+**Plot part 4 of 4 · ~41:53 to ~42:56**
 
 Pallan (Christopher Heyerdahl), now realizing the Link is false, helps Carter (Amanda Tapping) in trying to reprogram it. However, in the process, the Link updates itself again. This time, the village people think that SG-1 needs help, having been made to believe that SG-1 was disconnected from the Link. After O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) re-enter the dome and have shucked their gear, they notice they are being followed by everyone in the village, and are soon completely surrounded with their backs to the dome. Kendrick (Peter LaCroix) offers them the devices to connect them to the Link, which O'Neill refuses.
 
@@ -2126,7 +2126,7 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **Reference** [~8:50, estimate] Colonel Jack O'Neill (Richard Dean Anderson) greets the boy with a drawn out Hello, Nevin Points at **Seinfeld** by Larry David and Jerry Seinfeld (1989) (paraphrase).
+- **Reference** [~6:42, subtitle time] Colonel Jack O'Neill (Richard Dean Anderson) greets the boy with a drawn out Hello, Nevin Points at **Seinfeld** by Larry David and Jerry Seinfeld (1989) (paraphrase).
   In Seinfeld, Jerry Seinfeld greets his neighbour Newman with a contemptuous Hello, Newman, and the wiki reads O'Neill's greeting to Nevin as the same joke.
   Source: Stargate Wiki episode page, Cultural references
 
@@ -2289,11 +2289,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lifeboat) at the Stargate Wiki (link goes to the episode page, which links to its transcript).
 
-**Part 1 of 2: A Discovery · Estimate ~0:00 to ~42:17**
+**Part 1 of 2: A Discovery · ~10:12 to ~36:26**
 
 - on **P2A-347** (World visited in S07E06 "Lifeboat"). While exploring P2A-347, SG-1 encounters a crashed alien space ship containing a plethora of Stasis pods.
 
@@ -2331,9 +2331,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lifeboat) at 
 
 - **Hopefully his people:** will eventually find a way to recover them, but meantime their civilization will be saved.
 
-> **Major line** [~7:22, estimate] **Janet Fraiser (Teryl Rothery):** "I honestly don't know, sir. His preliminary EEG readings are like nothing I've ever seen. On one hand, there's indication of coma. But at the same time we're seeing readings like those of a dozen people all jumbled together."
+> **Major line** [~10:12, subtitle time] **Janet Fraiser (Teryl Rothery):** "I honestly don't know, sir. His preliminary EEG readings are like nothing I've ever seen. On one hand, there's indication of coma. But at the same time we're seeing readings like those of a dozen people all jumbled together."
 
-**Part 2 of 2: Carter brings Pharrin to Stargate Command to · Estimate ~42:17 to ~60:00**
+**Part 2 of 2: Carter brings Pharrin to Stargate Command to · ~36:26 to ~41:44**
 
 - Carter brings Pharrin (James Parks) to Stargate Command to prove that the Stargate works. He is able to talk to Tyron and his son, who both agree to the sacrifice to save their people.
 
@@ -2355,7 +2355,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lifeboat) at 
 
 ### Original plot text
 
-**Plot part 1 of 2 · Estimate ~0:00 to ~42:17**
+**Plot part 1 of 2 · ~10:12 to ~36:26**
 
 on P2A-347.]] While exploring P2A-347, SG-1 encounters a crashed alien space ship containing a plethora of Stasis pods. The team separates to cover more territory and see how many aliens are contained in the pods. Soon after Jack O'Neill (Richard Dean Anderson) finds a pod that has failed, SG-1 is attacked by an energy wave. Teal'c (Christopher Judge) soon recovers to find Colonel Jack O'Neill and Major Samantha Carter (Amanda Tapping) unconscious and suspects that they are not alone on the ship. He finds Jackson (Michael Shanks) awake but terrified, and seemingly unaware of who Teal'c is. Another SG team brings all four back to Stargate Command.
 
@@ -2366,15 +2366,15 @@ on P2A-347.]] While exploring P2A-347, SG-1 encounters a crashed alien space shi
 
 Jack O'Neill is about to be hit with a stun weapon.]] SG-1 is examined by Dr. Janet Fraiser (Teryl Rothery) who finds that O'Neill and Carter just suffered minor neural shock but Jackson had become host to many different minds of the alien ship's crew. Jackson's own mind is in a coma like state, but the alien minds are all tangled up together, struggling to control the body. They emerge one at a time and are interviewed. Fraiser learns from crewman Tryan (Travis Webster) that the ship named the Stromos is one of the three ships built by Talthuns as a last hope to preserve their civilization, which was facing the destruction of a dark star. The ship was headed to Ardena but malfunctioned and crashed on P2A-347. During the conversation many other people emerge including Martice the Sovereign and a young boy named Keenin (Ryan Drescher), the son of one of the crew.
 
-> **Major line** [~7:22, estimate] **Janet Fraiser (Teryl Rothery):** "I honestly don't know, sir. His preliminary EEG readings are like nothing I've ever seen. On one hand, there's indication of coma. But at the same time we're seeing readings like those of a dozen people all jumbled together."
+> **Major line** [~10:12, subtitle time] **Janet Fraiser (Teryl Rothery):** "I honestly don't know, sir. His preliminary EEG readings are like nothing I've ever seen. On one hand, there's indication of coma. But at the same time we're seeing readings like those of a dozen people all jumbled together."
 
-> **This comes back** [~7:22, estimate] This comes back: watch what happens when Richard Woolsey (Robert Picardo) cites the events of this mission in his briefing in Inauguration (S07E20). (S07E20: Inauguration)
+> **This comes back** [~10:12, subtitle time] This comes back: watch what happens when Richard Woolsey (Robert Picardo) cites the events of this mission in his briefing in Inauguration (S07E20). (S07E20: Inauguration)
 
 battles with the other personalities in his head.]] Major General George S. Hammond then dispatches the rest of SG-1 back to the planet to investigate the alien ship and find a way to cure Jackson. They discover that the minds of the passengers are being saved in the ship's computer. The ship's power source is failing and there is not enough energy to restore the minds in the computer to the bodies held in cryogenic freeze. They also find that one of the crew, Pharrin (James Parks) (Keenin's father) is awake and he was the one that downloaded the other minds into Jackson's body. The crewman also carries many minds within himself. When a pod would fail he would download the person's mind into his own. Once the pods failed and the bodies died, there was nowhere for the minds to go and they would be completely lost as the computer failed. Since the crewman was becoming delirious from too many minds inhabiting his body, he wanted to save more of the crew by putting them into Jackson and the rest of SG1. However, Teal'c recovered from his stun weapon much sooner that Pharrin expected, so he was only able to use Jackson as a vessel.
 
 Pharrin begs Teal'c and Carter to each host some of his people. Since they are the last survivors of their planet, he believes every one is precious. They refuse, but Carter explains about the Stargate. She says she can provide their ship with a new energy source, enough to revive all the remaining survivors into their own bodies and power a stasis chamber for Pharrin. Then Stargate Command can relocate them to a new planet, perhaps even Ardena. Their only condition is that all the alien minds be removed from Jackson and placed into Pharrin. Hopefully his people will eventually find a way to recover them, but meantime their civilization will be saved.
 
-**Plot part 2 of 2 · Estimate ~42:17 to ~60:00**
+**Plot part 2 of 2 · ~36:26 to ~41:44**
 
 Carter brings Pharrin (James Parks) to Stargate Command to prove that the Stargate works. He is able to talk to Tyron and his son, who both agree to the sacrifice to save their people. The boy is just happy he will be with his father again (as both their minds will be in the same body). However the sovereign, Martice, gains control of Jackson's body and orders Pharrin not to go through with the plan. He wants to keep Jackson's body for himself, and he doesn't care if all his people die. Pharrin kneels, bound by his oath of loyalty. Suddenly an exasperated O'Neill (Richard Dean Anderson) rushes in from the observation room and pulls Pharrin to his feet. He tells him his sovereign is dead. He has to save his people now. A shaken Pharrin agrees.
 
@@ -2440,7 +2440,7 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **This comes back** [~7:22, estimate] This comes back: watch what happens when Richard Woolsey (Robert Picardo) cites the events of this mission in his briefing in Inauguration (S07E20). (S07E20: Inauguration)
+- **This comes back** [~10:12, subtitle time] This comes back: watch what happens when Richard Woolsey (Robert Picardo) cites the events of this mission in his briefing in Inauguration (S07E20). (S07E20: Inauguration)
   Source: Stargate Wiki episode page, Inauguration episode page, Trivia
 
 ### Production and details
@@ -2611,11 +2611,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Enemy_Mine/Transcript) at the Stargate Wiki.
 
-**Part 1 of 3: On P3X-403 · Estimate ~0:00 to ~15:29**
+**Part 1 of 3: On P3X-403 · ~0:26 to ~19:21**
 
 - After being on the planet **P3X-403** (World visited in S07E07 "Enemy Mine") for three months, Colonel Martin Edwards (Michael Rooker), who is in charge of the survey operation on the planet, is informed that they have found a significant amount of Naquadah deposits which could be mined to meet The Pentagon's need for the production of BC-303s and battle cruisers.
 
@@ -2629,9 +2629,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Enemy_Mine/Tr
 
 - The experience of seeing Ritter's corpse causes Major Evan Lorne, a new recruit who has been never off-world to throw up.
 
-> **Major line** [~5:51, estimate] **Daniel Jackson (Michael Shanks):** "You found all those and you didn't contact me?"
+> **Major line** [~14:59, subtitle time] **Daniel Jackson (Michael Shanks):** "You found all those and you didn't contact me?"
 
-**Part 2 of 3: Negotiations · Estimate ~15:29 to ~37:32**
+**Part 2 of 3: Negotiations · ~19:21 to ~34:32**
 
 - During the search the Unas (Sean Tyson) attack the group. Both sides are taking casualties.
 
@@ -2655,9 +2655,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Enemy_Mine/Tr
 
 - **Daniel:** and Chaka begin further consultation with the Unas tribe's Alpha Male Kor Asek.
 
-> **Major line** [~33:29, estimate] **Daniel Jackson (Michael Shanks):** "It has to be something about this area, this mine. They don't want us here."
+> **Major line** [~24:08, estimate] **Daniel Jackson (Michael Shanks):** "It has to be something about this area, this mine. They don't want us here."
 
-**Part 3 of 3: While Daniel is in negotiations with the · Estimate ~37:32 to ~60:00**
+**Part 3 of 3: While Daniel is in negotiations with the · ~34:32 to ~43:00**
 
 - While Daniel is in negotiations with the Unas (Sean Tyson), he tells them that they must negotiate with the humans, or they will relocate them. The Unas counteracts with, no they cannot, and if they try they will relocate the humans, as they have many tribes.
 
@@ -2679,7 +2679,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Enemy_Mine/Tr
 
 ### Original plot text
 
-**Plot part 1 of 3 · Estimate ~0:00 to ~15:29**
+**Plot part 1 of 3 · ~0:26 to ~19:21**
 
 After being on the planet P3X-403 for three months, Colonel Martin Edwards (Michael Rooker), who is in charge of the survey operation on the planet, is informed that they have found a significant amount of Naquadah deposits which could be mined to meet The Pentagon's need for the production of BC-303s and battle cruisers.
 
@@ -2690,14 +2690,14 @@ However shortly after this discovery Lt. Ritter (Kirk Caouette), a member of Edw
 
 Dr. Daniel Jackson (Michael Shanks) after having examined some mining artifacts that Edwards' team had found while working on the planet informs the team that the mining instruments were used by Unas (Sean Tyson). Daniel recommends to Edwards that he shut down the operation saying that there still could be Unas on the planet and they may be responsible for Ritters disappearance. Edwards refuses to listen to Daniel's suggestion.
 
-> **Major line** [~5:51, estimate] **Daniel Jackson (Michael Shanks):** "You found all those and you didn't contact me?"
+> **Major line** [~14:59, subtitle time] **Daniel Jackson (Michael Shanks):** "You found all those and you didn't contact me?"
 
 > **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
 
 
 Teal'c (Christopher Judge) of Chulak, while leading a search party for Ritter and accompanied by Major Evan Lorne (Kavan Smith) finds him dead hanging up on a wooden structure used by the Unas to ward off their enemies. Edwards, after having recovered Ritter's body, gives the order to find the Unas responsible for the lieutenant's death much to the objection of Daniel Jackson. The experience of seeing Ritter's corpse causes Major Evan Lorne, a new recruit who has been never off-world to throw up.
 
-**Plot part 2 of 3 · Estimate ~15:29 to ~37:32**
+**Plot part 2 of 3 · ~19:21 to ~34:32**
 
 > **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
 
@@ -2708,15 +2708,15 @@ During the search the Unas (Sean Tyson) attack the group. Both sides are taking 
 
 Back at SGC, Edwards is informed by General Maurice Vidrine (Steven Williams) who is in charge of the BC-303 production (possibly also commander of the Air Force Space Command) that the Pentagon wants his team to head back to P3X-403 and commence mining operations. Daniel convinces the General that with the help of Chaka (G. Patrick Currie), an Unas that Daniel has met previously, they would be able to settle the Unas problem peacefully, as this is their world after all. The General reluctantly agrees, but tells Daniel that if the negotiations fail, Edwards is permitted to use lethal force to get the Naquadah.
 
-> **Reference** [~20:32, estimate] Two soldiers in the episode are named Penhall and Hanson Points at **21 Jump Street** by Stephen J. Cannell (1987). Peter DeLuise starred in 21 Jump Street as Doug Penhall, opposite Johnny Depp as Tom Hanson, and the wiki documents both names, plus Steven Williams (General Maurice Vidrine) having played Captain Fuller in that show.
+> **Reference** [~19:53, estimate] Two soldiers in the episode are named Penhall and Hanson Points at **21 Jump Street** by Stephen J. Cannell (1987). Peter DeLuise starred in 21 Jump Street as Doug Penhall, opposite Johnny Depp as Tom Hanson, and the wiki documents both names, plus Steven Williams (General Maurice Vidrine) having played Captain Fuller in that show.
 
 Back on the planet, Daniel with the help of Chaka manages to communicate with the Unas. Daniel finds out that the area that they were in was sacred to the Unas because that is the place where they were slaves to the Goa'uld and where they rose up against them to defeat them and end their slavery. Daniel informs Edwards about this and tells him that they shouldn't begin mining there. However, the Colonel tells Daniel that they aren't going anywhere because they have just found a solid deposit of Naquadah which weighs 53,000 metric tons.
 
 Daniel reports back through a video transmission to the SGC. Vidrine tells him that they need the Naquadah and that the Unas will have to be tranquilized and relocated. Daniel asks if he can work something out with the Unas instead. The General gives him 24 hours. Daniel and Chaka begin further consultation with the Unas tribe's Alpha Male Kor Asek.
 
-> **Major line** [~33:29, estimate] **Daniel Jackson (Michael Shanks):** "It has to be something about this area, this mine. They don't want us here."
+> **Major line** [~24:08, estimate] **Daniel Jackson (Michael Shanks):** "It has to be something about this area, this mine. They don't want us here."
 
-**Plot part 3 of 3 · Estimate ~37:32 to ~60:00**
+**Plot part 3 of 3 · ~34:32 to ~43:00**
 
 While Daniel is in negotiations with the Unas (Sean Tyson), he tells them that they must negotiate with the humans, or they will relocate them. The Unas counteracts with, no they cannot, and if they try they will relocate the humans, as they have many tribes. When Daniel asks how many tribes, he's surprised as to quite how many tribes there are on the planet. He immediately tries to contact the team not to do anything rash, just as he hears gunfire. He runs over towards the gunfire and finds a dead Unas that Lt. Woeste (Dean Redman) had killed thinking it was trying to attack him. Daniel informs the soldier that he was only wanting to get a necklace that he had lost in the previous fight with the search party that was located by the soldier that had killed him, in reality he was only walking towards him. The rest of the Unas hearing the gunfire gather together to attack the party. Edwards (Michael Rooker) tells Daniel, "Let them come, we'll be ready for them", and lifts up his weapon. However, Daniel tells Edwards that he would not stand a chance since there are many more Unas than he thinks; they'll never stand a chance.
 
@@ -2803,7 +2803,7 @@ The only alien language spoken in this episode is Unas; no Goa'uld is spoken.
   Enemy Mine began as a novella by Barry B. Longyear and became a 1985 film in which a human and a reptilian alien must learn to communicate and cooperate to survive, the same shape as Dr. Daniel Jackson (Michael Shanks) and the Unas here.
   Source: Stargate Wiki episode page, Cultural references
 
-- **Reference** [~20:32, estimate] Two soldiers in the episode are named Penhall and Hanson Points at **21 Jump Street** by Stephen J. Cannell (1987) (name drop).
+- **Reference** [~19:53, estimate] Two soldiers in the episode are named Penhall and Hanson Points at **21 Jump Street** by Stephen J. Cannell (1987) (name drop).
   Peter DeLuise starred in 21 Jump Street as Doug Penhall, opposite Johnny Depp as Tom Hanson, and the wiki documents both names, plus Steven Williams (General Maurice Vidrine) having played Captain Fuller in that show.
   Source: Stargate Wiki episode page, Cultural references
 
@@ -2983,11 +2983,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Space_Race/Transcript) at the Stargate Wiki.
 
-**Part 1 of 3: Arrival · Estimate ~0:00 to ~33:03**
+**Part 1 of 3: Arrival · ~2:18 to ~23:07**
 
 - Major **Samantha Carter** (Amanda Tapping) (astrophysicist and Air Force officer) is called to Stargate Command to meet Warrick (Alex Zahara) Finn, the Serrakin SG-1 rescued from an uncharted planet. (See "Forsaken") He has flown in on the Sebrus to ask for her help to win a race in exchange for access to the Serrakin ion drive, and other technology.
 
@@ -3023,9 +3023,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Space_Race/Tr
 
 - On Teal'c asking, Eamon is certain the ship could win without the Naquadah generator, but with it, it's practically a guarantee. After they step out for some food, a man quickly steps out from where he was hiding and heads for the ship's boarding ramp, carrying a toolbox.
 
-> **Major line** [~0:00, estimate] **Samantha Carter (Amanda Tapping):** "Look. I know that this could be dangerous. But this is our job, right? It's what we signed on to do. We take risks in the hopes of achieving new levels of technology. If—and I stress if—participating in this race happens to be a little bit, I don't know..."
+> **Major line** [~2:18, subtitle time] **Samantha Carter (Amanda Tapping):** "Look. I know that this could be dangerous. But this is our job, right? It's what we signed on to do. We take risks in the hopes of achieving new levels of technology. If—and I stress if—participating in this race happens to be a little bit, I don't know..."
 
-**Part 2 of 3: A Discovery · Estimate ~33:03 to ~50:23**
+**Part 2 of 3: A Discovery · ~23:07 to ~36:26**
 
 - is attacked by drone. The race starts and the first stage is using shields to defend against weapon drones.
 
@@ -3049,7 +3049,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Space_Race/Tr
 
 - Back in the race, Warrick and Carter decide to rescue Jarlath (Scott MacDonald) and find out he has been sabotaged as well.
 
-**Part 3 of 3: At Tech Con · Estimate ~50:23 to ~60:00**
+**Part 3 of 3: At Tech Con · ~36:26 to ~42:34**
 
 **At Tech Con**
 
@@ -3069,14 +3069,14 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Space_Race/Tr
 
 ### Original plot text
 
-**Plot part 1 of 3 · Estimate ~0:00 to ~33:03**
+**Plot part 1 of 3 · ~2:18 to ~23:07**
 
 > **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
 
 
 ]] Major Samantha Carter (Amanda Tapping) is called to Stargate Command to meet Warrick (Alex Zahara) Finn, the Serrakin SG-1 rescued from an uncharted planet. (See "Forsaken") He has flown in on the Sebrus to ask for her help to win a race in exchange for access to the Serrakin ion drive, and other technology. Warrick explains that it is called the Loop of Kon Garat hosted by the planet's largest corporation known as Tech Con Group. The race is hosted every year which anyone can enter and the winner gets a lucrative contract with Tech Con. Since diplomacy between Earth and Hebridan has been slow, Warrick came up with an unoffical way to offer the technology. He's arranged for a small group from Earth to come on a diplomatic visit, there are no race rules saying they can't help him win, and if they just so happen to learn about Serrakin technology, it can't be helped. Diagnostics of the Sebrus showed greatly improved efficiency when Carter recharged it with a Naquadah generator. To his surprise, Carter asks to fly with him because the generators are precious to humans and they know how to hook it up, as he was expecting to just borrow one. Warrick is reluctant at first because the race is dangerous, but is convinced to accept Carter as his co-pilot as danger is part of what the SGC does.
 
-> **Major line** [~0:00, estimate] **Samantha Carter (Amanda Tapping):** "Look. I know that this could be dangerous. But this is our job, right? It's what we signed on to do. We take risks in the hopes of achieving new levels of technology. If—and I stress if—participating in this race happens to be a little bit, I don't know..."
+> **Major line** [~2:18, subtitle time] **Samantha Carter (Amanda Tapping):** "Look. I know that this could be dangerous. But this is our job, right? It's what we signed on to do. We take risks in the hopes of achieving new levels of technology. If—and I stress if—participating in this race happens to be a little bit, I don't know..."
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
@@ -3090,7 +3090,7 @@ The race data comes in, explaining the course and who Warrick and Carter are rac
 
 Warrick takes Carter with him to the parts shop they've been regularly dealing with to pick up his order. The owner Taupen (Nick Misura) clearly doesn't have anything against Warrick, but the Finn's credit has been maxed out for months. Warrick states his best chance of paying back what he owes depends on winning the Loop. Taupen won't give him a new unit, but he does offer a reconditioned one he just got that morning that should work fine, which Warrick gratefully accepts. Jarlath then happens to swagger into the shop and tries to rile Warrick by saying he doesn't have a chance of winning, and hits on Carter. When Warrick starts to leave with his part, Jarlath sneers that he had better stay out of his way or Jarlath will "blow his pathetic ship to pieces". Carter stops Warrick from going back to retaliate and he agrees that Jarlath isn't worth the effort. Back at the hanger, Eamon and Teal'c have finished all the other work the Sebrus needs. On Teal'c asking, Eamon is certain the ship could win without the Naquadah generator, but with it, it's practically a guarantee. After they step out for some food, a man quickly steps out from where he was hiding and heads for the ship's boarding ramp, carrying a toolbox.
 
-**Plot part 2 of 3 · Estimate ~33:03 to ~50:23**
+**Plot part 2 of 3 · ~23:07 to ~36:26**
 
 is attacked by drone.]] The race starts and the first stage is using shields to defend against weapon drones. The second stage is riding against the surface of the sun. Suddenly, the Sebrus ' systems begin to shut down, leaving her stranded in the star's corona; eventually, gravity will pull it into the surface. Warrick (Alex Zahara) discovers that the power diverter overloaded; he can't fix it. Conferring with Eamon (G. Patrick Currie) and Teal'c (Christopher Judge), Warrick, knowing that Eamon's work is above reproach, realizes that someone got the plans for the ship and used it to sabotage the power diverter in a way that would be nearly impossible to prove. Eamon tells them to bypass the power diverter by reconnecting the generator directly to the engines, and they quickly get to work. Warrick lets Carter (Amanda Tapping) know that there is a possibility that the engines could just explode when they bring them online, but she notes that it's a preferable risk to definitely dying when the ship crashes into the sun. Planetside, Eamon figures that someone got inside the ship to perform the sabotage but to figure out how to do so in the first place, they needed the plans, as Eamon had significantly customized the Sebrus, a common model, from its default specs. It dawns on him that someone must have stolen the schematics from his work computer, at Tech Con.
 
@@ -3102,7 +3102,7 @@ Meanwhile, Eamon has found out that his supervisor, Del Tynan (Allan Lysell) did
 
 Back in the race, Warrick and Carter decide to rescue Jarlath (Scott MacDonald) and find out he has been sabotaged as well.
 
-**Plot part 3 of 3 · Estimate ~50:23 to ~60:00**
+**Plot part 3 of 3 · ~36:26 to ~42:34**
 
 At Tech Con, Tynan (Allan Lysell) explains to Teal'c (Christopher Judge) and Eamon (G. Patrick Currie) that he thinks that the Serrakin are destroying the human race by crossbreeding and he's making sure that the winner is a human for the first step of overthrowing the Serrakin. He contacts Warrick (Alex Zahara) and tells him to drop out of the race or else he'll kill Eamon and Teal'c. Suddenly, O'Neill (Richard Dean Anderson), Daniel (Michael Shanks) and company president Miles Hagan (Terence Kelly) come in with guards and arrest Tynan and his men. Hagan now has the evidence to put Tynan in jail for corruption.
 
@@ -3340,11 +3340,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avenger_2.0/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: Negotiations · Estimate ~0:00 to ~39:30**
+**Part 1 of 2: Negotiations · ~0:07 to ~27:30**
 
 - Dr. Jay Felger (Patrick McKenna) and his assistant Chloe Angstrom (Jocelyne Loewen) are working on some kind of Plasma weapon at Stargate Command. Felger tells his assistant about the time when he rescued SG-1 from Her'ak (see "The Other Guys"), when suddenly Colonel **Jack O'Neill** and Major **Samantha Carter** (Amanda Tapping) (astrophysicist and Air Force officer) appear.
 
@@ -3370,9 +3370,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avenger_2.0/T
 
 - **Carter:** Felger, and Chloe work on a solution for the problem, and Carter is informed that Ba'al started to attack the other System Lords since he has the largest fleet. Afterward Carter talks with Felger about the situation, and when she tells him about an incident from a few years ago, he comes up with a possible solution, which doesn't work.
 
-> **Major line** [~0:00, estimate] **Samantha Carter (Amanda Tapping):** "It's an energy-based weapon, sir. It could, potentially, replace the missiles on the X-303."
+> **Major line** [~0:07, subtitle time] **Samantha Carter (Amanda Tapping):** "It's an energy-based weapon, sir. It could, potentially, replace the missiles on the X-303."
 
-**Part 2 of 2: Visions and Dreams · Estimate ~39:30 to ~60:00**
+**Part 2 of 2: Visions and Dreams · ~27:30 to ~42:49**
 
 - **Carter:** later informs Hammond (Don S. Davis) that Felger (Patrick McKenna) has left the base since the pressure has become too much. Carter (Amanda Tapping) finds him at a bridge and starts to talk with him about the problem and they again try to find a solution.
 
@@ -3390,7 +3390,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avenger_2.0/T
 
 ### Original plot text
 
-**Plot part 1 of 2 · Estimate ~0:00 to ~39:30**
+**Plot part 1 of 2 · ~0:07 to ~27:30**
 
 > **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
 
@@ -3400,17 +3400,17 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Avenger_2.0/T
 
 Dr. Jay Felger (Patrick McKenna) and his assistant Chloe Angstrom (Jocelyne Loewen) are working on some kind of Plasma weapon at Stargate Command. Felger tells his assistant about the time when he rescued SG-1 from Her'ak (see "The Other Guys"), when suddenly Colonel Jack O'Neill and Major Samantha Carter (Amanda Tapping) appear. He presents them his new weapon, which should be used one day on Prometheus as an energy weapon. However, when he activates it burns out and causes a power failure on the whole base. Afterward, Felger talks with Major General George S. Hammond (Don S. Davis) about his work and Hammond tells him that although Felger assured him that he will give them something, he created nothing in the last six months. So Felger tells him that he is working on something, and Hammond tells him that he has 24 hours to present his creation.
 
-> **Major line** [~0:00, estimate] **Samantha Carter (Amanda Tapping):** "It's an energy-based weapon, sir. It could, potentially, replace the missiles on the X-303."
+> **Major line** [~0:07, subtitle time] **Samantha Carter (Amanda Tapping):** "It's an energy-based weapon, sir. It could, potentially, replace the missiles on the X-303."
 
-> **Reference** [~0:00, estimate] Colonel Jack O'Neill (Richard Dean Anderson), on the new energy weapon: Phaser? Chloe replies: More like a photon torpedo Points at **Star Trek** by Gene Roddenberry (1966). Phasers and photon torpedoes are the standard hand and ship weapons of Starfleet in Star Trek, and the exchange measures Carter's new weapon against them.
+> **Reference** [~0:07, subtitle time] Colonel Jack O'Neill (Richard Dean Anderson), on the new energy weapon: Phaser? Chloe replies: More like a photon torpedo Points at **Star Trek** by Gene Roddenberry (1966). Phasers and photon torpedoes are the standard hand and ship weapons of Starfleet in Star Trek, and the exchange measures Carter's new weapon against them.
 
-> **Reference** [~0:00, estimate] Dr. Jay Felger (Patrick McKenna): We're kinda like the intellectual Butch and Sundance of the SGC Points at **Butch Cassidy and the Sundance Kid** by William Goldman (1969). The 1969 Western follows outlaws Butch Cassidy, played by Paul Newman, and the Sundance Kid, played by Robert Redford, as a working pair.
+> **Reference** [~0:07, subtitle time] Dr. Jay Felger (Patrick McKenna): We're kinda like the intellectual Butch and Sundance of the SGC Points at **Butch Cassidy and the Sundance Kid** by William Goldman (1969). The 1969 Western follows outlaws Butch Cassidy, played by Paul Newman, and the Sundance Kid, played by Robert Redford, as a working pair.
 
-> **This comes back** [~0:00, estimate] This comes back: watch what happens when the Prometheus flies home on a hyperdrive taken from a captured Al'kesh in Grace (S07E13), the ship Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) took in this episode. (S07E13: Grace)
+> **This comes back** [~0:07, subtitle time] This comes back: watch what happens when the Prometheus flies home on a hyperdrive taken from a captured Al'kesh in Grace (S07E13), the ship Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) took in this episode. (S07E13: Grace)
 
-> **This comes back** [~0:00, estimate] This comes back: watch what happens when Richard Woolsey (Robert Picardo) raises Ba'al's plot from this episode in Inauguration (S07E20). (S07E20: Inauguration)
+> **This comes back** [~0:07, subtitle time] This comes back: watch what happens when Richard Woolsey (Robert Picardo) raises Ba'al's plot from this episode in Inauguration (S07E20). (S07E20: Inauguration)
 
-> **This comes back** [~0:00, estimate] This comes back: watch what happens when Major Samantha Carter (Amanda Tapping) talks method with Ba'al in Reckoning Part 2 (S08E17). (S08E17: Reckoning Part 2)
+> **This comes back** [~0:07, subtitle time] This comes back: watch what happens when Major Samantha Carter (Amanda Tapping) talks method with Ba'al in Reckoning Part 2 (S08E17). (S08E17: Reckoning Part 2)
 
 Afterward, Felger talks with Chloe, who tells him that he can't create something in 24 hours, but Felger tells her that he has Avenger and starts to work on it. The next day, he presents his idea of a computer virus that will cause chaos in the Stargate system to Carter, and she is interested. Later, she decides not to take part on a mission with SG-1, although O'Neill is not interested in Felger's work.
 
@@ -3420,7 +3420,7 @@ Later, SGC calls back all off-world teams, but several teams can't come back bec
 
 > **The Crisis** Later O'Neill reports and tells them that the negotiations in which they were taking part went awry but then they are attacked and the contact breaks down.
 
-**Plot part 2 of 2 · Estimate ~39:30 to ~60:00**
+**Plot part 2 of 2 · ~27:30 to ~42:49**
 
 Carter (Amanda Tapping) later informs Hammond (Don S. Davis) that Felger (Patrick McKenna) has left the base since the pressure has become too much. Carter finds him at a bridge and starts to talk with him about the problem and they again try to find a solution. They then conclude that they have to go to the planet to which they sent the virus, and both Felger and Carter volunteer to go there, even though the planet is controlled by the Goa'uld Ba'al (Cliff Simon). Afterwards, Felger says goodbye to Chloe (Jocelyne Loewen), who kisses him "for good luck".
 
@@ -3505,11 +3505,11 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **Reference** [~0:00, estimate] Colonel Jack O'Neill (Richard Dean Anderson), on the new energy weapon: Phaser? Chloe replies: More like a photon torpedo Points at **Star Trek** by Gene Roddenberry (1966) (direct quote).
+- **Reference** [~0:07, subtitle time] Colonel Jack O'Neill (Richard Dean Anderson), on the new energy weapon: Phaser? Chloe replies: More like a photon torpedo Points at **Star Trek** by Gene Roddenberry (1966) (direct quote).
   Phasers and photon torpedoes are the standard hand and ship weapons of Starfleet in Star Trek, and the exchange measures Carter's new weapon against them.
   Source: Stargate Wiki episode page, Cultural references
 
-- **Reference** [~0:00, estimate] Dr. Jay Felger (Patrick McKenna): We're kinda like the intellectual Butch and Sundance of the SGC Points at **Butch Cassidy and the Sundance Kid** by William Goldman (1969) (name drop).
+- **Reference** [~0:07, subtitle time] Dr. Jay Felger (Patrick McKenna): We're kinda like the intellectual Butch and Sundance of the SGC Points at **Butch Cassidy and the Sundance Kid** by William Goldman (1969) (name drop).
   The 1969 Western follows outlaws Butch Cassidy, played by Paul Newman, and the Sundance Kid, played by Robert Redford, as a working pair.
   Source: Stargate Wiki episode page, Cultural references
 
@@ -3525,13 +3525,13 @@ No Goa'uld is spoken in this episode.
   Primal is a 2003 action adventure game whose portals are circular rings marked with symbols, close in design to a Stargate.
   Source: Stargate Wiki episode page, Cultural references
 
-- **This comes back** [~0:00, estimate] This comes back: watch what happens when the Prometheus flies home on a hyperdrive taken from a captured Al'kesh in Grace (S07E13), the ship Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) took in this episode. (S07E13: Grace)
+- **This comes back** [~0:07, subtitle time] This comes back: watch what happens when the Prometheus flies home on a hyperdrive taken from a captured Al'kesh in Grace (S07E13), the ship Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) took in this episode. (S07E13: Grace)
   Source: Stargate Wiki episode page, Trivia
 
-- **This comes back** [~0:00, estimate] This comes back: watch what happens when Richard Woolsey (Robert Picardo) raises Ba'al's plot from this episode in Inauguration (S07E20). (S07E20: Inauguration)
+- **This comes back** [~0:07, subtitle time] This comes back: watch what happens when Richard Woolsey (Robert Picardo) raises Ba'al's plot from this episode in Inauguration (S07E20). (S07E20: Inauguration)
   Source: Stargate Wiki episode page, Trivia
 
-- **This comes back** [~0:00, estimate] This comes back: watch what happens when Major Samantha Carter (Amanda Tapping) talks method with Ba'al in Reckoning Part 2 (S08E17). (S08E17: Reckoning Part 2)
+- **This comes back** [~0:07, subtitle time] This comes back: watch what happens when Major Samantha Carter (Amanda Tapping) talks method with Ba'al in Reckoning Part 2 (S08E17). (S08E17: Reckoning Part 2)
   Source: Stargate Wiki episode page, Trivia
 
 - **This comes back** (Whole episode) This comes back: watch Vala Mal Doran (Claudia Black) and Nerus trade on what happened here when the Ori force their way through the supergate in Beachhead. (S09E06: Beachhead)
@@ -3705,11 +3705,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Birthright/Transcript) at the Stargate Wiki.
 
-**Part 1 of 3: Negotiations · Estimate ~0:00 to ~35:58**
+**Part 1 of 3: Negotiations · ~0:16 to ~41:59**
 
 - On an alien planet a **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) named Ryk'l (Nigel Vonas) walks through the forest and is confronted by SG-1. He wants to help them but they are ambushed and he is killed by attacking Jaffa.
 
@@ -3747,7 +3747,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Birthright/Tr
 
 - Some of the other women back her challenge.
 
-**Part 2 of 3: Captured · Estimate ~35:58 to ~58:22**
+**Part 2 of 3: Captured · ~41:59 to ~42:09**
 
 - At the SGC, Mala (Christine Adams) finally dies and Carter (Amanda Tapping) informs Daniel. Meanwhile, Ishta (Jolene Blalock) and Neith battle, and Ishta knocks Neith to the ground.
 
@@ -3773,9 +3773,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Birthright/Tr
 
 - **The girl:** is able to convince her sister to take the Tretonin and she finally agrees.
 
-> **Major line** [~41:28, estimate] **Daniel Jackson (Michael Shanks):** "They were, um, female warriors who would occasionally capture men of other tribes in order to mate with them. They would often, um, sometimes remove their right breast so they could more easily fire a bow and arrow."
+> **Major line** [~41:59, estimate] **Daniel Jackson (Michael Shanks):** "They were, um, female warriors who would occasionally capture men of other tribes in order to mate with them. They would often, um, sometimes remove their right breast so they could more easily fire a bow and arrow."
 
-**Part 3 of 3: The female Jaffa are soon healed · Estimate ~58:22 to ~60:00**
+**Part 3 of 3: The female Jaffa are soon healed · ~42:09 to ~42:14**
 
 - **The female Jaffa:** are soon healed, and prepare to leave the SGC.
 
@@ -3783,7 +3783,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Birthright/Tr
 
 ### Original plot text
 
-**Plot part 1 of 3 · Estimate ~0:00 to ~35:58**
+**Plot part 1 of 3 · ~0:16 to ~41:59**
 
 > **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
 
@@ -3797,7 +3797,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Birthright/Tr
 
 Ishta later tells Major Samantha Carter (Amanda Tapping) that the Goa'uld lord Moloc decreed that all newborn female Jaffa should be killed. However, because Ishta was the temple high priestess, she had the means to bring the girls to Hak'tyl. The Jaffa want the help of Stargate Command for basic supplies and symbiotes, but Carter tells them about the Tretonin. Later Carter discusses this with her teammates, but Teal'c is not pleased. He goes into the forest, where he finds a glade marked with symbols of several designs. Ishta shows up and they talk about the situation of the Jaffa. When they enter a great place they start to fight with training weapons. During the fight Ishta finds out that Teal'c doesn't carry a symbiote, much to her surprise.
 
-> **This comes back** [~10:01, estimate] This comes back: watch what happens when Ishta (Jolene Blalock) and the Hak'tyl Resistance return in Sacrifices (S08E09). (S08E09: Sacrifices)
+> **This comes back** [~5:36, subtitle time] This comes back: watch what happens when Ishta (Jolene Blalock) and the Hak'tyl Resistance return in Sacrifices (S08E09). (S08E09: Sacrifices)
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
@@ -3806,19 +3806,19 @@ Ishta then informs her people about the situation and wants four volunteers to g
 
 Back at SGC, Mala's situation continues to worsen while the other three Jaffa respond well to the Tretonin. Although she will die without it, she refuses to take back her symbiote. Back on the planet Neith plans to challenge Ishta's leadership, despite the worries of the others, while Nesa's health worsens. Neith says Ishta's judgment has been compromised because she is consorting with Teal'c. Some of the other women back her challenge.
 
-**Plot part 2 of 3 · Estimate ~35:58 to ~58:22**
+**Plot part 2 of 3 · ~41:59 to ~42:09**
 
 At the SGC, Mala (Christine Adams) finally dies and Carter (Amanda Tapping) informs Daniel. Meanwhile, Ishta (Jolene Blalock) and Neith battle, and Ishta knocks Neith to the ground. Ishta is about to use her staff weapon on Neith when Teal'c (Christopher Judge) intervenes. As Ishta and Teal'c argue, Daniel arrives and tells them that Mala is dead. Neith tells Ishta this is her fault, and the two women agree to go together on a raid to find a symbiote to save Nesa.
 
 Ishta has Daniel and Teal'c held captive and tells them they will be killed if the other four women do not return in good health. Ishta and Neith leave with a raiding party. However, Nesa asks to have Daniel and Teal'c brought to her. They are then brought to Nesa and inform her about the situation. She says she doesn't want someone else to die so she can live and agrees to try the Tretonin.
 
-> **Major line** [~41:28, estimate] **Daniel Jackson (Michael Shanks):** "They were, um, female warriors who would occasionally capture men of other tribes in order to mate with them. They would often, um, sometimes remove their right breast so they could more easily fire a bow and arrow."
+> **Major line** [~41:59, estimate] **Daniel Jackson (Michael Shanks):** "They were, um, female warriors who would occasionally capture men of other tribes in order to mate with them. They would often, um, sometimes remove their right breast so they could more easily fire a bow and arrow."
 
 On another planet, the Hak'tyl have defeated several Jaffa, but Ishta is shocked when one of the severely wounded Jaffa declares his desire to be free. As Ishta wonders at how many others like him they have killed that day, Neith is shot by a Jaffa, who is then shot by Teal'c's zat. Teal'c and Carter arrive. Neith's symbiote has been damaged. Ishta starts to take a symbiote from the Jaffa who spoke of freedom, but Teal'c holds her back and says it is time to choose another way.
 
 Neith is brought to the SGC and Ishta tells her her symbiote is dying. Neith asks Ishta to procure her another, but Ishta says she must now choose life without a symbiote. Neith refuses. Jackson (Michael Shanks) brings in Nesa, who now also takes the Tretonin, much to Neith's shock. The girl is able to convince her sister to take the Tretonin and she finally agrees.
 
-**Plot part 3 of 3 · Estimate ~58:22 to ~60:00**
+**Plot part 3 of 3 · ~42:09 to ~42:14**
 
 The female Jaffa are soon healed, and prepare to leave the SGC.
 
@@ -3916,17 +3916,17 @@ Just as they do so, Teal'c (Christopher Judge) and Ishta (Jolene Blalock) kiss p
   Note: Mala sends the warrior beside her away as a death glider passes overhead. No dictionary entry covers the line; the first word matches the opening of the rebel passcode above.
   Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
 
-- **Neith**: "Kel ma lek!" (Plot part 1) [~0:00, estimate]
+- **Neith**: "Kel ma lek!" (Plot part 1) [~3:48, subtitle time]
   Translation: No published translation
   Note: Neith objects in Goa'uld as Mala argues for taking SG-1 to Ha'ktyl. Teal'c sums the exchange up for O'Neill: Mala believes they should return to her planet, Neith believes it would not be wise. That is a summary of the argument, not a translation of this line.
   Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
 
-- **Mala**: "Kree shak nel." (Plot part 1) [~0:00, estimate]
+- **Mala**: "Kree shak nel." (Plot part 1) [~3:48, subtitle time]
   Translation: No published translation
   Note: Mala answers Neith in the same argument. No dictionary entry matches the line as transcribed; the page lists the different phrase 'Kree shac, shel nok' as 'Bite me', which is not assumed to be the same line.
   Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
 
-- **Ishta**: "Shal kree!" (Plot part 1) [~0:00, estimate]
+- **Ishta**: "Shal kree!" (Plot part 1) [~8:01, subtitle time]
   Translation: No published translation
   Note: Ishta silences Neith in front of SG-1 at the Ha'ktyl settlement (transcript: Neith folds her arms but bites her tongue). No dictionary entry covers 'Shal kree' as spoken; the page lists the separate entries 'Shal kek' (Dismissed) and 'Kree' (Attention).
   Source: Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry
@@ -3957,7 +3957,7 @@ Just as they do so, Teal'c (Christopher Judge) and Ishta (Jolene Blalock) kiss p
   Kal-El is the Kryptonian birth name of Superman in DC Comics, and the wiki documents Ka'lel as named after him.
   Source: Stargate Wiki episode page, Cultural references
 
-- **This comes back** [~10:01, estimate] This comes back: watch what happens when Ishta (Jolene Blalock) and the Hak'tyl Resistance return in Sacrifices (S08E09). (S08E09: Sacrifices)
+- **This comes back** [~5:36, subtitle time] This comes back: watch what happens when Ishta (Jolene Blalock) and the Hak'tyl Resistance return in Sacrifices (S08E09). (S08E09: Sacrifices)
   Source: Stargate Wiki episode page, Trivia
 
 ### Production and details
@@ -4139,11 +4139,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Evolution,_Part_1/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: Captured · Estimate ~0:00 to ~39:12**
+**Part 1 of 2: Captured · ~0:16 to ~23:20**
 
 - On an unnamed planet, **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) and **Bra'tac** (Tony Amendola) (Jaffa master and Teal'c's mentor) visit a place where many dead **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) lie. They find a dead **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) named Tilgath who wanted to forge an alliance with Ramius (Sean Whale), whom they think betrayed Tilgath.
 
@@ -4171,9 +4171,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Evolution,_Pa
 
 - It turns out that Ramius was killed trying to escape (leaving his Jaffa behind to die as Bra'tac predicted he would) and so the Jaffa guard leader releases them and lets the prisoners go, and at the invitation of **O'Neill** (Richard Dean Anderson) even joins them. SG-1 is then able to capture the warrior by ringing him up to a Tel'tak Cargo Bay and then expelling the oxygen, knocking him out.
 
-> **Major line** [~19:38, estimate] **Daniel Jackson (Michael Shanks):** "Let's spread out, look for a... temple. In lieu of that look for a totem or a marker of some kind. Anything that might tell us where to go from here. (They just stare at him) Go."
+> **Major line** [~9:13, subtitle time] **Daniel Jackson (Michael Shanks):** "Let's spread out, look for a... temple. In lieu of that look for a totem or a marker of some kind. Anything that might tell us where to go from here. (They just stare at him) Go."
 
-**Part 2 of 2: On Tartarus · Estimate ~39:12 to ~60:00**
+**Part 2 of 2: On Tartarus · ~23:20 to ~42:56**
 
 - In Honduras the three go into the jungle in search of the temple and finally find a hidden entrance to it, which Daniel and Lee (Bill Dow) enter. At a dead end Jackson (Michael Shanks) remembers the phrase "All water flows to the healing device."
 
@@ -4191,7 +4191,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Evolution,_Pa
 
 ### Original plot text
 
-**Plot part 1 of 2 · Estimate ~0:00 to ~39:12**
+**Plot part 1 of 2 · ~0:16 to ~23:20**
 
 > **Backstory: Bra'tac:** Bra'tac: Bra'tac of Chulak, Jaffa master and Teal'c's mentor, the rebellion's elder statesman at well over 130 years old.
 
@@ -4208,15 +4208,15 @@ Together with Jacob Carter (Carmen Argenziano), Major Samantha Carter (Amanda Ta
 
 Dr. Daniel Jackson (Michael Shanks) remembers some research his grandfather Dr. Nicholas Ballard did about the Fountain of Youth and they surmise Anubis (David Palffy) created the warriors by recreating the original Ancient device using knowledge he obtained while ascended. General Hammond then gives Daniel permission to search for Telchak's original Ancient device. So Daniel travels with Dr. Bill Lee (Bill Dow) to Honduras, where, according to Ballard's researches, Telchak's temple should lie. They are accompanied by a guide named Rogelio Duran (Zak Santiago).
 
-> **Major line** [~19:38, estimate] **Daniel Jackson (Michael Shanks):** "Let's spread out, look for a... temple. In lieu of that look for a totem or a marker of some kind. Anything that might tell us where to go from here. (They just stare at him) Go."
+> **Major line** [~9:13, subtitle time] **Daniel Jackson (Michael Shanks):** "Let's spread out, look for a... temple. In lieu of that look for a totem or a marker of some kind. Anything that might tell us where to go from here. (They just stare at him) Go."
 
 At the SGC, the others plan to capture one of the "super soldiers" alive by stunning him with a small dart that should penetrate his armor. SG-1, some SG teams, and several Rebel (Loyd Bateman) Jaffa go to Ramius' homeworld since they think that a warrior will appear there. When the warrior arrives, he withstands all their weapons, kills some Jaffa, and finally escapes, while the others are captured by Ramius' Jaffa and imprisoned. They are confronted by the Goa'uld, but he doesn't believe their story about the warrior. Teal'c and Bra'tac tell the guards that Ramius is a false god and the warrior will kill him, but the guard's leader says Ramius is invincible. Suddenly they hear the warrior attack and the guarding Jaffa run to their master. It turns out that Ramius was killed trying to escape (leaving his Jaffa behind to die as Bra'tac predicted he would) and so the Jaffa guard leader releases them and lets the prisoners go, and at the invitation of O'Neill (Richard Dean Anderson) even joins them. SG-1 is then able to capture the warrior by ringing him up to a Tel'tak Cargo Bay and then expelling the oxygen, knocking him out.
 
-> **This comes back** [~25:08, estimate] This comes back: watch what happens when scenes from this mission are played during the presidential review in Inauguration (S07E20). (S07E20: Inauguration)
+> **This comes back** [~19:24, subtitle time] This comes back: watch what happens when scenes from this mission are played during the presidential review in Inauguration (S07E20). (S07E20: Inauguration)
 
 > **The Crisis** When the warrior arrives, he withstands all their weapons, kills some Jaffa, and finally escapes, while the others are captured by Ramius' Jaffa and imprisoned.
 
-**Plot part 2 of 2 · Estimate ~39:12 to ~60:00**
+**Plot part 2 of 2 · ~23:20 to ~42:56**
 
 In Honduras the three go into the jungle in search of the temple and finally find a hidden entrance to it, which Daniel and Lee (Bill Dow) enter. At a dead end Jackson (Michael Shanks) remembers the phrase "All water flows to the healing device." He pours water on the floor and it runs to a crack between the tiles, where they hear the dripping sound echoing below. Prying a stone block up, they find the Ancient healing device but when they remove it from its location they activate a trap and the temple is flooded with jets of water bursting through the temple walls. The two are barely able to swim up to the entrance, but when they leave the temple they are confronted by guerrillas, who capture them and shoot the guide when he tries to flee. At the guerrilla camp, the guerrilla leader Rafael (Frank Roman) then threatens them with death unless a ransom is paid. Jackson and Lee are interrogated but refuse to talk, so the leader says he will torture them, and maybe even kill one, even if he gets nothing for them, just to make an example of them as a warning to others.
 
@@ -4304,7 +4304,7 @@ TO BE CONTINUED...
   Note: Ramius calls out off screen as he arrives at the cell holding SG-1 and the rebel Jaffa on his pyramid ship.
   Source: Stargate Wiki episode transcript
 
-- **Ramius**: "Jaffa! Kree!" (Plot part 1) [~25:08, estimate]
+- **Ramius**: "Jaffa! Kree!" (Plot part 1) [~26:13, subtitle time]
   Translation: "Jaffa, attention!"
   Note: Ramius gives the order after O'Neill's attempt to talk his way out of the cell fails, and leaves in disgust.
   Source: Stargate Wiki Goa'uld language page, entry: Kree
@@ -4315,7 +4315,7 @@ TO BE CONTINUED...
   The Vulcan salute, a raised hand with the fingers parted, is the greeting used by Vulcans in Star Trek, most famously by Spock.
   Source: Stargate Wiki episode page, Cultural references
 
-- **This comes back** [~25:08, estimate] This comes back: watch what happens when scenes from this mission are played during the presidential review in Inauguration (S07E20). (S07E20: Inauguration)
+- **This comes back** [~19:24, subtitle time] This comes back: watch what happens when scenes from this mission are played during the presidential review in Inauguration (S07E20). (S07E20: Inauguration)
   Source: Stargate Wiki episode page, Inauguration episode page, Production notes, clip list
 
 ### Production and details
@@ -4497,11 +4497,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Evolution,_Part_2/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: Captured · Estimate ~0:00 to ~14:37**
+**Part 1 of 4: Captured · ~0:45 to ~10:25**
 
 - In the guerrilla camp, Dr. **Daniel Jackson** (Michael Shanks) is questioned by their leader Rafael (Frank Roman) but refuses to tell him anything about the artifact. Rafael starts to torture Jackson with electricity.
 
@@ -4519,7 +4519,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Evolution,_Pa
 
 - Although it is a dangerous plan, they all agree to it.
 
-**Part 2 of 4: On Tartarus · Estimate ~14:37 to ~37:51**
+**Part 2 of 4: On Tartarus · ~10:25 to ~21:28**
 
 **In Honduras**
 
@@ -4553,7 +4553,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Evolution,_Pa
 
 - **The guide:** tells them that bandits took Jackson and Lee north across the border. Later Burke tells O'Neill that he killed Woods because Woods was a traitor, but kept silent because of his wife.
 
-**Part 3 of 4: A Discovery · Estimate ~37:51 to ~47:01**
+**Part 3 of 4: A Discovery · ~21:28 to ~34:06**
 
 - In the rebel camp Jackson (Michael Shanks) is further questioned about Telchak and the device and is shocked to see that the Ancient healing device was activated. He tells Rafael (Frank Roman) that it is dangerous.
 
@@ -4567,7 +4567,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Evolution,_Pa
 
 - As such, they plan to destroy the tank containing the Goa'uld Queen so that she can't be spawned again.
 
-**Part 4 of 4: The Escape · Estimate ~47:01 to ~60:00**
+**Part 4 of 4: The Escape · ~34:06 to ~42:25**
 
 - **Jacob:** Teal'c (Christopher Judge) and Carter then find a room with thousands of super-soldiers, ready to be fashioned into the Kull (Dan Payne) Warriors by Anubis (David Palffy).
 
@@ -4589,7 +4589,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Evolution,_Pa
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~14:37**
+**Plot part 1 of 4 · ~0:45 to ~10:25**
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
@@ -4605,11 +4605,11 @@ Giving up, Rafael returns Jackson to the locked shack where he and Dr. Bill Lee 
 
 Later in the conference room, Jacob Carter (Carmen Argenziano) informs the others about Tartarus and that the Stargate there is protected by a force field. Selmak decides to use the Kull (Dan Payne) armor to gain access to Tartarus to deactivate the sensor array so that Carter, Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) can access the planet with a Tel'tak. They can take the Tok'ra isotope they've used before so the other Go'auld sensor devices won't spot them after they're in. Bra'tac says he can power down a scout ship and hide it nearby to use for their escape. Although it is a dangerous plan, they all agree to it.
 
-**Plot part 2 of 4 · Estimate ~14:37 to ~37:51**
+**Plot part 2 of 4 · ~10:25 to ~21:28**
 
 In Honduras, O'Neill (Richard Dean Anderson) meets Burke (Enrico Colantoni) who informs him about what has happened and the current situation between Nicaragua and Honduras. (Basically Nicaragua is granting free passage to anti Honduran (Loyd Bateman) extremists.) They start to quarrel about their past. Apparently, Burke was discharged from the military for accidentally shooting and killing a fellow soldier, Woods. Burke blames O'Neill for not testifying on his behalf, but O'Neill says he didn't witness the shooting so he couldn't back Burke up. Burke says it's ironic that now O'Neill needs him. They argue about who will be in charge of the mission. O'Neill says he 'll be in charge, Burke is just a guide. Burke gets angry and leaves, and O'Neill hires a local guide instead.
 
-> **Reference** [~14:37, estimate] Agent Burke, on a man at the rebel camp: What's with the guy from Evil Dead? Points at **The Evil Dead** by Sam Raimi (1981). The Evil Dead is the first film in Sam Raimi's horror trilogy, about a group at a remote cabin who unleash demonic forces.
+> **Reference** [~10:25, estimate] Agent Burke, on a man at the rebel camp: What's with the guy from Evil Dead? Points at **The Evil Dead** by Sam Raimi (1981). The Evil Dead is the first film in Sam Raimi's horror trilogy, about a group at a remote cabin who unleash demonic forces.
 
 Meanwhile, in the rebel camp, Lee (Bill Dow) is returned to the shack and tells Jackson (Michael Shanks) that he told the guerrillas all he knew. Rafael (Frank Roman) activates the Ancient healing device.
 
@@ -4618,13 +4618,13 @@ Meanwhile, in the rebel camp, Lee (Bill Dow) is returned to the shack and tells 
 
 being scanned by Thoth (Ian Marsh).]] Back at SGC, Jacob (Carmen Argenziano) puts on the armor and enters Tartarus where he is immediately taken to a laboratory by a Goa'uld named Thoth, who starts to examine him. Suddenly Anubis (David Palffy) enters the room and calls Thoth away. Meanwhile, Carter, Teal'c and Bra'tac (Tony Amendola) wait in a Tel'tak near the planet and while Carter is angry about her father's stubbornness, the sensor array is deactivated and they fly to the planet.
 
-> **This comes back** [~24:13, estimate] This comes back: watch what happens when scenes from this mission are played during the presidential review in Inauguration (S07E20). (S07E20: Inauguration)
+> **This comes back** [~17:44, subtitle time] This comes back: watch what happens when scenes from this mission are played during the presidential review in Inauguration (S07E20). (S07E20: Inauguration)
 
 In Honduras, O'Neill and the guide find Telchak's temple where they meet Burke again. Burke is more conciliatory this time. He has thought things over and he wants to help. He says this valley is as far as the local guide can take O'Neill and besides, he's going to need real backup when they take on the kidnappers. Burke thanks the local guide and offers him double payment. O'Neill is sceptical, but agrees and the local leaves. The two former friends start to look for Jackson and Lee. After some time they find Jackson's guide who was shot but is still alive. The guide tells them that bandits took Jackson and Lee north across the border. Later Burke tells O'Neill that he killed Woods because Woods was a traitor, but kept silent because of his wife.
 
 > **The Crisis** He says this valley is as far as the local guide can take O'Neill and besides, he's going to need real backup when they take on the kidnappers.
 
-**Plot part 3 of 4 · Estimate ~37:51 to ~47:01**
+**Plot part 3 of 4 · ~21:28 to ~34:06**
 
 In the rebel camp Jackson (Michael Shanks) is further questioned about Telchak and the device and is shocked to see that the Ancient healing device was activated. He tells Rafael (Frank Roman) that it is dangerous. But the rebel leader doesn't believe him, seeing as the device is rejuvenating him. However, one of his cohorts, Chalo (Victor Favrin), having uneasy feelings about the device, and wants to deactivate it, so Rafael shoots him dead.
 
@@ -4634,7 +4634,7 @@ While there, they find a Goa'uld queen symbiote, which is creating larvae withou
 
 As such, they plan to destroy the tank containing the Goa'uld Queen so that she can't be spawned again.
 
-**Plot part 4 of 4 · Estimate ~47:01 to ~60:00**
+**Plot part 4 of 4 · ~34:06 to ~42:25**
 
 Jacob (Carmen Argenziano), Teal'c (Christopher Judge) and Carter then find a room with thousands of super-soldiers, ready to be fashioned into the Kull (Dan Payne) Warriors by Anubis (David Palffy).
 
@@ -4712,11 +4712,11 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **Reference** [~14:37, estimate] Agent Burke, on a man at the rebel camp: What's with the guy from Evil Dead? Points at **The Evil Dead** by Sam Raimi (1981) (direct quote).
+- **Reference** [~10:25, estimate] Agent Burke, on a man at the rebel camp: What's with the guy from Evil Dead? Points at **The Evil Dead** by Sam Raimi (1981) (direct quote).
   The Evil Dead is the first film in Sam Raimi's horror trilogy, about a group at a remote cabin who unleash demonic forces.
   Source: Stargate Wiki episode page, Cultural references
 
-- **This comes back** [~24:13, estimate] This comes back: watch what happens when scenes from this mission are played during the presidential review in Inauguration (S07E20). (S07E20: Inauguration)
+- **This comes back** [~17:44, subtitle time] This comes back: watch what happens when scenes from this mission are played during the presidential review in Inauguration (S07E20). (S07E20: Inauguration)
   Source: Stargate Wiki episode page, Inauguration episode page, Production notes, clip list
 
 - **This comes back** (Whole episode) This comes back: watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe. (S08E15: Citizen Joe)
@@ -4910,11 +4910,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Grace/Transcript) at the Stargate Wiki.
 
-**Part 1 of 3: The Escape · Estimate ~0:00 to ~24:36**
+**Part 1 of 3: The Escape · ~9:10 to ~31:27**
 
 - **The Prometheus:** is traveling back to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) with a Hyperspace engine from an Al'kesh. Every couple of hours, the Prometheus (Charles Payne) has to drop out of hyperspace to cool down the Al'kesh hyperspace engine.
 
@@ -4934,9 +4934,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Grace/Transcr
 
 - Back at Stargate Command, both **O'Neill** (Richard Dean Anderson) and Jackson are concerned because the Prometheus is 18 hours past check in. Jackson is organizing a search of planets near the route Prometheus was supposed to take, but O'Neill feels the crew would have contacted them already if they had reached a planet.
 
-> **Major line** [~16:40, estimate] **Daniel Jackson (Michael Shanks):** "Yep, I'd say you're stuck all right. (Sam ignores the Daniel hallucination) Oh come on, Sam. You've been running the same diagnostic program for four hours now. What makes you think the results are suddenly going to change? Sam? Hello!"
+> **Major line** [~22:04, subtitle time] **Daniel Jackson (Michael Shanks):** "Yep, I'd say you're stuck all right. (Sam ignores the Daniel hallucination) Oh come on, Sam. You've been running the same diagnostic program for four hours now. What makes you think the results are suddenly going to change? Sam? Hello!"
 
-**Part 2 of 3: Visions and Dreams · Estimate ~24:36 to ~44:12**
+**Part 2 of 3: Visions and Dreams · ~31:27 to ~42:11**
 
 - On the ship, Carter has discovered that corrosion is affecting the hull, with an expected inner hull breach in eight hours. This means she must find a solution quickly, but the effects of her head injury are slowing her down.
 
@@ -4952,7 +4952,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Grace/Transcr
 
 - 'Jack' tells her he will always be there for her, no matter what, and that it's time for her to go save herself.
 
-**Part 3 of 3: In the Infirmary · Estimate ~44:12 to ~60:00**
+**Part 3 of 3: In the Infirmary · ~42:11 to ~42:44**
 
 - The real O'Neill (Richard Dean Anderson) and other **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) personnel have searched 7 planets with no luck. The Tokra have also been searching with no result. Teal'c (Christopher Judge) and O'Neill talk briefly about Carter, and Teal'c says when O'Neill was missing with Maybourne (Tom McBeath), Carter was similarly concerned.
 
@@ -4966,7 +4966,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Grace/Transcr
 
 ### Original plot text
 
-**Plot part 1 of 3 · Estimate ~0:00 to ~24:36**
+**Plot part 1 of 3 · ~9:10 to ~31:27**
 
 The Prometheus (Charles Payne) is traveling back to Earth with a Hyperspace engine from an Al'kesh. Every couple of hours, the Prometheus has to drop out of hyperspace to cool down the Al'kesh hyperspace engine. Approximately five hyperspace jumps away from Earth, the Prometheus stops near a Nebula that Major Samantha Carter (Amanda Tapping) thinks doesn't conform to nebulae she has previously studied. When they jump out of hyperspace, the Prometheus is attacked by an unknown vessel. They can't jump into hyperspace because the engines need to cool down. The Prometheus is chased into a gas cloud by the alien ship. Samantha Carter is knocked out when she tries to divert power from auxiliary to the hyperspace engine to make a small hyperspace jump into the cloud. When she wakes up, all the other crew members have disappeared. She alone must get herself and the Prometheus to safety. She has visions of a little girl, "Grace (Sasha Pieterse)," running around the ship, playing with bubbles; and of her friends, who vocalize her worries and theories about her predicament.
 
@@ -4979,11 +4979,11 @@ As Carter checks the status of the ship she discovers that all the escape pods a
 
 The hallucination of Dr. Daniel Jackson (Michael Shanks) frankly confesses that he is unreal but he is present because there is something she has overlooked. The hallucination of Teal'c (Christopher Judge) warns her that this whole scenario could be a result of the hostile alien species mind-probing, with a view to her inadvertently surrendering information about the Prometheus ' engine technology as she attempts repairs.
 
-> **Major line** [~16:40, estimate] **Daniel Jackson (Michael Shanks):** "Yep, I'd say you're stuck all right. (Sam ignores the Daniel hallucination) Oh come on, Sam. You've been running the same diagnostic program for four hours now. What makes you think the results are suddenly going to change? Sam? Hello!"
+> **Major line** [~22:04, subtitle time] **Daniel Jackson (Michael Shanks):** "Yep, I'd say you're stuck all right. (Sam ignores the Daniel hallucination) Oh come on, Sam. You've been running the same diagnostic program for four hours now. What makes you think the results are suddenly going to change? Sam? Hello!"
 
 Back at Stargate Command, both O'Neill (Richard Dean Anderson) and Jackson are concerned because the Prometheus is 18 hours past check in. Jackson is organizing a search of planets near the route Prometheus was supposed to take, but O'Neill feels the crew would have contacted them already if they had reached a planet.
 
-**Plot part 2 of 3 · Estimate ~24:36 to ~44:12**
+**Plot part 2 of 3 · ~31:27 to ~42:11**
 
 On the ship, Carter has discovered that corrosion is affecting the hull, with an expected inner hull breach in eight hours. This means she must find a solution quickly, but the effects of her head injury are slowing her down. She tries venting some of the ship's atmosphere to move the ship, but has a hallucination of the little girl, Grace (Sasha Pieterse), screaming in one of the compartments being vented so she stops the procedure.
 
@@ -4999,7 +4999,7 @@ Carter passes out briefly. When she comes to, Grace is there, and they begin to 
 
 The hallucinations of Jacob Carter (Carmen Argenziano) and of Colonel Jack O'Neill (Richard Dean Anderson) serve as a means by which Carter confronts her personal life and her relationships (in particular when talking to 'Jack', her feelings for him). Carter considers resigning from the Air Force so they could have a relationship, but she's not sure of his feelings for her. 'Jack' says he's a simple guy; he doesn't think he's the problem. She realizes that by holding an affection for Jack, who is unobtainable because regulations prevent their relationship, she protects herself from having any real relationship and potentially getting hurt. 'Jack' tells her he will always be there for her, no matter what, and that it's time for her to go save herself.
 
-**Plot part 3 of 3 · Estimate ~44:12 to ~60:00**
+**Plot part 3 of 3 · ~42:11 to ~42:44**
 
 The real O'Neill (Richard Dean Anderson) and other Stargate personnel have searched 7 planets with no luck. The Tokra have also been searching with no result. Teal'c (Christopher Judge) and O'Neill talk briefly about Carter, and Teal'c says when O'Neill was missing with Maybourne (Tom McBeath), Carter was similarly concerned.
 
@@ -5234,11 +5234,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fallout/Transcript) at the Stargate Wiki.
 
-**Part 1 of 3: Back at the SGC · Estimate ~0:00 to ~27:05**
+**Part 1 of 3: Back at the SGC · ~1:28 to ~12:23**
 
 - **Jonas Quinn:** returns to Stargate Command, because there is a problem on Kelowna. He tells them that they found out how the Naquadria was created and that the process which transforms Naquadah into Naquadria is still going on. This process now works deeper and deeper into their planet and will soon destroy it.
 
@@ -5266,11 +5266,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fallout/Trans
 
 - **The Goa'uld:** tells them that they have a common goal: to prevent the planet from exploding. However, Quinn rejects her help, and is taken away by guards.
 
-> **Major line** [~0:00, estimate] **Jonas Quinn (Corin Nemec):** "It was the naquadria bomb test. The test we conducted two years ago. We did this to ourselves."
+> **Major line** [~1:28, subtitle time] **Jonas Quinn (Corin Nemec):** "It was the naquadria bomb test. The test we conducted two years ago. We did this to ourselves."
 
-> **Major line** [~16:57, estimate] **Samantha Carter (Amanda Tapping):** "It's possible to create these particles in the lab. But there's really only one way they could have been produced in sufficient quantity and with enough energy to penetrate several miles under the crust of the planet."
+> **Major line** [~10:47, subtitle time] **Samantha Carter (Amanda Tapping):** "It's possible to create these particles in the lab. But there's really only one way they could have been produced in sufficient quantity and with enough energy to penetrate several miles under the crust of the planet."
 
-**Part 2 of 3: On Langara · Estimate ~27:05 to ~43:32**
+**Part 2 of 3: On Langara · ~12:23 to ~32:54**
 
 - **Carter:** and Quinn (Corin Nemec) keep working on the excavator, but all of their simulations with the digger fail. The SGC consults with the delegates, and they decide their best chance to avoid the planet's destruction is to take the Goa'uld on board to help make constant ongoing modifications during the digger's operation.
 
@@ -5288,7 +5288,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fallout/Trans
 
 - An underground volcano causes the excavator to lose hull integrity. Thanks to Carter (and over the Goa'uld's objections) they divert power to the shields and make it through. The Goa'uld is impressed with Carter, but doesn't understand why she would risk her life for aliens who likely would not do the same.
 
-**Part 3 of 3: A Discovery · Estimate ~43:32 to ~60:00**
+**Part 3 of 3: A Discovery · ~32:54 to ~42:46**
 
 - **The excavator:** starts slowing down and they realize the forward drills were damaged by the magma from the volcano. They finally get stuck over a kilometer from the target, too far to detonate the bomb effectively.
 
@@ -5306,18 +5306,18 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Fallout/Trans
 
 - After this mission the team returns to SGC where Kianna gets medical treatment, although her symbiote dies. She reveals that the Goa'uld was impressed by them and that she saved her life. Together with Quinn she returns to Kelowna.
 
-> **Major event** [~57:55, estimate] Final appearance: Jonas Quinn (23 episodes across the series).
+> **Major event** [~42:41, estimate] Final appearance: Jonas Quinn (23 episodes across the series).
 
 ### Original plot text
 
-**Plot part 1 of 3 · Estimate ~0:00 to ~27:05**
+**Plot part 1 of 3 · ~1:28 to ~12:23**
 
 > **Backstory: Jonas Quinn:** Jonas Quinn: Jonas Quinn of Langara, the quick-learning scientist who defected to Earth with stolen naquadria and earned Daniel Jackson's place on SG-1.
 
 
 Jonas Quinn (Corin Nemec) returns to Stargate Command, because there is a problem on Kelowna. He tells them that they found out how the Naquadria was created and that the process which transforms Naquadah into Naquadria is still going on. This process now works deeper and deeper into their planet and will soon destroy it.
 
-> **Major line** [~0:00, estimate] **Jonas Quinn (Corin Nemec):** "It was the naquadria bomb test. The test we conducted two years ago. We did this to ourselves."
+> **Major line** [~1:28, subtitle time] **Jonas Quinn (Corin Nemec):** "It was the naquadria bomb test. The test we conducted two years ago. We did this to ourselves."
 
 > **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
 
@@ -5331,9 +5331,9 @@ Back on Kelowna the three scientists are still researching until an earthquake t
 
 On Kelowna, Carter finds a way to approach the problem by detonating a nuke in a fault near the Naquadria vein, stopping the transformation from reaching the pocket, and Jonas shows her a Deep Underground Excavation Vehicle which can dig into earth. Together with tunnel crystals from the Tok'ra they would be able to dig deep enough, so Teal'c goes to the Tok'ra to bring some of them back. While Carter is checking the digger she talks with Jonas about Kianna, who, unknown to them, injects herself with something in the laboratory. Later Carter finds out that the machine uses Goa'uld technology and they discover that Kianna is controlled by a symbiote, with proof being that she had a long-range Goa'uld communication device hidden in her quarters. When they confront her, she reveals that she works for Ba'al (Cliff Simon) but that she also wants to save the planet. The injections masked the presence of the symbiote so that Carter did not detect it. The Goa'uld tells them that they have a common goal: to prevent the planet from exploding. However, Quinn rejects her help, and is taken away by guards.
 
-> **Major line** [~16:57, estimate] **Samantha Carter (Amanda Tapping):** "It's possible to create these particles in the lab. But there's really only one way they could have been produced in sufficient quantity and with enough energy to penetrate several miles under the crust of the planet."
+> **Major line** [~10:47, subtitle time] **Samantha Carter (Amanda Tapping):** "It's possible to create these particles in the lab. But there's really only one way they could have been produced in sufficient quantity and with enough energy to penetrate several miles under the crust of the planet."
 
-**Plot part 2 of 3 · Estimate ~27:05 to ~43:32**
+**Plot part 2 of 3 · ~12:23 to ~32:54**
 
 Carter (Amanda Tapping) and Quinn (Corin Nemec) keep working on the excavator, but all of their simulations with the digger fail. The SGC consults with the delegates, and they decide their best chance to avoid the planet's destruction is to take the Goa'uld on board to help make constant ongoing modifications during the digger's operation. She joins the team on the Excavator, along with Teal'c (Christopher Judge) as security.
 
@@ -5343,7 +5343,7 @@ Back in the digger they also have several problems but thanks to the Goa'uld, Qu
 
 An underground volcano causes the excavator to lose hull integrity. Thanks to Carter (and over the Goa'uld's objections) they divert power to the shields and make it through. The Goa'uld is impressed with Carter, but doesn't understand why she would risk her life for aliens who likely would not do the same.
 
-**Plot part 3 of 3 · Estimate ~43:32 to ~60:00**
+**Plot part 3 of 3 · ~32:54 to ~42:46**
 
 The excavator starts slowing down and they realize the forward drills were damaged by the magma from the volcano. They finally get stuck over a kilometer from the target, too far to detonate the bomb effectively. There isn't enough time to return to the surface for repairs. The only way to come close enough to the Naquadria is by using the tunnel crystals to create a tunnel just large enough for a single person to get down. Because the tunnel would be filled with toxic gas and heat, the Goa'uld decides to go, as she can protect her host, and although this offer was made much to the surprise of the others, as there is no other choice, they agree.
 
@@ -5355,7 +5355,7 @@ At Stargate Command the parties are informed by the Kelownans that they detected
 
 After this mission the team returns to SGC where Kianna gets medical treatment, although her symbiote dies. She reveals that the Goa'uld was impressed by them and that she saved her life. Together with Quinn she returns to Kelowna.
 
-> **Major event** [~57:55, estimate] Final appearance: Jonas Quinn (23 episodes across the series).
+> **Major event** [~42:41, estimate] Final appearance: Jonas Quinn (23 episodes across the series).
 
 ### Characters
 
@@ -5600,11 +5600,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Chimera) at the Stargate Wiki (link goes to the episode page, which links to its transcript).
 
-**Part 1 of 3: Visions and Dreams · Estimate ~0:00 to ~22:20**
+**Part 1 of 3: Visions and Dreams · ~1:21 to ~14:40**
 
 - **Dr. Daniel Jackson:** is sitting in a room full of artifacts and books, studying them. A woman appears in the room to help.
 
@@ -5624,7 +5624,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Chimera) at t
 
 - The next day, Sam has a date with Pete at her home. When he kisses her, she nervously breaks it up. In Daniel's dream later that night, Sarah shows him a tablet with strange symbols and tells him about it. Enthusiastically, he starts translating it.
 
-**Part 2 of 3: The next morning at the SGC · Estimate ~22:20 to ~54:44**
+**Part 2 of 3: The next morning at the SGC · ~14:40 to ~40:39**
 
 - The next morning at the SGC, Daniel (Michael Shanks) is extremely tired and talks with Sam and **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) about his dream. They think it possibly has something to do with his time as an ascended being.
 
@@ -5650,7 +5650,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Chimera) at t
 
 - Outside Pete appears, but he and Sam are attacked by Osiris, who has activated a personal shield and blows up the truck. Osiris is sedated by Jack, but Sam realizes that Pete was critically wounded.
 
-**Part 3 of 3: Captured · Estimate ~54:44 to ~60:00**
+**Part 3 of 3: Captured · ~40:39 to ~42:46**
 
 - At the SGC, Sarah (Anna-Louise Plowman) wakes up with a start; Daniel (Michael Shanks), sitting at her bedside, explains that they captured her and had the Tok'ra extract Osiris. Finally free from Osiris' contact, Sarah breaks down and cries on Daniel's shoulder.
 
@@ -5658,7 +5658,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Chimera) at t
 
 ### Original plot text
 
-**Plot part 1 of 3 · Estimate ~0:00 to ~22:20**
+**Plot part 1 of 3 · ~1:21 to ~14:40**
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
@@ -5677,15 +5677,15 @@ That night, Osiris again appears and enters Daniel's dream. In this dream, she (
 
 The next day, Sam has a date with Pete at her home. When he kisses her, she nervously breaks it up. In Daniel's dream later that night, Sarah shows him a tablet with strange symbols and tells him about it. Enthusiastically, he starts translating it.
 
-**Plot part 2 of 3 · Estimate ~22:20 to ~54:44**
+**Plot part 2 of 3 · ~14:40 to ~40:39**
 
 The next morning at the SGC, Daniel (Michael Shanks) is extremely tired and talks with Sam and Teal'c (Christopher Judge) about his dream. They think it possibly has something to do with his time as an ascended being. In his next dream, Daniel finds out more about the tablet and tells Sarah (Anna-Louise Plowman) about it. In reality, he talks with Teal'c again about his dream.
 
 That evening, Sam has a date with Pete (David DeLuise). She goes dancing with him, and afterwards they spend the night together at Sam's house. In the meantime, Daniel has another dream about the tablet and Sarah. In the morning, Pete talks with Sam about his past but later leaves frustrated because Sam doesn't talk about hers. In his car, Pete contacts Special Agent Dave Farrity (Paul Jarrett) of the FBI and asks him to find out more about Sam, who later reveals to Pete that Sam's background information has been blocked.
 
-> **Reference** [~27:47, estimate] Major Samantha Carter (Amanda Tapping): How can you not like Singin' in the Rain? Pete Shanahan replies that he has always been more of a Fred Astaire fan, and reserves the word classic for The French Connection, Dirty Harry and Serpico Points at **Singin' in the Rain** by Gene Kelly and Stanley Donen (1952). Singin' in the Rain is a musical film about Hollywood's move from silent films to talkies, starring Gene Kelly, Donald O'Connor and Debbie Reynolds.
+> **Reference** [~14:40, estimate] Major Samantha Carter (Amanda Tapping): How can you not like Singin' in the Rain? Pete Shanahan replies that he has always been more of a Fred Astaire fan, and reserves the word classic for The French Connection, Dirty Harry and Serpico Points at **Singin' in the Rain** by Gene Kelly and Stanley Donen (1952). Singin' in the Rain is a musical film about Hollywood's move from silent films to talkies, starring Gene Kelly, Donald O'Connor and Debbie Reynolds.
 
-> **Reference** [~27:47, estimate] Pete Shanahan, on why he became a cop: I watched too much TV as a kid. Adam-12, Starsky and Hutch, Barney Miller Points at **Adam-12** by Jack Webb (1968). Adam-12 follows two Los Angeles police officers on patrol. Pete Shanahan names it first in a list that continues with Starsky and Hutch (1975) and Barney Miller (1975), two other police series.
+> **Reference** [~14:40, estimate] Pete Shanahan, on why he became a cop: I watched too much TV as a kid. Adam-12, Starsky and Hutch, Barney Miller Points at **Adam-12** by Jack Webb (1968). Adam-12 follows two Los Angeles police officers on patrol. Pete Shanahan names it first in a list that continues with Starsky and Hutch (1975) and Barney Miller (1975), two other police series.
 
 At the SGC, Daniel again talks with Sam and Teal'c about his dreams and Sarah. This time Teal'c reveals that there is a Goa'uld device which allows them to enter other people's dream. They talk with Jack (Richard Dean Anderson) and Major General George S. Hammond (Don S. Davis) about it and develop a plan to capture Osiris who they plan to have removed from Sarah by the Tok'ra in order to finally free her. Sam later talks with Jack about her relationship with Pete.
 
@@ -5693,7 +5693,7 @@ At the SGC, Daniel again talks with Sam and Teal'c about his dreams and Sarah. T
 
 At night, SG-1 supervises Daniel in his bedroom from a nearby truck, when suddenly Osiris appears. Jack and Teal'c enter Daniel's house but keep quiet until morning. Sam continues surveillance from the truck while she, in turn, is watched by Pete who has secretly been following her. In his dream, Daniel finally gives up, admitting he never knew the location of the city. Osiris ends the connection and attacks him with her Kara kesh, but the others intervene. When Osiris can't use her transporter she leaves the house while attacking SG-1 with a Za'tarc ring. Outside Pete appears, but he and Sam are attacked by Osiris, who has activated a personal shield and blows up the truck. Osiris is sedated by Jack, but Sam realizes that Pete was critically wounded.
 
-**Plot part 3 of 3 · Estimate ~54:44 to ~60:00**
+**Plot part 3 of 3 · ~40:39 to ~42:46**
 
 At the SGC, Sarah (Anna-Louise Plowman) wakes up with a start; Daniel (Michael Shanks), sitting at her bedside, explains that they captured her and had the Tok'ra extract Osiris. Finally free from Osiris' contact, Sarah breaks down and cries on Daniel's shoulder. In another room, Pete (David DeLuise) is visited by Sam, who finally tells him the truth about her work and the Stargate.
 
@@ -5758,11 +5758,11 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **Reference** [~27:47, estimate] Major Samantha Carter (Amanda Tapping): How can you not like Singin' in the Rain? Pete Shanahan replies that he has always been more of a Fred Astaire fan, and reserves the word classic for The French Connection, Dirty Harry and Serpico Points at **Singin' in the Rain** by Gene Kelly and Stanley Donen (1952) (name drop).
+- **Reference** [~14:40, estimate] Major Samantha Carter (Amanda Tapping): How can you not like Singin' in the Rain? Pete Shanahan replies that he has always been more of a Fred Astaire fan, and reserves the word classic for The French Connection, Dirty Harry and Serpico Points at **Singin' in the Rain** by Gene Kelly and Stanley Donen (1952) (name drop).
   Singin' in the Rain is a musical film about Hollywood's move from silent films to talkies, starring Gene Kelly, Donald O'Connor and Debbie Reynolds.
   Source: Stargate Wiki episode page, Cultural references
 
-- **Reference** [~27:47, estimate] Pete Shanahan, on why he became a cop: I watched too much TV as a kid. Adam-12, Starsky and Hutch, Barney Miller Points at **Adam-12** by Jack Webb (1968) (name drop).
+- **Reference** [~14:40, estimate] Pete Shanahan, on why he became a cop: I watched too much TV as a kid. Adam-12, Starsky and Hutch, Barney Miller Points at **Adam-12** by Jack Webb (1968) (name drop).
   Adam-12 follows two Los Angeles police officers on patrol. Pete Shanahan names it first in a list that continues with Starsky and Hutch (1975) and Barney Miller (1975), two other police series.
   Source: Stargate Wiki episode page, Cultural references
 
@@ -5940,11 +5940,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Death_Knell/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: On Alpha Site · Estimate ~0:00 to ~29:45**
+**Part 1 of 2: On Alpha Site · ~4:10 to ~29:37**
 
 - Major **Samantha Carter** (Amanda Tapping) (astrophysicist and Air Force officer) and **Jacob Carter** (Carmen Argenziano) (retired Air Force general and Samantha Carter's father) are at the **Alpha Site** (World visited in S07E04 "Orpheus") working on the prototype of a weapon that would kill the Kull (Dan Payne) Warriors that Anubis (David Palffy) has built. Soon, an alarm sounds: the site has been compromised and is under **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) attack. Evacuation is ordered.
 
@@ -5960,11 +5960,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Death_Knell/T
 
 - **Carter:** is being chased through the woods by the Kull warrior. Several dead bodies found by both indicate that the Kull has already caused significant destruction.
 
-> **Major line** [~0:00, estimate] **Jacob Carter (Carmen Argenziano):** "I just want to be able to work as efficiently as possible. Anubis' drones are kicking the crap out of the System Lords and we're next. This prototype should have been done weeks ago."
+> **Major line** [~4:10, subtitle time] **Jacob Carter (Carmen Argenziano):** "I just want to be able to work as efficiently as possible. Anubis' drones are kicking the crap out of the System Lords and we're next. This prototype should have been done weeks ago."
 
-> **Major line** [~13:23, estimate] **Daniel Jackson (Michael Shanks):** "If the Stargate was knocked over and is lying face down on the ground, the forming of the event horizon would have excavated a cavity underneath it. The MALP came through, and fell into the hole."
+> **Major line** [~6:00, estimate] **Daniel Jackson (Michael Shanks):** "If the Stargate was knocked over and is lying face down on the ground, the forming of the event horizon would have excavated a cavity underneath it. The MALP came through, and fell into the hole."
 
-**Part 2 of 2: On Alpha Site · Estimate ~29:45 to ~60:00**
+**Part 2 of 2: On Alpha Site · ~29:37 to ~40:33**
 
 - At the SGC, Major General George S. **Hammond** (Don S. Davis) is attempting to find out what happened at the Alpha Site.
 
@@ -5980,18 +5980,18 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Death_Knell/T
 
 - Delek announces that the Tok'ra will not come to the new Alpha Site since they cannot operate with full disclosure to the Tau'ri. M'zel announces that the rebel Jaffa, too, cannot go to the new site, since they need to set up their own government and communities without outside assistance.
 
-> **Major event** [~53:48, estimate] Final appearance: P3X-984 (7 episodes across the series).
+> **Major event** [~40:28, subtitle time] Final appearance: P3X-984 (7 episodes across the series).
 
 ### Original plot text
 
-**Plot part 1 of 2 · Estimate ~0:00 to ~29:45**
+**Plot part 1 of 2 · ~4:10 to ~29:37**
 
 > **Backstory: Jacob Carter:** Jacob Carter: Jacob Carter, retired Air Force general and Samantha Carter's father, who becomes host to the Tok'ra Selmak and Earth's ambassador to the Tok'ra.
 
 
 Major Samantha Carter (Amanda Tapping) and Jacob Carter (Carmen Argenziano) are at the Alpha Site working on the prototype of a weapon that would kill the Kull (Dan Payne) Warriors that Anubis (David Palffy) has built. Soon, an alarm sounds: the site has been compromised and is under Goa'uld attack. Evacuation is ordered.
 
-> **Major line** [~0:00, estimate] **Jacob Carter (Carmen Argenziano):** "I just want to be able to work as efficiently as possible. Anubis' drones are kicking the crap out of the System Lords and we're next. This prototype should have been done weeks ago."
+> **Major line** [~4:10, subtitle time] **Jacob Carter (Carmen Argenziano):** "I just want to be able to work as efficiently as possible. Anubis' drones are kicking the crap out of the System Lords and we're next. This prototype should have been done weeks ago."
 
 > **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
 
@@ -6005,11 +6005,11 @@ When SG-1, without Carter, goes to the Alpha Site after the attack to see what h
 
 Soon, several survivors are found: M'zel (Mark Gibbon), some rebel Jaffa, Major Green (Nels Lennarson), and other SGC personnel are recovered in the woods; O'Neill and Teal'c (Christopher Judge) find Jacob with a broken leg. Nobody, however, can find Major Carter. Jacob says that he and Sam were being pursued by a Kull warrior, and that if he survived the blast, then she and the Kull are probably still alive. After giving the prototype Kull disruptor to Jack, Jacob and Dr. Daniel Jackson (Michael Shanks) go back to Stargate Command, while O'Neill and Teal'c, and the rest of the SG teams dispatched to the area, continue to search for Sam and other missing personnel.
 
-> **Major line** [~13:23, estimate] **Daniel Jackson (Michael Shanks):** "If the Stargate was knocked over and is lying face down on the ground, the forming of the event horizon would have excavated a cavity underneath it. The MALP came through, and fell into the hole."
+> **Major line** [~6:00, estimate] **Daniel Jackson (Michael Shanks):** "If the Stargate was knocked over and is lying face down on the ground, the forming of the event horizon would have excavated a cavity underneath it. The MALP came through, and fell into the hole."
 
 Carter is being chased through the woods by the Kull warrior. Several dead bodies found by both indicate that the Kull has already caused significant destruction.
 
-**Plot part 2 of 2 · Estimate ~29:45 to ~60:00**
+**Plot part 2 of 2 · ~29:37 to ~40:33**
 
 At the SGC, Major General George S. Hammond (Don S. Davis) is attempting to find out what happened at the Alpha Site. M'zel (Mark Gibbon) accuses the Tok'ra of having an operative in the ranks of the System Lord Olokun, but Delek (Sebastian Spence) denies this. After a confrontation between Selmak and Delek, it appears that there was an operative there. This angers M'zel, and he demands to know why this operative was not used to assassinate Olokun and thus allow his Jaffa to choose freedom; Delek responds that this could have handed a large army to Anubis (David Palffy).
 
@@ -6017,7 +6017,7 @@ An armed Unmanned Aerial Vehicle is sent to the Alpha Site, where the Kull (Dan 
 
 Delek announces that the Tok'ra will not come to the new Alpha Site since they cannot operate with full disclosure to the Tau'ri. M'zel announces that the rebel Jaffa, too, cannot go to the new site, since they need to set up their own government and communities without outside assistance.
 
-> **Major event** [~53:48, estimate] Final appearance: P3X-984 (7 episodes across the series).
+> **Major event** [~40:28, subtitle time] Final appearance: P3X-984 (7 episodes across the series).
 
 ### Characters
 
@@ -6263,11 +6263,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Heroes,_Part_1/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: Under Attack · Estimate ~0:00 to ~59:31**
+**Part 1 of 2: Under Attack · ~7:31 to ~42:47**
 
 - It is revealed to the viewer that the President of the United States, nearing the end of his time in office, has grown concerned over how the public will react if the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) Program becomes public knowledge after he leaves office.
 
@@ -6287,13 +6287,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Heroes,_Part_
 
 - As such, SG-1, SG-5 and SG-7 are deployed to stop the Jaffa troops while Dr. Fraiser is going to stabilize the wounded airman until she deems him safe enough to be moved and brought back through the Stargate for further treatment.
 
-**Part 2 of 2: TO BE CONTINUED.. · Estimate ~59:31 to ~60:00**
+**Part 2 of 2: TO BE CONTINUED.. · ~42:47 to ~42:52**
 
 - TO BE CONTINUED...
 
 ### Original plot text
 
-**Plot part 1 of 2 · Estimate ~0:00 to ~59:31**
+**Plot part 1 of 2 · ~7:31 to ~42:47**
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
@@ -6314,7 +6314,7 @@ Unfortunately, unbeknownst to the SGC, the probe had dispatched a sub-space sign
 
 With one team member wounded by a Jaffa staff blast and unable to move, Dr. Cameron Balinsky (David James Lewis) returns to the SGC, informing Major General George S. Hammond (Don S. Davis) of Balinsky's own team, SG-3 who are in grave danger and battling against the Jaffa. As such, SG-1, SG-5 and SG-7 are deployed to stop the Jaffa troops while Dr. Fraiser is going to stabilize the wounded airman until she deems him safe enough to be moved and brought back through the Stargate for further treatment.
 
-**Plot part 2 of 2 · Estimate ~59:31 to ~60:00**
+**Plot part 2 of 2 · ~42:47 to ~42:52**
 
 TO BE CONTINUED...
 
@@ -6567,11 +6567,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Heroes,_Part_2/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: On P3X-666 · Estimate ~0:00 to ~25:05**
+**Part 1 of 2: On P3X-666 · ~7:23 to ~13:02**
 
 - Led by Colonel **O'Neill**, SG-1, SG-5 and SG-7 charge into a firestorm of combat on **P3X-666** (World visited in S09E13 "Ripple Effect") to back up the besieged SG-3 and SG-13 while at the same time providing cover for Dr. **Janet Fraiser** (Teryl Rothery) and the other field medics as they treat the wounded including Senior Airman Simon Wells (Julius Chapple) even as more and more **Jaffa** (Brad Loree) (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) troops swarm the battlefield with air support from Al'Kesh and Death Gliders.
 
@@ -6583,7 +6583,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Heroes,_Part_
 
 - Soon afterwards, the reports that there was a KIA during the mission begins to filter through the SGC and piques the interest of the reporter.
 
-**Part 2 of 2: In addition · Estimate ~25:05 to ~60:00**
+**Part 2 of 2: In addition · ~13:02 to ~42:58**
 
 - In addition, Agent Richard Woolsey (Robert Picardo) conducts an investigation into Stargate Command, with many of Major (Darren Hird) General George S. **Hammond (Don S. Davis)**'s, Dr. **Daniel Jackson (Michael Shanks)**'s, and Carter's (Amanda Tapping) operational decisions questioned.
 
@@ -6599,11 +6599,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Heroes,_Part_
 
 - It is revealed that Wells, who was saved by Janet, had a newly born baby daughter. She was named after Janet. The show ends with Jack finally sitting down for an interview with Emmett Bregman (Saul Rubinek).
 
-> **Major event** [~33:02, estimate] Janet Fraiser dies in this episode.
+> **Major event** [~30:06, subtitle time] Janet Fraiser dies in this episode.
 
 ### Original plot text
 
-**Plot part 1 of 2 · Estimate ~0:00 to ~25:05**
+**Plot part 1 of 2 · ~7:23 to ~13:02**
 
 > **Backstory: Janet Fraiser:** Janet Fraiser: Dr. Janet Fraiser, the SGC's chief medical officer: small, formidable, and the person every team hopes is waiting in the infirmary.
 
@@ -6619,20 +6619,20 @@ Major (Darren Hird) Samantha Carter (Amanda Tapping) breaks cover and rushes to 
 
 The embattled SG teams retreat back to Earth and while the camera crews are forced out of the Embarkation room due to the 'No current activity' prohibition, an unidentified individual stretched lifeless on a gurney is visible to concern the viewer and the reporter, as well as Carter seen walking by in tears. Soon afterwards, the reports that there was a KIA during the mission begins to filter through the SGC and piques the interest of the reporter.
 
-**Plot part 2 of 2 · Estimate ~25:05 to ~60:00**
+**Plot part 2 of 2 · ~13:02 to ~42:58**
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
 
 In addition, Agent Richard Woolsey (Robert Picardo) conducts an investigation into Stargate Command, with many of Major (Darren Hird) General George S. Hammond's, Dr. Daniel Jackson's (Michael Shanks), and Carter's (Amanda Tapping) operational decisions questioned. During this, the reporter continues to try to determine exactly what happened, who was on that stretcher, and whether rumors of O'Neill's (Richard Dean Anderson) death are accurate. Eventually, Hammond (Don S. Davis) orders him off the base.
 
-> **This comes back** [~25:05, estimate] This comes back: watch what happens when Richard Woolsey (Robert Picardo) cites the events of this mission in Inauguration (S07E20). (S07E20: Inauguration)
+> **This comes back** [~13:02, estimate] This comes back: watch what happens when Richard Woolsey (Robert Picardo) cites the events of this mission in Inauguration (S07E20). (S07E20: Inauguration)
 
 However, after being reprimanded by Woolsey, Hammond comes to support the need for some form of documentation besides the official documents, and allows the reporter to view the tape that Jackson had made of the mission. Through the tape, it's shown that Fraiser (Teryl Rothery) tended to the wounded Wells and, almost immediately after stabilizing him for travel, took a staff blast to the torso which killed Fraiser instantly. Jack survived his own impact, and the wounded soldier was saved due to Janet's actions.
 
-> **Major event** [~33:02, estimate] Janet Fraiser dies in this episode.
+> **Major event** [~30:06, subtitle time] Janet Fraiser dies in this episode.
 
-> **This comes back** [~33:02, estimate] This comes back: watch what happens when SG-1 meet a Dr. Janet Fraiser (Teryl Rothery) from an alternate reality in Ripple Effect (S09E13). (S09E13: Ripple Effect)
+> **This comes back** [~30:06, subtitle time] This comes back: watch what happens when SG-1 meet a Dr. Janet Fraiser (Teryl Rothery) from an alternate reality in Ripple Effect (S09E13). (S09E13: Ripple Effect)
 
 > **The Crisis** Through the tape, it's shown that Fraiser tended to the wounded Wells and, almost immediately after stabilizing him for travel, took a staff blast to the torso which killed Fraiser instantly.
 
@@ -6716,10 +6716,10 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **This comes back** [~25:05, estimate] This comes back: watch what happens when Richard Woolsey (Robert Picardo) cites the events of this mission in Inauguration (S07E20). (S07E20: Inauguration)
+- **This comes back** [~13:02, estimate] This comes back: watch what happens when Richard Woolsey (Robert Picardo) cites the events of this mission in Inauguration (S07E20). (S07E20: Inauguration)
   Source: Stargate Wiki episode page, Inauguration episode page, Trivia
 
-- **This comes back** [~33:02, estimate] This comes back: watch what happens when SG-1 meet a Dr. Janet Fraiser (Teryl Rothery) from an alternate reality in Ripple Effect (S09E13). (S09E13: Ripple Effect)
+- **This comes back** [~30:06, subtitle time] This comes back: watch what happens when SG-1 meet a Dr. Janet Fraiser (Teryl Rothery) from an alternate reality in Ripple Effect (S09E13). (S09E13: Ripple Effect)
   Source: Stargate Wiki episode page, Trivia
 
 - **This comes back** (Whole episode) This comes back: watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe. (S08E15: Citizen Joe)
@@ -6912,11 +6912,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Resurrection/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: Arrival · Estimate ~0:00 to ~45:41**
+**Part 1 of 2: Arrival · ~4:07 to ~28:28**
 
 - **Keffler. SG-1:** arrives at a warehouse in Los Angeles where a rogue element of the NID (Martin Novotny) was previously operating. Nearly everyone involved has been killed in a wholesale massacre. The only survivors are a scientist known as Dr. Keffler (Brad Greenquist), and a girl, named Anna, who is being held in a strange sort of containment cell.
 
@@ -6930,7 +6930,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Resurrection/
 
 - Dr. Bill Lee (Bill Dow) and **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) set to trying to defuse it, while Jackson tries to encourage Anna to remember how to defuse it through meditation. Unfortunately this leads to her alternate personality emerging, who then sets fire to all the drawings in the cell.
 
-**Part 2 of 2: The Escape · Estimate ~45:41 to ~60:00**
+**Part 2 of 2: The Escape · ~28:28 to ~42:29**
 
 - Ark bomb. Anna manages to escape her cell, as does Keffler (Brad Greenquist) when he hears about her escape.
 
@@ -6938,11 +6938,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Resurrection/
 
 ### Original plot text
 
-**Plot part 1 of 2 · Estimate ~0:00 to ~45:41**
+**Plot part 1 of 2 · ~4:07 to ~28:28**
 
 Keffler (Brad Greenquist).]] SG-1 arrives at a warehouse in Los Angeles where a rogue element of the NID (Martin Novotny) was previously operating. Nearly everyone involved has been killed in a wholesale massacre. The only survivors are a scientist known as Dr. Keffler, and a girl, named Anna, who is being held in a strange sort of containment cell.
 
-> **Reference** [~0:00, estimate] Anna is held in a square cell in the middle of a large room, Major Samantha Carter (Amanda Tapping) and Agent Malcolm Barrett (Peter Flemming) trade a playful Hannibal Lecter and Clarice Starling exchange, and Dr. Keffler (Brad Greenquist) is interrogated in Lecter's manner Points at **The Silence of the Lambs** by Jonathan Demme (1991). The Silence of the Lambs is a film about FBI trainee Clarice Starling interviewing the imprisoned killer Hannibal Lecter, who is held in a cell set in the middle of a room.
+> **Reference** [~4:07, subtitle time] Anna is held in a square cell in the middle of a large room, Major Samantha Carter (Amanda Tapping) and Agent Malcolm Barrett (Peter Flemming) trade a playful Hannibal Lecter and Clarice Starling exchange, and Dr. Keffler (Brad Greenquist) is interrogated in Lecter's manner Points at **The Silence of the Lambs** by Jonathan Demme (1991). The Silence of the Lambs is a film about FBI trainee Clarice Starling interviewing the imprisoned killer Hannibal Lecter, who is held in a cell set in the middle of a room.
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
@@ -6959,7 +6959,7 @@ As they continue searching the warehouse's labs, SG-1 discovers the nature of th
 
 Through analyzing her drawings, Jackson discovers how to open a Goa'uld ark that had been discovered in the warehouse. However, on opening it, it was found to contain a Naquadah bomb. Dr. Bill Lee (Bill Dow) and Teal'c (Christopher Judge) set to trying to defuse it, while Jackson tries to encourage Anna to remember how to defuse it through meditation. Unfortunately this leads to her alternate personality emerging, who then sets fire to all the drawings in the cell.
 
-**Plot part 2 of 2 · Estimate ~45:41 to ~60:00**
+**Plot part 2 of 2 · ~28:28 to ~42:29**
 
 Ark bomb.]] Anna manages to escape her cell, as does Keffler (Brad Greenquist) when he hears about her escape. They encounter each other in a corridor, and gunshots are heard, after which Jackson (Michael Shanks) discovers them both lying dead. During this time Jackson finds the drawing of the abort code to the bomb and Anna regains control of her body at some point and it's Anna, not Sekhmet (Kristen Dalton), who kills Dr Keffler, and then herself, because of how evil he is.
 
@@ -7020,7 +7020,7 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **Reference** [~0:00, estimate] Anna is held in a square cell in the middle of a large room, Major Samantha Carter (Amanda Tapping) and Agent Malcolm Barrett (Peter Flemming) trade a playful Hannibal Lecter and Clarice Starling exchange, and Dr. Keffler (Brad Greenquist) is interrogated in Lecter's manner Points at **The Silence of the Lambs** by Jonathan Demme (1991) (homage).
+- **Reference** [~4:07, subtitle time] Anna is held in a square cell in the middle of a large room, Major Samantha Carter (Amanda Tapping) and Agent Malcolm Barrett (Peter Flemming) trade a playful Hannibal Lecter and Clarice Starling exchange, and Dr. Keffler (Brad Greenquist) is interrogated in Lecter's manner Points at **The Silence of the Lambs** by Jonathan Demme (1991) (homage).
   The Silence of the Lambs is a film about FBI trainee Clarice Starling interviewing the imprisoned killer Hannibal Lecter, who is held in a cell set in the middle of a room.
   Source: Stargate Wiki episode page, Cultural references
 
@@ -7200,11 +7200,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Inauguration/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: The newly-elected President of the United States · Estimate ~0:00 to ~37:55**
+**Part 1 of 2: The newly-elected President of the United States · ~0:14 to ~30:12**
 
 - The newly-elected President (William Devane) of the United States, Henry Hayes, walks through the White House, followed by an aide who tells him about current events. However, Hayes pays him little attention and instead looks around, seemingly overwhelmed by his first day.
 
@@ -7230,11 +7230,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Inauguration/
 
 - During this discussion, Woolsey begins to have doubts about the President's (Holly Dignard) connection to the Vice President.
 
-> **Major line** [~10:45, estimate] **Robert Kinsey (Ronny Cox):** "Mr. President, I realize this is a little overwhelming right now, but what you really need to know is that the Stargate is being seriously mismanaged. It's urgent that we act now."
+> **Major line** [~11:11, subtitle time] **Robert Kinsey (Ronny Cox):** "Mr. President, I realize this is a little overwhelming right now, but what you really need to know is that the Stargate is being seriously mismanaged. It's urgent that we act now."
 
-> **Major line** [~19:29, estimate] **Robert Kinsey (Ronny Cox):** "I have desperately tried to maintain some proper control and accountability, but the oversight in place is completely inadequate. The military—specifically the personnel directly involved in the SGC—need to be replaced immediately. Now, I have several recommendations regarding—"
+> **Major line** [~21:05, subtitle time] **Robert Kinsey (Ronny Cox):** "I have desperately tried to maintain some proper control and accountability, but the oversight in place is completely inadequate. The military—specifically the personnel directly involved in the SGC—need to be replaced immediately. Now, I have several recommendations regarding—"
 
-**Part 2 of 2: Back at the SGC · Estimate ~37:55 to ~60:00**
+**Part 2 of 2: Back at the SGC · ~30:12 to ~42:43**
 
 **Later**
 
@@ -7250,7 +7250,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Inauguration/
 
 ### Original plot text
 
-**Plot part 1 of 2 · Estimate ~0:00 to ~37:55**
+**Plot part 1 of 2 · ~0:14 to ~30:12**
 
 The newly-elected President (William Devane) of the United States, Henry Hayes, walks through the White House, followed by an aide who tells him about current events. However, Hayes pays him little attention and instead looks around, seemingly overwhelmed by his first day. He enters the Oval Office and is greeted by General Francis Maynard (James McDaniel), Chairman of the Joint Chiefs of Staff, who urgently wants to reveal the Stargate Program. However, the president wants to soak in the moment (he even takes off his shoes). General Maynard soon discloses the premises and necessity of the Stargate Program which the president takes as a joke. However, General Maynard quickly tells him that it is no joke.
 
@@ -7259,17 +7259,17 @@ The newly-elected President (William Devane) of the United States, Henry Hayes, 
 
 Afterwards Hayes angrily asks Vice President Robert Kinsey (Ronny Cox), why he wasn't informed although Kinsey was. Kinsey uses this chance to expound on his grievances with the staff at Stargate Command and the need for change. During the evening, the President looks at some files from the Stargate Program and talks with General Maynard about it. During this discussion, General Maynard also complains about Kinsey's (Mikka Dargel) previous attempted take-overs of the Stargate (a scene from the episode "Disclosure" is shown here). They also discuss the NID and Kinsey's connection with the clandestine group.
 
-> **Major line** [~10:45, estimate] **Robert Kinsey (Ronny Cox):** "Mr. President, I realize this is a little overwhelming right now, but what you really need to know is that the Stargate is being seriously mismanaged. It's urgent that we act now."
+> **Major line** [~11:11, subtitle time] **Robert Kinsey (Ronny Cox):** "Mr. President, I realize this is a little overwhelming right now, but what you really need to know is that the Stargate is being seriously mismanaged. It's urgent that we act now."
 
 Soon after, the president and General Maynard have a meeting with Kinsey and Richard Woolsey (Robert Picardo) where they deliberate about the SGC. When General Maynard complains about the absence of Major General George S. Hammond (Don S. Davis) who is hosting the clip show, Woolsey immediately cites Hammond as one of the problems. To further his case, he gives examples of the insubordination of SG-1 (flashback to "Upgrades") as well as alien incursion into the team (flashback to "Entity"). He points out several other “problems” with SG-1 and then delves into their psychological stability. Kinsey encourages the president to take action at the SGC soon. There are flashbacks to several other episodes ("Meridian", "Enemies", "Paradise Lost", "Evolution, Part 1", "Full Circle", "Maternal Instinct" and "The Fifth Race").
 
-> **Major line** [~19:29, estimate] **Robert Kinsey (Ronny Cox):** "I have desperately tried to maintain some proper control and accountability, but the oversight in place is completely inadequate. The military—specifically the personnel directly involved in the SGC—need to be replaced immediately. Now, I have several recommendations regarding—"
+> **Major line** [~21:05, subtitle time] **Robert Kinsey (Ronny Cox):** "I have desperately tried to maintain some proper control and accountability, but the oversight in place is completely inadequate. The military—specifically the personnel directly involved in the SGC—need to be replaced immediately. Now, I have several recommendations regarding—"
 
-> **This comes back** [~19:29, estimate] This comes back: watch what happens when President Henry Hayes (William Devane) takes up the disk of evidence Colonel Jack O'Neill (Richard Dean Anderson) and Harold Maybourne (Tom McBeath) collected, in Lost City Part 2 (S07E22). (S07E22: Lost City Part 2)
+> **This comes back** [~21:05, subtitle time] This comes back: watch what happens when President Henry Hayes (William Devane) takes up the disk of evidence Colonel Jack O'Neill (Richard Dean Anderson) and Harold Maybourne (Tom McBeath) collected, in Lost City Part 2 (S07E22). (S07E22: Lost City Part 2)
 
 Following a break, they discuss other “mistakes” at the SGC and Woolsey complains about the close relationships between the team members of SG-1 (namely Major Samantha Carter (Amanda Tapping) and Colonel Jack O'Neill (Richard Dean Anderson)). The president ends the meeting so as to make a fair assessment of the situation while Kinsey and Woolsey converse in private. During this discussion, Woolsey begins to have doubts about the President's (Holly Dignard) connection to the Vice President.
 
-**Plot part 2 of 2 · Estimate ~37:55 to ~60:00**
+**Plot part 2 of 2 · ~30:12 to ~42:43**
 
 > **Backstory: Lost City of the Ancients:** Lost City of the Ancients: World visited in S06E22 "Full Circle". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
 
@@ -7346,7 +7346,7 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **This comes back** [~19:29, estimate] This comes back: watch what happens when President Henry Hayes (William Devane) takes up the disk of evidence Colonel Jack O'Neill (Richard Dean Anderson) and Harold Maybourne (Tom McBeath) collected, in Lost City Part 2 (S07E22). (S07E22: Lost City Part 2)
+- **This comes back** [~21:05, subtitle time] This comes back: watch what happens when President Henry Hayes (William Devane) takes up the disk of evidence Colonel Jack O'Neill (Richard Dean Anderson) and Harold Maybourne (Tom McBeath) collected, in Lost City Part 2 (S07E22). (S07E22: Lost City Part 2)
   Source: Stargate Wiki episode page, Trivia
 
 ### Production and details
@@ -7524,11 +7524,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Part_1/Transcript) at the Stargate Wiki.
 
-**Part 1 of 6: Arrival · Estimate ~0:00 to ~10:17**
+**Part 1 of 6: Arrival · ~0:35 to ~6:01**
 
 - working on a crossword while shaving. Colonel **Jack O'Neill** (Richard Dean Anderson) is at home, shaving.
 
@@ -7558,9 +7558,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Pa
 
 - As the group walk to the briefing room, O'Neill hands **Carter** (Amanda Tapping) (astrophysicist and Air Force officer) his crossword. She begins playfully expressing her frustration over his preoccupation with the puzzles, reading entries from it which are blatantly incorrect.
 
-> **Major event** [~0:00, estimate] The Search for the Lost City story arc opens in this episode.
+> **Major event** [~0:35, estimate] The Search for the Lost City story arc opens in this episode.
 
-**Part 2 of 6: On P3X-439 · Estimate ~10:17 to ~19:48**
+**Part 2 of 6: On P3X-439 · ~6:01 to ~10:27**
 
 - **The team finally:** makes it to the Briefing Room where Colonel Albert Reynolds (Eric Breker) and Major Harper (Jason Howell) are already waiting.
 
@@ -7582,7 +7582,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Pa
 
 - **A large ruined monument:** is clearly visible in the distance. Once all teams are through, O'Neill instructs Reynolds to establish a defensive perimeter around the gate while SG-1 moves out to investigate the structure.
 
-**Part 3 of 6: The Plan · Estimate ~19:48 to ~27:12**
+**Part 3 of 6: The Plan · ~10:27 to ~15:17**
 
 - As the SG-1 searches the monument, a small Goa'uld fleet composed of a Ha'tak and two Al'kesh emerge from hyperspace in orbit of the planet.
 
@@ -7602,7 +7602,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Pa
 
 - After several seconds, the repository disengages and O'Neill falls to the ground unconscious.
 
-**Part 4 of 6: In the Infirmary · Estimate ~27:12 to ~40:18**
+**Part 4 of 6: In the Infirmary · ~15:17 to ~22:44**
 
 - While SGs 3 and 5 hold off the Goa'uld attack, Teal'c (Christopher Judge) and Daniel (Michael Shanks) carry O'Neill (Richard Dean Anderson) back to the gate while Carter (Amanda Tapping) sets off the C-4, destroying the repository. As SG-1 race back to the gate, gliders quickly overwhelm their position, and the team is briefly knocked to the ground by a nearby explosion.
 
@@ -7634,9 +7634,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Pa
 
 - Hammond grants it.
 
-> **Major event** [~37:59, estimate] Final appearance: Lost City of the Ancients (5 episodes across the series).
+> **Major event** [~21:30, estimate] Final appearance: Lost City of the Ancients (5 episodes across the series).
 
-**Part 5 of 6: On P3X-439 · Estimate ~40:18 to ~50:59**
+**Part 5 of 6: On P3X-439 · ~22:44 to ~34:44**
 
 **The next day**
 
@@ -7666,11 +7666,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Pa
 
 - After no one else agrees with him, O'Neill then jokes that his entire Simpsons VHS collection is going to Siler. Daniel also mentions that he thinks Teal'c is one of the "deepest" people he knows.
 
-> **Major line** [~40:18, estimate] **Samantha Carter (Amanda Tapping):** "OK, 23 across, the atomic weight of boron. The answer is ten. You wrote the word "fat"."
+> **Major line** [~22:44, estimate] **Samantha Carter (Amanda Tapping):** "OK, 23 across, the atomic weight of boron. The answer is ten. You wrote the word "fat"."
 
-> **Major line** [~44:38, estimate] **Samantha Carter (Amanda Tapping):** "The fate of the world is hanging in the balance and you've been sitting in your truck finishing this?"
+> **Major line** [~24:38, estimate] **Samantha Carter (Amanda Tapping):** "The fate of the world is hanging in the balance and you've been sitting in your truck finishing this?"
 
-**Part 6 of 6: Negotiations · Estimate ~50:59 to ~60:00**
+**Part 6 of 6: Negotiations · ~34:44 to ~42:39**
 
 - **Another knock:** is then heard at the door. When O'Neill (Richard Dean Anderson) opens the door, expecting it to be the pizza man, he is greeted by General Hammond (Don S. Davis).
 
@@ -7696,7 +7696,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Pa
 
 ### Original plot text
 
-**Plot part 1 of 6 · Estimate ~0:00 to ~10:17**
+**Plot part 1 of 6 · ~0:35 to ~6:01**
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
@@ -7706,7 +7706,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Pa
 
 working on a crossword while shaving.]] Colonel Jack O'Neill (Richard Dean Anderson) is at home, shaving. On the bathroom mirror in front of him hangs an unfinished crossword puzzle which he is trying to solve. As he shaves, he receives a call on his cell phone which, after several rings, he eventually answers. On the other end is Dr. Daniel Jackson (Michael Shanks). He informs O'Neill that SG-2 has returned from P3X-439 where an Ancient Repository of knowledge may be located that could potentially contain information as to the location of the Lost City they've been looking for. Knowing the information from the repository almost killed him in 1999, he is initially skeptical about Daniel's desire to investigate further. He tells Jackson he will be at Stargate Command in half an hour before hanging up, while continuing to shave and solve the crossword.
 
-> **Major event** [~0:00, estimate] The Search for the Lost City story arc opens in this episode.
+> **Major event** [~0:35, estimate] The Search for the Lost City story arc opens in this episode.
 
 In Washington D.C., a blond woman emerges from a residence at a hurried pace while talking to her colleague, Michelle, from her head-set cell phone. She is running a little late for a meeting at the White House with the President (William Devane) of the United States. As she approaches the street, she attempts to hail a taxi that a Russian (Igor Morozov) man is also hailing. While they both argue over whose taxi it is, both in English and Russian, a limousine stops nearby, and the driver asks for a Dr. Elizabeth Weir (Jessica Steen). The blond woman acknowledges, revealing that she is Dr. Weir. She then surrenders the taxi to the Russian man and enters the limo, in which Vice President Robert Kinsey (Ronny Cox) is sitting.
 
@@ -7714,7 +7714,7 @@ reveals the existence of the Stargate to Dr. Weir.]] On the way to the White Hou
 
 O'Neill arrives at the SGC, still solving the crossword puzzle in the elevator. As the doors open at Level 28, he finds his teammates there waiting, who tell him that he is half an hour late for a mission briefing with General Hammond (Don S. Davis). As the group walk to the briefing room, O'Neill hands Carter (Amanda Tapping) his crossword. She begins playfully expressing her frustration over his preoccupation with the puzzles, reading entries from it which are blatantly incorrect.
 
-**Plot part 2 of 6 · Estimate ~10:17 to ~19:48**
+**Plot part 2 of 6 · ~6:01 to ~10:27**
 
 > **Backstory: Anubis:** Anubis: Anubis, the half-ascended System Lord exiled by the others a thousand years ago, returned with Ancient knowledge no Goa'uld should have.
 
@@ -7729,7 +7729,7 @@ In the gate room, Hammond bids SG teams 1, 3, and 5 farewell and good luck as th
 
 > **The Crisis** The teams emerge through the gate on P3X-439 in a large field surrounded by trees and dry brush.
 
-**Plot part 3 of 6 · Estimate ~19:48 to ~27:12**
+**Plot part 3 of 6 · ~10:27 to ~15:17**
 
 As the SG-1 searches the monument, a small Goa'uld fleet composed of a Ha'tak and two Al'kesh emerge from hyperspace in orbit of the planet.
 
@@ -7739,7 +7739,7 @@ Back at the Stargate, SG-3 detects a squadron of Al'kesh and Death Gliders on ap
 
 As an Al'kesh approaches their position, Daniel begins to run toward the device but is pulled back by O'Neill. Daniel insists that he be the one to use it, but O'Neill protests as he needs Jackson to translate the speech of whoever "goes Ancient." Seconds later, as the Al'kesh begins bombing the area, O'Neill decides to put his own head in the device. As he stands in front of it, the front of the device immediately jolts out of the wall and grabs his head. As the knowledge is downloaded, a light engulfs O'Neill's face. Daniel, Sam and Teal'c stand there, horrified. After several seconds, the repository disengages and O'Neill falls to the ground unconscious.
 
-**Plot part 4 of 6 · Estimate ~27:12 to ~40:18**
+**Plot part 4 of 6 · ~15:17 to ~22:44**
 
 While SGs 3 and 5 hold off the Goa'uld attack, Teal'c (Christopher Judge) and Daniel (Michael Shanks) carry O'Neill (Richard Dean Anderson) back to the gate while Carter (Amanda Tapping) sets off the C-4, destroying the repository. As SG-1 race back to the gate, gliders quickly overwhelm their position, and the team is briefly knocked to the ground by a nearby explosion. Upon standing up, O'Neill regains consciousness but is confused. As the team finally nears the gate, an Al'kesh approaches from the distance, but the teams are able to enter the Stargate before it can attack. Back in the gateroom at Stargate Command, O'Neill remarks to Hammond (Don S. Davis), "I did it again", and proceeds to the infirmary.
 
@@ -7749,27 +7749,27 @@ Hayes proceeds to tell her that an initial review of the program has already bee
 
 While debriefing Hammond of what has transpired on the planet, they must now face the inevitable; O'Neill's human consciousness will soon be obliterated as the Ancient knowledge slowly begins to overwhelm his mind. As it progresses, he'll begin speaking in Ancient. Not long after that, his human physiology will no longer be able to handle the strain of all the knowledge, resulting in his death. O'Neill requests to take the weekend off to get his personal affairs in order before his mind can conjure up the Lost City's location. Hammond grants it.
 
-> **Major event** [~37:59, estimate] Final appearance: Lost City of the Ancients (5 episodes across the series).
+> **Major event** [~21:30, estimate] Final appearance: Lost City of the Ancients (5 episodes across the series).
 
-**Plot part 5 of 6 · Estimate ~40:18 to ~50:59**
+**Plot part 5 of 6 · ~22:44 to ~34:44**
 
 The next day, Carter (Amanda Tapping) arrives at O'Neill's home. As O'Neill (Richard Dean Anderson) opens the front door, he is surprised to see her, and she admits that she had been unable to sleep the night before, being preoccupied with his present situation. After inviting her in, they briefly stand in the entry way where Carter, appearing uncomfortable, awkwardly stumbles through an explanation as to why she decided to come by. As O'Neill walks away to the kitchen to get refreshments, Carter meanders through his house, coming across several picture frames including one containing an old family photo of O'Neill with his son and ex-wife. When O'Neill enters the room, she tries asking him about his ex-wife and then asks about how he's feeling, both questions which O'Neill avoids as he sits on his sofa with a beer. Carter, now not knowing what to talk about, still feels awkward and suggests she should leave. O'Neill, however, tells her to say. She sits down next to him and the two talk briefly about what happened on P3X-439.
 
-> **Major line** [~40:18, estimate] **Samantha Carter (Amanda Tapping):** "OK, 23 across, the atomic weight of boron. The answer is ten. You wrote the word "fat"."
+> **Major line** [~22:44, estimate] **Samantha Carter (Amanda Tapping):** "OK, 23 across, the atomic weight of boron. The answer is ten. You wrote the word "fat"."
 
 A playful knock is then heard at the door. It is Daniel (Michael Shanks) and Teal'c (Christopher Judge) who have also arrived to check up on O'Neill. O'Neill, still sitting with Carter on the sofa, indicates for them to come inside. Teal'c is carrying a box of doughnuts, much to O'Neill's satisfaction.
 
-> **Major line** [~44:38, estimate] **Samantha Carter (Amanda Tapping):** "The fate of the world is hanging in the balance and you've been sitting in your truck finishing this?"
+> **Major line** [~24:38, estimate] **Samantha Carter (Amanda Tapping):** "The fate of the world is hanging in the balance and you've been sitting in your truck finishing this?"
 
 Meanwhile, on P3X-439, night has fallen. Several Jaffa stand in formation in front of the wreckage of the Ancient repository SG-1 just previously destroyed. As Anubis (David Palffy) approaches them with two Kull (Dan Payne) warriors at his side, the Jaffa hold their head low in disgrace, knowing they have displeased their master in failing to capture it. As Anubis stops just before them, he orders the Jaffa Commander (Jerr Weddell) to rise. The commander appears visibly shaken. As he reports to Anubis, he admits that the Tau'ri have destroyed the device, and Anubis acknowledges his gross failure. While the commander begins to plead with Anubis, Anubis simply turns his back to him and walks away in silence. The two kull warriors, however, stay behind and begin opening fire on the Jaffa, all of which are immediately killed.
 
 Back at O'Neill's house, the team gather round and drink beer, apart from Teal'c, who doesn't drink alcohol and is given fruit juice. They talk about O'Neill's analogy that The Simpsons character, Mr. Burns, is a Goa'uld. After no one else agrees with him, O'Neill then jokes that his entire Simpsons VHS collection is going to Siler. Daniel also mentions that he thinks Teal'c is one of the "deepest" people he knows.
 
-> **Reference** [~49:10, estimate] Colonel Jack O'Neill (Richard Dean Anderson) delivers the word Excellent in the manner of Mr. Burns, while the team discuss his view that Mr. Burns is a Goa'uld Points at **The Simpsons** by Matt Groening (1989). Mr. Burns is the wealthy, scheming owner of the Springfield nuclear plant in The Simpsons, known for steepling his fingers and drawing out the word excellent.
+> **Reference** [~32:20, subtitle time] Colonel Jack O'Neill (Richard Dean Anderson) delivers the word Excellent in the manner of Mr. Burns, while the team discuss his view that Mr. Burns is a Goa'uld Points at **The Simpsons** by Matt Groening (1989). Mr. Burns is the wealthy, scheming owner of the Springfield nuclear plant in The Simpsons, known for steepling his fingers and drawing out the word excellent.
 
-> **This comes back** [~49:10, estimate] This comes back: watch what happens when Colonel Jack O'Neill (Richard Dean Anderson) talks wills with MSgt. Sylvester Siler (Dan Shea) in Reckoning Part 2 (S08E17). (S08E17: Reckoning Part 2)
+> **This comes back** [~32:20, subtitle time] This comes back: watch what happens when Colonel Jack O'Neill (Richard Dean Anderson) talks wills with MSgt. Sylvester Siler (Dan Shea) in Reckoning Part 2 (S08E17). (S08E17: Reckoning Part 2)
 
-**Plot part 6 of 6 · Estimate ~50:59 to ~60:00**
+**Plot part 6 of 6 · ~34:44 to ~42:39**
 
 Another knock is then heard at the door. When O'Neill (Richard Dean Anderson) opens the door, expecting it to be the pizza man, he is greeted by General Hammond (Don S. Davis). He invites Hammond in and gets a chair for him. As Hammond enters the living room, he is surprised to see SG-1. After he takes a seat and O'Neill hands him a beer, Hammond gives the team some bad news; he has been relieved of command of the SGC. The team is visibly stunned. Hammond continues on that the President (William Devane) has ordered a three-month review of the Stargate Program, in which time the SGC is to be shut down and a new government department for the Stargate will be formed. O'Neill tells his team that they've been in similar situations, but Hammond tells them it is different this time.
 
@@ -7876,7 +7876,7 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **Reference** [~49:10, estimate] Colonel Jack O'Neill (Richard Dean Anderson) delivers the word Excellent in the manner of Mr. Burns, while the team discuss his view that Mr. Burns is a Goa'uld Points at **The Simpsons** by Matt Groening (1989) (paraphrase).
+- **Reference** [~32:20, subtitle time] Colonel Jack O'Neill (Richard Dean Anderson) delivers the word Excellent in the manner of Mr. Burns, while the team discuss his view that Mr. Burns is a Goa'uld Points at **The Simpsons** by Matt Groening (1989) (paraphrase).
   Mr. Burns is the wealthy, scheming owner of the Springfield nuclear plant in The Simpsons, known for steepling his fingers and drawing out the word excellent.
   Source: Stargate Wiki episode page, Cultural references
 
@@ -7884,7 +7884,7 @@ No Goa'uld is spoken in this episode.
   Goodnight, My Someone is a song from Meredith Willson's musical The Music Man, which opened on Broadway in 1957 and was filmed in 1962.
   Source: Stargate Wiki episode page, Cultural references
 
-- **This comes back** [~49:10, estimate] This comes back: watch what happens when Colonel Jack O'Neill (Richard Dean Anderson) talks wills with MSgt. Sylvester Siler (Dan Shea) in Reckoning Part 2 (S08E17). (S08E17: Reckoning Part 2)
+- **This comes back** [~32:20, subtitle time] This comes back: watch what happens when Colonel Jack O'Neill (Richard Dean Anderson) talks wills with MSgt. Sylvester Siler (Dan Shea) in Reckoning Part 2 (S08E17). (S08E17: Reckoning Part 2)
   Source: Stargate Wiki episode page, Trivia
 
 ### Production and details
@@ -8077,11 +8077,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Part_2/Transcript) at the Stargate Wiki.
 
-**Part 1 of 5: A Discovery · Estimate ~0:00 to ~11:47**
+**Part 1 of 5: A Discovery · ~5:45 to ~12:09**
 
 - Dr. **Daniel Jackson** (Michael Shanks) and Colonel **Jack O'Neill** (Richard Dean Anderson) sit in Dr. Jackson's lab. At a desk, O'Neill attempts to finish his crossword puzzle as Daniel thumbs through a book across the room.
 
@@ -8107,11 +8107,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Pa
 
 - He thus claims that, because the name "Procarush Taonas" has six syllables, which could correspond to the six glyphs needed for an in-galaxy Stargate address, the name of the planet is also its address, with Earth's "At" symbol serving as the point of origin.
 
-> **Major event** [~0:00, estimate] First appearance: P4X-650.
+> **Major event** [~5:45, subtitle time] First appearance: P4X-650.
 
-> **Major line** [~5:02, estimate] **Daniel Jackson (Michael Shanks):** "What if the Ancients had symbols that could be spoken aloud. Praclarush Taonas is not just the name of the planet. It's also the gate address."
+> **Major line** [~5:45, estimate] **Daniel Jackson (Michael Shanks):** "What if the Ancients had symbols that could be spoken aloud. Praclarush Taonas is not just the name of the planet. It's also the gate address."
 
-**Part 2 of 5: On Chulak · Estimate ~11:47 to ~24:59**
+**Part 2 of 5: On Chulak · ~12:09 to ~21:49**
 
 - In the Stargate Operations room, Daniel (Michael Shanks) shares his discovery with Dr. Elizabeth Weir (Jessica Steen) while Carter (Amanda Tapping), sitting directly in front of them, searches for the planet in the base's computer. However, she quickly discovers that they already tried dialing the planet over two years ago but were unable to successfully establish a wormhole, possibly because the planet's gate is buried.
 
@@ -8141,7 +8141,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Pa
 
 - She tells the team that she hopes they find what they're looking for. SG-1 then depart through the gate, followed by several gate technicians carrying supplies.
 
-**Part 3 of 5: Arrival · Estimate ~24:59 to ~40:25**
+**Part 3 of 5: Arrival · ~21:49 to ~40:25**
 
 **In Ronan's Tel'tak**
 
@@ -8183,7 +8183,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Pa
 
 - As Anubis continues staring out the window at empty space, Her'ak informs him that their advance attack force has received no challenge from Earth. Anubis then orders the advance force to begin their attack, claiming it will force the Tau'ri's hand.
 
-**Part 4 of 5: On Atlantis · Estimate ~40:25 to ~57:31**
+**Part 4 of 5: On Atlantis · ~40:25 to ~40:30**
 
 - "lost in fire". Meanwhile, SG-1's tel'tak emerges from hyperspace over a dead, fiery world orbiting a single star.
 
@@ -8221,7 +8221,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Pa
 
 - When Antarctica comes into view, O'Neill states "Subbo Glacios", which Daniel translates to mean "under the ice". The team then realizes what O'Neill has been trying to show them: that the Lost City they've been looking for is under the ice of Antarctica and it is the legendary Lost City of **Atlantis** (World visited in S07E22 "Lost City Part 2").
 
-**Part 5 of 5: On Praclarush · Estimate ~57:31 to ~60:00**
+**Part 5 of 5: On Praclarush · ~40:25 to ~40:31**
 
 - **Carter:** then questions why they had to come all the way to Praclarush if the Lost City was on Earth the whole time. Upon hearing this, O'Neill (Richard Dean Anderson) puts the top of his hazmat suit back on and begins to stand up.
 
@@ -8229,30 +8229,30 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Lost_City,_Pa
 
 - **O'Neill:** pulls it out, causing the illumination to decrease and the chair to deactivate.
 
-> **Major event** [~57:31, estimate] The Search for the Lost City story arc closes in this episode.
+> **Major event** [~40:25, estimate] The Search for the Lost City story arc closes in this episode.
 
-> **Major event** [~57:31, estimate] The Season 7 finale.
+> **Major event** [~40:25, estimate] The Season 7 finale.
 
 ### Original plot text
 
-**Plot part 1 of 5 · Estimate ~0:00 to ~11:47**
+**Plot part 1 of 5 · ~5:45 to ~12:09**
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
 
 Dr. Daniel Jackson (Michael Shanks) and Colonel Jack O'Neill (Richard Dean Anderson) sit in Dr. Jackson's lab. At a desk, O'Neill attempts to finish his crossword puzzle as Daniel thumbs through a book across the room. After several seconds, Daniel begins to approach O'Neill, asking if any of the words in the book look familiar to him, attempting to gauge how far the Ancient knowledge has progressed in his brain. O'Neill is uninterested, and replies that he is still unable speak Ancient. As the two talk, Daniel becomes agitated when it becomes apparent that O'Neill is unwilling to help him understand what's happening in his mind, eventually grabbing the crossword from O'Neill's hands in frustration. As he begins to inspect it, Major Samantha Carter (Amanda Tapping) walks in. She begins to speak but is quickly interrupted by Daniel, who notes that for the clue "label", O'Neill has inserted the answer "Praclarush" and for the clue "sphere", he has answered "Taonas". Upon realizing this, Daniel contends that "Praclarush Taonas" is the name of the planet on which the Lost City is located. Carter and O'Neill however appear skeptical. O'Neill, still appearing uninterested, walks out of the room to the mess hall with Carter and Daniel following closely behind.
 
-> **Major event** [~0:00, estimate] First appearance: P4X-650.
+> **Major event** [~5:45, subtitle time] First appearance: P4X-650.
 
 In the SGC Mess hall, O'Neill, Carter, and Daniel sit at a table while Daniel reads through his book. From his reading, he quickly discovers that "Praclarush Taonas" translates into "lost in fire", which he claims is further support for his belief that the lost city is located there. Carter responds that, unless they have a gate address for the planet, simply knowing its name means nothing.
 
-> **Major line** [~5:02, estimate] **Daniel Jackson (Michael Shanks):** "What if the Ancients had symbols that could be spoken aloud. Praclarush Taonas is not just the name of the planet. It's also the gate address."
+> **Major line** [~5:45, estimate] **Daniel Jackson (Michael Shanks):** "What if the Ancients had symbols that could be spoken aloud. Praclarush Taonas is not just the name of the planet. It's also the gate address."
 
 At that moment, O'Neill reaches across the table and rips off the patch containing the Point of Origin symbol on Daniel's jacket. Upon placing it on the table, the trio look at each other perplexed. O'Neill, appearing equally as confused over what has just transpired, responds that, when he looks at Earth's point of origin symbol, he feels that it means "at". Daniel thinks he understands what O'Neill is trying to say and proceeds to test his hypothesis; He searches for a blank page in his notebook in which he draws the glyph representing the constellation Orion. He shows to O'Neill, who responds by simply saying "shh". As the trio again look on perplexed, O'Neill and explains that the sound "shh" is what the symbol reminds him of.
 
 Daniel then realizes his theory is correct. He goes on to explain the possibility that each symbol on the Stargate has a corresponding sound that can be spoken aloud. He thus claims that, because the name "Procarush Taonas" has six syllables, which could correspond to the six glyphs needed for an in-galaxy Stargate address, the name of the planet is also its address, with Earth's "At" symbol serving as the point of origin.
 
-**Plot part 2 of 5 · Estimate ~11:47 to ~24:59**
+**Plot part 2 of 5 · ~12:09 to ~21:49**
 
 > **Backstory: Anubis:** Anubis: Anubis, the half-ascended System Lord exiled by the others a thousand years ago, returned with Ancient knowledge no Goa'uld should have.
 
@@ -8270,7 +8270,7 @@ At the SGC, Dr. Weir stands in the embarkation room and is surrounded by several
 
 > **The Crisis** Weir stands in the embarkation room and is surrounded by several crates of supplies that are being prepared for travel.
 
-**Plot part 3 of 5 · Estimate ~24:59 to ~40:25**
+**Plot part 3 of 5 · ~21:49 to ~40:25**
 
 In Ronan's Tel'tak, which has been loaded with SG-1's supplies, the team, including Teal'c (Christopher Judge), Bra'tac (Tony Amendola), and Ronan (Marc Worden), set off for Praclarush in hyperspace. While en route, Daniel (Michael Shanks) and O'Neill (Richard Dean Anderson) sit in the back of the ship among the crates. They look at each other, both quiet as they reflect on their situation, when Daniel states that he would have used the repository in O'Neill's place given the chance. O'Neill says he knows. Daniel states that they'll find a way to reverse what's going on in O'Neill's mind before it kills him, but both seem unsure if they actually can. Carter (Amanda Tapping) then enters the room, stating that, despite pushing the engines as fast as they can go, it'll still take them two days to reach the planet. She asks O'Neill how he's going, and he replies that he's "a bit Kruvis" with a "little fron ache". He then immediately stands up while claiming 'we need to go faster'.
 
@@ -8280,7 +8280,7 @@ Aboard the Tel'tak, O'Neill is in the engine room rearranging the ship's control
 
 In Anubis' mothership, Anubis stands in a room looking out a window. Two Kull (Dan Payne) warriors stand guard at the entrance as his First Prime, Her'ak (Michael Adamthwaite), enters. As Anubis continues staring out the window at empty space, Her'ak informs him that their advance attack force has received no challenge from Earth. Anubis then orders the advance force to begin their attack, claiming it will force the Tau'ri's hand.
 
-**Plot part 4 of 5 · Estimate ~40:25 to ~57:31**
+**Plot part 4 of 5 · ~40:25 to ~40:30**
 
 "lost in fire".]] Meanwhile, SG-1's tel'tak emerges from hyperspace over a dead, fiery world orbiting a single star. As the craft nears the planet, SG-1 approaches the pel'tac at which Bra'tac (Tony Amendola) and Ronan (Marc Worden) are already sitting. As they look out the main window, they see that almost the entire planet is covered by lava flows, and note that the planet's present state is likely the result of its star having turned into a red giant relatively recently. They furthermore note that, a million years ago, the planet may have been reasonably Earth-like. The group then look toward O'Neill (Richard Dean Anderson), who appears just as confused as everyone else as to why they are there. Carter (Amanda Tapping) posits that O'Neill must have subconsciously realized what the state of the planet would be like, and knew they would have to go to the surface (O'Neill having packed Hazmat suits beforehand). Carter then orders O'Neill to sit at the pel'tac to guide them where to go. When O'Neill sits at the controls, the view screen activates, prompting O'Neill to unknowingly say "Tanoas" upon viewing a small domed structure in the distance. The team decided to investigate it, realizing it may be an outpost.
 
@@ -8290,15 +8290,15 @@ Back over the surface of Praclarush, Bra'tac positions the Tel'tak over a sectio
 
 After only a few minutes, the team approaches a small room with a large chair positioned on a platform in the center, clearly Ancient in design. As Carter, Daniel (Michael Shanks), and Tea'lc begin looking around the room, O'Neill walks toward the chair. Upon sitting it, the chair immediately springs to life, becoming illuminated from behind while emitting a gentile hum. As O'Neill positions his hands on the armrests of the chair, a force field is raised around the room and atmosphere to it is restored, leading O'Neill to remove the top of his hazmat suit, followed by the rest of the team. O'Neill continues to interact with the device, placing his hands on the jelly-like interface of the chair's armrests, causing the chair to suddenly lean back and a holographic map of the galaxy to appear suspended in the air above the room. Hundreds of planets once colonized across the Milky Way by the Ancients are displayed as SG-1 looks on in amazement. A map of the solar system is then displayed, which then zooms in on Earth as it looked millions of years ago. When Carter finally asks O'Neill why they're being shown this, he responds "Terra Atlantus", appearing to be able to speak only in Ancient. When Antarctica comes into view, O'Neill states "Subbo Glacios", which Daniel translates to mean "under the ice". The team then realizes what O'Neill has been trying to show them: that the Lost City they've been looking for is under the ice of Antarctica and it is the legendary Lost City of Atlantis.
 
-> **This comes back** [~50:59, estimate] This comes back: watch what happens when Lt. Colonel Samantha Carter (Amanda Tapping) lands in an alternate reality built on this battle in The Road Not Taken (S10E13). (S10E13: The Road Not Taken)
+> **This comes back** [~40:25, estimate] This comes back: watch what happens when Lt. Colonel Samantha Carter (Amanda Tapping) lands in an alternate reality built on this battle in The Road Not Taken (S10E13). (S10E13: The Road Not Taken)
 
-**Plot part 5 of 5 · Estimate ~57:31 to ~60:00**
+**Plot part 5 of 5 · ~40:25 to ~40:31**
 
 Carter (Amanda Tapping) then questions why they had to come all the way to Praclarush if the Lost City was on Earth the whole time. Upon hearing this, O'Neill (Richard Dean Anderson) puts the top of his hazmat suit back on and begins to stand up. As SG-1 similarly re-secures their hazmat suits, O'Neill bends down near the edge of the platform on which the chair is positioned. As he waves his hand across the corner, a small, illuminated, orange-colored device begins to rise up from the platform several inches. O'Neill pulls it out, causing the illumination to decrease and the chair to deactivate.
 
-> **Major event** [~57:31, estimate] The Search for the Lost City story arc closes in this episode.
+> **Major event** [~40:25, estimate] The Search for the Lost City story arc closes in this episode.
 
-> **Major event** [~57:31, estimate] The Season 7 finale.
+> **Major event** [~40:25, estimate] The Season 7 finale.
 
 ### Characters
 
@@ -8392,7 +8392,7 @@ The only alien language spoken in this episode is Ancient, spoken by O'Neill aft
 - **This comes back** (Battle of Antarctica) This comes back: watch what happens when the pilot who led the squadron over Antarctica is named in Avalon (S09E01). (S09E01: Avalon)
   Source: Stargate Wiki episode page, Trivia
 
-- **This comes back** [~50:59, estimate] This comes back: watch what happens when Lt. Colonel Samantha Carter (Amanda Tapping) lands in an alternate reality built on this battle in The Road Not Taken (S10E13). (S10E13: The Road Not Taken)
+- **This comes back** [~40:25, estimate] This comes back: watch what happens when Lt. Colonel Samantha Carter (Amanda Tapping) lands in an alternate reality built on this battle in The Road Not Taken (S10E13). (S10E13: The Road Not Taken)
   Source: Stargate Wiki episode page, Trivia
 
 - **This comes back** (Whole episode) This comes back: watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe. (S08E15: Citizen Joe)
