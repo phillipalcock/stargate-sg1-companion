@@ -1,106 +1,106 @@
 {
-  "code": "S02E01",
-  "checked": true,
-  "sourcesChecked": [
-    "Stargate Wiki episode transcript (The Serpent's Lair/Transcript), read in full",
-    "Stargate Wiki Goa'uld language page (dictionary searched for Kel, Tal shak, Kree and Tek ma te)"
-  ],
-  "lines": [
-    {
-      "chunk": 1,
-      "para": 3,
-      "time": 782,
-      "timeBasis": "guide",
-      "speaker": "Bra'tac",
-      "text": "Tal kree shak! Pikta. Shaktipat!",
-      "translation": null,
-      "source": "Stargate Wiki episode transcript",
-      "translatedInEpisode": false,
-      "note": "The transcript stage direction states that Bra'tac speaks angrily to the Jaffa in Goa'uld, in the sarcophagus room where Klorel's body has been placed. The Jaffa answers in English, begging forgiveness. No published translation."
-    },
-    {
-      "chunk": 1,
-      "para": 3,
-      "time": 782,
-      "timeBasis": "guide",
-      "speaker": "Apophis",
-      "text": "Kel Klorel?",
-      "translation": null,
-      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
-      "translatedInEpisode": false,
-      "note": "Apophis questions Bra'tac, who has ringed over to his mothership. Word note from the language page: kel can mean what or where is. Bra'tac answers in English that Klorel was struck down by the humans. The full line has no published translation."
-    },
-    {
-      "chunk": 1,
-      "para": 3,
-      "time": 782,
-      "timeBasis": "guide",
-      "speaker": "Teal'c",
-      "text": "Tek ma te, Bra'tac.",
-      "translation": null,
-      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
-      "translatedInEpisode": false,
-      "note": "Teal'c greets Bra'tac in the cell on Klorel's ship, once Bra'tac has revealed himself. The language page lists 'Tek'ma'te' as 'Friend, greeting of respect', but the transcript spelling is 'Tek ma te', so the line is recorded without a translation rather than assumed to be the same phrase."
-    },
-    {
-      "chunk": 2,
-      "para": 5,
-      "time": 1448,
-      "timeBasis": "guide",
-      "speaker": "A Jaffa",
-      "text": "Kel sha, Apophis.",
-      "translation": null,
-      "source": "Stargate Wiki episode transcript",
-      "translatedInEpisode": false,
-      "note": "A Jaffa reports to Apophis at the controls of his mothership while the ships hold position above Earth. No published translation."
-    },
-    {
-      "chunk": 2,
-      "para": 7,
-      "time": 1802,
-      "timeBasis": "guide",
-      "speaker": "Apophis",
-      "text": "Klorel Tal shak, Tal shak!",
-      "translation": "Klorel, attack! Attack!",
-      "source": "Stargate Wiki Goa'uld language page, entry: Tal shak (Attack)",
-      "translatedInEpisode": false,
-      "note": "Apophis shouts the order across to his son's ship as Earth's missiles approach; Klorel activates the shields."
-    },
-    {
-      "chunk": 2,
-      "para": 7,
-      "time": 1802,
-      "timeBasis": "guide",
-      "speaker": "Klorel",
-      "text": "Jaffa, Kree Tal! I am your god!",
-      "translation": null,
-      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
-      "translatedInEpisode": false,
-      "note": "Klorel turns on Bra'tac in his control room and attacks him with the hand device. Word notes from the language page: kree is the call to attention and tal can mean wait. The phrase as transcribed has no published translation."
-    },
-    {
-      "chunk": 2,
-      "para": 7,
-      "time": 1802,
-      "timeBasis": "guide",
-      "speaker": "Klorel",
-      "text": "Jaffa, Tal Shak!",
-      "translation": "Jaffa, attack!",
-      "source": "Stargate Wiki Goa'uld language page, entry: Tal shak (Attack)",
-      "translatedInEpisode": false,
-      "note": "Klorel orders his Jaffa during the fight in his control room."
-    },
-    {
-      "chunk": 3,
-      "para": 9,
-      "time": 2063,
-      "timeBasis": "guide",
-      "speaker": "Apophis",
-      "text": "Kree, Jaffa!",
-      "translation": "Attention, Jaffa!",
-      "source": "Stargate Wiki Goa'uld language page, entry: Kree",
-      "translatedInEpisode": false,
-      "note": "Apophis waves down his own Jaffa as the transport rings deliver Bra'tac and SG-1 with Klorel held hostage."
-    }
-  ]
+ "code": "S02E01",
+ "checked": true,
+ "sourcesChecked": [
+  "Stargate Wiki episode transcript (The Serpent's Lair/Transcript), read in full",
+  "Stargate Wiki Goa'uld language page (dictionary searched for Kel, Tal shak, Kree and Tek ma te)"
+ ],
+ "lines": [
+  {
+   "chunk": 1,
+   "para": 3,
+   "time": 428,
+   "timeBasis": "subtitle",
+   "speaker": "Bra'tac",
+   "text": "Tal kree shak! Pikta. Shaktipat!",
+   "translation": null,
+   "source": "Stargate Wiki episode transcript",
+   "translatedInEpisode": false,
+   "note": "The transcript stage direction states that Bra'tac speaks angrily to the Jaffa in Goa'uld, in the sarcophagus room where Klorel's body has been placed. The Jaffa answers in English, begging forgiveness. No published translation."
+  },
+  {
+   "chunk": 1,
+   "para": 3,
+   "time": 546,
+   "timeBasis": "subtitle",
+   "speaker": "Apophis",
+   "text": "Kel Klorel?",
+   "translation": null,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "translatedInEpisode": false,
+   "note": "Apophis questions Bra'tac, who has ringed over to his mothership. Word note from the language page: kel can mean what or where is. Bra'tac answers in English that Klorel was struck down by the humans. The full line has no published translation."
+  },
+  {
+   "chunk": 1,
+   "para": 3,
+   "time": 782,
+   "timeBasis": "guide",
+   "speaker": "Teal'c",
+   "text": "Tek ma te, Bra'tac.",
+   "translation": null,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "translatedInEpisode": false,
+   "note": "Teal'c greets Bra'tac in the cell on Klorel's ship, once Bra'tac has revealed himself. The language page lists 'Tek'ma'te' as 'Friend, greeting of respect', but the transcript spelling is 'Tek ma te', so the line is recorded without a translation rather than assumed to be the same phrase."
+  },
+  {
+   "chunk": 2,
+   "para": 5,
+   "time": 1448,
+   "timeBasis": "guide",
+   "speaker": "A Jaffa",
+   "text": "Kel sha, Apophis.",
+   "translation": null,
+   "source": "Stargate Wiki episode transcript",
+   "translatedInEpisode": false,
+   "note": "A Jaffa reports to Apophis at the controls of his mothership while the ships hold position above Earth. No published translation."
+  },
+  {
+   "chunk": 2,
+   "para": 7,
+   "time": 1381,
+   "timeBasis": "subtitle",
+   "speaker": "Apophis",
+   "text": "Klorel Tal shak, Tal shak!",
+   "translation": "Klorel, attack! Attack!",
+   "source": "Stargate Wiki Goa'uld language page, entry: Tal shak (Attack)",
+   "translatedInEpisode": false,
+   "note": "Apophis shouts the order across to his son's ship as Earth's missiles approach; Klorel activates the shields."
+  },
+  {
+   "chunk": 2,
+   "para": 7,
+   "time": 1802,
+   "timeBasis": "guide",
+   "speaker": "Klorel",
+   "text": "Jaffa, Kree Tal! I am your god!",
+   "translation": null,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "translatedInEpisode": false,
+   "note": "Klorel turns on Bra'tac in his control room and attacks him with the hand device. Word notes from the language page: kree is the call to attention and tal can mean wait. The phrase as transcribed has no published translation."
+  },
+  {
+   "chunk": 2,
+   "para": 7,
+   "time": 1777,
+   "timeBasis": "subtitle",
+   "speaker": "Klorel",
+   "text": "Jaffa, Tal Shak!",
+   "translation": "Jaffa, attack!",
+   "source": "Stargate Wiki Goa'uld language page, entry: Tal shak (Attack)",
+   "translatedInEpisode": false,
+   "note": "Klorel orders his Jaffa during the fight in his control room."
+  },
+  {
+   "chunk": 3,
+   "para": 9,
+   "time": 2063,
+   "timeBasis": "guide",
+   "speaker": "Apophis",
+   "text": "Kree, Jaffa!",
+   "translation": "Attention, Jaffa!",
+   "source": "Stargate Wiki Goa'uld language page, entry: Kree",
+   "translatedInEpisode": false,
+   "note": "Apophis waves down his own Jaffa as the transport rings deliver Bra'tac and SG-1 with Klorel held hostage."
+  }
+ ]
 }

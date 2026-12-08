@@ -1,1 +1,58 @@
-{"checked":true,"code":"S08E09","lines":[{"chunk":3,"note":"One of Moloc's Jaffa orders the others to seize Teal'c at the downed UAV. No dictionary entry matches the phrase as transcribed.","para":9,"source":"Stargate Wiki episode transcript (Sacrifices/Transcript)","speaker":"A Jaffa","text":"Jaffa, Shel-na-kree! Kree noc Jaffa!","time":2289,"timeBasis":"guide","translatedInEpisode":false,"translation":null},{"chunk":3,"note":"Teal'c answers with the rebel Jaffa passcode. The dictionary entry is spelled 'Shel kek nem ron' (I die free), which does not match the hyphenated spelling in this transcript, so no translation is claimed.","para":9,"source":"Stargate Wiki episode transcript (Sacrifices/Transcript)","speaker":"Teal'c","text":"Shel-kek-nem-ron.","time":2289,"timeBasis":"guide","translatedInEpisode":false,"translation":null},{"chunk":3,"note":"The Jaffa answers the passcode with an insult. The word is spelled 'Sholva' here; the dictionary entry 'Shol'va' (traitor) is spelled differently, and the full phrase has no entry, so no translation is claimed.","para":9,"source":"Stargate Wiki episode transcript (Sacrifices/Transcript)","speaker":"A Jaffa","text":"Re-nok-Sholva!","time":2289,"timeBasis":"guide","translatedInEpisode":false,"translation":null},{"chunk":3,"note":"Moloc orders his Jaffa into position as the Gate opens in front of him. No dictionary entry matches 'kree-nok' as transcribed.","para":10,"source":"Stargate Wiki episode transcript (Sacrifices/Transcript)","speaker":"Moloc","text":"Jaffa, kree-nok!","time":2757,"timeBasis":"guide","translatedInEpisode":false,"translation":null}],"sourcesChecked":["Stargate Wiki episode transcript (Sacrifices/Transcript), read in full","Stargate Wiki Goa'uld language page (vocabulary cache)"]}
+{
+ "checked": true,
+ "code": "S08E09",
+ "lines": [
+  {
+   "chunk": 3,
+   "note": "One of Moloc's Jaffa orders the others to seize Teal'c at the downed UAV. No dictionary entry matches the phrase as transcribed.",
+   "para": 9,
+   "source": "Stargate Wiki episode transcript (Sacrifices/Transcript)",
+   "speaker": "A Jaffa",
+   "text": "Jaffa, Shel-na-kree! Kree noc Jaffa!",
+   "time": 2289,
+   "timeBasis": "guide",
+   "translatedInEpisode": false,
+   "translation": null
+  },
+  {
+   "chunk": 3,
+   "note": "Teal'c answers with the rebel Jaffa passcode. The dictionary entry is spelled 'Shel kek nem ron' (I die free), which does not match the hyphenated spelling in this transcript, so no translation is claimed.",
+   "para": 9,
+   "source": "Stargate Wiki episode transcript (Sacrifices/Transcript)",
+   "speaker": "Teal'c",
+   "text": "Shel-kek-nem-ron.",
+   "time": 1967,
+   "timeBasis": "subtitle",
+   "translatedInEpisode": false,
+   "translation": null
+  },
+  {
+   "chunk": 3,
+   "note": "The Jaffa answers the passcode with an insult. The word is spelled 'Sholva' here; the dictionary entry 'Shol'va' (traitor) is spelled differently, and the full phrase has no entry, so no translation is claimed.",
+   "para": 9,
+   "source": "Stargate Wiki episode transcript (Sacrifices/Transcript)",
+   "speaker": "A Jaffa",
+   "text": "Re-nok-Sholva!",
+   "time": 2289,
+   "timeBasis": "guide",
+   "translatedInEpisode": false,
+   "translation": null
+  },
+  {
+   "chunk": 3,
+   "note": "Moloc orders his Jaffa into position as the Gate opens in front of him. No dictionary entry matches 'kree-nok' as transcribed.",
+   "para": 10,
+   "source": "Stargate Wiki episode transcript (Sacrifices/Transcript)",
+   "speaker": "Moloc",
+   "text": "Jaffa, kree-nok!",
+   "time": 2176,
+   "timeBasis": "subtitle",
+   "translatedInEpisode": false,
+   "translation": null
+  }
+ ],
+ "sourcesChecked": [
+  "Stargate Wiki episode transcript (Sacrifices/Transcript), read in full",
+  "Stargate Wiki Goa'uld language page (vocabulary cache)"
+ ]
+}

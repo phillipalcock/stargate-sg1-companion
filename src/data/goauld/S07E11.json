@@ -1,1 +1,34 @@
-{"checked":true,"code":"S07E11","lines":[{"chunk":1,"note":"Ramius calls out off screen as he arrives at the cell holding SG-1 and the rebel Jaffa on his pyramid ship.","para":3,"source":"Stargate Wiki episode transcript","speaker":"Ramius","text":"Jaffa!","time":1508,"timeBasis":"guide","translatedInEpisode":false,"translation":null},{"chunk":1,"note":"Ramius gives the order after O'Neill's attempt to talk his way out of the cell fails, and leaves in disgust.","para":3,"source":"Stargate Wiki Goa'uld language page, entry: Kree","speaker":"Ramius","text":"Jaffa! Kree!","time":1508,"timeBasis":"guide","translatedInEpisode":false,"translation":"Jaffa, attention!"}],"sourcesChecked":["Stargate Wiki episode transcript (Evolution, Part 1/Transcript), read in full","Stargate Wiki Goa'uld language page (dictionary searched for Kree)"]}
+{
+ "checked": true,
+ "code": "S07E11",
+ "lines": [
+  {
+   "chunk": 1,
+   "note": "Ramius calls out off screen as he arrives at the cell holding SG-1 and the rebel Jaffa on his pyramid ship.",
+   "para": 3,
+   "source": "Stargate Wiki episode transcript",
+   "speaker": "Ramius",
+   "text": "Jaffa!",
+   "time": 1508,
+   "timeBasis": "guide",
+   "translatedInEpisode": false,
+   "translation": null
+  },
+  {
+   "chunk": 1,
+   "note": "Ramius gives the order after O'Neill's attempt to talk his way out of the cell fails, and leaves in disgust.",
+   "para": 3,
+   "source": "Stargate Wiki Goa'uld language page, entry: Kree",
+   "speaker": "Ramius",
+   "text": "Jaffa! Kree!",
+   "time": 1573,
+   "timeBasis": "subtitle",
+   "translatedInEpisode": false,
+   "translation": "Jaffa, attention!"
+  }
+ ],
+ "sourcesChecked": [
+  "Stargate Wiki episode transcript (Evolution, Part 1/Transcript), read in full",
+  "Stargate Wiki Goa'uld language page (dictionary searched for Kree)"
+ ]
+}

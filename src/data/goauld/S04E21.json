@@ -1,34 +1,34 @@
 {
-  "code": "S04E21",
-  "checked": true,
-  "sourcesChecked": [
-    "Stargate Wiki episode transcript (Double Jeopardy/Transcript), read in full",
-    "Stargate Wiki Goa'uld language page dictionary (vocabulary cache)"
-  ],
-  "lines": [
-    {
-      "chunk": 1,
-      "para": 2,
-      "time": 663,
-      "timeBasis": "guide",
-      "speaker": "Cronus",
-      "text": "Hashak Kree!",
-      "translation": null,
-      "source": null,
-      "translatedInEpisode": false,
-      "note": "Cronus barks this at Darien in the pyramid throne room when Darien hesitates to kill Daniel Jackson, then repeats the order in English. The transcript spells the first word Hashak; Rak'nor's similar shout in The Serpent's Venom is spelled Ha'shak, and neither spelling has a dictionary entry, so no translation is given."
-    },
-    {
-      "chunk": 2,
-      "para": 7,
-      "time": 2395,
-      "timeBasis": "guide",
-      "speaker": "Cronus",
-      "text": "Jaffa Kree!",
-      "translation": "Jaffa, attention!",
-      "source": "Stargate Wiki Goa'uld language page dictionary: Kree, attention, listen up, concentrate",
-      "translatedInEpisode": false,
-      "note": "Cronus calls for a staff weapon on the flight deck during the fight with the two Teal'cs."
-    }
-  ]
+ "code": "S04E21",
+ "checked": true,
+ "sourcesChecked": [
+  "Stargate Wiki episode transcript (Double Jeopardy/Transcript), read in full",
+  "Stargate Wiki Goa'uld language page dictionary (vocabulary cache)"
+ ],
+ "lines": [
+  {
+   "chunk": 1,
+   "para": 2,
+   "time": 663,
+   "timeBasis": "guide",
+   "speaker": "Cronus",
+   "text": "Hashak Kree!",
+   "translation": null,
+   "source": null,
+   "translatedInEpisode": false,
+   "note": "Cronus barks this at Darien in the pyramid throne room when Darien hesitates to kill Daniel Jackson, then repeats the order in English. The transcript spells the first word Hashak; Rak'nor's similar shout in The Serpent's Venom is spelled Ha'shak, and neither spelling has a dictionary entry, so no translation is given."
+  },
+  {
+   "chunk": 2,
+   "para": 7,
+   "time": 2221,
+   "timeBasis": "subtitle",
+   "speaker": "Cronus",
+   "text": "Jaffa Kree!",
+   "translation": "Jaffa, attention!",
+   "source": "Stargate Wiki Goa'uld language page dictionary: Kree, attention, listen up, concentrate",
+   "translatedInEpisode": false,
+   "note": "Cronus calls for a staff weapon on the flight deck during the fight with the two Teal'cs."
+  }
+ ]
 }

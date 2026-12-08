@@ -1,22 +1,22 @@
 {
-  "code": "S02E18",
-  "checked": true,
-  "sourcesChecked": [
-    "Stargate Wiki episode transcript (Serpent's Song/Transcript), read in full",
-    "Stargate Wiki Goa'uld language page (dictionary searched for Shol'va and Kree)"
-  ],
-  "lines": [
-    {
-      "chunk": 2,
-      "para": 4,
-      "time": 2205,
-      "timeBasis": "guide",
-      "speaker": "Apophis",
-      "text": "Shol'va, kree!",
-      "translation": "Traitor, attention!",
-      "source": "Stargate Wiki Goa'uld language page, entries: Shol'va (Traitor, heretic) and Kree (attention, listen)",
-      "translatedInEpisode": false,
-      "note": "The dying Apophis, in the SGC infirmary, refuses Carter's question and turns on Teal'c at the foot of his bed."
-    }
-  ]
+ "code": "S02E18",
+ "checked": true,
+ "sourcesChecked": [
+  "Stargate Wiki episode transcript (Serpent's Song/Transcript), read in full",
+  "Stargate Wiki Goa'uld language page (dictionary searched for Shol'va and Kree)"
+ ],
+ "lines": [
+  {
+   "chunk": 2,
+   "para": 4,
+   "time": 1695,
+   "timeBasis": "subtitle",
+   "speaker": "Apophis",
+   "text": "Shol'va, kree!",
+   "translation": "Traitor, attention!",
+   "source": "Stargate Wiki Goa'uld language page, entries: Shol'va (Traitor, heretic) and Kree (attention, listen)",
+   "translatedInEpisode": false,
+   "note": "The dying Apophis, in the SGC infirmary, refuses Carter's question and turns on Teal'c at the foot of his bed."
+  }
+ ]
 }

@@ -194,9 +194,13 @@ class SubIndex:
 # ---------- main per-episode ----------
 
 def anchor_episode(code, write=False):
-    with open(os.path.join(REPO, "data/stargate-sg1-companion-export.json")) as f:
-        exp = json.load(f)
-    ep = next(e for e in exp["episodes"] if e["code"] == code)
+    if code == "MOVIE":
+        with open(os.path.join(REPO, "src/data/movie.json")) as f:
+            ep = json.load(f)
+    else:
+        with open(os.path.join(REPO, "data/stargate-sg1-companion-export.json")) as f:
+            exp = json.load(f)
+        ep = next(e for e in exp["episodes"] if e["code"] == code)
     paras = clean_paragraphs(ep.get("longPlot", ""))
     with open(os.path.join(BASE, "srt_json", code + ".json")) as f:
         srt = json.load(f)

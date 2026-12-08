@@ -1,106 +1,106 @@
 {
-  "code": "S04E12",
-  "checked": true,
-  "sourcesChecked": [
-    "Stargate Wiki episode transcript (Tangent/Transcript), read in full",
-    "Stargate Wiki Goa'uld language page dictionary (vocabulary cache)"
-  ],
-  "lines": [
-    {
-      "chunk": 1,
-      "para": 2,
-      "time": 751,
-      "timeBasis": "guide",
-      "speaker": "Apophis",
-      "text": "Shol'va!",
-      "translation": "Traitor!",
-      "source": "Stargate Wiki Goa'uld language page dictionary: Shol'va, traitor or heretic",
-      "translatedInEpisode": false,
-      "note": "The single Goa'uld word that opens Apophis's recorded recall message in the X-301; the rest of the message is English spoken in his voice. Teal'c later uses the same word as a noun inside an English sentence, which was not counted as a separate line."
-    },
-    {
-      "chunk": 2,
-      "para": 6,
-      "time": 2592,
-      "timeBasis": "guide",
-      "speaker": "Goa'uld 1",
-      "text": "Kree tal shal mak! Heru'Ur!",
-      "translation": null,
-      "source": null,
-      "translatedInEpisode": false,
-      "note": "A Goa'uld commander hails Jacob Carter's scout ship over the communicator; Heru'Ur is addressed by name. No source gives a translation of the hail."
-    },
-    {
-      "chunk": 2,
-      "para": 6,
-      "time": 2592,
-      "timeBasis": "guide",
-      "speaker": "Daniel Jackson",
-      "text": "Mak tal shree! Lo tak meta satak Oz!",
-      "translation": null,
-      "source": null,
-      "translatedInEpisode": false,
-      "note": "Daniel Jackson answers the hail in Goa'uld, improvising; he explains afterwards that he claimed to be the great and powerful Oz, but no source gives a word for word translation."
-    },
-    {
-      "chunk": 2,
-      "para": 6,
-      "time": 2592,
-      "timeBasis": "guide",
-      "speaker": "Goa'uld 2",
-      "text": "Mak Tal Shree! Lok tak Meta satak Oz.",
-      "translation": null,
-      "source": null,
-      "translatedInEpisode": false,
-      "note": "The second Goa'uld repeats the challenge back; no source gives a translation."
-    },
-    {
-      "chunk": 2,
-      "para": 6,
-      "time": 2592,
-      "timeBasis": "guide",
-      "speaker": "Goa'uld 1",
-      "text": "Mok Tal Oz?!",
-      "translation": null,
-      "source": null,
-      "translatedInEpisode": false,
-      "note": "No source gives a translation."
-    },
-    {
-      "chunk": 2,
-      "para": 6,
-      "time": 2592,
-      "timeBasis": "guide",
-      "speaker": "Daniel Jackson",
-      "text": "Mak Tal Oz kree!",
-      "translation": null,
-      "source": null,
-      "translatedInEpisode": false,
-      "note": "No source gives a translation of the full line; the single word Kree has a dictionary entry but the line as a whole does not."
-    },
-    {
-      "chunk": 2,
-      "para": 6,
-      "time": 2592,
-      "timeBasis": "guide",
-      "speaker": "Goa'uld 2",
-      "text": "Mak Tal Oz kree!",
-      "translation": null,
-      "source": null,
-      "translatedInEpisode": false,
-      "note": "The second Goa'uld repeats Daniel Jackson's words back; no source gives a translation."
-    },
-    {
-      "chunk": 2,
-      "para": 6,
-      "time": 2592,
-      "timeBasis": "guide",
-      "speaker": "Goa'uld 1",
-      "text": "Kal tek shree, tak monak!",
-      "translation": null,
-      "source": null,
-      "translatedInEpisode": false,
-      "note": "The last line of the exchange before the scout ship escapes into hyperspace; no source gives a translation."
-    }
-  ]
+ "code": "S04E12",
+ "checked": true,
+ "sourcesChecked": [
+  "Stargate Wiki episode transcript (Tangent/Transcript), read in full",
+  "Stargate Wiki Goa'uld language page dictionary (vocabulary cache)"
+ ],
+ "lines": [
+  {
+   "chunk": 1,
+   "para": 2,
+   "time": 751,
+   "timeBasis": "guide",
+   "speaker": "Apophis",
+   "text": "Shol'va!",
+   "translation": "Traitor!",
+   "source": "Stargate Wiki Goa'uld language page dictionary: Shol'va, traitor or heretic",
+   "translatedInEpisode": false,
+   "note": "The single Goa'uld word that opens Apophis's recorded recall message in the X-301; the rest of the message is English spoken in his voice. Teal'c later uses the same word as a noun inside an English sentence, which was not counted as a separate line."
+  },
+  {
+   "chunk": 2,
+   "para": 6,
+   "time": 2129,
+   "timeBasis": "subtitle",
+   "speaker": "Goa'uld 1",
+   "text": "Kree tal shal mak! Heru'Ur!",
+   "translation": null,
+   "source": null,
+   "translatedInEpisode": false,
+   "note": "A Goa'uld commander hails Jacob Carter's scout ship over the communicator; Heru'Ur is addressed by name. No source gives a translation of the hail."
+  },
+  {
+   "chunk": 2,
+   "para": 6,
+   "time": 2592,
+   "timeBasis": "guide",
+   "speaker": "Daniel Jackson",
+   "text": "Mak tal shree! Lo tak meta satak Oz!",
+   "translation": null,
+   "source": null,
+   "translatedInEpisode": false,
+   "note": "Daniel Jackson answers the hail in Goa'uld, improvising; he explains afterwards that he claimed to be the great and powerful Oz, but no source gives a word for word translation."
+  },
+  {
+   "chunk": 2,
+   "para": 6,
+   "time": 2592,
+   "timeBasis": "guide",
+   "speaker": "Goa'uld 2",
+   "text": "Mak Tal Shree! Lok tak Meta satak Oz.",
+   "translation": null,
+   "source": null,
+   "translatedInEpisode": false,
+   "note": "The second Goa'uld repeats the challenge back; no source gives a translation."
+  },
+  {
+   "chunk": 2,
+   "para": 6,
+   "time": 2592,
+   "timeBasis": "guide",
+   "speaker": "Goa'uld 1",
+   "text": "Mok Tal Oz?!",
+   "translation": null,
+   "source": null,
+   "translatedInEpisode": false,
+   "note": "No source gives a translation."
+  },
+  {
+   "chunk": 2,
+   "para": 6,
+   "time": 2153,
+   "timeBasis": "subtitle",
+   "speaker": "Daniel Jackson",
+   "text": "Mak Tal Oz kree!",
+   "translation": null,
+   "source": null,
+   "translatedInEpisode": false,
+   "note": "No source gives a translation of the full line; the single word Kree has a dictionary entry but the line as a whole does not."
+  },
+  {
+   "chunk": 2,
+   "para": 6,
+   "time": 2153,
+   "timeBasis": "subtitle",
+   "speaker": "Goa'uld 2",
+   "text": "Mak Tal Oz kree!",
+   "translation": null,
+   "source": null,
+   "translatedInEpisode": false,
+   "note": "The second Goa'uld repeats Daniel Jackson's words back; no source gives a translation."
+  },
+  {
+   "chunk": 2,
+   "para": 6,
+   "time": 2592,
+   "timeBasis": "guide",
+   "speaker": "Goa'uld 1",
+   "text": "Kal tek shree, tak monak!",
+   "translation": null,
+   "source": null,
+   "translatedInEpisode": false,
+   "note": "The last line of the exchange before the scout ship escapes into hyperspace; no source gives a translation."
+  }
+ ]
 }

@@ -1,58 +1,58 @@
 {
-  "code": "S05E16",
-  "checked": true,
-  "sourcesChecked": [
-    "Stargate Wiki episode transcript (Last Stand/Transcript), read in full",
-    "Stargate Wiki Goa'uld language page (dictionary searched for pelnak, Ebnnju, Lor kor harak and Sha mel; cache at vocabulary.md)"
-  ],
-  "lines": [
-    {
-      "chunk": 1,
-      "para": 1,
-      "time": 347,
-      "timeBasis": "guide",
-      "speaker": "Jaffa",
-      "text": "Tok'ra\u2026pelnak\u2026.Kree.",
-      "translation": null,
-      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
-      "translatedInEpisode": false,
-      "note": "Zipacna's Jaffa search the Tok'ra lab on Revanna and call out as they enter, moments before O'Neill and Teal'c open fire. Word note from the language page: kree is the call to attention. The phrase as transcribed has no published translation."
-    },
-    {
-      "chunk": 1,
-      "para": 2,
-      "time": 666,
-      "timeBasis": "guide",
-      "speaker": "Jacob Carter",
-      "text": "Ebnnju Daniel.",
-      "translation": null,
-      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
-      "translatedInEpisode": false,
-      "note": "Jacob answers Daniel's communicator call from the summit. The word is printed this way in the transcript and matches no entry on the language page, so no translation is recorded."
-    },
-    {
-      "chunk": 2,
-      "para": 5,
-      "time": 2000,
-      "timeBasis": "guide",
-      "speaker": "Ba'al",
-      "text": "Lor kor harak.",
-      "translation": null,
-      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
-      "translatedInEpisode": false,
-      "note": "Ba'al opens his hands and looks to the ceiling as the System Lords prepare for the nightly ritual of eating symbiotes. No source translates the phrase."
-    },
-    {
-      "chunk": 2,
-      "para": 5,
-      "time": 2000,
-      "timeBasis": "guide",
-      "speaker": "Ba'al",
-      "text": "Sha mel.",
-      "translation": null,
-      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
-      "translatedInEpisode": false,
-      "note": "Ba'al shouts this straight after 'Lor kor harak'. The lights go out and the vat of symbiotes is ringed in. No source translates it."
-    }
-  ]
+ "code": "S05E16",
+ "checked": true,
+ "sourcesChecked": [
+  "Stargate Wiki episode transcript (Last Stand/Transcript), read in full",
+  "Stargate Wiki Goa'uld language page (dictionary searched for pelnak, Ebnnju, Lor kor harak and Sha mel; cache at vocabulary.md)"
+ ],
+ "lines": [
+  {
+   "chunk": 1,
+   "para": 1,
+   "time": 347,
+   "timeBasis": "guide",
+   "speaker": "Jaffa",
+   "text": "Tok'ra…pelnak….Kree.",
+   "translation": null,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "translatedInEpisode": false,
+   "note": "Zipacna's Jaffa search the Tok'ra lab on Revanna and call out as they enter, moments before O'Neill and Teal'c open fire. Word note from the language page: kree is the call to attention. The phrase as transcribed has no published translation."
+  },
+  {
+   "chunk": 1,
+   "para": 2,
+   "time": 666,
+   "timeBasis": "guide",
+   "speaker": "Jacob Carter",
+   "text": "Ebnnju Daniel.",
+   "translation": null,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "translatedInEpisode": false,
+   "note": "Jacob answers Daniel's communicator call from the summit. The word is printed this way in the transcript and matches no entry on the language page, so no translation is recorded."
+  },
+  {
+   "chunk": 2,
+   "para": 5,
+   "time": 2000,
+   "timeBasis": "guide",
+   "speaker": "Ba'al",
+   "text": "Lor kor harak.",
+   "translation": null,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "translatedInEpisode": false,
+   "note": "Ba'al opens his hands and looks to the ceiling as the System Lords prepare for the nightly ritual of eating symbiotes. No source translates the phrase."
+  },
+  {
+   "chunk": 2,
+   "para": 5,
+   "time": 1321,
+   "timeBasis": "subtitle",
+   "speaker": "Ba'al",
+   "text": "Sha mel.",
+   "translation": null,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "translatedInEpisode": false,
+   "note": "Ba'al shouts this straight after 'Lor kor harak'. The lights go out and the vat of symbiotes is ringed in. No source translates it."
+  }
+ ]
 }

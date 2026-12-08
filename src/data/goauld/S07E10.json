@@ -1,1 +1,142 @@
-{"checked":true,"code":"S07E10","lines":[{"chunk":1,"note":"The rebel Jaffa passcode, spoken by Ryk'l as he meets SG-1 in the forest. Teal'c answers it in English straight after: 'I too will die free, brother.' The language page lists the passcode in a different spelling, 'Shel kek nem ron'.","para":0,"source":"The episode itself: Teal'c gives the English sense of the passcode in his reply","speaker":"Ryk'l","text":"Shal'kek nem'ron.","time":0,"timeBasis":"guide","translatedInEpisode":true,"translation":"I die free"},{"chunk":1,"note":"Teal'c shouts the rebel passcode across the clearing after the ambush, calling on the hidden attackers to show whether they are rebels.","para":0,"source":"The episode itself: Teal'c gives the English sense of the passcode in the meeting with Ryk'l moments earlier","speaker":"Teal'c","text":"Shal'kek Nem'ron!","time":0,"timeBasis":"guide","translatedInEpisode":true,"translation":"I die free"},{"chunk":1,"note":"Teal'c shouts the passcode a second time as the female warriors emerge from the smoke.","para":0,"source":"The episode itself: Teal'c gives the English sense of the passcode in the meeting with Ryk'l moments earlier","speaker":"Teal'c","text":"Shal'kek Nem'ron!","time":0,"timeBasis":"guide","translatedInEpisode":true,"translation":"I die free"},{"chunk":1,"note":"Mala sends the warrior beside her away as a death glider passes overhead. No dictionary entry covers the line; the first word matches the opening of the rebel passcode above.","para":0,"source":"Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry","speaker":"Mala","text":"Shal'kek, tal'kree.","time":0,"timeBasis":"guide","translatedInEpisode":false,"translation":null},{"chunk":1,"note":"Neith objects in Goa'uld as Mala argues for taking SG-1 to Ha'ktyl. Teal'c sums the exchange up for O'Neill: Mala believes they should return to her planet, Neith believes it would not be wise. That is a summary of the argument, not a translation of this line.","para":0,"source":"Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry","speaker":"Neith","text":"Kel ma lek!","time":0,"timeBasis":"guide","translatedInEpisode":false,"translation":null},{"chunk":1,"note":"Mala answers Neith in the same argument. No dictionary entry matches the line as transcribed; the page lists the different phrase 'Kree shac, shel nok' as 'Bite me', which is not assumed to be the same line.","para":0,"source":"Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry","speaker":"Mala","text":"Kree shak nel.","time":0,"timeBasis":"guide","translatedInEpisode":false,"translation":null},{"chunk":1,"note":"Ishta silences Neith in front of SG-1 at the Ha'ktyl settlement (transcript: Neith folds her arms but bites her tongue). No dictionary entry covers 'Shal kree' as spoken; the page lists the separate entries 'Shal kek' (Dismissed) and 'Kree' (Attention).","para":0,"source":"Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry","speaker":"Ishta","text":"Shal kree!","time":0,"timeBasis":"guide","translatedInEpisode":false,"translation":null},{"chunk":2,"note":"Ishta's order as her warriors take Teal'c and Daniel prisoner after the news of Mala's death. No dictionary entry covers the phrase; 'kree' on its own is the call to attention.","para":5,"source":"Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry","speaker":"Ishta","text":"Kree shal Moloc!","time":2488,"timeBasis":"guide","translatedInEpisode":false,"translation":null},{"chunk":2,"note":"Ishta calls to her warriors on the ridge behind her after the battle on the raided planet. No dictionary entry matches the line as transcribed.","para":6,"source":"Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry","speaker":"Ishta","text":"Shel nok anree!","time":2821,"timeBasis":"guide","translatedInEpisode":false,"translation":null},{"chunk":2,"note":"A warrior answers Ishta's call after the battle. No dictionary entry matches the line as transcribed.","para":6,"source":"Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry","speaker":"A Warrior","text":"En vada!","time":2821,"timeBasis":"guide","translatedInEpisode":false,"translation":null},{"chunk":2,"note":"A dying Jaffa of Moloc speaks the rebel passcode to Ishta as she is about to take his symbiote, his words broken by pain. Ishta then tells Neith: 'This Jaffa has the same wish for freedom as do we.' The meaning follows the passcode as Teal'c gives it in the teaser.","para":6,"source":"The episode itself: the passcode and its meaning are established in the teaser exchange between Ryk'l and Teal'c","speaker":"A Jaffa","text":"Shal…k-kek…nem ron","time":2821,"timeBasis":"guide","translatedInEpisode":true,"translation":"I die free"}],"sourcesChecked":["Stargate Wiki episode transcript (Birthright/Transcript), read in full","Stargate Wiki Goa'uld language page (dictionary searched for Shel kek nem ron, Shal kree, Kree, Kel shak and Joma secu)"]}
+{
+ "checked": true,
+ "code": "S07E10",
+ "lines": [
+  {
+   "chunk": 1,
+   "note": "The rebel Jaffa passcode, spoken by Ryk'l as he meets SG-1 in the forest. Teal'c answers it in English straight after: 'I too will die free, brother.' The language page lists the passcode in a different spelling, 'Shel kek nem ron'.",
+   "para": 0,
+   "source": "The episode itself: Teal'c gives the English sense of the passcode in his reply",
+   "speaker": "Ryk'l",
+   "text": "Shal'kek nem'ron.",
+   "time": 0,
+   "timeBasis": "guide",
+   "translatedInEpisode": true,
+   "translation": "I die free"
+  },
+  {
+   "chunk": 1,
+   "note": "Teal'c shouts the rebel passcode across the clearing after the ambush, calling on the hidden attackers to show whether they are rebels.",
+   "para": 0,
+   "source": "The episode itself: Teal'c gives the English sense of the passcode in the meeting with Ryk'l moments earlier",
+   "speaker": "Teal'c",
+   "text": "Shal'kek Nem'ron!",
+   "time": 0,
+   "timeBasis": "guide",
+   "translatedInEpisode": true,
+   "translation": "I die free"
+  },
+  {
+   "chunk": 1,
+   "note": "Teal'c shouts the passcode a second time as the female warriors emerge from the smoke.",
+   "para": 0,
+   "source": "The episode itself: Teal'c gives the English sense of the passcode in the meeting with Ryk'l moments earlier",
+   "speaker": "Teal'c",
+   "text": "Shal'kek Nem'ron!",
+   "time": 0,
+   "timeBasis": "guide",
+   "translatedInEpisode": true,
+   "translation": "I die free"
+  },
+  {
+   "chunk": 1,
+   "note": "Mala sends the warrior beside her away as a death glider passes overhead. No dictionary entry covers the line; the first word matches the opening of the rebel passcode above.",
+   "para": 0,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "speaker": "Mala",
+   "text": "Shal'kek, tal'kree.",
+   "time": 0,
+   "timeBasis": "guide",
+   "translatedInEpisode": false,
+   "translation": null
+  },
+  {
+   "chunk": 1,
+   "note": "Neith objects in Goa'uld as Mala argues for taking SG-1 to Ha'ktyl. Teal'c sums the exchange up for O'Neill: Mala believes they should return to her planet, Neith believes it would not be wise. That is a summary of the argument, not a translation of this line.",
+   "para": 0,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "speaker": "Neith",
+   "text": "Kel ma lek!",
+   "time": 228,
+   "timeBasis": "subtitle",
+   "translatedInEpisode": false,
+   "translation": null
+  },
+  {
+   "chunk": 1,
+   "note": "Mala answers Neith in the same argument. No dictionary entry matches the line as transcribed; the page lists the different phrase 'Kree shac, shel nok' as 'Bite me', which is not assumed to be the same line.",
+   "para": 0,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "speaker": "Mala",
+   "text": "Kree shak nel.",
+   "time": 228,
+   "timeBasis": "subtitle",
+   "translatedInEpisode": false,
+   "translation": null
+  },
+  {
+   "chunk": 1,
+   "note": "Ishta silences Neith in front of SG-1 at the Ha'ktyl settlement (transcript: Neith folds her arms but bites her tongue). No dictionary entry covers 'Shal kree' as spoken; the page lists the separate entries 'Shal kek' (Dismissed) and 'Kree' (Attention).",
+   "para": 0,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "speaker": "Ishta",
+   "text": "Shal kree!",
+   "time": 481,
+   "timeBasis": "subtitle",
+   "translatedInEpisode": false,
+   "translation": null
+  },
+  {
+   "chunk": 2,
+   "note": "Ishta's order as her warriors take Teal'c and Daniel prisoner after the news of Mala's death. No dictionary entry covers the phrase; 'kree' on its own is the call to attention.",
+   "para": 5,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "speaker": "Ishta",
+   "text": "Kree shal Moloc!",
+   "time": 2488,
+   "timeBasis": "guide",
+   "translatedInEpisode": false,
+   "translation": null
+  },
+  {
+   "chunk": 2,
+   "note": "Ishta calls to her warriors on the ridge behind her after the battle on the raided planet. No dictionary entry matches the line as transcribed.",
+   "para": 6,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "speaker": "Ishta",
+   "text": "Shel nok anree!",
+   "time": 2821,
+   "timeBasis": "guide",
+   "translatedInEpisode": false,
+   "translation": null
+  },
+  {
+   "chunk": 2,
+   "note": "A warrior answers Ishta's call after the battle. No dictionary entry matches the line as transcribed.",
+   "para": 6,
+   "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+   "speaker": "A Warrior",
+   "text": "En vada!",
+   "time": 2821,
+   "timeBasis": "guide",
+   "translatedInEpisode": false,
+   "translation": null
+  },
+  {
+   "chunk": 2,
+   "note": "A dying Jaffa of Moloc speaks the rebel passcode to Ishta as she is about to take his symbiote, his words broken by pain. Ishta then tells Neith: 'This Jaffa has the same wish for freedom as do we.' The meaning follows the passcode as Teal'c gives it in the teaser.",
+   "para": 6,
+   "source": "The episode itself: the passcode and its meaning are established in the teaser exchange between Ryk'l and Teal'c",
+   "speaker": "A Jaffa",
+   "text": "Shal…k-kek…nem ron",
+   "time": 2821,
+   "timeBasis": "guide",
+   "translatedInEpisode": true,
+   "translation": "I die free"
+  }
+ ],
+ "sourcesChecked": [
+  "Stargate Wiki episode transcript (Birthright/Transcript), read in full",
+  "Stargate Wiki Goa'uld language page (dictionary searched for Shel kek nem ron, Shal kree, Kree, Kel shak and Joma secu)"
+ ]
+}
