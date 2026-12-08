@@ -1,0 +1,59 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Cast and crew, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The glass building on Svoriin is the Plaza of Nations in Vancouver. The same building was used again in the episode 2010.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When SG-1 return from Svoriin the second time, the technician announces an incoming wormhole and confirms it is SG-1 before the gate opens, although the confirming signal would need the wormhole to travel through.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When SG-1 go back to the planet to capture a live insect, the address dialed is that of Abydos.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [
+      {
+        "text": "In the Australian and Region 2 releases of the DVD box set, Spirits is placed as the next episode in order after this episode.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "Teal'c (Christopher Judge) is stung by an alien insect and its venom begins changing him, leaving SG-1 a short time to find a cure.",
+      "kind": "homage",
+      "work": "MacGyver",
+      "creator": "Lee David Zlotoff",
+      "year": 1985,
+      "explainer": "MacGyver is the 1985 to 1992 action series created by Lee David Zlotoff and starring Richard Dean Anderson, who later played Colonel Jack O'Neill. Its episode Nightmares has MacGyver poisoned with a hallucinogenic drug and racing a short deadline for an antidote.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "ER, The Fugitive, The Godfather, James Bond and The Twilight Zone listed as mentioned in the Appearances table",
+      "reason": "The Notes do not document the context of these mentions, so no verified moment could be written for them."
+    },
+    {
+      "candidate": "Colleen Rennison (Allyson Martin) later playing Cassandra Fraiser in Rite of Passage",
+      "reason": "A casting return documented in Cast and crew, not a story callback to this episode's events."
+    }
+  ],
+  "code": "S02E10"
+}

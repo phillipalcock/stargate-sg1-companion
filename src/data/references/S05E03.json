@@ -1,0 +1,69 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Ascension (episode) (Notes: Trivia, Production notes, Goofs, Awards), read 2026-12-08. The plain Ascension URL given in the task resolves to the wiki article about the ascension process, not the episode."
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Orlin (Sean Patrick Flanery) gives Major Samantha Carter (Amanda Tapping) an emerald as her birthstone, suggesting she was born in May. Carter was actually born in December.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Colonel Jack O'Neill (Richard Dean Anderson) claims not to have seen Star Wars, yet he made a reference to Luke Skywalker in the episode 1969.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "Amanda Tapping won the Leo Award for Dramatic Series: Best Lead Performance, Female, for this episode.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Carter's house, pizza and movie night",
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) bring pizza and a movie to Carter's house: Star Wars, which Teal'c says he has now seen nine times, while O'Neill claims never to have seen it.",
+      "kind": "name drop",
+      "work": "Star Wars",
+      "creator": "George Lucas",
+      "year": 1977,
+      "explainer": "The original Star Wars film, written and directed by George Lucas, follows Luke Skywalker as he joins the Rebel Alliance against the Galactic Empire. It launched one of the biggest film franchises in the world.",
+      "source": "Stargate Wiki episode page, Notable quotes and Appearances (Star Wars listed as mentioned)"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S09E10",
+      "laterTitle": "The Fourth Horseman",
+      "who": "Orlin (Sean Patrick Flanery)",
+      "note": "This comes back: Orlin returns in The Fourth Horseman (S09E10) to help Stargate Command, this time in the form of a young boy, when the Ori threaten Earth.",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S09E11",
+      "laterTitle": "The Fourth Horseman Part 2",
+      "who": "Orlin (Sean Patrick Flanery)",
+      "note": "This comes back: Orlin's return continues in The Fourth Horseman Part 2 (S09E11), where the boy who was once the ascended being who loved Carter keeps working alongside the SGC.",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Carter's house dressed with Amanda Tapping's real belongings and fan gifts",
+      "reason": "Documented in Production notes, but it is a general production note and fits none of the schema production categories."
+    }
+  ],
+  "code": "S05E03"
+}

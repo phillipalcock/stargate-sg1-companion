@@ -1,0 +1,103 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cast and crew, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes on P3W-451 were filmed at the Richmond Sand Dunes.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When the Stargate to P3W-451 is dialed, the address sequence shown is that for Chulak.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The MALP video shows extreme time dilation, with 11 frames received in six minutes, yet when Captain Samantha Carter (Amanda Tapping) has Lt. Graham Simmons (Tobias Mehler) move the MALP camera, it moves immediately and the new frame displays within seconds.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Carter tells Major General George S. Hammond (Don S. Davis) inside the base that they have passed the 38 minute wormhole window, but on the ride to the airfield Hammond tells Major Paul Davis (Colin Cunningham) that the wormhole was established approximately ten minutes ago.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "A collapsing star keeps the same mass; only its radius shrinks. Since gravity depends on mass, P3W-451 would not suddenly be dragged toward the event horizon, and a planet close enough for such severe time dilation would have been swallowed while the black hole was still a star.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "O'Neill says the next thud will be Major Henry Boyd's (Kurt Max Runte) team, but G.D.O. devices receive an all clear or do not proceed signal, and SG-10 would not enter the gate before receiving the all clear. The wiki notes the return signal may be too sped up to register properly.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "This is the first episode of the series not to premiere in the United States. It first aired on Sky1 in the United Kingdom.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "homeMedia": [
+      {
+        "text": "In the Australian and Region 2 releases of the DVD box set, this episode is switched with The Fifth Race. The same order is used on the Australian streaming service Stan and the US streaming service Hulu.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "explainers": [
+      {
+        "term": "Black hole",
+        "text": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape from inside its event horizon. Black holes form when very massive stars collapse at the end of their lives.",
+        "source": "Wikipedia"
+      },
+      {
+        "term": "Gravitational time dilation",
+        "text": "Gravitational time dilation is a real effect predicted by Einstein's general relativity: clocks run slower deeper in a gravitational field, so time passes more slowly near a massive object such as a black hole than far away from it.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S04E22",
+      "laterTitle": "Exodus",
+      "who": "SG-1, at the sun of Vorash",
+      "note": "This comes back: SG-1 leave the P3W-451 black hole behind here. Watch what use they find for it in Exodus (S04E22).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S05E10",
+      "laterTitle": "2001",
+      "who": "SG-1, dealing with the Aschen",
+      "note": "This comes back: watch for the P3W-451 black hole entering SG-1's plans again in 2001 (S05E10).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S09E13",
+      "laterTitle": "Ripple Effect",
+      "who": "A Lt. Colonel Samantha Carter from an alternate reality",
+      "note": "This comes back: watch for a Lt. Colonel Samantha Carter from an alternate reality referring to this black hole incident in Ripple Effect (S09E13).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Sally Malcolm's novels A Matter of Honor and The Cost of Honor, in which SG-1 later rescue SG-10",
+      "reason": "Tie in novels, not a later episode, so no laterCode exists for the callbacks list."
+    },
+    {
+      "candidate": "O'Neill later assuming full command of Stargate Command in New Order, Part 2",
+      "reason": "Documented career progression rather than a return of this episode's events or material."
+    }
+  ],
+  "code": "S02E16"
+}

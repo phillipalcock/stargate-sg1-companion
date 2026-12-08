@@ -1,0 +1,52 @@
+{
+  "code": "S01E11",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes around the Stargate on Chulak were shot at the Reclaimed Gravel Pit of the Lower Seymour Conservation Reserve.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Dr. Daniel Jackson (Michael Shanks) takes his glasses off on Captain Samantha Carter's (Amanda Tapping) advice before leaving for Chulak, then has them on again as Major General George S. Hammond (Don S. Davis) says Godspeed.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "A Jaffa priest uses a Goa'uld healing device in the implantation ceremony, although Jaffa are not shown to carry the protein marker the technology requires.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S02E08",
+      "laterTitle": "Family",
+      "who": "Bra'tac (Tony Amendola), Drey'auc (Brook Parker) and Rya'c (Neil Denis)",
+      "note": "This comes back: watch Bra'tac (Tony Amendola) and Teal'c's (Christopher Judge) family return to the story in Family (S02E08).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S05E02",
+      "laterTitle": "Threshold",
+      "who": "Bra'tac (Tony Amendola) and Teal'c (Christopher Judge)",
+      "note": "This comes back: watch Bra'tac (Tony Amendola) train and test Teal'c (Christopher Judge) again in Threshold (S05E02).",
+      "source": "Stargate Wiki episode page, Trivia and Cast notes"
+    }
+  ],
+  "rejected": []
+}

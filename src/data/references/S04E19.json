@@ -1,0 +1,86 @@
+{
+  "code": "S04E19",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The Air Force Academy scenes were filmed at the Science Center in Vancouver.",
+        "source": "Stargate Wiki episode page (Production notes), read 8 December 2026"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When the scientists discover the swarm of alien beings, a minivan can be seen driving by in the background; the wiki notes it can be seen on the DVD at approximately 23:20.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When Major Samantha Carter (Amanda Tapping) and Cadet Jennifer Hailey (Elisabeth Rosen) travel through the Stargate, Carter enters the gate to Hailey's left, but they emerge with Carter on Hailey's right.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Hailey is said to face expulsion for breaking an upperclassman's nose, but she wears the insignia of a USAFA Cadet First Class, a senior; as an unranked First Class she may have struck a higher ranked cadet, which fits her appearing as a Second Lieutenant in Season 5.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "After Hailey enters Brigadier General Michael Kerrigan's (Michael Kopsa) office, drawer pulls can be seen facing Hailey and Carter; the desk is turned backwards, with its front to the door, and nobody on the set dressing staff noticed.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Major Samantha Carter (Amanda Tapping) says the two hypotheses are mutually exclusive, but they are not: the creatures could have grown more agitated as the moon's magnetic position changed and then been triggered by the capture.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When Colonel Jack O'Neill (Richard Dean Anderson) comes to greet Carter and Hailey at the Stargate, the film crew can be seen reflected in his sunglasses.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "During the DVD commentary for this episode, writers Joseph Mallozzi and Paul Mullie sing lyrics they made up to the tune of the show's theme, beginning with a verse about stepping through the Stargate to another world and naming the team.",
+        "source": "Stargate Wiki episode page (Production notes, citing the DVD commentary), read 8 December 2026"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Wormhole",
+        "text": "A wormhole is a hypothetical structure in general relativity that would connect two distant points in space and time through a tunnel. No wormhole has ever been observed, but the mathematics of relativity allows them.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 7,
+      "scene": null,
+      "moment": "Under attack by the energy beings, Cadet Jennifer Hailey (Elisabeth Rosen) says, \"We'll hold them off with those phaser thingies.\"",
+      "kind": "name drop",
+      "work": "Star Trek",
+      "creator": "Gene Roddenberry",
+      "year": 1966,
+      "explainer": "Star Trek, created by Gene Roddenberry, first aired in 1966. Phasers are the standard directed energy weapons of its Starfleet crews, which is the word Hailey reaches for.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Dr. Bill Lee (Bill Dow), introduced here, as a callback to his later recurring appearances",
+      "reason": "The wiki says Lee returns throughout the rest of SG-1 and in Atlantis and Universe episodes, but names no specific later episode on this page, so no laterCode can be grounded."
+    },
+    {
+      "candidate": "Cadet Jennifer Hailey (Elisabeth Rosen) appearing in Season 5 as a Second Lieutenant as a callback",
+      "reason": "The wiki Goofs mention the Season 5 appearance without naming the episode, so the specific later episode is not documented on this page."
+    },
+    {
+      "candidate": "Hailey's answer \"Swing High\" as a reference to the Air Force recruiting slogan \"Aim High\"",
+      "reason": "The wiki records the slogan in Trivia as background to the joke; it is a slogan, not a referenced work, and the moment works as wordplay in the scene."
+    }
+  ]
+}

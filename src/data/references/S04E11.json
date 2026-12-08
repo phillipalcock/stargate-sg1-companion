@@ -1,0 +1,66 @@
+{
+  "code": "S04E11",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Cast and crew; the page lists no Goofs section for this episode), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Roswell incident",
+        "text": "In 1947, debris recovered near Roswell, New Mexico, was first announced by the US military as a flying disc and then explained as a weather balloon. The episode became the centre of long running UFO conspiracy theories.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Motel room",
+      "moment": "In the motel room, Teal'c (Christopher Judge) and Colonel Jack O'Neill (Richard Dean Anderson) are watching the 1951 film The Day the Earth Stood Still, about an alien visitor who appears human.",
+      "kind": "name drop",
+      "work": "The Day the Earth Stood Still",
+      "creator": "Robert Wise",
+      "year": 1951,
+      "explainer": "The Day the Earth Stood Still is the 1951 science fiction film directed by Robert Wise, in which the alien Klaatu lands in Washington, D.C. with a warning for humanity. Its alien visitor passing as human mirrors Martin Lloyd's own situation.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S05E12",
+      "laterTitle": "Wormhole X-Treme!",
+      "who": "Martin Lloyd (Willie Garson)",
+      "note": "This comes back: Martin Lloyd (Willie Garson), introduced here, later turns up as the creator of the television show Wormhole X-Treme! in Wormhole X-Treme! (S05E12).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S10E06",
+      "laterTitle": "200",
+      "who": "Martin Lloyd (Willie Garson)",
+      "note": "This comes back: watch for Martin Lloyd (Willie Garson) and his show within the show again in 200 (S10E06), the series' 200th episode.",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Teal'c being called Murray for the first time as a callback",
+      "reason": "The wiki says the name is used regularly at later times but names no specific later episode, so no laterCode can be grounded."
+    },
+    {
+      "candidate": "Colonel Jack O'Neill's (Richard Dean Anderson) line that the Stargate Program sounds like a good idea for a TV show as a cultural reference",
+      "reason": "The wiki treats it as irony pointing forward to Martin Lloyd's later show, which is recorded as a callback; it is not a reference to an outside work."
+    }
+  ]
+}

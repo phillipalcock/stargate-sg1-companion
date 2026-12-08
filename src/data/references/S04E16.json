@@ -1,0 +1,147 @@
+{
+  "code": "S04E16",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026. The task URL /wiki/2010 lands on the wiki year page; the episode page read was /wiki/2010_(episode), reached from that page's episode link.",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes at the J.R. Reed Space Terminal were filmed at the Plaza of Nations, previously used for the planet Svoriin in Bane.",
+        "source": "Stargate Wiki episode page (Production notes), read 8 December 2026"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "The episode begins on July 27, 2010, which Joseph Faxon's (Christopher Cousins) newspaper indicates is a Thursday; July 27, 2010 was a Tuesday.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Colonel Jack O'Neill (Richard Dean Anderson) praises his pond for having no pesky fish, but at the end of the scene a carp can be seen swimming at the surface gulping air; the wiki notes the comment was most likely meant to be sarcastic.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "In 1969, using a solar flare for time travel required precise timing, with a miscalculation of a few seconds risking a miss of decades; here the issue is never raised, although there was no way to plan the exact moment the note went through the wormhole.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Samantha Carter (Amanda Tapping) dismisses sending a radio message because the Stargate terminal has an EM dampening field that would block radio signals, but GDOs also work by radio signal and so should not work either.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Carter assumes sending the message back would erase their reality and change history, while 1969 implied the opposite theory, that the past cannot be changed and events form a causal loop.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When Carter visits O'Neill, a crewmember can be seen walking behind the truck in the driveway as she knocks on the door.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When Carter throws the note through the gate it can be seen bouncing past the first set of handrails at Stargate Command, but when the gate disengages, O'Neill walks all the way up to the gate to retrieve it.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to the audio commentary, in the scene with Colonel Jack O'Neill (Richard Dean Anderson) and Samantha Carter (Amanda Tapping) outside his cabin, Carter's mouth does not always line up with her words: the pronunciation of Aschen was changed after the scene was filmed, with the emphasis moved to the second syllable, and the lines were redubbed in post production.",
+        "source": "Stargate Wiki episode page (Production notes, citing the audio commentary), read 8 December 2026"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Solar flare",
+        "text": "A solar flare is a sudden, intense burst of radiation from the Sun's atmosphere, caused by the release of magnetic energy. Large flares can disturb radio communications and power systems on Earth.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Title card",
+      "moment": "The episode title, 2010, is a homage to Arthur C. Clarke's novel 2010: Odyssey Two.",
+      "kind": "title reference",
+      "work": "2010: Odyssey Two",
+      "creator": "Arthur C. Clarke",
+      "year": 1982,
+      "explainer": "2010: Odyssey Two is Arthur C. Clarke's 1982 sequel to 2001: A Space Odyssey. The wiki notes the episode's Jupiter ignition project is also a homage, as Jupiter is converted into a second sun at the end of Clarke's novel.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    },
+    {
+      "para": 2,
+      "scene": null,
+      "moment": "Samantha Carter (Amanda Tapping) and Dr. Janet Fraiser (Teryl Rothery) use the Aschen computer under the guise of running simulations of the collapse of Jupiter into a star, the Jupiter ignition project.",
+      "kind": "homage",
+      "work": "2010: Odyssey Two",
+      "creator": "Arthur C. Clarke",
+      "year": 1982,
+      "explainer": "In Arthur C. Clarke's novel 2010: Odyssey Two, Jupiter is ignited and becomes a small second sun. The wiki identifies the episode's Jupiter ignition project as a homage to that ending.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    },
+    {
+      "para": null,
+      "scene": "The former SGC, now a museum",
+      "moment": "This episode establishes MSgt. Walter Harriman's (Gary Jones) first name as Walter, from an ad lib by Richard Dean Anderson (Colonel Jack O'Neill), a reference to Walter \"Radar\" O'Reilly of M*A*S*H.",
+      "kind": "name drop",
+      "work": "M*A*S*H",
+      "creator": "Larry Gelbart",
+      "year": 1972,
+      "explainer": "M*A*S*H, developed for television by Larry Gelbart from the 1970 film, follows a mobile army surgical hospital in the Korean War. Its clerk, Corporal Walter \"Radar\" O'Reilly, played by Gary Burghoff, is the namesake the wiki gives for Harriman's first name.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    },
+    {
+      "para": 5,
+      "scene": null,
+      "moment": "During the tour of the former SGC, a tourist has his picture taken in front of the replica Stargate while doing the Vulcan salute from Star Trek.",
+      "kind": "visual gag",
+      "work": "Star Trek",
+      "creator": "Gene Roddenberry",
+      "year": 1966,
+      "explainer": "Star Trek, created by Gene Roddenberry, first aired in 1966. The Vulcan salute, a raised hand with the fingers parted, was devised by Leonard Nimoy for his character Spock.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 1,
+      "scene": null,
+      "laterCode": "S05E10",
+      "laterTitle": "2001",
+      "who": "Stargate Command and the Aschen",
+      "note": "This comes back: the story of this episode is followed up in 2001 (S05E10), so watch what happens when Stargate Command makes contact with the Aschen by way of a different planet.",
+      "source": "Stargate Wiki episode page (Trivia and Cultural references), read 8 December 2026"
+    },
+    {
+      "para": 1,
+      "scene": null,
+      "laterCode": "S08E19",
+      "laterTitle": "Moebius, Part 1",
+      "who": "Robert Kinsey (Ronny Cox)",
+      "note": "This comes back: this is the first episode in which Robert Kinsey (Ronny Cox) is President of the United States in an alternate timeline, so watch for him holding the office again in Moebius, Part 1 (S08E19).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    },
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S08E18",
+      "laterTitle": "Threads",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson)",
+      "note": "This comes back: Colonel Jack O'Neill's (Richard Dean Anderson) line about the lack of fish in his pond is also featured in Threads (S08E18), so listen for it there.",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Colonel Jack O'Neill (Richard Dean Anderson) wanting to warn their past selves about the 2004 Super Bowl, World Series and Grey Cup results",
+      "reason": "These are real sporting events named in dialogue, listed by the wiki with their results; there is no referenced work with a creator to record."
+    },
+    {
+      "candidate": "Major General George S. Hammond (Don S. Davis) dying of a heart attack in 2004 in the episode, matching the actor's later death in 2008",
+      "reason": "The wiki records it as a coincidence in Trivia; it is not a reference, and the episode predates the event."
+    }
+  ]
+}

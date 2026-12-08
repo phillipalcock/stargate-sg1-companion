@@ -1,0 +1,52 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Cultural references, Cast and crew, Goofs, Awards), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "While Dr. Janet Fraiser (Teryl Rothery) checks over Jackson, Ma'chello is lying in bed with an oxygen mask on. When they look back a second time, the mask has been removed.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In the diner scene, Ma'chello's ice cream sundae is full in one shot and nearly finished in the next, without him eating much of it.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "The episode was nominated for a Gemini Award for Best Achievement in Make-Up, for Adam Behr, David Dupuis, Jan Newman and Monica Huppert.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S03E04",
+      "laterTitle": "Legacy",
+      "who": "Dr. Daniel Jackson (Michael Shanks)",
+      "note": "This comes back: Ma'chello (Michael Shanks) does not appear again, but one of his anti-Goa'uld inventions does. Watch what it does to Dr. Daniel Jackson (Michael Shanks) in Legacy (S03E04).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Body swap similarities with Futurama's The Prisoner of Benda, Farscape's Out of Their Minds, Star Trek's Turnabout Intruder and Eureka's Jack of All Trades",
+      "reason": "The wiki lists plot similarities only, and several of those episodes aired after this one, so none is a documented reference made by this episode."
+    },
+    {
+      "candidate": "Ares as the System Lord who destroyed Ma'chello's world, later fought in It's Good to Be King",
+      "reason": "The backstory comes from the Stargate SG-1 Roleplaying Game book Friends and Foes, not from this episode or its events."
+    }
+  ],
+  "code": "S02E17"
+}

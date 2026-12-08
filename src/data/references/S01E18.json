@@ -1,0 +1,84 @@
+{
+  "code": "S01E18",
+  "checked": true,
+  "sourcesChecked": [
+    "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The Altair set is the Port Mann Power Station, reused in Watergate, Beneath the Surface and Proving Ground.",
+        "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Colonel Jack O'Neill (Richard Dean Anderson) welcomes everyone to P3X-989 on arrival, then calls the planet PX3-989 after the credits; Major General George S. Hammond (Don S. Davis) also uses PX3-989.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "After the machine is shut off while making the synthetic Teal'c, Christopher Judge can be seen breathing as the synthetic O'Neill looks in at him.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At the end, as Colonel Jack O'Neill (Richard Dean Anderson) tells his robot self to get his cheek looked at, Christopher Judge momentarily cannot hide a smile.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "Jay Brazeau was nominated for a Gemini Award for Best Performance by an Actor in a Guest Role in a Dramatic Series.",
+        "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Title",
+      "moment": "The title, and the plot of a person trapped in a metal body, is one of the series' many references to The Wizard of Oz and its Tin Man.",
+      "kind": "title reference",
+      "work": "The Wizard of Oz",
+      "creator": "Victor Fleming (director)",
+      "year": 1939,
+      "explainer": "The film of L. Frank Baum's story, whose Tin Woodman travels to Oz hoping for a heart.",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    },
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "Robot Colonel Jack O'Neill (Richard Dean Anderson) cuts into his own arm with a scalpel and sees machinery, similar to the Terminator cutting into his arm.",
+      "kind": "visual gag",
+      "work": "The Terminator",
+      "creator": "James Cameron",
+      "year": 1984,
+      "explainer": "A science fiction film in which Arnold Schwarzenegger's cyborg cuts into his own arm, revealing machinery beneath the skin.",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "The robotic SG-1 team",
+      "laterCode": "S04E21",
+      "laterTitle": "Double Jeopardy",
+      "who": "The robotic SG-1 and the real SG-1",
+      "note": "This comes back: watch the robotic SG-1 team up with the real team against Cronus in Double Jeopardy (S04E21).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Harlan named for Harlan Ellison",
+      "reason": "The export says the character is most likely named after the science fiction writer, which is not firm enough to ship."
+    },
+    {
+      "candidate": "Cybermen and Star Trek, What Are Little Girls Made Of, as sources for the robot body idea",
+      "reason": "Background parallels noted in the export, not documented references made by this episode."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Cast and crew, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "At the start of the episode, SSgt. Laura Davis (Laara Sadiq) notifies Major General George S. Hammond (Don S. Davis) that SG-11 is returning well before the gate is open to send a G.D.O. signal identifying SG-11 and opening the iris.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When T'akaya searches for Tonane in wolf form and makes four soldiers disappear, the hand of the wolf's handler appears on the left hand side of the screen. The wiki marks the moment at 34:05 on the DVD release.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "On the totem pole, the depiction of a Jaffa wearing Apophis' mark has a dot over the horns and an oval stamp mark, while Apophis' mark has no dot and a circular stamp. The wiki notes it could signify another Goa'uld with a similar mark.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In the first scene the top of the Stargate is behind O'Neill at the Briefing Room conference table, but when the arrow exits the Stargate and penetrates the glass into his arm, the Stargate is suddenly on the same level as the Briefing Room.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Salish peoples",
+        "text": "The Salish peoples are Indigenous peoples of the Pacific Northwest coast and interior of what is now British Columbia, Washington and neighbouring regions. The production notes observe that the Ancient Salish are indigenous to the same region where the series is filmed.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 3,
+      "scene": null,
+      "moment": "Flattering T'akaya in her wolf form, Captain Samantha Carter (Amanda Tapping) says, 'My! What big eyes you have!'",
+      "kind": "direct quote",
+      "work": "Little Red Riding Hood",
+      "creator": "Charles Perrault",
+      "year": 1697,
+      "explainer": "Little Red Riding Hood is the European folk tale first published in Charles Perrault's 1697 collection, in which a girl visiting her grandmother remarks on the disguised wolf's big eyes, ears and teeth.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S02E20",
+      "laterTitle": "Show and Tell",
+      "who": "Tonane (Rodney A. Grant) and an unseen travelling companion",
+      "note": "This comes back: Tonane (Rodney A. Grant) visits Stargate Command here. Watch what Show and Tell (S02E20) reveals about who came with him.",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "O'Neill's line that aliens are always poking him full of holes",
+      "reason": "Documented as a backward reference to Message in a Bottle earlier this season, not a later episode callback or an outside work."
+    }
+  ],
+  "code": "S02E13"
+}

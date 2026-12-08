@@ -1,0 +1,157 @@
+{
+  "code": "S01E01",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes around the Stargate on Chulak were shot at the Reclaimed Gravel Pit of the Lower Seymour Conservation Reserve.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Teal'c's (Christopher Judge) Jaffa mark is upside down in a scene where he talks with Colonel Jack O'Neill (Richard Dean Anderson).",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The dead Jaffa shown to O'Neill has a gold serpent mark, a mark only First Primes carry, yet Teal'c survived the gate room fight.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Major General George S. Hammond (Don S. Davis) explains the iris, the incoming team is absent, then reappears several shots later.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The Dial Home Device wobbles when Dr. Daniel Jackson (Michael Shanks) bumps into it on first arriving on Chulak.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Shots looking down at the descending lift are actually shots looking up at an ascending lift, with a looping cable defying gravity above it.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Fleeing the prison, Teal'c says Stargate instead of Chappa'ai.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Major Charles Kawalsky (Jay Acovone) is called Major but wears a Captain's rank insignia, the insignia used for his credit in the Final Cut.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "O'Neill tells Jackson six hostiles came through the gate, but eight did: Apophis (Peter Williams), Teal'c and six Serpent Guards.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "The pilot premiered on Showtime on 27 July 1997 as a single feature length episode, and was split into two parts in syndication.",
+        "source": "Repo export trivia, broadcast history"
+      },
+      {
+        "text": "The episode was nominated for a Primetime Emmy for Outstanding Special Visual Effects for a Series and a Golden Reel Award for sound editing.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [
+      {
+        "text": "The original Showtime airing included a nude possession scene for Sha're (Vaitiare Bandera) that later airings and most streaming versions cut; the DVD, iTunes and Netflix versions retain it, and the episode is rated R by the MPAA and 18 by the BBFC.",
+        "source": "Stargate Wiki episode page, Production notes"
+      },
+      {
+        "text": "A Final Cut re-edit was released on DVD on 21 July 2009, about 7 minutes shorter, with updated effects, re-scored music by Joel Goldsmith, re-recorded dialogue from Michael Shanks and Amanda Tapping, and re-filmed scenes from Christopher Judge.",
+        "source": "Stargate Wiki episode page, Final Cut section"
+      },
+      {
+        "text": "On the Region 2 DVD the episode is edited into one whole episode running 1 hour, 33 minutes and 7 seconds.",
+        "source": "Stargate Wiki episode page, Production notes"
+      },
+      {
+        "text": "Signature elements of Joel Goldsmith's score are not heard again until Moebius, Part 1 in season eight.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "On Chulak, Carter at the Dial Home Device",
+      "moment": "Captain Samantha Carter (Amanda Tapping) says that, with no Dial Home Device on Earth, they had to MacGyver a dialing device for the Earth Stargate.",
+      "kind": "name drop",
+      "work": "MacGyver",
+      "creator": "Lee David Zlotoff (creator)",
+      "year": 1985,
+      "explainer": "A television series about Angus MacGyver, a resourceful agent played by Richard Dean Anderson, who solves problems by improvising devices from everyday objects.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Carter's childhood, mentioned in Part 1",
+      "moment": "Captain Samantha Carter (Amanda Tapping) mentions playing with a Major Matt Mason doll as a child.",
+      "kind": "name drop",
+      "work": "Major Matt Mason",
+      "creator": "Mattel (toy line)",
+      "year": 1966,
+      "explainer": "A Mattel action figure line of an astronaut and his space crew, launched at the height of the space race.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [
+    {
+      "para": null,
+      "scene": "Teal'c's deadpan replies throughout the episode",
+      "name": "Indeed.",
+      "moment": "Teal'c (Christopher Judge) answers with a single grave word, 'Indeed.', a delivery that becomes his signature across all ten seasons; ScreenRant counts roughly 167 uses in SG-1 alone.",
+      "usage": "Fans use a still of Teal'c captioned 'INDEED.' as a reaction image for deadpan agreement, and the word on its own is fandom shorthand for the character.",
+      "source": "ScreenRant, 'Stargate SG-1: Exactly How Many Times Teal'C Said Indeed' (count and catchphrase status), read 2026-12-08; the captioned still circulates widely as a fan meme"
+    }
+  ],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Carter's Major Matt Mason doll",
+      "laterCode": "S03E13",
+      "laterTitle": "The Devil You Know",
+      "who": "Captain Samantha Carter (Amanda Tapping)",
+      "note": "This comes back: watch for the Major Matt Mason doll on Carter's bed stand in a flashback in The Devil You Know (S03E13).",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 62,
+      "scene": null,
+      "laterCode": "S05E02",
+      "laterTitle": "Threshold",
+      "who": "Teal'c (Christopher Judge) and Bra'tac (Tony Amendola)",
+      "note": "This comes back: watch what Teal'c (Christopher Judge) remembers about the Chulak prison break, and who else was there, in Threshold (S05E02).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": null,
+      "scene": "Daniel's failed Abydos addresses and stellar drift",
+      "laterCode": "S07E09",
+      "laterTitle": "Avenger 2.0",
+      "who": "Dr. Daniel Jackson (Michael Shanks)",
+      "note": "This comes back: watch what is learned about Dial Home Devices and stellar drift in Avenger 2.0 (S07E09).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": null,
+      "scene": "The whole Chulak mission, retold to Senator Kinsey",
+      "laterCode": "S01E20",
+      "laterTitle": "Politics",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson) and SG-1",
+      "note": "This comes back: watch SG-1 defend this Chulak mission, dated to 10 February, before Senator Robert Kinsey (Ronny Cox) in Politics (S01E20).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Episode title Children of the Gods from humans as children of the Goa'uld gods",
+      "reason": "The wiki only theorizes this origin, so it does not ship as a title reference."
+    }
+  ]
+}

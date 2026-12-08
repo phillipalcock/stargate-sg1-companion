@@ -1,0 +1,73 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cast and crew, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The Air Force Academy Hospital scenes were filmed at the British Columbia Children's Hospital.",
+        "source": "Stargate Wiki episode page, Production notes"
+      },
+      {
+        "text": "The scenes on Nasya were filmed at Buntzen Lake.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Dr. Daniel Jackson (Michael Shanks) visits the Air Force Academy Hospital wearing his SG-1 uniform complete with patches, which he would be unlikely to be allowed to wear off base.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "After Teal'c (Christopher Judge) visits Carter, he exits using his magnetic card with the card inverted, yet the door opens.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When the Ashrak holds Jackson hostage, he shoots the glass in front of Major General George S. Hammond (Don S. Davis), leaving a bullet mark. When the glass is shown again, the mark is gone.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "After Teal'c shoots the Ashrak, Jackson falls forward several metres while shocked, a likely positioning error, since standing would contradict him rolling down the ramp.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 9,
+      "scene": null,
+      "laterCode": "S02E11",
+      "laterTitle": "The Tok'ra",
+      "who": "SG-1, travelling to meet the Tok'ra",
+      "note": "This comes back: watch what happens when SG-1 finally meet the Tok'ra Jolinar described in The Tok'ra (S02E11).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": null,
+      "scene": "Discussion of the System Lords",
+      "laterCode": "S03E03",
+      "laterTitle": "Fair Game",
+      "who": "SG-1, meeting the System Lord Nirrti",
+      "note": "This comes back: Nirrti is only a name among the System Lords here. Watch for her first appearance in Fair Game (S03E03).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Judy Norton (Talia) being known for The Waltons",
+      "reason": "A cast and crew note about the actor's earlier role, not a reference made by the episode itself."
+    },
+    {
+      "candidate": "Cassandra Fraiser being played by a different actress in later episodes",
+      "reason": "A casting change documented in Cast and crew, not a story callback to this episode's events."
+    }
+  ],
+  "code": "S02E02"
+}

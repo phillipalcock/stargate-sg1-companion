@@ -1,0 +1,113 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cast and crew, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The shots at the United States Air Force Administrative Building 36 were filmed at the Vancouver Art Gallery.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Walking down stairs in Washington D.C., O'Neill answers Carter with 'I'm sorry to hear that,' but when Armin Selig's tape is played back, the line is 'My condolences'.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Captain Samantha Carter (Amanda Tapping) is awarded an Air Medal, but her ribbons in later episodes do not show the award. The wiki notes that inconsistent medals and wrong precedence are common in television.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Teal'c (Christopher Judge) aims his Zat'nik'tel at Sha're, the weapon makes the opening sounds but remains closed. When he shoots her after the birth he fires two shots, which by the established rules should kill rather than stun.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Ryn'tak calls the Stargate a Stargate instead of Chappa'ai.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Heru'ur activates the ring transport after Jack's knife has gone through his hand and the Kara kesh.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "After O'Neill leaves the party for air, he walks around in uniform without his uniform hat, or cover, which no United States military officer would do outdoors.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Amaunet",
+        "text": "Amunet, also spelled Amaunet, is a goddess in ancient Egyptian religion, a member of the Ogdoad of Hermopolis and the female counterpart of Amun. Her name is linked to hiddenness, matching the trivia note that it means secret or hidden.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 5,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) insists his name is O'Neill with two L's, joking that the other Colonel O'Neil with one L has no sense of humor at all.",
+      "kind": "name drop",
+      "work": "Stargate",
+      "creator": "Roland Emmerich",
+      "year": 1994,
+      "explainer": "Stargate is the 1994 science fiction film directed by Roland Emmerich, in which Kurt Russell played Colonel Jonathan O'Neil, spelled with one L, as a much more humourless character than the television version.",
+      "source": "Stargate Wiki episode page, Production notes"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 7,
+      "scene": null,
+      "laterCode": "S03E10",
+      "laterTitle": "Forever in a Day",
+      "who": "Dr. Daniel Jackson (Michael Shanks), learning about the Harcesis child",
+      "note": "This comes back: Sha're's child is a Harcesis, born of two Goa'uld hosts. Watch what Forever in a Day (S03E10) says about such a child.",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Joe Spencer",
+      "note": "This comes back: reporter Armin Selig (Chris Owens) dies in a hit and run here. Watch for another look at that death in Citizen Joe (S08E15).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 7,
+      "scene": null,
+      "laterCode": "S08E19",
+      "laterTitle": "Moebius",
+      "who": "Teal'c (Christopher Judge), disguised as a Horus Guard",
+      "note": "This comes back: Teal'c (Christopher Judge) infiltrates Heru'ur's force disguised as a Horus Guard here. Watch for him wearing that disguise again in Moebius (S08E19).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 7,
+      "scene": null,
+      "laterCode": "S02E22",
+      "laterTitle": "Out of Mind",
+      "who": "Dr. Daniel Jackson (Michael Shanks)",
+      "note": "This comes back: watch for the birth of Sha're's child replayed through Hathor's memory recall device in the clip show Out of Mind (S02E22).",
+      "source": "Stargate Wiki Out of Mind episode page, Production notes"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Chris Owens (Armin Selig) being best known as Jeffrey Spender in The X-Files",
+      "reason": "A cast and crew note about the actor, not a reference made by the episode itself."
+    },
+    {
+      "candidate": "Heru'ur's mothership landing as new footage",
+      "reason": "Production notes document it as stock footage of Ra's mothership from the 1994 Stargate film, a reuse of footage rather than a story reference. It is not shipped as a reference."
+    }
+  ],
+  "code": "S02E09"
+}

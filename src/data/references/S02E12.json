@@ -1,0 +1,61 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page for The Tok'ra, Part 2 (Notes: Trivia, Production notes, Goofs), read 2026-12-08",
+    "The task URL The_Tok'ra_(Part_Two) returned 404; the Part 2 page was reached from the Part 1 page link"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The exterior scenes on P34-353J were filmed at the Richmond Sand Dunes.",
+        "source": "Stargate Wiki episode page, Production notes"
+      },
+      {
+        "text": "The exterior shot of the Air Force Academy Hospital is reused from In the Line of Duty.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When Selmak leaves Saroosh, it looks like a larva. As shown in Children of the Gods, mature symbiotes are dark in color and have a large fin on their back.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Carter, Jacob and Martouf ring to the surface to flee to the Stargate, their footsteps in the sand are behind them leading into the ring area as the rings disappear.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The Stargate at Stargate Command is active, with Major General George S. Hammond (Don S. Davis) waiting for an SG-1 signal, even before Selmak, Carter and Martouf dial the address to return to Earth.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Liandra presumably already had a symbiote, and it is unclear how Cordesh could have blended with her in such a short time, since the previous symbiote would first have to be forcibly extracted, a process likely needing controlled equipment and assistance.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 11,
+      "scene": null,
+      "laterCode": "S04E05",
+      "laterTitle": "Divide and Conquer",
+      "who": "SG-1 and the Tok'ra High Council",
+      "note": "This comes back: the Tau'ri and Tok'ra alliance formed here is only the start. Watch for the alliance reaching the signing of a formal treaty in Divide and Conquer (S04E05).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "O'Neill telling Jacob Carter that Stargate travel is a piece of cake, as he told Dr. Catherine Langford in The Torment of Tantalus",
+      "reason": "A repeated line pointing back to an earlier episode, not a later episode callback."
+    }
+  ],
+  "code": "S02E12"
+}

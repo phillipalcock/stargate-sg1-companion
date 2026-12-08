@@ -1,0 +1,91 @@
+{
+  "code": "S01E13",
+  "checked": true,
+  "sourcesChecked": [
+    "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "When Captain Samantha Carter (Amanda Tapping) researches Hathor online, the browser address is a local file path, not a web address.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Teal'c's (Christopher Judge) Jaffa mark is seen sideways in some scenes.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Dr. Daniel Jackson (Michael Shanks) first shows Hathor (Suanne Braun) the Stargate, a break is visible where two pieces of the prop meet.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "A male voice announces the Stargate is in use as Hathor escapes, although every man on base is under her control and the control room is empty.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The subtitle names the Temple of the Inscriptions at Palenque, Mexico, but the structure shown is a different building.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When her sarcophagus opens in Mexico, Hathor's first words are in English: Where is Ra?",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [
+      {
+        "text": "This episode, along with Thor's Hammer, is featured on the Region 2 release of Stargate SG-1: The Complete Second Season.",
+        "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+      }
+    ],
+    "explainers": [
+      {
+        "term": "Hathor",
+        "text": "Hathor was an Egyptian goddess linked to fertility, music, dance and joy, often shown with cow horns and a sun disk. The episode quotes that description of her domains.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Carter, after a setback",
+      "moment": "Captain Samantha Carter (Amanda Tapping) says: My mama said there'd be days like this.",
+      "kind": "direct quote",
+      "work": "Mama Said",
+      "creator": "Luther Dixon and Willie Denson",
+      "year": 1961,
+      "explainer": "A song popularized by The Shirelles, built on the saying that mama warned there would be days like this.",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Hathor's breath agent, compared to nish'ta",
+      "laterCode": "S03E02",
+      "laterTitle": "Seth",
+      "who": "SG-1",
+      "note": "This comes back: watch the control agent nish'ta, likened to what Hathor used here, in Seth (S03E02).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    },
+    {
+      "para": null,
+      "scene": "The episode's reputation, joked about in Citizen Joe",
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Joe Spencer (Dan Castellaneta)",
+      "note": "This comes back: watch characters pick over this episode's goofiest moments in Citizen Joe (S08E15).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Hathor's royal we as a cultural reference",
+      "reason": "Trivia explains it as a royal convention used for camp effect, not a reference to a specific work."
+    }
+  ]
+}

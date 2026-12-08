@@ -1,0 +1,60 @@
+{
+  "code": "S01E14",
+  "checked": true,
+  "sourcesChecked": [
+    "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes at Storage Facility 68 were shot at Grandview Substation, and the scenes on Hanka at Brunswick Point Farm.",
+        "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Captain Samantha Carter's (Amanda Tapping) Earth symbol on her jacket is upside down at 2 minutes and 1 second into the episode.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "SG-1 don only masks and gloves after Colonel Jack O'Neill (Richard Dean Anderson) calls MOPP 4, which requires the full chemical protective suit, overshoes included.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Just before SG-1 meets Cassandra (Katie Stuart), at 5:57 on the DVD, one of the dead villagers' heads moves slightly.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Cassandra's shirt alternates between closed and open between shots while Carter and Dr. Janet Fraiser (Teryl Rothery) perform CPR.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Dr. Janet Fraiser (Teryl Rothery) calls out Cassandra's heart rate while looking at systolic blood pressure.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Teal'c (Christopher Judge) calls Nirrti a he; later episodes show Nirrti is female, which the export notes may reflect Teal'c never having met her.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Singularity",
+        "text": "In astronomy a singularity is a point of extreme density, as at the centre of a black hole, where known physics breaks down. Carter explains in the episode that not even light can escape it.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Naquadah explainer beyond the naming",
+      "reason": "Only the in universe naming is documented, so no real world science claim is shipped for it."
+    }
+  ]
+}

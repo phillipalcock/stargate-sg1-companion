@@ -1,0 +1,60 @@
+{
+  "code": "S01E03",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Amanda Tapping can be seen laughing as SG-1 run to help Abu (Jorgito Vargas Jr.) being attacked by dogs.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Captain Samantha Carter (Amanda Tapping) calls her quarters a yurt; Mongols live in gers, which differ slightly, and team members stand on the entrance way, a faux pas in Mongolian culture.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "The episode is generally considered by critics one of the weakest of the series, is rarely re-run in syndication, and reruns often skip straight from The Enemy Within to The Broca Divide.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Chagatai",
+        "text": "The Shavadai culture is identified in the episode with the Chagatai, a Mongol people descended from Chagatai Khan, the second son of Genghis Khan, whose khanate covered much of Central Asia.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "O'Neill, after Carter is rescued",
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) jokes that he will have to cancel his Oprah interview, and Teal'c (Christopher Judge) asks what an Oprah is.",
+      "kind": "name drop",
+      "work": "The Oprah Winfrey Show",
+      "creator": "Oprah Winfrey (host and creator)",
+      "year": 1986,
+      "explainer": "A long running American daytime talk show hosted by Oprah Winfrey, built around celebrity and human interest interviews.",
+      "source": "Stargate Wiki episode page, Notable quotes and Appearances"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Similarity to Star Trek: The Next Generation, Code of Honor",
+      "reason": "The wiki Cast and crew notes the parallel with writer Katharyn Powers' earlier episode, in story and reception, but documents no in-episode reference, so it is not shipped as a reference."
+    },
+    {
+      "candidate": "P3X-595 mission where Carter drank a mind altering substance",
+      "reason": "Documented in Trivia as an off screen mission later chronicled in the novel Sacrifice Moon; it is a past event, not a later episode callback."
+    }
+  ]
+}

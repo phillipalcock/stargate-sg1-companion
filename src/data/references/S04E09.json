@@ -1,0 +1,60 @@
+{
+  "code": "S04E09",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "In Major Samantha Carter's (Amanda Tapping) briefing, the depiction of the Gadmeer ship is already labelled a terraformer, although the team only decides it is a terraforming ship in the next scene, from the microbe samples.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "A line visible at the bottom of a photo Carter hands to Major General George S. Hammond (Don S. Davis) reads that the photograph is the property of the U.S. Airforce and warns of court marshal; it should read Air Force and court martial.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Housing the Enkarans temporarily at Stargate Command, deep underground where solar radiation would not reach them, is never considered in the episode.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "The dark side of P3X-797, whose inhabitants had twice welcomed refugees, is never explored as a place to relocate the Enkarans.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to the commentary, although this was the first episode written by Joseph Mallozzi and Paul Mullie, it was the second of theirs to air, as Window of Opportunity aired first.",
+        "source": "Stargate Wiki episode page (Production notes, citing the commentary), read 8 December 2026"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Terraforming",
+        "text": "Terraforming is the hypothetical process of changing a planet's atmosphere, temperature and surface so that Earth-like life could live there. The idea appears in science fiction and in serious proposals about Mars.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 3,
+      "scene": null,
+      "moment": "Meeting Lotan aboard the Gadmeer ship, Colonel Jack O'Neill (Richard Dean Anderson) says the Gadmeer are \"Not exactly E.T.\"",
+      "kind": "name drop",
+      "work": "E.T. the Extra-Terrestrial",
+      "creator": "Steven Spielberg",
+      "year": 1982,
+      "explainer": "E.T. the Extra-Terrestrial is the 1982 film directed by Steven Spielberg about a gentle alien stranded on Earth who befriends a boy. It was an enormous commercial success.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": []
+}

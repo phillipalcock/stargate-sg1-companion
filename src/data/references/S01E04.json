@@ -1,0 +1,105 @@
+{
+  "code": "S01E04",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Major General George S. Hammond (Don S. Davis) says there is no MALP video because the planet is dark, yet the event horizon lights the gate area well when SG-1 arrives.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "P3X-797 is implied to have fixed light and dark sides, but an Earth like atmosphere would give a twilight zone hundreds of kilometers wide, and the dark side would not hold a dense forest.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "From 10:10 to 10:24 the crane camera's shadow can be followed on the right side of the frame.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "A yellow filled injection or capsule is visible on Colonel Jack O'Neill's (Richard Dean Anderson) right arm as he prepares to fire an arrow, then gone as he gets up.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In the opening briefing O'Neill's epaulets sit above his collar; Air Force rules require them tucked underneath.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Teal'c (Christopher Judge) draws blood from a guard by inserting the sample tube before the syringe is in a blood vessel, which would break the vacuum, yet returns with a full tube.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In the widescreen version Teryl Rothery's credit is missing; in standard broadcast she is billed first.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Broca's area",
+        "text": "Broca's area is a region of the frontal lobe of the brain linked to speech production, named for the French physician Pierre Paul Broca. The episode title refers to a cultural division Broca described.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 11,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson), cured and knocking on his cell door, tells Teal'c (Christopher Judge): Lucy, I'm home.",
+      "kind": "direct quote",
+      "work": "I Love Lucy",
+      "creator": "Jess Oppenheimer (creator)",
+      "year": 1951,
+      "explainer": "An American sitcom starring Lucille Ball and Desi Arnaz, whose Ricky Ricardo character famously called out that line on coming home.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Title",
+      "moment": "The title refers to the cultural division spoken of by Pierre Paul Broca, whose name is also attached to the brain area used in speech formation.",
+      "kind": "title reference",
+      "work": "Pierre Paul Broca and Broca's area",
+      "creator": "Pierre Paul Broca",
+      "year": 1861,
+      "explainer": "Broca was a French physician and anatomist whose work on brain lesions and speech gave his name to Broca's area.",
+      "source": "Stargate Wiki episode page, Production notes"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S01E16",
+      "laterTitle": "Enigma",
+      "who": "The Tollan, led by Omoc (Tobin Bell)",
+      "note": "This comes back: watch where the Tollan are offered refuge when SG-1 returns to the Land of Light in Enigma (S01E16).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S02E08",
+      "laterTitle": "Family",
+      "who": "Drey'auc (Brook Parker) and Rya'c (Neil Denis)",
+      "note": "This comes back: watch where Teal'c (Christopher Judge) settles his family when they need a safe haven in Family (S02E08).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": null,
+      "scene": "The episode's date, given in Politics",
+      "laterCode": "S01E20",
+      "laterTitle": "Politics",
+      "who": "Senator Robert Kinsey (Ronny Cox) and SG-1",
+      "note": "This comes back: watch the events of this episode dated to March as SG-1's record is reviewed in Politics (S01E20).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": []
+}

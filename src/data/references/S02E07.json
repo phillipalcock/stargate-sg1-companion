@@ -1,0 +1,94 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Cultural references, Cast and crew, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "The address shown when dialing P5C-353 is actually the Stargate address for Abydos.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The Orion glyph is directly activated by the corresponding chevron instead of the top one.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Captain Samantha Carter (Amanda Tapping) gets stuck in the elevator on Level 22, but when Dr. Daniel Jackson (Michael Shanks) frees her, they are on Level 28.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When SG-1 return with the Virus Orb there is no sign of the FRED on the ramp and the wormhole disengages behind them. After they walk down the ramp and look back, the FRED has suddenly appeared at the top of the ramp.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When the Stargate dials P4G-881, the first chevrons show that planet's address, but the completed sequence shows Abydos' address.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When they dial the Stargate to throw the object through, Earth's point of origin has reached the top chevron, but the sound of the inner ring turning still plays in the shot of Teal'c (Christopher Judge) and Colonel Jack O'Neill (Richard Dean Anderson).",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The ultraviolet paint is visible on the wall in the shape of the organism behind O'Neill before he is pinned by the orb, well before the ultraviolet units are brought to the gate room.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Neanderthals",
+        "text": "Neanderthals were an extinct group of archaic humans who lived in Europe and Asia until about 40,000 years ago. They were close relatives of modern humans and interbred with them, leaving a small percentage of Neanderthal DNA in many people today.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 3,
+      "scene": null,
+      "moment": "Major General George S. Hammond (Don S. Davis) orders the quarantine procedure called Wildfire, sealing the base as an alien organism feeds on energy and the self-destruct counts down.",
+      "kind": "homage",
+      "work": "The Andromeda Strain",
+      "creator": "Michael Crichton",
+      "year": 1969,
+      "explainer": "The Andromeda Strain is Michael Crichton's 1969 novel, filmed in 1971, about a deadly extraterrestrial microorganism and the underground Wildfire laboratory built to study such contagions, complete with a nuclear self-destruct safeguard.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Lt. Graham Simmons works with Carter in the research lab",
+      "laterCode": "S02E16",
+      "laterTitle": "A Matter of Time",
+      "who": "Lt. Graham Simmons (Tobias Mehler)",
+      "note": "This comes back: this episode leaves Lt. Graham Simmons' (Tobias Mehler) fate unanswered. Watch for him again in A Matter of Time (S02E16).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S02E22",
+      "laterTitle": "Out of Mind",
+      "who": "Dr. Daniel Jackson (Michael Shanks) and Captain Samantha Carter (Amanda Tapping)",
+      "note": "This comes back: watch for the orb organism's story replayed through Hathor's memory recall device in the clip show Out of Mind (S02E22).",
+      "source": "Stargate Wiki Out of Mind episode page, Production notes"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Similarities to the Neon Genesis Evangelion episode Lilliputian Hitcher",
+      "reason": "The wiki documents plot similarities only, with no documented borrowing or intent, and notes Evangelion itself references The Andromeda Strain."
+    },
+    {
+      "candidate": "The title as a reference to The Police song Message in a Bottle",
+      "reason": "No title origin is documented on the wiki page."
+    }
+  ],
+  "code": "S02E07"
+}

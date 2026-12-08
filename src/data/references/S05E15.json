@@ -1,0 +1,65 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "When Osiris (Anna-Louise Plowman) first approaches Zipacna, the camera behind her shows her hood down, but a few seconds later, from a changed angle, the hood is up over her head, and she then pulls it off.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When SG-1 and SG-17 arrive, the Stargate stands in a clearing in a forested area, but when the Goa'uld land troops and assemble, the gate is in a valley.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "The DVD audio commentary for Ripple Effect reveals that Martouf was originally meant to appear in this episode, having survived Divide and Conquer, but J. R. Bourne was unavailable for filming, which led to Lantash needing a new host.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Osiris",
+        "text": "Osiris is the ancient Egyptian god of the afterlife, death and rebirth, murdered and dismembered by his brother Set in myth and restored by his wife Isis. In SG-1 the Goa'uld Osiris has taken Daniel Jackson's former girlfriend, Dr. Sarah Gardner, as host.",
+        "source": "Wikipedia"
+      },
+      {
+        "term": "The Jade Emperor",
+        "text": "The Jade Emperor is the ruler of heaven in Chinese mythology and Taoist tradition. This episode identifies the System Lord Yu with the Jade Emperor, though his first appearance, Fair Game, identified him with Yu the Great, and the episode never settles which is correct.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "The Tok'ra plan to poison the System Lords",
+      "moment": "Hearing the Tok'ra plan to strike at all the System Lords at once, Colonel Jack O'Neill (Richard Dean Anderson) tells Ren'al, \"Welcome to the dark side.\"",
+      "kind": "paraphrase",
+      "work": "Star Wars",
+      "creator": "George Lucas",
+      "year": 1977,
+      "explainer": "In the Star Wars films, the dark side of the Force is the path of the Sith, the evil counterparts of the Jedi. O'Neill borrows the phrase for the Tok'ra's unusually ruthless plan.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Revanna as an ironic reference to Ravenna, the city from which Julius Caesar gathered his troops before crossing the Rubicon",
+      "reason": "Documented in Cultural references, but it is an allusion to a real place and event, not to a work with a creator and year, so it does not fit the references schema."
+    },
+    {
+      "candidate": "Ba'al becoming the show's main enemy and the last System Lord to fall as a callback",
+      "reason": "The wiki Trivia states Ba'al's later importance in general terms but names no specific later episode, so no laterCode can be anchored."
+    }
+  ],
+  "code": "S05E15"
+}

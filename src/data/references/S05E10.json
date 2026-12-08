@@ -1,0 +1,94 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page 2001 (episode) (Notes: Trivia, Cultural references, Goofs), read 2026-12-08. The plain 2001 URL given in the task resolves to the wiki year page, not the episode."
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "The first shot of SG-1 coming through the gate is reused from the season 2 episode Touchstone: Major Samantha Carter (Amanda Tapping) and Colonel Jack O'Neill (Richard Dean Anderson) carry H&K MP5A3 submachine guns in one moment and FN P90s the next, and Dr. Daniel Jackson's hair is visibly longer.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In the briefing, Major General George S. Hammond (Don S. Davis) says that without a Dial Home Device the Tau'ri were only able to go to Abydos, but Ernest Littlefield reached Heliopolis in 1945.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Carter cuts the rope and falls into the Stargate, she is seen exiting flying backward, but in the next shot she tumbles into a forward roll instead.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "After the debriefing, while Hammond gives orders, someone can be heard coughing quietly as he speaks.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At about 9:00, as Carter and Ambassador Joseph Faxon (Christopher Cousins) leave the Stargate, the gate looks a less defined visual effect, with no dark stripes on the side and the red lights covering the whole side instead of only the front.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Episode title",
+      "moment": "The episode title itself, 2001, is an homage to Arthur C. Clarke's novel 2001: A Space Odyssey, and the story continues the arc begun in the episode 2010.",
+      "kind": "title reference",
+      "work": "2001: A Space Odyssey",
+      "creator": "Arthur C. Clarke",
+      "year": 1968,
+      "explainer": "Arthur C. Clarke's novel, developed alongside the film of the same name, follows a voyage to Jupiter after the discovery of a mysterious monolith. Clarke's Space Odyssey books even use the term StarGate for the monolith's function.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Briefing on the Aschen harvester system",
+      "moment": "Explaining how the Aschen ignited a gas giant into a second star, Major Samantha Carter (Amanda Tapping) begins, \"In fact Arthur C. Clarke posited that\" before Colonel Jack O'Neill (Richard Dean Anderson) cuts her off.",
+      "kind": "name drop",
+      "work": "2010: Odyssey Two",
+      "creator": "Arthur C. Clarke",
+      "year": 1982,
+      "explainer": "Clarke's sequel to 2001 turns Jupiter into a small star, the same feat the Aschen perform in the Volian system. The wiki notes the gas giant ignition is one of the main plot elements of the novel and is mentioned in both this episode and 2010.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Arriving on Volia",
+      "moment": "Surrounded by rural farmland on Volia, Colonel Jack O'Neill (Richard Dean Anderson) says, \"Just when you think you're not in Kansas anymore, turns out ya are.\"",
+      "kind": "paraphrase",
+      "work": "The Wizard of Oz",
+      "creator": "Victor Fleming (director)",
+      "year": 1939,
+      "explainer": "The Wizard of Oz is the film adaptation of L. Frank Baum's novel, in which Dorothy, carried from Kansas to Oz by a tornado, tells her dog, \"Toto, I've a feeling we're not in Kansas anymore.\" O'Neill turns the line around for a world that looks exactly like Kansas.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Kinsey intercepts O'Neill's limousine",
+      "moment": "Boarding O'Neill's limousine, Senator Robert Kinsey (Ronny Cox) mockingly greets him as \"Colonel Starsky\", then wonders if it was \"Colonel Hutch\" instead, reusing the aliases O'Neill and Harry Maybourne used at Kinsey's home in Chain Reaction.",
+      "kind": "name drop",
+      "work": "Starsky and Hutch",
+      "creator": "William Blinn",
+      "year": 1975,
+      "explainer": "Starsky and Hutch was an American television series that aired on ABC from 1975 to 1979, following two California police detectives, David Starsky and Kenneth Hutchinson, and their red Ford Torino.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "The sequel novel Stargate SG-1: Relativity as a callback",
+      "reason": "The wiki page documents the novel following up this episode, but callbacks require a later episode code, and a tie in novel is not an episode."
+    },
+    {
+      "candidate": "The Volian newspaper cipher as a HAL 9000 and IBM reference",
+      "reason": "The wiki itself says the letter shift echoing HAL and IBM was accidental, so it is not a deliberate reference and does not ship."
+    }
+  ],
+  "code": "S05E10"
+}

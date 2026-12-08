@@ -1,0 +1,63 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes in the K'tau temple were filmed in the Christ Redeemer Church in Surrey, British Columbia.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "A star's fusion reactions happen only in its core, and the layers above it do not mix, so a rocket payload could never reach the core and join the fusion reaction: it would burn up long before even reaching the surface, and light from the core takes thousands of years to work its way out.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When the rocket explodes, the blast is seen and heard at the same time, even though the rocket was a good distance from the gate and the sound should have arrived later.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The Asgard say they cannot prevent a natural disaster on K'tau without breaking their treaty with the Goa'uld, but the disaster was caused by SG-1 bypassing the Stargate's safety protocols, so it was not natural. The page notes the Asgard may have believed any intervention would be treated as a violation, though this is never stated outright.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "On the DVD commentary, director Martin Wood said he wanted SG-1 to fail to solve the problem, with no Asgard intervention, to show that the team is not perfect.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Freyr",
+        "text": "In Norse mythology, Freyr is a god of the Vanir associated with sunshine, good weather and fertility, and the K'tau worship him as their god of sun and rain. The Asgard took the names and roles of Norse gods on the worlds they protected.",
+        "source": "Wikipedia"
+      },
+      {
+        "term": "Ragnarok",
+        "text": "In Norse mythology, Ragnarok is the prophesied end of the world, a series of disasters and a great battle in which many gods die before the world is renewed. Freyr's hologram tells the K'tau to prepare for it.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S09E13",
+      "laterTitle": "Ripple Effect",
+      "who": "Lt. Colonel Samantha Carter (Amanda Tapping) of an alternate reality",
+      "note": "This comes back: in Ripple Effect (S09E13), a Samantha Carter from an alternate reality refers to the events on K'tau, showing they happened in her reality too.",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [],
+  "code": "S05E05"
+}

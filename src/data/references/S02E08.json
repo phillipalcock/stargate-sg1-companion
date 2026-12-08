@@ -1,0 +1,72 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cast and crew, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes around the Stargate on Chulak were shot at the Reclaimed Gravel Pit of the Lower Seymour Conservation Reserve.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When Teal'c (Christopher Judge) fires the Zat'nik'tel at Rya'c, the weapon is closed.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At the start of the episode, the IDC is received before the wormhole is formed.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Electroconvulsive therapy",
+        "text": "Electroconvulsive therapy is a real medical procedure in which a brief electrical stimulus is used to induce a controlled seizure, mainly to treat severe depression and some other mental illnesses. It is performed under general anaesthesia by medical teams.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S03E20",
+      "laterTitle": "Maternal Instinct",
+      "who": "Bra'tac (Tony Amendola), bringing news to Stargate Command",
+      "note": "This comes back: Bra'tac (Tony Amendola) brings word here that Apophis is alive. Watch for him carrying the same kind of news again in Maternal Instinct (S03E20).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 18,
+      "scene": null,
+      "laterCode": "S05E02",
+      "laterTitle": "Threshold",
+      "who": "Drey'auc (Brook Parker), in flashbacks",
+      "note": "This comes back: this is Drey'auc's (Brook Parker) last appearance in the story's present day. Watch for her in flashbacks in Threshold (S05E02).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 18,
+      "scene": null,
+      "laterCode": "S06E01",
+      "laterTitle": "Redemption",
+      "who": "Rya'c (Neil Denis)",
+      "note": "This comes back: Rya'c (Neil Denis) is sent to safety in the Land of Light here. Watch for his return in Redemption (S06E01).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Drey'auc being recast from Salli Richardson to Brook Parker",
+      "reason": "A casting change documented in Cast and crew, not a story callback or an outside reference."
+    }
+  ],
+  "code": "S02E08"
+}

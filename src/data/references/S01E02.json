@@ -1,0 +1,54 @@
+{
+  "code": "S01E02",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "The clock changes time, sometimes going backwards, as Major Charles Kawalsky's (Jay Acovone) surgery progresses.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Teal'c's (Christopher Judge) Jaffa mark faces up when Colonel Martin Kennedy (Alan Rachins) first questions him, then upside down when Kennedy checks his symbiote pouch.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Dr. William Warner (Kevin McNulty) orders an MRI, but the machine used is a CAT scan.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "After the first Jaffa attack, the gate shut off sound is heard but the blue light behind the gate remains.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At the end, when Kawalsky dials the gate, the activation sound is heard before the wormhole is active; the gate activates only as he enters the Embarkation room.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "The syndication airing of this episode is the first to use the opening credits with the main cast.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Episode title The Enemy Within, dual origin",
+      "reason": "The wiki only theorizes two sources for the title, the Goa'uld inside Kawalsky and the intelligence threat to the SGC, so it does not ship as a title reference."
+    },
+    {
+      "candidate": "The Wizard of Oz, listed in Appearances as mentioned",
+      "reason": "Listed as mentioned with no documented moment in the Notes, so it is not shipped as a reference."
+    }
+  ]
+}

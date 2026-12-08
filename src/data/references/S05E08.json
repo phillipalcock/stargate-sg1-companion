@@ -1,0 +1,94 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Lt. Tolinev's surname is in the incorrect masculine form: as a woman it should be Tolineva. The page notes the actors sometimes swallow the ending, and the Russian, Spanish and German dubs corrected it.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Vallarin is the only member of the Russian team with a non authentic surname.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Neither Dr. Daniel Jackson (Michael Shanks) nor Major Samantha Carter (Amanda Tapping) is sure whether Marduk was a Goa'uld, despite hearing about him from Kendra in Thor's Hammer.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "After taking over Vallarin, Marduk retrieves a Kara kesh with a personal shield, yet the ziggurat had been abandoned for centuries and Teal'c knew nothing of Apophis' personal shield technology, so the technology either stayed very secret or did not exist when Marduk was buried.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "Won the Leo Award for Best Production Design in a Dramatic Series (Richard Hudolin, Bridget McGuire, Brentan Harron, Ivana Vasak, Doug McLean, Mark Davidson and Robert Davidson).",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Marduk",
+        "text": "Marduk was the chief god of Babylon in Mesopotamian religion, patron deity of the city and a central figure in the creation epic Enuma Elish. In this episode a Goa'uld took his name and was sealed in a tomb on P2X-338.",
+        "source": "Wikipedia"
+      },
+      {
+        "term": "Tiamat",
+        "text": "Tiamat is a primordial goddess of the sea in Babylonian mythology, defeated by Marduk in the Enuma Elish. The Eye of Tiamat sought in this episode is named for her.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 2,
+      "scene": null,
+      "moment": "Marduk was sealed inside a sarcophagus with a carnivorous creature by his own priests, to be eaten alive over and over as the sarcophagus kept him alive.",
+      "kind": "homage",
+      "work": "The Mummy",
+      "creator": "Stephen Sommers (director)",
+      "year": 1999,
+      "explainer": "The Mummy is an adventure film in which the priest Imhotep is buried alive with flesh eating scarab beetles as a punishment. The wiki notes that sealing someone in with a creature was first seen in that film.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 6,
+      "scene": null,
+      "moment": "The Russian officer at the debriefing, played by Garry Chalk and credited only as Russian Officer, is Colonel Chekov, a name given as an homage to Pavel Chekov of Star Trek.",
+      "kind": "name drop",
+      "work": "Star Trek",
+      "creator": "Gene Roddenberry",
+      "year": 1966,
+      "explainer": "Star Trek is the science fiction television series created by Gene Roddenberry, first broadcast in 1966. Pavel Chekov, played by Walter Koenig, was the Enterprise's young Russian navigator, the counterpart this Russian officer's name salutes.",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 3,
+      "scene": null,
+      "laterCode": "S06E22",
+      "laterTitle": "Full Circle",
+      "who": "Dr. Daniel Jackson (Michael Shanks)",
+      "note": "This comes back: in Full Circle (S06E22), Daniel Jackson names the Eye of Tiamat, buried here under the collapsed tomb, as one of the Eyes powering Anubis' new super weapon.",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 6,
+      "scene": null,
+      "laterCode": "S05E14",
+      "laterTitle": "48 Hours",
+      "who": "Colonel Chekov (Garry Chalk)",
+      "note": "This comes back: the Russian officer returns in 48 Hours (S05E14), where his name, Chekov, is revealed for the first time.",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [],
+  "code": "S05E08"
+}

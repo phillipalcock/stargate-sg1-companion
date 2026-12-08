@@ -1,0 +1,77 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "As is common in film and television, sound is heard in space and other airless environments: ship noises, footsteps, the bomb and the tools used on it, and falling rocks. The page notes the bomb's beeping is mainly for the audience, though it could possibly be broadcast over the radio to the team.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "SG-1 and their bomb reach Selmak's Tel'tak by a dusty path, but when they enter the ship their shoes are clean and there are no dusty boot prints on the floor.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Teal'c returns to the ship with Colonel Jack O'Neill (Richard Dean Anderson) after planting the bomb, and on several other occasions, gaps can be seen between Teal'c's helmet and his suit.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "An asteroid that large and massive, that close to Earth, would easily be visible to the naked eye, and its gravity would disrupt the tides.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The asteroid is assumed to leave the solar system forever, but after passing that close, Earth's gravity and that of other bodies would interact with it and could change its orbit, leaving it in the solar system as a future danger.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "1912 Anubis",
+        "text": "1912 Anubis is a real asteroid, discovered in 1960 by a Dutch astronomer. SG-1 believe the asteroid in this episode was sent by the Goa'uld Anubis, which makes the real asteroid's name a coincidence the production noted.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "As Major Samantha Carter (Amanda Tapping) explains the asteroid's path, Colonel Jack O'Neill (Richard Dean Anderson) quips, \"I've seen this movie, it hits Paris.\"",
+      "kind": "homage",
+      "work": "Armageddon",
+      "creator": "Michael Bay (director)",
+      "year": 1998,
+      "explainer": "Armageddon is a disaster film in which a team lands on an asteroid heading for Earth and plants a nuclear bomb on it, and a fragment of the asteroid strikes Paris. O'Neill keeps returning to the comparison as SG-1 live out the same plot.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 1,
+      "scene": null,
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Fred, in Joe Spencer's barber shop",
+      "note": "This comes back: the same joke about seeing a movie where the meteor hits Paris is made again in Citizen Joe (S08E15), by Fred in Joe Spencer's barber shop.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The space suits reused from the film Deep Impact",
+      "reason": "Documented in Production notes as a prop reuse, but it fits none of the schema production categories and is not a reference made inside the episode."
+    },
+    {
+      "candidate": "The nuclear warhead prop later reused as the Mark IX warhead",
+      "reason": "Documented in Production notes as a prop reuse in later episodes, but no specific later episode is named, so no callback can be anchored."
+    }
+  ],
+  "code": "S05E17"
+}

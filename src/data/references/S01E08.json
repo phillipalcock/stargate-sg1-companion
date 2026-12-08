@@ -1,0 +1,67 @@
+{
+  "code": "S01E08",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "No MALP appears until much later, although SGC rules say a MALP goes to every unexplored planet first; one is needed later to talk to the rapidly aging Colonel Jack O'Neill (Richard Dean Anderson).",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The Stargate is active only a fraction of a second, yet SG-1 is shown coming through side by side, although travel takes moments and the gate should not shut with matter in the wormhole.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Pelops",
+        "text": "In Greek myth Pelops was a king of Pisa in the Peloponnese, the region named for him, and grandfather of Agamemnon and Menelaus. The episode treats a Goa'uld using his name as the Argosians' god.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Title",
+      "moment": "The title quotes Macbeth: Out, out, brief candle, and also fits the Argosians' brief lives.",
+      "kind": "title reference",
+      "work": "Macbeth",
+      "creator": "William Shakespeare",
+      "year": 1606,
+      "explainer": "A Shakespeare tragedy about the Scottish king Macbeth, whose Act 5 speech calls life a brief candle and a walking shadow.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "O'Neill, on eating Argosian food",
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) jokes, in effect: have an apple, what could happen, a reference to Adam and Eve eating the forbidden fruit and being expelled from Paradise.",
+      "kind": "paraphrase",
+      "work": "Adam and Eve (Genesis)",
+      "creator": "Traditional biblical text",
+      "year": null,
+      "explainer": "The Genesis story of the first humans, who eat the forbidden fruit in Eden and are expelled from Paradise.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Argos after the nanites, reported in Politics",
+      "laterCode": "S01E20",
+      "laterTitle": "Politics",
+      "who": "SG-2 and Senator Robert Kinsey (Ronny Cox)",
+      "note": "This comes back: watch what SG-2 reports about the Argosians when this mission is reviewed in Politics (S01E20).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "rejected": []
+}

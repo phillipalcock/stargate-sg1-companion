@@ -1,0 +1,125 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Wormhole X-Treme! (episode) (Notes: Trivia, Production notes, Cultural references), read 2026-12-08. The plain Wormhole X-Treme! URL given in the task resolves to the wiki article about the in universe television series, not the episode."
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scene where Martin Lloyd and Colonel Jack O'Neill (Richard Dean Anderson) hide from the men in black on an unused sound stage was filmed on the partially built hallway sets of Anubis' Ha'tak, built for Revelations and Descent.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "This episode originally aired one day after the previous episode, Desperate Measures, an unusually tight scheduling for the series.",
+        "source": "Stargate Wiki episode page, Production notes"
+      },
+      {
+        "text": "The episode is the landmark 100th episode of Stargate SG-1, and was produced as a special laden with in jokes and cameo appearances.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "The Wormhole X-Treme! studio, a producer celebrating a Cable Ace Award",
+      "moment": "A producer boasts about winning a Cable Ace Award and walks out exclaiming, \"Make it go!\", a twist on Captain Jean-Luc Picard's catchphrase \"Make it so!\"",
+      "kind": "paraphrase",
+      "work": "Star Trek: The Next Generation",
+      "creator": "Gene Roddenberry",
+      "year": 1987,
+      "explainer": "Star Trek: The Next Generation followed Captain Jean-Luc Picard, played by Patrick Stewart, and the crew of the Enterprise D. Picard's command catchphrase was \"Make it so.\"",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Tanner and his men escape",
+      "moment": "Near the end, Peter Tanner and his men beam themselves aboard their spaceship in a manner identical to the original series of Star Trek.",
+      "kind": "visual gag",
+      "work": "Star Trek",
+      "creator": "Gene Roddenberry",
+      "year": 1966,
+      "explainer": "The original Star Trek made the transporter beam up, with its shimmering column of light, one of the most imitated effects in science fiction television. This episode copies the effect exactly for Tanner's escape.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Carter pulls up a production file",
+      "moment": "The file Major Samantha Carter (Amanda Tapping) pulls up names the Wormhole X-Treme! production assistant as Steve Austin.",
+      "kind": "name drop",
+      "work": "The Six Million Dollar Man",
+      "creator": "Based on Cyborg by Martin Caidin",
+      "year": 1974,
+      "explainer": "The Six Million Dollar Man starred Lee Majors as Steve Austin, a former astronaut rebuilt with bionic implants after a crash. The name on the production file is a quiet salute to him.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "The episode as a whole",
+      "moment": "The premise, a real secret crew and their television counterparts, was inspired by the film Galaxy Quest, according to the producers.",
+      "kind": "homage",
+      "work": "Galaxy Quest",
+      "creator": "Dean Parisot (director)",
+      "year": 1999,
+      "explainer": "Galaxy Quest is a comedy in which the washed up cast of a cancelled space television series are abducted by aliens who believe their show was real. This episode runs the same joke in reverse, with a fictional show built on a real secret program.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "The Alien Princess scene",
+      "moment": "The Alien Princess begins a line, \"It's been many bleems...\", using bleems as a unit of time.",
+      "kind": "name drop",
+      "work": "Mork and Mindy",
+      "creator": "Garry Marshall",
+      "year": 1978,
+      "explainer": "Mork and Mindy was an ABC sitcom that aired from 1978, starring Robin Williams as Mork, an alien from the planet Ork, and Pam Dawber as Mindy. Bleems were a unit of time in Mork's world.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Joe Spencer and SG-1",
+      "note": "This comes back: Citizen Joe (S08E15) revisits Wormhole X-Treme! and reveals how the series fared after its launch.",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S10E06",
+      "laterTitle": "200",
+      "who": "Martin Lloyd (Willie Garson) and SG-1",
+      "note": "This comes back: in 200 (S10E06), Martin Lloyd returns, now writing a Wormhole X-Treme! television film, and SG-1 are pulled back into his world.",
+      "source": "Stargate Wiki episode page, Production notes"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Poochinski, the talking dog detective show O'Neill names",
+      "reason": "The wiki documents the real unaired pilot but does not name its creator, so the reference cannot be completed without inventing a credit."
+    },
+    {
+      "candidate": "Yolanda Reese asking why an out of phase person does not fall through the floor as a reference to Crystal Skull and Star Trek: The Next Generation, The Next Phase",
+      "reason": "The wiki says this is most probably a reference, which is theorizing, so it does not ship as a documented reference."
+    },
+    {
+      "candidate": "Similarities to The X-Files episode Hollywood A.D. and the Supernatural episodes The French Mistake and Hollywood Babylon",
+      "reason": "The wiki notes similarities only; it does not document them as references made by this episode, and the Supernatural episodes also came later."
+    },
+    {
+      "candidate": "The many SG-1 crew cameos and in jokes, including the three shots disintegrates exchange and Grell having no lines",
+      "reason": "Documented in Production notes as self referential jokes about SG-1 itself rather than references to outside works, and they fit none of the schema production categories."
+    }
+  ],
+  "code": "S05E12"
+}

@@ -1,0 +1,82 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "After Apophis' mothership self-destructs, Selmak cuts the sublight engines and transfers power to the shields, and the Ha'tak is shown slowing to a stop. In space the ship should have kept its momentum, since objects stay in motion until an outside force acts on them.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Selmak explains that the hyperdrive is too damaged to repair, Dr. Daniel Jackson (Michael Shanks) leans on the bridge prop and that part of it wobbles with an audible clunk.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In Apophis' death scene, Replicators walk on his personal shield, yet the shield had previously been established to let slow moving things pass through, so the Replicators should have been able to pass through and reach him.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The hole in Teal'c's shirt does not match the spot where he was shot in the previous episode, Exodus.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "Nominated for a Gemini Award for Best Visual Effects (James Tichenor, Tom Brydon, Doug Campbell, Michelle Comens, Shannon Gurney, Brian Harder, Craig Van Den Biggelaar, Bruce Woloshyn and Kyle Yoneda).",
+        "source": "Stargate Wiki episode page, Awards"
+      },
+      {
+        "text": "Nominated for a Primetime Emmy Award for Outstanding Special Visual Effects for a Series (James Tichenor, Michelle Comens, Shannon Gurney, Bruce Woloshyn, Tom Brydon, Doug Campbell, Kyle Yoneda, Greg Hansen and Brian Harder).",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Supernova",
+        "text": "A supernova is the explosion of a massive star at the end of its life, briefly releasing enormous amounts of energy and light. SG-1's plan in Exodus uses a star going supernova as a weapon and a slingshot.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 19,
+      "scene": null,
+      "moment": "Replicators eat their way through the crate they are contained in, dissolving the symbol of Apophis on it in the process.",
+      "kind": "homage",
+      "work": "Raiders of the Lost Ark",
+      "creator": "Steven Spielberg (director)",
+      "year": 1981,
+      "explainer": "The first Indiana Jones film, in which the Ark of the Covenant is crated up by the Nazis. In the film the Ark burns the Nazi emblem off its crate, the beat this scene echoes.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 1,
+      "scene": null,
+      "laterCode": "S06E12",
+      "laterTitle": "Unnatural Selection",
+      "who": "SG-1",
+      "note": "This comes back: the Replicator patrol ship type that attacks Apophis here is seen again when SG-1 meet the Replicators in Unnatural Selection (S06E12).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Apophis (Peter Williams) returning in later episodes",
+      "reason": "The wiki page says the actor returns in several later episodes in flashbacks, hallucinations and alternate timelines, but it does not name the episodes, so no specific laterCode can be anchored."
+    },
+    {
+      "candidate": "Ring transporter point of view shot production note",
+      "reason": "Documented in Production notes, but it is a general production note and fits none of the schema production categories."
+    }
+  ],
+  "code": "S05E01"
+}

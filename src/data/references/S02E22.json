@@ -1,0 +1,87 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page for Out of Mind (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "While Colonel Jack O'Neill (Richard Dean Anderson) and Dr. Daniel Jackson (Michael Shanks) could not speak for a while after being thawed, Captain Samantha Carter (Amanda Tapping) was able to speak straight away. The wiki suggests this may be due to the Naquadah in her blood.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At the very beginning, people touch O'Neill's container without any hand protection. Their hands would have been instantly frozen if the container held cryogenic fluid.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "O'Neill knocks out Carter's guard, who is O'Neill's size, and tells Carter to wear the guard's clothes. She is next seen wearing clothes that are form fitting for her much smaller body.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Carter comes out of the cryogenic storage device, Trofsky addresses her as doctor instead of captain. The wiki notes this may be because Trofsky is unaware of military customs, but it should start to make Carter suspicious.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "The episode is a clip show, largely composed of clips from ten previous episodes: The Nox, The Torment of Tantalus, Hathor, Within the Serpent's Grasp, The Serpent's Lair, Thor's Chariot, Message in a Bottle, Secrets, The Fifth Race and Serpent's Song. It is the series' second clip show, after the Season 1 episode Politics.",
+        "source": "Stargate Wiki episode page, Production notes"
+      },
+      {
+        "text": "The episode marks the first appearance of a CGI Goa'uld symbiote.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "homeMedia": [
+      {
+        "text": "The Region 2 DVD boxset lists this episode as Out of Hand.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "explainers": [
+      {
+        "term": "Ra and Apophis",
+        "text": "In Egyptian mythology, Ra is the god of the sun, while Apophis, also called Apep, is a serpent associated with darkness and chaos who tries to stop Ra's nightly journey. The wiki's trivia uses the pairing to explain why Serpent Guards and Horus Guards serving together is so unusual.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 4,
+      "scene": null,
+      "moment": "Hathor (Suanne Braun) demands to know how to contact the Asgard, and Colonel Jack O'Neill (Richard Dean Anderson) answers, 'Try Roswell. Little place in New Mexico.'",
+      "kind": "name drop",
+      "work": "Roswell incident",
+      "creator": "Contemporary press reports",
+      "year": 1947,
+      "explainer": "In 1947 the US military announced it had recovered a flying disc near Roswell, New Mexico, then said it was a weather balloon. The incident became the most famous UFO story in the world, and O'Neill's deadpan answer treats the Asgard as the little grey aliens of Roswell lore.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S09E13",
+      "laterTitle": "Ripple Effect",
+      "who": "Lt. Colonel Cameron Mitchell (Ben Browder) from an alternate reality",
+      "note": "This comes back: watch for an alternate reality Cameron Mitchell (Ben Browder) referencing this episode in Ripple Effect (S09E13), a sign these events happened in his reality too.",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "O'Neill's damn cost cutter line about the fake SGC as a documented joke",
+      "reason": "The wiki says the line was likely inserted by the writers as a joke about clip shows; that is the wiki's own interpretation, flagged as likely, so it is not shipped as fact."
+    },
+    {
+      "candidate": "The Wizard of Oz listed in the episode's Appearances miscellanea",
+      "reason": "The appearances list records The Wizard of Oz as mentioned, but the Notes region documents no moment for it in this episode, so no verified reference note could be written."
+    }
+  ],
+  "code": "S02E22"
+}

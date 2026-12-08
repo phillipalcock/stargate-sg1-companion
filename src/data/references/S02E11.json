@@ -1,0 +1,60 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page for The Tok'ra, Part 1 (Notes: Trivia, Production notes, Cultural references, Cast and crew, Goofs), read 2026-12-08",
+    "The task URL for this episode is a disambiguation page; the Part 1 page was read instead"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The exterior scenes on P34-353J were filmed at the Richmond Sand Dunes.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Captain Samantha Carter (Amanda Tapping) compares having Jolinar's memories in her head to schizophrenia. The wiki notes that having more than one person in one's head describes dissociative identity disorder, a distinct and unrelated condition; schizophrenia mainly involves delusion, hallucination and paranoia.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The reflection of a black backdrop, a camera and its operator appear in Colonel Jack O'Neill's (Richard Dean Anderson) sunglasses when the team first speak with the Tok'ra in the desert.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "This episode features new CGI for the transportation rings. Before this episode, footage from the original Stargate film was used for ring sequences.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "Arriving on the Tok'ra planet, Colonel Jack O'Neill (Richard Dean Anderson) says, 'Where's that Yellow Brick Road when you need it, eh Dorothy?'",
+      "kind": "direct quote",
+      "work": "The Wizard of Oz",
+      "creator": "L. Frank Baum",
+      "year": 1900,
+      "explainer": "The Wizard of Oz began as L. Frank Baum's 1900 children's novel The Wonderful Wizard of Oz, in which Dorothy follows the Yellow Brick Road through Oz. The 1939 film version made the road and Dorothy's journey famous worldwide.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Faust listed as mentioned in the Appearances table",
+      "reason": "The Notes do not document the context of the mention, so no verified moment could be written for it."
+    },
+    {
+      "candidate": "Sarah Douglas (Garshaw of Belote) being known for Superman II",
+      "reason": "A cast and crew note about the actor, not a reference made by the episode itself."
+    }
+  ],
+  "code": "S02E11"
+}

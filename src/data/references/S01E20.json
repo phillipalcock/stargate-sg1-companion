@@ -1,0 +1,47 @@
+{
+  "code": "S01E20",
+  "checked": true,
+  "sourcesChecked": [
+    "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Daniel, on stopping an invasion",
+      "moment": "Dr. Daniel Jackson (Michael Shanks) sarcastically suggests thwarting the invasion by uploading a computer virus into Apophis' mothership, likely a reference to Independence Day.",
+      "kind": "paraphrase",
+      "work": "Independence Day",
+      "creator": "Roland Emmerich",
+      "year": 1996,
+      "explainer": "Emmerich and Dean Devlin's invasion film, in which a computer virus is uploaded to the alien mothership; the pair also made the Stargate film.",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    },
+    {
+      "para": null,
+      "scene": "Opening, O'Neill on Daniel's story",
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) jokes: And you were there, and you were there, and there's no place like home, a reference to The Wizard of Oz.",
+      "kind": "direct quote",
+      "work": "The Wizard of Oz",
+      "creator": "Victor Fleming (director)",
+      "year": 1939,
+      "explainer": "The film ends with Dorothy back home recounting who was there, and with the line that there is no place like home.",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "All clip show excerpts as callbacks",
+      "reason": "Politics is a clip show built from earlier episodes, including Children of the Gods, The Broca Divide, Brief Candle and Fire and Water material and a shot from the 1994 film. Those are backward reuses of earlier episodes from this episode, so they are not later callbacks shipped on this file. The callbacks those episodes earn from Politics are recorded on their own files."
+    }
+  ]
+}

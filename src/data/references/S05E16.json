@@ -1,0 +1,51 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S06E06",
+      "laterTitle": "Abyss",
+      "who": "Ba'al (Cliff Simon)",
+      "note": "This comes back: Ba'al, who chairs the vote on Anubis here, is next seen in Abyss (S06E06), the start of a long run as one of SG-1's defining enemies.",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 8,
+      "scene": null,
+      "laterCode": "S10E06",
+      "laterTitle": "200",
+      "who": "Martin Lloyd (Willie Garson) and SG-1",
+      "note": "This comes back: the Tel'tak crash from this episode is reused as footage for the Wizard of Oz sequence in 200 (S10E06).",
+      "source": "Stargate Wiki episode page, Production notes"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Daniel Jackson's seat belts joke as a Star Trek reference",
+      "reason": "The wiki says the comment could be a reference to the running fan joke about Star Trek ships having no seat belts. Could be is theorizing, so it does not ship."
+    },
+    {
+      "candidate": "Svarog being killed during his attack on Latona in The Sentinel",
+      "reason": "The wiki says Svarog was probably killed there. Probably is not documented fact, so no callback ships."
+    },
+    {
+      "candidate": "The theory that the System Lords eating symbiotes is a population control measure",
+      "reason": "The wiki presents it only as a possibility raised on the page, not as a documented fact."
+    }
+  ],
+  "code": "S05E16"
+}

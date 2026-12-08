@@ -1,0 +1,67 @@
+{
+  "code": "S04E14",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cast and crew, Goofs; the page lists no Cultural references section for this episode), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "On the DVDs of this episode there is an effects error at the 37:07 mark: for two seconds, as the Tel'tak cuts into the matter stream of the transportation rings, undetailed 3D models of Heru'ur's Ha'tak and the Tel'tak are clearly visible, as if the sequence had not been processed beyond its animatic for those 48 frames.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Right after Jacob Carter (Carmen Argenziano) says, \"Don't touch it anywhere but inside the opening,\" Dr. Daniel Jackson (Michael Shanks) can be seen touching the outside of the mine with his notebook as he slides underneath it, at about 23:50.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "In Tangent, Jacob Carter said he had to uncloak his ship to transport Major Samantha Carter (Amanda Tapping) and Dr. Daniel Jackson (Michael Shanks) aboard, but in this episode he deploys the Tobin mine from the same ship while cloaked.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to the audio commentary, the script for this episode was much larger in scale initially but had to be cut back for budget reasons.",
+        "source": "Stargate Wiki episode page (Production notes, citing the audio commentary), read 8 December 2026"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Phoenicians",
+        "text": "The Phoenicians were an ancient Semitic people of the eastern Mediterranean coast, famed as sailors and traders. Their alphabet, spread through their trading networks, is an ancestor of the Greek and Latin alphabets.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S05E02",
+      "laterTitle": "Threshold",
+      "who": "Bra'tac (Tony Amendola)",
+      "note": "This comes back: Terok (Paul Koslo) tells the captive Teal'c (Christopher Judge) that Bra'tac was captured and tortured to death, a claim Teal'c refuses to believe, so watch for Bra'tac's next appearance in Threshold (S05E02).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Major Samantha Carter's (Amanda Tapping) line \"It's all Phoenician to me\" as a play on the idiom \"It's all Greek to me\"",
+      "reason": "The wiki page has no Cultural references section and does not document the line as a reference, so it cannot be verified from the source read."
+    },
+    {
+      "candidate": "Dead Serpent Guards seen aboard Apophis' mothership in Enemies as a callback",
+      "reason": "The wiki notes it while marking this episode as the Serpent Guards' final chronological appearance; background corpses of a guard type are not a callback moment for this episode."
+    },
+    {
+      "candidate": "The planet name Tichenor, named for visual effects producer James Tichenor",
+      "reason": "That is a production naming note from Production notes, not a reference made within the episode's story."
+    }
+  ]
+}

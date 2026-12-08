@@ -1,0 +1,99 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "At around the 7:00 mark, O'Neill tears the first sheet of paper from the clipboard and puts the clipboard on the table. A drawing identical to the one he was just making is clearly visible on the second sheet, likely because multiple copies were printed for multiple takes.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [
+      {
+        "text": "In the Australian and Region 2 releases of the DVD box set, this episode is switched with A Matter of Time. The same order is used on the Australian streaming service Stan and the US streaming releases on Hulu and Amazon Prime Video.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "explainers": [
+      {
+        "term": "Ten percent of the brain myth",
+        "text": "The claim that humans use only ten percent of their brains is an urban legend. Brain imaging shows that virtually all parts of the brain are active over a day, and no large unused portions exist.",
+        "source": "Wikipedia"
+      },
+      {
+        "term": "Latin",
+        "text": "Latin is the classical language of ancient Rome and the Roman Empire. It is the ancestor of the Romance languages and remained the written language of European scholarship, law and the Church for centuries after Rome fell.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S07E21",
+      "laterTitle": "Lost City",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson)",
+      "note": "This comes back: a second Repository of Knowledge is found years later. Watch what happens when Colonel Jack O'Neill (Richard Dean Anderson) meets it in Lost City (S07E21).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S08E02",
+      "laterTitle": "New Order Part 2",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson) and Thor",
+      "note": "This comes back: after the second download in Lost City, watch for Thor's part in O'Neill's recovery in New Order Part 2 (S08E02).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 12,
+      "scene": null,
+      "laterCode": "S10E20",
+      "laterTitle": "Unending",
+      "who": "Thor, speaking with Lt. Colonel Samantha Carter (Amanda Tapping)",
+      "note": "This comes back: the Asgard tell O'Neill here that his race has taken the first steps toward becoming the Fifth Race. Watch Thor return to that subject in Unending (S10E20).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 12,
+      "scene": null,
+      "laterCode": "S02E22",
+      "laterTitle": "Out of Mind",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson)",
+      "note": "This comes back: watch for O'Neill's meeting with the Asgard replayed through Hathor's memory recall device in the clip show Out of Mind (S02E22).",
+      "source": "Stargate Wiki Out of Mind episode page, Production notes"
+    },
+    {
+      "para": null,
+      "scene": "Whole episode",
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Joe Spencer, a barber in Indiana, lives this mission through the Ancient communication stones",
+      "note": "This comes back: watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.",
+      "source": "Stargate Wiki, Citizen Joe episode page (clip list), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Archive footage from this episode appearing in all following clip shows of the series",
+      "reason": "Documented in Production notes, but no specific later episode is named, so no verified laterCode could be assigned."
+    },
+    {
+      "candidate": "The Repository responding to O'Neill because of the Ancient Technology Activation gene, as revealed in the Stargate Atlantis episode Rising",
+      "reason": "The wiki presents the gene explanation as a possibility, not an established fact, and the later episode is outside the SG-1 export."
+    },
+    {
+      "candidate": "O'Neill's use of sitting duck as a callback to Bane",
+      "reason": "The wiki says the line could be a callback to Ally's explanation in Bane; it is a backward, theorized link, not a documented later callback from this episode."
+    }
+  ],
+  "code": "S02E15"
+}

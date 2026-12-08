@@ -1,0 +1,68 @@
+{
+  "code": "S01E10",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Ernest Littlefield (Keene Curtis) goes through in a deep sea diving suit with an air hose; a Stargate holds matter until it is whole, so he should never have reintegrated and would have died in the wormhole.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "After rocks fall in front of the Stargate, Colonel Jack O'Neill (Richard Dean Anderson) steps on one and it gives like a featherweight prop.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Dr. Daniel Jackson (Michael Shanks) says electrons determine an element; protons do, although in neutral atoms the counts match.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Ernest's notebook calls the meeting place like a United Nations, a name whose charter dates to 1945, the year he travelled, which makes the timing tight.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Tantalus",
+        "text": "In Greek myth Tantalus was punished by standing in water he could not drink, under fruit he could not reach, which gives English the word tantalize. The title matches Daniel Jackson's unreachable book of knowledge.",
+        "source": "Wikipedia"
+      },
+      {
+        "term": "Elements",
+        "text": "The Heliopolis display uses 146 basic elements as a universal language. An element is defined by the number of protons in its atoms, and the known periodic table held far fewer than 146 in Ernest's time.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Title",
+      "moment": "The title refers to the Greek myth of Tantalus, who could never reach what he grasped for, as Dr. Daniel Jackson (Michael Shanks) is tantalized by the meaning of life material he cannot take home.",
+      "kind": "title reference",
+      "work": "Tantalus (Greek myth)",
+      "creator": "Ancient Greek mythology",
+      "year": null,
+      "explainer": "The myth of Tantalus, punished with food and water forever out of reach, origin of the word tantalize.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Catherine Langford on President Franklin D. Roosevelt as curious, as a treasure hunting reference",
+      "reason": "The wiki says this could be a reference, which is not firm enough to ship."
+    },
+    {
+      "candidate": "Lt. Aiden Ford citing the lightning powered gate in Stargate Atlantis, The Eye",
+      "reason": "A spin off callback documented in Trivia, but its Atlantis episode code is not in this repo's SG-1 export, so it is not shipped."
+    }
+  ]
+}

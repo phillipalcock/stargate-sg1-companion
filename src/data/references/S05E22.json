@@ -1,0 +1,61 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cast and crew, Goofs, Awards), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "As Teal'c (Christopher Judge) and Colonel Jack O'Neill (Richard Dean Anderson) arrive at the shield generator room door, the Carter hologram is meant to appear behind them. To save money, Amanda Tapping (Major Samantha Carter) walked into the shot while the appearance sound effect played off camera. On the widescreen edition, she can clearly be seen crouching in the corner as the two approach the door.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Freyr comes through the Stargate, Major Samantha Carter (Amanda Tapping) immediately recognizes him before he says anything. Other episodes state that the only way to tell the Asgard apart is by their voice. The page notes it is possible she recognized him by his slightly different color.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "The episode audio commentary explains that Heimdall was fully computer animated, because the Asgard puppet was needed for Thor. Teryl Rothery (Dr. Janet Fraiser) voiced Heimdall on set wearing a T-shirt with an Asgard image on it, and the commentary notes the distraction this caused: Richard Dean Anderson, Amanda Tapping and Christopher Judge had to deliver their lines to a blinking light on Rothery's chest.",
+        "source": "Stargate Wiki episode page, Cast and crew"
+      }
+    ],
+    "broadcast": [
+      {
+        "text": "This was the last original episode of Stargate SG-1 to air on Showtime. Season Six and beyond aired on the Sci-Fi Channel.",
+        "source": "Stargate Wiki episode page, Production notes"
+      },
+      {
+        "text": "The episode broke the series tradition of ending the season on the cliffhanger of a two-parter, and the production notes say the final lines of the episode carry a meta-reference to that break.",
+        "source": "Stargate Wiki episode page, Production notes"
+      },
+      {
+        "text": "The episode won the Gemini Award for Best Visual Effects (James Tichenor, Mark Breakspear, Adam de Bosch Kemper, Shannon Gurney, Robin Hackl, Kevin Little, Krista McLean and Craig Van Den Biggelaar).",
+        "source": "Stargate Wiki episode page, Awards"
+      },
+      {
+        "text": "It was nominated for a Primetime Emmy for Outstanding Special Visual Effects for a Series, a Leo Award for Best Visual Effects in a Dramatic Series, and a VES Award for Best Character Animation in a Live Action Televised Program.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Heimdall",
+        "text": "Heimdall is a god in Norse mythology, the watchman of the gods who guards the rainbow bridge Bifrost and will sound his horn at Ragnarok. The Asgard scientist Heimdall in this episode carries the name, in keeping with the Asgard taking their identities from Norse myth.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "The breeze in the SGC at the end being Daniel Jackson",
+      "reason": "The wiki says only that it is implied the breeze SG-1 feels is Daniel. An implication is not a documented fact, and no later episode is named, so nothing ships."
+    }
+  ],
+  "code": "S05E22"
+}

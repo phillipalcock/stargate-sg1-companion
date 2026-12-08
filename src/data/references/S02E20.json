@@ -1,0 +1,62 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Cast and crew, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "When Colonel Jack O'Neill (Richard Dean Anderson), Jackson and Plunkett search the hallways for rebel Reetou, Plunkett is hit with a Reetou blast, but a blast pattern on the door already outlines the position he lands in after being hit.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In one of the final scenes, O'Neill and Jackson enter the room containing Charlie and Mother and find two rebels inside. Charlie and Mother both act as if there is no threat until the rebels are made visible by the Transphase Eradication Rod, yet both should have been able to see them.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Genetic engineering",
+        "text": "Genetic engineering is the direct modification of an organism's DNA using biotechnology, for example to add, remove or alter specific genes. Charlie is presented in the episode as a genetically engineered human built by the Reetou.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 3,
+      "scene": null,
+      "laterCode": "S03E03",
+      "laterTitle": "Fair Game",
+      "who": "SG-1, looking for an explanation for unexplained events",
+      "note": "This comes back: the Reetou are never seen again, but their name surfaces when unexplained events need an explanation in Fair Game (S03E03).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 3,
+      "scene": null,
+      "laterCode": "S03E04",
+      "laterTitle": "Legacy",
+      "who": "SG-1, looking for an explanation for unexplained events",
+      "note": "This comes back: watch for the Reetou being raised as a possible explanation again in Legacy (S03E04).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Jeff Gulka (Charlie) being known as Gibson Praise in The X-Files",
+      "reason": "A cast and crew note about the actor, not a reference made by the episode itself."
+    },
+    {
+      "candidate": "Director Peter DeLuise's cameo as the SF Guard",
+      "reason": "A cast and crew production note that fits none of the production categories in the schema."
+    }
+  ],
+  "code": "S02E20"
+}

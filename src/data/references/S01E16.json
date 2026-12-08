@@ -1,0 +1,71 @@
+{
+  "code": "S01E16",
+  "checked": true,
+  "sourcesChecked": [
+    "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Omoc's (Tobin Bell) oxygen mask changes position between shots in his first talk with SG-1 and Major General George S. Hammond (Don S. Davis).",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Omoc takes Dr. Daniel Jackson's (Michael Shanks) right hand with his left to use the phase device, but in the wall passing shot the hands have switched.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Dr. Daniel Jackson (Michael Shanks) says he voted for President William Jefferson Clinton, although the most recent election, November 1996, fell while Jackson was still on Abydos; the export notes he may have voted in 1992.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Quantum mechanics and the Copenhagen interpretation",
+        "text": "Quantum mechanics describes matter and energy at atomic scales, and the Copenhagen interpretation is one long standing reading of its mathematics. Narim's remark targets that interpretation, not the whole field, as the export notes.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S03E15",
+      "laterTitle": "Pretense",
+      "who": "The Tollan and Narim (Garwin Sanford)",
+      "note": "This comes back: watch the Tollan return, with Narim (Garwin Sanford), in Pretense (S03E15).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    },
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S03E18",
+      "laterTitle": "Shades of Grey",
+      "who": "Colonel Harold Maybourne (Tom McBeath)",
+      "note": "This comes back: watch Colonel Harold Maybourne (Tom McBeath), first seen here, return in Shades of Grey (S03E18).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    },
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S05E09",
+      "laterTitle": "Between Two Fires",
+      "who": "The Tollan and Narim (Garwin Sanford)",
+      "note": "This comes back: watch the Tollan and Narim (Garwin Sanford) in their last of the Tollan episodes in Between Two Fires (S05E09).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The Nox taking the Tollan at the end of this episode",
+      "reason": "A connection to an earlier episode, The Nox, not a later callback from this episode."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "code": "S01E07",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes on Gaia were shot at the Mid Valley Viewpoint of the Lower Seymour Conservation Reserve.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Dr. Daniel Jackson's (Michael Shanks) team patch changes: a narrow gray 1 for most of the episode, then a thick black 1 in the last scene at the Stargate.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In some copies an audio error removes Apophis' (Peter Williams) voice over.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "One of Apophis' Jaffa calls the Stargate by that name instead of Chappa'ai.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Teal'c (Christopher Judge) is stabbed by Shak'l (Michasa Armstrong), there is no blood on the knife.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The FRED is parked right in front of the Stargate at the start and should have been vaporized by the unstable vortex.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "The episode was nominated for a Primetime Emmy for Outstanding Music Composition for a Series, Dramatic Underscore, for Joel Goldsmith.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Nox",
+        "text": "Nox is the Latin word for night, and in Roman mythology Nox is the goddess of the night. The episode title names the race SG-1 meets.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Whole plot, the pacifist Nox",
+      "moment": "The episode shares many elements with the Star Trek episode Errand of Mercy, where the heroes try to protect a rigidly pacifist, apparently primitive people who prove far more powerful than they seemed.",
+      "kind": "homage",
+      "work": "Star Trek: Errand of Mercy",
+      "creator": "Gene Roddenberry (creator of Star Trek)",
+      "year": 1967,
+      "explainer": "An original series Star Trek episode in which the Organians, a seemingly primitive pacifist people, reveal immense power over the Federation and the Klingons.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 8,
+      "scene": null,
+      "laterCode": "S02E09",
+      "laterTitle": "Secrets",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson)",
+      "note": "This comes back: watch Colonel Jack O'Neill (Richard Dean Anderson) test the slow object theory against Heru'ur's personal shield in Secrets (S02E09).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 8,
+      "scene": null,
+      "laterCode": "S07E15",
+      "laterTitle": "Chimera",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson)",
+      "note": "This comes back: watch Colonel Jack O'Neill (Richard Dean Anderson) face Osiris' personal shield with a tranquilizer gun in Chimera (S07E15).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "A clip from this episode featured in the film Fanboys",
+      "reason": "Documented in Cultural references as reuse of a clip in another film, not a reference made inside this episode."
+    }
+  ]
+}

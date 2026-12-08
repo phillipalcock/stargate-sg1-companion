@@ -1,0 +1,50 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes around the Stargate on Latona were shot at the Reclaimed Gravel Pit of the Lower Seymour Conservation Reserve.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When Major General George S. Hammond (Don S. Davis) attempts to contact SG-9 on Latona, Lieutenant Carl Grogan (David Kopp) responds, \"General, sir, this is Sergeant Grogan,\" despite being established as a lieutenant in Proving Ground. Once SG-1 makes contact on Latona, Colonel Jack O'Neill (Richard Dean Anderson) calls him lieutenant.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "During the episode, Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) incorrectly refer to Major Carl Warren as Major Lawrence. The actor who plays Warren is Colin Lawrence.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "The episode as a whole",
+      "moment": "The episode's title and premise, an ancient alien device left to watch over a world, match Arthur C. Clarke's short story The Sentinel.",
+      "kind": "title reference",
+      "work": "The Sentinel",
+      "creator": "Arthur C. Clarke",
+      "year": 1951,
+      "explainer": "Clarke's 1951 short story The Sentinel concerns a monitoring device of alien origin left on the Moon, and it was later expanded into the film 2001: A Space Odyssey. The wiki notes the parallel with this episode's alien monitoring device.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Why Teal'c was not removed by the Sentinel along with the other Jaffa",
+      "reason": "The wiki offers three possibilities (he was inside the force field, Grieves rigged the device, or the device judges enemies some other way) without settling any of them. Speculation does not ship."
+    }
+  ],
+  "code": "S05E20"
+}

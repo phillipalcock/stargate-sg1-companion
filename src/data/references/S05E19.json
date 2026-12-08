@@ -1,0 +1,64 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "When Dr. Daniel Jackson (Michael Shanks) goes to visit Reese, the guard outside her room swipes the card key backwards, with the black stripe on the wrong side.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Reese (Danielle Nicolet) is shot by Colonel Jack O'Neill (Richard Dean Anderson) and falls backwards, the actress or stuntwoman is wearing shoes or boots with no heels. In the previous scene, running down the gate ramp, she is clearly wearing heeled boots.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "All the CGI Replicators in this episode are the short-legged fly form variety, but the physical model in the glass tank, when O'Neill taps on the glass at about 20:11, is the previously seen long-legged spider form.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "The episode commentary records that the opening scene, SG-1 entering the building where they find Reese, was filmed on September 11, 2001. When the news of the attacks came in, Christopher Judge (Teal'c), who had family in New York, asked to be placed in the background rather than the forefront because he was so upset.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "Standing over the motionless android Reese (Danielle Nicolet), Colonel Jack O'Neill (Richard Dean Anderson) asks, \"Why don't you kiss her?\"",
+      "kind": "paraphrase",
+      "work": "Sleeping Beauty",
+      "creator": "Charles Perrault",
+      "year": 1697,
+      "explainer": "In Perrault's fairy tale, published in 1697 in the Mother Goose Tales, a prince's kiss wakes the princess from an evil spell. O'Neill is joking that the same method might wake the inactive android.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 10,
+      "scene": null,
+      "laterCode": "S06E12",
+      "laterTitle": "Unnatural Selection",
+      "who": "Reese (Danielle Nicolet) and the Asgard",
+      "note": "This comes back: though Reese is shut down here, the Asgard find a command code inside her that calls all Replicators forward. In Unnatural Selection (S06E12), SG-1 travel to meet what answers that call.",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Lexa Doig being considered for the role of Reese",
+      "reason": "Documented in Cast and crew, but casting history fits none of the schema production categories."
+    }
+  ],
+  "code": "S05E19"
+}

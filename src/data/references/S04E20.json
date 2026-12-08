@@ -1,0 +1,73 @@
+{
+  "code": "S04E20",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026. The brief's URL lands on the Entity character page; the episode page actually read was https://stargate.fandom.com/wiki/Entity_(episode), reached from that page's episode link.",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "While Dr. Daniel Jackson (Michael Shanks) and Major Samantha Carter (Amanda Tapping) explain events to Major General George S. Hammond (Don S. Davis) in the control room, the Earth patch on Jackson's left sleeve switches between shots from crooked and partly detached to straight and properly placed.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "In the briefing room, the Entity's screen shows Dr. Daniel Jackson's (Michael Shanks) birthday as April 1, but in the Season 3 episode Forever in a Day, Jackson himself establishes that his birthday is July 8.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "The Entity transferred Major Samantha Carter's (Amanda Tapping) mind to its mainframe, yet there was nothing to power the mainframe, as Colonel Jack O'Neill (Richard Dean Anderson) had severed the power supply.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Colonel Jack O'Neill (Richard Dean Anderson) verbally interrupts the Entity while it uses the voice emulator, which should not be possible: the Entity types out what it wants to say before the emulator speaks, so it cannot be cut off mid sentence.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "While heading to the MALP Storage Room, MSgt. Sylvester Siler's (Dan Shea) uniform states his name as Dan Shea, the actor's own name.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "This is the only episode of the series shot completely in HD until the Season 8 premiere, New Order, Part 1. From Nemesis onward all episodes were shot completely in 35 mm; earlier episodes were filmed in 16 mm except for effects shots.",
+        "source": "Stargate Wiki episode page (Production notes), read 8 December 2026"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Artificial intelligence",
+        "text": "Artificial intelligence is the field of building computer systems that perform tasks normally associated with human intelligence, such as learning, reasoning and language. Modern AI systems are trained on data rather than programmed rule by rule.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "As the Entity skims the SGC's computer files, one of the files it skips past is labelled \"Lee Van Cleef.\"",
+      "kind": "name drop",
+      "work": "Dollars Trilogy",
+      "creator": "Sergio Leone",
+      "year": 1964,
+      "explainer": "Lee Van Cleef was an American actor best known as a star of spaghetti Westerns, with starring roles in Sergio Leone's Dollars Trilogy, the three Man with No Name films made between 1964 and 1966.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Michael Crichton's novel Sphere (1987) as the source of the Entity and the \"I AM HERE\" message",
+      "reason": "The wiki presents this as resemblance: Carter's actions in the computer are \"very similar\" to the alien Entity called Jerry in Sphere, and the novel is only \"possibly responsible for the title of the episode.\" Similarity and a possible title source are not a documented reference."
+    },
+    {
+      "candidate": "The Entity incident recalled in the Stargate Atlantis episodes The Intruder and Doppelganger as callbacks",
+      "reason": "Those are Atlantis episodes, outside this SG-1 references pass, and no SG-1 later episode is documented on this page revisiting the Entity."
+    }
+  ]
+}

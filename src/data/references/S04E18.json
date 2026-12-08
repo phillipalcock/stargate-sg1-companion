@@ -1,0 +1,75 @@
+{
+  "code": "S04E18",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Major General George S. Hammond (Don S. Davis) refers to Barber as lieutenant in the briefing room, but the end credits list Barber as a sergeant.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Before going to the planet, Colonel Jack O'Neill (Richard Dean Anderson) says they will go through the gate in MOPP 2 (Mission Oriented Protective Posture Level 2); when they go through, they are in MOPP 3.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When Dr. Daniel Jackson's (Michael Shanks) apartment building is first seen there is bright sunshine and the building is dry; when O'Neill finds Jackson on the balcony, the ground is wet and the sky is overcast.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When Loran (Kristian Ayre) shows Teal'c (Christopher Judge) his toy gun, he first holds it in his right hand; in the following cut it is in his left hand before he gives it to Teal'c.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "It is stated in the audio commentary that Loran is about 15 years old; Kristian Ayre, the actor who played him, was 23 at the time.",
+        "source": "Stargate Wiki episode page (Trivia, citing the audio commentary), read 8 December 2026"
+      }
+    ],
+    "broadcast": [
+      {
+        "text": "The episode won the Leo Award for Best Production Design of Dramatic Series (Richard Hudolin, Bridget McGuire, Brentan Harron, Doug McLean, Ivana Vasak, Mark Davidson and Robert Davidson).",
+        "source": "Stargate Wiki episode page (Awards), read 8 December 2026"
+      }
+    ],
+    "homeMedia": [
+      {
+        "text": "Dean Barber's rank is settled by Stargate SG-1: The DVD Collection 28, which confirms he is a lieutenant, as Major General George S. Hammond (Don S. Davis) calls him in the briefing room, rather than the sergeant of the end credits.",
+        "source": "Stargate Wiki episode page (Goofs, citing the DVD Collection), read 8 December 2026"
+      }
+    ],
+    "explainers": [
+      {
+        "term": "Drug withdrawal",
+        "text": "Withdrawal is the set of symptoms that follows stopping or reducing a substance the body has adapted to. Depending on the substance it can include low mood, anxiety and physical illness, and it eases as brain chemistry returns to normal.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 3,
+      "scene": null,
+      "moment": "In the infirmary, told he is addicted to the palace light, Colonel Jack O'Neill (Richard Dean Anderson) says, \"All those years of just saying no.\"",
+      "kind": "paraphrase",
+      "work": "Just Say No",
+      "creator": "Nancy Reagan",
+      "year": 1982,
+      "explainer": "Just Say No was the advertising slogan of the United States war on drugs in the 1980s and early 1990s, championed by First Lady Nancy Reagan. It urged children to refuse illegal recreational drugs by giving them ways to say no.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Teal'c (Christopher Judge) stating his age, 101 and 47 days from 102, as a callback anchor",
+      "reason": "It is a first mention recorded in Trivia, with no later episode documented on this page revisiting it."
+    }
+  ]
+}

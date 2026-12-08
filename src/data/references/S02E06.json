@@ -1,0 +1,100 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Cultural references, Cast and crew, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "When SG-1 arrive through the Stargate on Cimmeria, the MALP sent ahead of them is not there.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In the rune riddle, the second rune, Perthro, is drawn improperly, with the right side closed, and Dr. Daniel Jackson (Michael Shanks) reads it as fate when it means chance. He also reads the fourth rune, Raidho, as wagon when it means ride or journey.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Jackson states that the runes in the puzzle represent the numbers 3, 14, 15 and 9, when they in fact represent 3, 14, 19 and 5.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The puzzle solution incorrectly implies that pi is the ratio of a circle's radius to its circumference, when it is the ratio of its diameter to its circumference.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At the start of the episode, SSgt. Laura Davis (Laara Sadiq) states that no IDC signal is coming through before the wormhole has been established.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Jackson asks if the Goa'uld invading Cimmeria is Apophis, although at this point SG-1 believes Apophis to be dead.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The Cimmeria Stargate set was clearly built in a different location than in Thor's Hammer. Previously it stood in a large open field; here the area is closely surrounded by tall trees.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Teal'c (Christopher Judge) says he has heard Asgard motherships described in Jaffa legend, although in Thor's Hammer he gave no indication of knowing of the Asgard when Jackson proposed an alien race behind Norse myth.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Thor",
+        "text": "In Norse mythology, Thor is the god of thunder, storms and protection, who wields the hammer Mjolnir and defends gods and humans against giants. The Vikings of Scandinavia worshipped him for centuries before Christianity reached the region.",
+        "source": "Wikipedia"
+      },
+      {
+        "term": "Pi",
+        "text": "Pi is the mathematical constant equal to the ratio of a circle's circumference to its diameter, approximately 3.14159. It is an irrational number with an infinite, non repeating decimal expansion.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 6,
+      "scene": null,
+      "laterCode": "S02E15",
+      "laterTitle": "The Fifth Race",
+      "who": "SG-1, meeting the Asgard",
+      "note": "This comes back: Thor tells Gairwyn the Tau'ri are still too young. Watch what happens at SG-1's next meeting with the Asgard in The Fifth Race (S02E15).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 6,
+      "scene": null,
+      "laterCode": "S10E20",
+      "laterTitle": "Unending",
+      "who": "Thor, speaking with Lt. Colonel Samantha Carter (Amanda Tapping)",
+      "note": "This comes back: watch for Thor returning to the question of what the Tau'ri are becoming in Unending (S10E20).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S02E22",
+      "laterTitle": "Out of Mind",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson) and SG-1",
+      "note": "This comes back: watch for Thor's Chariot arriving over Cimmeria replayed through Hathor's memory recall device in the clip show Out of Mind (S02E22).",
+      "source": "Stargate Wiki Out of Mind episode page, Production notes"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Cimmeria as a reference to Robert E. Howard's Cimmeria, homeland of Conan the Barbarian",
+      "reason": "The wiki only says the name may be a reference to Howard's works, so the origin is theorized and not documented."
+    },
+    {
+      "candidate": "Carter's SG-1 patch being the Children of the Gods version",
+      "reason": "Listed in Goofs but dropped to keep the goof list at the eight most substantial, as the brief directs for long lists."
+    }
+  ],
+  "code": "S02E06"
+}

@@ -1,0 +1,128 @@
+{
+  "code": "MOVIE",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki film page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo movie.json longPlot and trivia, read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "When the team enters the gate on Earth, the blast doors are closed over the control room in gate room shots but open in control room cutaways.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Charles Kawalsky (John Diehl) wears Lieutenant Colonel rank insignia but is referred to as Lieutenant throughout the film.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Louis Ferretti (French Stewart) is listed as a Lieutenant in the credits but wears the stripes of a Technical Sergeant, clearest just before the sarcophagus opens.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Freeman, Brown, Reilly and Porro are listed as lieutenants in the credits, but their uniform markings show lower enlisted ranks.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The camera crew is visible reflected in the dark sunglasses worn by Colonel Jack O'Neil (Kurt Russell) and the team early in the film, clearest on Blu-ray.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Catherine Langford (Viveca Lindfors) gives her necklace to Dr. Daniel Jackson (James Spader) before the first trip, yet she is still wearing it in a shot of her watching them go.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The three moons of Abydos are images of Earth's Moon, resized and rotated.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The film uses the Eye of Horus symbol, a left eye, and calls it the Eye of Ra, which is a right eye.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "Dean Devlin states on the Stargate Ultimate Edition audio commentary that the Stargate prop had to be repainted a few times, because painted black it looked like a giant tire.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "broadcast": [
+      {
+        "text": "The film won the Saturn Award for Best Science Fiction Film and the BMI Film Music Award for David Arnold, plus a Golden Screen and two Universe Reader's Choice Awards.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [
+      {
+        "text": "The wiki plot account describes the theatrical cut, and notes scenes added for the Ultimate Edition DVD.",
+        "source": "Stargate Wiki episode page, Plot note"
+      }
+    ],
+    "explainers": [
+      {
+        "term": "Eye of Ra",
+        "text": "In Egyptian mythology the Eye of Ra is a powerful protective force linked to the sun god Ra, often shown as a right eye. The film's amulet uses the left Eye of Horus design while calling it the Eye of Ra.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Devlin and Emmerich's combined concepts",
+      "moment": "Dean Devlin described his original unnamed film idea as Lawrence of Arabia on another planet, and the two concepts were combined into Stargate.",
+      "kind": "homage",
+      "work": "Lawrence of Arabia",
+      "creator": "David Lean (director)",
+      "year": 1962,
+      "explainer": "A British epic about T. E. Lawrence and his role in the Arab Revolt, noted for its desert landscapes and a lone outsider among desert peoples.",
+      "source": "Stargate Wiki episode page, Production notes"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 8,
+      "scene": null,
+      "laterCode": "S01E01",
+      "laterTitle": "Children of the Gods",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson) and Dr. Daniel Jackson (Michael Shanks)",
+      "note": "This comes back: watch Colonel Jack O'Neill (Richard Dean Anderson) return to Abydos and reunite with Dr. Daniel Jackson (Michael Shanks) in Children of the Gods (S01E01).",
+      "source": "Stargate Wiki episode page, Trivia, and Children of the Gods synopsis"
+    },
+    {
+      "para": 14,
+      "scene": null,
+      "laterCode": "S01E19",
+      "laterTitle": "There But for the Grace of God",
+      "who": "Dr. Daniel Jackson (Michael Shanks)",
+      "note": "This comes back: watch what Dr. Daniel Jackson (Michael Shanks) finds in an alternate version of this first Abydos mission in There But for the Grace of God (S01E19).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 14,
+      "scene": null,
+      "laterCode": "S03E06",
+      "laterTitle": "Point of View",
+      "who": "Dr. Samantha Carter (Amanda Tapping)",
+      "note": "This comes back: watch an alternate Dr. Samantha Carter (Amanda Tapping) in a version of events where she, not Jackson, solved the Stargate in Point of View (S03E06).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": null,
+      "scene": "The film base, Creek Mountain",
+      "laterCode": "S01E01",
+      "laterTitle": "Children of the Gods",
+      "who": "Stargate Command",
+      "note": "This comes back: the film's Creek Mountain base becomes Cheyenne Mountain when the story continues in Children of the Gods (S01E01).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Atlantis built the pyramids, joked at Jackson's lecture",
+      "reason": "A lecture heckle inside the film, not a reference to a specific work; its Atlantis payoff is noted in Trivia but is not a documented cultural reference to an outside work."
+    }
+  ]
+}

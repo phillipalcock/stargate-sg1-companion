@@ -1,0 +1,62 @@
+{
+  "code": "S04E17",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The exterior scenes on Abydos were filmed at the Richmond Sand Dunes.",
+        "source": "Stargate Wiki episode page (Production notes), read 8 December 2026"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Dr. Daniel Jackson (Michael Shanks) explains that the name Shifu means light; the name is most likely the Chinese word shifu, which means master and is used as an honorific for skilled workers and martial arts teachers, while the Chinese word for light is guang.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Title card",
+      "moment": "The episode title, Absolute Power, comes from Lord Acton's axiom that power tends to corrupt, and absolute power corrupts absolutely.",
+      "kind": "title reference",
+      "work": "Lord Acton's letter to Mandell Creighton",
+      "creator": "John Dalberg-Acton, 1st Baron Acton",
+      "year": 1887,
+      "explainer": "John Dalberg-Acton, 1st Baron Acton, wrote the line in an 1887 letter to Bishop Mandell Creighton: \"Power tends to corrupt, and absolute power corrupts absolutely. Great men are almost always bad men.\" The episode plays the axiom out in Dr. Daniel Jackson's dream.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "As a tornado forms on Abydos, Colonel Jack O'Neill (Richard Dean Anderson) calls, \"Daniel! Try to keep it in Kansas, huh?\"",
+      "kind": "paraphrase",
+      "work": "The Wizard of Oz",
+      "creator": "L. Frank Baum (novel); Victor Fleming (film)",
+      "year": 1939,
+      "explainer": "The Wizard of Oz is the 1939 film of L. Frank Baum's children's story, in which Dorothy is swept up by a tornado and carried away from Kansas. The wiki notes O'Neill references the film again here.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "The deleted scene in which Colonel Jack O'Neill (Richard Dean Anderson) finds Teal'c (Christopher Judge) alive, harvested for blood transfusions by Dr. Daniel Jackson (Michael Shanks)",
+      "reason": "The scene was never broadcast and the wiki, citing GateWorld, says its canonicity is in question, so it is not shipped as episode content."
+    },
+    {
+      "candidate": "Shifu's later appearances as a callback",
+      "reason": "The wiki page for this episode documents no specific later episode appearance for Shifu, so no laterCode can be grounded here."
+    }
+  ]
+}

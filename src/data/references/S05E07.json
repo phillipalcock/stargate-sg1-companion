@@ -1,0 +1,48 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The village set was left over from the television series Bordertown, which aired from 1989 to 1991. The same set had previously been used for the episode A Hundred Days.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When Burrock (Larry Drake) fires past Chaka and Dr. Daniel Jackson (Michael Shanks), he opens his staff weapon and fires, but when the camera cuts back to him, the staff is closed.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S07E07",
+      "laterTitle": "Enemy Mine",
+      "who": "Chaka and SG-1",
+      "note": "This comes back: Chaka returns in Enemy Mine (S07E07), played there by Patrick Currie, taking over the role from Dion Johnstone.",
+      "source": "Stargate Wiki episode page, Production notes"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The title Beast of Burden as a reference to the Rolling Stones song or the biblical phrase",
+      "reason": "The wiki page does not document an origin for the title, so no title reference ships."
+    },
+    {
+      "candidate": "Only three complete Unas costumes existed, so three actors played most of the Unas",
+      "reason": "Documented in Production notes, but it is a general production note and fits none of the schema production categories."
+    }
+  ],
+  "code": "S05E07"
+}

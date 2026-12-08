@@ -1,0 +1,120 @@
+{
+  "code": "S04E05",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "When Colonel Jack O'Neill (Richard Dean Anderson) and Major Samantha Carter (Amanda Tapping) are retested, the eyepiece of the Za'tarc detector flips between extended, when viewing the person tested, and retracted, when viewing Anise.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "In the flashback to Dr. Daniel Jackson (Michael Shanks) taking the weapons-grade naquadah in Upgrades, the number of bars changes from three to four to five between camera angles, and he zips up his backpack instead of retrieving the bar he threw.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "After speaking privately with O'Neill, Carter turns her head and says \"Retest him,\" although she had just asked for the room to be cleared, so it is unclear who she is talking to.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to the DVD audio commentary, in the flashback to Upgrades, where Major Samantha Carter (Amanda Tapping) and Colonel Jack O'Neill (Richard Dean Anderson) are trapped on opposite sides of the Goa'uld force field, lines were written but the actors chose not to say them.",
+        "source": "Stargate Wiki episode page (Production notes, citing the DVD audio commentary), read 8 December 2026"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Polygraph",
+        "text": "A polygraph records physical responses such as pulse and breathing while a subject answers questions, and is popularly called a lie detector. Its accuracy as a test of truthfulness is widely disputed.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Title card",
+      "moment": "The episode title, Divide and Conquer, is the English equivalent of the old Latin proverb divide et impera.",
+      "kind": "title reference",
+      "work": "Divide et impera",
+      "creator": "Latin proverb, author unknown",
+      "year": null,
+      "explainer": "Divide et impera, divide and rule, is a political maxim about weakening opponents by keeping them divided. The wiki documents it as the source of the episode title.",
+      "source": "Stargate Wiki episode page (Production notes), read 8 December 2026"
+    },
+    {
+      "para": 2,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) reacts to bad news during the Za'tarc testing with \"D'oh.\"",
+      "kind": "direct quote",
+      "work": "The Simpsons",
+      "creator": "Matt Groening",
+      "year": 1989,
+      "explainer": "The Simpsons is a long running animated sitcom, and D'oh is Homer Simpson's catchphrase. The wiki notes O'Neill, for whom it is a favourite show, also says it in Small Victories and Window of Opportunity.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    },
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "Anise (Vanessa Angel) tests SGC personnel with her Za'tarc detector, a device the wiki notes is very similar to the Voight-Kampff machine in Blade Runner.",
+      "kind": "homage",
+      "work": "Blade Runner",
+      "creator": "Ridley Scott",
+      "year": 1982,
+      "explainer": "Blade Runner is the 1982 science fiction film directed by Ridley Scott, in which Harrison Ford plays a detective hunting replicants. The Voight-Kampff test is the film's machine test for telling a human from a replicant.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 3,
+      "scene": null,
+      "laterCode": "S05E15",
+      "laterTitle": "Summit",
+      "who": "Lantash",
+      "note": "This comes back: Martouf (JR Bourne) falls in this episode, so watch for his symbiote Lantash again in Summit (S05E15).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    },
+    {
+      "para": 3,
+      "scene": null,
+      "laterCode": "S05E16",
+      "laterTitle": "Last Stand",
+      "who": "Lantash",
+      "note": "This comes back: watch for Lantash, the symbiote of Martouf (JR Bourne), again in Last Stand (S05E16).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    },
+    {
+      "para": 3,
+      "scene": null,
+      "laterCode": "S09E13",
+      "laterTitle": "Ripple Effect",
+      "who": "Martouf (JR Bourne)",
+      "note": "This comes back: watch for Martouf (JR Bourne) again as a member of an alternate reality SG-1 in Ripple Effect (S09E13).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S06E09",
+      "laterTitle": "Allegiance",
+      "who": "SG-1 and the Tok'ra",
+      "note": "This comes back: the Za'tarcs are mentioned only rarely after this episode, so watch for the term surfacing again in Allegiance (S06E09).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "O'Neill saying Xanax in place of Za'tarc as a cultural reference",
+      "reason": "The wiki notes it as his usual word substitution and identifies Xanax as an anti-anxiety drug, not as a reference to a work."
+    }
+  ]
+}

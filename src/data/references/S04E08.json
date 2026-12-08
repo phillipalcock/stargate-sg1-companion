@@ -1,0 +1,115 @@
+{
+  "code": "S04E08",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Both Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) refer to Major Michael Patrick Coburn as Sergeant.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Dr. Daniel Jackson (Michael Shanks) is an archaeologist and has never shown knowledge of paleontology before or after this episode; the wiki notes the common misconception that the two disciplines come together.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "The scratch made by the Unas on Jackson's face changes position between shots.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When the Unas Elder approaches Chaka, one of his chin horns gets stuck in his clothing and snaps back, making the rubber mask obvious.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to Peter DeLuise in the audio commentary, the character Loder was named after his then girlfriend and future wife Anne Marie Loder, and Major Ben Pierce was named for Brad Wright's nephew.",
+        "source": "Stargate Wiki episode page (Production notes, citing the audio commentary), read 8 December 2026"
+      },
+      {
+        "text": "According to Peter DeLuise in the audio commentary, the production used a Fruit Roll-Up for the piece of symbiote that Chaka eats.",
+        "source": "Stargate Wiki episode page (Production notes, citing the audio commentary), read 8 December 2026"
+      },
+      {
+        "text": "According to Peter DeLuise in the audio commentary, the green colour of the Unas' blood and the name of Major Gil Hawkins were based on the film Predator, and Vincent Hammond, who plays the Unas Elder, had portrayed a Predator in the sequel.",
+        "source": "Stargate Wiki episode page (Cultural references, citing the audio commentary), read 8 December 2026"
+      },
+      {
+        "text": "According to Peter DeLuise in the audio commentary, the Unas clan was inspired by the film The Clan of the Cave Bear.",
+        "source": "Stargate Wiki episode page (Cultural references, citing the audio commentary), read 8 December 2026"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 6,
+      "scene": null,
+      "moment": "Captured by the Unas Chaka (Dion Johnstone), Dr. Daniel Jackson (Michael Shanks) must learn to communicate and decide whether to trust his captor, an Enemy Mine style storyline between two stranded enemies.",
+      "kind": "homage",
+      "work": "Enemy Mine",
+      "creator": "Barry B. Longyear (novella); Wolfgang Petersen (film)",
+      "year": 1985,
+      "explainer": "Enemy Mine began as Barry B. Longyear's 1979 novella and became a 1985 film directed by Wolfgang Petersen, about a human and a Drac alien forced to survive together. The wiki calls this episode a typical Enemy Mine storyline and notes a later Chaka episode is itself titled Enemy Mine.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    },
+    {
+      "para": 6,
+      "scene": null,
+      "moment": "The colour of the Unas' blood and the name Major Gil Hawkins were based on the film Predator, per the director's commentary.",
+      "kind": "homage",
+      "work": "Predator",
+      "creator": "John McTiernan",
+      "year": 1987,
+      "explainer": "Predator is the 1987 action film directed by John McTiernan, in which an alien hunter stalks a military team in the jungle. One of its soldiers is named Hawkins.",
+      "source": "Stargate Wiki episode page (Cultural references, citing the audio commentary), read 8 December 2026"
+    },
+    {
+      "para": 13,
+      "scene": null,
+      "moment": "The Unas clan Chaka takes Dr. Daniel Jackson (Michael Shanks) back to was inspired by the film The Clan of the Cave Bear, per the director's commentary.",
+      "kind": "homage",
+      "work": "The Clan of the Cave Bear",
+      "creator": "Jean M. Auel (novel); Michael Chapman (film)",
+      "year": 1986,
+      "explainer": "The Clan of the Cave Bear is Jean M. Auel's novel about a Cro-Magnon girl raised by Neanderthals, filmed in 1986 under director Michael Chapman.",
+      "source": "Stargate Wiki episode page (Cultural references, citing the audio commentary), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 14,
+      "scene": null,
+      "laterCode": "S07E07",
+      "laterTitle": "Enemy Mine",
+      "who": "Chaka (Dion Johnstone) and Dr. Daniel Jackson (Michael Shanks)",
+      "note": "This comes back: a later episode featuring Chaka (Dion Johnstone) is called Enemy Mine, so watch for Dr. Daniel Jackson (Michael Shanks) meeting the Unas again in Enemy Mine (S07E07).",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The name Chaka as a reference to Shaka in the Star Trek: The Next Generation episode Darmok",
+      "reason": "The wiki says it is possibly a reference and probably a tribute, which is theorizing, not documentation."
+    },
+    {
+      "candidate": "The name Chaka as a tribute to Cha-Ka in Land of the Lost",
+      "reason": "The wiki presents it as probable rather than documented, so it does not ship as a reference."
+    },
+    {
+      "candidate": "Similarities to Darmok and Hell in the Pacific",
+      "reason": "The wiki lists them as similar survival and language barrier stories; similarity is not a documented reference."
+    },
+    {
+      "candidate": "A drawing of Chaka appearing in Sanctuary, episode Edward",
+      "reason": "That is a later appearance of artwork in another series, not an episode callback within SG-1."
+    }
+  ]
+}

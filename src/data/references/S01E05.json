@@ -1,0 +1,102 @@
+{
+  "code": "S01E05",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "As Captain Jonas Hanson (William Russ) escorts Captain Samantha Carter (Amanda Tapping) out to his temple, a hut guard's athletic supporter strap is visible under his waist cloth.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Through Colonel Jack O'Neill's (Richard Dean Anderson) binoculars, Lt. Laurence Conner's (Roger R. Cross) head hangs down, but in the zoomed view it is bent upwards.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Teal'c (Christopher Judge) closes his Ma'Tok staff after blasting open the stone structure, there is no closing sound.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Avnilian clothing changes between primitive loincloths and more advanced robes; a guard O'Neill darts wears a loincloth, then robes when the dart strikes.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Teal'c calls Dr. Daniel Jackson (Michael Shanks) Daniel instead of Daniel Jackson when warning him about his plan.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Dr. Daniel Jackson (Michael Shanks) calls Abraham the father of man; Abrahamic religions call Adam the first man, and Abraham the father of the Hebrew and Ishmaelite peoples.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "O'Neill, leaving for the Stargate",
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) says: Well, we're off to see the wizard.",
+      "kind": "direct quote",
+      "work": "The Wizard of Oz",
+      "creator": "Victor Fleming (director)",
+      "year": 1939,
+      "explainer": "A musical film in which Dorothy and her companions travel the Yellow Brick Road to ask the Wizard of Oz for help.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Title and closing exchange",
+      "moment": "The title refers to the first of the Ten Commandments, You will have no other gods before me, and the closing exchange contrasts it with the commandment against murder.",
+      "kind": "title reference",
+      "work": "The Ten Commandments (Bible)",
+      "creator": "Traditional biblical text",
+      "year": null,
+      "explainer": "The Ten Commandments are the set of biblical laws given in Exodus and Deuteronomy, beginning with the command to have no other gods.",
+      "source": "Stargate Wiki episode page, Production notes"
+    },
+    {
+      "para": null,
+      "scene": "Whole plot, Hanson as a self styled god",
+      "moment": "The plot is similar to, and possibly loosely based on, Apocalypse Now, a decorated officer who breaks down and sets himself up as a cult leader and demigod.",
+      "kind": "homage",
+      "work": "Apocalypse Now",
+      "creator": "Francis Ford Coppola (director)",
+      "year": 1979,
+      "explainer": "A Vietnam War film about a mission upriver to a rogue colonel, itself inspired by Joseph Conrad's 1899 novel Heart of Darkness.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "O'Neill asks if it says Colonel anywhere on his uniform",
+      "laterCode": "S05E12",
+      "laterTitle": "Wormhole X-Treme!",
+      "who": "Nick Marlowe, in the in universe show Wormhole X-Treme!",
+      "note": "This comes back: watch Nick Marlowe repeat Colonel Jack O'Neill's (Richard Dean Anderson) uniform line on Wormhole X-Treme! in Wormhole X-Treme! (S05E12).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": null,
+      "scene": "O'Neill asks if it says Colonel anywhere on his uniform",
+      "laterCode": "S07E03",
+      "laterTitle": "Fragile Balance",
+      "who": "Jonathan O'Neill",
+      "note": "This comes back: watch Jonathan O'Neill use a version of the uniform line while briefing fighter pilots in Fragile Balance (S07E03).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Independence Day theme heard after a Carter line",
+      "reason": "A music cue by the same composer, David Arnold, documented in Production notes; it is a score reuse, not an in story reference, so it is held as production only."
+    }
+  ]
+}

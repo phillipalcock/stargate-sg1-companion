@@ -1,0 +1,99 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Dr. Janet Fraiser (Teryl Rothery) says the team's MRI scans were normal because the Reol chemical dissipated quickly, but a standard MRI shows structure, not chemical abnormality, and the darkened area on her scan would suggest massive structural damage that her behavior does not show.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "While Fraiser explains the foreign chemical found on Teal'c's uniform, her reflection in the computer monitor does not follow her actions: she crosses her arms, but in the reflection her arms stay at her sides.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "CMSgt. Walter Harriman's nametag still reads Norman Davis, even though his first name was established as Walter in the season 4 episode 2010.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At about 31:29, Teal'c shoots a Jaffa in the back, and the Jaffa falls backwards even though a staff weapon blast should throw him forward. The same happens to two more Jaffa seconds later.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At about 37:47, the staff weapon carried by the first Jaffa chasing Lt. Tyler is visibly a rubber prop, flexing as the actor runs.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At about 0:42, the Dial Home Device in the background is missing the large red center button used to complete dialing.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S05E15",
+      "laterTitle": "Summit",
+      "who": "SG-1 and the Tok'ra",
+      "note": "This comes back: the Reol chemical that planted false memories of Lt. Tyler is used again in Summit (S05E15).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S10E09",
+      "laterTitle": "Company of Thieves",
+      "who": "SG-1",
+      "note": "This comes back: the Reol chemical appears again in Company of Thieves (S10E09), years after it first rewrote SG-1's memories of Tyler.",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S05E14",
+      "laterTitle": "48 Hours",
+      "who": "Teal'c (Christopher Judge)",
+      "note": "This comes back: Teal'c's new staff cannon, first carried here, is seen again in his hands in 48 Hours (S05E14).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S09E13",
+      "laterTitle": "Ripple Effect",
+      "who": "An alternate Teal'c (Christopher Judge)",
+      "note": "This comes back: an alternate Teal'c carries the same staff cannon in Ripple Effect (S09E13).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": null,
+      "scene": "The Jaffa hunting SG-1 on P7S-441",
+      "laterCode": "S07E11",
+      "laterTitle": "Evolution",
+      "who": "SG-1",
+      "note": "This comes back: the Jaffa here bear the mark of the Goa'uld Tilgath, who himself appears when SG-1 meet him in Evolution (S07E11).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The title The Fifth Man as a reference to a specific earlier work",
+      "reason": "The wiki page does not document an origin for the title, so no title reference ships."
+    },
+    {
+      "candidate": "Death Glider weapons footage reused from the 1994 Stargate film",
+      "reason": "Documented in Production notes, but it is a general production note and fits none of the schema production categories."
+    }
+  ],
+  "code": "S05E04"
+}

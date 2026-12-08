@@ -1,0 +1,55 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "When Bra'tac zats Teal'c, the Zat'nik'tel is heard opening before he fires, yet Bra'tac can clearly be seen holding the zat already open and ready as Teal'c comes down the corridor.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The physical symbiote prop does not match the CGI symbiote: the head shape and body coloring are different.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Dr. Janet Fraiser (Teryl Rothery) revives Teal'c with a defibrillator while he is shown flatlining, and a flatline is not a shockable rhythm.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Teal'c in Ba'al's hands, told in flashback",
+      "laterCode": "S09E14",
+      "laterTitle": "Stronghold",
+      "who": "This mission file is among those pulled up when a dying airman asks to live a real SG-1 mission",
+      "note": "This comes back: watch this mission file come up again in Stronghold, when a dying airman's last wish pulls old missions into the room.",
+      "source": "Stargate Wiki, Stronghold episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Teal'c's symbiote maturing within four to five years, and Bra'tac's within two years, as a callback",
+      "reason": "The wiki page calls this the first mention of when Teal'c will need a new symbiote, but it does not name a specific later episode, so no laterCode can be anchored."
+    },
+    {
+      "candidate": "The candles forming the letters P D, the initials of director Peter DeLuise",
+      "reason": "Documented in Production notes, but it is a general production note and fits none of the schema production categories."
+    },
+    {
+      "candidate": "The flashback excerpt list from earlier episodes",
+      "reason": "Documented in Production notes as reused footage; these are this episode looking back, not later episodes revisiting this one, so they are not callbacks from Threshold."
+    }
+  ],
+  "code": "S05E02"
+}

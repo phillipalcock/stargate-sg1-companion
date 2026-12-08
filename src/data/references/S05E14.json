@@ -1,0 +1,61 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "When Harold Maybourne (Tom McBeath) shows Colonel Jack O'Neill (Richard Dean Anderson) the NID flight data, the page lists the first flight as landing at MINOT AIR FORCE BASE, NORTH DAKODA, misspelling Dakota, though it is spelled correctly on the second flight.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Stargate Command resumes gate operations, the first chevron lock is heard while Major Samantha Carter (Amanda Tapping) looks on from the briefing room at about 36:26, then six seconds later the first lock is seen and heard again.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "As far as Teal'c is aware only a few seconds have passed in the gate buffer, but he does not question how Carter and O'Neill changed so quickly.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "After the DHD explodes from the feedback, Teal'c walks down the ramp with his boots completely unlaced.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 26,
+      "scene": "Maybourne's motel, the Accent Inn",
+      "moment": "Harold Maybourne (Tom McBeath) says he is checked in under the name Cassidy. Colonel Jack O'Neill (Richard Dean Anderson) asks, \"David or Shaun?\" and Maybourne answers, \"Butch.\"",
+      "kind": "name drop",
+      "work": "Butch Cassidy and the Sundance Kid",
+      "creator": "George Roy Hill (director)",
+      "year": 1969,
+      "explainer": "David Cassidy and his half brother Shaun were 1970s pop stars and actors, David in The Partridge Family. Butch Cassidy was a real train and bank robber of the late 1800s, made famous for modern audiences by the 1969 film Butch Cassidy and the Sundance Kid, which is the Cassidy a fugitive like Maybourne would pick.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "The episode's original title, Teal'c Interrupted",
+      "reason": "Documented in Production notes, but a working title fits none of the schema production categories."
+    },
+    {
+      "candidate": "Dr. Rodney McKay's first name and full name being revealed later, in Stargate Atlantis episodes Rising and McKay and Mrs. Miller",
+      "reason": "Documented in Trivia, but those are Stargate Atlantis episodes and have no episode code in this SG-1 Companion."
+    },
+    {
+      "candidate": "Tanith being computer generated because an epic battle with Teal'c proved impractical",
+      "reason": "Documented in Production notes, but it is a general production note and fits none of the schema production categories."
+    }
+  ],
+  "code": "S05E14"
+}

@@ -1,0 +1,76 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The urban outdoor scenes of Tollana were shot on the main campus of Simon Fraser University in Burnaby, British Columbia, just east of Vancouver. Omoc's funeral was filmed in the Academic Quadrangle, with other scenes in Convocation Mall and the Robert C. Brown Hall. The campus had previously stood in for Tollana in the season 3 episode Pretense.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When the ion cannon destroys the building holding the phase shifting weapons, several people are visible in the street and do not react to the large explosion right beside them.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Just before SG-1 leaves Tollana during the attack, the raised letters of Simon Fraser University can be seen on a building in the background.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At about 1:20, the camera operator is visible inside the fire light.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Anubis",
+        "text": "Anubis is the ancient Egyptian god of the dead, mummification and the afterlife, usually shown with the head of a jackal. This episode gives the first mention of the Goa'uld Anubis, as the unnamed new master Tanith serves.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 9,
+      "scene": null,
+      "laterCode": "S05E15",
+      "laterTitle": "Summit",
+      "who": "SG-1 and the System Lords",
+      "note": "This comes back: Tanith's mysterious new master, first alluded to here, is named as Anubis in Summit (S05E15).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 8,
+      "scene": null,
+      "laterCode": "S05E17",
+      "laterTitle": "Fail Safe",
+      "who": "SG-1",
+      "note": "This comes back: the Tollans, last seen here as their world falls, are reported wiped out in Fail Safe (S05E17).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 8,
+      "scene": null,
+      "laterCode": "S05E18",
+      "laterTitle": "The Warrior",
+      "who": "SG-1",
+      "note": "This comes back: the fate of the Tollans is mentioned again in The Warrior (S05E18).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The phase shifting weapon test footage reused from Chain Reaction",
+      "reason": "Documented in Production notes, but it is a general production note and fits none of the schema production categories."
+    }
+  ],
+  "code": "S05E09"
+}

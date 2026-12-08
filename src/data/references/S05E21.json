@@ -1,0 +1,57 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Major Samantha Carter (Amanda Tapping) says Dr. Daniel Jackson's (Michael Shanks) right hand was exposed to the equivalent of over 8 to 9 grays of neutron radiation. The gray is the international unit of absorbed dose; an American would more likely quantify radiation in rads.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In the cityscape seen at about 12:52, the footage appears to run backwards: the smoke from the left smokestack drifts into the stack instead of out of it.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Louis Slotin",
+        "text": "Louis Slotin was a Canadian physicist on the Manhattan Project who died in 1946 after a criticality accident, when he manually separated two halves of a plutonium core that had slipped together. The wiki notes that the events leading to Daniel Jackson's fatal exposure in this episode are similar to Slotin's death.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Whole episode",
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Joe Spencer, a barber in Indiana, lives this mission through the Ancient communication stones",
+      "note": "This comes back: watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.",
+      "source": "Stargate Wiki, Citizen Joe episode page (clip list), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Jonas Quinn taking Daniel Jackson's place on SG-1 through Season Six as a callback",
+      "reason": "The wiki Trivia documents it, but names no specific later episode, so there is no laterCode to record it against."
+    },
+    {
+      "candidate": "Michael Shanks leaving the series as a principal cast member after this episode",
+      "reason": "Documented in Production notes, but a cast departure fits none of the schema production categories."
+    },
+    {
+      "candidate": "Kelowna being named after the city in British Columbia",
+      "reason": "Documented in Cultural references as a naming note, but it is a real place, not a work, so it cannot ship as a reference."
+    }
+  ],
+  "code": "S05E21"
+}

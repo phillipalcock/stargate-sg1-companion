@@ -1,0 +1,90 @@
+{
+  "code": "S01E19",
+  "checked": true,
+  "sourcesChecked": [
+    "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes on P3R-233 were shot at Powertech Labs.",
+        "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Dr. Daniel Jackson (Michael Shanks) sets his camcorder on the lab table, then the camera pans back and both the recorder and an artifact have vanished from the table.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Red dots marking destroyed cities in northern and central Europe appear in a close up of Catherine Langford's (Elizabeth Hoffman) map and are absent in other shots.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "MSgt. Walter Harriman (Gary Jones) announces chevron three encoded while his lips are not moving, and announces chevron five 13 seconds before a close up shows it encoding.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Alternate Teal'c (Christopher Judge) holds his staff weapon in his right hand in the wide shot and in his left in the following close up.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Title",
+      "moment": "The title refers to the quotation: There but for the grace of God go I, attributed to the English preacher John Bradford.",
+      "kind": "title reference",
+      "work": "There but for the grace of God go I",
+      "creator": "John Bradford (attributed)",
+      "year": 1555,
+      "explainer": "A saying attributed to the Protestant martyr John Bradford on seeing criminals led to execution, meaning his own fate could have been theirs.",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 1,
+      "scene": null,
+      "laterCode": "S01E20",
+      "laterTitle": "Politics",
+      "who": "Dr. Daniel Jackson (Michael Shanks) and SG-1",
+      "note": "This comes back: watch Dr. Daniel Jackson (Michael Shanks) try to make this alternate reality warning heard, one day later, in Politics (S01E20).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    },
+    {
+      "para": 6,
+      "scene": null,
+      "laterCode": "S03E06",
+      "laterTitle": "Point of View",
+      "who": "Visitors from an alternate reality",
+      "note": "This comes back: watch the Quantum Mirror bring visitors from a similar alternate reality to the SGC in Point of View (S03E06).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    },
+    {
+      "para": 6,
+      "scene": null,
+      "laterCode": "S09E13",
+      "laterTitle": "Ripple Effect",
+      "who": "Alternate SG-1 teams",
+      "note": "This comes back: watch the Quantum Mirror considered, and set aside, when alternate SG-1 teams arrive in Ripple Effect (S09E13).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    },
+    {
+      "para": null,
+      "scene": "The coordinates Daniel brings back",
+      "laterCode": "S02E01",
+      "laterTitle": "The Serpent's Lair",
+      "who": "SG-1",
+      "note": "This comes back: watch the warning from this episode carry straight into The Serpent's Lair (S02E01).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,73 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "In Show and Tell, a Transphase Eradication Rod was supposedly placed in the gate room to detect the Reetou and other invisible beings entering Stargate Command, yet it does not detect Nirrti here.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Cassandra's birthday cake has only 14 candles, but in Holiday, Dr. Daniel Jackson (Michael Shanks) said Cassandra was 12 during Singularity in 1997, which would make her 16 now.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The wormhole is disengaged too soon after Nirrti's departure: going by Red Sky, she should die before reaching her destination, though the page notes Red Sky's depiction conflicts with many other episodes where people enter a wormhole moments before it closes.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In Nirrti's laboratory, Teal'c (Christopher Judge) perhaps should have been able to sense Nirrti's presence, though her Reetou cloaking device could have made that harder. The page notes Teal'c's sensing ability is not explicitly confirmed until three episodes later, in The Tomb.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Nirrti",
+        "text": "In Hindu tradition, Nirrti is a goddess associated with death, decay and misfortune, one of the guardians of the directions. The Goa'uld Nirrti in SG-1 is a System Lord who experiments on humans to engineer a perfect host.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 3,
+      "scene": null,
+      "moment": "After Cassandra levitates a chess piece, Major Samantha Carter (Amanda Tapping) tells her that until her head starts spinning around, and probably even then, she will still see Cassandra as herself.",
+      "kind": "paraphrase",
+      "work": "The Exorcist",
+      "creator": "William Friedkin (director)",
+      "year": 1973,
+      "explainer": "The Exorcist is a horror film about a young girl possessed by a demon, famous for the scene in which her head rotates impossibly on her neck. Carter's line reassures Cassandra by joking about that scene.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S06E04",
+      "laterTitle": "Frozen",
+      "who": "The SGC team dealing with Cassandra Fraiser's legacy",
+      "note": "This comes back: Cassandra Fraiser (Colleen Rennison) makes her final appearance here, but she is mentioned again in Frozen (S06E04), and in several episodes after that.",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Cassandra's later mentions in Metamorphosis, Prophecy, Heroes, Ex Deus Machina and Line in the Sand as separate callbacks",
+      "reason": "The wiki page lists them as bare mentions after her final appearance; only the first, Frozen, is shipped, to avoid six near identical records."
+    },
+    {
+      "candidate": "Cassandra's Quantum Physics textbook credited to Mullie, after writer Paul Mullie",
+      "reason": "Documented in Production notes, but it is a general production note and fits none of the schema production categories."
+    }
+  ],
+  "code": "S05E06"
+}

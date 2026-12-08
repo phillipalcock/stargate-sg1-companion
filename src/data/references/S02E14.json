@@ -1,0 +1,82 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page for Touchstone (episode) (Notes: Trivia, Production notes, Cultural references, Cast and crew, Goofs), read 2026-12-08",
+    "The task URL resolves to the Touchstone device article; the episode page was found by search and read instead"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes at the NID hangar were shot at Boundary Bay Airport.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When the Madronans take SG-1 to show them the Touchstone is missing, the doors leading to it are already open and the statue is visible through the doorway. When they walk into the storage room, they open doors to get to it, and had those doors been closed the statue would not have been visible.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Before the Utah recovery, Major General George S. Hammond (Don S. Davis) orders SG-1 not to fire under any circumstances but does not mention using Zat'nik'tels to stun, even though SG-1 carry them and stunning the first NID agents would have prevented their escape.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Teal'c (Christopher Judge) says SG-2 was on a mission galaxies away from Madrona. Later episodes establish that, with few exceptions, the planets visited are in the Milky Way, and Teal'c is not one to use hyperbole.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "There is no apparent reason the MALP had to be sent to the second gate from Madrona. The overloading operation could presumably have been run from any gate not on Earth, including one not experiencing a devastating blizzard.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [
+      {
+        "text": "In the Australian and Region 2 releases of the DVD box set, The Fifth Race is the next episode in order after this episode, followed by A Matter of Time. The Australian streaming service Stan follows the same order.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 2,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) says that whoever these dark side guys are, they can do nasty damage if they learn to work the Touchstone.",
+      "kind": "paraphrase",
+      "work": "Star Wars",
+      "creator": "George Lucas",
+      "year": 1977,
+      "explainer": "In the Star Wars films created by George Lucas, the dark side of the Force is the path of evil followed by the Sith. The phrase has since become a general colloquialism for choosing evil.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S03E18",
+      "laterTitle": "Shades of Grey",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson), investigating the rogue NID operation",
+      "note": "This comes back: the rogue NID operation stealing alien technology surfaces here. Watch the trail lead on to Shades of Grey (S03E18).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The two Death Gliders at Area 51 being used to create the X-301 Interceptor",
+      "reason": "The trivia states the later use but does not name the later episode, so no verified laterCode could be assigned from the source read."
+    },
+    {
+      "candidate": "The Touchstone as Furling technology",
+      "reason": "Documented only as a hint in the tie in book Stargate SG-1: Friends and Foes, not established by the episode or its wiki Notes."
+    },
+    {
+      "candidate": "The Weather Channel and C-SPAN mentions in the quotes",
+      "reason": "Real channel names used as everyday dialogue colour, not documented in the Cultural references section as references."
+    }
+  ],
+  "code": "S02E14"
+}

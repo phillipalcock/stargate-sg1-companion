@@ -1,0 +1,154 @@
+{
+  "code": "S04E12",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Lt. General Maurice Vidrine's (Steven Williams) mustache would not be allowed under United States Air Force regulations; to be within regulation it would have to end at the corner of his mouth.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "After Jacob Carter takes Major Samantha Carter (Amanda Tapping) and Dr. Daniel Jackson (Michael Shanks) aboard his ship, it is unclear how they could send an update back to Stargate Command; dialing the Stargate to radio them would have been extremely dangerous, and a MALP cannot operate a Dial Home Device.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Teal'c (Christopher Judge) says the X-301 will take several hundred years to reach Apophis' homeworld at sublight speed, but at 1,000,000 miles per hour even the nearest star would take about 2,700 years, and Jupiter alone would take over two weeks; the craft also lingers near Jupiter for ten or more hours with no explanation for decelerating.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c are ringed aboard Selmak's Tel'tak, the door between compartments is closed, but in the next shot from the front of the ship it is open, although Jackson never closed it behind him.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "After the unsuccessful rocket burn to change the X-301's trajectory, the reflection of Teal'c in the window faces the same direction as Teal'c himself.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "The X-301 is said to carry AIM-120A AMRAAMs, a version out of production for nearly a decade by then, and the AMRAAM is designed purely for atmospheric combat, relying on wings for control, so it makes little sense as the armament of a bleeding edge hybrid spacecraft.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to the audio commentary, the glass on the X-301 had to be removed during filming to avoid reflections, and CGI glass was added back in post production.",
+        "source": "Stargate Wiki episode page (Production notes, citing the audio commentary), read 8 December 2026"
+      }
+    ],
+    "broadcast": [
+      {
+        "text": "The episode was nominated for a Gemini Award for Best Visual Effects.",
+        "source": "Stargate Wiki episode page (Awards), read 8 December 2026"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Gravity assist",
+        "text": "A gravity assist, or slingshot maneuver, uses the gravity and orbital motion of a planet to change a spacecraft's speed and direction without burning fuel. Probes such as Voyager used it to tour the outer Solar System.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 6,
+      "scene": null,
+      "moment": "Stalling two Ha'taks, Dr. Daniel Jackson (Michael Shanks) announces himself in Goa'uld as the Great and Powerful Oz.",
+      "kind": "direct quote",
+      "work": "The Wizard of Oz",
+      "creator": "L. Frank Baum (novel); Victor Fleming (film)",
+      "year": 1939,
+      "explainer": "The Wizard of Oz began as L. Frank Baum's 1900 novel and reached its widest audience in the 1939 film, where the Wizard presents himself as the great and powerful Oz. Producer Brad Wright has said an Oz reference by Robert C. Cooper in an early script, helped by Richard Dean Anderson's ad libs, started a running series habit.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    },
+    {
+      "para": 4,
+      "scene": "Aboard Jacob Carter's Tel'tak",
+      "moment": "Dr. Daniel Jackson (Michael Shanks) hopes Jacob Carter (Carmen Argenziano) can beam the pilots out; Jacob replies, \"Beam them out? What am I, Scotty?\"",
+      "kind": "name drop",
+      "work": "Star Trek",
+      "creator": "Gene Roddenberry",
+      "year": 1966,
+      "explainer": "Star Trek, created by Gene Roddenberry, first aired in 1966. Scotty, played by James Doohan, is the Enterprise engineer famous for operating the transporter that beams people between ship and planet.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    },
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) radios, \"Cheyenne, we have a problem,\" after the X-301 is lost to the recall device; the wiki notes the episode's structure and the celebration at the SGC at the end also reference the film.",
+      "kind": "paraphrase",
+      "work": "Apollo 13",
+      "creator": "Ron Howard",
+      "year": 1995,
+      "explainer": "Apollo 13 is the 1995 film directed by Ron Howard about the real 1970 lunar mission that became a rescue after an explosion aboard the spacecraft. Its best known line is the crew's report, \"Houston, we've had a problem.\"",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    },
+    {
+      "para": 6,
+      "scene": null,
+      "moment": "Major Samantha Carter (Amanda Tapping) tells Jacob Carter (Carmen Argenziano) to \"Punch it\" before the jump to hyperspace.",
+      "kind": "direct quote",
+      "work": "Star Wars",
+      "creator": "George Lucas",
+      "year": 1977,
+      "explainer": "Star Wars, written and directed by George Lucas and released in 1977, made \"punch it\" familiar as Han Solo's order to Chewbacca before the Millennium Falcon jumps to hyperspace. The wiki notes Carter says the same line to Teal'c in The Serpent's Lair.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    },
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "The shot of the X-301 exiting the atmosphere was inspired by the film The Right Stuff, according to the audio commentary.",
+      "kind": "visual gag",
+      "work": "The Right Stuff",
+      "creator": "Philip Kaufman",
+      "year": 1983,
+      "explainer": "The Right Stuff is the 1983 film written and directed by Philip Kaufman, from Tom Wolfe's book, about the first American astronauts and the test pilots who preceded them.",
+      "source": "Stargate Wiki episode page (Cultural references, citing the audio commentary), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S04E22",
+      "laterTitle": "Exodus",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson)",
+      "note": "This comes back: the X-301 Interceptor is not seen again after this episode, but Colonel Jack O'Neill (Richard Dean Anderson) remembers it vividly in Exodus (S04E22).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S05E17",
+      "laterTitle": "Fail Safe",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson)",
+      "note": "This comes back: watch Colonel Jack O'Neill (Richard Dean Anderson) recall the X-301 flight again in Fail Safe (S05E17).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S06E01",
+      "laterTitle": "Redemption",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson)",
+      "note": "This comes back: watch Colonel Jack O'Neill (Richard Dean Anderson) recall the X-301 again in Redemption, Part 1 (S06E01).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Spies Like Us, listed among the episode's miscellanea as mentioned",
+      "reason": "The wiki Cultural references section does not document a specific Spies Like Us moment, so there is no verified reference to record."
+    },
+    {
+      "candidate": "The AIM 120A missiles' shield frequency modulators as a callback",
+      "reason": "The wiki notes the detail is never brought up again in the series, so there is no later episode to point to."
+    }
+  ]
+}

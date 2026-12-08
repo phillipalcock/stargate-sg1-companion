@@ -1,0 +1,61 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cast and crew, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The garden exteriors were shot in Queen Elizabeth Park in Vancouver.",
+        "source": "Stargate Wiki episode page, Production notes"
+      },
+      {
+        "text": "The dome itself is the Bloedel Floral Conservatory.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "During O'Neill and Teal'c's second run through the 1982 mission, a third downed soldier in the foreground vanishes after being out of frame for only a moment, before the game resets. The wiki marks the moment at 15:03 on the DVD release.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S03E06",
+      "laterTitle": "Point of View",
+      "who": "SG-1, at Area 51",
+      "note": "This comes back: watch for one of the virtual reality pods turning up at Area 51 in Point of View (S03E06).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S08E06",
+      "laterTitle": "Avatar",
+      "who": "Teal'c (Christopher Judge) and the Stargate Command scientists who adapted the pods",
+      "note": "This comes back: watch what Stargate Command does with pods brought back from P7J-989 in Avatar (S08E06).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Dwight Schultz (Keeper) and a possible nod to his Star Trek holodeck role as Reginald Barclay",
+      "reason": "The wiki only says the casting may be a reference, so it is theorized and not documented as an episode reference."
+    },
+    {
+      "candidate": "Colonel Samantha Carter referencing this episode in the Stargate Atlantis episode Doppelganger",
+      "reason": "Documented in Trivia, but the later episode is outside the SG-1 export used for later episode codes, so no verified laterCode could be assigned."
+    }
+  ],
+  "code": "S02E04"
+}

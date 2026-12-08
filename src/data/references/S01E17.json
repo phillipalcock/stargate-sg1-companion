@@ -1,0 +1,87 @@
+{
+  "code": "S01E17",
+  "checked": true,
+  "sourcesChecked": [
+    "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Footage of the Stargate activating as a search team returns is clearly from Children of the Gods, with tarpaulin covered boxes beside the gate that vanish once the team is through.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When the repaired gate redials P4A-771, the dialing computer shows the chevrons for Abydos, not P4A-771.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Major General George S. Hammond (Don S. Davis), Dr. Daniel Jackson (Michael Shanks) and Teal'c (Christopher Judge) reach Antarctica from Colorado implausibly fast, faster than rescue teams from McMurdo would arrive.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "During the audio commentary for Watergate, Martin Wood mentions that the set on this episode was refrigerated to below freezing.",
+        "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+      }
+    ],
+    "broadcast": [
+      {
+        "text": "When the episode first aired, the TV listing description gave away that Captain Samantha Carter (Amanda Tapping) and Colonel Jack O'Neill (Richard Dean Anderson) were stranded at another gate on Earth.",
+        "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Siler and Hammond on repair time",
+      "moment": "MSgt. Sylvester Siler (Dan Shea) insists 24 hours is the best he can do after Major General George S. Hammond (Don S. Davis) offers half that, a reference to Star Trek engineers who are given less time than they ask and still deliver.",
+      "kind": "paraphrase",
+      "work": "Star Trek (engineer repair estimates)",
+      "creator": "Gene Roddenberry (creator)",
+      "year": 1966,
+      "explainer": "Star Trek's ship engineers, beginning with Montgomery Scott, made a running pattern of long repair estimates beaten under pressure.",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "The Antarctic Beta Gate",
+      "laterCode": "S03E22",
+      "laterTitle": "Nemesis",
+      "who": "Stargate Command",
+      "note": "This comes back: watch the Antarctic gate found here step into service after the events of Nemesis (S03E22).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    },
+    {
+      "para": null,
+      "scene": "The Antarctic Beta Gate",
+      "laterCode": "S06E02",
+      "laterTitle": "Redemption Part 2",
+      "who": "Stargate Command",
+      "note": "This comes back: watch what Anubis does to the gate line that begins with this Antarctic discovery in Redemption Part 2 (S06E02).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    },
+    {
+      "para": null,
+      "scene": "The Antarctic gate in an alternate timeline",
+      "laterCode": "S08E19",
+      "laterTitle": "Moebius",
+      "who": "SG-1",
+      "note": "This comes back: watch this Antarctic gate appear in an alternate timeline in Moebius (S08E19).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Amanda Tapping's MacUseless outtake rant at Richard Dean Anderson",
+      "reason": "A famous outtake documented in the export and on DVD specials, not a moment in the aired episode, so it is not shipped as a reference."
+    }
+  ]
+}

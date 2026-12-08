@@ -1,0 +1,92 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Cast and crew, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The exterior scenes on PB5-926 were filmed at the Richmond Sand Dunes.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "The vital signs monitor beside Apophis reads Patient: Apophis at the top and Patient: Carter Jacob at the bottom, a reused image from The Tok'ra, Part 2.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Just after Martouf asks Dr. Janet Fraiser (Teryl Rothery) what she was injecting Apophis with, she takes off her left glove. The shot changes, and she takes off her left glove again. The wiki marks the moment at about 24:09 on the DVD release.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "As Sokar's attack heats the iris to around 200 degrees it glows redder, but when Stargate Command opens a wormhole with the rapid dialing program, the iris shows no residual effect of the heat.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Satan",
+        "text": "Satan is the adversary figure of Judaism, Christianity and Islam, developed in Christian tradition into the Devil, a fallen angel who opposes God and tempts humanity. The episode presents the Goa'uld Sokar as the being behind the Satan figure on Earth.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "Dr. Daniel Jackson (Michael Shanks) says Sokar was basically the original Satan, and Colonel Jack O'Neill (Richard Dean Anderson) answers, 'Well, isn't that special?'",
+      "kind": "direct quote",
+      "work": "Saturday Night Live",
+      "creator": "Lorne Michaels",
+      "year": 1975,
+      "explainer": "Saturday Night Live is the American sketch comedy series created by Lorne Michaels in 1975. Dana Carvey's Church Lady character, a regular in the late 1980s, was famous for the catchphrases 'Well, isn't that special?' and 'Could it be Satan?'",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 6,
+      "scene": null,
+      "laterCode": "S03E12",
+      "laterTitle": "Jolinar's Memories",
+      "who": "SG-1 and Martouf (J. R. Bourne)",
+      "note": "This comes back: Martouf (J. R. Bourne) predicts here what Sokar will do with Apophis' body once it is returned. Watch for Apophis (Peter Williams) again in Jolinar's Memories (S03E12).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S03E13",
+      "laterTitle": "The Devil You Know",
+      "who": "SG-1, facing Sokar in a human host",
+      "note": "This comes back: Sokar appears here only as an image in the Stargate, resembling an Unas. Watch for him in a human host in The Devil You Know (S03E13).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S02E22",
+      "laterTitle": "Out of Mind",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson) and SG-1",
+      "note": "This comes back: watch for Sokar's attack through the Stargate replayed through Hathor's memory recall device in the clip show Out of Mind (S02E22).",
+      "source": "Stargate Wiki Out of Mind episode page, Production notes"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Hammond and Apophis sharing a scene again in Point of View",
+      "reason": "Documented as an actors sharing a scene note about Don S. Davis and Peter Williams, not a return of this episode's events."
+    },
+    {
+      "candidate": "Apophis' story ending in Enemies",
+      "reason": "The trivia chain states the outcome of Apophis' arc, which the callback format must not state; the Jolinar's Memories callback covers the documented return without outcomes."
+    }
+  ],
+  "code": "S02E18"
+}

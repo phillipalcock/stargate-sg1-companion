@@ -1,0 +1,89 @@
+{
+  "callbacks": [
+    {
+      "laterCode": "S04E13",
+      "laterTitle": "The Curse",
+      "note": "This comes back: Dr. Steven Rayner raises Dr. Daniel Jackson's (Michael Shanks) old theory that aliens built the pyramids, and what it cost his career, in The Curse (S04E13).",
+      "para": null,
+      "scene": "Jackson's past, his pyramid theory",
+      "source": "Stargate Wiki episode page, Trivia",
+      "who": "Dr. Steven Rayner and Dr. Daniel Jackson (Michael Shanks)"
+    },
+    {
+      "para": null,
+      "scene": "The crystal skull and the giant aliens",
+      "laterCode": "S09E18",
+      "laterTitle": "Arthur's Mantle",
+      "who": "SG-1 reach back to this mission when an Ancient device phases them out of sight",
+      "note": "This comes back: watch the team reach back to the crystal skull and the giant aliens when Merlin's device phases them out in Arthur's Mantle.",
+      "source": "Stargate Wiki, Arthur's Mantle episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "checked": true,
+  "code": "S03E21",
+  "memes": [],
+  "production": {
+    "broadcast": [],
+    "commentary": [],
+    "explainers": [],
+    "goofs": [
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "Walking from the Stargate to the Mayan pyramid, all five figures cast shadows on the walkway, including Jackson, who is out of phase and invisible; his shadow also shows when he walks ahead of the team into the hospital."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "As SG-1 enters the cavern and crosses the catwalk, the green screen work shows in the rocks above passing through Teal'c's (Christopher Judge) head."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "Jackson lands from his fall with his hands and face hanging over the ledge; when the shot changes to Teal'c walking through him, he has moved about two feet back from the edge."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "When Teal'c runs out of the cavern the first time, he can be seen sidestepping the fallen Jackson instead of running through him."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "Jackson walks through a closed door at the hospital instead of waiting to be let in, then leans against a wall instead of passing through it."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "The lid of the transportation box does not close over the crystal skull when Teal'c puts it in, but the box is fully closed by the time he reaches the MALP, and closed again at Stargate Command."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "When Teal'c reports that the rest of the team teleported, the point of view shot comes from the walkway, although he was standing on the wider round platform with the others (38:19 mark)."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "Jackson walks the narrow catwalk over a bottomless pit without difficulty, although he said in Thor's Chariot that he is afraid of heights."
+      }
+    ],
+    "homeMedia": [],
+    "locations": [
+      {
+        "source": "Stargate Wiki episode page, Production notes",
+        "text": "The scenes at the psychiatric hospital were filmed at the British Columbia Children's Hospital."
+      }
+    ]
+  },
+  "references": [
+    {
+      "creator": "Jay Ward",
+      "explainer": "Bullwinkle is the moose half of Jay Ward's cartoon duo Rocky and Bullwinkle, and O'Neill reaches for the name at the sight of the giant alien Quetzalcoatl.",
+      "kind": "name drop",
+      "moment": "Seeing the giant alien appear behind him, Colonel Jack O'Neill (Richard Dean Anderson) exclaims: 'Holy smoke, Bullwinkle!'",
+      "para": null,
+      "scene": "The cavern, the giant aliens arrive",
+      "source": "Stargate Wiki episode page, Notable quotes",
+      "work": "The Rocky and Bullwinkle Show",
+      "year": 1959
+    }
+  ],
+  "rejected": [],
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Goofs, Notable quotes), read 2026-12-08",
+    "Repo export trivia field for S03E21"
+  ]
+}

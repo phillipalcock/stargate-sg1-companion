@@ -1,0 +1,68 @@
+{
+  "code": "S04E22",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "The event horizon being pulled into the gate, as it did in A Matter of Time, should still have occurred while the gate was inside the cargo bay.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When the clamps holding the Stargate are released, there are no glyphs visible on the Stargate.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Twelve minutes in, as a Tok'ra guard deploys his Zat'nik'tel it does not deploy all the way, and he leans it forward slightly to get it to fully deploy.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When the two Jaffa ring down to Vorash to pick up Tanith (Peter Wingfield), the Jaffa on the left has his skirt on backwards; in his following scene the skirt is the right way round.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "The episode was nominated for the Primetime Emmy Award for Outstanding Special Visual Effects for a Series (James Tichenor, Shannon Gurney, Bruce Woloshyn, Robin Hackl, Doug Campbell, Debora Dunphy, Kent Matheson, Craig Van Den Biggelaar and Rod Bland).",
+        "source": "Stargate Wiki episode page (Awards), read 8 December 2026"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Supernova",
+        "text": "A supernova is the explosion of a star at the end of its life, briefly outshining whole galaxies and scattering the star's material into space. A supernova can be triggered when a massive star's core collapses or when a white dwarf gains too much mass.",
+        "source": "Wikipedia"
+      },
+      {
+        "term": "Black hole",
+        "text": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape from inside its event horizon. Black holes form when very massive stars collapse, and supermassive ones sit at the centres of most large galaxies.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 15,
+      "scene": null,
+      "laterCode": "S05E01",
+      "laterTitle": "Enemies",
+      "who": "SG-1 and Jacob Carter (Carmen Argenziano), stranded with Apophis (Peter Williams)",
+      "note": "Exodus is part 1 of 3. The stand off resumes in Enemies, the Season 5 premiere, where SG-1 and Jacob Carter (Carmen Argenziano) are still trapped four million light years from home with Apophis' (Peter Williams) mothership facing them.",
+      "source": "Stargate Wiki episode page (episode header and Trivia), read 8 December 2026"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The opening spaceship shot as a tribute to Star Wars, and the dragon like skeleton on Vorash as reminiscent of Star Wars: Episode IV A New Hope",
+      "reason": "The wiki hedges both: the opening \"may be a tribute\" and the skeleton is \"also reminiscent of\" Episode IV. Hedged resemblance is not a documented reference."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "code": "S04E15",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Cast and crew; the page lists no Goofs section for this episode), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The house used for the Kinsey residence is reused for Major General George S. Hammond's (Don S. Davis) house.",
+        "source": "Stargate Wiki episode page (Production notes), read 8 December 2026"
+      },
+      {
+        "text": "The scenes on the beach were shot at Sunset Beach Park.",
+        "source": "Stargate Wiki episode page (Production notes), read 8 December 2026"
+      },
+      {
+        "text": "The scenes at Harold Maybourne's (Tom McBeath) safehouse were shot at Kensington Place.",
+        "source": "Stargate Wiki episode page (Production notes), read 8 December 2026"
+      }
+    ],
+    "goofs": [],
+    "commentary": [
+      {
+        "text": "According to the DVD commentary, Senator Robert Kinsey's (Ronny Cox) dog Oscar actually belongs to Richard Dean Anderson (Colonel Jack O'Neill).",
+        "source": "Stargate Wiki episode page (Production notes, citing the DVD commentary), read 8 December 2026"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Chain reaction",
+        "text": "In nuclear physics, a chain reaction is a self sustaining sequence in which neutrons released by one fission trigger further fissions. It is the principle behind both nuclear reactors and nuclear weapons.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 5,
+      "scene": null,
+      "moment": "Seeking help from the imprisoned Harold Maybourne (Tom McBeath), Colonel Jack O'Neill (Richard Dean Anderson) is offered a quid pro quo, as Hannibal Lecter does with Clarice Starling in The Silence of the Lambs.",
+      "kind": "homage",
+      "work": "The Silence of the Lambs",
+      "creator": "Thomas Harris (novel); Jonathan Demme (film)",
+      "year": 1991,
+      "explainer": "The Silence of the Lambs is the 1991 film, from Thomas Harris's novel, in which the imprisoned killer Hannibal Lecter trades insights with FBI trainee Clarice Starling, quid pro quo. The wiki, citing the DVD commentaries, says this episode carries many references to the film.",
+      "source": "Stargate Wiki episode page (Cultural references, citing the DVD commentaries), read 8 December 2026"
+    },
+    {
+      "para": 13,
+      "scene": null,
+      "moment": "The final telephone conversation, with Harold Maybourne (Tom McBeath) calling Colonel Jack O'Neill (Richard Dean Anderson) from an exotic place after his escape, mirrors Lecter's closing call to Clarice in The Silence of the Lambs.",
+      "kind": "homage",
+      "work": "The Silence of the Lambs",
+      "creator": "Thomas Harris (novel); Jonathan Demme (film)",
+      "year": 1991,
+      "explainer": "At the end of The Silence of the Lambs, Hannibal Lecter telephones Clarice Starling from a tropical location after escaping custody. The wiki, citing the DVD commentaries, names this as one of the episode's references to the film.",
+      "source": "Stargate Wiki episode page (Cultural references, citing the DVD commentaries), read 8 December 2026"
+    },
+    {
+      "para": 7,
+      "scene": null,
+      "moment": "Arriving at Senator Robert Kinsey's (Ronny Cox) house, Colonel Jack O'Neill (Richard Dean Anderson) introduces himself and Harold Maybourne (Tom McBeath): \"Afternoon, ma'am. I'm Mr. Starsky and this is... Hutch.\"",
+      "kind": "name drop",
+      "work": "Starsky and Hutch",
+      "creator": "William Blinn",
+      "year": 1975,
+      "explainer": "Starsky and Hutch was an American police series created by William Blinn, airing on ABC from 1975 to 1979. It followed detectives David Starsky (Paul Michael Glaser) and Ken Hutchinson (David Soul).",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 10,
+      "scene": null,
+      "laterCode": "S07E20",
+      "laterTitle": "Inauguration",
+      "who": "Senator Robert Kinsey (Ronny Cox)",
+      "note": "This comes back: the evidence Colonel Jack O'Neill (Richard Dean Anderson) and Harold Maybourne (Tom McBeath) collect against Senator Robert Kinsey (Ronny Cox) here is seen again in Inauguration (S07E20).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    },
+    {
+      "para": 10,
+      "scene": null,
+      "laterCode": "S07E22",
+      "laterTitle": "Lost City, Part 2",
+      "who": "Senator Robert Kinsey (Ronny Cox)",
+      "note": "This comes back: watch for the file of evidence against Senator Robert Kinsey (Ronny Cox) gathered in this episode surfacing again in Lost City, Part 2 (S07E22).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The original ending, Maybourne walking free while O'Neill looked the other way",
+      "reason": "The producers dropped it as out of character for O'Neill; it is an unmade ending, recorded here only as a rejected candidate, not as episode content."
+    }
+  ]
+}

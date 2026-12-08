@@ -1,0 +1,71 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes at Saint Christina's Hospital were shot in a disused wing of Riverview Sanitarium.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 3,
+      "scene": null,
+      "moment": "Planning the coded message to Harold Maybourne (Tom McBeath), Dr. Daniel Jackson (Michael Shanks) asks if Maybourne is a fan of Godzilla movies, and Colonel Jack O'Neill (Richard Dean Anderson) replies that he strikes him as more of a Mothra guy.",
+      "kind": "name drop",
+      "work": "Godzilla (Gojira)",
+      "creator": "Ishiro Honda (director)",
+      "year": 1954,
+      "explainer": "Gojira, released in English as Godzilla, is the 1954 Japanese film that introduced the giant reptilian monster and began the long running giant monster, or kaiju, movie tradition in Japan.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 3,
+      "scene": null,
+      "moment": "In the same exchange, O'Neill calls Maybourne more of a Mothra guy than a Godzilla fan.",
+      "kind": "name drop",
+      "work": "Mothra",
+      "creator": "Ishiro Honda (director)",
+      "year": 1961,
+      "explainer": "Mothra introduced the giant moth like creature, usually regarded as female, who went on to appear in many Japanese giant monster films, often alongside Godzilla.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 10,
+      "scene": null,
+      "moment": "Colonel Frank Simmons (John de Lancie), taking custody of the Goa'uld, says, \"Wanna live? You come with me.\"",
+      "kind": "paraphrase",
+      "work": "The Terminator",
+      "creator": "James Cameron",
+      "year": 1984,
+      "explainer": "The Terminator is the 1984 science fiction film in which a killer cyborg is sent back in time, and its franchise made the protective warning \"Come with me if you want to live\" a recurring catchphrase. Simmons' line reworks it.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "O'Neill calling Maybourne G Gordon, after G. Gordon Liddy of Watergate",
+      "reason": "The wiki documents it as a reference to a real person, not to a work, so it does not fit the references schema of work, creator and year."
+    },
+    {
+      "candidate": "The Starsky and Hutch aliases used again for O'Neill and Maybourne",
+      "reason": "Already shipped as a reference in 2001 (S05E10); here the wiki documents it as an in series callback to Chain Reaction, not a new cultural reference."
+    },
+    {
+      "candidate": "Original script lines and cut comedy scenes from Production notes",
+      "reason": "Documented production facts, but they fit none of the schema production categories."
+    }
+  ],
+  "code": "S05E11"
+}

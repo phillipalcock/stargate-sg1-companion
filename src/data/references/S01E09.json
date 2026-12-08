@@ -1,0 +1,102 @@
+{
+  "code": "S01E09",
+  "checked": true,
+  "sourcesChecked": [
+    "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day",
+    "Stargate Wiki Thor's Hammer device page, History section, read 8 December 2026",
+    "Browser search result for the Thor's Hammer episode page, read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "Some scenes on Cimmeria were shot at the Water Channels in Britannia Beach, British Columbia.",
+        "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Dr. Daniel Jackson (Michael Shanks) and the MALP are on the ramp as chevron two encoded is announced; the MALP could not clear the ramp before the wormhole engages and should have been destroyed, yet it is not.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [
+      {
+        "text": "This episode, along with Hathor, is featured on the Region 2 release of Stargate SG-1: The Complete Second Season.",
+        "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+      }
+    ],
+    "explainers": [
+      {
+        "term": "Mjolnir",
+        "text": "In Norse mythology Mjolnir is Thor's hammer, a short handled weapon said never to miss and always to return to his hand. The episode's Asgard device takes its name and shape from it.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 7,
+      "scene": null,
+      "moment": "SG-1 leaves the Sagan Institute Box for Kendra to give to Thor if he returns.",
+      "kind": "name drop",
+      "work": "Carl Sagan and the Sagan Institute Box",
+      "creator": "Carl Sagan",
+      "year": 1997,
+      "explainer": "Carl Sagan was an American astronomer and science popularizer; the box is an homage to him, carrying a greeting about Earth's cultures, religions and histories.",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    },
+    {
+      "para": null,
+      "scene": "Gairwyn, meeting Carter and Jackson",
+      "moment": "Gairwyn tells Captain Samantha Carter (Amanda Tapping) and Dr. Daniel Jackson (Michael Shanks): You're a little short for gods. The line may also echo Princess Leia's line to Luke Skywalker in Star Wars.",
+      "kind": "paraphrase",
+      "work": "Star Wars: Episode IV, A New Hope",
+      "creator": "George Lucas",
+      "year": 1977,
+      "explainer": "The first Star Wars film, in which Princess Leia, rescuing Luke in stormtrooper armor, asks if he is a little short for a stormtrooper.",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "SG-1 destroys Thor's Hammer to free Teal'c",
+      "laterCode": "S02E06",
+      "laterTitle": "Thor's Chariot",
+      "who": "SG-1 and Thor",
+      "note": "This comes back: watch SG-1 return to Cimmeria and answer for the Hammer when Heru'ur invades in Thor's Chariot (S02E06).",
+      "source": "Stargate Wiki Thor's Hammer device page, History"
+    },
+    {
+      "para": null,
+      "scene": "Kendra names Marduk",
+      "laterCode": "S05E08",
+      "laterTitle": "The Tomb",
+      "who": "SG-1",
+      "note": "This comes back: watch SG-1 meet the Marduk that Kendra first names here in The Tomb (S05E08).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    },
+    {
+      "para": null,
+      "scene": "First mention of the Asgard",
+      "laterCode": "S02E06",
+      "laterTitle": "Thor's Chariot",
+      "who": "SG-1 and Thor",
+      "note": "This comes back: watch SG-1 meet the Asgard in their true form for the first time in Thor's Chariot (S02E06).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Gairwyn's short for gods line as a certain Star Wars quote",
+      "reason": "The export says it may also be a Star Wars reference, so the homage is shipped with that caution and the Sagan box is the firm reference."
+    },
+    {
+      "candidate": "James Earl Jones voicing the Unas Ruax",
+      "reason": "Casting trivia in the export, including his Darth Vader and Conan roles, not an in episode reference."
+    }
+  ]
+}

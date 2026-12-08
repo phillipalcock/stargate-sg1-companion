@@ -1,0 +1,168 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page for 1969 (episode) (Notes: Trivia, Production notes, Cultural references, Cast and crew, Goofs), read 2026-12-08",
+    "The task URL resolves to the 1969 year article; the episode page was found by search and read instead"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes at the Yonkers Observatory were filmed in the Gordon MacMillan Southam Observatory at the H. R. MacMillan Space Centre.",
+        "source": "Stargate Wiki episode page, Production notes"
+      },
+      {
+        "text": "The scenes at the Washington D.C. Armory were filmed at the Seaforth Armoury.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "As the bus approaches Chicago, the Sears Tower, now called the Willis Tower, is shown in the skyline, although its construction did not begin until 1970.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Although the bus is surrounded by vintage vehicles on the bridge, the oncoming traffic is made up of more modern cars.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Despite having no dampeners installed, there is no seismic occurrence when the gate is activated in 1969.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When SG-1 are caught in the armory warehouse, the guards' revolvers sound like semi-automatic pistols, with the ping of a recoiling slide present in the audio effect.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The 1969 Lt. George S. Hammond played by Aaron Pearl has brown eyes, whereas the older Hammond played by Don S. Davis has blue eyes.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The Security Forces Airmen in 1969 wear blue berets, which did not become part of the Air Force uniform until 1976.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When SG-1 escape in 1969, the truck carrying their equipment is painted in four color woodland camouflage. That pattern was not used until 1975; a US military truck in 1969 would be flat olive drab green.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Teal'c (Christopher Judge) says that if his prim'ta were allowed to fully mature it could take him as its host. Later episodes, including Crossroads and The First Ones, seem to retcon this to not be possible, or only ambiguously possible.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "In the German version, Dr. Daniel Jackson (Michael Shanks) uses a French accent instead of a German one while talking to Catherine Langford about the Stargate.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Woodstock",
+        "text": "Woodstock was a real music festival held from August 15 to August 18, 1969, on a farm near Bethel, New York. It drew an audience of over 400,000 and became the defining event of the 1960s counterculture. Michael and Jennifer Clark are driving to it in the episode.",
+        "source": "Wikipedia"
+      },
+      {
+        "term": "Grandfather paradox",
+        "text": "The grandfather paradox is a classic time travel puzzle: if a traveller went back and prevented their own grandfather from having children, the traveller would never be born, yet then could not have made the trip. Captain Samantha Carter (Amanda Tapping) half explains it in the episode.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "Under interrogation in 1969, Colonel Jack O'Neill (Richard Dean Anderson) claims his name is Captain James T. Kirk of the Starship Enterprise.",
+      "kind": "name drop",
+      "work": "Star Trek",
+      "creator": "Gene Roddenberry",
+      "year": 1966,
+      "explainer": "Star Trek is the science fiction television series created by Gene Roddenberry that first aired in 1966, following Captain James T. Kirk and the crew of the starship Enterprise. In 1969 it was a recently cancelled show with a small, devoted audience.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "O'Neill later gives his name as Luke Skywalker during the same interrogation, eight years before the first Star Wars film existed.",
+      "kind": "name drop",
+      "work": "Star Wars",
+      "creator": "George Lucas",
+      "year": 1977,
+      "explainer": "Star Wars is George Lucas's 1977 film that introduced Luke Skywalker. The wiki notes the joke lands because no one in 1969 could know the name, as the film was not released until 1977.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 3,
+      "scene": null,
+      "moment": "Posing as aliens for Michael and Jennifer Clark, O'Neill says they came to Earth a long, long time ago, and Dr. Daniel Jackson (Michael Shanks) adds, 'From a galaxy far, far away.'",
+      "kind": "direct quote",
+      "work": "Star Wars",
+      "creator": "George Lucas",
+      "year": 1977,
+      "explainer": "Every Star Wars film opens with the text 'A long time ago in a galaxy far, far away' before the title crawl. Jackson's line reworks that famous opening for SG-1's cover story.",
+      "source": "Stargate Wiki episode page, Notable quotes"
+    },
+    {
+      "para": 4,
+      "scene": null,
+      "moment": "Arriving in the far future, O'Neill calls out, 'Auntie Em! Auntie Em!'",
+      "kind": "name drop",
+      "work": "The Wizard of Oz",
+      "creator": "L. Frank Baum",
+      "year": 1900,
+      "explainer": "Aunt Em is Dorothy's aunt in L. Frank Baum's 1900 novel The Wonderful Wizard of Oz and the 1939 film The Wizard of Oz, where Dorothy calls for her after landing in Oz. The wiki calls this another of the series' Wizard of Oz references.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 3,
+      "scene": null,
+      "laterCode": "S06E14",
+      "laterTitle": "Smoke & Mirrors",
+      "who": "Teal'c (Christopher Judge), questioned by Jonas Quinn",
+      "note": "This comes back: Teal'c (Christopher Judge) quietly learns to drive on this trip, at the wheel of Michael Clark's bus. Watch what he tells Jonas Quinn about it in Smoke & Mirrors (S06E14).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 1,
+      "scene": null,
+      "laterCode": "S10E06",
+      "laterTitle": "200",
+      "who": "Dr. Daniel Jackson (Michael Shanks), Lt. Colonel Samantha Carter (Amanda Tapping) and Teal'c (Christopher Judge)",
+      "note": "This comes back: watch for the joke Jackson, Carter and Teal'c make about O'Neill's time in 1969 in 200 (S10E06). The wiki notes the comments were made in jest.",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": null,
+      "scene": "Whole episode",
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Joe Spencer, a barber in Indiana, lives this mission through the Ancient communication stones",
+      "note": "This comes back: watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.",
+      "source": "Stargate Wiki, Citizen Joe episode page (clip list), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The episode's time loop as a reference to the Terminator franchise",
+      "reason": "The trivia compares the self fulfilling loop to Terminator as an analysis of the concept; the episode makes no documented reference to the films."
+    },
+    {
+      "candidate": "References to this episode in Window of Opportunity and 2010",
+      "reason": "The trivia says the episode is referenced in both, but gives no moment or character detail, so no verified callback note could be written."
+    },
+    {
+      "candidate": "Cassandra's device explained as a remote DHD and time travel device in the novel Stargate SG-1: Roswell, and the Hammond and Jacob Carter history in Moebius Squared",
+      "reason": "Novel only explanations, not later episodes, so no laterCode exists for them."
+    },
+    {
+      "candidate": "Further goofs beyond the eight kept, including the grandfather paradox discussion, the ontological paradox around Cassandra, and Hammond's thirty years ago line",
+      "reason": "Dropped under the brief's rule to keep the eight most substantial goofs from a long list; the kept eight are the concrete on screen anachronisms and continuity errors."
+    }
+  ],
+  "code": "S02E21"
+}

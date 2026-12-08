@@ -1,0 +1,114 @@
+{
+  "code": "S04E06",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)",
+    "Memes check: the full Notes section (Trivia, Production notes, Cultural references, Cast and crew, Goofs) was read for any documented fandom or meme life for the golf through the Stargate scene and the backswing line; the page documents neither as a meme, so memes is empty."
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "The meteorological data collection system is installed too low to the ground and too close to the ruins; a real system placed there would not get proper readings, as the ruins would block wind and rain.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When SG-1 arrives on P4X-639 for the first time after the loop begins, Major Samantha Carter's (Amanda Tapping) foot passes through the solid portion of the gate.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When Stargate Command tries to dial Tollana and the seventh chevron will not lock, the Earth symbol is shown as the point of origin, but the SGC was using the Beta Gate, which has a different point of origin symbol; the wiki notes this recurs in seasons 4 and 5 because only one rotating ring Stargate prop was made.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Major Samantha Carter (Amanda Tapping) says they have been sitting in the commissary; a US military commissary is a grocery store, and the correct term would be mess hall or dining facility.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Teal'c (Christopher Judge) answers that Colonel Jack O'Neill's (Richard Dean Anderson) golf ball travelled several billion miles; even to the nearest star, Proxima Centauri, the distance is roughly 25,000 billion miles, so several trillion would have been closer.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Carter claims there is no way to determine how long Earth was stuck in the loop, but it could be worked out from how much time had passed for the Tok'ra since their last successful contact with the SGC.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "With Earth stuck in the loop for over three months, the night sky would have changed instantly when the loop broke, as light from outside the loop caught up; astronomers everywhere would have seen the same unexplained change, which would be near impossible to cover up.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to the commentary, the repeated scenes were stripped down once the setting was established, so the episode came up short of the usual 42 minutes. Extra light scenes were added to reach full length, among them the juggling, the pottery, golfing through the Stargate, biking through the base, and Colonel Jack O'Neill's (Richard Dean Anderson) condiment face art.",
+        "source": "Stargate Wiki episode page (Production notes, citing the commentary), read 8 December 2026"
+      },
+      {
+        "text": "According to the commentary, because so many scenes were repeats, the shooting days went very quickly, with less set-up between shots, and the cast and crew enjoyed going home on time or early.",
+        "source": "Stargate Wiki episode page (Production notes, citing the commentary), read 8 December 2026"
+      },
+      {
+        "text": "In an interview, the producers said they had long been looking for a chance to show someone golfing through the gate, and seized the opportunity when the episode came up short after principal filming.",
+        "source": "Stargate Wiki episode page (Production notes, citing a producer interview), read 8 December 2026"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Coronal mass ejection",
+        "text": "A coronal mass ejection is a large release of plasma and magnetic field from the Sun's outer atmosphere, the corona. When one reaches Earth it can cause a geomagnetic storm, disturbing radio signals and power grids.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 17,
+      "scene": null,
+      "moment": "Near the end, Colonel Jack O'Neill (Richard Dean Anderson) makes a brief reference to Groundhog Day after months of reliving the same hours.",
+      "kind": "name drop",
+      "work": "Groundhog Day",
+      "creator": "Harold Ramis",
+      "year": 1993,
+      "explainer": "Groundhog Day is the 1993 film directed by Harold Ramis, in which a weatherman played by Bill Murray relives the same day over and over. The wiki says the film was partly an inspiration for this episode.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    },
+    {
+      "para": null,
+      "scene": "Hammond's office, an off-world activation alarm sounds",
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) says \"D'oh\" as he and Teal'c leave Major General George S. Hammond's (Don S. Davis) office.",
+      "kind": "direct quote",
+      "work": "The Simpsons",
+      "creator": "Matt Groening",
+      "year": 1989,
+      "explainer": "The Simpsons is a long running animated sitcom, and D'oh is Homer Simpson's catchphrase. The wiki notes it is O'Neill's favourite show and that he says it in Small Victories and Divide and Conquer as well.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [
+    {
+      "para": 14,
+      "scene": null,
+      "name": "In the middle of my backswing!",
+      "moment": "Trapped in the time loop, Colonel Jack O'Neill (Richard Dean Anderson) tees off through the open Stargate with Teal'c (Christopher Judge) as his caddy, and roars 'In the middle of my backswing!' when General Hammond interrupts the shot.",
+      "usage": "The golf through the gate still and the backswing line circulate as meme images and quoted shorthand for cheerful rule breaking and for anything interrupted at the worst moment; GateWorld calls the golf through the wormhole the episode's iconic moment.",
+      "source": "GateWorld, 'Stargate SG-1's Five Funniest Episodes' (golf through the wormhole named the iconic moment), read 2026-12-08; CBR, 'Stargate SG-1's Window of Opportunity Remains a 10/10 Sci-Fi Gem', read 2026-12-08"
+    }
+  ],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Star Trek: The Next Generation, Cause and Effect, as a reference",
+      "reason": "The wiki notes the earlier episode had a similar time loop premise; a similar premise in another show is a comparison, not a reference made by this episode."
+    },
+    {
+      "candidate": "The Ancient contagion, first mentioned here, as a callback to later seasons",
+      "reason": "The wiki says it emerges as a key plot element in later seasons but names no specific later episode on this page, so no laterCode can be grounded."
+    },
+    {
+      "candidate": "The novel Stargate SG-1: Relativity identifying Janus as the creator of the time loop device",
+      "reason": "It is a tie-in novel, not a later episode, so it does not fit the episode callback format."
+    }
+  ]
+}

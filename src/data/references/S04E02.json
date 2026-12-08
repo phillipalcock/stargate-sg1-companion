@@ -1,0 +1,57 @@
+{
+  "code": "S04E02",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "When Colonel Jack O'Neill (Richard Dean Anderson) is about to shoot down the Breeder reconnaissance drone, he describes it as an old biplane, but the craft shown looks like a delta-winged aircraft.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to the audio commentary, the aerial shots in this episode are stock footage from the film Firefox (1982).",
+        "source": "Stargate Wiki episode page (Production notes, citing the audio commentary), read 8 December 2026"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Heavy water",
+        "text": "Heavy water is water in which the hydrogen atoms are the heavier isotope deuterium. It is used as a moderator in some nuclear reactors, which is why it featured in wartime nuclear programs.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 5,
+      "scene": null,
+      "moment": "The Eurondans are revealed as a single phenotype people who practice planned breeding and eugenics, depend on heavy water, and fight from an embattled bunker.",
+      "kind": "homage",
+      "work": "Nazi Germany in World War II",
+      "creator": "Historical events",
+      "year": 1939,
+      "explainer": "The wiki sets out the parallels in detail: racial purity and eugenics, a heavy water dependence recalling the sabotage of heavy water for the German nuclear program, a bunker recalling the Fuhrerbunker in 1945, and Alar's hope of working for Earth recalling Operation Paperclip.",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Euronda and Alar as an allusion to Communist North Korea and the Kim dynasty",
+      "reason": "The wiki presents this as a similarity noticed by fans, with no production source, so it is not a documented reference."
+    },
+    {
+      "candidate": "The novel Stargate SG-1: Alliances, set just after this episode, as a callback",
+      "reason": "It is a tie-in novel, not a later episode, so it does not fit the episode callback format."
+    }
+  ]
+}

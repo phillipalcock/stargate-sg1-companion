@@ -1,0 +1,83 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs, Awards), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "In the final battle, Teal'c (Christopher Judge) is shown with his training staff already broken immediately before the staff is actually broken.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When K'tano (Rick Worthy) steps onto the battlefield against Nirrti's Jaffa, an enemy Jaffa places his Ma'Tok staff against K'tano's chest, but from the angle behind K'tano the staff points at him from further away, and in the next shot it is against his chest again.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Imhotep calls the Tau'ri slayers of Ra, Hathor, Setesh, Heru'ur, Sokar, Cronus and Apophis. Ra, Hathor and Setesh were killed by members of SG-1, but the others were not: Apophis' deaths were allowed or only indirectly caused by the Tau'ri, Heru'ur's and Sokar's deaths were indirectly facilitated, and Cronus was killed by the android Teal'c.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "As Colonel Jack O'Neill (Richard Dean Anderson) describes the FN P90 as a weapon of war, he briefly points the muzzle towards Major Samantha Carter (Amanda Tapping), who visibly flinches.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "The episode was nominated for a Leo Award for Best Overall Sound in a Dramatic Series (David Cyr, Sina Oroomchi, Iain Pattison and Dave Hibbert).",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Imhotep",
+        "text": "Imhotep was a real ancient Egyptian official and architect of the third millennium BC, credited with designing the Step Pyramid at Saqqara, and later worshipped as a god of medicine and wisdom. The Goa'uld Imhotep in this episode took his name and identity.",
+        "source": "Wikipedia"
+      },
+      {
+        "term": "Capoeira",
+        "text": "Capoeira is an Afro-Brazilian martial art combining fighting, dance, acrobatics and music. The Jaffa martial art Mastaba performed in this episode is based on capoeira, according to the episode's production notes.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "The rebel Jaffa camp on Cal Mah",
+      "moment": "Surveying the camp, Colonel Jack O'Neill (Richard Dean Anderson) asks Bra'tac (Tony Amendola), \"Deliverance. Do you have any idea what happened to the guys in that movie?\"",
+      "kind": "name drop",
+      "work": "Deliverance",
+      "creator": "John Boorman (director)",
+      "year": 1972,
+      "explainer": "Deliverance, adapted from James Dickey's 1970 novel, follows four city men on a canoe trip through the Georgia back country that turns into a fight for survival. O'Neill is warning that an isolated camp of armed men may not be as welcoming as it looks.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S08E17",
+      "laterTitle": "Reckoning Part 2",
+      "who": "Rak'nor (Obi Ndefo) and the Rebel Jaffa",
+      "note": "This comes back: Rak'nor dismisses the P90 here as not a true weapon, but the Rebel Jaffa carry P90s into the Battle of Dakara in Reckoning Part 2 (S08E17). Watch what the Tau'ri guns do there.",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Colonel Jack O'Neill's line that K'tano believes he can walk on water, as a Bible reference",
+      "reason": "Documented in Cultural references as an allusion to Jesus walking on water, but the schema needs a creator and year for the work, which cannot be stated for the Bible in those terms."
+    },
+    {
+      "candidate": "Mastaba as the name of ancient Egyptian tombs",
+      "reason": "Documented in Production notes as background on the name, but it is not a filming location, commentary, broadcast or home media fact, so it does not ship as production."
+    }
+  ],
+  "code": "S05E18"
+}

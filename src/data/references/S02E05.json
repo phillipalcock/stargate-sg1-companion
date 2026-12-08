@@ -1,0 +1,75 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Cast and crew, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "As SG-1 are brought before Pyrus in chains, Teal'c (Christopher Judge) trips over his chains as one wraps around his ankle, then swings his right leg back and forth to untangle it.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Jackson escapes his bonds and knocks out the guard, his third punch very visibly misses the guard entirely.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Captain Samantha Carter (Amanda Tapping) says SG-3 brought Naquadah back the previous year, but Lt. Colonel Bert Samuels noted in The Serpent's Lair that it was SG-5. The wiki notes both could be true.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 4,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) describes Dr. Daniel Jackson (Michael Shanks), living as royalty on Terella, as The Man Who Would Be King.",
+      "kind": "title reference",
+      "work": "The Man Who Would Be King",
+      "creator": "Rudyard Kipling",
+      "year": 1888,
+      "explainer": "The Man Who Would Be King is Rudyard Kipling's 1888 novella about two British adventurers who set themselves up as kings in a remote part of Afghanistan. It was filmed in 1975 by John Huston.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 4,
+      "scene": null,
+      "moment": "O'Neill warns Jackson that if he keeps using the sarcophagus he will go to the dark side, if he has not already.",
+      "kind": "paraphrase",
+      "work": "Star Wars",
+      "creator": "George Lucas",
+      "year": 1977,
+      "explainer": "In the Star Wars films created by George Lucas, the dark side of the Force is the path of anger and corruption that turns Jedi such as Anakin Skywalker into Sith.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "Working in the Naquadah mines, O'Neill sings 'Hi-ho, hi-ho, back to work.'",
+      "kind": "direct quote",
+      "work": "Snow White and the Seven Dwarfs",
+      "creator": "Walt Disney",
+      "year": 1937,
+      "explainer": "Snow White and the Seven Dwarfs is Walt Disney's 1937 animated film, in which the seven dwarfs sing 'Heigh-Ho' on their way to and from work in their mine.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Jackson saying he used the sarcophagus a couple of times too many, pointing back to the Stargate film and The Serpent's Lair",
+      "reason": "A backward reference to earlier stories, not a later episode callback, so it does not belong in callbacks."
+    },
+    {
+      "candidate": "Shyla's line about the beauty of trees as a series in-joke about forest scenery",
+      "reason": "Documented as an in-joke about the show's own locations, not a reference to an outside work."
+    }
+  ],
+  "code": "S02E05"
+}

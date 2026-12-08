@@ -1,0 +1,61 @@
+{
+  "code": "S01E12",
+  "checked": true,
+  "sourcesChecked": [
+    "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "MSgt. Walter Harriman (Gary Jones) calls for a medical team to the Stargate room, although the room is the Embarkation room throughout the series.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Dr. Daniel Jackson (Michael Shanks) and Nem place Omoroca on Earth 4,000 years ago and link her to the Tau'ri rebellion, but the rebellion and burial of Earth's gate are placed around 3,000 BC, about 5,000 years before.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Oannes",
+        "text": "Oannes is a figure from Babylonian tradition, described as a fish bodied teacher who emerged from the sea to give knowledge to humanity. The episode's planet and its being Nem draw on that tradition in name and form.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Daniel's journal, read by Carter",
+      "moment": "Dr. Daniel Jackson's (Michael Shanks) journal line about never getting paid repeats a line James Spader's Jackson says in the 1994 Stargate film.",
+      "kind": "direct quote",
+      "work": "Stargate (film)",
+      "creator": "Roland Emmerich and Dean Devlin",
+      "year": 1994,
+      "explainer": "The feature film that began the franchise, in which Daniel Jackson joins the first mission through the Stargate to Abydos.",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Jackson's memorial and the Argos report",
+      "laterCode": "S01E20",
+      "laterTitle": "Politics",
+      "who": "SG-1 and Senator Robert Kinsey (Ronny Cox)",
+      "note": "This comes back: watch this mission's record, including the memorial for Dr. Daniel Jackson (Michael Shanks), reviewed in Politics (S01E20).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Episode originally named Funeral for a Friend",
+      "reason": "A working title noted in the export, not a documented reference to a specific work."
+    }
+  ]
+}

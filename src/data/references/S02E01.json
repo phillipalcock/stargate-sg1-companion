@@ -1,0 +1,108 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "After Dr. Daniel Jackson (Michael Shanks) drags himself into a sarcophagus with a bloody hole in his uniform and a destroyed radio, he emerges with his clothes and radio intact and no trace of blood. Skaara's shoulder wound likewise vanishes without trace.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The computer display schematic for the Goa'uld-buster spells the element 'Naqahdah', although the established spelling is Naquadah.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "This is the first episode to open with a 'Previously on Stargate SG-1' segment, voiced by Christopher Judge (Teal'c). The segment was used throughout the series afterwards.",
+        "source": "Stargate Wiki episode page, Production notes"
+      },
+      {
+        "text": "The Transportation ring scenes aboard Apophis' Ha'tak are footage from the 1994 Stargate feature film, sped up slightly. Stock footage of the Stargate from the 1994 film is also used when the Alpha Site is dialed, and the glyphs dialed are the same as those for Abydos.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Space Shuttle Endeavour",
+        "text": "Endeavour is a real NASA Space Shuttle orbiter, first flown in 1992. It was built to replace Challenger and flew 25 missions before retirement in 2011.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Aboard Klorel's Ha'tak, planning the attack",
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) says a better idea is to get the other guys to lay down their lives for their world first.",
+      "kind": "paraphrase",
+      "work": "Speech to the Third Army",
+      "creator": "George S. Patton",
+      "year": 1944,
+      "explainer": "General George S. Patton gave a profane motivational speech to the United States Third Army in 1944, famous for the line that no soldier won a war by dying for his country, but by making the other side die for theirs.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 13,
+      "scene": null,
+      "moment": "Captain Samantha Carter (Amanda Tapping) tells Teal'c (Christopher Judge) to 'Punch it' as they exit Apophis' Ha'tak in a Death Glider.",
+      "kind": "direct quote",
+      "work": "Star Wars",
+      "creator": "George Lucas",
+      "year": 1977,
+      "explainer": "Star Wars is the 1977 space opera film written and directed by George Lucas, in which Han Solo tells his co-pilot Chewbacca to 'punch it' before the Millennium Falcon jumps to hyperspace.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 11,
+      "scene": null,
+      "laterCode": "S02E11",
+      "laterTitle": "The Tok'ra",
+      "who": "Garshaw of Belote, speaking to SG-1",
+      "note": "This comes back: watch what Garshaw of Belote tells SG-1 about who else was aboard Apophis' ships in The Tok'ra (S02E11).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 12,
+      "scene": null,
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Joe Spencer",
+      "note": "This comes back: watch what Joe Spencer does with the official reports of the fireball over Earth in Citizen Joe (S08E15).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S08E19",
+      "laterTitle": "Moebius",
+      "who": "Lt. Colonel Bert Samuels (Robert Wisden), in an alternate timeline",
+      "note": "This comes back: watch for Lt. Colonel Bert Samuels (Robert Wisden) turning up again in an alternate timeline in Moebius (S08E19).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 11,
+      "scene": null,
+      "laterCode": "S02E22",
+      "laterTitle": "Out of Mind",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson) and SG-1",
+      "note": "This comes back: watch for the destruction of Apophis' two Ha'taks replayed through Hathor's memory recall device in the clip show Out of Mind (S02E22).",
+      "source": "Stargate Wiki Out of Mind episode page, Production notes"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The Japanese title Uchū Sensō is shared with the Japanese translation of The War of the Worlds by H. G. Wells",
+      "reason": "Documented only as a translated title coincidence in the Other languages section, not as a reference made by the episode itself."
+    }
+  ],
+  "code": "S02E01"
+}

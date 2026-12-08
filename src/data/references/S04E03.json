@@ -1,0 +1,69 @@
+{
+  "code": "S04E03",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "At the start, Earth's Alpha Gate point of origin symbol is seen on the ring, but that gate was aboard Thor's ship when it crashed into the Pacific Ocean, so the gate at Stargate Command was the Beta Gate, which has a different point of origin symbol.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "The plural of court-martial is given as court-martials; it is courts-martial.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When SG-1 goes through the Stargate and SSgt. Laura Davis tells Major General George S. Hammond (Don S. Davis) she cannot close the gate, the computer shows the Stargate shutting off while its sound and blue light continue behind the blast door.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When Colonel Jack O'Neill (Richard Dean Anderson) runs in slow motion towards Major Samantha Carter (Amanda Tapping), the fires behind him flicker at normal speed.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "Anise was introduced partly in response to the ratings climb Star Trek: Voyager achieved after adding Seven of Nine. Peter DeLuise explained that the series was performing fine as it was, and the character of Anise was dropped after this short run.",
+        "source": "Stargate Wiki episode page (Production notes), read 8 December 2026"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "Dr. Daniel Jackson (Michael Shanks) says the inscription on his Atanik armband reads, \"With great power comes great responsibility.\"",
+      "kind": "direct quote",
+      "work": "Spider-Man",
+      "creator": "Stan Lee and Steve Ditko",
+      "year": 1962,
+      "explainer": "Spider-Man is the Marvel Comics superhero created by writer Stan Lee and artist Steve Ditko, first appearing in Amazing Fantasy No. 15 in 1962. The line is the motto most associated with Peter Parker and his Uncle Ben.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S04E05",
+      "laterTitle": "Divide and Conquer",
+      "who": "Dr. Daniel Jackson (Michael Shanks)",
+      "note": "This comes back: a scene of Dr. Daniel Jackson (Michael Shanks) taking the weapons-grade naquadah was filmed for this episode but cut, so watch for it surfacing as a flashback in Divide and Conquer (S04E05).",
+      "source": "Stargate Wiki episode page (Production notes and Trivia), read 8 December 2026"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Superman, listed among the episode's miscellanea",
+      "reason": "The wiki Notes do not document a specific Superman moment in the episode, so there is no verified reference to record."
+    }
+  ]
+}

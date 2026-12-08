@@ -1,0 +1,71 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Cast and crew, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "As Dr. Daniel Jackson (Michael Shanks) tries to communicate with the aliens inside a hut, his jacket patches switch from the usual SG-1 and Earth symbol designs to two Earth symbols between shots.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Early in the episode a camera catches the backs of some Pod people, and invisible zipper seams running up the back of the costumes are clearly visible.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Despite Dr. Janet Fraiser's (Teryl Rothery) discovery that the aliens' hearts are located in their abdomens, when one of them needs CPR it is performed on his chest.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At around the 34:50 mark, Captain Samantha Carter (Amanda Tapping) mentions long amplitude waves when the screen image shows long wavelength, which also has high amplitude. The terms are not interchangeable, and a consumer camcorder could not record the subsonic frequencies shown in any case.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Teal'c (Christopher Judge) returns through the Stargate, the announcement declares an off world activation followed by the noise of the unstable vortex, but the Stargate can already be seen active in the background.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The Moodshroom is more a fungus than a plant. Despite the blooming at the end, the organism is not green, so it cannot feed by photosynthesis, and it has threads in the soil similar to the vegetative body of fungi.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Symbiosis",
+        "text": "Symbiosis is a close, long term biological relationship between two different species, often benefiting both partners, as with flowering plants and their pollinators. The episode is built on a symbiotic relationship between the natives of PJ2-445 and the sound producing organisms around them.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) asks Dr. Daniel Jackson (Michael Shanks), 'What do you think, Daniel? Are they friendly spirits?'",
+      "kind": "paraphrase",
+      "work": "The Rocky and Bullwinkle Show",
+      "creator": "Jay Ward",
+      "year": 1959,
+      "explainer": "The Rocky and Bullwinkle Show is the American animated series created by Jay Ward that began in 1959, following the moose Bullwinkle and the flying squirrel Rocky in comic adventures and fractured fairy tales.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "The Twilight Zone listed as mentioned in the Appearances table",
+      "reason": "The Notes do not document the context of the mention, so no verified moment could be written for it."
+    },
+    {
+      "candidate": "Brad Wright's account of filming the Pod people outdoors in near zero temperatures",
+      "reason": "A documented production anecdote, but it names no filming location and fits none of the production categories in the schema."
+    }
+  ],
+  "code": "S02E19"
+}

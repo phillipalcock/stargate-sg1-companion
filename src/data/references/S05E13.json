@@ -1,0 +1,74 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The training ground warehouse set is the Port Mann Power Station, previously used in the episodes Tin Man, Watergate and Beneath the Surface.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "The door to Major Samantha Carter's Astrophysics Lab changes from B-4 to B-3.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "Andy Mikita was nominated for a Leo Award for Dramatic Series: Best Director for this episode.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "The episode as a whole",
+      "moment": "The plot, following four junior recruits being tested for promotion by their seniors, is similar to the Star Trek: The Next Generation episode Lower Decks, which was also written by Ron Wilkerson.",
+      "kind": "homage",
+      "work": "Lower Decks (Star Trek: The Next Generation)",
+      "creator": "Ron Wilkerson (writer)",
+      "year": 1994,
+      "explainer": "Lower Decks is a seventh season episode of Star Trek: The Next Generation told from the point of view of four junior officers hoping for promotion, rather than the senior crew. Wilkerson wrote both that episode and this one.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 32,
+      "scene": null,
+      "laterCode": "S05E15",
+      "laterTitle": "Summit",
+      "who": "Lt. Kevin Elliot (Courtenay J. Stevens) and SG-17",
+      "note": "This comes back: Lt. Elliot's new team, SG-17, created and first mentioned here, is seen in action in Summit (S05E15) and Last Stand (S05E16).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S05E20",
+      "laterTitle": "The Sentinel",
+      "who": "Lt. Carl Grogan (David Kopp)",
+      "note": "This comes back: Lt. Grogan, assigned to SG-9 after this training, returns with that team in The Sentinel (S05E20).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The mess hall scene written and added because the episode ran short",
+      "reason": "Documented in Production notes, but it is a general production note and fits none of the schema production categories."
+    },
+    {
+      "candidate": "Jennifer Hailey's later career in the short story Sun-Breaker",
+      "reason": "Documented in Trivia, but callbacks require a later episode code, and a short story is not an episode."
+    }
+  ],
+  "code": "S05E13"
+}

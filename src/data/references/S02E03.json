@@ -1,0 +1,91 @@
+{
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Cultural references, Cast and crew, Goofs), read 2026-12-08",
+    "Repo export trivia field for S02E03"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Major General George S. Hammond (Don S. Davis) wears an SG-1 insignia badge while meeting the Taldor. He should wear an SGC patch, since he works at Stargate Command but is not part of an SG team.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Dr. Daniel Jackson (Michael Shanks) states that the original name for Sydney Harbour was Botany Bay. Sydney Harbour was actually called Port Jackson around 1789, and Botany Bay lies south west of Sydney Harbour.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Cold fusion",
+        "text": "Cold fusion is a hypothetical type of nuclear reaction that would occur at or near room temperature, unlike the extreme heat inside stars or fusion reactors. Claims of cold fusion announced in 1989 were not reproduced and are not accepted as established science.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 6,
+      "scene": null,
+      "moment": "Simian reveals that Linea (Bonnie Bartlett) is the notorious criminal nicknamed the Destroyer of Worlds.",
+      "kind": "name drop",
+      "work": "Doctor Who",
+      "creator": "Sydney Newman",
+      "year": 1963,
+      "explainer": "Doctor Who is the long running British science fiction series created for the BBC. Its villains the Daleks use the name Destroyer of Worlds for the Doctor in Remembrance of the Daleks and for their creator Davros in Journey's End.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "SG-1 are tried by the Taldor, disembodied voices in a circle of light who find them guilty and sentence them to Hadante.",
+      "kind": "homage",
+      "work": "Superman",
+      "creator": "Richard Donner",
+      "year": 1978,
+      "explainer": "Superman is the 1978 superhero film directed by Richard Donner. Its opening Kryptonian trial, with judges appearing as faces in light, is echoed by the Taldor trial scenes here and in the sequel film.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Hammond travels through the Stargate to plead with the Taldor",
+      "laterCode": "S03E01",
+      "laterTitle": "Into the Fire",
+      "who": "Major General George S. Hammond (Don S. Davis)",
+      "note": "This comes back: this is Hammond's first trip through the Stargate. Watch for him going off world again in Into the Fire (S03E01).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": null,
+      "scene": "Hammond travels through the Stargate to plead with the Taldor",
+      "laterCode": "S07E01",
+      "laterTitle": "Fallen",
+      "who": "Major General George S. Hammond (Don S. Davis)",
+      "note": "This comes back: watch for Major General George S. Hammond (Don S. Davis) travelling through the Stargate again in Fallen (S07E01).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 1,
+      "scene": null,
+      "laterCode": "S02E16",
+      "laterTitle": "A Matter of Time",
+      "who": "Colonel Jack O'Neill (Richard Dean Anderson)",
+      "note": "This comes back: O'Neill admits here that he has been in prison before. Watch what A Matter of Time (S02E16) shows about that earlier imprisonment.",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Hadante as a portmanteau of Hades and Dante",
+      "reason": "The wiki only says the name could be a portmanteau, so the origin is theorized and not documented."
+    }
+  ],
+  "code": "S02E03"
+}

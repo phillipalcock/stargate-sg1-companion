@@ -1,0 +1,84 @@
+{
+  "code": "S04E04",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Moments after Tanith breaks through Shan'auc's dress, the next shot of her shows the dress intact, although the break may be hard to see given the design of the dress.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When the group arrives on Vorash, all five figures emerging from the Stargate wear trousers, but in the next scene Shan'auc wears a dress; the shot is most likely reused from Jolinar's Memories, where the fifth person was Martouf/Lantash.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "At 37:07, although Shan'auc is dead, her closed eyelids flutter momentarily.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to the audio commentary, Teal'c's outburst at the end of the episode was not in the original script; director Peter DeLuise added it to add suspense.",
+        "source": "Stargate Wiki episode page (Production notes, citing the audio commentary), read 8 December 2026"
+      },
+      {
+        "text": "According to the audio commentary, the intended final scene, Teal'c holding a funeral for Shan'auc, was cut for time.",
+        "source": "Stargate Wiki episode page (Production notes, citing the audio commentary), read 8 December 2026"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Egeria",
+        "text": "In Roman tradition Egeria was a nymph or goddess associated with fountains and childbirth. Legend held that she advised Numa Pompilius, the second king of Rome, on religious law.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 5,
+      "scene": null,
+      "moment": "The reveal of Tanith (Peter Wingfield) waiting in his room for Shan'auc (Musetta Vander) late in the episode.",
+      "kind": "homage",
+      "work": "The Silence of the Lambs",
+      "creator": "Thomas Harris (novel); Jonathan Demme (film)",
+      "year": 1991,
+      "explainer": "The Silence of the Lambs is the 1991 film, from Thomas Harris's novel, in which FBI trainee Clarice Starling seeks the help of the imprisoned killer Hannibal Lecter. The wiki says Tanith's reveal was inspired by the reveal of Lecter.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 2,
+      "scene": "Anise tells SG-1 about Queen Egeria",
+      "laterCode": "S06E10",
+      "laterTitle": "Cure",
+      "who": "SG-1",
+      "note": "This comes back: Egeria, the Tok'ra queen, is first mentioned in this episode, so watch for her when SG-1 reaches Cure (S06E10).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    },
+    {
+      "para": 8,
+      "scene": null,
+      "laterCode": "S04E22",
+      "laterTitle": "Exodus",
+      "who": "Teal'c (Christopher Judge)",
+      "note": "This comes back: Teal'c (Christopher Judge) and Tanith (Peter Wingfield) part here with a promise to meet again, so watch for their next meeting in Exodus (S04E22).",
+      "source": "Stargate Wiki episode page (Production notes, citing the Exodus audio commentary), read 8 December 2026"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The 1969 remark that a Jaffa can be taken as host by their own matured prim'ta, listed in this episode's Goofs",
+      "reason": "The wiki itself says this should instead be counted as a goof for the episode 1969, not for Crossroads."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "S01E15",
+  "checked": true,
+  "sourcesChecked": [
+    "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "At the end, the Jaffa that Colonel Jack O'Neill (Richard Dean Anderson) shot on entering the room is visible in the left corner, clearly a breathing stunt performer, as Hanno (David McNally) forgives Teal'c (Christopher Judge) and leaves.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Cartago",
+        "text": "Cartago is the Latin name for Carthage, the North African city state that became Rome's great rival in the Punic Wars. The planet's name in this episode is that Latin form.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S09E05",
+      "laterTitle": "The Powers That Be",
+      "who": "Vala Mal Doran (Claudia Black)",
+      "note": "This comes back: watch Vala Mal Doran (Claudia Black) put on trial for her time as a host, in a premise this episode sets up, in The Powers That Be (S09E05).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "rejected": []
+}

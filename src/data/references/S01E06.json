@@ -1,0 +1,72 @@
+{
+  "code": "S01E06",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes on P3X-562 were filmed at the Sulfur Pits at the Vancouver Wharves, and the Colorado Springs Hospital scenes at British Columbia Children's Hospital.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When the real Colonel Jack O'Neill (Richard Dean Anderson) dials back, Major General George S. Hammond (Don S. Davis) says the caller used a GDO to deactivate the iris, but no wormhole exists yet to carry the code.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In the briefing room zoom on the fake O'Neill, Teal'c (Christopher Judge) and Hammond turn to each other with moving lips while Dr. Daniel Jackson (Michael Shanks) is the one speaking.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In the first three minutes the crystal O'Neill's boots are not fully laced as he picks up the real O'Neill's weapon, then laced to the top as he emerges from the gate.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Charlie's room holds Lego set 6190, Shark's Crystal Cave, released in 1996, although Charlie died the year before.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Title",
+      "moment": "The title is also the title of the final play in Dennis Potter's four part series, in which scientists extract memories from a cryogenically preserved head, and its painful memories match the duplicate's experience here.",
+      "kind": "title reference",
+      "work": "Cold Lazarus",
+      "creator": "Dennis Potter",
+      "year": 1996,
+      "explainer": "The last of Dennis Potter's linked television plays, about a preserved head whose memories are mined in the 24th century.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 15,
+      "scene": null,
+      "laterCode": "S07E18",
+      "laterTitle": "Heroes Part 2",
+      "who": "MSgt. Walter Harriman (Gary Jones)",
+      "note": "This comes back: watch MSgt. Walter Harriman (Gary Jones) recall the automatic IDC system that was tried for a time in Heroes Part 2 (S07E18).",
+      "source": "Repo export trivia field for the episode (sourced from the Stargate Wiki episode page), read 8 December 2026; the wiki page itself hit a browser rate limit that day"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Crystal life form in Stargate Atlantis, Doppelganger",
+      "reason": "A spin off callback documented in Trivia, but its Atlantis episode code is not in this repo's SG-1 export, so it is not shipped as an SG-1 callback."
+    },
+    {
+      "candidate": "Independence Day motif at 40:00 as O'Neill leaves the hospital",
+      "reason": "A score motif reuse documented in Production notes, not an in story reference."
+    }
+  ]
+}

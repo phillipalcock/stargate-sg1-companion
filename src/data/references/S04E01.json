@@ -1,0 +1,117 @@
+{
+  "code": "S04E01",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "The two Russian submarine crewmen at the start speak Ukrainian (the first) and Russian (the one who opens the hatch, with poor pronunciation), two languages most speakers cannot easily understand in each other, and a Russian serviceman would be required to speak Russian.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) approach the submarine, O'Neill can be seen on Teal'c's monitor while Teal'c is looking the other way.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "As Thor arrives through the Stargate at Stargate Command, the window into the control room is visibly damaged and jutting out of its frame.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "In background harbor shots, the ship standing guard next to the submarine is a Russian Sovremenny class destroyer.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Red marker dots used by the actors and the digital effects artists can be seen throughout the episode.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Russian signage on the submarine carries typos, including the torpedo tube hatch word for forbidden and the battery station door, which is also given the wrong Russian name.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Teal'c says Thor was retrieved while passing through the Stargate on P4X-234, but in Nemesis he said he was manually dialing P3X-234.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "Director Martin Wood (who also cameos as Major Wood) noted on the DVD commentary that the Russian submarine crew scene was left without subtitles on purpose, keeping the crewman's joke about the bug from the previous episode as an in-joke for Russian speakers.",
+        "source": "Stargate Wiki episode page (Production notes, citing the DVD commentary), read 8 December 2026"
+      },
+      {
+        "text": "According to the audio commentary, this episode is the first use of a rear screen projector to put a real event horizon behind the actors, saving visual effects budget.",
+        "source": "Stargate Wiki episode page (Production notes, citing the audio commentary), read 8 December 2026"
+      },
+      {
+        "text": "According to the audio commentary, several space shots of the Battle of Othala were budgeted for but cut, with the money moved to the effects shots for the Replicator attack on Earth.",
+        "source": "Stargate Wiki episode page (Production notes, citing the audio commentary), read 8 December 2026"
+      },
+      {
+        "text": "In a DVD interview, Amanda Tapping (Major Samantha Carter) said that while filming her scenes with Thor, the puppet's arm touched her bottom; she slapped it and apologized before remembering she was talking to a puppet.",
+        "source": "Stargate Wiki episode page (Production notes, citing a DVD interview), read 8 December 2026"
+      }
+    ],
+    "broadcast": [
+      {
+        "text": "The episode was nominated for a Gemini Award and a Leo Award for Best Visual Effects, and for a Primetime Emmy for Outstanding Special Visual Effects for a Series.",
+        "source": "Stargate Wiki episode page (Awards), read 8 December 2026"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Foxtrot-class submarine",
+        "text": "The Foxtrot class was a class of diesel-electric patrol submarines built by the Soviet Union from the late 1950s. Many were later sold or transferred to other navies after the Cold War.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "O'Neill learns his fishing trip is off",
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) says \"D'oh\" on learning he will not be able to go fishing.",
+      "kind": "direct quote",
+      "work": "The Simpsons",
+      "creator": "Matt Groening",
+      "year": 1989,
+      "explainer": "The Simpsons is a long running animated sitcom about the Simpson family in Springfield. D'oh is the catchphrase of Homer Simpson, voiced by Dan Castellaneta.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S06E02",
+      "laterTitle": "Redemption Part 2",
+      "who": "Stargate Command",
+      "note": "This comes back: the Beta Gate is brought into service in this episode, so watch how long it stays the primary gate at Stargate Command, through to Redemption, Part 2 (S06E02).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    },
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S08E02",
+      "laterTitle": "New Order Part 2",
+      "who": "Thor",
+      "note": "This comes back: Major Samantha Carter (Amanda Tapping) helps blow up the Asgard ship named the O'Neill here, so watch what name Thor gives his new ship in New Order, Part 2 (S08E02).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "USS Dallas hunting the Russian submarine Blackbird as a reference to The Hunt for Red October",
+      "reason": "The wiki only calls it a possible reference, so the origin is theorized, not documented."
+    },
+    {
+      "candidate": "A clip from this episode featured in the film Fanboys",
+      "reason": "That is a later reuse of footage outside the series, not a reference, meme or episode callback documented for this episode."
+    }
+  ]
+}

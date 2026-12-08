@@ -1,0 +1,61 @@
+{
+  "code": "S04E21",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "When the android SG-1 comes through the gate at the start of the episode and the android Dr. Daniel Jackson (Michael Shanks) takes cover by the Dial Home Device, he bumps into it, causing it to wobble.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "When Harlan (Jay Brazeau) gives Major Samantha Carter (Amanda Tapping) the gate coordinates, a brief view of the computer screen shows the designation as P2X-729, but all other references in the show give P3X-729.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "In the audio commentary it was revealed that the set where the android Carter and Teal'c are interrogated is the same set used in Absolute Power, most notably for the scene where Colonel Jack O'Neill (Richard Dean Anderson) confronts Dr. Daniel Jackson (Michael Shanks), who later destroys Moscow in his vision.",
+        "source": "Stargate Wiki episode page (Production notes, citing the audio commentary), read 8 December 2026"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Android",
+        "text": "An android is a robot built to resemble a human being in appearance and behaviour. The word comes from Greek roots meaning man and likeness, and androids are a long standing subject of both robotics research and fiction.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 6,
+      "scene": null,
+      "moment": "When the two O'Neills meet and the original asks what \"better\" means, the android Colonel Jack O'Neill (Richard Dean Anderson) answers, \"Better? It means BET-TER, stronger, faster.\"",
+      "kind": "paraphrase",
+      "work": "The Six Million Dollar Man",
+      "creator": "Martin Caidin",
+      "year": 1974,
+      "explainer": "The Six Million Dollar Man is a television series about Steve Austin, a former astronaut rebuilt with bionic implants after a crash. Its opening narration promises to make him better than he was: stronger, faster. The series was based on Martin Caidin's novel Cyborg.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "A clip from this episode featured in the film Fanboys",
+      "reason": "That is later reuse of episode footage in another production, not a reference made inside this episode."
+    },
+    {
+      "candidate": "The android storyline continuing in the novel Stargate SG-1: Hydra as a callback",
+      "reason": "Hydra is a tie in novel, not a later episode, so it cannot carry an SG-1 episode code."
+    }
+  ]
+}

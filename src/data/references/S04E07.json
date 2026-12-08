@@ -1,0 +1,110 @@
+{
+  "code": "S04E07",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The Russian Stargate facility set is the Port Mann Power Station; the same location was used for Harlan's factory in Tin Man and later in Beneath the Surface and Proving Ground.",
+        "source": "Stargate Wiki episode page (Production notes), read 8 December 2026"
+      },
+      {
+        "text": "The scenes at Kuybyshev Airbase were shot at Boundary Bay Airport.",
+        "source": "Stargate Wiki episode page (Production notes), read 8 December 2026"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Most Russian text in the episode contains spelling errors, and when Dr. Svetlana Markov (Marina Sirtis) turns on the base computer, the words on its monitor are meaningless sequences of Cyrillic.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Markov wears a rain pattern camouflage parka for the parachute jump; several Warsaw Pact countries issued the pattern, but neither the USSR nor the Russian Federation ever did, and the pattern shown is most likely the Czechoslovak Army vzor 60.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Major Samantha Carter (Amanda Tapping) says their depth is constant and pressure should be relative to depth; a depth gauge is a pressure gauge with a different scale, so the Swiss mini-sub would need very sophisticated extra equipment to read depth the way shown.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      },
+      {
+        "text": "Markov ends a radio conversation with \"over and out\"; over means a speaker has finished and awaits a reply, while out ends all contact, so the two together are contradictory and not used in radio procedure.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to the DVD commentaries, the ending as aired, in which Colonel Jack O'Neill (Richard Dean Anderson) proposes the two races had just exchanged hostages, was not the intended ending, which is why the episode appears to end so abruptly.",
+        "source": "Stargate Wiki episode page (Production notes, citing the DVD commentaries), read 8 December 2026"
+      },
+      {
+        "text": "According to the DVD commentaries, the C-130 was loaned from the California Coast Guard, and Second Unit Director Andy Mikita was able to fly with the crew and film the shots out the back of the plane.",
+        "source": "Stargate Wiki episode page (Production notes, citing the DVD commentaries), read 8 December 2026"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Title card",
+      "moment": "The episode title, Watergate, is a reference to the Watergate scandal, with a Stargate recovered by the Russians at the centre of a cover-up story.",
+      "kind": "title reference",
+      "work": "Watergate scandal",
+      "creator": "Historical events",
+      "year": 1972,
+      "explainer": "The Watergate scandal began with the 1972 break-in at the Democratic National Committee headquarters in the Watergate complex in Washington, D.C. The cover-up that followed brought down President Richard Nixon, who resigned in 1974.",
+      "source": "Stargate Wiki episode page (Production notes), read 8 December 2026"
+    },
+    {
+      "para": 2,
+      "scene": null,
+      "moment": "Finding Colonel Harold Maybourne (Tom McBeath) frozen, Colonel Jack O'Neill (Richard Dean Anderson) says, \"Holy frozen badguy!\"",
+      "kind": "paraphrase",
+      "work": "Batman (1966 television series)",
+      "creator": "William Dozier",
+      "year": 1966,
+      "explainer": "The 1960s Batman series, developed by William Dozier, starred Adam West and Burt Ward. Robin's habit of exclaiming \"Holy\" followed by a topical word is the show's best known running gag. The wiki, citing the DVD commentaries, says the line was an ad lib by Richard Dean Anderson.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S04E09",
+      "laterTitle": "Scorched Earth",
+      "who": "The Enkarans and SG-1",
+      "note": "This comes back: the opening conversation here concerns relocating the Enkarans, so watch for the Enkarans and their new home in Scorched Earth (S04E09).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S05E14",
+      "laterTitle": "48 Hours",
+      "who": "Stargate Command and the Russians",
+      "note": "This comes back: the Russians' possession of a Dial Home Device gives them influence over Stargate Command after this episode, so watch that leverage run through to 48 Hours (S05E14).",
+      "source": "Stargate Wiki episode page (Trivia), read 8 December 2026"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Markov's 47 base personnel as a reference to the frequent use of the number 47 in Star Trek: The Next Generation",
+      "reason": "The wiki calls it only a likely reference, so the origin is theorized, not documented."
+    },
+    {
+      "candidate": "Dr. Daniel Jackson's (Michael Shanks) interaction with the aquatic lifeforms as a reference to The Abyss",
+      "reason": "The wiki says the scene is reminiscent of the film; resemblance alone does not document a reference."
+    },
+    {
+      "candidate": "The sentient ocean on another world as a reference to Andrei Tarkovsky's Solaris",
+      "reason": "The wiki says the idea is similar to Solaris; similarity is not a documented reference."
+    }
+  ]
+}

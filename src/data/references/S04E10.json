@@ -1,0 +1,88 @@
+{
+  "code": "S04E10",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode (data/stargate-sg1-companion-export.json)"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The factory set is the Port Mann Power Station, used previously in Tin Man and Watergate and later in Proving Ground.",
+        "source": "Stargate Wiki episode page (Production notes), read 8 December 2026"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "The first Stargate Command scene uses a shot of the Stargate activating with all the equipment covered in tarps and no M2 Browning present; it is a reuse from Within the Serpent's Grasp, when the Stargate Program was shut down, and by Major Michael Griff's return the equipment is back to normal.",
+        "source": "Stargate Wiki episode page (Goofs), read 8 December 2026"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to the DVD commentaries, Thera and Jonah were supposed to kiss to confirm they were in a relationship, but this was dropped because Colonel Jack O'Neill (Richard Dean Anderson) had already kissed Major Samantha Carter (Amanda Tapping) earlier in the season in Window of Opportunity.",
+        "source": "Stargate Wiki episode page (Production notes, citing the DVD commentaries), read 8 December 2026"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Ice age",
+        "text": "An ice age is a long period when global temperatures are low enough for large ice sheets and glaciers to cover much of the planet. Earth has passed through several, separated by warmer periods.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "A protected dome city is powered by an underground working class that does not know the city above exists, a setup the wiki says draws heavily on Metropolis.",
+      "kind": "homage",
+      "work": "Metropolis",
+      "creator": "Fritz Lang",
+      "year": 1927,
+      "explainer": "Metropolis is Fritz Lang's 1927 silent film about a futuristic city split between wealthy planners above ground and workers labouring below. The wiki notes this episode and the later Star Trek: Voyager two-parter Workforce both draw heavily on it.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    },
+    {
+      "para": null,
+      "scene": "Jonah's returning memories",
+      "moment": "As Jonah, Colonel Jack O'Neill (Richard Dean Anderson) remembers a man who is bald, wears a short sleeved shirt, and is very important to him; he thinks his name is Homer.",
+      "kind": "name drop",
+      "work": "The Simpsons",
+      "creator": "Matt Groening",
+      "year": 1989,
+      "explainer": "The Simpsons is a long running animated sitcom whose central figure is Homer Simpson, a bald man voiced by Dan Castellaneta. The wiki notes the description also misfires onto Major General George S. Hammond (Don S. Davis), and that The Simpsons is a favourite show of both the character and the actor.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    },
+    {
+      "para": null,
+      "scene": "Jonah recalls another life",
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson), as Jonah, says that in another life he handled dangerous explosives.",
+      "kind": "homage",
+      "work": "MacGyver",
+      "creator": "Lee David Zlotoff",
+      "year": 1985,
+      "explainer": "MacGyver is the television series created by Lee David Zlotoff, starring Richard Dean Anderson as a resourceful agent who defused and improvised his way out of trouble, often around explosives. The wiki identifies the line as a reference to Anderson's previous role.",
+      "source": "Stargate Wiki episode page (Cultural references), read 8 December 2026"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Jonah looking at a mound of food and saying \"That means something\" as a reference to Close Encounters of the Third Kind",
+      "reason": "The wiki calls it only a likely reference to Roy Neary shaping a mound from his mashed potatoes, so the origin is theorized, not documented."
+    },
+    {
+      "candidate": "Star Trek: Voyager, Workforce, as a reference",
+      "reason": "Workforce aired six months after this episode, so it cannot be a source for it; the wiki presents it as a later episode sharing plot elements and the same Metropolis influence."
+    },
+    {
+      "candidate": "The guns used by Administrator Calder and his bodyguards being Nintendo Zappers with sawn off barrels as a reference",
+      "reason": "That is a prop fact from Production notes, not a reference made by the episode."
+    }
+  ]
+}
