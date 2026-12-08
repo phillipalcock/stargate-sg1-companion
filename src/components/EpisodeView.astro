@@ -4,6 +4,8 @@ import {
   curatedGuestCast, flatQuotes, triviaItems, NAME_ALIASES,
 } from '../lib/companion';
 import { exportLibraryBySlug } from '../lib/companion';
+// @ts-ignore plain JS prompt builder shared with the downloads script
+import { buildAiPrompts } from '../lib/prompts.mjs';
 
 export interface LibInfo { slug: string; count: number; category: string }
 interface Props {
@@ -61,6 +63,37 @@ const gateFacts = d.planet
     return lib?.gateAddress ? { planet: p, address: lib.gateAddress, slug: info!.slug } : null;
   })
   .filter(Boolean) as { planet: string; address: string; slug: string }[];
+
+// AI recreation prompts, built at build time from this episode's own data.
+function libEntryFor(name: string) {
+  const info = libFor(name);
+  return info ? exportLibraryBySlug.get(info.slug) : undefined;
+}
+const aiPrompts = buildAiPrompts({
+  code: d.code,
+  title: d.title,
+  summary,
+  plotParagraphs: plot.paragraphs,
+  planets: d.planet.map((name: string) => {
+    const lib: any = libEntryFor(name);
+    return { name, description: lib?.description ?? null, detail: lib?.detail ?? null, gateAddress: lib?.gateAddress ?? null };
+  }),
+  characters: d.characters.map((name: string) => {
+    const lib: any = libEntryFor(name);
+    const info = libFor(name);
+    return { name, description: lib?.description ?? null, faction: lib?.faction ?? null, episodeCount: info?.count ?? 0 };
+  }),
+  races: d.races.map((name: string) => {
+    const lib: any = libEntryFor(name);
+    return { name, description: lib?.description ?? null };
+  }),
+  technology: d.technology,
+  arcs: d.arc,
+  concepts: d.concepts || [],
+  questions,
+  focusName: focusChar ? focusChar.name : null,
+  context: 'site',
+});
 
 // Why this episode matters, built only from position and arc data.
 const whyBits: string[] = [];
@@ -149,6 +182,31 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   .study-box h2 { margin: 0 0 0.4rem; color: #0a5f5e; }
   .study-box ol { margin: 0.4rem 0 0.8rem; padding-left: 1.3rem; }
   .study-box li { margin-bottom: 0.55rem; }
+  .ai-studio {
+    border: 2px solid var(--gold); border-radius: var(--radius);
+    padding: 0.9rem 1.1rem; margin: 1.2rem 0; background: #fffaf0;
+  }
+  .ai-studio h2 { margin: 0 0 0.3rem; color: #8a5c07; }
+  .ai-studio .intro { margin: 0 0 0.6rem; }
+  details.ai-card {
+    border: 1.5px solid var(--line); border-radius: var(--radius);
+    padding: 0.4rem 1rem 0.9rem; margin: 0.7rem 0; background: #fff;
+  }
+  details.ai-card summary {
+    cursor: pointer; font-weight: 800; color: var(--horizon-dark); padding: 0.45rem 0;
+  }
+  details.ai-card summary .tool-tag {
+    display: inline-block; font-size: 0.72rem; font-weight: 800; text-transform: uppercase;
+    letter-spacing: 0.06em; color: #8a5c07; background: #fdf0d3; border-radius: 999px;
+    padding: 0.1rem 0.55rem; margin-left: 0.45rem; vertical-align: middle;
+  }
+  .prompt-text {
+    background: var(--mist); border: 1px solid var(--line); border-radius: 10px;
+    padding: 0.7rem 0.9rem; font-size: 0.95rem; line-height: 1.55; margin: 0.4rem 0 0.7rem;
+  }
+  .ai-steps { margin: 0.3rem 0 0.6rem; padding-left: 1.3rem; }
+  .ai-steps li { margin-bottom: 0.35rem; }
+  .copy-btn.copied { background: var(--teal); border-color: var(--teal); color: #fff; }
   .pn-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin: 1rem 0; }
   @media (max-width: 640px) { .pn-cards { grid-template-columns: 1fr; } }
   .pn-card {
@@ -224,6 +282,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   {trivia.length > 0 && <a href="#trivia">Trivia</a>}
   <a href="#mission-file">Mission file</a>
   {questions.length > 0 && <a href="#study">Study questions</a>}
+  <a href="#ai-studio">AI Studio</a>
 </nav>
 
 <aside class="tldr" aria-label="In 30 seconds">
@@ -363,6 +422,45 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   </section>
 )}
 
+<section class="ai-studio focus-hide" id="ai-studio">
+  <h2>Recreate it with AI</h2>
+  <p class="intro">
+    Ready-made prompts from this episode's own data. Copy one, paste it into Nano Banana Pro in Gemini
+    for an image, or build a slide deck in NotebookLM. Characters are described in-universe only, never
+    by actor. <a href="/ai-studio/">How the AI Studio works</a>
+  </p>
+
+  <details class="ai-card" open>
+    <summary>{aiPrompts.scene.label} <span class="tool-tag">Nano Banana Pro</span></summary>
+    <p class="prompt-text" id="ai-prompt-scene">{aiPrompts.scene.prompt}</p>
+    <button class="btn copy-btn" type="button" data-copy="ai-prompt-scene">Copy prompt</button>
+  </details>
+
+  {aiPrompts.characters.map((c: any, i: number) => (
+    <details class="ai-card">
+      <summary>{c.label} <span class="tool-tag">Nano Banana Pro</span></summary>
+      <p class="prompt-text" id={`ai-prompt-char-${i}`}>{c.prompt}</p>
+      <button class="btn copy-btn" type="button" data-copy={`ai-prompt-char-${i}`}>Copy prompt</button>
+    </details>
+  ))}
+
+  <details class="ai-card">
+    <summary>{aiPrompts.map.title} <span class="tool-tag">Nano Banana Pro</span></summary>
+    <p class="prompt-text" id="ai-prompt-map">{aiPrompts.map.prompt}</p>
+    <button class="btn copy-btn" type="button" data-copy="ai-prompt-map">Copy prompt</button>
+    <p class="meta" style="margin:0.5rem 0 0">An artistic recreation for your notes, not canon cartography.</p>
+  </details>
+
+  <details class="ai-card">
+    <summary>Slide deck for this episode <span class="tool-tag">NotebookLM</span></summary>
+    <ol class="ai-steps">
+      {aiPrompts.notebook.steps.map((s: string) => <li>{s}</li>)}
+    </ol>
+    <p class="prompt-text" id="ai-prompt-notebook">{aiPrompts.notebook.prompt}</p>
+    <button class="btn copy-btn" type="button" data-copy="ai-prompt-notebook">Copy prompt</button>
+  </details>
+</section>
+
 {(prev || next) && (
   <div class="pn-cards focus-hide">
     {prev
@@ -402,5 +500,32 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
     const on = localStorage.getItem('sg1-focus') === '1';
     localStorage.setItem('sg1-focus', on ? '0' : '1');
     applyFocus();
+  });
+  // AI Studio copy buttons: one tap copies the matching prompt text.
+  document.querySelectorAll('[data-copy]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const el = document.getElementById(btn.getAttribute('data-copy') || '');
+      if (!el) return;
+      const text = (el.innerText || el.textContent || '').trim();
+      let ok = false;
+      try {
+        await navigator.clipboard.writeText(text);
+        ok = true;
+      } catch {}
+      if (!ok) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { ok = document.execCommand('copy'); } catch {}
+        ta.remove();
+      }
+      const old = btn.textContent;
+      btn.textContent = ok ? 'Copied' : 'Copy failed: select the text above';
+      btn.classList.toggle('copied', ok);
+      setTimeout(() => { btn.textContent = old; btn.classList.remove('copied'); }, 1800);
+    });
   });
 </script>

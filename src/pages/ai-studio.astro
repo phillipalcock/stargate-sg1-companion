@@ -1,0 +1,72 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<style>
+  .step-card {
+    border: 1.5px solid var(--line); border-radius: var(--radius);
+    padding: 0.9rem 1.1rem; margin: 1rem 0; background: #fff; box-shadow: var(--shadow);
+  }
+  .step-card h2 { margin-top: 0; }
+  .step-card ol, .step-card ul { margin: 0.4rem 0; padding-left: 1.3rem; }
+  .step-card li { margin-bottom: 0.45rem; }
+  .step-card.gold { border: 2px solid var(--gold); background: #fffaf0; }
+  .step-card.gold h2 { color: #8a5c07; }
+  .step-card.teal { border: 2px solid var(--teal); background: #f4fbfa; }
+  .step-card.teal h2 { color: #0a5f5e; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.2rem 0; }
+</style>
+
+<Base title="AI Studio" description="Recreate any Stargate SG-1 episode with AI: copy-ready Nano Banana Pro prompts for scenes, characters and maps on every episode page, plus a NotebookLM slide deck prompt for each episode.">
+  <h1>AI Studio: recreate an episode with AI</h1>
+  <p>
+    Every episode page now ends with a Recreate it with AI section: ready-made prompts built from that
+    episode's own story data. Four small cards, one tap to copy each prompt. Pick what you want to make:
+  </p>
+
+  <section class="step-card gold">
+    <h2>Make an image: a scene, a character, a map</h2>
+    <ol>
+      <li>Open any episode, for example <a href="/episodes/s01e01/">S01E01 Children of the Gods</a>, and scroll to Recreate it with AI.</li>
+      <li>Open the card you want: the key scene, a character study, or a map of the episode's world.</li>
+      <li>Tap <strong>Copy prompt</strong>.</li>
+      <li>Open Gemini, start an image with Nano Banana Pro, paste the prompt, and generate.</li>
+    </ol>
+    <p class="meta">
+      Scene prompts ask for widescreen 16:9. Character studies ask for a vertical 4:5 portrait.
+      Map prompts are labelled inside the prompt itself as artistic recreations, not canon cartography.
+    </p>
+  </section>
+
+  <section class="step-card teal">
+    <h2>Make a slide deck in NotebookLM</h2>
+    <ol>
+      <li>On the episode page, tap the gold button to download that episode's study sheet (.md).</li>
+      <li>Open NotebookLM, start a new notebook, and add the .md file as a source.</li>
+      <li>Back on the episode page, open the Slide deck card in Recreate it with AI and copy the prompt.</li>
+      <li>In NotebookLM's Studio panel, choose Slide Deck, paste the prompt as the custom instructions, and generate.</li>
+    </ol>
+    <p class="meta">
+      The deck prompt is already shaped for the episode: a title slide, the story in three beats, the main
+      characters, the world, the themes, and the episode's three study questions turned into discussion slides.
+      The same prompts are inside every downloaded study sheet, so the sheet works on its own too.
+    </p>
+  </section>
+
+  <section class="step-card">
+    <h2>The house rules</h2>
+    <ul>
+      <li>Prompts describe characters by their in-universe look and role only. No actor names, no actor likenesses.</li>
+      <li>Prompts are built only from the data on the episode page: summary, plot, characters, planet, technology and study questions.</li>
+      <li>Where an episode never leaves Earth, the map covers the episode's Earth locations instead of inventing a world.</li>
+      <li>Gate addresses appear in a map prompt only where the Companion library actually holds one.</li>
+      <li>Everything you generate is a fan-made recreation for your own study notes.</li>
+    </ul>
+  </section>
+
+  <div class="cta-row">
+    <a class="btn btn-primary" href="/episodes/s01e01/">Start at S01E01</a>
+    <a class="btn" href="/episodes/">Browse all episodes</a>
+    <a class="btn" href="/start-here/">New to SG-1? Start here</a>
+  </div>
+</Base>
