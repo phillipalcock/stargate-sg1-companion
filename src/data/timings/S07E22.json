@@ -1,0 +1,63 @@
+{
+ "source": "Subtitle anchored and scene checked at part level; beat markers inside parts are matched beat by beat: basis 'subtitle' means the beat's own dialogue was matched in both the subtitle file and the Stargate Wiki transcript, 'scene' means the beat opens a transcript scene and carries that scene's anchored start, and any remaining beat is labelled Estimate on its marker. Subtitle source: Subscene, Treviso, Stargate SG-1 Season 7 DVD-NTSC retimed pack, subtitle id 3301232 (combined S07E21E22 file, Part 2 segment; segment start treated as 0:00, so these times are relative to the start of Part 2 content: a standalone Part 2 broadcast runs a recap and titles before this point). Transcript: Stargate Wiki episode transcript.",
+ "chunks": [
+  {
+   "start": 345,
+   "end": 729
+  },
+  {
+   "start": 729,
+   "end": 1309
+  },
+  {
+   "start": 1309,
+   "end": 2425
+  },
+  {
+   "start": 2425,
+   "end": 2430
+  },
+  {
+   "start": 2425,
+   "end": 2431
+  }
+ ],
+ "paraStart": [
+  345,
+  345,
+  664,
+  703,
+  729,
+  729,
+  817,
+  1309,
+  1309,
+  1887,
+  2010,
+  2137,
+  2425,
+  2425,
+  2425,
+  2425,
+  2425
+ ],
+ "paraBasis": [
+  "scene",
+  "estimate",
+  "scene",
+  "estimate",
+  "estimate",
+  "estimate",
+  "scene",
+  "scene",
+  "estimate",
+  "scene",
+  "scene",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate",
+  "estimate"
+ ]
+}
