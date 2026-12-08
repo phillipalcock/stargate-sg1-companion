@@ -29,33 +29,33 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Redemption,_P
 
 **Part 1 of 19: Back at the SGC · Estimate ~0:00 to ~2:37**
 
-- The peace of **P2X-374** (World visited in S06E01 "Redemption") is shattered when Colonel **Jack O'Neill** being supported by Captain Hagman yells for someone to dial the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address).
+- The peace of **P2X-374** (World visited in S06E01 "Redemption") is shattered when Colonel **Jack O'Neill** (Richard Dean Anderson) being supported by Captain Hagman (Ivan Cermak) yells for someone to dial the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address).
 
-- As Major **Samantha Carter** (astrophysicist and Air Force officer) dials the Stargate, **Teal'c** (former First Prime of Apophis) of **Chulak** (Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement) rushes to assist Hagman with Jack.
+- As Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer) dials the Stargate, **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) of **Chulak** (Jaffa (James Michalopolous) world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement) rushes to assist Hagman with Jack.
 
 - Seconds later, as the three head for the Stargate, a group of natives come rushing down the hills, attempting to attack the fleeing SG-1.
 
 **Back at Stargate Command**
 
-- Back at Stargate Command, Sergeant **Walter Harriman** (the SGC's gate technician) greets Major General George S. **Hammond** with Hammond telling Harriman to tell Carter that he has a message for her when she gets back.
+- Back at Stargate Command, Sergeant **Walter Harriman** (Gary Jones) (the SGC's gate technician) greets Major General George S. **Hammond** (Don S. Davis) with Hammond telling Harriman to tell Carter that he has a message for her when she gets back.
 
 **Part 2 of 19: The Gate Activates · Estimate ~2:37 to ~5:40**
 
-- Suddenly, Harriman realizes that there's an incoming wormhole and as he examines it, he tells Hammond that there's an IDC and it's a Code Red which Harriman stating that SG-1 are under fire.
+- Suddenly, Harriman (Gary Jones) realizes that there's an incoming wormhole and as he examines it, he tells Hammond (Don S. Davis) that there's an IDC and it's a Code Red which Harriman stating that SG-1 are under fire.
 
 - This prompts Hammond to call for both the defense and medical teams.
 
-- As the defense teams arrive in, SG-1 arrive in through the Stargate, followed by a spear but Hagman is struck by a dart and knocked unconscious while Teal'c brings Jack to the infirmary with Jack muttering "Next" as they pass.
+- As the defense teams arrive in, SG-1 arrive in through the Stargate, followed by a spear but Hagman (Ivan Cermak) is struck by a dart and knocked unconscious while Teal'c (Christopher Judge) brings Jack (Richard Dean Anderson) to the infirmary with Jack muttering "Next" as they pass.
 
 - **Hagman:** is tended to with one of the medics confirming to Hammond that he's got a steady pulse and that Hagman is just unconscious.
 
 **Part 3 of 19: As she heads down the ramp · Estimate ~5:40 to ~10:09**
 
-- As she heads down the ramp, Carter tells Hammond that it looks like the planet can be classified as unfriendly and primitive with Hammond remarking that it looks that Hagman will need to be reassigned with Carter agreeing.
+- As she heads down the ramp, Carter (Carmen Argenziano) tells Hammond (Don S. Davis) that it looks like the planet can be classified as unfriendly and primitive with Hammond remarking that it looks that Hagman (Ivan Cermak) will need to be reassigned with Carter agreeing.
 
 - As she leaves to prepare for a briefing in an hour, Hammond tells her that he got a call from Area 51 that morning, and that... It. Is done; to which Carter beams a big smile of joy. - fade to opening credits.
 
-- A while later, Carter visits **Jonas Quinn** who's now occupying Daniel's office with classical music playing in the background.
+- A while later, Carter visits **Jonas Quinn** (Corin Nemec) who's now occupying Daniel's office with classical music playing in the background.
 
 - **Jonas:** is taken with the weather channels, comparing it to predicting the future. Carter then asks if he'd like to leave the Base with Jonas happily agreeing and wondering where they're going.
 
@@ -63,43 +63,43 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Redemption,_P
 
 **Part 4 of 19: A few hours later · Estimate ~10:09 to ~13:53**
 
-- A few hours later, Jack, Sam, Teal'c and Jonas arrive at a hangar and head into it where they discover the newly X-302 hyperspace fighter.
+- A few hours later, Jack (Richard Dean Anderson), Sam, Teal'c (Christopher Judge) and Jonas (Corin Nemec) arrive at a hangar and head into it where they discover the newly X-302 hyperspace fighter.
 
-- As Carter meets Dr. Larry Murphy, Jack, Jonas and Teal'c examine the aircraft for themselves. Unsurprisingly, Jack has misgivings about the test flight given what happened the last time he and Teal'c took part in a test.
+- As Carter (Carmen Argenziano) meets Dr. Larry Murphy (Christopher Kennedy), Jack, Jonas and Teal'c examine the aircraft for themselves. Unsurprisingly, Jack has misgivings about the test flight given what happened the last time he and Teal'c took part in a test.
 
 - **Carter:** then tells Teal'c and Jonas that the X-302 if successful could be the first human-built spacecraft capable of interstellar travel given how it has a hyperdrive generator.
 
 **Back at Stargate Command**
 
-- Back at Stargate Command, Jack sees Hammond and Colonel Chekov talking in Hammond's office with Jack trying to dodge, only for Hammond to call Jack in. Jack meets Chekov with Hammond revealing that the Russians want one of their officers to join SG-1
+- Back at Stargate Command, Jack sees Hammond (Don S. Davis) and Colonel Chekov talking in Hammond's office with Jack trying to dodge, only for Hammond to call Jack in. Jack meets Chekov with Hammond revealing that the Russians want one of their officers to join SG-1
 
 **Part 5 of 19: Jack denies the proposal · Estimate ~13:53 to ~18:04**
 
 - **Jack:** denies the proposal, stating that it will happen over his rotting corpse while saying "Bite me" when asked to reconsider the offer.
 
-- As soon as Chekov has gone, Hammond tells Jack that SG-1 not choosing a fourth team member in the aftermath of Daniel's ascension is in turn is causing Hammond's own patience to run. With Jack on stand-down until his injury, Hammond has Jack go through numerous files in the hope of choosing a possible candidate suitable enough to join SG-1 with Jack reluctantly accepting.
+- As soon as Chekov has gone, Hammond (Don S. Davis) tells Jack (Richard Dean Anderson) that SG-1 not choosing a fourth team member in the aftermath of Daniel's ascension is in turn is causing Hammond's own patience to run. With Jack on stand-down until his injury, Hammond has Jack go through numerous files in the hope of choosing a possible candidate suitable enough to join SG-1 with Jack reluctantly accepting.
 
-- **Jonas:** arrives into Carter's lab and they talk about the X-302 with Jonas stating that he wants to be a member of SG-1. Carter then honestly tells Jonas that she can't see it happening.
+- **Jonas:** arrives into Carter's lab and they talk about the X-302 with Jonas (Corin Nemec) stating that he wants to be a member of SG-1. Carter (Carmen Argenziano) then honestly tells Jonas that she can't see it happening.
 
-- In the gym, Jonas and Teal'c are having a boxing match with the two discussing Jack's mistrust in Jonas and both agree that Teal'c should talk with Jack.
+- In the gym, Jonas and Teal'c (Christopher Judge) are having a boxing match with the two discussing Jack's mistrust in Jonas and both agree that Teal'c should talk with Jack.
 
 **Part 6 of 19: On Chulak · Estimate ~18:04 to ~21:39**
 
-- In the cafeteria, as Jack goes through files, remarking that the universities are getting a little lax in their admissions, Teal'c talks about Jack adding Jonas to the team but Jack claims that Jonas is an alien which Teal'c doesn't like. Jack admits that he doesn't exactly trust Jonas to watch him in battle.
+- In the cafeteria, as Jack (Richard Dean Anderson) goes through files, remarking that the universities are getting a little lax in their admissions, Teal'c (Christopher Judge) talks about Jack adding Jonas (Corin Nemec) to the team but Jack claims that Jonas is an alien which Teal'c doesn't like. Jack admits that he doesn't exactly trust Jonas to watch him in battle.
 
 - Suddenly, they're interrupted by the announcement that there's an unauthorized incoming wormhole which has some soldiers leaving the cafeteria.
 
-- As Jack and Teal'c head off, later joined by Carter, they see Hammond talking to **Bra'tac** (Jaffa master and Teal'c's mentor) of Chulak, Teal'c's mentor and father figure. Teal'c happily greets Bra'tac but Bra'tac has bad news: Teal'c's wife Drey'auc of the Cord'ai Plains is gravely ill.
+- As Jack and Teal'c head off, later joined by Carter (Carmen Argenziano), they see Hammond (Don S. Davis) talking to **Bra'tac** (Tony Amendola) (Jaffa (James Michalopolous) master and Teal'c's mentor) of Chulak, Teal'c's mentor and father figure. Teal'c happily greets Bra'tac but Bra'tac has bad news: Teal'c's wife Drey'auc of the Cord'ai Plains is gravely ill.
 
 - **Teal'c:** looks to Hammond with Hammond telling him, "No need to ask. Go".
 
 **Part 7 of 19: On Chulak · Estimate ~21:39 to ~26:30**
 
-- **Teal'c:** then heads off with Bra'tac as Jack and Carter look on.
+- **Teal'c:** then heads off with Bra'tac (Tony Amendola) as Jack (Richard Dean Anderson) and Carter (Carmen Argenziano) look on.
 
-- A while later, in one of the SGC's elevators, Carter talks to Jonas about Teal'c.
+- A while later, in one of the SGC's elevators, Carter talks to Jonas (Corin Nemec) about Teal'c (Christopher Judge).
 
-- She reveals that in addition to Drey'auc, Teal'c has a son named Rya'c and that in the aftermath of Teal'c defecting to join the Tau'ri, the SGC and later SG-1, both Drey'auc and Rya'c were banished from Chulak and that at one point, the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) System Lord, Apophis, Teal'c's former Master attempted to use Ry'ac against them which later prompted Bra'tac to start looking out for both of them.
+- She reveals that in addition to Drey'auc, Teal'c has a son named Rya'c (Neil Denis) and that in the aftermath of Teal'c defecting to join the Tau'ri, the SGC and later SG-1, both Drey'auc and Rya'c were banished from Chulak and that at one point, the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) System Lord, Apophis (Peter Williams), Teal'c's former Master attempted to use Ry'ac against them which later prompted Bra'tac to start looking out for both of them.
 
 - She also tells Jonas that Teal'c tries to see his family as often as he can but given he's always out on missions with SG-1, it's not easy.
 
@@ -111,21 +111,21 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Redemption,_P
 
 **In Hammond's office**
 
-- In Hammond's office, Chekov is stating his complaints to Hammond with both Jack and Sam in attendance when suddenly, the alarm goes off, causing Sam to wonder what's going on now while Hammond states that he'll take anything over this.
+- In Hammond's office, Chekov is stating his complaints to Hammond (Don S. Davis) with both Jack (Richard Dean Anderson) and Sam in attendance when suddenly, the alarm goes off, causing Sam to wonder what's going on now while Hammond states that he'll take anything over this.
 
-- In the Stargate Operations room, Carter examines things but there's no IDC, no radio signal, nothing. Harriman reports that there's nothing from space watch either.
+- In the Stargate Operations room, Carter (Carmen Argenziano) examines things but there's no IDC, no radio signal, nothing. Harriman (Gary Jones) reports that there's nothing from space watch either.
 
 - **Hammond:** tells Carter to figure it out and that he'll go call the President while Jack tells Carter he's got nothing.
 
-- On a planet, Teal'c and Bra'tac are discussing things with Teal'c suggesting all the **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) who support their cause can go the outpost built by the Tau'ri but Bra'tac states that Drey'auc is no state to be moved right now and reveals that he brought Teal'c here against Drey'auc's own wishes with Teal'c believing that Drey'auc has always been proud.
+- On a planet, Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) are discussing things with Teal'c suggesting all the **Jaffa** (James Michalopolous) (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) who support their cause can go the outpost built by the Tau'ri but Bra'tac states that Drey'auc is no state to be moved right now and reveals that he brought Teal'c here against Drey'auc's own wishes with Teal'c believing that Drey'auc has always been proud.
 
 **Part 9 of 19: On Chulak · Estimate ~30:36 to ~33:50**
 
-- The two Jaffa discuss the possibility of a symbiote for Drey'auc but Bra'tac states that Drey'auc herself did not want one, especially from one who worshiped the false Gods.
+- The two Jaffa (James Michalopolous) discuss the possibility of a symbiote for Drey'auc but Bra'tac (Tony Amendola) states that Drey'auc herself did not want one, especially from one who worshiped the false Gods.
 
-- When Teal'c protests, Bra'tac states that things have changed and that the dissent they've brought has triggered many changes which also means that the Goa'uld no longer trust the Jaffa priests with their young as they once did.
+- When Teal'c (Christopher Judge) protests, Bra'tac states that things have changed and that the dissent they've brought has triggered many changes which also means that the Goa'uld no longer trust the Jaffa priests with their young as they once did.
 
-- They're interrupted by Rya'c of Chulak, Teal'c's teenage son emerging from the tent but when Teal'c calls him, Rya'c is hostile, stating that Teal'c has dared to show his face before revealing that Drey'auc is dead.
+- They're interrupted by Rya'c (Neil Denis) of Chulak, Teal'c's teenage son emerging from the tent but when Teal'c calls him, Rya'c is hostile, stating that Teal'c has dared to show his face before revealing that Drey'auc is dead.
 
 - As Rya'c heads off, Teal'c is left completely stunned by the news.
 
@@ -133,21 +133,21 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Redemption,_P
 
 **At Stargate Command**
 
-- At Stargate Command, in the Briefing Room, Hammond, Carter and Jack are examining the still active Stargate. Hammond wonders if it's a malfunction but Carter doubts it, suggesting that they wait until the Stargate shuts down because to her knowledge, no-one's been able to sustain an open wormhole for longer than thirty-eight minutes.
+- At Stargate Command, in the Briefing Room, Hammond (Don S. Davis), Carter (Carmen Argenziano) and Jack (Richard Dean Anderson) are examining the still active Stargate. Hammond wonders if it's a malfunction but Carter doubts it, suggesting that they wait until the Stargate shuts down because to her knowledge, no-one's been able to sustain an open wormhole for longer than thirty-eight minutes.
 
 - When it becomes apparent that the Stargate is still active, Carter admits that they've got a problem.
 
-- On the planet, Teal'c then enters the tent and sees Drey'auc's dead body which has him breaking down and crying.
+- On the planet, Teal'c (Christopher Judge) then enters the tent and sees Drey'auc's dead body which has him breaking down and crying.
 
-- In a forest, Teal'c later confronts Rya'c who tells Teal'c that he is ashamed of Teal'c for all Teal'c has done nothing but bring pain, shame and above all, false hope to countless Jaffa.
+- In a forest, Teal'c later confronts Rya'c (Neil Denis) who tells Teal'c that he is ashamed of Teal'c for all Teal'c has done nothing but bring pain, shame and above all, false hope to countless Jaffa (James Michalopolous).
 
 **Part 11 of 19: A Discovery · Estimate ~37:18 to ~39:53**
 
-- Wielding his staff weapon, Rya'c then starts to give Teal'c a vicious beating while demanding that Teal'c fight him. Teal'c simply stands there, silently taking the beatings.
+- Wielding his staff weapon, Rya'c (Neil Denis) then starts to give Teal'c (Christopher Judge) a vicious beating while demanding that Teal'c fight him. Teal'c simply stands there, silently taking the beatings.
 
 **At Stargate Command**
 
-- At Stargate Command, as Harriman heads off, Carter arrives in and talks to Lieutenant Graham Simmons with Simmons telling Carter that there's a rise in power which has been happening for the last twelve minutes.
+- At Stargate Command, as Harriman (Gary Jones) heads off, Carter (Carmen Argenziano) arrives in and talks to Lieutenant Graham Simmons (Tobias Mehler) with Simmons telling Carter that there's a rise in power which has been happening for the last twelve minutes.
 
 - **Tests:** are run and Carter discovers that there's a slight surge with Carter telling Simmons that this has a distinct pattern.
 
@@ -155,21 +155,21 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Redemption,_P
 
 **Part 12 of 19: Bra'tac later intervenes · Estimate ~39:53 to ~42:08**
 
-- **Bra'tac:** later intervenes, telling Rya'c that he should be grateful that Teal'c does not fight for if Teal'c did, he would snap Rya'c in half.
+- **Bra'tac:** later intervenes, telling Rya'c (Neil Denis) that he should be grateful that Teal'c (Christopher Judge) does not fight for if Teal'c did, he would snap Rya'c in half.
 
-- **Bra'tac:** tells Rya'c that while he has become a skilled warrior, a true Jaffa warrior does not let grief cloud their judgment.
+- **Bra'tac:** tells Rya'c that while he has become a skilled warrior, a true Jaffa (James Michalopolous) warrior does not let grief cloud their judgment.
 
-- **Rya'c:** is still furious with Teal'c although Bra'tac states that all Jaffa are victims of the Goa'uld.
+- **Rya'c:** is still furious with Teal'c although Bra'tac (Tony Amendola) states that all Jaffa are victims of the Goa'uld.
 
 - **Bra'tac:** later gives the staff weapon back to Rya'c who storms off as Teal'c looks on.
 
 **Part 13 of 19: Captured · Estimate ~42:08 to ~45:15**
 
-- Back at the SGC, Carter reveals to Hammond and Jack that the energy is continually rising and that the gate will eventually explode, which will even cause the destruction of **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command).
+- Back at the SGC, Carter (Carmen Argenziano) reveals to Hammond (Don S. Davis) and Jack (Richard Dean Anderson) that the energy is continually rising and that the gate will eventually explode, which will even cause the destruction of **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command).
 
 - Even worse, Carter and the scientists at the SGC have no idea how to stop this from happening.
 
-- It's nighttime and as everyone gathers, Teal'c lights Drey'auc's funeral pyre and watches as her remains are cremated. Teal'c talks to Bra'tac who reveals that Rya'c has been harboring strong doubts ever since Apophis brainwashed him.
+- It's nighttime and as everyone gathers, Teal'c (Christopher Judge) lights Drey'auc's funeral pyre and watches as her remains are cremated. Teal'c talks to Bra'tac (Tony Amendola) who reveals that Rya'c (Neil Denis) has been harboring strong doubts ever since Apophis (Peter Williams) brainwashed him.
 
 **On Bra'tac's encouragement**
 
@@ -177,59 +177,59 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Redemption,_P
 
 **Part 14 of 19: Teal'c tells Ry'ac that he doesn't need · Estimate ~45:15 to ~48:10**
 
-- **Teal'c:** tells Ry'ac that he doesn't need to win back Teal'c's trust because Ry'ac never lost it in the first place.
+- **Teal'c:** tells Ry'ac that he doesn't need to win back Teal'c's (Christopher Judge) trust because Ry'ac never lost it in the first place.
 
 - With that, father and son embrace.
 
 **At Stargate Command**
 
-- At Stargate Command, numerous civilians and military personnel are attempting to come up with an idea. One officer suggests cutting the power to the Stargate but Simmons dismisses it, stating that Carter still wants to be able to monitor the Gate through feedback activity.
+- At Stargate Command, numerous civilians and military personnel are attempting to come up with an idea. One officer suggests cutting the power to the Stargate but Simmons (Tobias Mehler) dismisses it, stating that Carter (Carmen Argenziano) still wants to be able to monitor the Gate through feedback activity.
 
-- As they head off, Sylvester Siler tells another man that they can't use the Russian Gate because they can't dial out of another Gate where there's already an established incoming wormhole to Earth.
+- As they head off, Sylvester Siler (Dan Shea) tells another man that they can't use the Russian Gate because they can't dial out of another Gate where there's already an established incoming wormhole to Earth.
 
 **Part 15 of 19: As this goes on · Estimate ~48:10 to ~50:38**
 
-- As this goes on, Jonas looks up at the Control Room.
+- As this goes on, Jonas (Corin Nemec) looks up at the Control Room.
 
-- In the Control Room, a female scientist tells Carter that the energy build-up has reached eighteen per cent. Carter states that there has to be a way to drain the capacitors.
+- In the Control Room, a female scientist tells Carter (Carmen Argenziano) that the energy build-up has reached eighteen per cent. Carter states that there has to be a way to drain the capacitors.
 
 - Suddenly, she's interrupted by a male voice telling her that she's still sexy as ever.
 
-- As she turns around, it's revealed that the voice is none other than her estranged rival, Dr. Rodney McKay. Carter is not happy about McKay's return, wondering what he's doing here.
+- As she turns around, it's revealed that the voice is none other than her estranged rival, Dr. Rodney McKay (David Hewlett). Carter is not happy about McKay's return, wondering what he's doing here.
 
 **Part 16 of 19: McKay tells her that there's no point · Estimate ~50:38 to ~52:59**
 
-- **McKay:** tells her that there's no point in building Naquadah reactors for Russia if there isn't going to be a Russia and that the Pentagon thought Carter could need some help.
+- **McKay:** tells her that there's no point in building Naquadah reactors for Russia if there isn't going to be a Russia and that the Pentagon thought Carter (Carmen Argenziano) could need some help.
 
 - "Not from you", Carter snaps.
 
-- McKay just smiles, telling her that he'll go get a coffee and a doughnut and wait for the big bang. As he heads off, Carter is furious, muttering that that's just what she needs before she's interrupted by Harriman.
+- McKay (David Hewlett) just smiles, telling her that he'll go get a coffee and a doughnut and wait for the big bang. As he heads off, Carter is furious, muttering that that's just what she needs before she's interrupted by Harriman (Gary Jones).
 
 - **Carter:** takes the headset and talks to the caller.
 
 **Part 17 of 19: While Chekov is angry that there is · Estimate ~52:59 to ~57:30**
 
-- While Chekov is angry that there is nothing they can do, Carter arrives in and tells them that the X-302 will soon be ready to go so that they can contact the **Asgard** (Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty).
+- While Chekov is angry that there is nothing they can do, Carter (Carmen Argenziano) arrives in and tells them that the X-302 will soon be ready to go so that they can contact the **Asgard** (Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty).
 
-- In the meantime, a Jaffa named Shaq'rel comes with a Tel'tak and warns Teal'c and Bra'tac that **Anubis** is going to attack Earth's Stargate. They start to dial the worlds which belong to Anubis and finally find out which world the weapon is on.
+- In the meantime, a Jaffa (James Michalopolous) named Shaq'rel (Aleks Paunovic) comes with a Tel'tak and warns Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) that **Anubis** (David Palffy) is going to attack Earth's Stargate. They start to dial the worlds which belong to Anubis and finally find out which world the weapon is on.
 
-- **O'Neill:** and Carter then prepare to start with X-302 but Jonas and McKay tell Hammond that the hyperspace engine won't work because of the instability of the Naquadria. They nevertheless start and all looks good but when they want to enter hyperspace, they miss the window and the mission is canceled.
+- **O'Neill:** and Carter then prepare to start with X-302 but Jonas (Corin Nemec) and McKay (David Hewlett) tell Hammond (Don S. Davis) that the hyperspace engine won't work because of the instability of the Naquadria. They nevertheless start and all looks good but when they want to enter hyperspace, they miss the window and the mission is canceled.
 
-- Back at the SGC, Carter discusses what went wrong with the ship but they can only assume what caused the problem. O'Neill later talks with Carter but she doesn't know what to do.
+- Back at the SGC, Carter discusses what went wrong with the ship but they can only assume what caused the problem. O'Neill (Richard Dean Anderson) later talks with Carter but she doesn't know what to do.
 
 **Part 18 of 19: Suddenly the lights start to flash and · Estimate ~57:30 to ~59:30**
 
-- Suddenly the lights start to flash and when Jack and Sam both enter the gate room, it's all quiet.
+- Suddenly the lights start to flash and when Jack (Richard Dean Anderson) and Sam both enter the gate room, it's all quiet.
 
-- Suddenly, a hologram of Anubis appears, causing the guards to aim their weapons at it.
+- Suddenly, a hologram of Anubis (David Palffy) appears, causing the guards to aim their weapons at it.
 
-- **Carter:** then realizes that the holographic image probably came from when Anubis downloaded Thor's mind in the computer of his ship.
+- **Carter:** then realizes that the holographic image probably came from when Anubis downloaded Thor's (Michael Shanks (voice)) mind in the computer of his ship.
 
 - **The Goa'uld:** tells them in a very dramatic way that they will all be destroyed soon.
 
 **Part 19 of 19: It then cuts to Jack who simply · Estimate ~59:30 to ~60:00**
 
-- It then cuts to Jack who simply mutters, "Oh, please", obviously annoyed at Anubis' actions.
+- It then cuts to Jack (Richard Dean Anderson) who simply mutters, "Oh, please", obviously annoyed at Anubis (David Palffy)' actions.
 
 - TO BE CONTINUED...
 
@@ -237,69 +237,69 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Redemption,_P
 
 **Plot part 1 of 19 · Estimate ~0:00 to ~2:37**
 
-The peace of P2X-374 is shattered when Colonel Jack O'Neill being supported by Captain Hagman yells for someone to dial the Stargate.
+The peace of P2X-374 is shattered when Colonel Jack O'Neill (Richard Dean Anderson) being supported by Captain Hagman (Ivan Cermak) yells for someone to dial the Stargate.
 
-As Major Samantha Carter dials the Stargate, Teal'c of Chulak rushes to assist Hagman with Jack.
+As Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) dials the Stargate, Teal'c (Christopher Judge) of Chulak rushes to assist Hagman with Jack.
 
 Seconds later, as the three head for the Stargate, a group of natives come rushing down the hills, attempting to attack the fleeing SG-1.
 
-Back at Stargate Command, Sergeant Walter Harriman greets Major General George S. Hammond with Hammond telling Harriman to tell Carter that he has a message for her when she gets back.
+Back at Stargate Command, Sergeant Walter Harriman (Gary Jones) greets Major General George S. Hammond (Don S. Davis) with Hammond telling Harriman to tell Carter that he has a message for her when she gets back.
 
 **Plot part 2 of 19 · Estimate ~2:37 to ~5:40**
 
-Suddenly, Harriman realizes that there's an incoming wormhole and as he examines it, he tells Hammond that there's an IDC and it's a Code Red which Harriman stating that SG-1 are under fire.
+Suddenly, Harriman (Gary Jones) realizes that there's an incoming wormhole and as he examines it, he tells Hammond (Don S. Davis) that there's an IDC and it's a Code Red which Harriman stating that SG-1 are under fire.
 
 This prompts Hammond to call for both the defense and medical teams.
 
-As the defense teams arrive in, SG-1 arrive in through the Stargate, followed by a spear but Hagman is struck by a dart and knocked unconscious while Teal'c brings Jack to the infirmary with Jack muttering "Next" as they pass.
+As the defense teams arrive in, SG-1 arrive in through the Stargate, followed by a spear but Hagman (Ivan Cermak) is struck by a dart and knocked unconscious while Teal'c (Christopher Judge) brings Jack (Richard Dean Anderson) to the infirmary with Jack muttering "Next" as they pass.
 
 Hagman is tended to with one of the medics confirming to Hammond that he's got a steady pulse and that Hagman is just unconscious.
 
 **Plot part 3 of 19 · Estimate ~5:40 to ~10:09**
 
-As she heads down the ramp, Carter tells Hammond that it looks like the planet can be classified as unfriendly and primitive with Hammond remarking that it looks that Hagman will need to be reassigned with Carter agreeing.
+As she heads down the ramp, Carter (Carmen Argenziano) tells Hammond (Don S. Davis) that it looks like the planet can be classified as unfriendly and primitive with Hammond remarking that it looks that Hagman (Ivan Cermak) will need to be reassigned with Carter agreeing.
 
 As she leaves to prepare for a briefing in an hour, Hammond tells her that he got a call from Area 51 that morning, and that... It. Is done; to which Carter beams a big smile of joy. - fade to opening credits.
 
-A while later, Carter visits Jonas Quinn who's now occupying Daniel's office with classical music playing in the background.
+A while later, Carter visits Jonas Quinn (Corin Nemec) who's now occupying Daniel's office with classical music playing in the background.
 
 Jonas is taken with the weather channels, comparing it to predicting the future. Carter then asks if he'd like to leave the Base with Jonas happily agreeing and wondering where they're going. Carter informs him that they're heading to Area 51. Jonas just asks Carter what he should wear before Carter leaves, stating that they call each other every morning.
 
 **Plot part 4 of 19 · Estimate ~10:09 to ~13:53**
 
-A few hours later, Jack, Sam, Teal'c and Jonas arrive at a hangar and head into it where they discover the newly X-302 hyperspace fighter.
+A few hours later, Jack (Richard Dean Anderson), Sam, Teal'c (Christopher Judge) and Jonas (Corin Nemec) arrive at a hangar and head into it where they discover the newly X-302 hyperspace fighter.
 
-As Carter meets Dr. Larry Murphy, Jack, Jonas and Teal'c examine the aircraft for themselves. Unsurprisingly, Jack has misgivings about the test flight given what happened the last time he and Teal'c took part in a test.
+As Carter (Carmen Argenziano) meets Dr. Larry Murphy (Christopher Kennedy), Jack, Jonas and Teal'c examine the aircraft for themselves. Unsurprisingly, Jack has misgivings about the test flight given what happened the last time he and Teal'c took part in a test.
 
 Carter then tells Teal'c and Jonas that the X-302 if successful could be the first human-built spacecraft capable of interstellar travel given how it has a hyperdrive generator.
 
-Back at Stargate Command, Jack sees Hammond and Colonel Chekov talking in Hammond's office with Jack trying to dodge, only for Hammond to call Jack in. Jack meets Chekov with Hammond revealing that the Russians want one of their officers to join SG-1
+Back at Stargate Command, Jack sees Hammond (Don S. Davis) and Colonel Chekov talking in Hammond's office with Jack trying to dodge, only for Hammond to call Jack in. Jack meets Chekov with Hammond revealing that the Russians want one of their officers to join SG-1
 
 **Plot part 5 of 19 · Estimate ~13:53 to ~18:04**
 
-Jack denies the proposal, stating that it will happen over his rotting corpse while saying "Bite me" when asked to reconsider the offer.
+Jack (Richard Dean Anderson) denies the proposal, stating that it will happen over his rotting corpse while saying "Bite me" when asked to reconsider the offer.
 
-As soon as Chekov has gone, Hammond tells Jack that SG-1 not choosing a fourth team member in the aftermath of Daniel's ascension is in turn is causing Hammond's own patience to run. With Jack on stand-down until his injury, Hammond has Jack go through numerous files in the hope of choosing a possible candidate suitable enough to join SG-1 with Jack reluctantly accepting.
+As soon as Chekov has gone, Hammond (Don S. Davis) tells Jack that SG-1 not choosing a fourth team member in the aftermath of Daniel's ascension is in turn is causing Hammond's own patience to run. With Jack on stand-down until his injury, Hammond has Jack go through numerous files in the hope of choosing a possible candidate suitable enough to join SG-1 with Jack reluctantly accepting.
 
-Jonas arrives into Carter's lab and they talk about the X-302 with Jonas stating that he wants to be a member of SG-1. Carter then honestly tells Jonas that she can't see it happening.
+Jonas (Corin Nemec) arrives into Carter's lab and they talk about the X-302 with Jonas stating that he wants to be a member of SG-1. Carter (Carmen Argenziano) then honestly tells Jonas that she can't see it happening.
 
-In the gym, Jonas and Teal'c are having a boxing match with the two discussing Jack's mistrust in Jonas and both agree that Teal'c should talk with Jack.
+In the gym, Jonas and Teal'c (Christopher Judge) are having a boxing match with the two discussing Jack's mistrust in Jonas and both agree that Teal'c should talk with Jack.
 
 **Plot part 6 of 19 · Estimate ~18:04 to ~21:39**
 
-In the cafeteria, as Jack goes through files, remarking that the universities are getting a little lax in their admissions, Teal'c talks about Jack adding Jonas to the team but Jack claims that Jonas is an alien which Teal'c doesn't like. Jack admits that he doesn't exactly trust Jonas to watch him in battle.
+In the cafeteria, as Jack (Richard Dean Anderson) goes through files, remarking that the universities are getting a little lax in their admissions, Teal'c (Christopher Judge) talks about Jack adding Jonas (Corin Nemec) to the team but Jack claims that Jonas is an alien which Teal'c doesn't like. Jack admits that he doesn't exactly trust Jonas to watch him in battle.
 
 Suddenly, they're interrupted by the announcement that there's an unauthorized incoming wormhole which has some soldiers leaving the cafeteria.
 
-As Jack and Teal'c head off, later joined by Carter, they see Hammond talking to Bra'tac of Chulak, Teal'c's mentor and father figure. Teal'c happily greets Bra'tac but Bra'tac has bad news: Teal'c's wife Drey'auc of the Cord'ai Plains is gravely ill.
+As Jack and Teal'c head off, later joined by Carter (Carmen Argenziano), they see Hammond (Don S. Davis) talking to Bra'tac (Tony Amendola) of Chulak, Teal'c's mentor and father figure. Teal'c happily greets Bra'tac but Bra'tac has bad news: Teal'c's wife Drey'auc of the Cord'ai Plains is gravely ill.
 
 Teal'c looks to Hammond with Hammond telling him, "No need to ask. Go".
 
 **Plot part 7 of 19 · Estimate ~21:39 to ~26:30**
 
-Teal'c then heads off with Bra'tac as Jack and Carter look on.
+Teal'c (Christopher Judge) then heads off with Bra'tac (Tony Amendola) as Jack (Richard Dean Anderson) and Carter (Carmen Argenziano) look on.
 
-A while later, in one of the SGC's elevators, Carter talks to Jonas about Teal'c. She reveals that in addition to Drey'auc, Teal'c has a son named Rya'c and that in the aftermath of Teal'c defecting to join the Tau'ri, the SGC and later SG-1, both Drey'auc and Rya'c were banished from Chulak and that at one point, the Goa'uld System Lord, Apophis, Teal'c's former Master attempted to use Ry'ac against them which later prompted Bra'tac to start looking out for both of them. She also tells Jonas that Teal'c tries to see his family as often as he can but given he's always out on missions with SG-1, it's not easy.
+A while later, in one of the SGC's elevators, Carter talks to Jonas (Corin Nemec) about Teal'c. She reveals that in addition to Drey'auc, Teal'c has a son named Rya'c (Neil Denis) and that in the aftermath of Teal'c defecting to join the Tau'ri, the SGC and later SG-1, both Drey'auc and Rya'c were banished from Chulak and that at one point, the Goa'uld System Lord, Apophis (Peter Williams), Teal'c's former Master attempted to use Ry'ac against them which later prompted Bra'tac to start looking out for both of them. She also tells Jonas that Teal'c tries to see his family as often as he can but given he's always out on missions with SG-1, it's not easy.
 
 Jonas implies about Teal'c bringing Drey'auc and Rya'c to the SGC but Carter states that Drey'auc wanted to stay with her own people.
 
@@ -307,39 +307,39 @@ As they leave the elevator, Carter and Jonas talk some more but they're later in
 
 **Plot part 8 of 19 · Estimate ~26:30 to ~30:36**
 
-In Hammond's office, Chekov is stating his complaints to Hammond with both Jack and Sam in attendance when suddenly, the alarm goes off, causing Sam to wonder what's going on now while Hammond states that he'll take anything over this.
+In Hammond's office, Chekov is stating his complaints to Hammond (Don S. Davis) with both Jack (Richard Dean Anderson) and Sam in attendance when suddenly, the alarm goes off, causing Sam to wonder what's going on now while Hammond states that he'll take anything over this.
 
-In the Stargate Operations room, Carter examines things but there's no IDC, no radio signal, nothing. Harriman reports that there's nothing from space watch either.
+In the Stargate Operations room, Carter (Carmen Argenziano) examines things but there's no IDC, no radio signal, nothing. Harriman (Gary Jones) reports that there's nothing from space watch either.
 
 Hammond tells Carter to figure it out and that he'll go call the President while Jack tells Carter he's got nothing.
 
-On a planet, Teal'c and Bra'tac are discussing things with Teal'c suggesting all the Jaffa who support their cause can go the outpost built by the Tau'ri but Bra'tac states that Drey'auc is no state to be moved right now and reveals that he brought Teal'c here against Drey'auc's own wishes with Teal'c believing that Drey'auc has always been proud.
+On a planet, Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) are discussing things with Teal'c suggesting all the Jaffa (James Michalopolous) who support their cause can go the outpost built by the Tau'ri but Bra'tac states that Drey'auc is no state to be moved right now and reveals that he brought Teal'c here against Drey'auc's own wishes with Teal'c believing that Drey'auc has always been proud.
 
 **Plot part 9 of 19 · Estimate ~30:36 to ~33:50**
 
-The two Jaffa discuss the possibility of a symbiote for Drey'auc but Bra'tac states that Drey'auc herself did not want one, especially from one who worshiped the false Gods.
+The two Jaffa (James Michalopolous) discuss the possibility of a symbiote for Drey'auc but Bra'tac (Tony Amendola) states that Drey'auc herself did not want one, especially from one who worshiped the false Gods.
 
-When Teal'c protests, Bra'tac states that things have changed and that the dissent they've brought has triggered many changes which also means that the Goa'uld no longer trust the Jaffa priests with their young as they once did.
+When Teal'c (Christopher Judge) protests, Bra'tac states that things have changed and that the dissent they've brought has triggered many changes which also means that the Goa'uld no longer trust the Jaffa priests with their young as they once did.
 
-They're interrupted by Rya'c of Chulak, Teal'c's teenage son emerging from the tent but when Teal'c calls him, Rya'c is hostile, stating that Teal'c has dared to show his face before revealing that Drey'auc is dead.
+They're interrupted by Rya'c (Neil Denis) of Chulak, Teal'c's teenage son emerging from the tent but when Teal'c calls him, Rya'c is hostile, stating that Teal'c has dared to show his face before revealing that Drey'auc is dead.
 
 As Rya'c heads off, Teal'c is left completely stunned by the news.
 
 **Plot part 10 of 19 · Estimate ~33:50 to ~37:18**
 
-At Stargate Command, in the Briefing Room, Hammond, Carter and Jack are examining the still active Stargate. Hammond wonders if it's a malfunction but Carter doubts it, suggesting that they wait until the Stargate shuts down because to her knowledge, no-one's been able to sustain an open wormhole for longer than thirty-eight minutes.
+At Stargate Command, in the Briefing Room, Hammond (Don S. Davis), Carter (Carmen Argenziano) and Jack (Richard Dean Anderson) are examining the still active Stargate. Hammond wonders if it's a malfunction but Carter doubts it, suggesting that they wait until the Stargate shuts down because to her knowledge, no-one's been able to sustain an open wormhole for longer than thirty-eight minutes.
 
 When it becomes apparent that the Stargate is still active, Carter admits that they've got a problem.
 
-On the planet, Teal'c then enters the tent and sees Drey'auc's dead body which has him breaking down and crying.
+On the planet, Teal'c (Christopher Judge) then enters the tent and sees Drey'auc's dead body which has him breaking down and crying.
 
-In a forest, Teal'c later confronts Rya'c who tells Teal'c that he is ashamed of Teal'c for all Teal'c has done nothing but bring pain, shame and above all, false hope to countless Jaffa.
+In a forest, Teal'c later confronts Rya'c (Neil Denis) who tells Teal'c that he is ashamed of Teal'c for all Teal'c has done nothing but bring pain, shame and above all, false hope to countless Jaffa (James Michalopolous).
 
 **Plot part 11 of 19 · Estimate ~37:18 to ~39:53**
 
-Wielding his staff weapon, Rya'c then starts to give Teal'c a vicious beating while demanding that Teal'c fight him. Teal'c simply stands there, silently taking the beatings.
+Wielding his staff weapon, Rya'c (Neil Denis) then starts to give Teal'c (Christopher Judge) a vicious beating while demanding that Teal'c fight him. Teal'c simply stands there, silently taking the beatings.
 
-At Stargate Command, as Harriman heads off, Carter arrives in and talks to Lieutenant Graham Simmons with Simmons telling Carter that there's a rise in power which has been happening for the last twelve minutes.
+At Stargate Command, as Harriman (Gary Jones) heads off, Carter (Carmen Argenziano) arrives in and talks to Lieutenant Graham Simmons (Tobias Mehler) with Simmons telling Carter that there's a rise in power which has been happening for the last twelve minutes.
 
 Tests are run and Carter discovers that there's a slight surge with Carter telling Simmons that this has a distinct pattern.
 
@@ -347,9 +347,9 @@ Back in the forest, Teal'c is taking the beating.
 
 **Plot part 12 of 19 · Estimate ~39:53 to ~42:08**
 
-Bra'tac later intervenes, telling Rya'c that he should be grateful that Teal'c does not fight for if Teal'c did, he would snap Rya'c in half.
+Bra'tac (Tony Amendola) later intervenes, telling Rya'c (Neil Denis) that he should be grateful that Teal'c (Christopher Judge) does not fight for if Teal'c did, he would snap Rya'c in half.
 
-Bra'tac tells Rya'c that while he has become a skilled warrior, a true Jaffa warrior does not let grief cloud their judgment.
+Bra'tac tells Rya'c that while he has become a skilled warrior, a true Jaffa (James Michalopolous) warrior does not let grief cloud their judgment.
 
 Rya'c is still furious with Teal'c although Bra'tac states that all Jaffa are victims of the Goa'uld.
 
@@ -357,67 +357,67 @@ Bra'tac later gives the staff weapon back to Rya'c who storms off as Teal'c look
 
 **Plot part 13 of 19 · Estimate ~42:08 to ~45:15**
 
-Back at the SGC, Carter reveals to Hammond and Jack that the energy is continually rising and that the gate will eventually explode, which will even cause the destruction of Earth.
+Back at the SGC, Carter (Carmen Argenziano) reveals to Hammond (Don S. Davis) and Jack (Richard Dean Anderson) that the energy is continually rising and that the gate will eventually explode, which will even cause the destruction of Earth.
 
 Even worse, Carter and the scientists at the SGC have no idea how to stop this from happening.
 
-It's nighttime and as everyone gathers, Teal'c lights Drey'auc's funeral pyre and watches as her remains are cremated. Teal'c talks to Bra'tac who reveals that Rya'c has been harboring strong doubts ever since Apophis brainwashed him.
+It's nighttime and as everyone gathers, Teal'c (Christopher Judge) lights Drey'auc's funeral pyre and watches as her remains are cremated. Teal'c talks to Bra'tac (Tony Amendola) who reveals that Rya'c (Neil Denis) has been harboring strong doubts ever since Apophis (Peter Williams) brainwashed him.
 
 On Bra'tac's encouragement, Teal'c talks to Rya'c with Teal'c revealing how he too was captured by Apophis and brainwashed with Teal'c even turning against his friends.
 
 **Plot part 14 of 19 · Estimate ~45:15 to ~48:10**
 
-Teal'c tells Ry'ac that he doesn't need to win back Teal'c's trust because Ry'ac never lost it in the first place.
+Teal'c (Christopher Judge) tells Ry'ac that he doesn't need to win back Teal'c's trust because Ry'ac never lost it in the first place.
 
 With that, father and son embrace.
 
-At Stargate Command, numerous civilians and military personnel are attempting to come up with an idea. One officer suggests cutting the power to the Stargate but Simmons dismisses it, stating that Carter still wants to be able to monitor the Gate through feedback activity.
+At Stargate Command, numerous civilians and military personnel are attempting to come up with an idea. One officer suggests cutting the power to the Stargate but Simmons (Tobias Mehler) dismisses it, stating that Carter (Carmen Argenziano) still wants to be able to monitor the Gate through feedback activity.
 
-As they head off, Sylvester Siler tells another man that they can't use the Russian Gate because they can't dial out of another Gate where there's already an established incoming wormhole to Earth.
+As they head off, Sylvester Siler (Dan Shea) tells another man that they can't use the Russian Gate because they can't dial out of another Gate where there's already an established incoming wormhole to Earth.
 
 **Plot part 15 of 19 · Estimate ~48:10 to ~50:38**
 
-As this goes on, Jonas looks up at the Control Room.
+As this goes on, Jonas (Corin Nemec) looks up at the Control Room.
 
-In the Control Room, a female scientist tells Carter that the energy build-up has reached eighteen per cent. Carter states that there has to be a way to drain the capacitors.
+In the Control Room, a female scientist tells Carter (Carmen Argenziano) that the energy build-up has reached eighteen per cent. Carter states that there has to be a way to drain the capacitors.
 
 Suddenly, she's interrupted by a male voice telling her that she's still sexy as ever.
 
-As she turns around, it's revealed that the voice is none other than her estranged rival, Dr. Rodney McKay. Carter is not happy about McKay's return, wondering what he's doing here.
+As she turns around, it's revealed that the voice is none other than her estranged rival, Dr. Rodney McKay (David Hewlett). Carter is not happy about McKay's return, wondering what he's doing here.
 
 **Plot part 16 of 19 · Estimate ~50:38 to ~52:59**
 
-McKay tells her that there's no point in building Naquadah reactors for Russia if there isn't going to be a Russia and that the Pentagon thought Carter could need some help.
+McKay (David Hewlett) tells her that there's no point in building Naquadah reactors for Russia if there isn't going to be a Russia and that the Pentagon thought Carter (Carmen Argenziano) could need some help.
 
 "Not from you", Carter snaps.
 
-McKay just smiles, telling her that he'll go get a coffee and a doughnut and wait for the big bang. As he heads off, Carter is furious, muttering that that's just what she needs before she's interrupted by Harriman.
+McKay just smiles, telling her that he'll go get a coffee and a doughnut and wait for the big bang. As he heads off, Carter is furious, muttering that that's just what she needs before she's interrupted by Harriman (Gary Jones).
 
 Carter takes the headset and talks to the caller.
 
 **Plot part 17 of 19 · Estimate ~52:59 to ~57:30**
 
-While Chekov is angry that there is nothing they can do, Carter arrives in and tells them that the X-302 will soon be ready to go so that they can contact the Asgard.
+While Chekov is angry that there is nothing they can do, Carter (Carmen Argenziano) arrives in and tells them that the X-302 will soon be ready to go so that they can contact the Asgard.
 
-In the meantime, a Jaffa named Shaq'rel comes with a Tel'tak and warns Teal'c and Bra'tac that Anubis is going to attack Earth's Stargate. They start to dial the worlds which belong to Anubis and finally find out which world the weapon is on.
+In the meantime, a Jaffa (James Michalopolous) named Shaq'rel (Aleks Paunovic) comes with a Tel'tak and warns Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) that Anubis (David Palffy) is going to attack Earth's Stargate. They start to dial the worlds which belong to Anubis and finally find out which world the weapon is on.
 
-O'Neill and Carter then prepare to start with X-302 but Jonas and McKay tell Hammond that the hyperspace engine won't work because of the instability of the Naquadria. They nevertheless start and all looks good but when they want to enter hyperspace, they miss the window and the mission is canceled.
+O'Neill (Richard Dean Anderson) and Carter then prepare to start with X-302 but Jonas (Corin Nemec) and McKay (David Hewlett) tell Hammond (Don S. Davis) that the hyperspace engine won't work because of the instability of the Naquadria. They nevertheless start and all looks good but when they want to enter hyperspace, they miss the window and the mission is canceled.
 
 Back at the SGC, Carter discusses what went wrong with the ship but they can only assume what caused the problem. O'Neill later talks with Carter but she doesn't know what to do.
 
 **Plot part 18 of 19 · Estimate ~57:30 to ~59:30**
 
-Suddenly the lights start to flash and when Jack and Sam both enter the gate room, it's all quiet.
+Suddenly the lights start to flash and when Jack (Richard Dean Anderson) and Sam both enter the gate room, it's all quiet.
 
-Suddenly, a hologram of Anubis appears, causing the guards to aim their weapons at it.
+Suddenly, a hologram of Anubis (David Palffy) appears, causing the guards to aim their weapons at it.
 
-Carter then realizes that the holographic image probably came from when Anubis downloaded Thor's mind in the computer of his ship.
+Carter (Carmen Argenziano) then realizes that the holographic image probably came from when Anubis downloaded Thor's (Michael Shanks (voice)) mind in the computer of his ship.
 
 The Goa'uld tells them in a very dramatic way that they will all be destroyed soon.
 
 **Plot part 19 of 19 · Estimate ~59:30 to ~60:00**
 
-It then cuts to Jack who simply mutters, "Oh, please", obviously annoyed at Anubis' actions.
+It then cuts to Jack (Richard Dean Anderson) who simply mutters, "Oh, please", obviously annoyed at Anubis (David Palffy)' actions.
 
 TO BE CONTINUED...
 
@@ -626,9 +626,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Redemption,_P
 
 **Part 1 of 8: A few hours later · Estimate ~0:00 to ~6:54**
 
-- A few hours later, Dr. Rodney McKay and Major **Samantha Carter** (astrophysicist and Air Force officer) head up to the Embarkation Room while discussing about the situation including the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) and Anubis with McKay regarding Anubis's performance as being "theatrical" although Carter assures that pretty much all the Goa'uld are like that.
+- A few hours later, Dr. Rodney McKay (David Hewlett) and Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer) head up to the Embarkation Room while discussing about the situation including the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) and Anubis (David Palffy) with McKay regarding Anubis's performance as being "theatrical" although Carter assures that pretty much all the Goa'uld are like that.
 
-- **Both:** are listening to two scientists when McKay interrupts, having gotten the idea of using an Electromagnetic pulse. Major General George S. **Hammond** allows him to proceed, despite Carter's protest.
+- **Both:** are listening to two scientists when McKay interrupts, having gotten the idea of using an Electromagnetic pulse. Major General George S. **Hammond** (Don S. Davis) allows him to proceed, despite Carter's protest.
 
 - She also presents the problems with that plan, but Hammond orders her to work with McKay. The plan is finally carried out, but it doesn't work with electricity shooting from the machine and causing everyone in the Control Room to jump back in shock.
 
@@ -636,7 +636,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Redemption,_P
 
 **Part 2 of 8: Back at the SGC · Estimate ~6:54 to ~20:12**
 
-- On the **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) world, they find out where Anubis has positioned the weapon and together with Rya'c they use a Tel'tak to go there. The planet is guarded by Ha'taks, who detect the cloaked cargo ship and forcing **Teal'c** (former First Prime of Apophis), **Bra'tac** (Jaffa master and Teal'c's mentor) and Rya'c to ring down to the planet, where they attack the Jaffa.
+- On the **Jaffa** (Aaron Douglas) (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) world, they find out where Anubis (David Palffy) has positioned the weapon and together with Rya'c (Neil Denis) they use a Tel'tak to go there. The planet is guarded by Ha'taks, who detect the cloaked cargo ship and forcing **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)), **Bra'tac** (Tony Amendola) (Jaffa master and Teal'c's mentor) and Rya'c to ring down to the planet, where they attack the Jaffa.
 
 - During the battle Rya'c is wounded. They then hide because there are many guards and patrolling Death Gliders.
 
@@ -644,27 +644,27 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Redemption,_P
 
 - However, the weapon is protected by a force field.
 
-- At the SGC, Carter's wounds are treated in the infirmary and she is visited by McKay who apologizes to her and tells her about his past. He tells Carter that he is a technical genius, but she is an artist, and he is counting on one of her crazy ideas saving them all.
+- At the SGC, Carter's wounds are treated in the infirmary and she is visited by McKay (David Hewlett) who apologizes to her and tells her about his past. He tells Carter (Carmen Argenziano) that he is a technical genius, but she is an artist, and he is counting on one of her crazy ideas saving them all.
 
 - It is also revealed that the time until the explosion has been cut in half, meaning that they've got about 25 hours before the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) detonates.
 
-- Back at the SGC, Carter who's recovered and Hammond meet with the two scientists who detail a possible plan that if successful would also mean that the Earth would no longer be capable of sustaining any kind of human life.
+- Back at the SGC, Carter who's recovered and Hammond (Don S. Davis) meet with the two scientists who detail a possible plan that if successful would also mean that the Earth would no longer be capable of sustaining any kind of human life.
 
-- **Carter:** then heads over to McKay who tells her that the two scientists are morons before wondering what the little alien guy, **Jonas Quinn** is doing down in the Embarkation room, watching the Stargate.
+- **Carter:** then heads over to McKay who tells her that the two scientists are morons before wondering what the little alien guy, **Jonas Quinn** (Corin Nemec) is doing down in the Embarkation room, watching the Stargate.
 
 **Part 3 of 8: The Story Continues · Estimate ~20:12 to ~31:38**
 
-- Curious, Carter leaves and joins Jonas who tells her that he's curious as to how the Stargate came in. Carter explains that it came down through a retracted hole in the ceiling and Jonas asks if it could also go back up.
+- Curious, Carter (Carmen Argenziano) leaves and joins Jonas (Corin Nemec) who tells her that he's curious as to how the Stargate came in. Carter explains that it came down through a retracted hole in the ceiling and Jonas asks if it could also go back up.
 
 - This gives her an idea and has Jonas remarking that he knew Carter would think of something.
 
-- In the main room, Carter tells the scientists that they should use the X-302 hyperspace fighter to bring the Stargate through hyperspace despite many scientists being in disbelief and McKay calling the idea "crazy" but Carter insists that they have a chance but it won't happen if they're all standing around. Hammond then comes forward, telling them to move and all of them start working.
+- In the main room, Carter tells the scientists that they should use the X-302 hyperspace fighter to bring the Stargate through hyperspace despite many scientists being in disbelief and McKay (David Hewlett) calling the idea "crazy" but Carter insists that they have a chance but it won't happen if they're all standing around. Hammond (Don S. Davis) then comes forward, telling them to move and all of them start working.
 
-- **Hammond:** later talks with Colonel Chekov, who suggests the Russans might be willing to rent the use of their stargate to SGC after the SGC stargate is destroyed. However, Hammond explains that Anubis could just do the same thing to the second stargate, destroying Earth that way, so the Russian stargate needs to remain buried for now.
+- **Hammond:** later talks with Colonel Chekov, who suggests the Russans might be willing to rent the use of their stargate to SGC after the SGC stargate is destroyed. However, Hammond explains that Anubis (David Palffy) could just do the same thing to the second stargate, destroying Earth that way, so the Russian stargate needs to remain buried for now.
 
 **On Anubis' planet**
 
-- On Anubis' planet, Teal'c and Bra'tac are caught by Jaffa and questioned but they keep silent. They then ask for Rya'c, which makes Teal'c angry.
+- On Anubis' planet, Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) are caught by Jaffa (Aaron Douglas) and questioned but they keep silent. They then ask for Rya'c (Neil Denis), which makes Teal'c angry.
 
 - **Rya'c later overhears what:** will happen with Teal'c and Bra'tac. He then goes to a place with ships and steals a Death Glider.
 
@@ -674,11 +674,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Redemption,_P
 
 **On Earth**
 
-- On Earth, Carter tells Colonel **Jack O'Neill** what he has to do and that there are problems because the fighter wasn't built for something like this. They also talk about Jonas.
+- On Earth, Carter (Carmen Argenziano) tells Colonel **Jack O'Neill** (Richard Dean Anderson) what he has to do and that there are problems because the fighter wasn't built for something like this. They also talk about Jonas (Corin Nemec).
 
-- At the base Dr. Larry Murphy tells O'Neill more about the plan and he then sees the X-302 mounted on a plane with the active Stargate strapped underneath, causing Jack to remark "Holy crap", obviously stunned.
+- At the base Dr. Larry Murphy (Christopher Kennedy) tells O'Neill more about the plan and he then sees the X-302 mounted on a plane with the active Stargate strapped underneath, causing Jack to remark "Holy crap", obviously stunned.
 
-- In the SGC's Briefing Room which has been converted into a small area for the visiting scientists and McKay, Carter informs Hammond that they're airborne.
+- In the SGC's Briefing Room which has been converted into a small area for the visiting scientists and McKay (David Hewlett), Carter informs Hammond (Don S. Davis) that they're airborne.
 
 - Once they've reached the proper height and getting confirmation, the X-302 separates from the plane it's attached to and rises up, heading straight up into the atmosphere.
 
@@ -686,19 +686,19 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Redemption,_P
 
 - After two engine malfunctions which include Jack firing the rocket boosters far too early, the fighter starts to sink, forcing Jack to call for help.
 
-- While O'Neill can't do anything, McKay suggests sinking the gate in the ocean in order to lessen the potential devastation of the explosion but Carter rejects the plan, stating that it won't be enough to reduce the damage. McKay snaps back that it should be enough that it's worth a shot.
+- While O'Neill (Richard Dean Anderson) can't do anything, McKay (David Hewlett) suggests sinking the gate in the ocean in order to lessen the potential devastation of the explosion but Carter (Carmen Argenziano) rejects the plan, stating that it won't be enough to reduce the damage. McKay snaps back that it should be enough that it's worth a shot.
 
 - **O'Neill:** suggests using the hyperspace engine (as it doesn't matter where the unstable hyperdrive takes the gate, as long as it's far away), but they don't know what will happen if it is used inside the atmosphere, causing an enraged McKay to confront Carter and berate her while regarding her as a certifiable lunatic.
 
-- However their argument subsides when Jonas intervenes, stating that they might be able to reduce the risk a little. As McKay and Carter wonder how, Jonas then explains that the instability of the Naquadria...
+- However their argument subsides when Jonas (Corin Nemec) intervenes, stating that they might be able to reduce the risk a little. As McKay and Carter wonder how, Jonas then explains that the instability of the Naquadria...
 
 **Part 6 of 8: The Plan · Estimate ~44:59 to ~51:05**
 
-- "Is relative to the size of the burst you're trying to extract", Carter finishes. With that, she and McKay begin developing a plan while Hammond picks up the red phone, stating who he is before stating that he needs to speak to the President immediately.
+- "Is relative to the size of the burst you're trying to extract", Carter (Carmen Argenziano) finishes. With that, she and McKay (David Hewlett) begin developing a plan while Hammond (Don S. Davis) picks up the red phone, stating who he is before stating that he needs to speak to the President immediately.
 
 - They nevertheless plan to do it and only open a hyperspace window for about one second, long enough to transport the X-302 far enough away from the Earth that the Stargate's explosion is harmless.
 
-- They carry out the plan successfully and O'Neill also ejects in time, much to the joy of the others.
+- They carry out the plan successfully and O'Neill (Richard Dean Anderson) also ejects in time, much to the joy of the others.
 
 - **McKay:** leaves and says goodbye to Carter who responds by kissing McKay and telling him that she doesn't hate him anymore which has McKay temporarily confused before he leaves the Base.
 
@@ -706,27 +706,27 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Redemption,_P
 
 **On Anubis' planet**
 
-- On Anubis' planet, Rya'c uses his ship and attacks the weapon, and despite being hit by another glider, he destroys the weapon.
+- On Anubis (David Palffy)' planet, Rya'c (Neil Denis) uses his ship and attacks the weapon, and despite being hit by another glider, he destroys the weapon.
 
-- **Jack:** arrives in Hammond's office where Hammond congratulates Jack for completing the mission before they're interrupted by a phone call that tells the two to report to the Control Room.
+- **Jack:** arrives in Hammond's office where Hammond (Don S. Davis) congratulates Jack (Richard Dean Anderson) for completing the mission before they're interrupted by a phone call that tells the two to report to the Control Room.
 
-- As Jack, Hammond and Carter assemble there, they are all contacted by Teal'c, who informs them that the weapon has just been destroyed by Rya'c and they are returning to Earth in a cargo ship.
+- As Jack, Hammond and Carter (Carmen Argenziano) assemble there, they are all contacted by Teal'c (Christopher Judge), who informs them that the weapon has just been destroyed by Rya'c and they are returning to Earth in a cargo ship.
 
 - A while later, the gate from the Russians is installed at SGC in exchange for dollars and the plans for the hyperdrive ship. They also want a Russian member as part of SG-1 with Hammond eventually deciding that the Russians can have their own SGC squad which should make them happy.
 
 **Part 8 of 8: When Hammond prompts further · Estimate ~57:36 to ~60:00**
 
-- When Hammond prompts further, Jack states that he's already chosen his new team member.
+- When Hammond (Don S. Davis) prompts further, Jack (Richard Dean Anderson) states that he's already chosen his new team member.
 
-- A while later, SG-1 leave on a new mission and after saying their goodbyes to Hammond, all four members of SG-1 head through the Stargate, Jonas having finally been given the position left vacant by Daniel's departure.
+- A while later, SG-1 leave on a new mission and after saying their goodbyes to Hammond, all four members of SG-1 head through the Stargate, Jonas (Corin Nemec) having finally been given the position left vacant by Daniel's departure.
 
 ### Original plot text
 
 **Plot part 1 of 8 · Estimate ~0:00 to ~6:54**
 
-A few hours later, Dr. Rodney McKay and Major Samantha Carter head up to the Embarkation Room while discussing about the situation including the Goa'uld and Anubis with McKay regarding Anubis's performance as being "theatrical" although Carter assures that pretty much all the Goa'uld are like that.
+A few hours later, Dr. Rodney McKay (David Hewlett) and Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) head up to the Embarkation Room while discussing about the situation including the Goa'uld and Anubis (David Palffy) with McKay regarding Anubis's performance as being "theatrical" although Carter assures that pretty much all the Goa'uld are like that.
 
-Both are listening to two scientists when McKay interrupts, having gotten the idea of using an Electromagnetic pulse. Major General George S. Hammond allows him to proceed, despite Carter's protest.
+Both are listening to two scientists when McKay interrupts, having gotten the idea of using an Electromagnetic pulse. Major General George S. Hammond (Don S. Davis) allows him to proceed, despite Carter's protest.
 
 She also presents the problems with that plan, but Hammond orders her to work with McKay. The plan is finally carried out, but it doesn't work with electricity shooting from the machine and causing everyone in the Control Room to jump back in shock.
 
@@ -734,31 +734,31 @@ When Carter closes the Iris, she is hit and falls to the ground, unconscious whi
 
 **Plot part 2 of 8 · Estimate ~6:54 to ~20:12**
 
-On the Jaffa world, they find out where Anubis has positioned the weapon and together with Rya'c they use a Tel'tak to go there. The planet is guarded by Ha'taks, who detect the cloaked cargo ship and forcing Teal'c, Bra'tac and Rya'c to ring down to the planet, where they attack the Jaffa. During the battle Rya'c is wounded. They then hide because there are many guards and patrolling Death Gliders. The three Jaffa then find the weapon (which is of Ancient origin), and while Rya'c has to stay hidden, the two adults go to the weapon. They believe that since it is not Goaulld technology, if they damage it, it might take Anubis a long time to repair it. However, the weapon is protected by a force field.
+On the Jaffa (Aaron Douglas) world, they find out where Anubis (David Palffy) has positioned the weapon and together with Rya'c (Neil Denis) they use a Tel'tak to go there. The planet is guarded by Ha'taks, who detect the cloaked cargo ship and forcing Teal'c (Christopher Judge), Bra'tac (Tony Amendola) and Rya'c to ring down to the planet, where they attack the Jaffa. During the battle Rya'c is wounded. They then hide because there are many guards and patrolling Death Gliders. The three Jaffa then find the weapon (which is of Ancient origin), and while Rya'c has to stay hidden, the two adults go to the weapon. They believe that since it is not Goaulld technology, if they damage it, it might take Anubis a long time to repair it. However, the weapon is protected by a force field.
 
-At the SGC, Carter's wounds are treated in the infirmary and she is visited by McKay who apologizes to her and tells her about his past. He tells Carter that he is a technical genius, but she is an artist, and he is counting on one of her crazy ideas saving them all. It is also revealed that the time until the explosion has been cut in half, meaning that they've got about 25 hours before the Stargate detonates.
+At the SGC, Carter's wounds are treated in the infirmary and she is visited by McKay (David Hewlett) who apologizes to her and tells her about his past. He tells Carter (Carmen Argenziano) that he is a technical genius, but she is an artist, and he is counting on one of her crazy ideas saving them all. It is also revealed that the time until the explosion has been cut in half, meaning that they've got about 25 hours before the Stargate detonates.
 
-Back at the SGC, Carter who's recovered and Hammond meet with the two scientists who detail a possible plan that if successful would also mean that the Earth would no longer be capable of sustaining any kind of human life.
+Back at the SGC, Carter who's recovered and Hammond (Don S. Davis) meet with the two scientists who detail a possible plan that if successful would also mean that the Earth would no longer be capable of sustaining any kind of human life.
 
-Carter then heads over to McKay who tells her that the two scientists are morons before wondering what the little alien guy, Jonas Quinn is doing down in the Embarkation room, watching the Stargate.
+Carter then heads over to McKay who tells her that the two scientists are morons before wondering what the little alien guy, Jonas Quinn (Corin Nemec) is doing down in the Embarkation room, watching the Stargate.
 
 **Plot part 3 of 8 · Estimate ~20:12 to ~31:38**
 
-Curious, Carter leaves and joins Jonas who tells her that he's curious as to how the Stargate came in. Carter explains that it came down through a retracted hole in the ceiling and Jonas asks if it could also go back up. This gives her an idea and has Jonas remarking that he knew Carter would think of something.
+Curious, Carter (Carmen Argenziano) leaves and joins Jonas (Corin Nemec) who tells her that he's curious as to how the Stargate came in. Carter explains that it came down through a retracted hole in the ceiling and Jonas asks if it could also go back up. This gives her an idea and has Jonas remarking that he knew Carter would think of something.
 
-In the main room, Carter tells the scientists that they should use the X-302 hyperspace fighter to bring the Stargate through hyperspace despite many scientists being in disbelief and McKay calling the idea "crazy" but Carter insists that they have a chance but it won't happen if they're all standing around. Hammond then comes forward, telling them to move and all of them start working.
+In the main room, Carter tells the scientists that they should use the X-302 hyperspace fighter to bring the Stargate through hyperspace despite many scientists being in disbelief and McKay (David Hewlett) calling the idea "crazy" but Carter insists that they have a chance but it won't happen if they're all standing around. Hammond (Don S. Davis) then comes forward, telling them to move and all of them start working.
 
-Hammond later talks with Colonel Chekov, who suggests the Russans might be willing to rent the use of their stargate to SGC after the SGC stargate is destroyed. However, Hammond explains that Anubis could just do the same thing to the second stargate, destroying Earth that way, so the Russian stargate needs to remain buried for now.
+Hammond later talks with Colonel Chekov, who suggests the Russans might be willing to rent the use of their stargate to SGC after the SGC stargate is destroyed. However, Hammond explains that Anubis (David Palffy) could just do the same thing to the second stargate, destroying Earth that way, so the Russian stargate needs to remain buried for now.
 
-On Anubis' planet, Teal'c and Bra'tac are caught by Jaffa and questioned but they keep silent. They then ask for Rya'c, which makes Teal'c angry. Rya'c later overhears what will happen with Teal'c and Bra'tac. He then goes to a place with ships and steals a Death Glider. Afterwards, he attacks the Jaffa guarding Teal'c and Bra'tac, who then free themselves.
+On Anubis' planet, Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) are caught by Jaffa (Aaron Douglas) and questioned but they keep silent. They then ask for Rya'c (Neil Denis), which makes Teal'c angry. Rya'c later overhears what will happen with Teal'c and Bra'tac. He then goes to a place with ships and steals a Death Glider. Afterwards, he attacks the Jaffa guarding Teal'c and Bra'tac, who then free themselves.
 
 **Plot part 4 of 8 · Estimate ~31:38 to ~37:15**
 
-On Earth, Carter tells Colonel Jack O'Neill what he has to do and that there are problems because the fighter wasn't built for something like this. They also talk about Jonas.
+On Earth, Carter (Carmen Argenziano) tells Colonel Jack O'Neill (Richard Dean Anderson) what he has to do and that there are problems because the fighter wasn't built for something like this. They also talk about Jonas (Corin Nemec).
 
-At the base Dr. Larry Murphy tells O'Neill more about the plan and he then sees the X-302 mounted on a plane with the active Stargate strapped underneath, causing Jack to remark "Holy crap", obviously stunned.
+At the base Dr. Larry Murphy (Christopher Kennedy) tells O'Neill more about the plan and he then sees the X-302 mounted on a plane with the active Stargate strapped underneath, causing Jack to remark "Holy crap", obviously stunned.
 
-In the SGC's Briefing Room which has been converted into a small area for the visiting scientists and McKay, Carter informs Hammond that they're airborne.
+In the SGC's Briefing Room which has been converted into a small area for the visiting scientists and McKay (David Hewlett), Carter informs Hammond (Don S. Davis) that they're airborne.
 
 Once they've reached the proper height and getting confirmation, the X-302 separates from the plane it's attached to and rises up, heading straight up into the atmosphere.
 
@@ -766,37 +766,37 @@ Once they've reached the proper height and getting confirmation, the X-302 separ
 
 After two engine malfunctions which include Jack firing the rocket boosters far too early, the fighter starts to sink, forcing Jack to call for help.
 
-While O'Neill can't do anything, McKay suggests sinking the gate in the ocean in order to lessen the potential devastation of the explosion but Carter rejects the plan, stating that it won't be enough to reduce the damage. McKay snaps back that it should be enough that it's worth a shot.
+While O'Neill (Richard Dean Anderson) can't do anything, McKay (David Hewlett) suggests sinking the gate in the ocean in order to lessen the potential devastation of the explosion but Carter (Carmen Argenziano) rejects the plan, stating that it won't be enough to reduce the damage. McKay snaps back that it should be enough that it's worth a shot.
 
 O'Neill suggests using the hyperspace engine (as it doesn't matter where the unstable hyperdrive takes the gate, as long as it's far away), but they don't know what will happen if it is used inside the atmosphere, causing an enraged McKay to confront Carter and berate her while regarding her as a certifiable lunatic.
 
-However their argument subsides when Jonas intervenes, stating that they might be able to reduce the risk a little. As McKay and Carter wonder how, Jonas then explains that the instability of the Naquadria...
+However their argument subsides when Jonas (Corin Nemec) intervenes, stating that they might be able to reduce the risk a little. As McKay and Carter wonder how, Jonas then explains that the instability of the Naquadria...
 
 **Plot part 6 of 8 · Estimate ~44:59 to ~51:05**
 
-"Is relative to the size of the burst you're trying to extract", Carter finishes. With that, she and McKay begin developing a plan while Hammond picks up the red phone, stating who he is before stating that he needs to speak to the President immediately.
+"Is relative to the size of the burst you're trying to extract", Carter (Carmen Argenziano) finishes. With that, she and McKay (David Hewlett) begin developing a plan while Hammond (Don S. Davis) picks up the red phone, stating who he is before stating that he needs to speak to the President immediately.
 
 They nevertheless plan to do it and only open a hyperspace window for about one second, long enough to transport the X-302 far enough away from the Earth that the Stargate's explosion is harmless.
 
-They carry out the plan successfully and O'Neill also ejects in time, much to the joy of the others.
+They carry out the plan successfully and O'Neill (Richard Dean Anderson) also ejects in time, much to the joy of the others.
 
 McKay leaves and says goodbye to Carter who responds by kissing McKay and telling him that she doesn't hate him anymore which has McKay temporarily confused before he leaves the Base.
 
 **Plot part 7 of 8 · Estimate ~51:05 to ~57:36**
 
-On Anubis' planet, Rya'c uses his ship and attacks the weapon, and despite being hit by another glider, he destroys the weapon.
+On Anubis (David Palffy)' planet, Rya'c (Neil Denis) uses his ship and attacks the weapon, and despite being hit by another glider, he destroys the weapon.
 
-Jack arrives in Hammond's office where Hammond congratulates Jack for completing the mission before they're interrupted by a phone call that tells the two to report to the Control Room.
+Jack (Richard Dean Anderson) arrives in Hammond's office where Hammond (Don S. Davis) congratulates Jack for completing the mission before they're interrupted by a phone call that tells the two to report to the Control Room.
 
-As Jack, Hammond and Carter assemble there, they are all contacted by Teal'c, who informs them that the weapon has just been destroyed by Rya'c and they are returning to Earth in a cargo ship.
+As Jack, Hammond and Carter (Carmen Argenziano) assemble there, they are all contacted by Teal'c (Christopher Judge), who informs them that the weapon has just been destroyed by Rya'c and they are returning to Earth in a cargo ship.
 
 A while later, the gate from the Russians is installed at SGC in exchange for dollars and the plans for the hyperdrive ship. They also want a Russian member as part of SG-1 with Hammond eventually deciding that the Russians can have their own SGC squad which should make them happy.
 
 **Plot part 8 of 8 · Estimate ~57:36 to ~60:00**
 
-When Hammond prompts further, Jack states that he's already chosen his new team member.
+When Hammond (Don S. Davis) prompts further, Jack (Richard Dean Anderson) states that he's already chosen his new team member.
 
-A while later, SG-1 leave on a new mission and after saying their goodbyes to Hammond, all four members of SG-1 head through the Stargate, Jonas having finally been given the position left vacant by Daniel's departure.
+A while later, SG-1 leave on a new mission and after saying their goodbyes to Hammond, all four members of SG-1 head through the Stargate, Jonas (Corin Nemec) having finally been given the position left vacant by Daniel's departure.
 
 ### Characters
 
@@ -987,13 +987,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Descent/Trans
 
 **Part 1 of 2: Under Attack · Estimate ~0:00 to ~35:15**
 
-- A Tel'tak with SG-1, **Jacob Carter** (retired Air Force general and Samantha Carter's father), Major Paul Davis and Dr. Friesen on board flies to a Ha'tak which was detected near Earth. **Jonas Quinn** is very joyful since he has never been in space before and **Teal'c** (former First Prime of Apophis) agrees.
+- A Tel'tak with SG-1, **Jacob Carter** (Carmen Argenziano) (retired Air Force general and Samantha Carter's (Amanda Tapping) father), Major Paul Davis (Colin Cunningham) and Dr. Friesen on board flies to a Ha'tak which was detected near Earth. **Jonas Quinn** (Corin Nemec) is very joyful since he has never been in space before and **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) agrees.
 
-- When they arrive at the ship (which Major **Samantha Carter** (astrophysicist and Air Force officer) identifies as the one Anubis used to hold Thor captive) they detect that it is unmanned and all except Teal'c and Jonas ring on board. While they go to the pel'tak they hear an unknown crackling sound.
+- When they arrive at the ship (which Major **Samantha Carter** (astrophysicist and Air Force officer) identifies as the one Anubis (David Palffy) used to hold Thor (Michael Shanks (voice)) captive) they detect that it is unmanned and all except Teal'c and Jonas ring on board. While they go to the pel'tak they hear an unknown crackling sound.
 
-- In the meantime Teal'c contacts Major General George S. **Hammond**.
+- In the meantime Teal'c contacts Major General George S. **Hammond** (Don S. Davis).
 
-- On the pel'tak they find out that the self-destruct was suspended, so Carter and Davis go to the computer core to completely stop it; however, the area is sealed off. Meanwhile, Colonel **Jack O'Neill** and Friesen look around when O'Neill is called to blow up the door to the computer core.
+- On the pel'tak they find out that the self-destruct was suspended, so Carter and Davis go to the computer core to completely stop it; however, the area is sealed off. Meanwhile, Colonel **Jack O'Neill** (Richard Dean Anderson) and Friesen look around when O'Neill is called to blow up the door to the computer core.
 
 - **Friesen:** then looks for the shield generator but he is suddenly confronted by three ninja **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators).
 
@@ -1001,7 +1001,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Descent/Trans
 
 - Back on the Ha'tak, Carter suggests that Thor may be responsible for the situation of the ship. When they contact Friesen and he doesn't answer, O'Neill looks for him and finds him dead.
 
-- **O'Neill:** warns the others. Jacob is then shot by the Ninja Jaffa, who program the ship to fall to Earth.
+- **O'Neill:** warns the others. Jacob is then shot by the Ninja Jaffa (Gerald Wong), who program the ship to fall to Earth.
 
 - **The others then:** arrive on the pel'tak and O'Neill calls Teal'c. Moments later, the three ninjaffa beam on board and are quickly neutralized by Teal'c.
 
@@ -1015,11 +1015,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Descent/Trans
 
 **Part 2 of 2: The Escape · Estimate ~35:15 to ~60:00**
 
-- On the submerged Ha'tak, Jacob talks with O'Neill about what has happened when Carter and Davis tell them that there is structural damage. Carter and O'Neill attempt to go to the computer core, but there is water coming in and suddenly the two are locked when the door behind them closes.
+- On the submerged Ha'tak, Jacob talks with O'Neill (Richard Dean Anderson) about what has happened when Carter (Carmen Argenziano) and Davis (Colin Cunningham) tell them that there is structural damage. Carter and O'Neill attempt to go to the computer core, but there is water coming in and suddenly the two are locked when the door behind them closes.
 
 - **Jacob:** can't open it and the water rises until he believes that they have drowned. Suddenly the door opens and they escape.
 
-- Meanwhile, Jonas and Teal'c have arrived in the rescue submarine. They all meet on the pel'tak and it turns out that the crackling is Thor's voice, leading them to believe that Thor's downloaded mind is still intact in the ship's computer.
+- Meanwhile, Jonas (Corin Nemec) and Teal'c (Christopher Judge) have arrived in the rescue submarine. They all meet on the pel'tak and it turns out that the crackling is Thor's (Michael Shanks (voice)) voice, leading them to believe that Thor's downloaded mind is still intact in the ship's computer.
 
 - **SG-1:** (without Jonas) is able to load his mind into a data storage device. On the way back, the door closes because the corridor is flooded, and as all the other corridors are already flooded, they seem to be stranded.
 
@@ -1033,17 +1033,17 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Descent/Trans
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~35:15**
 
-A Tel'tak with SG-1, Jacob Carter, Major Paul Davis and Dr. Friesen on board flies to a Ha'tak which was detected near Earth. Jonas Quinn is very joyful since he has never been in space before and Teal'c agrees. When they arrive at the ship (which Major Samantha Carter identifies as the one Anubis used to hold Thor captive) they detect that it is unmanned and all except Teal'c and Jonas ring on board. While they go to the pel'tak they hear an unknown crackling sound. In the meantime Teal'c contacts Major General George S. Hammond.
+A Tel'tak with SG-1, Jacob Carter (Carmen Argenziano), Major Paul Davis (Colin Cunningham) and Dr. Friesen on board flies to a Ha'tak which was detected near Earth. Jonas Quinn (Corin Nemec) is very joyful since he has never been in space before and Teal'c (Christopher Judge) agrees. When they arrive at the ship (which Major Samantha Carter (Amanda Tapping) identifies as the one Anubis (David Palffy) used to hold Thor (Michael Shanks (voice)) captive) they detect that it is unmanned and all except Teal'c and Jonas ring on board. While they go to the pel'tak they hear an unknown crackling sound. In the meantime Teal'c contacts Major General George S. Hammond (Don S. Davis).
 
-On the pel'tak they find out that the self-destruct was suspended, so Carter and Davis go to the computer core to completely stop it; however, the area is sealed off. Meanwhile, Colonel Jack O'Neill and Friesen look around when O'Neill is called to blow up the door to the computer core. Friesen then looks for the shield generator but he is suddenly confronted by three ninja Jaffa.
+On the pel'tak they find out that the self-destruct was suspended, so Carter and Davis go to the computer core to completely stop it; however, the area is sealed off. Meanwhile, Colonel Jack O'Neill (Richard Dean Anderson) and Friesen look around when O'Neill is called to blow up the door to the computer core. Friesen then looks for the shield generator but he is suddenly confronted by three ninja Jaffa.
 
-On the Tel'tak, Jonas talks with Teal'c about the rumor that he was only chosen so that a Russian wouldn't have to become a member of SG-1. However Teal'c tells him not to listen to things like this. Back on the Ha'tak, Carter suggests that Thor may be responsible for the situation of the ship. When they contact Friesen and he doesn't answer, O'Neill looks for him and finds him dead. O'Neill warns the others. Jacob is then shot by the Ninja Jaffa, who program the ship to fall to Earth. The others then arrive on the pel'tak and O'Neill calls Teal'c. Moments later, the three ninjaffa beam on board and are quickly neutralized by Teal'c. However, they destroy the transportation rings, stranding SG-1 on the Ha'tak.
+On the Tel'tak, Jonas talks with Teal'c about the rumor that he was only chosen so that a Russian wouldn't have to become a member of SG-1. However Teal'c tells him not to listen to things like this. Back on the Ha'tak, Carter suggests that Thor may be responsible for the situation of the ship. When they contact Friesen and he doesn't answer, O'Neill looks for him and finds him dead. O'Neill warns the others. Jacob is then shot by the Ninja Jaffa (Gerald Wong), who program the ship to fall to Earth. The others then arrive on the pel'tak and O'Neill calls Teal'c. Moments later, the three ninjaffa beam on board and are quickly neutralized by Teal'c. However, they destroy the transportation rings, stranding SG-1 on the Ha'tak.
 
 Back at Stargate Command, Teal'c and Jonas arrive and are informed by Hammond about the situation. The two aliens then join the rescue mission. On the way to the airport, Jonas is angry with himself because he couldn't do anything, but Teal'c remarks that it was not anyone's fault because no one could have possibly known about the ambush.
 
 **Plot part 2 of 2 · Estimate ~35:15 to ~60:00**
 
-On the submerged Ha'tak, Jacob talks with O'Neill about what has happened when Carter and Davis tell them that there is structural damage. Carter and O'Neill attempt to go to the computer core, but there is water coming in and suddenly the two are locked when the door behind them closes. Jacob can't open it and the water rises until he believes that they have drowned. Suddenly the door opens and they escape. Meanwhile, Jonas and Teal'c have arrived in the rescue submarine. They all meet on the pel'tak and it turns out that the crackling is Thor's voice, leading them to believe that Thor's downloaded mind is still intact in the ship's computer. SG-1 (without Jonas) is able to load his mind into a data storage device. On the way back, the door closes because the corridor is flooded, and as all the other corridors are already flooded, they seem to be stranded. Then, Carter and Teal'c come up with the idea to try to escape through the Death Glider hangar.
+On the submerged Ha'tak, Jacob talks with O'Neill (Richard Dean Anderson) about what has happened when Carter (Carmen Argenziano) and Davis (Colin Cunningham) tell them that there is structural damage. Carter and O'Neill attempt to go to the computer core, but there is water coming in and suddenly the two are locked when the door behind them closes. Jacob can't open it and the water rises until he believes that they have drowned. Suddenly the door opens and they escape. Meanwhile, Jonas (Corin Nemec) and Teal'c (Christopher Judge) have arrived in the rescue submarine. They all meet on the pel'tak and it turns out that the crackling is Thor's (Michael Shanks (voice)) voice, leading them to believe that Thor's downloaded mind is still intact in the ship's computer. SG-1 (without Jonas) is able to load his mind into a data storage device. On the way back, the door closes because the corridor is flooded, and as all the other corridors are already flooded, they seem to be stranded. Then, Carter and Teal'c come up with the idea to try to escape through the Death Glider hangar.
 
 While Jacob and Davis escape with the submarine, Jonas tries to activate the force field of the hangar. He is successful and then uses a ring transporter to beam to the rest of the team. They get into the gliders and fly out, shortly before the ship explodes. Then, they use the gliders to fly home and in the end, O'Neill tells Jacob that all members of SG-1 are "present and accounted for."
 
@@ -1227,13 +1227,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Frozen/Transc
 
 **In Antarctica**
 
-- In Antarctica, Dr. Francine Michaels talks with Major **Samantha Carter** (astrophysicist and Air Force officer)—who is at Stargate Command—about their work at Antarctica. They talk about the Dial Home Device that was located in Antarctica and that the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) there is perhaps the oldest in existence ("50 million years," when the Antarctic plate "was not even at the South Pole").
+- In Antarctica, Dr. Francine Michaels (Venus Terzo) talks with Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer)—who is at Stargate Command—about their work at Antarctica. They talk about the Dial Home Device that was located in Antarctica and that the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) there is perhaps the oldest in existence ("50 million years," when the Antarctic plate "was not even at the South Pole").
 
-- Suddenly two other scientists, Dr. Norm Woods and Dr. Harold Osbourne, come in and tell Michaels that they have a surprise for her regarding something in the ice.
+- Suddenly two other scientists, Dr. Norm Woods (Paul Perri) and Dr. Harold Osbourne (Bruce Harwood), come in and tell Michaels that they have a surprise for her regarding something in the ice.
 
-- Some time later, SG-1 and Dr. **Janet Fraiser** visit the Antarctica base (White Rock Research Station) and are greeted by the scientists there. They are led through the base until they are confronted by a frozen female body.
+- Some time later, SG-1 and Dr. **Janet Fraiser** (Teryl Rothery) visit the Antarctica base (White Rock Research Station) and are greeted by the scientists there. They are led through the base until they are confronted by a frozen female body.
 
-- Michaels named the person Ayiana, regarding her as female due to the contour of the body. Michaels then reveals that the woman is millions of years old and this could be evidence that humanity evolved much earlier than 800,000-900,000 years ago.
+- Michaels named the person Ayiana (Ona Grauer), regarding her as female due to the contour of the body. Michaels then reveals that the woman is millions of years old and this could be evidence that humanity evolved much earlier than 800,000-900,000 years ago.
 
 - **Michaels:** shows Fraiser some cells of the specimen's body, which seem to be intact (suggesting that Ayiana may be very much alive), and so they start to melt the ice.
 
@@ -1241,7 +1241,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Frozen/Transc
 
 - They talk about Ayiana while Woods and Osbourne decide to do some more research on the ice where they found Ayiana. Core samples of the ice can confirm Dr. Frasier's theory about early human evolution.
 
-- Meanwhile, **Jonas Quinn** decides to talk to Ayiana. It turns out that she can talk, although she has to try very hard, and he discovers that a wound on her arm has healed quickly.
+- Meanwhile, **Jonas Quinn** (Corin Nemec) decides to talk to Ayiana. It turns out that she can talk, although she has to try very hard, and he discovers that a wound on her arm has healed quickly.
 
 - It seems possible that her brain is damaged. Jonas brings Ayiana something to eat and tries to get some information from her, showing her a picture of a Stargate.
 
@@ -1251,11 +1251,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Frozen/Transc
 
 **Meanwhile**
 
-- Meanwhile, Fraiser tells Carter that Ayiana's EEG shows similarities between her brain and that of Cassandra Fraiser, as well as that of Colonel **Jack O'Neill** when his mind was overtaken by the knowledge of the **Ancients** (The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence). Thus, Ayiana might be an example of an advanced stage in human evolution; perhaps she is even an Ancient.
+- Meanwhile, Fraiser (Teryl Rothery) tells Carter (Carmen Argenziano) that Ayiana's EEG shows similarities between her brain and that of Cassandra Fraiser, as well as that of Colonel **Jack O'Neill** (Richard Dean Anderson) when his mind was overtaken by the knowledge of the **Ancients** (The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence). Thus, Ayiana (Ona Grauer) might be an example of an advanced stage in human evolution; perhaps she is even an Ancient.
 
-- Suddenly, Jonas calls both of them into the quarantine lab because Dr. Michaels has collapsed; it turns out that she is sick. They believe that there was a virus frozen with Ayiana and Fraiser decides that they should all be placed under quarantine.
+- Suddenly, Jonas (Corin Nemec) calls both of them into the quarantine lab because Dr. Michaels (Venus Terzo) has collapsed; it turns out that she is sick. They believe that there was a virus frozen with Ayiana and Fraiser decides that they should all be placed under quarantine.
 
-- While a storm is raging outside, Osbourne appears, who is also sick, while Woods is still missing; thus O'Neill and **Teal'c** (former First Prime of Apophis) decide to search for him. Meanwhile, Jonas talks again with Ayiana, who can understand him but not help him.
+- While a storm is raging outside, Osbourne (Bruce Harwood) appears, who is also sick, while Woods (Paul Perri) is still missing; thus O'Neill and **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) decide to search for him. Meanwhile, Jonas talks again with Ayiana, who can understand him but not help him.
 
 - Later, Fraiser talks with Sam about the virus; Jonas comes in and tells Frasier that Ayiana can't remember how she managed to heal herself. Meanwhile, O'Neill and Teal'c have found Woods who is nearly dying; Ayiana starts to heal him with her bare hands and he quickly recovers, but Ayiana collapses.
 
@@ -1271,27 +1271,27 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Frozen/Transc
 
 **Part 3 of 3: The Plan · Estimate ~53:10 to ~60:00**
 
-- A **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years) named Thoran visits the base and suggests that O'Neill could be saved by temporarily blending with a symbiote whose host is dying. Carter asks O'Neill what he thinks about it, and although he refuses at first, he agrees to it when she pleads with him, also letting him know that it will enable the Tok'ra to retrieve vital information that only the symbiote has.
+- A **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years) named Thor (Michael Shanks (voice))an (Dorian Harewood) visits the base and suggests that O'Neill (Richard Dean Anderson) could be saved by temporarily blending with a symbiote whose host is dying. Carter (Carmen Argenziano) asks O'Neill what he thinks about it, and although he refuses at first, he agrees to it when she pleads with him, also letting him know that it will enable the Tok'ra to retrieve vital information that only the symbiote has.
 
-- A while later, Carter, Teal'c, Jonas, Thoran and two medics bring the capsule containing Jack through the Stargate as General **Hammond** looks on.
+- A while later, Carter, Teal'c (Christopher Judge), Jonas (Corin Nemec), Thoran and two medics bring the capsule containing Jack through the Stargate as General **Hammond** (Don S. Davis) looks on.
 
 ### Original plot text
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~27:21**
 
-In Antarctica, Dr. Francine Michaels talks with Major Samantha Carter—who is at Stargate Command—about their work at Antarctica. They talk about the Dial Home Device that was located in Antarctica and that the Stargate there is perhaps the oldest in existence ("50 million years," when the Antarctic plate "was not even at the South Pole"). Suddenly two other scientists, Dr. Norm Woods and Dr. Harold Osbourne, come in and tell Michaels that they have a surprise for her regarding something in the ice.
+In Antarctica, Dr. Francine Michaels (Venus Terzo) talks with Major Samantha Carter (Carmen Argenziano) (Amanda Tapping)—who is at Stargate Command—about their work at Antarctica. They talk about the Dial Home Device that was located in Antarctica and that the Stargate there is perhaps the oldest in existence ("50 million years," when the Antarctic plate "was not even at the South Pole"). Suddenly two other scientists, Dr. Norm Woods (Paul Perri) and Dr. Harold Osbourne (Bruce Harwood), come in and tell Michaels that they have a surprise for her regarding something in the ice.
 
-Some time later, SG-1 and Dr. Janet Fraiser visit the Antarctica base (White Rock Research Station) and are greeted by the scientists there. They are led through the base until they are confronted by a frozen female body. Michaels named the person Ayiana, regarding her as female due to the contour of the body. Michaels then reveals that the woman is millions of years old and this could be evidence that humanity evolved much earlier than 800,000-900,000 years ago. Michaels shows Fraiser some cells of the specimen's body, which seem to be intact (suggesting that Ayiana may be very much alive), and so they start to melt the ice.
+Some time later, SG-1 and Dr. Janet Fraiser (Teryl Rothery) visit the Antarctica base (White Rock Research Station) and are greeted by the scientists there. They are led through the base until they are confronted by a frozen female body. Michaels named the person Ayiana (Ona Grauer), regarding her as female due to the contour of the body. Michaels then reveals that the woman is millions of years old and this could be evidence that humanity evolved much earlier than 800,000-900,000 years ago. Michaels shows Fraiser some cells of the specimen's body, which seem to be intact (suggesting that Ayiana may be very much alive), and so they start to melt the ice.
 
 It turns out that Ayiana is indeed still alive (which should be impossible for someone who has been frozen for millions of years) and so they start to unfreeze her at a quicker pace. After the ice is gone, they start to reanimate her, and she recovers extremely quickly, even to the point of waking up.
 
-They talk about Ayiana while Woods and Osbourne decide to do some more research on the ice where they found Ayiana. Core samples of the ice can confirm Dr. Frasier's theory about early human evolution. Meanwhile, Jonas Quinn decides to talk to Ayiana. It turns out that she can talk, although she has to try very hard, and he discovers that a wound on her arm has healed quickly. It seems possible that her brain is damaged. Jonas brings Ayiana something to eat and tries to get some information from her, showing her a picture of a Stargate. Ayiana can do nothing more than say "amazing" while eating.
+They talk about Ayiana while Woods and Osbourne decide to do some more research on the ice where they found Ayiana. Core samples of the ice can confirm Dr. Frasier's theory about early human evolution. Meanwhile, Jonas Quinn (Corin Nemec) decides to talk to Ayiana. It turns out that she can talk, although she has to try very hard, and he discovers that a wound on her arm has healed quickly. It seems possible that her brain is damaged. Jonas brings Ayiana something to eat and tries to get some information from her, showing her a picture of a Stargate. Ayiana can do nothing more than say "amazing" while eating.
 
 **Plot part 2 of 3 · Estimate ~27:21 to ~53:10**
 
-Meanwhile, Fraiser tells Carter that Ayiana's EEG shows similarities between her brain and that of Cassandra Fraiser, as well as that of Colonel Jack O'Neill when his mind was overtaken by the knowledge of the Ancients. Thus, Ayiana might be an example of an advanced stage in human evolution; perhaps she is even an Ancient. Suddenly, Jonas calls both of them into the quarantine lab because Dr. Michaels has collapsed; it turns out that she is sick. They believe that there was a virus frozen with Ayiana and Fraiser decides that they should all be placed under quarantine.
+Meanwhile, Fraiser (Teryl Rothery) tells Carter (Carmen Argenziano) that Ayiana's EEG shows similarities between her brain and that of Cassandra Fraiser, as well as that of Colonel Jack O'Neill (Richard Dean Anderson) when his mind was overtaken by the knowledge of the Ancients. Thus, Ayiana (Ona Grauer) might be an example of an advanced stage in human evolution; perhaps she is even an Ancient. Suddenly, Jonas (Corin Nemec) calls both of them into the quarantine lab because Dr. Michaels (Venus Terzo) has collapsed; it turns out that she is sick. They believe that there was a virus frozen with Ayiana and Fraiser decides that they should all be placed under quarantine.
 
-While a storm is raging outside, Osbourne appears, who is also sick, while Woods is still missing; thus O'Neill and Teal'c decide to search for him. Meanwhile, Jonas talks again with Ayiana, who can understand him but not help him. Later, Fraiser talks with Sam about the virus; Jonas comes in and tells Frasier that Ayiana can't remember how she managed to heal herself. Meanwhile, O'Neill and Teal'c have found Woods who is nearly dying; Ayiana starts to heal him with her bare hands and he quickly recovers, but Ayiana collapses. Jonas asks Ayiana to heal Dr. Michaels and Dr. Osbourne, which she agrees to although she shows concern. The healing greatly weakens her, which is revealed by Fraiser through a blood sample (declining white blood cell count). Dr. Fraiser talks with the rest of SG-1 and then orders them to rest.
+While a storm is raging outside, Osbourne (Bruce Harwood) appears, who is also sick, while Woods (Paul Perri) is still missing; thus O'Neill and Teal'c (Christopher Judge) decide to search for him. Meanwhile, Jonas talks again with Ayiana, who can understand him but not help him. Later, Fraiser talks with Sam about the virus; Jonas comes in and tells Frasier that Ayiana can't remember how she managed to heal herself. Meanwhile, O'Neill and Teal'c have found Woods who is nearly dying; Ayiana starts to heal him with her bare hands and he quickly recovers, but Ayiana collapses. Jonas asks Ayiana to heal Dr. Michaels and Dr. Osbourne, which she agrees to although she shows concern. The healing greatly weakens her, which is revealed by Fraiser through a blood sample (declining white blood cell count). Dr. Fraiser talks with the rest of SG-1 and then orders them to rest.
 
 Later, Dr. Woods tells Ayiana that the others are still sick. He is supposed to make sure that Ayiana does not heal the others, but Ayiana quickly renders Woods unconscious with the touch of a hand. She then proceeds to heal Frasier, Carter, and Jonas. Before being able to heal O'Neill, Ayiana falls unconscious.
 
@@ -1299,9 +1299,9 @@ Some time later, a disease control team comes and brings them all back to the SG
 
 **Plot part 3 of 3 · Estimate ~53:10 to ~60:00**
 
-A Tok'ra named Thoran visits the base and suggests that O'Neill could be saved by temporarily blending with a symbiote whose host is dying. Carter asks O'Neill what he thinks about it, and although he refuses at first, he agrees to it when she pleads with him, also letting him know that it will enable the Tok'ra to retrieve vital information that only the symbiote has.
+A Tok'ra named Thor (Michael Shanks (voice))an (Dorian Harewood) visits the base and suggests that O'Neill (Richard Dean Anderson) could be saved by temporarily blending with a symbiote whose host is dying. Carter (Carmen Argenziano) asks O'Neill what he thinks about it, and although he refuses at first, he agrees to it when she pleads with him, also letting him know that it will enable the Tok'ra to retrieve vital information that only the symbiote has.
 
-A while later, Carter, Teal'c, Jonas, Thoran and two medics bring the capsule containing Jack through the Stargate as General Hammond looks on.
+A while later, Carter, Teal'c (Christopher Judge), Jonas (Corin Nemec), Thoran and two medics bring the capsule containing Jack through the Stargate as General Hammond (Don S. Davis) looks on.
 
 ### Characters
 
@@ -1477,13 +1477,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Nightwalkers/
 
 **Part 1 of 3: On a rainy night · Estimate ~0:00 to ~22:12**
 
-- On a rainy night, a man named Dr. Richard Flemming calls Major **Samantha Carter** (astrophysicist and Air Force officer) while driving a car. He tells her that he knows about Adrian Conrad and what happened to her but suddenly there are crashing noises and the connection is terminated.
+- On a rainy night, a man named Dr. Richard Flemming (Peter Anderson) calls Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer) while driving a car. He tells her that he knows about Adria (Morena Baccarin)n Conrad and what happened to her but suddenly there are crashing noises and the connection is terminated.
 
 - At Stargate Command Carter informs the others about what she discovered. It is apparent that while Flemming's car was badly damaged, the man himself is missing; thus, Major General **George** S.
 
-- **Hammond:** believes that SG-1 should investigate. However, Colonel Jack O'Neill cannot join the mission since the **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years) still need a new host for his symbiote, who cured him from the Ancient contagion (see "Frozen").
+- **Hammond:** believes that SG-1 should investigate. However, Colonel Jack O'Neill (Richard Dean Anderson) cannot join the mission since the **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years) still need a new host for his symbiote, who cured him from the Ancient contagion (see "Frozen").
 
-- **Carter:** Teal'c** (former First Prime of Apophis) and **Jonas Quinn** are ordered by Hammond to drive to the city where Flemming worked, and there Carter questions Sheriff Knox. He tells her that Flemming's laboratory was burned, possibly on purpose.
+- **Carter:** Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) and **Jonas Quinn** (Corin Nemec) are ordered by Hammond (Don S. Davis) to drive to the city where Flemming worked, and there Carter questions Sheriff Knox (Blu Mankuma). He tells her that Flemming's laboratory was burned, possibly on purpose.
 
 - Afterward, the trio decide to check Flemming's house but they find absolutely nothing. Suddenly, someone brings a package, and it turns out that it comes from Flemming himself (i.
 
@@ -1501,19 +1501,19 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Nightwalkers/
 
 **Part 2 of 3: Captured · Estimate ~22:12 to ~52:44**
 
-- In the evening Jonas and Teal'c enter a bar but they nearly get in a fight with three men until the sheriff intervenes. After Jonas and Teal'c leave, the sheriff tells the shady men in the bar that they should not "disturb the operation" or else he'd kill them himself.
+- In the evening Jonas (Corin Nemec) and Teal'c (Christopher Judge) enter a bar but they nearly get in a fight with three men until the sheriff intervenes. After Jonas and Teal'c leave, the sheriff tells the shady men in the bar that they should not "disturb the operation" or else he'd kill them himself.
 
 - **The next morning Jonas:** sees one of the three men again in a restaurant and apologizes for their previous confrontation; however, the man does not remember Jonas. When the three leave the restaurant, they see a man spying on them.
 
-- They deliberately run down the street so as to capture the man for questioning. The man tells them that he was a security guard at Immunitech and believes that Flemming was murdered.
+- They deliberately run down the street so as to capture the man for questioning. The man tells them that he was a security guard at Immunitech and believes that Flemming (Peter Anderson) was murdered.
 
 - **Carter:** Teal'c and Jonas then think about what could go on in the city and Jonas suddenly remembers something he saw by the shipyards. They travel to the shipyards and find a lot of hardware and, in another room, an Incomplete **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) spacecraft.
 
-- At night, while Carter tries to decode some discs that were taken from the shipyards, Teal'c and Jonas investigate the yards. Suddenly, while several people from the town appear at the shipyards, Carter finds out that the information on the hard disks is written in the Goa'uld language.
+- At night, while Carter (Carmen Argenziano) tries to decode some discs that were taken from the shipyards, Teal'c and Jonas investigate the yards. Suddenly, while several people from the town appear at the shipyards, Carter finds out that the information on the hard disks is written in the Goa'uld language.
 
 - It appears that the whole town is infested with Goa'uld. She informs her friends just as they are suddenly captured by several men; concurrently, several other Goa'uld-infested people arrive at her motel.
 
-- In a van, a man named Agent Cross tells Teal'c and Jonas that he is a member of the NID and has watched these people since they were infected with cloned Goa'uld (copies of the Goa'uld that infested Adrian Conrad). The Goa'uld do not wish to remain on **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) and are building the spaceship so that they can escape.
+- In a van, a man named Agent Cross (Vincent Gale) tells Teal'c and Jonas that he is a member of the NID and has watched these people since they were infected with cloned Goa'uld (copies of the Goa'uld that infested Adria (Morena Baccarin)n Conrad). The Goa'uld do not wish to remain on **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) and are building the spaceship so that they can escape.
 
 - The NID's agenda, which is unknown to the Goa'uld, is to steal the spaceship and establish a "planetary defense system."
 
@@ -1529,7 +1529,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Nightwalkers/
 
 **Part 3 of 3: Back at SGC Carter reveals that the · Estimate ~52:44 to ~60:00**
 
-- Back at SGC Carter reveals that the substance in the syringe prevented the Goa'uld from taking her over. The Goa'uld were physiologically immature and could thus control the host only at night.
+- Back at SGC Carter (Carmen Argenziano) reveals that the substance in the syringe prevented the Goa'uld from taking her over. The Goa'uld were physiologically immature and could thus control the host only at night.
 
 - It was apparent that the drug in the syringe (an antibiotic) could kill the Goa'uld within minutes. Before being captured, Carter injected herself with the drug, thus causing her symbiote to be killed within minutes of implantation.
 
@@ -1539,9 +1539,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Nightwalkers/
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~22:12**
 
-On a rainy night, a man named Dr. Richard Flemming calls Major Samantha Carter while driving a car. He tells her that he knows about Adrian Conrad and what happened to her but suddenly there are crashing noises and the connection is terminated. At Stargate Command Carter informs the others about what she discovered. It is apparent that while Flemming's car was badly damaged, the man himself is missing; thus, Major General George S. Hammond believes that SG-1 should investigate. However, Colonel Jack O'Neill cannot join the mission since the Tok'ra still need a new host for his symbiote, who cured him from the Ancient contagion (see "Frozen").
+On a rainy night, a man named Dr. Richard Flemming (Peter Anderson) calls Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) while driving a car. He tells her that he knows about Adria (Morena Baccarin)n Conrad and what happened to her but suddenly there are crashing noises and the connection is terminated. At Stargate Command Carter informs the others about what she discovered. It is apparent that while Flemming's car was badly damaged, the man himself is missing; thus, Major General George S. Hammond (Don S. Davis) believes that SG-1 should investigate. However, Colonel Jack O'Neill (Richard Dean Anderson) cannot join the mission since the Tok'ra still need a new host for his symbiote, who cured him from the Ancient contagion (see "Frozen").
 
-Carter, Teal'c and Jonas Quinn are ordered by Hammond to drive to the city where Flemming worked, and there Carter questions Sheriff Knox. He tells her that Flemming's laboratory was burned, possibly on purpose. Afterward, the trio decide to check Flemming's house but they find absolutely nothing. Suddenly, someone brings a package, and it turns out that it comes from Flemming himself (i.e., sent from Flemming to Flemming) and contains a syringe. They decide to investigate further about Immunitech Research, where Flemming worked.
+Carter, Teal'c (Christopher Judge) and Jonas Quinn (Corin Nemec) are ordered by Hammond to drive to the city where Flemming worked, and there Carter questions Sheriff Knox (Blu Mankuma). He tells her that Flemming's laboratory was burned, possibly on purpose. Afterward, the trio decide to check Flemming's house but they find absolutely nothing. Suddenly, someone brings a package, and it turns out that it comes from Flemming himself (i.e., sent from Flemming to Flemming) and contains a syringe. They decide to investigate further about Immunitech Research, where Flemming worked.
 
 At night, many people gather in a large boathouse elsewhere in town and decide to do something if the "uninvited" three from SGC find anything of significance.
 
@@ -1549,17 +1549,17 @@ The next morning, Carter tells Jonas and Teal'c that she didn't discover anythin
 
 **Plot part 2 of 3 · Estimate ~22:12 to ~52:44**
 
-In the evening Jonas and Teal'c enter a bar but they nearly get in a fight with three men until the sheriff intervenes. After Jonas and Teal'c leave, the sheriff tells the shady men in the bar that they should not "disturb the operation" or else he'd kill them himself. The next morning Jonas sees one of the three men again in a restaurant and apologizes for their previous confrontation; however, the man does not remember Jonas. When the three leave the restaurant, they see a man spying on them. They deliberately run down the street so as to capture the man for questioning. The man tells them that he was a security guard at Immunitech and believes that Flemming was murdered. Carter, Teal'c and Jonas then think about what could go on in the city and Jonas suddenly remembers something he saw by the shipyards. They travel to the shipyards and find a lot of hardware and, in another room, an Incomplete Goa'uld spacecraft.
+In the evening Jonas (Corin Nemec) and Teal'c (Christopher Judge) enter a bar but they nearly get in a fight with three men until the sheriff intervenes. After Jonas and Teal'c leave, the sheriff tells the shady men in the bar that they should not "disturb the operation" or else he'd kill them himself. The next morning Jonas sees one of the three men again in a restaurant and apologizes for their previous confrontation; however, the man does not remember Jonas. When the three leave the restaurant, they see a man spying on them. They deliberately run down the street so as to capture the man for questioning. The man tells them that he was a security guard at Immunitech and believes that Flemming (Peter Anderson) was murdered. Carter (Carmen Argenziano), Teal'c and Jonas then think about what could go on in the city and Jonas suddenly remembers something he saw by the shipyards. They travel to the shipyards and find a lot of hardware and, in another room, an Incomplete Goa'uld spacecraft.
 
 At night, while Carter tries to decode some discs that were taken from the shipyards, Teal'c and Jonas investigate the yards. Suddenly, while several people from the town appear at the shipyards, Carter finds out that the information on the hard disks is written in the Goa'uld language. It appears that the whole town is infested with Goa'uld. She informs her friends just as they are suddenly captured by several men; concurrently, several other Goa'uld-infested people arrive at her motel.
 
-In a van, a man named Agent Cross tells Teal'c and Jonas that he is a member of the NID and has watched these people since they were infected with cloned Goa'uld (copies of the Goa'uld that infested Adrian Conrad). The Goa'uld do not wish to remain on Earth and are building the spaceship so that they can escape. The NID's agenda, which is unknown to the Goa'uld, is to steal the spaceship and establish a "planetary defense system."
+In a van, a man named Agent Cross (Vincent Gale) tells Teal'c and Jonas that he is a member of the NID and has watched these people since they were infected with cloned Goa'uld (copies of the Goa'uld that infested Adria (Morena Baccarin)n Conrad). The Goa'uld do not wish to remain on Earth and are building the spaceship so that they can escape. The NID's agenda, which is unknown to the Goa'uld, is to steal the spaceship and establish a "planetary defense system."
 
 Meanwhile, Carter is stunned by the sheriff and infected with a Goa'uld. When Teal'c, Jonas, and Cross arrive at the motel, they find Carter missing and tell Agent Cross to do something; Cross gives in and calls for troops. Immediately after this, one of the NID agents, who is actually a Goa'uld, stuns everyone with a Zat'nik'tel. They are brought to the house where Sam is and Cross is infected with a Goa'uld. They then want him to infiltrate the rest of the NID. When he leaves, the Goa'uld in Carter says that they should kill Teal'c and Jonas. Meanwhile, a containment team arrives and reports to Agent Cross, who wants to go to the headquarters. Suddenly Carter appears, and after talking with Agent Cross, she stuns them with the Zat, citing their stupidity.
 
 **Plot part 3 of 3 · Estimate ~52:44 to ~60:00**
 
-Back at SGC Carter reveals that the substance in the syringe prevented the Goa'uld from taking her over. The Goa'uld were physiologically immature and could thus control the host only at night. It was apparent that the drug in the syringe (an antibiotic) could kill the Goa'uld within minutes. Before being captured, Carter injected herself with the drug, thus causing her symbiote to be killed within minutes of implantation. Hammond then tells SG-1 that all other citizens from Stevenson are being freed from the Goa'uld with the drug (under the guise of a meningitis vaccine) and that the incomplete spaceship is being brought to Area 51 for further studies.
+Back at SGC Carter (Carmen Argenziano) reveals that the substance in the syringe prevented the Goa'uld from taking her over. The Goa'uld were physiologically immature and could thus control the host only at night. It was apparent that the drug in the syringe (an antibiotic) could kill the Goa'uld within minutes. Before being captured, Carter injected herself with the drug, thus causing her symbiote to be killed within minutes of implantation. Hammond (Don S. Davis) then tells SG-1 that all other citizens from Stevenson are being freed from the Goa'uld with the drug (under the guise of a meningitis vaccine) and that the incomplete spaceship is being brought to Area 51 for further studies.
 
 ### Characters
 
@@ -1746,13 +1746,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Abyss/Transcr
 
 **Part 1 of 2: Captured · Estimate ~0:00 to ~35:36**
 
-- On an unknown planet, a man and a woman run away from a number of **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators). The man, a **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years), tells the woman to hide, while he tries to reach the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address).
+- On an unknown planet, a man and a woman run away from a number of **Jaffa** (Michael F. Roselli) (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators). The man, a **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years), tells the woman to hide, while he tries to reach the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address).
 
-- However, before he can activate it, he is shot down with a Staff weapon and the symbiote leaves his body. The host, Colonel **Jack O'Neill**, is captured and later wakes up in a **Sarcophagus** (Goa'uld healing chamber that can repair any injury and even revive the recently dead — at the cost of addiction and corruption of the mind).
+- However, before he can activate it, he is shot down with a Staff weapon and the symbiote leaves his body. The host, Colonel **Jack O'Neill** (Richard Dean Anderson), is captured and later wakes up in a **Sarcophagus** (Goa'uld healing chamber that can repair any injury and even revive the recently dead — at the cost of addiction and corruption of the mind).
 
 - He is watched by a strange man in the shadows.
 
-- At Stargate Command the Tok'ra Thoran visits and tells Major General George S. **Hammond** and SG-1 that the Tok'ra Kanan (who had blended with a comatose O'Neill in a previous episode to save him from an Ancient contagion) left them on his own.
+- At Stargate Command the Tok'ra Thor (Michael Shanks (voice))an (Dorian Harewood) visits and tells Major General George S. **Hammond** (Don S. Davis) and SG-1 that the Tok'ra Kanan (who had blended with a comatose O'Neill in a previous episode to save him from an Ancient contagion) left them on his own.
 
 - The SG-1 thinks that he might have done this without O'Neill's approval, which angers Thoran. He later discusses Kanan's behavior with SG-1 but refuses to give them mission reports from Kanan.
 
@@ -1762,9 +1762,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Abyss/Transcr
 
 **Meanwhile**
 
-- Meanwhile, in **Ba'al** (the most pragmatic and charming of the System Lords)'s fortress, O'Neill is brought into a room and pinned to a wall with some kind of gravity device. He is then questioned by Ba'al who tortures him with knives, "dropping" them into the gravity field, and thus into O'Neill, who soon dies.
+- Meanwhile, in **Ba'al** (Cliff Simon) (the most pragmatic and charming of the System Lords)'s fortress, O'Neill is brought into a room and pinned to a wall with some kind of gravity device. He is then questioned by Ba'al who tortures him with knives, "dropping" them into the gravity field, and thus into O'Neill, who soon dies.
 
-- He is then revived via the Sarcophagus and brought into a cell. After seeing a woman at the top/end of his cell (a similar gravity device to the one used by Ba'al to torture O'Neill redirects the gravity in his "cell" 90°, turning it into an oubliette when activated) he is visited by the ascended **Dr. Daniel Jackson**on**.
+- He is then revived via the Sarcophagus and brought into a cell. After seeing a woman at the top/end of his cell (a similar gravity device to the one used by Ba'al to torture O'Neill redirects the gravity in his "cell" 90°, turning it into an oubliette when activated) he is visited by the ascended **Dr. Daniel Jackson** (Michael Shanks)on**.
 
 - Although O'Neill first thinks that he is a delusion, Daniel manages to convince O'Neill that he is real. They start to talk about what has happened to O'Neill and why he is imprisoned.
 
@@ -1782,19 +1782,19 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Abyss/Transcr
 
 **Part 2 of 2: The Escape · Estimate ~35:36 to ~60:00**
 
-- Back at the SGC, Major **Samantha Carter** (astrophysicist and Air Force officer) points out that during Kanan's mission to get information about Ba'al's base, the Tok'ra used the System Lord's lo'taur, Shallan (his personal slave) to get the information. She concludes that perhaps he had an affair with the female lo'taur and that he wanted to rescue her, using O'Neill's body to do so while he still had the chance.
+- Back at the SGC, Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer) points out that during Kanan's mission to get information about Ba'al's (Cliff Simon) base, the Tok'ra used the System Lord's lo'taur, Shallan (Ulla Friis) (his personal slave) to get the information. She concludes that perhaps he had an affair with the female lo'taur and that he wanted to rescue her, using O'Neill's (Richard Dean Anderson) body to do so while he still had the chance.
 
-- They tell Hammond about what they discovered, but he won't allow a rescue mission since Ba'al's base is a veritable fortress.
+- They tell Hammond (Don S. Davis) about what they discovered, but he won't allow a rescue mission since Ba'al's base is a veritable fortress.
 
 **Back in Ba'al's base**
 
 - Back in Ba'al's base, O'Neill sees the woman again while being tortured by Ba'al. O'Neill can't answer Ba'al's questions but the System Lord nevertheless tries to get the information.
 
-- **O'Neill:** is later brought back to the cell where he nearly breaks down, this time Daniel does not appear to comfort him. He is soon questioned again but his mind is too weak to give clear answers and he only mumbles Daniel's name.
+- **O'Neill:** is later brought back to the cell where he nearly breaks down, this time Daniel (Michael Shanks) does not appear to comfort him. He is soon questioned again but his mind is too weak to give clear answers and he only mumbles Daniel's name.
 
 **At SGC**
 
-- At SGC, **Teal'c** (former First Prime of Apophis) is in kelno'reem and realizes that they would be able to rescue O'Neill if they only had a Ha'tak. Since the SGC doesn't have one, they make a temporary alliance with the System Lord Yu and give him the plans of the base so that Yu can destroy its power generator.
+- At SGC, **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) is in kelno'reem and realizes that they would be able to rescue O'Neill if they only had a Ha'tak. Since the SGC doesn't have one, they make a temporary alliance with the System Lord Yu and give him the plans of the base so that Yu can destroy its power generator.
 
 - It is unclear whether or not Daniel inspired this realization.
 
@@ -1810,21 +1810,21 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Abyss/Transcr
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~35:36**
 
-On an unknown planet, a man and a woman run away from a number of Jaffa. The man, a Tok'ra, tells the woman to hide, while he tries to reach the Stargate. However, before he can activate it, he is shot down with a Staff weapon and the symbiote leaves his body. The host, Colonel Jack O'Neill, is captured and later wakes up in a Sarcophagus. He is watched by a strange man in the shadows.
+On an unknown planet, a man and a woman run away from a number of Jaffa (Michael F. Roselli). The man, a Tok'ra, tells the woman to hide, while he tries to reach the Stargate. However, before he can activate it, he is shot down with a Staff weapon and the symbiote leaves his body. The host, Colonel Jack O'Neill (Richard Dean Anderson), is captured and later wakes up in a Sarcophagus. He is watched by a strange man in the shadows.
 
-At Stargate Command the Tok'ra Thoran visits and tells Major General George S. Hammond and SG-1 that the Tok'ra Kanan (who had blended with a comatose O'Neill in a previous episode to save him from an Ancient contagion) left them on his own. The SG-1 thinks that he might have done this without O'Neill's approval, which angers Thoran. He later discusses Kanan's behavior with SG-1 but refuses to give them mission reports from Kanan. Because of this he isn't allowed to leave the base. Hammond and SG-1 explain that they only want the mission reports so that they can attempt to find O'Neill, so he finally agrees to give them to SG-1. The team then tries to find out why Kanan left, but cannot find any clues.
+At Stargate Command the Tok'ra Thor (Michael Shanks (voice))an (Dorian Harewood) visits and tells Major General George S. Hammond (Don S. Davis) and SG-1 that the Tok'ra Kanan (who had blended with a comatose O'Neill in a previous episode to save him from an Ancient contagion) left them on his own. The SG-1 thinks that he might have done this without O'Neill's approval, which angers Thoran. He later discusses Kanan's behavior with SG-1 but refuses to give them mission reports from Kanan. Because of this he isn't allowed to leave the base. Hammond and SG-1 explain that they only want the mission reports so that they can attempt to find O'Neill, so he finally agrees to give them to SG-1. The team then tries to find out why Kanan left, but cannot find any clues.
 
-Meanwhile, in Ba'al's fortress, O'Neill is brought into a room and pinned to a wall with some kind of gravity device. He is then questioned by Ba'al who tortures him with knives, "dropping" them into the gravity field, and thus into O'Neill, who soon dies. He is then revived via the Sarcophagus and brought into a cell. After seeing a woman at the top/end of his cell (a similar gravity device to the one used by Ba'al to torture O'Neill redirects the gravity in his "cell" 90°, turning it into an oubliette when activated) he is visited by the ascended Dr. Daniel Jackson. Although O'Neill first thinks that he is a delusion, Daniel manages to convince O'Neill that he is real. They start to talk about what has happened to O'Neill and why he is imprisoned. Eventually, Jackson offers to help him ascend but O'Neill wants more information, which Daniel cannot give him. Instead, O'Neill wants Jackson to help him escape but he is unable to do this due to the Others' policy of non-interference.
+Meanwhile, in Ba'al's fortress, O'Neill is brought into a room and pinned to a wall with some kind of gravity device. He is then questioned by Ba'al (Cliff Simon) who tortures him with knives, "dropping" them into the gravity field, and thus into O'Neill, who soon dies. He is then revived via the Sarcophagus and brought into a cell. After seeing a woman at the top/end of his cell (a similar gravity device to the one used by Ba'al to torture O'Neill redirects the gravity in his "cell" 90°, turning it into an oubliette when activated) he is visited by the ascended Dr. Daniel Jackson (Michael Shanks). Although O'Neill first thinks that he is a delusion, Daniel manages to convince O'Neill that he is real. They start to talk about what has happened to O'Neill and why he is imprisoned. Eventually, Jackson offers to help him ascend but O'Neill wants more information, which Daniel cannot give him. Instead, O'Neill wants Jackson to help him escape but he is unable to do this due to the Others' policy of non-interference.
 
 torturing O'Neill.]] They are interrupted when two guards appear to take Jack back to Ba'al. O'Neill is again questioned by the System Lord, this time being tortured by acid. After some time, O'Neill finally gives him the name of his symbiote. Ba'al heals O'Neill once more and sends him back to his cell. O'Neill is later brought back into his cell where he again sees the woman from before. Daniel appears shortly thereafter and they continue their discussion. While Daniel tries to explain to him what a person he is, O'Neill gets angry with Daniel's refusal to interfere. Jack is taken away once again for another torture session.
 
 **Plot part 2 of 2 · Estimate ~35:36 to ~60:00**
 
-Back at the SGC, Major Samantha Carter points out that during Kanan's mission to get information about Ba'al's base, the Tok'ra used the System Lord's lo'taur, Shallan (his personal slave) to get the information. She concludes that perhaps he had an affair with the female lo'taur and that he wanted to rescue her, using O'Neill's body to do so while he still had the chance. They tell Hammond about what they discovered, but he won't allow a rescue mission since Ba'al's base is a veritable fortress.
+Back at the SGC, Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) points out that during Kanan's mission to get information about Ba'al's (Cliff Simon) base, the Tok'ra used the System Lord's lo'taur, Shallan (Ulla Friis) (his personal slave) to get the information. She concludes that perhaps he had an affair with the female lo'taur and that he wanted to rescue her, using O'Neill's (Richard Dean Anderson) body to do so while he still had the chance. They tell Hammond (Don S. Davis) about what they discovered, but he won't allow a rescue mission since Ba'al's base is a veritable fortress.
 
-Back in Ba'al's base, O'Neill sees the woman again while being tortured by Ba'al. O'Neill can't answer Ba'al's questions but the System Lord nevertheless tries to get the information. O'Neill is later brought back to the cell where he nearly breaks down, this time Daniel does not appear to comfort him. He is soon questioned again but his mind is too weak to give clear answers and he only mumbles Daniel's name.
+Back in Ba'al's base, O'Neill sees the woman again while being tortured by Ba'al. O'Neill can't answer Ba'al's questions but the System Lord nevertheless tries to get the information. O'Neill is later brought back to the cell where he nearly breaks down, this time Daniel (Michael Shanks) does not appear to comfort him. He is soon questioned again but his mind is too weak to give clear answers and he only mumbles Daniel's name.
 
-At SGC, Teal'c is in kelno'reem and realizes that they would be able to rescue O'Neill if they only had a Ha'tak. Since the SGC doesn't have one, they make a temporary alliance with the System Lord Yu and give him the plans of the base so that Yu can destroy its power generator. It is unclear whether or not Daniel inspired this realization.
+At SGC, Teal'c (Christopher Judge) is in kelno'reem and realizes that they would be able to rescue O'Neill if they only had a Ha'tak. Since the SGC doesn't have one, they make a temporary alliance with the System Lord Yu and give him the plans of the base so that Yu can destroy its power generator. It is unclear whether or not Daniel inspired this realization.
 
 Daniel once again visits O'Neill in his cell, explaining his absence as having had something to do elsewhere, but the Colonel is too weak to fight on. Daniel, confident in Teal'c and the rest of the SGC's abilities, tells him that it will soon be over. Their conversation is interrupted by the beginning of the attack by Yu, giving O'Neill the chance to flee. He finds Ba'al's lo'taur (the woman he had seen many times previously) and they both escape. He later wakes up in the infirmary of SGC, where he thanks his friends. After they leave, Daniel appears and they have a short discussion. Daniel leaves just before Carter returns.
 
@@ -2019,9 +2019,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Shadow_Play/T
 
 - The **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) is activated and Stargate Command is contacted by a member of the Kelownan government. Later, during a meeting, it is revealed that they want to re-establish trade relations with **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command); the SGC is interested so that they can obtain more naquadria.
 
-- After the meeting, **Teal'c** (former First Prime of Apophis) talks with **Jonas Quinn**, who feels uneasy about meeting his people again.
+- After the meeting, **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) talks with **Jonas Quinn** (Corin Nemec), who feels uneasy about meeting his people again.
 
-- delegation arrives on Earth. Later, three Kelownans come to the base: Commander Hale, Ambassador Dreylock, and Dr. Kieran--Jonas's former academic mentor.
+- delegation arrives on Earth. Later, three Kelownans come to the base: Commander Hale (Doug Abrahams), Ambassador Dreylock (Gillian Barber), and Dr. Kieran (Dean Stockwell)--Jonas's former academic mentor.
 
 - At the meeting, the Kelownans reveal that the two other hostile nations on their world--the Tiranian Confederacy and the Andari Federation--are about to sign a non-aggression pact. This means that if war is to break out, Kelowna would be completely destroyed in under a month; therefore, the Kelownan government wants military technology from Earth in exchange for a significant quantity of naquadria.
 
@@ -2029,7 +2029,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Shadow_Play/T
 
 - After the meeting, the members of SG-1 talk about the situation and Jonas reveals more about the situation on his world. Later, Dr. Kieran comes back through the Stargate alone to meet with Jonas.
 
-- During this meeting, the doctor reveals that he is a member of an underground network--a resistance--that wants to overthrow the government in order to stop the potential war. Jonas then discusses this with SG-1, and Major General **George** S.
+- During this meeting, the doctor reveals that he is a member of an underground network--a resistance--that wants to overthrow the government in order to stop the potential war. Jonas then discusses this with SG-1, and Major General **George** (Don S. Davis) S.
 
 - **Hammond:** orders them to find out more about the situation (another nod to Earth's failed alliance with the Eurondans).
 
@@ -2037,7 +2037,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Shadow_Play/T
 
 - **SG-1:** goes to the planet, where they negotiate trade relations with Valis, the First Minister of Kelowna. While the Kelownans want military technology, SG-1 only offers them medicine.
 
-- After several fruitless hours, they decide to adjourn for the day. Afterwards, SG-1 talks with Dr. Kieran, who tells them where the headquarters of the Resistance is; **O'Neill** wants to know more about the resistance and asks Dr. Kieran to contact them.
+- After several fruitless hours, they decide to adjourn for the day. Afterwards, SG-1 talks with Dr. Kieran (Dean Stockwell), who tells them where the headquarters of the Resistance is; **O'Neill** wants to know more about the resistance and asks Dr. Kieran to contact them.
 
 - **Kieran:** later travels to the headquarters to schedule a meeting. Concurrently, Jonas meets the First Minister in private and talks about his situation and whether or not he did the right thing in leaving Kelowna.
 
@@ -2049,7 +2049,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Shadow_Play/T
 
 - When SG-1 suggests that this would be the perfect time to reveal the existence of the Stargate--as it could potentially unite the people on the entire planet--the council retorts that revealing the Stargate is not so simple; if it were, the people of Earth would have revealed the existence of the Stargate on their own planet from the beginning.
 
-- After the meeting with the council is over, SG-1 meets with Dr. Kieran, who reveals that two scientists, who were members of the resistance, were "transferred" and have not been seen or heard from since. Colonel Jack O'Neill then wants to leave, but Kieran tells them that the resistance will attack soon and offers SG-1 naquadria for their help.
+- After the meeting with the council is over, SG-1 meets with Dr. Kieran, who reveals that two scientists, who were members of the resistance, were "transferred" and have not been seen or heard from since. Colonel Jack O'Neill (Richard Dean Anderson) then wants to leave, but Kieran tells them that the resistance will attack soon and offers SG-1 naquadria for their help.
 
 **Later**
 
@@ -2057,25 +2057,25 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Shadow_Play/T
 
 - During the chase, the doctor falls from a height and is rendered unconscious. He is brought to the SGC.
 
-- During this time, it is revealed that he was found on a street and nobody knows how he came there. Dr. **Janet Fraiser** reveals that Kieran seems to have an advanced onset of schizophrenia and may be suffering from "paranoia, delusions, and full-blown hallucinations."
+- During this time, it is revealed that he was found on a street and nobody knows how he came there. Dr. **Janet Fraiser** (Teryl Rothery) reveals that Kieran seems to have an advanced onset of schizophrenia and may be suffering from "paranoia, delusions, and full-blown hallucinations."
 
-- Thus, apparently the Jonas Quinn who was running away with Dr. Kieran - and the guard who fired at them - were constructs of the doctor's own mind.
+- Thus, apparently the Jonas Quinn (Corin Nemec) who was running away with Dr. Kieran - and the guard who fired at them - were constructs of the doctor's own mind.
 
 **Part 3 of 3: Back at the SGC · Estimate ~44:33 to ~60:00**
 
-- Afterwards, SG-1 (without Jonas) goes back to the planet and successfully locates the headquarters of the "resistance" - which is long since abandoned. Concurrently, (the real) Jonas talks with the council and tells them about the threat of the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords); the council is incredulous that the Goa'uld would attack now after thousands of years of silence.
+- Afterwards, SG-1 (without Jonas (Corin Nemec)) goes back to the planet and successfully locates the headquarters of the "resistance" - which is long since abandoned. Concurrently, (the real) Jonas talks with the council and tells them about the threat of the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords); the council is incredulous that the Goa'uld would attack now after thousands of years of silence.
 
 - **Jonas:** retorts that detonating the naquadria bomb could attract the Goa'uld to the planet.
 
 **Meanwhile**
 
-- Meanwhile, in the empty "resistance" base, SG-1 finds a large cache of naquadria, which they bring back to Earth. O'Neill then comes into the room and reveals to Jonas that there never was a resistance - and that Dr. Kieran is schizophrenic.
+- Meanwhile, in the empty "resistance" base, SG-1 finds a large cache of naquadria, which they bring back to Earth. O'Neill (Richard Dean Anderson) then comes into the room and reveals to Jonas that there never was a resistance - and that Dr. Kieran (Dean Stockwell) is schizophrenic.
 
 - **Jonas:** then confronts the council about the two other scientists; the council reveals that they exhibited symptoms similar to Kieran's, and were sent into psychiatric care. It is apparent that the scientists' schizophrenia was a result of improper shielding from naquadria radiation.
 
 **Back on Earth**
 
-- Back on Earth, SG-1 talks about the situation of Kieran and the danger of the naquadria, believing that while the Kelownans' safety procedures were inadequate, theirs should be ample enough to continue researching. Dr. Fraiser tells Jonas that while Kieran's brain damage can be kept from deteriorating further, there is no known treatment that can reverse the existing damage.
+- Back on Earth, SG-1 talks about the situation of Kieran and the danger of the naquadria, believing that while the Kelownans' safety procedures were inadequate, theirs should be ample enough to continue researching. Dr. Fraiser (Teryl Rothery) tells Jonas that while Kieran's brain damage can be kept from deteriorating further, there is no known treatment that can reverse the existing damage.
 
 - **Jonas:** then meets Kieran, who is about to be transferred to a mental institution. The ill doctor still believes that there will be a coup.
 
@@ -2087,29 +2087,29 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Shadow_Play/T
 
 The Stargate is activated and Stargate Command is contacted by a member of the Kelownan government. Later, during a meeting, it is revealed that they want to re-establish trade relations with Earth; the SGC is interested so that they can obtain more naquadria.
 
-After the meeting, Teal'c talks with Jonas Quinn, who feels uneasy about meeting his people again.
+After the meeting, Teal'c (Christopher Judge) talks with Jonas Quinn (Corin Nemec), who feels uneasy about meeting his people again.
 
-delegation arrives on Earth.]] Later, three Kelownans come to the base: Commander Hale, Ambassador Dreylock, and Dr. Kieran--Jonas's former academic mentor. At the meeting, the Kelownans reveal that the two other hostile nations on their world--the Tiranian Confederacy and the Andari Federation--are about to sign a non-aggression pact. This means that if war is to break out, Kelowna would be completely destroyed in under a month; therefore, the Kelownan government wants military technology from Earth in exchange for a significant quantity of naquadria. The SGC is reluctant about giving the Kelownans technology because of a previous incident with the Eurondans. The Kelownans then reveal that they would otherwise have to use a Naquadria bomb if not given defense technology.
+delegation arrives on Earth.]] Later, three Kelownans come to the base: Commander Hale (Doug Abrahams), Ambassador Dreylock (Gillian Barber), and Dr. Kieran (Dean Stockwell)--Jonas's former academic mentor. At the meeting, the Kelownans reveal that the two other hostile nations on their world--the Tiranian Confederacy and the Andari Federation--are about to sign a non-aggression pact. This means that if war is to break out, Kelowna would be completely destroyed in under a month; therefore, the Kelownan government wants military technology from Earth in exchange for a significant quantity of naquadria. The SGC is reluctant about giving the Kelownans technology because of a previous incident with the Eurondans. The Kelownans then reveal that they would otherwise have to use a Naquadria bomb if not given defense technology.
 
-After the meeting, the members of SG-1 talk about the situation and Jonas reveals more about the situation on his world. Later, Dr. Kieran comes back through the Stargate alone to meet with Jonas. During this meeting, the doctor reveals that he is a member of an underground network--a resistance--that wants to overthrow the government in order to stop the potential war. Jonas then discusses this with SG-1, and Major General George S. Hammond orders them to find out more about the situation (another nod to Earth's failed alliance with the Eurondans).
+After the meeting, the members of SG-1 talk about the situation and Jonas reveals more about the situation on his world. Later, Dr. Kieran comes back through the Stargate alone to meet with Jonas. During this meeting, the doctor reveals that he is a member of an underground network--a resistance--that wants to overthrow the government in order to stop the potential war. Jonas then discusses this with SG-1, and Major General George S. Hammond (Don S. Davis) orders them to find out more about the situation (another nod to Earth's failed alliance with the Eurondans).
 
 **Plot part 2 of 3 · Estimate ~17:10 to ~44:33**
 
-SG-1 goes to the planet, where they negotiate trade relations with Valis, the First Minister of Kelowna. While the Kelownans want military technology, SG-1 only offers them medicine. After several fruitless hours, they decide to adjourn for the day. Afterwards, SG-1 talks with Dr. Kieran, who tells them where the headquarters of the Resistance is; O'Neill wants to know more about the resistance and asks Dr. Kieran to contact them. Kieran later travels to the headquarters to schedule a meeting. Concurrently, Jonas meets the First Minister in private and talks about his situation and whether or not he did the right thing in leaving Kelowna. They also talk about the situation on the planet and the minister reveals that Kieran is acting erratically. He hopes that Jonas will "watch over" his former mentor (which Jonas interprets as spying) in exchange for a full pardon.
+SG-1 goes to the planet, where they negotiate trade relations with Valis, the First Minister of Kelowna. While the Kelownans want military technology, SG-1 only offers them medicine. After several fruitless hours, they decide to adjourn for the day. Afterwards, SG-1 talks with Dr. Kieran (Dean Stockwell), who tells them where the headquarters of the Resistance is; O'Neill wants to know more about the resistance and asks Dr. Kieran to contact them. Kieran later travels to the headquarters to schedule a meeting. Concurrently, Jonas meets the First Minister in private and talks about his situation and whether or not he did the right thing in leaving Kelowna. They also talk about the situation on the planet and the minister reveals that Kieran is acting erratically. He hopes that Jonas will "watch over" his former mentor (which Jonas interprets as spying) in exchange for a full pardon.
 
 SG-1 meets with the Kelownan council for a second time, offering to negotiate with the enemies of the Kelownans. However, the council is reluctant about this. They refuse to reveal the existence of the Stargate to their enemies, as they had not even revealed the existence to their own public. When SG-1 suggests that this would be the perfect time to reveal the existence of the Stargate--as it could potentially unite the people on the entire planet--the council retorts that revealing the Stargate is not so simple; if it were, the people of Earth would have revealed the existence of the Stargate on their own planet from the beginning.
 
-After the meeting with the council is over, SG-1 meets with Dr. Kieran, who reveals that two scientists, who were members of the resistance, were "transferred" and have not been seen or heard from since. Colonel Jack O'Neill then wants to leave, but Kieran tells them that the resistance will attack soon and offers SG-1 naquadria for their help.
+After the meeting with the council is over, SG-1 meets with Dr. Kieran, who reveals that two scientists, who were members of the resistance, were "transferred" and have not been seen or heard from since. Colonel Jack O'Neill (Richard Dean Anderson) then wants to leave, but Kieran tells them that the resistance will attack soon and offers SG-1 naquadria for their help.
 
-Later, the doctor goes through the city when he meets Jonas, who reveals that spies have been following the doctor. They run away and are chased by guards. During the chase, the doctor falls from a height and is rendered unconscious. He is brought to the SGC. During this time, it is revealed that he was found on a street and nobody knows how he came there. Dr. Janet Fraiser reveals that Kieran seems to have an advanced onset of schizophrenia and may be suffering from "paranoia, delusions, and full-blown hallucinations." Thus, apparently the Jonas Quinn who was running away with Dr. Kieran - and the guard who fired at them - were constructs of the doctor's own mind.
+Later, the doctor goes through the city when he meets Jonas, who reveals that spies have been following the doctor. They run away and are chased by guards. During the chase, the doctor falls from a height and is rendered unconscious. He is brought to the SGC. During this time, it is revealed that he was found on a street and nobody knows how he came there. Dr. Janet Fraiser (Teryl Rothery) reveals that Kieran seems to have an advanced onset of schizophrenia and may be suffering from "paranoia, delusions, and full-blown hallucinations." Thus, apparently the Jonas Quinn (Corin Nemec) who was running away with Dr. Kieran - and the guard who fired at them - were constructs of the doctor's own mind.
 
 **Plot part 3 of 3 · Estimate ~44:33 to ~60:00**
 
-Afterwards, SG-1 (without Jonas) goes back to the planet and successfully locates the headquarters of the "resistance" - which is long since abandoned. Concurrently, (the real) Jonas talks with the council and tells them about the threat of the Goa'uld; the council is incredulous that the Goa'uld would attack now after thousands of years of silence. Jonas retorts that detonating the naquadria bomb could attract the Goa'uld to the planet.
+Afterwards, SG-1 (without Jonas (Corin Nemec)) goes back to the planet and successfully locates the headquarters of the "resistance" - which is long since abandoned. Concurrently, (the real) Jonas talks with the council and tells them about the threat of the Goa'uld; the council is incredulous that the Goa'uld would attack now after thousands of years of silence. Jonas retorts that detonating the naquadria bomb could attract the Goa'uld to the planet.
 
-Meanwhile, in the empty "resistance" base, SG-1 finds a large cache of naquadria, which they bring back to Earth. O'Neill then comes into the room and reveals to Jonas that there never was a resistance - and that Dr. Kieran is schizophrenic. Jonas then confronts the council about the two other scientists; the council reveals that they exhibited symptoms similar to Kieran's, and were sent into psychiatric care. It is apparent that the scientists' schizophrenia was a result of improper shielding from naquadria radiation.
+Meanwhile, in the empty "resistance" base, SG-1 finds a large cache of naquadria, which they bring back to Earth. O'Neill (Richard Dean Anderson) then comes into the room and reveals to Jonas that there never was a resistance - and that Dr. Kieran (Dean Stockwell) is schizophrenic. Jonas then confronts the council about the two other scientists; the council reveals that they exhibited symptoms similar to Kieran's, and were sent into psychiatric care. It is apparent that the scientists' schizophrenia was a result of improper shielding from naquadria radiation.
 
-Back on Earth, SG-1 talks about the situation of Kieran and the danger of the naquadria, believing that while the Kelownans' safety procedures were inadequate, theirs should be ample enough to continue researching. Dr. Fraiser tells Jonas that while Kieran's brain damage can be kept from deteriorating further, there is no known treatment that can reverse the existing damage. Jonas then meets Kieran, who is about to be transferred to a mental institution. The ill doctor still believes that there will be a coup. Jonas can only sadly agree.
+Back on Earth, SG-1 talks about the situation of Kieran and the danger of the naquadria, believing that while the Kelownans' safety procedures were inadequate, theirs should be ample enough to continue researching. Dr. Fraiser (Teryl Rothery) tells Jonas that while Kieran's brain damage can be kept from deteriorating further, there is no known treatment that can reverse the existing damage. Jonas then meets Kieran, who is about to be transferred to a mental institution. The ill doctor still believes that there will be a coup. Jonas can only sadly agree.
 
 ### Characters
 
@@ -2291,15 +2291,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Other_Guy
 
 **Part 1 of 2: Arrival · Estimate ~0:00 to ~38:43**
 
-- A **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) named Khonsu has learned of SG-1's location and orders his First Prime, Her'ak, to capture the team.
+- A **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) named Khonsu (Adam J. Harrington) has learned of SG-1's location and orders his First Prime, Her'ak (Michael Adamthwaite), to capture the team.
 
-- On another world, three scientists research a set of Transportation rings. One of them, Dr. Jay Felger, is fascinated with watching SG-1.
+- On another world, three scientists research a set of Transportation rings. One of them, Dr. Jay Felger (Patrick McKenna), is fascinated with watching SG-1.
 
-- He giddily talks with Colonel **Jack O'Neill** and **Teal'c** (former First Prime of Apophis), when the two are suddenly called by Major **Samantha Carter** (astrophysicist and Air Force officer). O'Neill orders the scientists to stay put while he assists Carter.
+- He giddily talks with Colonel **Jack O'Neill** (Richard Dean Anderson) and **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)), when the two are suddenly called by Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer). O'Neill orders the scientists to stay put while he assists Carter.
 
-- **Felger:** begins to quarrel with one of his colleagues when an Al'kesh suddenly screeches overhead. Felger contacts SG-1, which is under attack by several **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators).
+- **Felger:** begins to quarrel with one of his colleagues when an Al'kesh suddenly screeches overhead. Felger contacts SG-1, which is under attack by several **Jaffa** (Michael Daingerfield) (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators).
 
-- The three scientists hurriedly run to the scene, only to see the team transported away. Felger valiantly decides to use the ring transporter to ring himself and another comrade, Dr. Simon Coombs, aboard the nearby Ha'tak, while the third Dr. Meyers reports back to Major General **George** S.
+- The three scientists hurriedly run to the scene, only to see the team transported away. Felger valiantly decides to use the ring transporter to ring himself and another comrade, Dr. Simon Coombs (John Billingsley), aboard the nearby Ha'tak, while the third Dr. Meyers (Randy Schooley) reports back to Major General **George** (Don S. Davis) S.
 
 - **Hammond:** and Stargate Command.
 
@@ -2313,7 +2313,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Other_Guy
 
 - Coombs panics but Felger calmly assures his partner that he has a plan. They disguise themselves as Jaffa and ring to the planet under protest from Coombs.
 
-- Inside the fortress, Her'ak confronts Khonsu and shoots him. He exposes Khonsu to the other Jaffa as the Tok'ra spy and orders that their allegiance now belongs to Anubis.
+- Inside the fortress, Her'ak confronts Khonsu and shoots him. He exposes Khonsu to the other Jaffa as the Tok'ra spy and orders that their allegiance now belongs to Anubis (David Palffy).
 
 - He promptly takes over command and orders SG-1 be brought before him. They are told of Khonsu's untimely demise.
 
@@ -2323,13 +2323,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Other_Guy
 
 **Back at SGC**
 
-- Back at SGC, Hammond is informed that Khonsu was killed but knows they are powerless to do anything without knowing SG-1's location. The two other scientists, again in search for SG-1, find a control room with access to the entire base.
+- Back at SGC, Hammond (Don S. Davis) is informed that Khonsu (Adam J. Harrington) was killed but knows they are powerless to do anything without knowing SG-1's location. The two other scientists, again in search for SG-1, find a control room with access to the entire base.
 
-- They contact SG-1 and, with the help of Carter, Coombs is able to lower the energy field holding SG-1. In the meantime, Felger brings the team weapons.
+- They contact SG-1 and, with the help of Carter (Carmen Argenziano), Coombs (John Billingsley) is able to lower the energy field holding SG-1. In the meantime, Felger (Patrick McKenna) brings the team weapons.
 
-- They formulate a plan to take out the Jaffa outside the base, while Coombs aids from the control room. SG-1 successfully immobilizes the Jaffa on the ground despite overwhelming numbers.
+- They formulate a plan to take out the Jaffa (Michael Daingerfield) outside the base, while Coombs aids from the control room. SG-1 successfully immobilizes the Jaffa on the ground despite overwhelming numbers.
 
-- However, Felger relays the fact that Coombs is trapped inside the control room, nearly breached by Jaffa. Coombs beams O'Neill and Teal'c inside the base where they decimate the Jaffa and rescue him.
+- However, Felger relays the fact that Coombs is trapped inside the control room, nearly breached by Jaffa. Coombs beams O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) inside the base where they decimate the Jaffa and rescue him.
 
 - **The three ring back and:** leave through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address).
 
@@ -2339,17 +2339,17 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Other_Guy
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~38:43**
 
-A Goa'uld named Khonsu has learned of SG-1's location and orders his First Prime, Her'ak, to capture the team.
+A Goa'uld named Khonsu (Adam J. Harrington) has learned of SG-1's location and orders his First Prime, Her'ak (Michael Adamthwaite), to capture the team.
 
-On another world, three scientists research a set of Transportation rings. One of them, Dr. Jay Felger, is fascinated with watching SG-1. He giddily talks with Colonel Jack O'Neill and Teal'c, when the two are suddenly called by Major Samantha Carter. O'Neill orders the scientists to stay put while he assists Carter. Felger begins to quarrel with one of his colleagues when an Al'kesh suddenly screeches overhead. Felger contacts SG-1, which is under attack by several Jaffa. The three scientists hurriedly run to the scene, only to see the team transported away. Felger valiantly decides to use the ring transporter to ring himself and another comrade, Dr. Simon Coombs, aboard the nearby Ha'tak, while the third Dr. Meyers reports back to Major General George S. Hammond and Stargate Command.
+On another world, three scientists research a set of Transportation rings. One of them, Dr. Jay Felger (Patrick McKenna), is fascinated with watching SG-1. He giddily talks with Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge), when the two are suddenly called by Major Samantha Carter (Carmen Argenziano) (Amanda Tapping). O'Neill orders the scientists to stay put while he assists Carter. Felger begins to quarrel with one of his colleagues when an Al'kesh suddenly screeches overhead. Felger contacts SG-1, which is under attack by several Jaffa (Michael Daingerfield). The three scientists hurriedly run to the scene, only to see the team transported away. Felger valiantly decides to use the ring transporter to ring himself and another comrade, Dr. Simon Coombs (John Billingsley), aboard the nearby Ha'tak, while the third Dr. Meyers (Randy Schooley) reports back to Major General George S. Hammond (Don S. Davis) and Stargate Command.
 
 On the ship SG-1 is sequestered in a cell, discussing their fate, when suddenly Her'ak enters and speaks of SG-1's future. In the meantime, Felger and Coombs slip through the ship in search for SG-1. They find them, much to O'Neill's dismay. He angrily reveals to the bumbling pair that their capture was planned in order to contact a Tok'ra. SG-1 is able to procure the assistance of two free Jaffa to move the scientists to a safe location whilst they carry out their mission.
 
-The Ha'tak arrives on Khonsu's planet where SG-1 is imprisoned in a special cell inside of Khonsu's base. On the ship, the two free Jaffa are shot down as known traitors, much to the shock of the two scientists. Coombs panics but Felger calmly assures his partner that he has a plan. They disguise themselves as Jaffa and ring to the planet under protest from Coombs. Inside the fortress, Her'ak confronts Khonsu and shoots him. He exposes Khonsu to the other Jaffa as the Tok'ra spy and orders that their allegiance now belongs to Anubis. He promptly takes over command and orders SG-1 be brought before him. They are told of Khonsu's untimely demise. O'Neill is tortured with a Rod of Anguish to make him reveal where the Tok'ra are. However, he knows nothing, so the team is taken away.
+The Ha'tak arrives on Khonsu's planet where SG-1 is imprisoned in a special cell inside of Khonsu's base. On the ship, the two free Jaffa are shot down as known traitors, much to the shock of the two scientists. Coombs panics but Felger calmly assures his partner that he has a plan. They disguise themselves as Jaffa and ring to the planet under protest from Coombs. Inside the fortress, Her'ak confronts Khonsu and shoots him. He exposes Khonsu to the other Jaffa as the Tok'ra spy and orders that their allegiance now belongs to Anubis (David Palffy). He promptly takes over command and orders SG-1 be brought before him. They are told of Khonsu's untimely demise. O'Neill is tortured with a Rod of Anguish to make him reveal where the Tok'ra are. However, he knows nothing, so the team is taken away.
 
 **Plot part 2 of 2 · Estimate ~38:43 to ~60:00**
 
-Back at SGC, Hammond is informed that Khonsu was killed but knows they are powerless to do anything without knowing SG-1's location. The two other scientists, again in search for SG-1, find a control room with access to the entire base. They contact SG-1 and, with the help of Carter, Coombs is able to lower the energy field holding SG-1. In the meantime, Felger brings the team weapons. They formulate a plan to take out the Jaffa outside the base, while Coombs aids from the control room. SG-1 successfully immobilizes the Jaffa on the ground despite overwhelming numbers. However, Felger relays the fact that Coombs is trapped inside the control room, nearly breached by Jaffa. Coombs beams O'Neill and Teal'c inside the base where they decimate the Jaffa and rescue him. The three ring back and leave through the Stargate.
+Back at SGC, Hammond (Don S. Davis) is informed that Khonsu (Adam J. Harrington) was killed but knows they are powerless to do anything without knowing SG-1's location. The two other scientists, again in search for SG-1, find a control room with access to the entire base. They contact SG-1 and, with the help of Carter (Carmen Argenziano), Coombs (John Billingsley) is able to lower the energy field holding SG-1. In the meantime, Felger (Patrick McKenna) brings the team weapons. They formulate a plan to take out the Jaffa (Michael Daingerfield) outside the base, while Coombs aids from the control room. SG-1 successfully immobilizes the Jaffa on the ground despite overwhelming numbers. However, Felger relays the fact that Coombs is trapped inside the control room, nearly breached by Jaffa. Coombs beams O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) inside the base where they decimate the Jaffa and rescue him. The three ring back and leave through the Stargate.
 
 Back at the base, Felger and Coombs are honored in a ceremony as heroes by Hammond, O'Neill personally thanks the two, and Carter passionately kisses Felger. However, it's all revealed that the kiss was a daydream in Felger's mind and as he snaps back to reality, he and Coombs resume their work on data calibration with the two men also exchanging insults at each other.
 
@@ -2549,7 +2549,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Allegiance/Tr
 
 **Part 1 of 3: A Discovery · Estimate ~0:00 to ~26:44**
 
-- The Tau'ri Alpha Site prepares to receive several **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years) who have come through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) fleeing an assault by Anubis' forces. The Tok'ra have suffered heavy losses; many are badly wounded or dead. One of the Tok'ra, named Malek, comments about the **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) on the base and indicates that tension may arise.
+- The Tau'ri Alpha Site prepares to receive several **Tok'ra** (Jay Williams) (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years) who have come through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) fleeing an assault by Anubis (David Palffy)' forces. The Tok'ra have suffered heavy losses; many are badly wounded or dead. One of the Tok'ra, named Malek (Peter Stebbings), comments about the **Jaffa** (Fraser Aitcheson) (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) on the base and indicates that tension may arise.
 
 **Later**
 
@@ -2557,43 +2557,43 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Allegiance/Tr
 
 - This sets an atmosphere of animosity between the Tok'ra and the Jaffa; the Jaffa see the Tok'ra as no different from the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords), while the Tok'ra have lost most of their population at the hands of Jaffa soldiers of the Goa'uld.
 
-- A time later, Major **Samantha Carter** (astrophysicist and Air Force officer) discovers that someone tried to sabotage a naquadah generator to overload and potentially destroy the entire base. SG-1 informs Major General **George** S.
+- A time later, Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer) discovers that someone tried to sabotage a naquadah generator to overload and potentially destroy the entire base. SG-1 informs Major General **George** (Don S. Davis) S.
 
 - **Hammond:** on **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) and requests that no-one enter or leave the site as there may be a spy in their midst. The base is locked down, and the Tau'ri begin using the Za'tarc detector to question people, beginning with members of the Tok'ra.
 
 **Later**
 
-- Later, a Tok'ra named Ocker is found dead and all suspicions point to the Jaffa Artok, who was previously arguing with Ocker. Artok is immediately examined by the detector and when it detects that he is lying, he is detained, although his prior feelings against the Tok'ra may have influenced the detector.
+- Later, a Tok'ra named Ocker (Kimani Ray Smith) is found dead and all suspicions point to the Jaffa Artok (Link Baker), who was previously arguing with Ocker. Artok is immediately examined by the detector and when it detects that he is lying, he is detained, although his prior feelings against the Tok'ra may have influenced the detector.
 
-- **Ocker's autopsy:** reveals that the Ocker was killed quickly from behind; **Bra'tac** (Jaffa master and Teal'c's mentor) concludes that it could not have been done by a Jaffa as they confront their enemies face to face. Suddenly, Artok is found dead in his cell, perhaps killed by the same weapon.
+- **Ocker's autopsy:** reveals that the Ocker was killed quickly from behind; **Bra'tac** (Tony Amendola) (Jaffa master and Teal'c's (Christopher Judge) mentor) concludes that it could not have been done by a Jaffa as they confront their enemies face to face. Suddenly, Artok is found dead in his cell, perhaps killed by the same weapon.
 
 - The deaths of both people serve to heighten the tension between the Jaffa and the Tok'ra.
 
 **Part 2 of 3: The Escape · Estimate ~26:44 to ~49:54**
 
-- When the dead body is brought away, a trade of insults between a Jaffa and Tok'ra escalates into all of the Jaffa and the Tok'ra holding their weapons against each other. As Colonel **Jack O'Neill** tries to calm the situation, Bra'tac finds footprints of an unknown person leading away from the camp; this further suggests a spy is in the area.
+- When the dead body is brought away, a trade of insults between a Jaffa (Fraser Aitcheson) and Tok'ra (Jay Williams) escalates into all of the Jaffa and the Tok'ra holding their weapons against each other. As Colonel **Jack O'Neill** (Richard Dean Anderson) tries to calm the situation, Bra'tac (Tony Amendola) finds footprints of an unknown person leading away from the camp; this further suggests a spy is in the area.
 
-- **The personnel:** are all accounted for and they follow the footsteps into the forest in groups of three, with a Tok'ra, Jaffa, and Tau'ri in each. After some time, **Teal'c** (former First Prime of Apophis) finds a search party dead and informs O'Neill.
+- **The personnel:** are all accounted for and they follow the footsteps into the forest in groups of three, with a Tok'ra, Jaffa, and Tau'ri in each. After some time, **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) finds a search party dead and informs O'Neill.
 
-- **Bra'tac:** and Malek are then attacked and Bra'tac futilely tries to fight the invisible assailant. He is supposedly killed and pulled away.
+- **Bra'tac:** and Malek (Peter Stebbings) are then attacked and Bra'tac futilely tries to fight the invisible assailant. He is supposedly killed and pulled away.
 
-- Malek flees and informs O'Neill that Bra'tac is dead. However Teal'c is enraged and nearly strangles Malek to death before he is calmed down with **Jacob** (retired Air Force general and Samantha Carter's father) telling Teal'c that Bra'tac would not want Teal'c to act this with Teal'c eventually relenting.
+- Malek flees and informs O'Neill that Bra'tac is dead. However Teal'c is enraged and nearly strangles Malek to death before he is calmed down with **Jacob** (retired Air Force general and Samantha Carter's (Carmen Argenziano) (Amanda Tapping) father) telling Teal'c that Bra'tac would not want Teal'c to act this with Teal'c eventually relenting.
 
 - Malek informs the others about the invisible force; since the Tau'ri do not have any transphase eradication rods available and cannot go offworld to obtain one, they plan on using the naquadah reactor to create a high-frequency electromagnetic field that can de-cloak the enemy.
 
-- At the base, all people gather, while Malek and Carter prepare the Naquadah reactor for the field emission. All three parties defend the Stargate and speculate that the enemy is an Ashrak—an elite Goa'uld assassin.
+- At the base, all people gather, while Malek and Carter prepare the Naquadah reactor for the field emission. All three parties defend the Stargate and speculate that the enemy is an Ashrak (Dan Payne)—an elite Goa'uld assassin.
 
 - Suddenly, the Ashrak attacks, causing the defenders of the gate to blindly fire their weapons. This results in casualties through friendly fire.
 
-- The Ashrak escapes and Major Ben Pierce discovers that his GDO has been taken, further complicating matters.
+- The Ashrak escapes and Major Ben Pierce (Rob Lee) discovers that his GDO has been taken, further complicating matters.
 
 **Part 3 of 3: The Story Continues · Estimate ~49:54 to ~60:00**
 
 - Finally, the EM field is ready and the enemy is revealed. SG-1 and the gate defenders attack but without success.
 
-- While they prepare to reactivate the reactor the Ashrak attacks again and then disappears. When the field is ready again, the Ashrak prepares to attack but he is suddenly shot by a staff weapon, which turns out to be Bra'tac, who is still alive.
+- While they prepare to reactivate the reactor the Ashrak (Dan Payne) attacks again and then disappears. When the field is ready again, the Ashrak prepares to attack but he is suddenly shot by a staff weapon, which turns out to be Bra'tac (Tony Amendola), who is still alive.
 
-- He reveals that he was left for dead in the forest but his symbiote managed to sustain him. Malek then shakes hands with Bra'tac, thanking him for his heroic deeds.
+- He reveals that he was left for dead in the forest but his symbiote managed to sustain him. Malek (Peter Stebbings) then shakes hands with Bra'tac, thanking him for his heroic deeds.
 
 - **Bra'tac:** takes the Ashrak's blade and states that it did what everyone could not—it brought them together. The episode ends as Bra'tac thrusts the blade into the sand.
 
@@ -2601,27 +2601,27 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Allegiance/Tr
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~26:44**
 
-The Tau'ri Alpha Site prepares to receive several Tok'ra who have come through the Stargate fleeing an assault by Anubis' forces. The Tok'ra have suffered heavy losses; many are badly wounded or dead. One of the Tok'ra, named Malek, comments about the Jaffa on the base and indicates that tension may arise.
+The Tau'ri Alpha Site prepares to receive several Tok'ra (Jay Williams) who have come through the Stargate fleeing an assault by Anubis (David Palffy)' forces. The Tok'ra have suffered heavy losses; many are badly wounded or dead. One of the Tok'ra, named Malek (Peter Stebbings), comments about the Jaffa (Fraser Aitcheson) on the base and indicates that tension may arise.
 
 Later, the dead Tok'ra are given a funeral ceremony in which their bodies are vaporized by the unstable vortex of the Stargate. After the ceremony, a fight breaks out between a Jaffa and a Tok'ra because one of the Jaffa had apparently insulted a Tok'ra. This sets an atmosphere of animosity between the Tok'ra and the Jaffa; the Jaffa see the Tok'ra as no different from the Goa'uld, while the Tok'ra have lost most of their population at the hands of Jaffa soldiers of the Goa'uld.
 
-A time later, Major Samantha Carter discovers that someone tried to sabotage a naquadah generator to overload and potentially destroy the entire base. SG-1 informs Major General George S. Hammond on Earth and requests that no-one enter or leave the site as there may be a spy in their midst. The base is locked down, and the Tau'ri begin using the Za'tarc detector to question people, beginning with members of the Tok'ra.
+A time later, Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) discovers that someone tried to sabotage a naquadah generator to overload and potentially destroy the entire base. SG-1 informs Major General George S. Hammond (Don S. Davis) on Earth and requests that no-one enter or leave the site as there may be a spy in their midst. The base is locked down, and the Tau'ri begin using the Za'tarc detector to question people, beginning with members of the Tok'ra.
 
-Later, a Tok'ra named Ocker is found dead and all suspicions point to the Jaffa Artok, who was previously arguing with Ocker. Artok is immediately examined by the detector and when it detects that he is lying, he is detained, although his prior feelings against the Tok'ra may have influenced the detector. Ocker's autopsy reveals that the Ocker was killed quickly from behind; Bra'tac concludes that it could not have been done by a Jaffa as they confront their enemies face to face. Suddenly, Artok is found dead in his cell, perhaps killed by the same weapon. The deaths of both people serve to heighten the tension between the Jaffa and the Tok'ra.
+Later, a Tok'ra named Ocker (Kimani Ray Smith) is found dead and all suspicions point to the Jaffa Artok (Link Baker), who was previously arguing with Ocker. Artok is immediately examined by the detector and when it detects that he is lying, he is detained, although his prior feelings against the Tok'ra may have influenced the detector. Ocker's autopsy reveals that the Ocker was killed quickly from behind; Bra'tac (Tony Amendola) concludes that it could not have been done by a Jaffa as they confront their enemies face to face. Suddenly, Artok is found dead in his cell, perhaps killed by the same weapon. The deaths of both people serve to heighten the tension between the Jaffa and the Tok'ra.
 
 **Plot part 2 of 3 · Estimate ~26:44 to ~49:54**
 
-When the dead body is brought away, a trade of insults between a Jaffa and Tok'ra escalates into all of the Jaffa and the Tok'ra holding their weapons against each other. As Colonel Jack O'Neill tries to calm the situation, Bra'tac finds footprints of an unknown person leading away from the camp; this further suggests a spy is in the area. The personnel are all accounted for and they follow the footsteps into the forest in groups of three, with a Tok'ra, Jaffa, and Tau'ri in each. After some time, Teal'c finds a search party dead and informs O'Neill. Bra'tac and Malek are then attacked and Bra'tac futilely tries to fight the invisible assailant. He is supposedly killed and pulled away.
+When the dead body is brought away, a trade of insults between a Jaffa (Fraser Aitcheson) and Tok'ra (Jay Williams) escalates into all of the Jaffa and the Tok'ra holding their weapons against each other. As Colonel Jack O'Neill (Richard Dean Anderson) tries to calm the situation, Bra'tac (Tony Amendola) finds footprints of an unknown person leading away from the camp; this further suggests a spy is in the area. The personnel are all accounted for and they follow the footsteps into the forest in groups of three, with a Tok'ra, Jaffa, and Tau'ri in each. After some time, Teal'c (Christopher Judge) finds a search party dead and informs O'Neill. Bra'tac and Malek (Peter Stebbings) are then attacked and Bra'tac futilely tries to fight the invisible assailant. He is supposedly killed and pulled away.
 
 Malek flees and informs O'Neill that Bra'tac is dead. However Teal'c is enraged and nearly strangles Malek to death before he is calmed down with Jacob telling Teal'c that Bra'tac would not want Teal'c to act this with Teal'c eventually relenting.
 
 Malek informs the others about the invisible force; since the Tau'ri do not have any transphase eradication rods available and cannot go offworld to obtain one, they plan on using the naquadah reactor to create a high-frequency electromagnetic field that can de-cloak the enemy.
 
-At the base, all people gather, while Malek and Carter prepare the Naquadah reactor for the field emission. All three parties defend the Stargate and speculate that the enemy is an Ashrak—an elite Goa'uld assassin. Suddenly, the Ashrak attacks, causing the defenders of the gate to blindly fire their weapons. This results in casualties through friendly fire. The Ashrak escapes and Major Ben Pierce discovers that his GDO has been taken, further complicating matters.
+At the base, all people gather, while Malek and Carter (Carmen Argenziano) prepare the Naquadah reactor for the field emission. All three parties defend the Stargate and speculate that the enemy is an Ashrak (Dan Payne)—an elite Goa'uld assassin. Suddenly, the Ashrak attacks, causing the defenders of the gate to blindly fire their weapons. This results in casualties through friendly fire. The Ashrak escapes and Major Ben Pierce (Rob Lee) discovers that his GDO has been taken, further complicating matters.
 
 **Plot part 3 of 3 · Estimate ~49:54 to ~60:00**
 
-Finally, the EM field is ready and the enemy is revealed. SG-1 and the gate defenders attack but without success. While they prepare to reactivate the reactor the Ashrak attacks again and then disappears. When the field is ready again, the Ashrak prepares to attack but he is suddenly shot by a staff weapon, which turns out to be Bra'tac, who is still alive. He reveals that he was left for dead in the forest but his symbiote managed to sustain him. Malek then shakes hands with Bra'tac, thanking him for his heroic deeds.
+Finally, the EM field is ready and the enemy is revealed. SG-1 and the gate defenders attack but without success. While they prepare to reactivate the reactor the Ashrak (Dan Payne) attacks again and then disappears. When the field is ready again, the Ashrak prepares to attack but he is suddenly shot by a staff weapon, which turns out to be Bra'tac (Tony Amendola), who is still alive. He reveals that he was left for dead in the forest but his symbiote managed to sustain him. Malek (Peter Stebbings) then shakes hands with Bra'tac, thanking him for his heroic deeds.
 
 Bra'tac takes the Ashrak's blade and states that it did what everyone could not—it brought them together. The episode ends as Bra'tac thrusts the blade into the sand.
 
@@ -2830,7 +2830,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Cure/Transcri
 
 - **The team:** is led into the city, where they talk with the representatives of Pangar about diplomatic negotiations. The Pangarans also show them their greatest invention, Tretonin, a drug which gives them perfect health.
 
-- At the ruins with the Stargate, **Jonas Quinn** and **Teal'c** (former First Prime of Apophis) meet Zenna Valk, with whom they talk about the Stargate. In the city Colonel **Jack O'Neill** and Major **Samantha Carter** (astrophysicist and Air Force officer) continue their negotiations about the Stargate and the Tretonin; however, when they give the Pangarans ten addresses to peaceful worlds, the Pangarans instead want the addresses to visit worlds which are under **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) control.
+- At the ruins with the Stargate, **Jonas Quinn** (Corin Nemec) and **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) meet Zenna Valk (Allison Hossack), with whom they talk about the Stargate. In the city Colonel **Jack O'Neill** (Richard Dean Anderson) and Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer) continue their negotiations about the Stargate and the Tretonin; however, when they give the Pangarans ten addresses to peaceful worlds, the Pangarans instead want the addresses to visit worlds which are under **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) control.
 
 - Back at the ruins, Jonas and Teal'c are led into an underground chamber where they find out more about the Goa'uld, who once ruled the planet. Zenna also wants to tell them something about the Tretonin, but when Jonas later confronts her she doesn't want to talk.
 
@@ -2842,11 +2842,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Cure/Transcri
 
 - When SG-1 wants to know where the Pangarans got all the symbiotes, despite not knowing how to travel through the gate, they show a Goa'uld queen. They then talk about the infected man, who shows an unusual behavior for a host and so SG-1 decides to call the **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years).
 
-- **Jonas:** later talks with Zenna, who apologizes to him. In the facility two Tok'ra, Malek and Kelmaa, examine the infected man and later the queen.
+- **Jonas:** later talks with Zenna, who apologizes to him. In the facility two Tok'ra, Malek (Peter Stebbings) and Kelmaa (Gwynyth Walsh), examine the infected man and later the queen.
 
 - It turns out that the queen will die soon. However, the symbiote inside the guard has none of the knowledge that the queen is supposed to pass on.
 
-- Dr. **Janet Fraiser** later informs SG-1 that the Tretonin destroys the immune system of the user so the user becomes dependent on it. The Pangarans later tell them that they found the queen 60 years ago and because of their research they finally developed the Tretonin.
+- Dr. **Janet Fraiser** (Teryl Rothery) later informs SG-1 that the Tretonin destroys the immune system of the user so the user becomes dependent on it. The Pangarans later tell them that they found the queen 60 years ago and because of their research they finally developed the Tretonin.
 
 - However, they have no method to reverse the effects of the Tretonin. In the underground chamber, Jonas, Teal'c and Zenna do more research, where they find out that Ra once lived on the planet.
 
@@ -2864,7 +2864,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Cure/Transcri
 
 - She also knows about how to find an antidote, which will be her final act. Because of this the Pangarans apologize to her.
 
-- Later the dead Egeria is brought away and the Pangarans hope that there will be further negotiations. The episode ends with Carter dialing out.
+- Later the dead Egeria is brought away and the Pangarans hope that there will be further negotiations. The episode ends with Carter (Carmen Argenziano) dialing out.
 
 ### Original plot text
 
@@ -2872,15 +2872,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Cure/Transcri
 
 On the planet Pangar, several people stand in front of the Stargate. They talk about the visitors who will soon arrive (the leader expects an excellent and savvy negotiator) that may have more advanced technology than theirs; when the Stargate activates SG-1 comes through. The team is led into the city, where they talk with the representatives of Pangar about diplomatic negotiations. The Pangarans also show them their greatest invention, Tretonin, a drug which gives them perfect health.
 
-At the ruins with the Stargate, Jonas Quinn and Teal'c meet Zenna Valk, with whom they talk about the Stargate. In the city Colonel Jack O'Neill and Major Samantha Carter continue their negotiations about the Stargate and the Tretonin; however, when they give the Pangarans ten addresses to peaceful worlds, the Pangarans instead want the addresses to visit worlds which are under Goa'uld control. Back at the ruins, Jonas and Teal'c are led into an underground chamber where they find out more about the Goa'uld, who once ruled the planet. Zenna also wants to tell them something about the Tretonin, but when Jonas later confronts her she doesn't want to talk. Because of this Jonas sneaks into her tent and searches through some material, where he finds a map of the city.
+At the ruins with the Stargate, Jonas Quinn (Corin Nemec) and Teal'c (Christopher Judge) meet Zenna Valk (Allison Hossack), with whom they talk about the Stargate. In the city Colonel Jack O'Neill (Richard Dean Anderson) and Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) continue their negotiations about the Stargate and the Tretonin; however, when they give the Pangarans ten addresses to peaceful worlds, the Pangarans instead want the addresses to visit worlds which are under Goa'uld control. Back at the ruins, Jonas and Teal'c are led into an underground chamber where they find out more about the Goa'uld, who once ruled the planet. Zenna also wants to tell them something about the Tretonin, but when Jonas later confronts her she doesn't want to talk. Because of this Jonas sneaks into her tent and searches through some material, where he finds a map of the city.
 
 At night Jonas and Teal'c sneak into a large facility, where they find a large basin full of Goa'uld symbiotes. They are discovered, and during a fight, Jonas and a guard fall into the basin. While Jonas is rescued by Teal'c, the guard is taken by a Goa'uld. The next day, the leader of the Pangarans informs SG-1 that the symbiotes are used to produce Tretonin. When SG-1 wants to know where the Pangarans got all the symbiotes, despite not knowing how to travel through the gate, they show a Goa'uld queen. They then talk about the infected man, who shows an unusual behavior for a host and so SG-1 decides to call the Tok'ra.
 
-Jonas later talks with Zenna, who apologizes to him. In the facility two Tok'ra, Malek and Kelmaa, examine the infected man and later the queen. It turns out that the queen will die soon. However, the symbiote inside the guard has none of the knowledge that the queen is supposed to pass on. Dr. Janet Fraiser later informs SG-1 that the Tretonin destroys the immune system of the user so the user becomes dependent on it. The Pangarans later tell them that they found the queen 60 years ago and because of their research they finally developed the Tretonin. However, they have no method to reverse the effects of the Tretonin. In the underground chamber, Jonas, Teal'c and Zenna do more research, where they find out that Ra once lived on the planet. It also turns out that the queen is in fact Egeria, the mother of all Tok'ra, who was defeated by Ra and imprisoned here. They talk with their teammates about their research and then inform the Tok'ra about it. However, the Tok'ra tell SG-1 that they are not able to easily find an antidote because there is something strange about the symbiotes. When the Pangarans refuse to set Egeria free, Kelmaa shoots the guard outside Egeria's room with a Zat'nik'tels and enters. She sacrifices herself, leaving her host so that Egeria can enter her and be free. O'Neill later talks with Carter about what will happen now, when Egeria awakes. She tells them that she will die soon but she is happy about how her children have turned out.
+Jonas later talks with Zenna, who apologizes to him. In the facility two Tok'ra, Malek (Peter Stebbings) and Kelmaa (Gwynyth Walsh), examine the infected man and later the queen. It turns out that the queen will die soon. However, the symbiote inside the guard has none of the knowledge that the queen is supposed to pass on. Dr. Janet Fraiser (Teryl Rothery) later informs SG-1 that the Tretonin destroys the immune system of the user so the user becomes dependent on it. The Pangarans later tell them that they found the queen 60 years ago and because of their research they finally developed the Tretonin. However, they have no method to reverse the effects of the Tretonin. In the underground chamber, Jonas, Teal'c and Zenna do more research, where they find out that Ra once lived on the planet. It also turns out that the queen is in fact Egeria, the mother of all Tok'ra, who was defeated by Ra and imprisoned here. They talk with their teammates about their research and then inform the Tok'ra about it. However, the Tok'ra tell SG-1 that they are not able to easily find an antidote because there is something strange about the symbiotes. When the Pangarans refuse to set Egeria free, Kelmaa shoots the guard outside Egeria's room with a Zat'nik'tels and enters. She sacrifices herself, leaving her host so that Egeria can enter her and be free. O'Neill later talks with Carter about what will happen now, when Egeria awakes. She tells them that she will die soon but she is happy about how her children have turned out.
 
 **Plot part 2 of 2 · Estimate ~52:34 to ~60:00**
 
-Jonas in the meantime talks with Zenna about his people and how they built a Naquadria bomb. Egeria reveals that she passed on a flawed gene to her children so that they would stop producing Tretonin. She also knows about how to find an antidote, which will be her final act. Because of this the Pangarans apologize to her. Later the dead Egeria is brought away and the Pangarans hope that there will be further negotiations. The episode ends with Carter dialing out.
+Jonas (Corin Nemec) in the meantime talks with Zenna about his people and how they built a Naquadria bomb. Egeria reveals that she passed on a flawed gene to her children so that they would stop producing Tretonin. She also knows about how to find an antidote, which will be her final act. Because of this the Pangarans apologize to her. Later the dead Egeria is brought away and the Pangarans hope that there will be further negotiations. The episode ends with Carter (Carmen Argenziano) dialing out.
 
 ### Characters
 
@@ -3060,29 +3060,29 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Prometheus) a
 
 **Part 1 of 2: The Escape · Estimate ~0:00 to ~41:24**
 
-- While going to her car, Major Samantha Carter is stopped by a journalist named Julia Donovan, who questions her about a secret project dubbed "Prometheus." She catches Sam's attention after brandishing a sample of the metal, Trinium.
+- While going to her car, Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) is stopped by a journalist named Julia Donovan (Kendall Cross), who questions her about a secret project dubbed "Prometheus." She catches Sam's attention after brandishing a sample of the metal, Trinium.
 
 - Carter simply shrugs it off and drives away. Back at Stargate Command, she informs Major General George S.
 
-- Hammond about the incident. The general reveals their next course of action.
+- Hammond (Don S. Davis) about the incident. The general reveals their next course of action.
 
-- In the meantime, Miss Julia Donovan is contacted by Major Paul Davis, with the intention of stopping the story's release. However, she couldn't care less and reasons the story must be big if the military is trying to cover it up.
+- In the meantime, Miss Julia Donovan is contacted by Major Paul Davis (Colin Cunningham), with the intention of stopping the story's release. However, she couldn't care less and reasons the story must be big if the military is trying to cover it up.
 
 - Davis informs Hammond and partners with Carter to go confront Miss Donovan at her network. Although they are able to stop the network from distributing it, she threatens to go to a foreign network.
 
-- Her producer Al Martell then bargains to get the exclusive rights, and agrees to reveal the source of the information in exchange for allowing Donovan and a camera crew into the facility. The SGC then plans to double-cross her and destroy the video after getting the source.
+- Her producer Al Martell (George Wyner) then bargains to get the exclusive rights, and agrees to reveal the source of the information in exchange for allowing Donovan and a camera crew into the facility. The SGC then plans to double-cross her and destroy the video after getting the source.
 
 - As agreed upon, Donovan, her producer, and a camera crew are brought to a secret location in the desert. They travel in an elevator down several hundred feet and are confronted with the Prometheus, the first starship of the Air Force.
 
 - **Carter:** explains the background and technology behind the Prometheus. While Donovan and her producer are led through the ship (where they are also shown the engine room and the hyperspace engine), the camera crew stuns two guards with a Zat'nik'tel and starts to commandeer the ship.
 
-- Unaware of the camera crew's duplicity, Carter is unable to contact the bridge and goes to check the situation while Jonas Quinn watches the two reporters. Carter is then attacked by two of the camera crew but is able to escape to a storage room on deck 7, which is then sealed by the intruders.
+- Unaware of the camera crew's duplicity, Carter is unable to contact the bridge and goes to check the situation while Jonas Quinn (Corin Nemec) watches the two reporters. Carter is then attacked by two of the camera crew but is able to escape to a storage room on deck 7, which is then sealed by the intruders.
 
 - In the meantime, Jonas wants to retake control of the ship, doing anything he can to slow them down, but he and the journalists are stopped by the intruders. The producer reveals himself as an agent working with the camera crew and helps them gain a firm foothold in the ship.
 
 - **The rogue camera crew:** activates the hyperdrive engines, and Jonas determines they're attempting to overload them in order to create an explosion.
 
-- Outside the hangar, Major Davis informs a furious Colonel Jack O'Neill about the situation, when they are contacted by the hijackers. They demand the release and delivery of Frank Simmons and Adrian Conrad.
+- Outside the hangar, Major Davis informs a furious Colonel Jack O'Neill (Richard Dean Anderson) about the situation, when they are contacted by the hijackers. They demand the release and delivery of Frank Simmons (John de Lancie) and Adria (Morena Baccarin)n Conrad (Bill Marchant).
 
 - While events transpire outside the ship, Carter is able to contact the outside by modifying some equipment found in the room she's sealed in to create a radio, and devises a plan to sever control of the sub-light engines. Inside the ship, the hijackers threaten to kill their hostages if Jonas doesn't fix the settings vital to hyper drive functions that he modified in his attempts to slow them down.
 
@@ -3090,15 +3090,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Prometheus) a
 
 - As promised, Adrian Conrad (still controlled by a **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords)) and Simmons appear and are brought aboard Prometheus. Simmons takes the bridge and they start the ship, while Carter, after a quite a while, is able to free herself from the storage room using a plasma cutter to cut through a bulkhead.
 
-- O'Neill and Teal'c plan to get to the ship themselves in a Death Glider.
+- O'Neill and Teal'c (Christopher Judge) plan to get to the ship themselves in a Death Glider.
 
 **Part 2 of 2: Arrival · Estimate ~41:24 to ~60:00**
 
-- When the Prometheus has left Earth, Simmons informs the hostages about what will happen now. Carter is finally able to sever the connection to the control relay for the sub-light engines but is then confronted by three of the hijackers, who are quickly immobilized by O'Neill and Teal'c.
+- When the Prometheus has left Earth, Simmons (John de Lancie) informs the hostages about what will happen now. Carter (Carmen Argenziano) is finally able to sever the connection to the control relay for the sub-light engines but is then confronted by three of the hijackers, who are quickly immobilized by O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge).
 
 - It's too late as they are unable to stop the ship from entering hyperspace. On the bridge, the Goa'uld attacks the female hijacker, knocking her into a bulkhead.
 
-- Simmons and the Goa'uld struggle and Simmons manages to shoot Conrad several times, killing the host. The Gou'ald then transfers to Simmons.
+- Simmons and the Goa'uld struggle and Simmons manages to shoot Conrad (Bill Marchant) several times, killing the host. The Gou'ald then transfers to Simmons.
 
 - O'Neill, Carter and Teal'c arrive at the bridge and find Conrad dead and Simmons missing. They revive the female hijacker, who tells them the hostages are in the supply room on Level 4.
 
@@ -3116,21 +3116,21 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Prometheus) a
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~41:24**
 
-While going to her car, Major Samantha Carter is stopped by a journalist named Julia Donovan, who questions her about a secret project dubbed "Prometheus." She catches Sam's attention after brandishing a sample of the metal, Trinium. Carter simply shrugs it off and drives away. Back at Stargate Command, she informs Major General George S. Hammond about the incident. The general reveals their next course of action.
+While going to her car, Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) is stopped by a journalist named Julia Donovan (Kendall Cross), who questions her about a secret project dubbed "Prometheus." She catches Sam's attention after brandishing a sample of the metal, Trinium. Carter simply shrugs it off and drives away. Back at Stargate Command, she informs Major General George S. Hammond (Don S. Davis) about the incident. The general reveals their next course of action.
 
-In the meantime, Miss Julia Donovan is contacted by Major Paul Davis, with the intention of stopping the story's release. However, she couldn't care less and reasons the story must be big if the military is trying to cover it up. Davis informs Hammond and partners with Carter to go confront Miss Donovan at her network. Although they are able to stop the network from distributing it, she threatens to go to a foreign network. Her producer Al Martell then bargains to get the exclusive rights, and agrees to reveal the source of the information in exchange for allowing Donovan and a camera crew into the facility. The SGC then plans to double-cross her and destroy the video after getting the source.
+In the meantime, Miss Julia Donovan is contacted by Major Paul Davis (Colin Cunningham), with the intention of stopping the story's release. However, she couldn't care less and reasons the story must be big if the military is trying to cover it up. Davis informs Hammond and partners with Carter to go confront Miss Donovan at her network. Although they are able to stop the network from distributing it, she threatens to go to a foreign network. Her producer Al Martell (George Wyner) then bargains to get the exclusive rights, and agrees to reveal the source of the information in exchange for allowing Donovan and a camera crew into the facility. The SGC then plans to double-cross her and destroy the video after getting the source.
 
-As agreed upon, Donovan, her producer, and a camera crew are brought to a secret location in the desert. They travel in an elevator down several hundred feet and are confronted with the Prometheus, the first starship of the Air Force. Carter explains the background and technology behind the Prometheus. While Donovan and her producer are led through the ship (where they are also shown the engine room and the hyperspace engine), the camera crew stuns two guards with a Zat'nik'tel and starts to commandeer the ship. Unaware of the camera crew's duplicity, Carter is unable to contact the bridge and goes to check the situation while Jonas Quinn watches the two reporters. Carter is then attacked by two of the camera crew but is able to escape to a storage room on deck 7, which is then sealed by the intruders. In the meantime, Jonas wants to retake control of the ship, doing anything he can to slow them down, but he and the journalists are stopped by the intruders. The producer reveals himself as an agent working with the camera crew and helps them gain a firm foothold in the ship. The rogue camera crew activates the hyperdrive engines, and Jonas determines they're attempting to overload them in order to create an explosion.
+As agreed upon, Donovan, her producer, and a camera crew are brought to a secret location in the desert. They travel in an elevator down several hundred feet and are confronted with the Prometheus, the first starship of the Air Force. Carter explains the background and technology behind the Prometheus. While Donovan and her producer are led through the ship (where they are also shown the engine room and the hyperspace engine), the camera crew stuns two guards with a Zat'nik'tel and starts to commandeer the ship. Unaware of the camera crew's duplicity, Carter is unable to contact the bridge and goes to check the situation while Jonas Quinn (Corin Nemec) watches the two reporters. Carter is then attacked by two of the camera crew but is able to escape to a storage room on deck 7, which is then sealed by the intruders. In the meantime, Jonas wants to retake control of the ship, doing anything he can to slow them down, but he and the journalists are stopped by the intruders. The producer reveals himself as an agent working with the camera crew and helps them gain a firm foothold in the ship. The rogue camera crew activates the hyperdrive engines, and Jonas determines they're attempting to overload them in order to create an explosion.
 
-Outside the hangar, Major Davis informs a furious Colonel Jack O'Neill about the situation, when they are contacted by the hijackers. They demand the release and delivery of Frank Simmons and Adrian Conrad. While events transpire outside the ship, Carter is able to contact the outside by modifying some equipment found in the room she's sealed in to create a radio, and devises a plan to sever control of the sub-light engines. Inside the ship, the hijackers threaten to kill their hostages if Jonas doesn't fix the settings vital to hyper drive functions that he modified in his attempts to slow them down. The producer protests the hijackers' callous nature and is swiftly killed. Jonas, to spare further loss of life, submits to their demands. As promised, Adrian Conrad (still controlled by a Goa'uld) and Simmons appear and are brought aboard Prometheus. Simmons takes the bridge and they start the ship, while Carter, after a quite a while, is able to free herself from the storage room using a plasma cutter to cut through a bulkhead. O'Neill and Teal'c plan to get to the ship themselves in a Death Glider.
+Outside the hangar, Major Davis informs a furious Colonel Jack O'Neill (Richard Dean Anderson) about the situation, when they are contacted by the hijackers. They demand the release and delivery of Frank Simmons (John de Lancie) and Adria (Morena Baccarin)n Conrad (Bill Marchant). While events transpire outside the ship, Carter is able to contact the outside by modifying some equipment found in the room she's sealed in to create a radio, and devises a plan to sever control of the sub-light engines. Inside the ship, the hijackers threaten to kill their hostages if Jonas doesn't fix the settings vital to hyper drive functions that he modified in his attempts to slow them down. The producer protests the hijackers' callous nature and is swiftly killed. Jonas, to spare further loss of life, submits to their demands. As promised, Adrian Conrad (still controlled by a Goa'uld) and Simmons appear and are brought aboard Prometheus. Simmons takes the bridge and they start the ship, while Carter, after a quite a while, is able to free herself from the storage room using a plasma cutter to cut through a bulkhead. O'Neill and Teal'c (Christopher Judge) plan to get to the ship themselves in a Death Glider.
 
 **Plot part 2 of 2 · Estimate ~41:24 to ~60:00**
 
-When the Prometheus has left Earth, Simmons informs the hostages about what will happen now. Carter is finally able to sever the connection to the control relay for the sub-light engines but is then confronted by three of the hijackers, who are quickly immobilized by O'Neill and Teal'c. It's too late as they are unable to stop the ship from entering hyperspace. On the bridge, the Goa'uld attacks the female hijacker, knocking her into a bulkhead. Simmons and the Goa'uld struggle and Simmons manages to shoot Conrad several times, killing the host. The Gou'ald then transfers to Simmons.
+When the Prometheus has left Earth, Simmons (John de Lancie) informs the hostages about what will happen now. Carter (Carmen Argenziano) is finally able to sever the connection to the control relay for the sub-light engines but is then confronted by three of the hijackers, who are quickly immobilized by O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge). It's too late as they are unable to stop the ship from entering hyperspace. On the bridge, the Goa'uld attacks the female hijacker, knocking her into a bulkhead. Simmons and the Goa'uld struggle and Simmons manages to shoot Conrad (Bill Marchant) several times, killing the host. The Gou'ald then transfers to Simmons.
 
 O'Neill, Carter and Teal'c arrive at the bridge and find Conrad dead and Simmons missing. They revive the female hijacker, who tells them the hostages are in the supply room on Level 4. Carter stays on the bridge while O'Neill and Teal'c go to free the hostages. While they are working on the door, Simmons, now controlled by the Gou'ald, attacks them. O'Neill succeeds in opening an emergency airlock that blows Simmons into the vacuum of space.
 
-Afterwards, SG-1 interviews the female hijacker, who divulges their original plan, to search for a cache of advanced Gou'ald weaponry. However, the instability of the hyperdrive has sent them off course and the group appears to be lost somewhere in space with no way to get home when an Asgard ship appears. Thor beams onto the bridge. He explains that the Asgard have been monitoring all hyperspace activity around Earth and tracked them and pleads for their help … to defeat the Replicators who have overrun the Asgard homeworld.
+Afterwards, SG-1 interviews the female hijacker, who divulges their original plan, to search for a cache of advanced Gou'ald weaponry. However, the instability of the hyperdrive has sent them off course and the group appears to be lost somewhere in space with no way to get home when an Asgard ship appears. Thor (Michael Shanks) beams onto the bridge. He explains that the Asgard have been monitoring all hyperspace activity around Earth and tracked them and pleads for their help … to defeat the Replicators who have overrun the Asgard homeworld.
 
 TO BE CONTINUED...
 
@@ -3308,11 +3308,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Unnatural_Sel
 
 - They then tried trapping them using a time dilation device, in a sphere encompassing the entire planet, but their plan ultimately failed. If they are allowed to escape, they will conquer the Asgard and most likely be drawn to the Milky Way and Earth's raw materials.
 
-- Now he wants SG-1 to solve this problem but Colonel Jack O'Neill is by no means interested in this operation. Thor brings them back to Earth, where he beams up supplies from Stargate Command and transports extraneous passengers off the Prometheus, except SG-1, to the planet.
+- Now he wants SG-1 to solve this problem but Colonel Jack O'Neill (Richard Dean Anderson) is by no means interested in this operation. Thor (Michael Shanks) brings them back to Earth, where he beams up supplies from Stargate Command and transports extraneous passengers off the Prometheus, except SG-1, to the planet.
 
-- **Jack:** later uses a holographic communicator to contact Major General George S. Hammond and briefs him about the situation.
+- **Jack:** later uses a holographic communicator to contact Major General George S. Hammond (Don S. Davis) and briefs him about the situation.
 
-- Afterward, he talks with Major Samantha Carter about the Asgard plan and then goes to the cargo bay to eat something, where he meets Jonas Quinn and Teal'c. They talk about the Replicator threat then feel themselves losing speed.
+- Afterward, he talks with Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) about the Asgard plan and then goes to the cargo bay to eat something, where he meets Jonas Quinn (Corin Nemec) and Teal'c (Christopher Judge). They talk about the Replicator threat then feel themselves losing speed.
 
 - **Thor:** tells them that they have reached their target but the time-dilation device has long since been changed so that time now passes faster within the field ("by a factor of ten squared," as Thor explains). Thor wishes them luck and departs.
 
@@ -3338,13 +3338,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Unnatural_Sel
 
 **Part 2 of 3: The Plan · Estimate ~32:07 to ~59:05**
 
-- However, when they go to execute this plan, they meet one of the human-form replicators, who calls himself Fifth. He carried each of the humans back to the ship, so they would be more comfortable.
+- However, when they go to execute this plan, they meet one of the human-form replicators, who calls himself Fifth (G. Patrick Currie). He carried each of the humans back to the ship, so they would be more comfortable.
 
 - **Fifth:** tells them that they are invited for meal with the other human-form replicators. He also says exploding the ship would only feed energy to the replicators.
 
-- **Fifth:** leaves, and Carter suggests they try to find out as much as they can about the evolved replicators and try to report back to Thor.
+- **Fifth:** leaves, and Carter (Carmen Argenziano) suggests they try to find out as much as they can about the evolved replicators and try to report back to Thor (Michael Shanks).
 
-- **SG-1:** returns to the building and First tells them about their history and construction. First explains that, instead of the larger replicator blocks, they consist of microscopic cell units. They modeled themselves on the form of their creator, Reese. There are currently six of the human form replicators.
+- **SG-1:** returns to the building and First (Ian Buchanan) tells them about their history and construction. First explains that, instead of the larger replicator blocks, they consist of microscopic cell units. They modeled themselves on the form of their creator, Reese. There are currently six of the human form replicators.
 
 - **First:** also tells them that it was he who deactivated the time-dilation device and reprogrammed it. They converse about Reese and the error that embedded in her systems.
 
@@ -3356,9 +3356,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Unnatural_Sel
 
 - He says the other replicators will destroy him if he tries to help them. She says if he will help her repair the time dilation device, the replicators will be frozen in time and Fifth can come with them.
 
-- **SG-1:** awakens again with Fifth telling them that he has reconfigured the device. While Jonas and Teal'c return to the ship, Carter programs the device.
+- **SG-1:** awakens again with Fifth telling them that he has reconfigured the device. While Jonas and Teal'c (Christopher Judge) return to the ship, Carter programs the device.
 
-- However, she is secretly ordered by O'Neill to set the time on three minutes instead of the predetermined five, which they originally told Fifth to be the setting. SG-1 starts toward the ship after telling Fifth to head there himself shortly after three minutes.
+- However, she is secretly ordered by O'Neill (Richard Dean Anderson) to set the time on three minutes instead of the predetermined five, which they originally told Fifth to be the setting. SG-1 starts toward the ship after telling Fifth to head there himself shortly after three minutes.
 
 - **First suddenly appears and:** tells Fifth that SG-1 has lied to him but Fifth is adamant in his convictions about SG-1's honorability. He looks at the timer and is shocked to find that it's nearly to zero.
 
@@ -3370,15 +3370,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Unnatural_Sel
 
 **Back on Hala**
 
-- Back on Hala, Fifth and the other Human-Form Replicators stand there, trapped in the device.
+- Back on Hala, Fifth (G. Patrick Currie) and the other Human-Form Replicators stand there, trapped in the device.
 
 ### Original plot text
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~32:07**
 
-Thor, who has rescued SG-1, informs them that he needs their help to defeat the Replicators and because the Prometheus isn't very advanced (compared to Asgard standards), they could fly unchallenged into Replicator-controlled territory. In addition, he informs them that the Asgard were able to call all Replicators back to one point, their first colony world, Hala, by using a signal found in the android Reese. They then tried trapping them using a time dilation device, in a sphere encompassing the entire planet, but their plan ultimately failed. If they are allowed to escape, they will conquer the Asgard and most likely be drawn to the Milky Way and Earth's raw materials. Now he wants SG-1 to solve this problem but Colonel Jack O'Neill is by no means interested in this operation. Thor brings them back to Earth, where he beams up supplies from Stargate Command and transports extraneous passengers off the Prometheus, except SG-1, to the planet.
+Thor (Michael Shanks), who has rescued SG-1, informs them that he needs their help to defeat the Replicators and because the Prometheus isn't very advanced (compared to Asgard standards), they could fly unchallenged into Replicator-controlled territory. In addition, he informs them that the Asgard were able to call all Replicators back to one point, their first colony world, Hala, by using a signal found in the android Reese. They then tried trapping them using a time dilation device, in a sphere encompassing the entire planet, but their plan ultimately failed. If they are allowed to escape, they will conquer the Asgard and most likely be drawn to the Milky Way and Earth's raw materials. Now he wants SG-1 to solve this problem but Colonel Jack O'Neill (Richard Dean Anderson) is by no means interested in this operation. Thor brings them back to Earth, where he beams up supplies from Stargate Command and transports extraneous passengers off the Prometheus, except SG-1, to the planet.
 
-Jack later uses a holographic communicator to contact Major General George S. Hammond and briefs him about the situation. Afterward, he talks with Major Samantha Carter about the Asgard plan and then goes to the cargo bay to eat something, where he meets Jonas Quinn and Teal'c. They talk about the Replicator threat then feel themselves losing speed. Thor tells them that they have reached their target but the time-dilation device has long since been changed so that time now passes faster within the field ("by a factor of ten squared," as Thor explains). Thor wishes them luck and departs.
+Jack later uses a holographic communicator to contact Major General George S. Hammond (Don S. Davis) and briefs him about the situation. Afterward, he talks with Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) about the Asgard plan and then goes to the cargo bay to eat something, where he meets Jonas Quinn (Corin Nemec) and Teal'c (Christopher Judge). They talk about the Replicator threat then feel themselves losing speed. Thor tells them that they have reached their target but the time-dilation device has long since been changed so that time now passes faster within the field ("by a factor of ten squared," as Thor explains). Thor wishes them luck and departs.
 
 SG-1 flies near Hala, is scanned by a Replicator-controlled vessel, and enters the atmosphere of the planet. They land on a large surface with only one construction, the one spot on the planet that breaks the smooth terrain. As SG-1 steps outside, it turns out that the whole ground consists of Replicator blocks. They enter the nearby building and find the time-dilation device, when suddenly a man appears. Then, four more human-like persons appear and an older man demands that Carter stop her work on the device. The groups reveal that they are in fact replicators. Upon hearing this, SG-1 opens fire on them—–with no success. Suddenly, several bug-like replicators appear and surround the team, so they are forced to disarm. The leader of the five human-form replicators offers O'Neill his hand but when O'Neill takes it, the man seemingly pushes his hand into O'Neill's head and Jack finds himself in the Gate room where the man appears. The replicator tells him that they are in O'Neill's unconscious mind. Eerily, the replicator starts to read O'Neill's mind, including his Iris Deactivation Code. The two go through an imaginary Stargate. The replicator leader tells O'Neill they will go on a journey "to every place you've ever been."
 
@@ -3386,17 +3386,17 @@ SG-1 wakes up, finding themselves back on the Prometheus. It turns out they have
 
 **Plot part 2 of 3 · Estimate ~32:07 to ~59:05**
 
-However, when they go to execute this plan, they meet one of the human-form replicators, who calls himself Fifth. He carried each of the humans back to the ship, so they would be more comfortable. Fifth tells them that they are invited for meal with the other human-form replicators. He also says exploding the ship would only feed energy to the replicators. Fifth leaves, and Carter suggests they try to find out as much as they can about the evolved replicators and try to report back to Thor.
+However, when they go to execute this plan, they meet one of the human-form replicators, who calls himself Fifth (G. Patrick Currie). He carried each of the humans back to the ship, so they would be more comfortable. Fifth tells them that they are invited for meal with the other human-form replicators. He also says exploding the ship would only feed energy to the replicators. Fifth leaves, and Carter (Carmen Argenziano) suggests they try to find out as much as they can about the evolved replicators and try to report back to Thor (Michael Shanks).
 
-SG-1 returns to the building and First tells them about their history and construction. First explains that, instead of the larger replicator blocks, they consist of microscopic cell units. They modeled themselves on the form of their creator, Reese. There are currently six of the human form replicators.
+SG-1 returns to the building and First (Ian Buchanan) tells them about their history and construction. First explains that, instead of the larger replicator blocks, they consist of microscopic cell units. They modeled themselves on the form of their creator, Reese. There are currently six of the human form replicators.
 
 First also tells them that it was he who deactivated the time-dilation device and reprogrammed it. They converse about Reese and the error that embedded in her systems. He says their purpose is still to increase their number. First, with a condescending attitude about him, reveals that they attempted to correct the error that Reese had in Fifth, yet First says Fifth is weak. First says they intend to explore SG 1's minds over and over until they have learned everything they can. Fifth is ordered to enter one of the human minds and Carter agrees to do it. However, instead Fifth brings Carter into his own unconscious mind so that he can communicate secretly with her. Carter says Fifth is more like humans than replicators. He says the other replicators will destroy him if he tries to help them. She says if he will help her repair the time dilation device, the replicators will be frozen in time and Fifth can come with them.
 
-SG-1 awakens again with Fifth telling them that he has reconfigured the device. While Jonas and Teal'c return to the ship, Carter programs the device. However, she is secretly ordered by O'Neill to set the time on three minutes instead of the predetermined five, which they originally told Fifth to be the setting. SG-1 starts toward the ship after telling Fifth to head there himself shortly after three minutes. First suddenly appears and tells Fifth that SG-1 has lied to him but Fifth is adamant in his convictions about SG-1's honorability. He looks at the timer and is shocked to find that it's nearly to zero. Just as it activates, SG-1 leaves the planet. However, both Jonas and Carter feel bad that they used Fifth's "humanity against him." O'Neill insists that Fifth was not human and tells the team they did the right thing.
+SG-1 awakens again with Fifth telling them that he has reconfigured the device. While Jonas and Teal'c (Christopher Judge) return to the ship, Carter programs the device. However, she is secretly ordered by O'Neill (Richard Dean Anderson) to set the time on three minutes instead of the predetermined five, which they originally told Fifth to be the setting. SG-1 starts toward the ship after telling Fifth to head there himself shortly after three minutes. First suddenly appears and tells Fifth that SG-1 has lied to him but Fifth is adamant in his convictions about SG-1's honorability. He looks at the timer and is shocked to find that it's nearly to zero. Just as it activates, SG-1 leaves the planet. However, both Jonas and Carter feel bad that they used Fifth's "humanity against him." O'Neill insists that Fifth was not human and tells the team they did the right thing.
 
 **Plot part 3 of 3 · Estimate ~59:05 to ~60:00**
 
-Back on Hala, Fifth and the other Human-Form Replicators stand there, trapped in the device.
+Back on Hala, Fifth (G. Patrick Currie) and the other Human-Form Replicators stand there, trapped in the device.
 
 ### Characters
 
@@ -3572,15 +3572,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Sight_Unseen/
 
 **Part 1 of 2: Visions and Dreams · Estimate ~0:00 to ~34:26**
 
-- **SG-1:** comes back to Stargate Command with a strange device which was built by the **Ancients** (The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence). While they talk about the device, **Jonas Quinn** suddenly sees a large, flying, insect-like being, which seems to fly through the wall.
+- **SG-1:** comes back to Stargate Command with a strange device which was built by the **Ancients** (The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence). While they talk about the device, **Jonas Quinn** (Corin Nemec) suddenly sees a large, flying, insect-like being, which seems to fly through the wall.
 
 - However, no one else witnessed the being. Nevertheless, Major General **George** S.
 
 - **Hammond:** orders the lock down of the base. The searches turn up nothing, so Jonas' comrades think he might be having hallucinations.
 
-- While Colonel **Jack O'Neill** leaves the base to go fishing, Major **Samantha Carter** (astrophysicist and Air Force officer) and Jonas examine the device. During their research, Jonas again sees a large insect and is immediately examined by Dr. **Janet Fraiser**. Nothing unusual is found in the scans, but nevertheless, Hammond removes Jonas from active duty.
+- While Colonel **Jack O'Neill** (Richard Dean Anderson) leaves the base to go fishing, Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer) and Jonas examine the device. During their research, Jonas again sees a large insect and is immediately examined by Dr. **Janet Fraiser** (Teryl Rothery). Nothing unusual is found in the scans, but nevertheless, Hammond (Don S. Davis) removes Jonas from active duty.
 
-- While talking with **Teal'c** (former First Prime of Apophis), Jonas sees another large insect, however, this time Teal'c sees it too. Outside the base, O'Neill, while filling his car at a local gas station, sees an insect himself, pulls a gun, and shoots at it, much to the shock of the owner of the gas station.
+- While talking with **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)), Jonas sees another large insect, however, this time Teal'c sees it too. Outside the base, O'Neill, while filling his car at a local gas station, sees an insect himself, pulls a gun, and shoots at it, much to the shock of the owner of the gas station.
 
 - **O'Neill:** calls Hammond to report the incident, only to learn several people in the base have begun to see the creatures themselves. In the SGC, Jonas and Carter again study the Ancient device and discover that it allows people to see entities from another dimension, or as Carter calls it, an "interdimensional bleed-through" effect.
 
@@ -3596,13 +3596,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Sight_Unseen/
 
 **Part 2 of 2: Arrival · Estimate ~34:26 to ~60:00**
 
-- For a third time, Jonas and Carter inspect the device and deduce that they have to rearrange the device's control crystals to produce the desired "antidote." Meanwhile, the owner of the gas station, who O'Neill visited earlier, disbelieves the cover story and runs away.
+- For a third time, Jonas (Corin Nemec) and Carter (Carmen Argenziano) inspect the device and deduce that they have to rearrange the device's control crystals to produce the desired "antidote." Meanwhile, the owner of the gas station, who O'Neill (Richard Dean Anderson) visited earlier, disbelieves the cover story and runs away.
 
 - **O'Neill:** pauses before pursuing the man, as a car crashes into a sign due to the driver seeing an inter dimensional bug on his windshield.
 
 **Back at SGC**
 
-- Back at SGC, Carter and Jonas finally discover the correct crystal arrangement and begin to pass on the “cure” from person to person. However, the owner of the gas station, named Vernon Sharpe, eludes authorities and hitchhikes to the airport.
+- Back at SGC, Carter and Jonas finally discover the correct crystal arrangement and begin to pass on the “cure” from person to person. However, the owner of the gas station, named Vernon Sharpe (Jody Racicot), eludes authorities and hitchhikes to the airport.
 
 - Meanwhile, Carter and Jonas find out more about Vernon through his grandmother to narrow down where Vernon might be. She reveals that Vernon doubts the cover-story because of his prior experience in the Gulf War, where he believed the military experimented on the troops with toxic chemicals.
 
@@ -3618,19 +3618,19 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Sight_Unseen/
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~34:26**
 
-SG-1 comes back to Stargate Command with a strange device which was built by the Ancients. While they talk about the device, Jonas Quinn suddenly sees a large, flying, insect-like being, which seems to fly through the wall. However, no one else witnessed the being. Nevertheless, Major General George S. Hammond orders the lock down of the base. The searches turn up nothing, so Jonas' comrades think he might be having hallucinations.
+SG-1 comes back to Stargate Command with a strange device which was built by the Ancients. While they talk about the device, Jonas Quinn (Corin Nemec) suddenly sees a large, flying, insect-like being, which seems to fly through the wall. However, no one else witnessed the being. Nevertheless, Major General George S. Hammond (Don S. Davis) orders the lock down of the base. The searches turn up nothing, so Jonas' comrades think he might be having hallucinations.
 
-While Colonel Jack O'Neill leaves the base to go fishing, Major Samantha Carter and Jonas examine the device. During their research, Jonas again sees a large insect and is immediately examined by Dr. Janet Fraiser. Nothing unusual is found in the scans, but nevertheless, Hammond removes Jonas from active duty.
+While Colonel Jack O'Neill (Richard Dean Anderson) leaves the base to go fishing, Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) and Jonas examine the device. During their research, Jonas again sees a large insect and is immediately examined by Dr. Janet Fraiser (Teryl Rothery). Nothing unusual is found in the scans, but nevertheless, Hammond removes Jonas from active duty.
 
-While talking with Teal'c, Jonas sees another large insect, however, this time Teal'c sees it too. Outside the base, O'Neill, while filling his car at a local gas station, sees an insect himself, pulls a gun, and shoots at it, much to the shock of the owner of the gas station. O'Neill calls Hammond to report the incident, only to learn several people in the base have begun to see the creatures themselves. In the SGC, Jonas and Carter again study the Ancient device and discover that it allows people to see entities from another dimension, or as Carter calls it, an "interdimensional bleed-through" effect. However, they are unable to ascertain how the machine affects people in this way, so they deactivate it by removing the power core, thus hoping to stop its effect.
+While talking with Teal'c (Christopher Judge), Jonas sees another large insect, however, this time Teal'c sees it too. Outside the base, O'Neill, while filling his car at a local gas station, sees an insect himself, pulls a gun, and shoots at it, much to the shock of the owner of the gas station. O'Neill calls Hammond to report the incident, only to learn several people in the base have begun to see the creatures themselves. In the SGC, Jonas and Carter again study the Ancient device and discover that it allows people to see entities from another dimension, or as Carter calls it, an "interdimensional bleed-through" effect. However, they are unable to ascertain how the machine affects people in this way, so they deactivate it by removing the power core, thus hoping to stop its effect.
 
 Later, Jonas and Carter talk with Teal'c in the mess hall when a woman suddenly screams (it is assumed she saw one of the insects). Because of this, SG-1 (without O'Neill) brings the device back to its home planet. The insects continue to appear, so SG-1 takes it back to Earth again. They conclude that the device not only attracts the insects, but allows people to see the bugs by imparting a slight electrical charge which can then be passed from person to person. Hammond has Colorado Springs quarantined to limit the device's effect. Several military personnel are stationed in the nearby area, using the cover story of a chemical spill that can cause hallucinogenic side effects.
 
 **Plot part 2 of 2 · Estimate ~34:26 to ~60:00**
 
-For a third time, Jonas and Carter inspect the device and deduce that they have to rearrange the device's control crystals to produce the desired "antidote." Meanwhile, the owner of the gas station, who O'Neill visited earlier, disbelieves the cover story and runs away. O'Neill pauses before pursuing the man, as a car crashes into a sign due to the driver seeing an inter dimensional bug on his windshield.
+For a third time, Jonas (Corin Nemec) and Carter (Carmen Argenziano) inspect the device and deduce that they have to rearrange the device's control crystals to produce the desired "antidote." Meanwhile, the owner of the gas station, who O'Neill (Richard Dean Anderson) visited earlier, disbelieves the cover story and runs away. O'Neill pauses before pursuing the man, as a car crashes into a sign due to the driver seeing an inter dimensional bug on his windshield.
 
-Back at SGC, Carter and Jonas finally discover the correct crystal arrangement and begin to pass on the “cure” from person to person. However, the owner of the gas station, named Vernon Sharpe, eludes authorities and hitchhikes to the airport. Meanwhile, Carter and Jonas find out more about Vernon through his grandmother to narrow down where Vernon might be. She reveals that Vernon doubts the cover-story because of his prior experience in the Gulf War, where he believed the military experimented on the troops with toxic chemicals.
+Back at SGC, Carter and Jonas finally discover the correct crystal arrangement and begin to pass on the “cure” from person to person. However, the owner of the gas station, named Vernon Sharpe (Jody Racicot), eludes authorities and hitchhikes to the airport. Meanwhile, Carter and Jonas find out more about Vernon through his grandmother to narrow down where Vernon might be. She reveals that Vernon doubts the cover-story because of his prior experience in the Gulf War, where he believed the military experimented on the troops with toxic chemicals.
 
 Vernon arrives at the airport and unsuccessfully tries to board a plane before the military cancels all flights and shuts down the airport. O'Neill drives to the airport in pursuit. Vernon, now scared out of his wits, hides himself in a nearby hangar. O'Neill locates Vernon and shares deeply his personal concern for how badly the Gulf War Veterans have been denied help to recover from "seeing bugs" and other anomalies. When O'Neill touched him on the shoulder, it represented the first time a Gulf war Vet was "validated" for their suffering. O'Neill went on to explain about the bugs (the beings are aliens from the planet Melmac). Vernon agrees to keep quiet and O'Neill cures him of the device's effects.
 
@@ -3822,7 +3822,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Stargate_SG-1
 
 **Part 1 of 3: Back at the SGC · Estimate ~0:00 to ~31:30**
 
-- As Senator **Robert Kinsey** (the Stargate program's most persistent political enemy) is leaving a building a sniper prepares a rifle. Before the Senator is able to enter his car, he is shot in the heart by the sniper, much to the shock of the crowd. Suddenly Colonel **Jack O'Neill** leaves a building.
+- As Senator **Robert Kinsey** (Ronny Cox) (the Stargate program's most persistent political enemy) is leaving a building a sniper prepares a rifle. Before the Senator is able to enter his car, he is shot in the heart by the sniper, much to the shock of the crowd. Suddenly Colonel **Jack O'Neill** (Richard Dean Anderson) leaves a building.
 
 **Back at Stargate Command**
 
@@ -3830,17 +3830,17 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Stargate_SG-1
 
 - **Hammond:** enters. He tells O'Neill that he is under arrest for the murder of Kinsey.
 
-- **The remaining members of SG-1:** are informed by Major Paul Davis about the facts: a live video feed of O'Neill, and a gun that was dumped in O'Neill's cabin's lake. The other members of SG-1 do not want to believe that the murderer was O'Neill.
+- **The remaining members of SG-1:** are informed by Major Paul Davis (Colin Cunningham) about the facts: a live video feed of O'Neill, and a gun that was dumped in O'Neill's cabin's lake. The other members of SG-1 do not want to believe that the murderer was O'Neill.
 
-- General Hammond relieves them of off-world duties and reassigns them to find out what really happened.
+- General Hammond (Don S. Davis) relieves them of off-world duties and reassigns them to find out what really happened.
 
-- **Jonas Quinn:** and **Teal'c** (former First Prime of Apophis) visit O'Neill in prison and question him about where he was. Afterward they talk about the time when aliens infiltrated SGC by using devices which allow them to impersonate another person.
+- **Jonas Quinn:** and **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) visit O'Neill in prison and question him about where he was. Afterward they talk about the time when aliens infiltrated SGC by using devices which allow them to impersonate another person.
 
-- They go to Area 51 to look for the devices; all twelve devices have been replaced by non-functioning duplicates. Some time later Major **Samantha Carter** (astrophysicist and Air Force officer) visits Agent Malcolm Barrett at the NID headquarters and talks with him about the situation.
+- They go to Area 51 to look for the devices; all twelve devices have been replaced by non-functioning duplicates. Some time later Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer) visits Agent Malcolm Barrett (Peter Flemming) at the NID headquarters and talks with him about the situation.
 
 - **Since his office:** is bugged, he hands her a note that asks her to meet him later in a nearby park ("STANTON PARK 3PM"). At Stanton Park, Barrett tells Carter that he was ordered by the White House to find out who belongs to the shadow organization inside the NID and that Kinsey was helping him.
 
-- At the SGC, Jonas and Teal'c find out that one of the scientists named Dr. Brent Langham, who was working with the Mimetic imaging devices, was supposedly killed in a car accident but it appears that he faked his death. They find out that Langham took a new identity.
+- At the SGC, Jonas (Corin Nemec) and Teal'c find out that one of the scientists named Dr. Brent Langham (Peter Kelamis), who was working with the Mimetic imaging devices, was supposedly killed in a car accident but it appears that he faked his death. They find out that Langham took a new identity.
 
 - **Jonas:** and Teal'c visit his new home. Langham disguises himself but Jonas and Teal'c realize he is in disguise.
 
@@ -3850,11 +3850,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Stargate_SG-1
 
 **Part 2 of 3: Captured · Estimate ~31:30 to ~56:09**
 
-- and Samantha Carter escaping the explosion. Major Carter and Agent Barrett visit Agent Mark Devlin, who really shot Senator Kinsey.
+- and Samantha Carter (Carmen Argenziano) (Amanda Tapping) escaping the explosion. Major Carter and Agent Barrett (Peter Flemming) visit Agent Mark Devlin (Johnny Cuthbert), who really shot Senator Kinsey (Ronny Cox).
 
-- When they break into his house they only find a bomb and barely escape. At the SGC, Dr. Langham reveals that he was working for an organization named The Committee and that they do this for profit.
+- When they break into his house they only find a bomb and barely escape. At the SGC, Dr. Langham (Peter Kelamis) reveals that he was working for an organization named The Committee and that they do this for profit.
 
-- He doesn't want to tell them more "because the Air Force doesn't have a Witness Protection program." Hammond says if the Committee is so powerful, there's no place on **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) where Langham will be safe--but Stargate Command can offer him other options.
+- He doesn't want to tell them more "because the Air Force doesn't have a Witness Protection program." Hammond (Don S. Davis (Colin Cunningham)) says if the Committee is so powerful, there's no place on **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) where Langham will be safe--but Stargate Command can offer him other options.
 
 - He agrees to give them the names.
 
@@ -3876,23 +3876,23 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Stargate_SG-1
 
 **Later**
 
-- Later, O'Neill is released and visits the recovered Kinsey, with whom he must shake hands in front of the press in order to achieve full public vindication. O'Neill is of course none too thrilled with this prospect, as it may have ensured Kinsey's victory in the upcoming presidential election.
+- Later, O'Neill (Richard Dean Anderson) is released and visits the recovered Kinsey (Ronny Cox), with whom he must shake hands in front of the press in order to achieve full public vindication. O'Neill is of course none too thrilled with this prospect, as it may have ensured Kinsey's victory in the upcoming presidential election.
 
 ### Original plot text
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~31:30**
 
-As Senator Robert Kinsey is leaving a building a sniper prepares a rifle. Before the Senator is able to enter his car, he is shot in the heart by the sniper, much to the shock of the crowd. Suddenly Colonel Jack O'Neill leaves a building.
+As Senator Robert Kinsey (Ronny Cox) is leaving a building a sniper prepares a rifle. Before the Senator is able to enter his car, he is shot in the heart by the sniper, much to the shock of the crowd. Suddenly Colonel Jack O'Neill (Richard Dean Anderson) leaves a building.
 
-Back at Stargate Command, SG-1 (without O'Neill) watches TV about this incident when O'Neill enters the room. They talk about the incident when Major General George S. Hammond enters. He tells O'Neill that he is under arrest for the murder of Kinsey. The remaining members of SG-1 are informed by Major Paul Davis about the facts: a live video feed of O'Neill, and a gun that was dumped in O'Neill's cabin's lake. The other members of SG-1 do not want to believe that the murderer was O'Neill. General Hammond relieves them of off-world duties and reassigns them to find out what really happened.
+Back at Stargate Command, SG-1 (without O'Neill) watches TV about this incident when O'Neill enters the room. They talk about the incident when Major General George S. Hammond (Don S. Davis) enters. He tells O'Neill that he is under arrest for the murder of Kinsey. The remaining members of SG-1 are informed by Major Paul Davis (Colin Cunningham) about the facts: a live video feed of O'Neill, and a gun that was dumped in O'Neill's cabin's lake. The other members of SG-1 do not want to believe that the murderer was O'Neill. General Hammond relieves them of off-world duties and reassigns them to find out what really happened.
 
-Jonas Quinn and Teal'c visit O'Neill in prison and question him about where he was. Afterward they talk about the time when aliens infiltrated SGC by using devices which allow them to impersonate another person. They go to Area 51 to look for the devices; all twelve devices have been replaced by non-functioning duplicates. Some time later Major Samantha Carter visits Agent Malcolm Barrett at the NID headquarters and talks with him about the situation. Since his office is bugged, he hands her a note that asks her to meet him later in a nearby park ("STANTON PARK 3PM"). At Stanton Park, Barrett tells Carter that he was ordered by the White House to find out who belongs to the shadow organization inside the NID and that Kinsey was helping him.
+Jonas Quinn (Corin Nemec) and Teal'c (Christopher Judge) visit O'Neill in prison and question him about where he was. Afterward they talk about the time when aliens infiltrated SGC by using devices which allow them to impersonate another person. They go to Area 51 to look for the devices; all twelve devices have been replaced by non-functioning duplicates. Some time later Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) visits Agent Malcolm Barrett (Peter Flemming) at the NID headquarters and talks with him about the situation. Since his office is bugged, he hands her a note that asks her to meet him later in a nearby park ("STANTON PARK 3PM"). At Stanton Park, Barrett tells Carter that he was ordered by the White House to find out who belongs to the shadow organization inside the NID and that Kinsey was helping him.
 
-At the SGC, Jonas and Teal'c find out that one of the scientists named Dr. Brent Langham, who was working with the Mimetic imaging devices, was supposedly killed in a car accident but it appears that he faked his death. They find out that Langham took a new identity. Jonas and Teal'c visit his new home. Langham disguises himself but Jonas and Teal'c realize he is in disguise. Langham tries to flee but is caught. Carter and Barrett visit an underground store for weapons where the killer bought the rifle. They find out that it was bought by someone looking like O'Neill, actually an NID agent. Back at SGC Langham is imprisoned but does not talk until Teal'c forces him to.
+At the SGC, Jonas and Teal'c find out that one of the scientists named Dr. Brent Langham (Peter Kelamis), who was working with the Mimetic imaging devices, was supposedly killed in a car accident but it appears that he faked his death. They find out that Langham took a new identity. Jonas and Teal'c visit his new home. Langham disguises himself but Jonas and Teal'c realize he is in disguise. Langham tries to flee but is caught. Carter and Barrett visit an underground store for weapons where the killer bought the rifle. They find out that it was bought by someone looking like O'Neill, actually an NID agent. Back at SGC Langham is imprisoned but does not talk until Teal'c forces him to.
 
 **Plot part 2 of 3 · Estimate ~31:30 to ~56:09**
 
-and Samantha Carter escaping the explosion.]] Major Carter and Agent Barrett visit Agent Mark Devlin, who really shot Senator Kinsey. When they break into his house they only find a bomb and barely escape. At the SGC, Dr. Langham reveals that he was working for an organization named The Committee and that they do this for profit. He doesn't want to tell them more "because the Air Force doesn't have a Witness Protection program." Hammond says if the Committee is so powerful, there's no place on Earth where Langham will be safe--but Stargate Command can offer him other options. He agrees to give them the names.
+and Samantha Carter (Carmen Argenziano) (Amanda Tapping) escaping the explosion.]] Major Carter and Agent Barrett (Peter Flemming) visit Agent Mark Devlin (Johnny Cuthbert), who really shot Senator Kinsey (Ronny Cox). When they break into his house they only find a bomb and barely escape. At the SGC, Dr. Langham (Peter Kelamis) reveals that he was working for an organization named The Committee and that they do this for profit. He doesn't want to tell them more "because the Air Force doesn't have a Witness Protection program." Hammond (Don S. Davis (Colin Cunningham)) says if the Committee is so powerful, there's no place on Earth where Langham will be safe--but Stargate Command can offer him other options. He agrees to give them the names.
 
 Carter is informed about this by phone. She tells Barrett about the mimic devices, and he reveals that Kinsey isn't dead; he is in a coma in a hospital and will shortly be visited by Major Davis. Carter tells him that Davis is one of the people who can be imitated by a mimic device. In the meantime, Devlin, the rogue NID agent, imitates Davis and goes to the hospital to kill Kinsey.
 
@@ -3902,7 +3902,7 @@ A flashback at the hospital showing Devlin being captured, and the "Devlin" in t
 
 **Plot part 3 of 3 · Estimate ~56:09 to ~60:00**
 
-Later, O'Neill is released and visits the recovered Kinsey, with whom he must shake hands in front of the press in order to achieve full public vindication. O'Neill is of course none too thrilled with this prospect, as it may have ensured Kinsey's victory in the upcoming presidential election.
+Later, O'Neill (Richard Dean Anderson) is released and visits the recovered Kinsey (Ronny Cox), with whom he must shake hands in front of the press in order to achieve full public vindication. O'Neill is of course none too thrilled with this prospect, as it may have ensured Kinsey's victory in the upcoming presidential election.
 
 ### Characters
 
@@ -4085,7 +4085,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Paradise_Lost
 
 **Part 1 of 2: The Escape · Estimate ~0:00 to ~33:56**
 
-- **Colonel Jack O'Neill:** is visited by Harold **Maybourne**, a man notorious for his illegal NID operations. Maybourne tells O'Neill that he knows about the goal of Frank Simmons: when Simmons tried to steal the Prometheus, it was to find a planet with a cache of weapons.
+- **Colonel Jack O'Neill:** is visited by Harold **Maybourne** (Tom McBeath), a man notorious for his illegal NID operations. Maybourne tells O'Neill (Richard Dean Anderson) that he knows about the goal of Frank Simmons: when Simmons tried to steal the Prometheus, it was to find a planet with a cache of weapons.
 
 - **Maybourne:** tells O'Neill that he knows the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) address of that planet.
 
@@ -4093,7 +4093,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Paradise_Lost
 
 - There they find out that the writings on the planet aren't of Ancient origin but instead belong to the **Furlings** (The fourth of the Four Great Races — named in the alliance with the Ancients, Asgard and Nox, but never seen on screen in SG-1), another one of the Alliance of Four Great Races. However they don't know how to unlock the seal to get to those weapons, so they have to trust Maybourne, who later goes with them to the planet.
 
-- Unbeknownst to SG-1, Maybourne has his own agenda in mind as he escapes from SG-1 and flees through the alien door, which turns out to be a transportation device; however, he is immediately pursued by O'Neill. Major **Samantha Carter** (astrophysicist and Air Force officer) and a team of scientists try to activate that device again, but fail.
+- Unbeknownst to SG-1, Maybourne has his own agenda in mind as he escapes from SG-1 and flees through the alien door, which turns out to be a transportation device; however, he is immediately pursued by O'Neill. Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer) and a team of scientists try to activate that device again, but fail.
 
 - **Searches:** come up empty; O'Neill and Maybourne are nowhere to be found.
 
@@ -4105,13 +4105,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Paradise_Lost
 
 **Part 2 of 2: Under Attack · Estimate ~33:56 to ~60:00**
 
-- finds a **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) skeleton. O'Neill begins to uncover clues to the utopia's fate and notices increasingly paranoid behavior from Maybourne.
+- finds a **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) skeleton. O'Neill (Richard Dean Anderson) begins to uncover clues to the utopia's fate and notices increasingly paranoid behavior from Maybourne (Tom McBeath).
 
 - **Maybourne:** hears something at night, demands Jack's pistol and even runs away after a few days. Finally, O'Neill discovers Goa'uld skeletons in some of the houses with a mysterious plant nearby that he identifies as the substance he saw Maybourne eating all throughout their stay on the alien moon.
 
 - **O'Neill:** returns to discover that Maybourne has taken weapons that O'Neill hid with the very intent of keeping them from the delusional Maybourne. However he also starts to become paranoid.
 
-- and Maybourne are rescued by the Tok'ra. Back at the SGC, Carter is crying over O'Neill's absence; **Teal'c** (former First Prime of Apophis) comforts her.
+- and Maybourne are rescued by the Tok'ra. Back at the SGC, Carter (Carmen Argenziano) is crying over O'Neill's absence; **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) comforts her.
 
 - Later, Carter realizes that O'Neill and Maybourne were sent to the alien moon from MALP playback footage. By this time, however, Maybourne's paranoia has erupted into a firefight with O'Neill.
 
@@ -4125,9 +4125,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Paradise_Lost
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~33:56**
 
-Colonel Jack O'Neill is visited by Harold Maybourne, a man notorious for his illegal NID operations. Maybourne tells O'Neill that he knows about the goal of Frank Simmons: when Simmons tried to steal the Prometheus, it was to find a planet with a cache of weapons. Maybourne tells O'Neill that he knows the Stargate address of that planet.
+Colonel Jack O'Neill (Richard Dean Anderson) is visited by Harold Maybourne (Tom McBeath), a man notorious for his illegal NID operations. Maybourne tells O'Neill that he knows about the goal of Frank Simmons: when Simmons tried to steal the Prometheus, it was to find a planet with a cache of weapons. Maybourne tells O'Neill that he knows the Stargate address of that planet.
 
-is activated.]] SG-1 visits the planet P5X-777 without Maybourne. There they find out that the writings on the planet aren't of Ancient origin but instead belong to the Furlings, another one of the Alliance of Four Great Races. However they don't know how to unlock the seal to get to those weapons, so they have to trust Maybourne, who later goes with them to the planet. Unbeknownst to SG-1, Maybourne has his own agenda in mind as he escapes from SG-1 and flees through the alien door, which turns out to be a transportation device; however, he is immediately pursued by O'Neill. Major Samantha Carter and a team of scientists try to activate that device again, but fail. Searches come up empty; O'Neill and Maybourne are nowhere to be found.
+is activated.]] SG-1 visits the planet P5X-777 without Maybourne. There they find out that the writings on the planet aren't of Ancient origin but instead belong to the Furlings, another one of the Alliance of Four Great Races. However they don't know how to unlock the seal to get to those weapons, so they have to trust Maybourne, who later goes with them to the planet. Unbeknownst to SG-1, Maybourne has his own agenda in mind as he escapes from SG-1 and flees through the alien door, which turns out to be a transportation device; however, he is immediately pursued by O'Neill. Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) and a team of scientists try to activate that device again, but fail. Searches come up empty; O'Neill and Maybourne are nowhere to be found.
 
 The two adversaries are in the meantime spirited away to the planet's moon (though no one is yet aware of this) where Maybourne explains to O'Neill the significance of the moon, described in legend as an "alien utopia" where Maybourne had hoped to hide away from his checkered past on Earth.
 
@@ -4135,9 +4135,9 @@ As Carter begins a frantic project to reopen the alien portal, O'Neill and Maybo
 
 **Plot part 2 of 2 · Estimate ~33:56 to ~60:00**
 
-finds a Goa'uld skeleton.]] O'Neill begins to uncover clues to the utopia's fate and notices increasingly paranoid behavior from Maybourne. Maybourne hears something at night, demands Jack's pistol and even runs away after a few days. Finally, O'Neill discovers Goa'uld skeletons in some of the houses with a mysterious plant nearby that he identifies as the substance he saw Maybourne eating all throughout their stay on the alien moon. O'Neill returns to discover that Maybourne has taken weapons that O'Neill hid with the very intent of keeping them from the delusional Maybourne. However he also starts to become paranoid.
+finds a Goa'uld skeleton.]] O'Neill (Richard Dean Anderson) begins to uncover clues to the utopia's fate and notices increasingly paranoid behavior from Maybourne (Tom McBeath). Maybourne hears something at night, demands Jack's pistol and even runs away after a few days. Finally, O'Neill discovers Goa'uld skeletons in some of the houses with a mysterious plant nearby that he identifies as the substance he saw Maybourne eating all throughout their stay on the alien moon. O'Neill returns to discover that Maybourne has taken weapons that O'Neill hid with the very intent of keeping them from the delusional Maybourne. However he also starts to become paranoid.
 
-and Maybourne are rescued by the Tok'ra.]] Back at the SGC, Carter is crying over O'Neill's absence; Teal'c comforts her. Later, Carter realizes that O'Neill and Maybourne were sent to the alien moon from MALP playback footage. By this time, however, Maybourne's paranoia has erupted into a firefight with O'Neill. When O'Neill tries to explain how the plant has affected Maybourne's mind, he is answered with more gunfire from Maybourne. The fight ends with O'Neill shooting Maybourne, subduing him. O'Neill cares for the wounded Maybourne who now, with a cleared mind and injured body, can understand that O'Neill isn't trying to kill him. Soon afterward, a Tok'ra Tel'tak, whose aid was enlisted by Carter, flies over O'Neill's position, rescuing him and Maybourne from the empty paradise. Jack also says he will convince the Tok'ra to take Maybourne to a nice planet on which he can retire.
+and Maybourne are rescued by the Tok'ra.]] Back at the SGC, Carter (Carmen Argenziano) is crying over O'Neill's absence; Teal'c (Christopher Judge) comforts her. Later, Carter realizes that O'Neill and Maybourne were sent to the alien moon from MALP playback footage. By this time, however, Maybourne's paranoia has erupted into a firefight with O'Neill. When O'Neill tries to explain how the plant has affected Maybourne's mind, he is answered with more gunfire from Maybourne. The fight ends with O'Neill shooting Maybourne, subduing him. O'Neill cares for the wounded Maybourne who now, with a cleared mind and injured body, can understand that O'Neill isn't trying to kill him. Soon afterward, a Tok'ra Tel'tak, whose aid was enlisted by Carter, flies over O'Neill's position, rescuing him and Maybourne from the empty paradise. Jack also says he will convince the Tok'ra to take Maybourne to a nice planet on which he can retire.
 
 ### Characters
 
@@ -4317,25 +4317,25 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Metamorphosis
 
 **Part 1 of 2: Under Attack · Estimate ~0:00 to ~26:12**
 
-- The Russian SG-4, led by Lt. Colonel Sergei Evanov, returns ahead of schedule. They bring back from **P3X-367** (World visited in S06E16 "Metamorphosis") a sickly man named Alebran, who informs Colonel **Jack O'Neill** that Nirrti is experimenting on his people.
+- The Russian SG-4, led by Lt. Colonel Sergei Evanov (Raoul Ganeev), returns ahead of schedule. They bring back from **P3X-367** (World visited in S06E16 "Metamorphosis") a sickly man named Alebran (Alejandro Rae), who informs Colonel **Jack O'Neill** (Richard Dean Anderson) that Nirrti (Jacqueline Samuda) is experimenting on his people.
 
 - Apparently, she is not using eugenics (selective breeding) anymore, but a machine that can alter DNA in real-time, hoping to engineer a Hok'tar. After being brought to the infirmary, Alebran reveals that Nirrti has killed many of his people.
 
 - **SG-1:** then plans to help, because Nirrti only has a small group of **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) to defend her (and because O'Neill let Nirrti go last time, and he won't do the same this time). Alebran suddenly starts to panic, sweat, and have convulsions.
 
-- Finally, his body breaks down and liquefies, splashing down to the floor, much to everyone's shock. Dr. **Janet Fraiser** speculates that Nirrti's machine broke down every cell in Alebran's body simultaneously.
+- Finally, his body breaks down and liquefies, splashing down to the floor, much to everyone's shock. Dr. **Janet Fraiser** (Teryl Rothery) speculates that Nirrti's machine broke down every cell in Alebran's body simultaneously.
 
 - , one of the mutated people. SG-1 and the Russian SG-4 return to the planet and Evanov brings SG-1 to Nirrti's fortress, protected by Jaffa.
 
 - **Carter:** (astrophysicist and Air Force officer) and **Jonas** use diversions and the Jaffa are quickly defeated. The team (excluding Evanov, who is covering them) sneaks into the fortress, where they meet grotesquely deformed people.
 
-- One of them, Wodan, tells SG-1 that Nirrti is helping the residents because they are “sick”. He also shows them Nirrti's machine, an Ancient DNA resequencer.
+- One of them, Wodan (Dion Johnstone), tells SG-1 that Nirrti is helping the residents because they are “sick”. He also shows them Nirrti's machine, an Ancient DNA resequencer.
 
-- **SG-1:** tells them what Nirrti was really doing to Alebran, who was Wodan's brother. They plan to help the people but another mutant, Eggar, who is able to read minds, knows that they plan to assassinate Nirrti, and would sacrifice them all in the process if necessary.
+- **SG-1:** tells them what Nirrti was really doing to Alebran, who was Wodan's brother. They plan to help the people but another mutant, Eggar (Alex Zahara), who is able to read minds, knows that they plan to assassinate Nirrti, and would sacrifice them all in the process if necessary.
 
-- While O'Neill meets Evanov to plan the ambush, Jonas Quinn and **Teal'c** (former First Prime of Apophis) are taken to the basement, where Wodan and his people are living. There they are stripped of their weapons and radios and are imprisoned by use of Wodan's telekinetic powers.
+- While O'Neill meets Evanov to plan the ambush, Jonas Quinn (Corin Nemec) and **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) are taken to the basement, where Wodan and his people are living. There they are stripped of their weapons and radios and are imprisoned by use of Wodan's telekinetic powers.
 
-- While Carter inspects Nirrti's machine, two Jaffa use transportation rings to arrive at the palace, but Carter stuns them both with her Zat'nik'tel. However, Carter herself is stunned by a cloaked Nirrti minutes later.
+- While Carter (Carmen Argenziano) inspects Nirrti's machine, two Jaffa use transportation rings to arrive at the palace, but Carter stuns them both with her Zat'nik'tel. However, Carter herself is stunned by a cloaked Nirrti minutes later.
 
 - **O'Neill:** enters and sees Nirrti holding Carter as a hostage. A Jaffa awakens and O'Neill quickly attempts to shoot him, but Wodan uses his telekinetic powers to stop the bullet mid-air.
 
@@ -4343,17 +4343,17 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Metamorphosis
 
 **Part 2 of 2: Loss · Estimate ~26:12 to ~60:00**
 
-- Shortly thereafter, Wodan and Eggar bring in Evanov, who was apparently held in Nirrti's machine; Wodan then asks for Carter. Jack attempts, unsuccessfully, to take her place.
+- Shortly thereafter, Wodan (Dion Johnstone) and Eggar (Alex Zahara) bring in Evanov (Raoul Ganeev), who was apparently held in Nirrti's (Jacqueline Samuda) machine; Wodan then asks for Carter (Carmen Argenziano). Jack attempts, unsuccessfully, to take her place.
 
-- **Carter:** tells O'Neill not to worry, then glibly adds, "At least now I'll get to see how the machine works". She is brought to Nirrti, who scans her with the machine and starts to manipulate her DNA.
+- **Carter:** tells O'Neill (Richard Dean Anderson) not to worry, then glibly adds, "At least now I'll get to see how the machine works". She is brought to Nirrti, who scans her with the machine and starts to manipulate her DNA.
 
 - Back in the basement, Evanov reveals what has happened to him and that something is different after he was taken from the machine. Nirrti finishes with Carter and sends her back to the prison.
 
-- As Wodan tries to take Jonas, Jonas attacks Eggar but is quickly defeated by Wodan and brought to Nirrti. She also scans his genetic coding and to her surprise, he seems to be different from the other humans.
+- As Wodan tries to take Jonas (Corin Nemec), Jonas attacks Eggar but is quickly defeated by Wodan and brought to Nirrti. She also scans his genetic coding and to her surprise, he seems to be different from the other humans.
 
 - **Jonas:** confirms her suspicion that he doesn't originate from **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command), telling her that a **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) had transplanted his species from Earth thousands of years ago. She replies that “those few thousand years on another planet have changed you more than you know.
 
-- ” In the meantime, the rest of SG-1 talks about the mutated humans, while Carter's and Evanov's conditions worsen. Suddenly Evanov starts bubbling at the mouth and convulsing, and dies in the same fashion as Alebran.
+- ” In the meantime, the rest of SG-1 talks about the mutated humans, while Carter's and Evanov's conditions worsen. Suddenly Evanov starts bubbling at the mouth and convulsing, and dies in the same fashion as Alebran (Alejandro Rae).
 
 - **The mutants:** are surprised by the death but not yet convinced it's Nirrti's doing.
 
@@ -4377,17 +4377,17 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Metamorphosis
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~26:12**
 
-The Russian SG-4, led by Lt. Colonel Sergei Evanov, returns ahead of schedule. They bring back from P3X-367 a sickly man named Alebran, who informs Colonel Jack O'Neill that Nirrti is experimenting on his people. Apparently, she is not using eugenics (selective breeding) anymore, but a machine that can alter DNA in real-time, hoping to engineer a Hok'tar. After being brought to the infirmary, Alebran reveals that Nirrti has killed many of his people. SG-1 then plans to help, because Nirrti only has a small group of Jaffa to defend her (and because O'Neill let Nirrti go last time, and he won't do the same this time). Alebran suddenly starts to panic, sweat, and have convulsions. Finally, his body breaks down and liquefies, splashing down to the floor, much to everyone's shock. Dr. Janet Fraiser speculates that Nirrti's machine broke down every cell in Alebran's body simultaneously.
+The Russian SG-4, led by Lt. Colonel Sergei Evanov (Raoul Ganeev), returns ahead of schedule. They bring back from P3X-367 a sickly man named Alebran (Alejandro Rae), who informs Colonel Jack O'Neill (Richard Dean Anderson) that Nirrti (Jacqueline Samuda) is experimenting on his people. Apparently, she is not using eugenics (selective breeding) anymore, but a machine that can alter DNA in real-time, hoping to engineer a Hok'tar. After being brought to the infirmary, Alebran reveals that Nirrti has killed many of his people. SG-1 then plans to help, because Nirrti only has a small group of Jaffa to defend her (and because O'Neill let Nirrti go last time, and he won't do the same this time). Alebran suddenly starts to panic, sweat, and have convulsions. Finally, his body breaks down and liquefies, splashing down to the floor, much to everyone's shock. Dr. Janet Fraiser (Teryl Rothery) speculates that Nirrti's machine broke down every cell in Alebran's body simultaneously.
 
-, one of the mutated people.]] SG-1 and the Russian SG-4 return to the planet and Evanov brings SG-1 to Nirrti's fortress, protected by Jaffa. Carter and Jonas use diversions and the Jaffa are quickly defeated. The team (excluding Evanov, who is covering them) sneaks into the fortress, where they meet grotesquely deformed people. One of them, Wodan, tells SG-1 that Nirrti is helping the residents because they are “sick”. He also shows them Nirrti's machine, an Ancient DNA resequencer. SG-1 tells them what Nirrti was really doing to Alebran, who was Wodan's brother. They plan to help the people but another mutant, Eggar, who is able to read minds, knows that they plan to assassinate Nirrti, and would sacrifice them all in the process if necessary.
+, one of the mutated people.]] SG-1 and the Russian SG-4 return to the planet and Evanov brings SG-1 to Nirrti's fortress, protected by Jaffa. Carter (Carmen Argenziano) and Jonas use diversions and the Jaffa are quickly defeated. The team (excluding Evanov, who is covering them) sneaks into the fortress, where they meet grotesquely deformed people. One of them, Wodan (Dion Johnstone), tells SG-1 that Nirrti is helping the residents because they are “sick”. He also shows them Nirrti's machine, an Ancient DNA resequencer. SG-1 tells them what Nirrti was really doing to Alebran, who was Wodan's brother. They plan to help the people but another mutant, Eggar (Alex Zahara), who is able to read minds, knows that they plan to assassinate Nirrti, and would sacrifice them all in the process if necessary.
 
-While O'Neill meets Evanov to plan the ambush, Jonas Quinn and Teal'c are taken to the basement, where Wodan and his people are living. There they are stripped of their weapons and radios and are imprisoned by use of Wodan's telekinetic powers.
+While O'Neill meets Evanov to plan the ambush, Jonas Quinn (Corin Nemec) and Teal'c (Christopher Judge) are taken to the basement, where Wodan and his people are living. There they are stripped of their weapons and radios and are imprisoned by use of Wodan's telekinetic powers.
 
 While Carter inspects Nirrti's machine, two Jaffa use transportation rings to arrive at the palace, but Carter stuns them both with her Zat'nik'tel. However, Carter herself is stunned by a cloaked Nirrti minutes later. O'Neill enters and sees Nirrti holding Carter as a hostage. A Jaffa awakens and O'Neill quickly attempts to shoot him, but Wodan uses his telekinetic powers to stop the bullet mid-air. O'Neill, recognizing his defeat, surrenders, removes his P90, and is stunned by Nirrti's zat. Together with Carter, he is imprisoned in the basement, where he attempts to bargain with Wodan's people for SG-1's freedom, to no avail.
 
 **Plot part 2 of 2 · Estimate ~26:12 to ~60:00**
 
-Shortly thereafter, Wodan and Eggar bring in Evanov, who was apparently held in Nirrti's machine; Wodan then asks for Carter. Jack attempts, unsuccessfully, to take her place. Carter tells O'Neill not to worry, then glibly adds, "At least now I'll get to see how the machine works". She is brought to Nirrti, who scans her with the machine and starts to manipulate her DNA. Back in the basement, Evanov reveals what has happened to him and that something is different after he was taken from the machine. Nirrti finishes with Carter and sends her back to the prison. As Wodan tries to take Jonas, Jonas attacks Eggar but is quickly defeated by Wodan and brought to Nirrti. She also scans his genetic coding and to her surprise, he seems to be different from the other humans. Jonas confirms her suspicion that he doesn't originate from Earth, telling her that a Goa'uld had transplanted his species from Earth thousands of years ago. She replies that “those few thousand years on another planet have changed you more than you know.” In the meantime, the rest of SG-1 talks about the mutated humans, while Carter's and Evanov's conditions worsen. Suddenly Evanov starts bubbling at the mouth and convulsing, and dies in the same fashion as Alebran. The mutants are surprised by the death but not yet convinced it's Nirrti's doing.
+Shortly thereafter, Wodan (Dion Johnstone) and Eggar (Alex Zahara) bring in Evanov (Raoul Ganeev), who was apparently held in Nirrti's machine; Wodan then asks for Carter (Carmen Argenziano). Jack attempts, unsuccessfully, to take her place. Carter tells O'Neill (Richard Dean Anderson) not to worry, then glibly adds, "At least now I'll get to see how the machine works". She is brought to Nirrti (Jacqueline Samuda), who scans her with the machine and starts to manipulate her DNA. Back in the basement, Evanov reveals what has happened to him and that something is different after he was taken from the machine. Nirrti finishes with Carter and sends her back to the prison. As Wodan tries to take Jonas (Corin Nemec), Jonas attacks Eggar but is quickly defeated by Wodan and brought to Nirrti. She also scans his genetic coding and to her surprise, he seems to be different from the other humans. Jonas confirms her suspicion that he doesn't originate from Earth, telling her that a Goa'uld had transplanted his species from Earth thousands of years ago. She replies that “those few thousand years on another planet have changed you more than you know.” In the meantime, the rest of SG-1 talks about the mutated humans, while Carter's and Evanov's conditions worsen. Suddenly Evanov starts bubbling at the mouth and convulsing, and dies in the same fashion as Alebran (Alejandro Rae). The mutants are surprised by the death but not yet convinced it's Nirrti's doing.
 
 , killer of Nirrti.]] Jonas awakens, not in prison but in Nirrti's quarters where she tries to seduce him so that he will help her. She promises him incredible power ruling alongside her. However, after a little teasing he slyly refuses, which angers her. He is then taken back to the prison, where SG-1 tries to reason with Wodan's people yet again, to convince them that Nirrti is no god, even trying to encourage Eggar to use his telepathic abilities and look into Nirrti's mind. However, the people again refuse to believe that Nirrti is evil, and looking into her mind is forbidden as she is a god. They then proceed to take O'Neill to Nirrti. Jack demands that Nirrti heal Carter and let his team go, but she refuses. When she wants to scan him with her machine, Eggar tells her to stop because he has finally read her mind. He tells Wodan that everything they told them is true, she did kill all their people. Wodan then kills her Jaffa in a rage and starts to strangle her with his powers, lifting her right off the floor, while she attempts to bargain for her life with promises of even greater powers. O'Neill attempts to keep her alive so that she can reverse whatever she did to Carter, but a seething Wotan breaks her neck. However, Eggar assures O’Neill that he managed to take from her mind all the knowledge that he needed before she was killed. Carter enters the resequencer and Eggar reverses the manipulation that Nirrti had done; however, Carter's plan to study the machine will not happen, because the natives intend to destroy it after restoring everybody. O'Neill agrees that that would be best not to anger them unless they don't let SG-1 leave. Afterward, SG-1 is freed and Eggar begins to heal his people, starting with Wodan.
 
@@ -4583,19 +4583,19 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Disclosure/Tr
 
 **Part 1 of 3: During a meeting of permanent members of · Estimate ~0:00 to ~28:17**
 
-- During a meeting of permanent members of the United Nations Security Council at The Pentagon, Colonel Chekov speaks with the Chinese Ambassador about a sunken Russian submarine, the Rostov.
+- During a meeting of permanent members of the United Nations Security Council at The Pentagon, Colonel Chekov speaks with the Chinese Ambassador (François Chau) about a sunken Russian submarine, the Rostov.
 
-- When Major General George S. **Hammond** and Major Paul Davis arrive, they explain that this meeting is actually intended to inform the ambassadors about the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) Program.
+- When Major (Darren Hird) General George S. **Hammond** (Don S. Davis) and Major Paul Davis (Colin Cunningham) arrive, they explain that this meeting is actually intended to inform the ambassadors about the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) Program.
 
-- They are also informed about the nature of the Stargate and other such devices but the ambassadors are initially in disbelief. They are also informed about the Russian involvement, and a clip from the episode "Nemesis" is shown; when SG-1 leaves **Thor**'s ship with the Stargate.
+- They are also informed about the nature of the Stargate and other such devices but the ambassadors are initially in disbelief. They are also informed about the Russian involvement, and a clip from the episode "Nemesis" is shown; when SG-1 leaves **Thor (Michael Shanks)**'s ship with the Stargate.
 
 - **The British Ambassador:** is indignant at the fact that the Russians are involved, while America's "closest ally", the United Kingdom, is not.
 
-- While they talk about some meteors being in fact crashed alien spaceships, similar to the submarine cover-up of the explosion from "Descent", Senator **Robert Kinsey** (the Stargate program's most persistent political enemy) appears and is finally able to convince the ambassadors in believing in the Stargate. However he also tells them about the threat for **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) and he lays the blame largely on the "flagship team", SG-1.
+- While they talk about some meteors being in fact crashed alien spaceships, similar to the submarine cover-up of the explosion from "Descent", Senator **Robert Kinsey** (Ronny Cox) (the Stargate program's most persistent political enemy) appears and is finally able to convince the ambassadors in believing in the Stargate. However he also tells them about the threat for **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) and he lays the blame largely on the "flagship team", SG-1.
 
 - **The ambassadors:** are also informed about the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) and their ships (several clips from different episodes are shown which present the different types of ships). They also show how the Goa'uld attack and act towards a planet (again clips from several episodes are shown when the Goa'uld attack planets).
 
-- They talk about the threats of Apophis and the new threat presented by Anubis and his attempts to destroy Earth (a clip is shown when Anubis tries to throw an asteroid at Earth).
+- They talk about the threats of Apophis (Peter Williams) and the new threat presented by Anubis (David Palffy) and his attempts to destroy Earth (a clip is shown when Anubis tries to throw an asteroid at Earth).
 
 - The representatives of the USA and Russia then hope that the countries which are present will help them because of their military strength. However, the Chinese ambassador thinks that the general public should be informed.
 
@@ -4605,51 +4605,51 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Disclosure/Tr
 
 **Part 2 of 3: Captured · Estimate ~28:17 to ~59:13**
 
-- The Chinese ambassador becomes angry when he sees these new ships and the fact that the Stargate Program is solely under US-control. Senator Kinsey then tells them about the NID, and argues that this organization should have control over the Stargate Program.
+- The Chinese ambassador becomes angry when he sees these new ships and the fact that the Stargate Program is solely under US-control. Senator Kinsey (Ronny Cox) then tells them about the NID, and argues that this organization should have control over the Stargate Program.
 
-- **General Hammond:** is reluctant about this proposal due to the dubious nature of the organization (a clip is shown from the episode when Hammond resigned due to threats made by the NID against his family). The ambassadors are informed about the time when NID agents captured a weather-control device from **Madrona** (World visited in S06E17 "Disclosure") (again clip shown) and how the rogue NID members are captured by Colonel Jack O'Neill and the **Asgard** (Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty).
+- **General Hammond:** is reluctant about this proposal due to the dubious nature of the organization (a clip is shown from the episode when Hammond (Don S. Davis (Colin Cunningham)) resigned due to threats made by the NID against his family). The ambassadors are informed about the time when NID agents captured a weather-control device from **Madrona** (World visited in S06E17 "Disclosure") (again clip shown) and how the rogue NID members are captured by Colonel Jack O'Neill (Richard Dean Anderson) and the **Asgard** (Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty).
 
 - Afterwards Kinsey informs the ambassadors about the threats to Earth which are a consequence of the operation of the Stargate, for example when they made contact with a black hole and of how alien-entities, such as the **Replicators** (Self-replicating machines made of nanite blocks that consume technology and adapt to weapons used against them) , infiltrated the base. Kinsey states that he can't allow General Hammond to keep control of the SGC any longer.
 
-- During a break, Hammond talks with Major Davis about the fact that he still has an ace up his sleeve, while Colonel Chekov talks to the Chinese ambassador about the economically-advantageous Russian position in the program.
+- During a break, Hammond talks with Major (Darren Hird) Davis about the fact that he still has an ace up his sleeve, while Colonel Chekov talks to the Chinese ambassador about the economically-advantageous Russian position in the program.
 
 - He explains that the US takes on the financial and practical burdens of design, construction, and testing of all new technologies derived from the Stargate Program, while Russia reaps the rewards of finished products with no risk to themselves.
 
-- **Hammond:** and Davis also learn that Kinsey is now in a position where he has power over the NID and has thus been manipulating the situation to gain control of the Stargate for himself. When the discussion starts again, Hammond talks about the friends they've made, such as the Asgard, but the Chinese and French Ambassadors threaten to recommend to their respective leaders complete public disclosure.
+- **Hammond:** and Davis also learn that Kinsey is now in a position where he has power over the NID and has thus been manipulating the situation to gain control of the Stargate for himself. When the discussion starts again, Hammond talks about the friends they've made, such as the Asgard, but the Chinese and French Ambassador (Paul Batten) (François Chau)s threaten to recommend to their respective leaders complete public disclosure.
 
-- Suddenly, Thor beams into the room much to the surprise of the Ambassadors, Senator Kinsey and even Chekov. Kinsey tries to regain control of the situation but Thor does not let him.
+- Suddenly, Thor (Michael Shanks) beams into the room much to the surprise of the Ambassadors, Senator Kinsey and even Chekov. Kinsey tries to regain control of the situation but Thor does not let him.
 
 - **Thor:** then informs the ambassadors of SG-1's role in defeating the Replicator menace, and states that the Asgard would prefer that the Stargate remain under the control of Hammond. Afterward, all ambassadors, British, French, Russian and reluctantly Chinese, agree with Thor's assessment that the Stargate is better off in the hands of Hammond and SG-1.
 
 **Part 3 of 3: Senator Kinsey finally concedes defeat to General · Estimate ~59:13 to ~60:00**
 
-- Senator Kinsey finally concedes defeat to General Hammond ("Well played.").
+- Senator Kinsey (Ronny Cox) finally concedes defeat to General Hammond (Don S. Davis) ("Well played.").
 
 ### Original plot text
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~28:17**
 
-During a meeting of permanent members of the United Nations Security Council at The Pentagon, Colonel Chekov speaks with the Chinese Ambassador about a sunken Russian submarine, the Rostov.
+During a meeting of permanent members of the United Nations Security Council at The Pentagon, Colonel Chekov speaks with the Chinese Ambassador (François Chau) about a sunken Russian submarine, the Rostov.
 
-When Major General George S. Hammond and Major Paul Davis arrive, they explain that this meeting is actually intended to inform the ambassadors about the Stargate Program. They are also informed about the nature of the Stargate and other such devices but the ambassadors are initially in disbelief. They are also informed about the Russian involvement, and a clip from the episode "Nemesis" is shown; when SG-1 leaves Thor's ship with the Stargate. The British Ambassador is indignant at the fact that the Russians are involved, while America's "closest ally", the United Kingdom, is not.
+When Major (Darren Hird) General George S. Hammond (Don S. Davis) and Major Paul Davis (Colin Cunningham) arrive, they explain that this meeting is actually intended to inform the ambassadors about the Stargate Program. They are also informed about the nature of the Stargate and other such devices but the ambassadors are initially in disbelief. They are also informed about the Russian involvement, and a clip from the episode "Nemesis" is shown; when SG-1 leaves Thor's (Michael Shanks) ship with the Stargate. The British Ambassador (Martin Evans) is indignant at the fact that the Russians are involved, while America's "closest ally", the United Kingdom, is not.
 
-While they talk about some meteors being in fact crashed alien spaceships, similar to the submarine cover-up of the explosion from "Descent", Senator Robert Kinsey appears and is finally able to convince the ambassadors in believing in the Stargate. However he also tells them about the threat for Earth and he lays the blame largely on the "flagship team", SG-1. The ambassadors are also informed about the Goa'uld and their ships (several clips from different episodes are shown which present the different types of ships). They also show how the Goa'uld attack and act towards a planet (again clips from several episodes are shown when the Goa'uld attack planets). They talk about the threats of Apophis and the new threat presented by Anubis and his attempts to destroy Earth (a clip is shown when Anubis tries to throw an asteroid at Earth).
+While they talk about some meteors being in fact crashed alien spaceships, similar to the submarine cover-up of the explosion from "Descent", Senator Robert Kinsey (Ronny Cox) appears and is finally able to convince the ambassadors in believing in the Stargate. However he also tells them about the threat for Earth and he lays the blame largely on the "flagship team", SG-1. The ambassadors are also informed about the Goa'uld and their ships (several clips from different episodes are shown which present the different types of ships). They also show how the Goa'uld attack and act towards a planet (again clips from several episodes are shown when the Goa'uld attack planets). They talk about the threats of Apophis (Peter Williams) and the new threat presented by Anubis (David Palffy) and his attempts to destroy Earth (a clip is shown when Anubis tries to throw an asteroid at Earth).
 
 The representatives of the USA and Russia then hope that the countries which are present will help them because of their military strength. However, the Chinese ambassador thinks that the general public should be informed. Afterwards a clip is shown when SG-1 uses a Stargate to blow up Vorash's sun to destroy Apophis' fleet ("Exodus"). The ambassadors are presented with the new technologies the SGC has invented (like the X-301 Interceptor and X-302 hyperspace fighter) (again clips from former episodes are shown of SG-1 using the new ships). Afterward, the ambassadors are informed about the X-303, Prometheus.
 
 **Plot part 2 of 3 · Estimate ~28:17 to ~59:13**
 
-The Chinese ambassador becomes angry when he sees these new ships and the fact that the Stargate Program is solely under US-control. Senator Kinsey then tells them about the NID, and argues that this organization should have control over the Stargate Program. General Hammond is reluctant about this proposal due to the dubious nature of the organization (a clip is shown from the episode when Hammond resigned due to threats made by the NID against his family). The ambassadors are informed about the time when NID agents captured a weather-control device from Madrona (again clip shown) and how the rogue NID members are captured by Colonel Jack O'Neill and the Asgard.
+The Chinese ambassador becomes angry when he sees these new ships and the fact that the Stargate Program is solely under US-control. Senator Kinsey (Ronny Cox) then tells them about the NID, and argues that this organization should have control over the Stargate Program. General Hammond (Don S. Davis (Colin Cunningham)) is reluctant about this proposal due to the dubious nature of the organization (a clip is shown from the episode when Hammond resigned due to threats made by the NID against his family). The ambassadors are informed about the time when NID agents captured a weather-control device from Madrona (again clip shown) and how the rogue NID members are captured by Colonel Jack O'Neill (Richard Dean Anderson) and the Asgard.
 
 Afterwards Kinsey informs the ambassadors about the threats to Earth which are a consequence of the operation of the Stargate, for example when they made contact with a black hole and of how alien-entities, such as the Replicators , infiltrated the base. Kinsey states that he can't allow General Hammond to keep control of the SGC any longer.
 
-During a break, Hammond talks with Major Davis about the fact that he still has an ace up his sleeve, while Colonel Chekov talks to the Chinese ambassador about the economically-advantageous Russian position in the program. He explains that the US takes on the financial and practical burdens of design, construction, and testing of all new technologies derived from the Stargate Program, while Russia reaps the rewards of finished products with no risk to themselves. Hammond and Davis also learn that Kinsey is now in a position where he has power over the NID and has thus been manipulating the situation to gain control of the Stargate for himself. When the discussion starts again, Hammond talks about the friends they've made, such as the Asgard, but the Chinese and French Ambassadors threaten to recommend to their respective leaders complete public disclosure.
+During a break, Hammond talks with Major (Darren Hird) Davis about the fact that he still has an ace up his sleeve, while Colonel Chekov talks to the Chinese ambassador about the economically-advantageous Russian position in the program. He explains that the US takes on the financial and practical burdens of design, construction, and testing of all new technologies derived from the Stargate Program, while Russia reaps the rewards of finished products with no risk to themselves. Hammond and Davis also learn that Kinsey is now in a position where he has power over the NID and has thus been manipulating the situation to gain control of the Stargate for himself. When the discussion starts again, Hammond talks about the friends they've made, such as the Asgard, but the Chinese and French Ambassador (Paul Batten) (François Chau)s threaten to recommend to their respective leaders complete public disclosure.
 
-Suddenly, Thor beams into the room much to the surprise of the Ambassadors, Senator Kinsey and even Chekov. Kinsey tries to regain control of the situation but Thor does not let him. Thor then informs the ambassadors of SG-1's role in defeating the Replicator menace, and states that the Asgard would prefer that the Stargate remain under the control of Hammond. Afterward, all ambassadors, British, French, Russian and reluctantly Chinese, agree with Thor's assessment that the Stargate is better off in the hands of Hammond and SG-1.
+Suddenly, Thor (Michael Shanks) beams into the room much to the surprise of the Ambassadors, Senator Kinsey and even Chekov. Kinsey tries to regain control of the situation but Thor does not let him. Thor then informs the ambassadors of SG-1's role in defeating the Replicator menace, and states that the Asgard would prefer that the Stargate remain under the control of Hammond. Afterward, all ambassadors, British, French, Russian and reluctantly Chinese, agree with Thor's assessment that the Stargate is better off in the hands of Hammond and SG-1.
 
 **Plot part 3 of 3 · Estimate ~59:13 to ~60:00**
 
-Senator Kinsey finally concedes defeat to General Hammond ("Well played.").
+Senator Kinsey (Ronny Cox) finally concedes defeat to General Hammond (Don S. Davis) ("Well played.").
 
 ### Characters
 
@@ -4829,19 +4829,19 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Forsaken/Tran
 
 **Part 1 of 2: Back at the SGC · Estimate ~0:00 to ~26:43**
 
-- **SG-1:** is on a planet for scientific research when Colonel Jack O'Neill suddenly finds a photo. O'Neill and Major Samantha Carter are then contacted by Jonas Quinn, who has found a crash-landed ship that cannot be identified.
+- **SG-1:** is on a planet for scientific research when Colonel Jack O'Neill (Richard Dean Anderson) suddenly finds a photo. O'Neill and Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) are then contacted by Jonas Quinn (Corin Nemec), who has found a crash-landed ship that cannot be identified.
 
 - Suddenly, three people arrive and threaten SG-1 with weapons. They introduce themselves as the Hebridans and tell them how they crashed.
 
 - While they talk they are secretly watched by two unknown aliens. SG-1 agrees to help repair the ship.
 
-- While Carter and the ship captain named Aden Corso examine the ship, the people outside are attacked by the two aliens.
+- While Carter and the ship captain named Aden Corso (Martin Cummins) examine the ship, the people outside are attacked by the two aliens.
 
-- During the shootout one crew member, Tanis Reynard is wounded and one of the aliens is killed when suddenly one of the crew members activates an ear-piercing sound and the other alien is forced to flee (it appears that the aliens' ears are more sensitive to the sound than human ears). SG-1 is then informed that the aliens are a deadly enemy and killed the other crew members.
+- During the shootout one crew member, Tanis Reynard (Sarah Deakins) is wounded and one of the aliens is killed when suddenly one of the crew members activates an ear-piercing sound and the other alien is forced to flee (it appears that the aliens' ears are more sensitive to the sound than human ears). SG-1 is then informed that the aliens are a deadly enemy and killed the other crew members.
 
 **Back at Stargate Command**
 
-- Back at Stargate Command, Major General George S. Hammond is informed about the situation and where the people might have come from.
+- Back at Stargate Command, Major General George S. Hammond (Don S. Davis) is informed about the situation and where the people might have come from.
 
 - **SG-15:** also goes to the planet to help. Meanwhile, the wounded female crew member is in the infirmary of the SGC and talks with Jonas about her life and the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address), which the Hebridans don't know about.
 
@@ -4849,7 +4849,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Forsaken/Tran
 
 **At SGC**
 
-- At SGC, Jonas tries to learn about the ship, which is named Sebrus, while Hammond informs him that someone tried to hack into the computer. Back on the planet O'Neill and Teal'c find the camp of the aliens when they hear weapons fire.
+- At SGC, Jonas tries to learn about the ship, which is named Sebrus, while Hammond informs him that someone tried to hack into the computer. Back on the planet O'Neill and Teal'c (Christopher Judge) find the camp of the aliens when they hear weapons fire.
 
 - **Carter:** is, in the meantime, able to repair several systems while the captain attempts to seduce her. Back at SGC Jonas shows Tanis his room, where they kiss.
 
@@ -4857,9 +4857,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Forsaken/Tran
 
 **Part 2 of 2: On Hebridan · Estimate ~26:43 to ~60:00**
 
-- , the wife of Warrick Finn. Back on the planet, Carter repairs more systems and suddenly sees a video of an emergency call, in which a person calls the Sebrus a prison transport ship, much to Sam's shock.
+- , the wife of Warrick Finn. Back on the planet, Carter (Carmen Argenziano) repairs more systems and suddenly sees a video of an emergency call, in which a person calls the Sebrus a prison transport ship, much to Sam's shock.
 
-- Outside, Teal'c and O'Neill are confronted by the alien. He tells him his name is Warrick Finn and that he is the captain of the Sebrus.
+- Outside, Teal'c (Christopher Judge) and O'Neill (Richard Dean Anderson) are confronted by the alien. He tells him his name is Warrick Finn and that he is the captain of the Sebrus.
 
 - Inside the ship, Sam confronts Aden with her zat'nik'tel and informs him about what she learned. She then ties him up while he falsely tells her that he accidentally let the prisoners gain control over the ship.
 
@@ -4871,9 +4871,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Forsaken/Tran
 
 **Meanwhile**
 
-- Meanwhile, Carter is knocked unconscious by Lyle Pender. At the Stargate, Jonas and Tanis come through.
+- Meanwhile, Carter is knocked unconscious by Lyle Pender (David Paetkau). At the Stargate, Jonas and Tanis come through.
 
-- **Aden:** is in the meantime freed by Pender; he then stuns Jonas. Reynard informs Aden that the Stargate allows for many more criminal opportunities than a ship ever could.
+- **Aden:** is in the meantime freed by Pender; he then stuns Jonas. Reynard (Sarah Deakins) informs Aden that the Stargate allows for many more criminal opportunities than a ship ever could.
 
 - They then tie up Carter and take Jonas to the gate. O'Neill, Teal'c, and Warrick manage to stop the ship's sonic weapon and free Carter.
 
@@ -4889,19 +4889,19 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Forsaken/Tran
 
 **Plot part 1 of 2 · Estimate ~0:00 to ~26:43**
 
-SG-1 is on a planet for scientific research when Colonel Jack O'Neill suddenly finds a photo. O'Neill and Major Samantha Carter are then contacted by Jonas Quinn, who has found a crash-landed ship that cannot be identified. Suddenly, three people arrive and threaten SG-1 with weapons. They introduce themselves as the Hebridans and tell them how they crashed. While they talk they are secretly watched by two unknown aliens. SG-1 agrees to help repair the ship.
+SG-1 is on a planet for scientific research when Colonel Jack O'Neill (Richard Dean Anderson) suddenly finds a photo. O'Neill and Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) are then contacted by Jonas Quinn (Corin Nemec), who has found a crash-landed ship that cannot be identified. Suddenly, three people arrive and threaten SG-1 with weapons. They introduce themselves as the Hebridans and tell them how they crashed. While they talk they are secretly watched by two unknown aliens. SG-1 agrees to help repair the ship.
 
-While Carter and the ship captain named Aden Corso examine the ship, the people outside are attacked by the two aliens. During the shootout one crew member, Tanis Reynard is wounded and one of the aliens is killed when suddenly one of the crew members activates an ear-piercing sound and the other alien is forced to flee (it appears that the aliens' ears are more sensitive to the sound than human ears). SG-1 is then informed that the aliens are a deadly enemy and killed the other crew members.
+While Carter and the ship captain named Aden Corso (Martin Cummins) examine the ship, the people outside are attacked by the two aliens. During the shootout one crew member, Tanis Reynard (Sarah Deakins) is wounded and one of the aliens is killed when suddenly one of the crew members activates an ear-piercing sound and the other alien is forced to flee (it appears that the aliens' ears are more sensitive to the sound than human ears). SG-1 is then informed that the aliens are a deadly enemy and killed the other crew members.
 
-Back at Stargate Command, Major General George S. Hammond is informed about the situation and where the people might have come from. SG-15 also goes to the planet to help. Meanwhile, the wounded female crew member is in the infirmary of the SGC and talks with Jonas about her life and the Stargate, which the Hebridans don't know about. On the planet, Carter helps repair the ship while talking with Aden. Outside, the other alien sneaks to his dead partner but is confronted by O'Neill; one of the crew members shoots at the alien, who then runs away but is chased.
+Back at Stargate Command, Major General George S. Hammond (Don S. Davis) is informed about the situation and where the people might have come from. SG-15 also goes to the planet to help. Meanwhile, the wounded female crew member is in the infirmary of the SGC and talks with Jonas about her life and the Stargate, which the Hebridans don't know about. On the planet, Carter helps repair the ship while talking with Aden. Outside, the other alien sneaks to his dead partner but is confronted by O'Neill; one of the crew members shoots at the alien, who then runs away but is chased.
 
-At SGC, Jonas tries to learn about the ship, which is named Sebrus, while Hammond informs him that someone tried to hack into the computer. Back on the planet O'Neill and Teal'c find the camp of the aliens when they hear weapons fire. Carter is, in the meantime, able to repair several systems while the captain attempts to seduce her. Back at SGC Jonas shows Tanis his room, where they kiss. Suddenly Jonas is called by General Hammond and leaves.
+At SGC, Jonas tries to learn about the ship, which is named Sebrus, while Hammond informs him that someone tried to hack into the computer. Back on the planet O'Neill and Teal'c (Christopher Judge) find the camp of the aliens when they hear weapons fire. Carter is, in the meantime, able to repair several systems while the captain attempts to seduce her. Back at SGC Jonas shows Tanis his room, where they kiss. Suddenly Jonas is called by General Hammond and leaves.
 
 **Plot part 2 of 2 · Estimate ~26:43 to ~60:00**
 
-, the wife of Warrick Finn.]] Back on the planet, Carter repairs more systems and suddenly sees a video of an emergency call, in which a person calls the Sebrus a prison transport ship, much to Sam's shock. Outside, Teal'c and O'Neill are confronted by the alien. He tells him his name is Warrick Finn and that he is the captain of the Sebrus. Inside the ship, Sam confronts Aden with her zat'nik'tel and informs him about what she learned. She then ties him up while he falsely tells her that he accidentally let the prisoners gain control over the ship. He also tells her that the aliens are his prisoners. Back in the forest, Warrick tells O'Neill that three years ago he transported the prisoners but an asteroid storm forced them to crash-land the ship. When he and his first-mate went looking for food, the prisoners escaped and killed seven crew members. Since then, the fighting has been constant. O'Neill then shows him the photo of the woman which he found in the beginning and Warrick identifies her as his wife. He also asserts that his species, the Serrakin, freed the Hebridans from the Goa'uld thousands of years ago.
+, the wife of Warrick Finn.]] Back on the planet, Carter (Carmen Argenziano) repairs more systems and suddenly sees a video of an emergency call, in which a person calls the Sebrus a prison transport ship, much to Sam's shock. Outside, Teal'c (Christopher Judge) and O'Neill (Richard Dean Anderson) are confronted by the alien. He tells him his name is Warrick Finn and that he is the captain of the Sebrus. Inside the ship, Sam confronts Aden with her zat'nik'tel and informs him about what she learned. She then ties him up while he falsely tells her that he accidentally let the prisoners gain control over the ship. He also tells her that the aliens are his prisoners. Back in the forest, Warrick tells O'Neill that three years ago he transported the prisoners but an asteroid storm forced them to crash-land the ship. When he and his first-mate went looking for food, the prisoners escaped and killed seven crew members. Since then, the fighting has been constant. O'Neill then shows him the photo of the woman which he found in the beginning and Warrick identifies her as his wife. He also asserts that his species, the Serrakin, freed the Hebridans from the Goa'uld thousands of years ago.
 
-Meanwhile, Carter is knocked unconscious by Lyle Pender. At the Stargate, Jonas and Tanis come through. Aden is in the meantime freed by Pender; he then stuns Jonas. Reynard informs Aden that the Stargate allows for many more criminal opportunities than a ship ever could. They then tie up Carter and take Jonas to the gate. O'Neill, Teal'c, and Warrick manage to stop the ship's sonic weapon and free Carter.
+Meanwhile, Carter is knocked unconscious by Lyle Pender (David Paetkau). At the Stargate, Jonas and Tanis come through. Aden is in the meantime freed by Pender; he then stuns Jonas. Reynard (Sarah Deakins) informs Aden that the Stargate allows for many more criminal opportunities than a ship ever could. They then tie up Carter and take Jonas to the gate. O'Neill, Teal'c, and Warrick manage to stop the ship's sonic weapon and free Carter.
 
 Back at the gate the prisoners use Jonas as a hostage and try to flee through the Stargate to a stolen address, but once they get through, the prisoners actually find themselves at SGC (Jonas having arranged for them to steal that address) and are imprisoned.
 
@@ -5068,25 +5068,25 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Changelin
 
 **Part 1 of 3: Visions and Dreams · Estimate ~0:00 to ~43:20**
 
-- In a hospital, a doctor visits a patient. The patient is **Teal'c** (former First Prime of Apophis) and the doctor is **Apophis** (the serpent god).
+- In a hospital, a doctor visits a patient. The patient is **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) and the doctor is **Apophis** (the serpent god).
 
-- **Teal'c:** (who has no tattoo or symbiote pouch) wakes up and is asked how he is by **Jonas Quinn**, who calls him "Tee" and whom he in turn calls "Probie" (which is short for probationary fireman). They talk in colloquial English about Tee's stepfather and suddenly Teal'c again wakes up after a kelno'reem.
+- **Teal'c:** (who has no tattoo or symbiote pouch) wakes up and is asked how he is by **Jonas Quinn** (Corin Nemec), who calls him "Tee" and whom he in turn calls "Probie" (which is short for probationary fireman). They talk in colloquial English about Tee's stepfather and suddenly Teal'c again wakes up after a kelno'reem.
 
-- He visits the mess hall, and is talking to Major **Samantha Carter** (astrophysicist and Air Force officer) when the scene changes to the interior of a fire station. He is talking with the other members of SG-1, who are all members of a fire brigade, about a kidney transplant for Teal'c's stepfather, **Bra'tac** (Jaffa master and Teal'c's mentor) (whom people call "Brae" in the fireman reality).
+- He visits the mess hall, and is talking to Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer) when the scene changes to the interior of a fire station. He is talking with the other members of SG-1, who are all members of a fire brigade, about a kidney transplant for Teal'c's stepfather, **Bra'tac** (Tony Amendola) (Jaffa (Cameron K. Smith) master and Teal'c's mentor) (whom people call "Brae" in the fireman reality).
 
 - The alarm rings and the fire brigade responds to a car collision. There they prepare to help the wounded in one car while Teal'c helps another victim outside the second car (who again looks like Apophis).
 
 - The first car, leaking gas, catches fire and Teal'c sees Bra'tac alive inside the car as the previously declared dead driver. Against the team's advice, he tries to free Brae, and continues despite Brae's urge to save only himself; moments later, both cars explode.
 
-- In the canteen at Stargate Command Teal'c is thrown backwards (appearing as if he fainted) and is taken to the infirmary. Dr. **Janet Fraiser** doesn't know what is happening, so she asks him to stay while she completes a more detailed check-up.
+- In the canteen at Stargate Command Teal'c is thrown backwards (appearing as if he fainted) and is taken to the infirmary. Dr. **Janet Fraiser** (Teryl Rothery) doesn't know what is happening, so she asks him to stay while she completes a more detailed check-up.
 
-- **Teal'c:** tries to sleep but wakes up in a hospital bed. He talks with Colonel **Jack O'Neill**, who is again the chief of the fire brigade, about what has happened.
+- **Teal'c:** tries to sleep but wakes up in a hospital bed. He talks with Colonel **Jack O'Neill** (Richard Dean Anderson), who is again the chief of the fire brigade, about what has happened.
 
 - **Outside he:** meets Brae (Bra'tac) and Teal'c's wife Shauna (Shan'auc). Brae says that something is wrong because he has no burns from the accident.
 
 - **Teal'c:** is at SGC again. O'Neill and Fraiser talk to Teal'c about his situation, and he tells them about his "visions," which they find similar to dreaming.
 
-- **Teal'c:** is in the hospital again, where he is visited by **Dr. Daniel Jackson**on**, the hospital psychologist. They leave the hospital to talk about Brae and the transplant, but Teal'c insists he isn't afraid of the operation.
+- **Teal'c:** is in the hospital again, where he is visited by **Dr. Daniel Jackson** (Michael Shanks)on**, the hospital psychologist. They leave the hospital to talk about Brae and the transplant, but Teal'c insists he isn't afraid of the operation.
 
 - **Daniel:** leaves and Teal'c finds himself back at SGC shortly before he and SG-1 leave on a mission through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address). They go through the gate, but Teal'c finds himself in a hospital, where he is confronted by Apophis.
 
@@ -5104,17 +5104,17 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Changelin
 
 **Part 2 of 3: Under Attack · Estimate ~43:20 to ~55:32**
 
-- **Daniel:** says that perhaps both worlds aren't real and walks off just as Jack approaches, placing his hand on Teal'c's shoulder with the scene soon shifting again to the gate room where a badly wounded Teal'c is lying on the ramp. Obviously stunned at what's happening, he is without his symbiote and is taken immediately to the infirmary.
+- **Daniel:** says that perhaps both worlds aren't real and walks off just as Jack (Richard Dean Anderson) approaches, placing his hand on Teal'c's shoulder with the scene soon shifting again to the gate room where a badly wounded Teal'c (Christopher Judge) is lying on the ramp. Obviously stunned at what's happening, he is without his symbiote and is taken immediately to the infirmary.
 
-- As this happens, SG-1 tells Major General George S. **Hammond** that a supposed meeting of the rebel Jaffa was actually an ambush and that they found over a hundred Rebel Jaffa dead, each one having had their symbiotes removed while Teal'c kept himself and Bra'tac alive for three days by sharing his symbiote between them.
+- As this happens, SG-1 tells Major General George S. **Hammond** (Don S. Davis) that a supposed meeting of the rebel Jaffa (Cameron K. Smith) was actually an ambush and that they found over a hundred Rebel Jaffa dead, each one having had their symbiotes removed while Teal'c kept himself and Bra'tac (Tony Amendola) alive for three days by sharing his symbiote between them.
 
 - **Dr. Fraiser:** reveals that because they were sharing the symbiote, it is not strong enough to heal either and all three of them are dying.
 
-- Some time later **Jacob Carter** (retired Air Force general and Samantha Carter's father) arrives and brings a modified version of Tretonin which has been engineered for Jaffa physiology. They then decide to use it because the symbiote is dying.
+- Some time later **Jacob Carter** (Carmen Argenziano) (retired Air Force general and Samantha Carter's (Amanda Tapping) father) arrives and brings a modified version of Tretonin which has been engineered for Jaffa physiology. They then decide to use it because the symbiote is dying.
 
 **Part 3 of 3: When Teal'c wakes up later · Estimate ~55:32 to ~60:00**
 
-- When Teal'c wakes up later, Daniel appears at his side, and they talk about what has happened. Teal'c thanks him but Daniel says it's all because of his strength and explains that the dreams were Teal'c's mind's way of coping until he could be rescued.
+- When Teal'c (Christopher Judge) wakes up later, Daniel (Michael Shanks) appears at his side, and they talk about what has happened. Teal'c thanks him but Daniel says it's all because of his strength and explains that the dreams were Teal'c's mind's way of coping until he could be rescued.
 
 - **Daniel:** promises that this reality is the real one and that Teal'c will be fine before disappearing.
 
@@ -5122,27 +5122,27 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Changelin
 
 **Plot part 1 of 3 · Estimate ~0:00 to ~43:20**
 
-In a hospital, a doctor visits a patient. The patient is Teal'c and the doctor is Apophis. Teal'c (who has no tattoo or symbiote pouch) wakes up and is asked how he is by Jonas Quinn, who calls him "Tee" and whom he in turn calls "Probie" (which is short for probationary fireman). They talk in colloquial English about Tee's stepfather and suddenly Teal'c again wakes up after a kelno'reem. He visits the mess hall, and is talking to Major Samantha Carter when the scene changes to the interior of a fire station. He is talking with the other members of SG-1, who are all members of a fire brigade, about a kidney transplant for Teal'c's stepfather, Bra'tac (whom people call "Brae" in the fireman reality).
+In a hospital, a doctor visits a patient. The patient is Teal'c (Christopher Judge) and the doctor is Apophis (Peter Williams). Teal'c (who has no tattoo or symbiote pouch) wakes up and is asked how he is by Jonas Quinn (Corin Nemec), who calls him "Tee" and whom he in turn calls "Probie" (which is short for probationary fireman). They talk in colloquial English about Tee's stepfather and suddenly Teal'c again wakes up after a kelno'reem. He visits the mess hall, and is talking to Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) when the scene changes to the interior of a fire station. He is talking with the other members of SG-1, who are all members of a fire brigade, about a kidney transplant for Teal'c's stepfather, Bra'tac (Tony Amendola) (whom people call "Brae" in the fireman reality).
 
-The alarm rings and the fire brigade responds to a car collision. There they prepare to help the wounded in one car while Teal'c helps another victim outside the second car (who again looks like Apophis). The first car, leaking gas, catches fire and Teal'c sees Bra'tac alive inside the car as the previously declared dead driver. Against the team's advice, he tries to free Brae, and continues despite Brae's urge to save only himself; moments later, both cars explode. In the canteen at Stargate Command Teal'c is thrown backwards (appearing as if he fainted) and is taken to the infirmary. Dr. Janet Fraiser doesn't know what is happening, so she asks him to stay while she completes a more detailed check-up. Teal'c tries to sleep but wakes up in a hospital bed. He talks with Colonel Jack O'Neill, who is again the chief of the fire brigade, about what has happened. Outside he meets Brae (Bra'tac) and Teal'c's wife Shauna (Shan'auc). Brae says that something is wrong because he has no burns from the accident.
+The alarm rings and the fire brigade responds to a car collision. There they prepare to help the wounded in one car while Teal'c helps another victim outside the second car (who again looks like Apophis). The first car, leaking gas, catches fire and Teal'c sees Bra'tac alive inside the car as the previously declared dead driver. Against the team's advice, he tries to free Brae, and continues despite Brae's urge to save only himself; moments later, both cars explode. In the canteen at Stargate Command Teal'c is thrown backwards (appearing as if he fainted) and is taken to the infirmary. Dr. Janet Fraiser (Teryl Rothery) doesn't know what is happening, so she asks him to stay while she completes a more detailed check-up. Teal'c tries to sleep but wakes up in a hospital bed. He talks with Colonel Jack O'Neill (Richard Dean Anderson), who is again the chief of the fire brigade, about what has happened. Outside he meets Brae (Bra'tac) and Teal'c's wife Shauna (Shan'auc). Brae says that something is wrong because he has no burns from the accident.
 
-Teal'c is at SGC again. O'Neill and Fraiser talk to Teal'c about his situation, and he tells them about his "visions," which they find similar to dreaming. Teal'c is in the hospital again, where he is visited by Dr. Daniel Jackson, the hospital psychologist. They leave the hospital to talk about Brae and the transplant, but Teal'c insists he isn't afraid of the operation. Daniel leaves and Teal'c finds himself back at SGC shortly before he and SG-1 leave on a mission through the Stargate. They go through the gate, but Teal'c finds himself in a hospital, where he is confronted by Apophis. A nurse calls out to him (he seems lost) and he runs away, only to find himself in the gate room again. He believes that his symbiote is missing and passes out. Teal'c wakes up on another planet full of dead Jaffa, where he and Bra'tac are lying half dead next to each other. Teal'c takes Bra'tac's symbiote and implants it in himself.
+Teal'c is at SGC again. O'Neill and Fraiser talk to Teal'c about his situation, and he tells them about his "visions," which they find similar to dreaming. Teal'c is in the hospital again, where he is visited by Dr. Daniel Jackson (Michael Shanks), the hospital psychologist. They leave the hospital to talk about Brae and the transplant, but Teal'c insists he isn't afraid of the operation. Daniel leaves and Teal'c finds himself back at SGC shortly before he and SG-1 leave on a mission through the Stargate. They go through the gate, but Teal'c finds himself in a hospital, where he is confronted by Apophis. A nurse calls out to him (he seems lost) and he runs away, only to find himself in the gate room again. He believes that his symbiote is missing and passes out. Teal'c wakes up on another planet full of dead Jaffa (Cameron K. Smith), where he and Bra'tac are lying half dead next to each other. Teal'c takes Bra'tac's symbiote and implants it in himself.
 
 Teal'c wakes up "at home" with his wife Shauna and they talk about the kidney transplant he just had and about Teal'c's dreams. His wife convinces him that all is OK. Teal'c says that when he is at the SGC, the fireman life feels like a dream, but when he is in the fireman reality, the SGC seems like a dream. Teal'c tries to tell her that what "where he is is a dream" and that "it can't be real". On the next day Teal'c visits Brae who tells him that his body is rejecting the kidney. Teal'c is shocked and outside the hospital he meets Daniel again. They talk about the operation and especially Teal'c's dreams. Daniel tries to find connections between the two dreams, but Teal'c can't say what is real.
 
 **Plot part 2 of 3 · Estimate ~43:20 to ~55:32**
 
-Daniel says that perhaps both worlds aren't real and walks off just as Jack approaches, placing his hand on Teal'c's shoulder with the scene soon shifting again to the gate room where a badly wounded Teal'c is lying on the ramp. Obviously stunned at what's happening, he is without his symbiote and is taken immediately to the infirmary.
+Daniel (Michael Shanks) says that perhaps both worlds aren't real and walks off just as Jack (Richard Dean Anderson) approaches, placing his hand on Teal'c's shoulder with the scene soon shifting again to the gate room where a badly wounded Teal'c (Christopher Judge) is lying on the ramp. Obviously stunned at what's happening, he is without his symbiote and is taken immediately to the infirmary.
 
-As this happens, SG-1 tells Major General George S. Hammond that a supposed meeting of the rebel Jaffa was actually an ambush and that they found over a hundred Rebel Jaffa dead, each one having had their symbiotes removed while Teal'c kept himself and Bra'tac alive for three days by sharing his symbiote between them.
+As this happens, SG-1 tells Major General George S. Hammond (Don S. Davis) that a supposed meeting of the rebel Jaffa (Cameron K. Smith) was actually an ambush and that they found over a hundred Rebel Jaffa dead, each one having had their symbiotes removed while Teal'c kept himself and Bra'tac (Tony Amendola) alive for three days by sharing his symbiote between them.
 
-Dr. Fraiser reveals that because they were sharing the symbiote, it is not strong enough to heal either and all three of them are dying.
+Dr. Fraiser (Teryl Rothery) reveals that because they were sharing the symbiote, it is not strong enough to heal either and all three of them are dying.
 
-Some time later Jacob Carter arrives and brings a modified version of Tretonin which has been engineered for Jaffa physiology. They then decide to use it because the symbiote is dying.
+Some time later Jacob Carter (Carmen Argenziano) arrives and brings a modified version of Tretonin which has been engineered for Jaffa physiology. They then decide to use it because the symbiote is dying.
 
 **Plot part 3 of 3 · Estimate ~55:32 to ~60:00**
 
-When Teal'c wakes up later, Daniel appears at his side, and they talk about what has happened. Teal'c thanks him but Daniel says it's all because of his strength and explains that the dreams were Teal'c's mind's way of coping until he could be rescued. Daniel promises that this reality is the real one and that Teal'c will be fine before disappearing.
+When Teal'c (Christopher Judge) wakes up later, Daniel (Michael Shanks) appears at his side, and they talk about what has happened. Teal'c thanks him but Daniel says it's all because of his strength and explains that the dreams were Teal'c's mind's way of coping until he could be rescued. Daniel promises that this reality is the real one and that Teal'c will be fine before disappearing.
 
 ### Characters
 
@@ -5342,35 +5342,35 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Memento/Trans
 
 - In orbit around **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command), the Prometheus, now finally having undergone upgrades and also been completed detects a **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) Ha'tak vessel and prepares to attack it.
 
-- Colonel William Ronson, the ship's C.O. orders Major Erin Gant to sound general quarters as the ship prepares for battle.
+- Colonel William Ronson (John Novak), the ship's C.O. orders Major Erin Gant (Ingrid Kavelaars) to sound general quarters as the ship prepares for battle.
 
 - However, the situation is nothing more than a battle simulation drill to help the ship and its crew prepare for the real-life battles it will go through someday once its shakedown cruise is complete.
 
-- On board the ship are SG-1 and Colonel **Jack O'Neill** isn't too happy about the constant drills. He and **Teal'c** (former First Prime of Apophis) of Chulak head to the bridge with O'Neill talking to Ronson before eventually relenting, enabling the drill to go on.
+- On board the ship are SG-1 and Colonel **Jack O'Neill** (Richard Dean Anderson) isn't too happy about the constant drills. He and **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) of Chulak head to the bridge with O'Neill talking to Ronson before eventually relenting, enabling the drill to go on.
 
-- **O'Neill:** contacts Major General George S. **Hammond**, believing that SG-1 are getting in the way.
+- **O'Neill:** contacts Major General George S. **Hammond** (Don S. Davis), believing that SG-1 are getting in the way.
 
 - Despite O'Neill's misgivings, Hammond believes that having SG-1 on board is the best option, considering how SG-1 has valuable experience with both hyperspace travel and the Prometheus itself.
 
 **Part 2 of 6: The Plan · Estimate ~11:27 to ~17:36**
 
-- **Hammond:** advises O'Neill to enjoy the journey before ending the call.
+- **Hammond:** advises O'Neill (Richard Dean Anderson) to enjoy the journey before ending the call.
 
 **Later**
 
 - Later, the Prometheus, having received a go from Vandenberg Air Force Base goes into hyperspace for a shakedown cruise mission to **P7X-009** (World visited in S06E20 "Memento").
 
-- **Ronson:** tells Gant he wants another battle drill to begin at 0500. As Gant heads off, O'Neill and Ronson meet in the elevator; Ronson tells O'Neill that the Prometheus's crew needs to be able to count on Ronson himself and each on other once SG-1 has left.
+- **Ronson:** tells Gant (Ingrid Kavelaars) he wants another battle drill to begin at 0500. As Gant heads off, O'Neill and Ronson (John Novak) meet in the elevator; Ronson tells O'Neill that the Prometheus's crew needs to be able to count on Ronson himself and each on other once SG-1 has left.
 
 - Suddenly, the ship drops out of hyperspace.
 
 **Part 3 of 6: A Discovery · Estimate ~17:36 to ~26:43**
 
-- Concerned, Ronson heads off while O'Neill summons Teal'c and Major **Samantha Carter** (astrophysicist and Air Force officer) to the bridge.
+- Concerned, Ronson (John Novak) heads off while O'Neill (Richard Dean Anderson) summons Teal'c (Christopher Judge) and Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer) to the bridge.
 
 - After some investigation, the crew finds out that the reactor's buffer overloaded because they came in contact with a gravitational wave from a star while in hyperspace.
 
-- In addition, they are unable to repair the buffer. **Jonas Quinn** identifies—from the cartouche—the gate address of a nearby planet, P3X-744, which is only 0.38 light years away. They decide to fly there, using the hyperspace engines for a short jump, to find a **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address).
+- In addition, they are unable to repair the buffer. **Jonas Quinn** (Corin Nemec) identifies—from the cartouche—the gate address of a nearby planet, P3X-744, which is only 0.38 light years away. They decide to fly there, using the hyperspace engines for a short jump, to find a **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address).
 
 - After the short flight they establish an orbit around the planet, but the Naquadria reactor suddenly overloads, forcing the crew to jettison it. It detonates in a massive explosion, discharging an electromagnetic pulse that damages the ship, even through its **Asgard** (Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty) shields.
 
@@ -5378,25 +5378,25 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Memento/Trans
 
 - After determining the damage, they detect long-range ballistic weapons, originating on the planet below and heading their way. They conclude that the hyperspace engine explosion could have been construed as an attack against the planet.
 
-- **Since they:** have no other available options, the crew contacts the planet and O'Neill asks them to disengage the rockets. The rockets ultimately self-destruct 17,000 meters away from the ship.
+- **Since they:** have no other available options, the crew contacts the planet and O'Neill (Richard Dean Anderson) asks them to disengage the rockets. The rockets ultimately self-destruct 17,000 meters away from the ship.
 
 - Afterward, the ship is contacted and given landing coordinates on the world, which is named **Tagrea** (World visited in S06E20 "Memento").
 
-- **The Prometheus lands and SG-1:** leaves the ship. Upon going outside, they are confronted by a large army and forced to disarm. They are brought into a city, where they meet Chairman Ashwan and his council. The team tells him about the Stargate but it turns out that the council believes it's a myth.
+- **The Prometheus lands and SG-1:** leaves the ship. Upon going outside, they are confronted by a large army and forced to disarm. They are brought into a city, where they meet Chairman Ashwan (Robert Foxworth) and his council. The team tells him about the Stargate but it turns out that the council believes it's a myth.
 
 - After SG-1 leaves, the chairman talks with Commander Kalfas, who is skeptical of SG-1's account of events.
 
-- Back on the ship, the team looks over several historical documents, given to them by the council, but find nothing regarding the Stargate. Teal'c and Jonas then get access to the archive of the Tagreans (after inviting them to a dinner, over Colonel Ronson's protest) but again turn up empty-handed.
+- Back on the ship, the team looks over several historical documents, given to them by the council, but find nothing regarding the Stargate. Teal'c (Christopher Judge) and Jonas (Corin Nemec) then get access to the archive of the Tagreans (after inviting them to a dinner, over Colonel Ronson's (John Novak) protest) but again turn up empty-handed.
 
-- However, they notice that a strange man (Tarek Solamon) has watched and followed them. He clandestinely tells them that he can help.
+- However, they notice that a strange man (Tarek Solamon (Alex Diakun)) has watched and followed them. He clandestinely tells them that he can help.
 
-- Meanwhile, on the ship, O'Neill and Carter lead Ashwan and Kalfas on a tour. During dinner, it is revealed that the recorded history of the Tagreans only goes back 300 years because there was once a "dark age" (speculated by SG-1 to be when a Goa'uld controlled the planet) that the Tagreans want to forget ever happened.
+- Meanwhile, on the ship, O'Neill and Carter (Carmen Argenziano) lead Ashwan and Kalfas on a tour. During dinner, it is revealed that the recorded history of the Tagreans only goes back 300 years because there was once a "dark age" (speculated by SG-1 to be when a Goa'uld controlled the planet) that the Tagreans want to forget ever happened.
 
 **Part 5 of 6: In his office · Estimate ~46:34 to ~58:22**
 
-- In his office, Tarek shows Jonas and Teal'c relics from ancient times and believes their creator and god to be Heru'ur. Thanks to an old document, they also find out where the Stargate may lay.
+- In his office, Tarek shows Jonas (Corin Nemec) and Teal'c (Christopher Judge) relics from ancient times and believes their creator and god to be Heru'ur. Thanks to an old document, they also find out where the Stargate may lay.
 
-- **Jonas:** and Teal'c are then taken to the Wastelands of Anhur by Tarek (although Kalfas has an argument with Ashwan about this), where they uncover the Stargate. After unearthing the device, however, they are attacked by Kalfas, who takes them prisoner.
+- **Jonas:** and Teal'c are then taken to the Wastelands of Anhur by Tarek (although Kalfas has an argument with Ashwan (Robert Foxworth) about this), where they uncover the Stargate. After unearthing the device, however, they are attacked by Kalfas, who takes them prisoner.
 
 - When Kalfas ignores Ashwan's orders to release them, Ashwan convinces the soldiers manning the batteries surrounding Prometheus to stand down, allowing it to launch and fly to the location where Kalfas is holding Jonas and Teal'c.
 
@@ -5406,7 +5406,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Memento/Trans
 
 **Part 6 of 6: SG-1 uses the Stargate to bring back · Estimate ~58:22 to ~60:00**
 
-- **SG-1:** uses the Stargate to bring back equipment from Earth to repair the Prometheus. Jonas says goodbye to Tarek and SG-1 heads home.
+- **SG-1:** uses the Stargate to bring back equipment from Earth to repair the Prometheus. Jonas (Corin Nemec) says goodbye to Tarek and SG-1 heads home.
 
 ### Original plot text
 
@@ -5414,45 +5414,45 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Memento/Trans
 
 In orbit around Earth, the Prometheus, now finally having undergone upgrades and also been completed detects a Goa'uld Ha'tak vessel and prepares to attack it.
 
-Colonel William Ronson, the ship's C.O. orders Major Erin Gant to sound general quarters as the ship prepares for battle.
+Colonel William Ronson (John Novak), the ship's C.O. orders Major Erin Gant (Ingrid Kavelaars) to sound general quarters as the ship prepares for battle.
 
 However, the situation is nothing more than a battle simulation drill to help the ship and its crew prepare for the real-life battles it will go through someday once its shakedown cruise is complete.
 
-On board the ship are SG-1 and Colonel Jack O'Neill isn't too happy about the constant drills. He and Teal'c of Chulak head to the bridge with O'Neill talking to Ronson before eventually relenting, enabling the drill to go on. O'Neill contacts Major General George S. Hammond, believing that SG-1 are getting in the way. Despite O'Neill's misgivings, Hammond believes that having SG-1 on board is the best option, considering how SG-1 has valuable experience with both hyperspace travel and the Prometheus itself.
+On board the ship are SG-1 and Colonel Jack O'Neill (Richard Dean Anderson) isn't too happy about the constant drills. He and Teal'c (Christopher Judge) of Chulak head to the bridge with O'Neill talking to Ronson before eventually relenting, enabling the drill to go on. O'Neill contacts Major General George S. Hammond (Don S. Davis), believing that SG-1 are getting in the way. Despite O'Neill's misgivings, Hammond believes that having SG-1 on board is the best option, considering how SG-1 has valuable experience with both hyperspace travel and the Prometheus itself.
 
 **Plot part 2 of 6 · Estimate ~11:27 to ~17:36**
 
-Hammond advises O'Neill to enjoy the journey before ending the call.
+Hammond (Don S. Davis) advises O'Neill (Richard Dean Anderson) to enjoy the journey before ending the call.
 
 Later, the Prometheus, having received a go from Vandenberg Air Force Base goes into hyperspace for a shakedown cruise mission to P7X-009.
 
-Ronson tells Gant he wants another battle drill to begin at 0500. As Gant heads off, O'Neill and Ronson meet in the elevator; Ronson tells O'Neill that the Prometheus's crew needs to be able to count on Ronson himself and each on other once SG-1 has left.
+Ronson (John Novak) tells Gant (Ingrid Kavelaars) he wants another battle drill to begin at 0500. As Gant heads off, O'Neill and Ronson meet in the elevator; Ronson tells O'Neill that the Prometheus's crew needs to be able to count on Ronson himself and each on other once SG-1 has left.
 
 Suddenly, the ship drops out of hyperspace.
 
 **Plot part 3 of 6 · Estimate ~17:36 to ~26:43**
 
-Concerned, Ronson heads off while O'Neill summons Teal'c and Major Samantha Carter to the bridge.
+Concerned, Ronson (John Novak) heads off while O'Neill (Richard Dean Anderson) summons Teal'c (Christopher Judge) and Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) to the bridge.
 
 After some investigation, the crew finds out that the reactor's buffer overloaded because they came in contact with a gravitational wave from a star while in hyperspace.
 
-In addition, they are unable to repair the buffer. Jonas Quinn identifies—from the cartouche—the gate address of a nearby planet, P3X-744, which is only 0.38 light years away. They decide to fly there, using the hyperspace engines for a short jump, to find a Stargate.
+In addition, they are unable to repair the buffer. Jonas Quinn (Corin Nemec) identifies—from the cartouche—the gate address of a nearby planet, P3X-744, which is only 0.38 light years away. They decide to fly there, using the hyperspace engines for a short jump, to find a Stargate.
 
 After the short flight they establish an orbit around the planet, but the Naquadria reactor suddenly overloads, forcing the crew to jettison it. It detonates in a massive explosion, discharging an electromagnetic pulse that damages the ship, even through its Asgard shields.
 
 **Plot part 4 of 6 · Estimate ~26:43 to ~46:34**
 
-After determining the damage, they detect long-range ballistic weapons, originating on the planet below and heading their way. They conclude that the hyperspace engine explosion could have been construed as an attack against the planet. Since they have no other available options, the crew contacts the planet and O'Neill asks them to disengage the rockets. The rockets ultimately self-destruct 17,000 meters away from the ship. Afterward, the ship is contacted and given landing coordinates on the world, which is named Tagrea.
+After determining the damage, they detect long-range ballistic weapons, originating on the planet below and heading their way. They conclude that the hyperspace engine explosion could have been construed as an attack against the planet. Since they have no other available options, the crew contacts the planet and O'Neill (Richard Dean Anderson) asks them to disengage the rockets. The rockets ultimately self-destruct 17,000 meters away from the ship. Afterward, the ship is contacted and given landing coordinates on the world, which is named Tagrea.
 
-The Prometheus lands and SG-1 leaves the ship. Upon going outside, they are confronted by a large army and forced to disarm. They are brought into a city, where they meet Chairman Ashwan and his council. The team tells him about the Stargate but it turns out that the council believes it's a myth.
+The Prometheus lands and SG-1 leaves the ship. Upon going outside, they are confronted by a large army and forced to disarm. They are brought into a city, where they meet Chairman Ashwan (Robert Foxworth) and his council. The team tells him about the Stargate but it turns out that the council believes it's a myth.
 
 After SG-1 leaves, the chairman talks with Commander Kalfas, who is skeptical of SG-1's account of events.
 
-Back on the ship, the team looks over several historical documents, given to them by the council, but find nothing regarding the Stargate. Teal'c and Jonas then get access to the archive of the Tagreans (after inviting them to a dinner, over Colonel Ronson's protest) but again turn up empty-handed. However, they notice that a strange man (Tarek Solamon) has watched and followed them. He clandestinely tells them that he can help. Meanwhile, on the ship, O'Neill and Carter lead Ashwan and Kalfas on a tour. During dinner, it is revealed that the recorded history of the Tagreans only goes back 300 years because there was once a "dark age" (speculated by SG-1 to be when a Goa'uld controlled the planet) that the Tagreans want to forget ever happened.
+Back on the ship, the team looks over several historical documents, given to them by the council, but find nothing regarding the Stargate. Teal'c (Christopher Judge) and Jonas (Corin Nemec) then get access to the archive of the Tagreans (after inviting them to a dinner, over Colonel Ronson's (John Novak) protest) but again turn up empty-handed. However, they notice that a strange man (Tarek Solamon (Alex Diakun)) has watched and followed them. He clandestinely tells them that he can help. Meanwhile, on the ship, O'Neill and Carter (Carmen Argenziano) lead Ashwan and Kalfas on a tour. During dinner, it is revealed that the recorded history of the Tagreans only goes back 300 years because there was once a "dark age" (speculated by SG-1 to be when a Goa'uld controlled the planet) that the Tagreans want to forget ever happened.
 
 **Plot part 5 of 6 · Estimate ~46:34 to ~58:22**
 
-In his office, Tarek shows Jonas and Teal'c relics from ancient times and believes their creator and god to be Heru'ur. Thanks to an old document, they also find out where the Stargate may lay. Jonas and Teal'c are then taken to the Wastelands of Anhur by Tarek (although Kalfas has an argument with Ashwan about this), where they uncover the Stargate. After unearthing the device, however, they are attacked by Kalfas, who takes them prisoner.
+In his office, Tarek shows Jonas (Corin Nemec) and Teal'c (Christopher Judge) relics from ancient times and believes their creator and god to be Heru'ur. Thanks to an old document, they also find out where the Stargate may lay. Jonas and Teal'c are then taken to the Wastelands of Anhur by Tarek (although Kalfas has an argument with Ashwan (Robert Foxworth) about this), where they uncover the Stargate. After unearthing the device, however, they are attacked by Kalfas, who takes them prisoner.
 
 When Kalfas ignores Ashwan's orders to release them, Ashwan convinces the soldiers manning the batteries surrounding Prometheus to stand down, allowing it to launch and fly to the location where Kalfas is holding Jonas and Teal'c.
 
@@ -5462,7 +5462,7 @@ Thanks to the help and courage of Ashwan, who convinces Kalfas' soldiers to stan
 
 **Plot part 6 of 6 · Estimate ~58:22 to ~60:00**
 
-SG-1 uses the Stargate to bring back equipment from Earth to repair the Prometheus. Jonas says goodbye to Tarek and SG-1 heads home.
+SG-1 uses the Stargate to bring back equipment from Earth to repair the Prometheus. Jonas (Corin Nemec) says goodbye to Tarek and SG-1 heads home.
 
 ### Characters
 
@@ -5661,99 +5661,99 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Prophecy/Tran
 
 **Part 1 of 4: Visions and Dreams · Estimate ~0:00 to ~28:09**
 
-- **SG-1:** has a meal on the planet **P4S-237** (World visited in S06E21 "Prophecy") with the poor inhabitants. Their leader, Ellori, tells them that their planet once belonged to Ba'al, who extracted naquadah from it until the deposits became scarce.
+- **SG-1:** has a meal on the planet **P4S-237** (World visited in S06E21 "Prophecy") with the poor inhabitants. Their leader, Ellori (Thomas Kopache), tells them that their planet once belonged to Ba'al (Cliff Simon), who extracted naquadah from it until the deposits became scarce.
 
-- However, the people still have to give naquadah to Ba'al's underlord, Mot. During the meal, **Jonas Quinn** has a strange vision; shortly thereafter his vision really happens.
+- However, the people still have to give naquadah to Ba'al's underlord, Mot. During the meal, **Jonas Quinn** (Corin Nemec) has a strange vision; shortly thereafter his vision really happens.
 
 - Afterward, Jonas suddenly collapses.
 
 **At Stargate Command**
 
-- At Stargate Command, Dr. **Janet Fraiser** tells Major General George S. **Hammond** and Jonas that she has found strange activity in Jonas' brain.
+- At Stargate Command, Dr. **Janet Fraiser** (Teryl Rothery) tells Major General George S. **Hammond** (Don S. Davis) and Jonas that she has found strange activity in Jonas' brain.
 
 - During a meeting, SG-1 informs Hammond about what they learned on the planet and plan to free the people from oppression. During the meeting, Jonas again has a short vision and it again happens just as he saw it.
 
-- He talks with Major **Samantha Carter** (astrophysicist and Air Force officer) about it, who finds the premise scientifically impossible by the laws of quantum physics. Fraiser later informs Hammond that she has possibly found a tumor in Jonas' brain, so Jonas is suspended from the mission.
+- He talks with Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer) about it, who finds the premise scientifically impossible by the laws of quantum physics. Fraiser later informs Hammond that she has possibly found a tumor in Jonas' brain, so Jonas is suspended from the mission.
 
-- Suddenly, a **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years) named Sina comes through the gate and meets with SG-1. Strangely, Jonas already previously knew about this appearance.
+- Suddenly, a **Tok'ra** (Goa'uld who reject domination and blend with willing hosts, fighting the System Lords from within for two thousand years) named Sina (Johannah Newmarch) comes through the gate and meets with SG-1. Strangely, Jonas already previously knew about this appearance.
 
 - Sina informs SG-1 about the situation of the System Lords, especially Ba'al. Later, Jonas suggests that perhaps Nirrti is responsible for his visions and Fraiser warns Hammond that the tumor could kill Jonas.
 
 - **Jonas:** again has a vision about Sam being hurt and rushes to stop SG-1 from going through the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address). It is logically decided that Carter will stay on base.
 
-- **SG-1:** and SG-15 go to the planet and enlighten the inhabitants about their plan. Ellori tells them that his people will help them whilst another villager, Chazen, goes in the forest and uses a **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) long range visual communication device.
+- **SG-1:** and SG-15 go to the planet and enlighten the inhabitants about their plan. Ellori tells them that his people will help them whilst another villager, Chazen (Tom Scholte), goes in the forest and uses a **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) long range visual communication device.
 
-- At Stargate Command, Jonas is informed by MSgt. Sylvester Siler that an accident happened and that Carter was badly wounded. Jonas sees that this happened in his vision and apologizes to Carter, she quickly accepts his apology, knowing he was trying to keep her safe.
+- At Stargate Command, Jonas is informed by MSgt. Sylvester Siler (Dan Shea) that an accident happened and that Carter was badly wounded. Jonas sees that this happened in his vision and apologizes to Carter, she quickly accepts his apology, knowing he was trying to keep her safe.
 
 - They discuss his visions and Carter suggests that what Jonas is seeing are probable futures, but not absolutes. Jonas argues that all of his visions have come true exactly as he saw them, but Carter says that doesn't mean they always will.
 
-- On the planet, SG-1 speaks with Ellori when suddenly, a Goa'uld ship appears and Chazen tells them that he's notified Lord Mot about the Tau'ri, and the Goa'uld has arrived early.
+- On the planet, SG-1 speaks with Ellori when suddenly, a Goa'uld ship appears and Chazen tells them that he's notified Lord Mot (Victor Talmadge) about the Tau'ri, and the Goa'uld has arrived early.
 
 **Part 2 of 4: The Plan · Estimate ~28:09 to ~35:06**
 
-- Chazen then drops a Goa'uld shock grenade which stuns everyone.
+- Chazen (Tom Scholte) then drops a Goa'uld shock grenade which stuns everyone.
 
-- At the SGC, Fraiser finds Jonas blacked-out in his lab. She drops her file and calls for a medical team.
+- At the SGC, Fraiser (Teryl Rothery) finds Jonas (Corin Nemec) blacked-out in his lab. She drops her file and calls for a medical team.
 
-- **The imprisoned Colonel Jack O'Neill:** talks with Lord Mot, who plans to extract information on how to deactivate the iris at the SGC which he will then use to destroy the SGC with Mot even believing that Anubis will congratulate him for his initiative.
+- **The imprisoned Colonel Jack O'Neill:** talks with Lord Mot (Victor Talmadge), who plans to extract information on how to deactivate the iris at the SGC which he will then use to destroy the SGC with Mot even believing that Anubis (David Palffy) will congratulate him for his initiative.
 
-- Mot even threatens to torture the villagers with Jack stating that the villagers had nothing to do with this although Mot believes otherwise thanks to his spy.
+- Mot even threatens to torture the villagers with Jack (Richard Dean Anderson) stating that the villagers had nothing to do with this although Mot believes otherwise thanks to his spy.
 
 **Part 3 of 4: The Gate Activates · Estimate ~35:06 to ~56:29**
 
-- At the SGC, Jonas has another premonition about a Goa'uld attack on the base which occurs with SG-15's ID code being used. In the image, **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) come through the Stargate and begin attacking before setting off a bomb that eventually destroys the mountain while killing all the personnel.
+- At the SGC, Jonas (Corin Nemec) has another premonition about a Goa'uld attack on the base which occurs with SG-15's ID code being used. In the image, **Jaffa** (Fraser Aitcheson) (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) come through the Stargate and begin attacking before setting off a bomb that eventually destroys the mountain while killing all the personnel.
 
-- **Jonas:** then informs Hammond about it and plans to focus his mind to find out how the Jaffa got the ID code.
+- **Jonas:** then informs Hammond (Don S. Davis) about it and plans to focus his mind to find out how the Jaffa got the ID code.
 
-- In the meantime, the SG teams are freed by Ellori's daughter, Natania, and plan to get reinforcements. Jonas uses meditation to obtain another vision about how the Jaffa attack starts.
+- In the meantime, the SG teams are freed by Ellori's (Thomas Kopache) daughter, Natania (Sarah Edmondson), and plan to get reinforcements. Jonas uses meditation to obtain another vision about how the Jaffa attack starts.
 
-- He sees the SG teams on the planet use the DHD and transmit their ID code and then as the gate opens the Jaffa ambush them, kill everyone, and rush through the gate. Jonas again blacks out but not before he is able to tell Carter about the ambush and he is rushed into surgery while Carter rushes to tell Hammond what's happened.
+- He sees the SG teams on the planet use the DHD and transmit their ID code and then as the gate opens the Jaffa ambush them, kill everyone, and rush through the gate. Jonas again blacks out but not before he is able to tell Carter (Carmen Argenziano) about the ambush and he is rushed into surgery while Carter rushes to tell Hammond what's happened.
 
-- **Carter:** and Hammond try to warn SG-1 but Chazen intercepts the message and sounds the alarm, only to discover the SG teams have escaped. At the gate, the SG teams are ambushed by the waiting Jaffa while Mot nearly kills Chazen for sounding the alarm and causing the Jaffa to attack early.
+- **Carter:** and Hammond try to warn SG-1 but Chazen (Tom Scholte) intercepts the message and sounds the alarm, only to discover the SG teams have escaped. At the gate, the SG teams are ambushed by the waiting Jaffa while Mot (Victor Talmadge) nearly kills Chazen for sounding the alarm and causing the Jaffa to attack early.
 
 - However, Ellori's daughter brazenly shoots and kills Mot with one of the team's sidearms and, thanks to the alarm, the SG teams are alerted to the presence of the Jaffa and manage to fight off the ambush with only one man wounded.
 
-- In the meantime, the doctors at SGC successfully remove the tumor. Hammond calls in several reinforcements to the gate room, preparing for any impending threat. The iris is opened and the SG teams finally come through. Jack asks Hammond to go back to the planet (of course, with more men) to help the people.
+- In the meantime, the doctors at SGC successfully remove the tumor. Hammond calls in several reinforcements to the gate room, preparing for any impending threat. The iris is opened and the SG teams finally come through. Jack (Richard Dean Anderson) asks Hammond to go back to the planet (of course, with more men) to help the people.
 
 **Part 4 of 4: SG-1 later visits the recovering Jonas and · Estimate ~56:29 to ~60:00**
 
-- **SG-1:** later visits the recovering Jonas and tells him of their success on the planet. In the end, Jonas talks with Carter about his visions, pondering how odd it is that, in changing his vision of the future, they fulfilled a prophecy that was made on that planet a millennia ago.
+- **SG-1:** later visits the recovering Jonas (Corin Nemec) and tells him of their success on the planet. In the end, Jonas talks with Carter (Carmen Argenziano) about his visions, pondering how odd it is that, in changing his vision of the future, they fulfilled a prophecy that was made on that planet a millennia ago.
 
 ### Original plot text
 
 **Plot part 1 of 4 · Estimate ~0:00 to ~28:09**
 
-SG-1 has a meal on the planet P4S-237 with the poor inhabitants. Their leader, Ellori, tells them that their planet once belonged to Ba'al, who extracted naquadah from it until the deposits became scarce. However, the people still have to give naquadah to Ba'al's underlord, Mot. During the meal, Jonas Quinn has a strange vision; shortly thereafter his vision really happens. Afterward, Jonas suddenly collapses.
+SG-1 has a meal on the planet P4S-237 with the poor inhabitants. Their leader, Ellori (Thomas Kopache), tells them that their planet once belonged to Ba'al (Cliff Simon), who extracted naquadah from it until the deposits became scarce. However, the people still have to give naquadah to Ba'al's underlord, Mot. During the meal, Jonas Quinn (Corin Nemec) has a strange vision; shortly thereafter his vision really happens. Afterward, Jonas suddenly collapses.
 
-At Stargate Command, Dr. Janet Fraiser tells Major General George S. Hammond and Jonas that she has found strange activity in Jonas' brain. During a meeting, SG-1 informs Hammond about what they learned on the planet and plan to free the people from oppression. During the meeting, Jonas again has a short vision and it again happens just as he saw it. He talks with Major Samantha Carter about it, who finds the premise scientifically impossible by the laws of quantum physics. Fraiser later informs Hammond that she has possibly found a tumor in Jonas' brain, so Jonas is suspended from the mission. Suddenly, a Tok'ra named Sina comes through the gate and meets with SG-1. Strangely, Jonas already previously knew about this appearance. Sina informs SG-1 about the situation of the System Lords, especially Ba'al. Later, Jonas suggests that perhaps Nirrti is responsible for his visions and Fraiser warns Hammond that the tumor could kill Jonas. Jonas again has a vision about Sam being hurt and rushes to stop SG-1 from going through the Stargate. It is logically decided that Carter will stay on base.
+At Stargate Command, Dr. Janet Fraiser (Teryl Rothery) tells Major General George S. Hammond (Don S. Davis) and Jonas that she has found strange activity in Jonas' brain. During a meeting, SG-1 informs Hammond about what they learned on the planet and plan to free the people from oppression. During the meeting, Jonas again has a short vision and it again happens just as he saw it. He talks with Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) about it, who finds the premise scientifically impossible by the laws of quantum physics. Fraiser later informs Hammond that she has possibly found a tumor in Jonas' brain, so Jonas is suspended from the mission. Suddenly, a Tok'ra named Sina (Johannah Newmarch) comes through the gate and meets with SG-1. Strangely, Jonas already previously knew about this appearance. Sina informs SG-1 about the situation of the System Lords, especially Ba'al. Later, Jonas suggests that perhaps Nirrti is responsible for his visions and Fraiser warns Hammond that the tumor could kill Jonas. Jonas again has a vision about Sam being hurt and rushes to stop SG-1 from going through the Stargate. It is logically decided that Carter will stay on base.
 
-SG-1 and SG-15 go to the planet and enlighten the inhabitants about their plan. Ellori tells them that his people will help them whilst another villager, Chazen, goes in the forest and uses a Goa'uld long range visual communication device. At Stargate Command, Jonas is informed by MSgt. Sylvester Siler that an accident happened and that Carter was badly wounded. Jonas sees that this happened in his vision and apologizes to Carter, she quickly accepts his apology, knowing he was trying to keep her safe. They discuss his visions and Carter suggests that what Jonas is seeing are probable futures, but not absolutes. Jonas argues that all of his visions have come true exactly as he saw them, but Carter says that doesn't mean they always will.
+SG-1 and SG-15 go to the planet and enlighten the inhabitants about their plan. Ellori tells them that his people will help them whilst another villager, Chazen (Tom Scholte), goes in the forest and uses a Goa'uld long range visual communication device. At Stargate Command, Jonas is informed by MSgt. Sylvester Siler (Dan Shea) that an accident happened and that Carter was badly wounded. Jonas sees that this happened in his vision and apologizes to Carter, she quickly accepts his apology, knowing he was trying to keep her safe. They discuss his visions and Carter suggests that what Jonas is seeing are probable futures, but not absolutes. Jonas argues that all of his visions have come true exactly as he saw them, but Carter says that doesn't mean they always will.
 
-On the planet, SG-1 speaks with Ellori when suddenly, a Goa'uld ship appears and Chazen tells them that he's notified Lord Mot about the Tau'ri, and the Goa'uld has arrived early.
+On the planet, SG-1 speaks with Ellori when suddenly, a Goa'uld ship appears and Chazen tells them that he's notified Lord Mot (Victor Talmadge) about the Tau'ri, and the Goa'uld has arrived early.
 
 **Plot part 2 of 4 · Estimate ~28:09 to ~35:06**
 
-Chazen then drops a Goa'uld shock grenade which stuns everyone.
+Chazen (Tom Scholte) then drops a Goa'uld shock grenade which stuns everyone.
 
-At the SGC, Fraiser finds Jonas blacked-out in his lab. She drops her file and calls for a medical team.
+At the SGC, Fraiser (Teryl Rothery) finds Jonas (Corin Nemec) blacked-out in his lab. She drops her file and calls for a medical team.
 
-The imprisoned Colonel Jack O'Neill talks with Lord Mot, who plans to extract information on how to deactivate the iris at the SGC which he will then use to destroy the SGC with Mot even believing that Anubis will congratulate him for his initiative.
+The imprisoned Colonel Jack O'Neill (Richard Dean Anderson) talks with Lord Mot (Victor Talmadge), who plans to extract information on how to deactivate the iris at the SGC which he will then use to destroy the SGC with Mot even believing that Anubis (David Palffy) will congratulate him for his initiative.
 
 Mot even threatens to torture the villagers with Jack stating that the villagers had nothing to do with this although Mot believes otherwise thanks to his spy.
 
 **Plot part 3 of 4 · Estimate ~35:06 to ~56:29**
 
-At the SGC, Jonas has another premonition about a Goa'uld attack on the base which occurs with SG-15's ID code being used. In the image, Jaffa come through the Stargate and begin attacking before setting off a bomb that eventually destroys the mountain while killing all the personnel. Jonas then informs Hammond about it and plans to focus his mind to find out how the Jaffa got the ID code.
+At the SGC, Jonas (Corin Nemec) has another premonition about a Goa'uld attack on the base which occurs with SG-15's ID code being used. In the image, Jaffa (Fraser Aitcheson) come through the Stargate and begin attacking before setting off a bomb that eventually destroys the mountain while killing all the personnel. Jonas then informs Hammond (Don S. Davis) about it and plans to focus his mind to find out how the Jaffa got the ID code.
 
-In the meantime, the SG teams are freed by Ellori's daughter, Natania, and plan to get reinforcements. Jonas uses meditation to obtain another vision about how the Jaffa attack starts. He sees the SG teams on the planet use the DHD and transmit their ID code and then as the gate opens the Jaffa ambush them, kill everyone, and rush through the gate. Jonas again blacks out but not before he is able to tell Carter about the ambush and he is rushed into surgery while Carter rushes to tell Hammond what's happened.
+In the meantime, the SG teams are freed by Ellori's (Thomas Kopache) daughter, Natania (Sarah Edmondson), and plan to get reinforcements. Jonas uses meditation to obtain another vision about how the Jaffa attack starts. He sees the SG teams on the planet use the DHD and transmit their ID code and then as the gate opens the Jaffa ambush them, kill everyone, and rush through the gate. Jonas again blacks out but not before he is able to tell Carter (Carmen Argenziano) about the ambush and he is rushed into surgery while Carter rushes to tell Hammond what's happened.
 
-Carter and Hammond try to warn SG-1 but Chazen intercepts the message and sounds the alarm, only to discover the SG teams have escaped. At the gate, the SG teams are ambushed by the waiting Jaffa while Mot nearly kills Chazen for sounding the alarm and causing the Jaffa to attack early. However, Ellori's daughter brazenly shoots and kills Mot with one of the team's sidearms and, thanks to the alarm, the SG teams are alerted to the presence of the Jaffa and manage to fight off the ambush with only one man wounded.
+Carter and Hammond try to warn SG-1 but Chazen (Tom Scholte) intercepts the message and sounds the alarm, only to discover the SG teams have escaped. At the gate, the SG teams are ambushed by the waiting Jaffa while Mot (Victor Talmadge) nearly kills Chazen for sounding the alarm and causing the Jaffa to attack early. However, Ellori's daughter brazenly shoots and kills Mot with one of the team's sidearms and, thanks to the alarm, the SG teams are alerted to the presence of the Jaffa and manage to fight off the ambush with only one man wounded.
 
-In the meantime, the doctors at SGC successfully remove the tumor. Hammond calls in several reinforcements to the gate room, preparing for any impending threat. The iris is opened and the SG teams finally come through. Jack asks Hammond to go back to the planet (of course, with more men) to help the people.
+In the meantime, the doctors at SGC successfully remove the tumor. Hammond calls in several reinforcements to the gate room, preparing for any impending threat. The iris is opened and the SG teams finally come through. Jack (Richard Dean Anderson) asks Hammond to go back to the planet (of course, with more men) to help the people.
 
 **Plot part 4 of 4 · Estimate ~56:29 to ~60:00**
 
-SG-1 later visits the recovering Jonas and tells him of their success on the planet. In the end, Jonas talks with Carter about his visions, pondering how odd it is that, in changing his vision of the future, they fulfilled a prophecy that was made on that planet a millennia ago.
+SG-1 later visits the recovering Jonas (Corin Nemec) and tells him of their success on the planet. In the end, Jonas talks with Carter (Carmen Argenziano) about his visions, pondering how odd it is that, in changing his vision of the future, they fulfilled a prophecy that was made on that planet a millennia ago.
 
 ### Characters
 
@@ -5954,67 +5954,67 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Full_Circle/T
 
 **On Abydos**
 
-- On **Abydos** (Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind), **Skaara** (Sha're's younger brother and Daniel's friend) speaks with the Abydonian elders about **Anubis**, who will attack soon. In the middle of their council, **Dr. Daniel Jackson**on** appears, telling them that they will not fight alone.
+- On **Abydos** (Desert world from the original film and the pilot, home of Kasuf (Erick Avari) and Skaara (Alexis Cruz), where Daniel Jackson (Michael Shanks) first stayed behind), **Skaara** (Sha're's (Vaitiare Bandera) younger brother and Daniel's friend) speaks with the Abydonian (Terrance Leigh) elders about **Anubis** (David Palffy), who will attack soon. In the middle of their council, **Dr. Daniel Jackson**on** appears, telling them that they will not fight alone.
 
-- At the SGC, Colonel **Jack O'Neill** steps on an elevator, which malfunctions in the middle of the ride. Just as he tries to use the emergency phone, Daniel appears behind him and updates him on the situation with Anubis, who plans to get the "Eye of Ra" from Abydos, a key (along with five others) to using a superweapon.
+- At the SGC, Colonel **Jack O'Neill** (Richard Dean Anderson) steps on an elevator, which malfunctions in the middle of the ride. Just as he tries to use the emergency phone, Daniel appears behind him and updates him on the situation with Anubis, who plans to get the "Eye of Ra" from Abydos, a key (along with five others) to using a superweapon.
 
 - **Jack:** demands to know why Daniel, with all the powers of the Ascended, can't stop Anubis himself, and Daniel tries to explain again what he is and is not allowed to do.
 
-- **Jack:** relays Daniel's Intel to Major General George S. **Hammond** and SG-1. When they ask where he got that kind of information, he reluctantly admits to seeing Daniel, and that it isn't the first time. No one seems terribly surprised to hear it, and **Teal'c** (former First Prime of Apophis) mentions that he, too, has seen Daniel.
+- **Jack:** relays Daniel's Intel to Major General George S. **Hammond** (Don S. Davis) and SG-1. When they ask where he got that kind of information, he reluctantly admits to seeing Daniel, and that it isn't the first time. No one seems terribly surprised to hear it, and **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) mentions that he, too, has seen Daniel.
 
-- **Hammond:** approves the mission, and SG-1 goes to Abydos where they meet up with Skaara, who brings them into an underground chamber, where they hope to find the Eye. While Sam and **Jonas** explore the chamber, Jack asks Skaara if he's seeing anyone, and Skaara tells him that he's betrothed.
+- **Hammond:** approves the mission, and SG-1 goes to Abydos where they meet up with Skaara, who brings them into an underground chamber, where they hope to find the Eye. While Sam and **Jonas** (Corin Nemec) explore the chamber, Jack asks Skaara if he's seeing anyone, and Skaara tells him that he's betrothed.
 
 - In the meantime, Anubis' mothership appears out of hyperspace and several ships fly to the pyramid, which is defended by Teal'c of Chulak and a number of Abydonians. When the ships and ground troops attack, Teal'c of Chulak radios Jack, who, irked by Daniel's absence, starts yelling for Daniel.
 
 **Part 2 of 4: On Abydos · Estimate ~16:40 to ~30:22**
 
-- **Daniel:** appears and tries to say he still can't help, but Jack pushes him. Giving in, Daniel agrees to help Sam and Jonas figure out how to find the chamber while Jack and Skaara go above to assist Teal'c of Chulak.
+- **Daniel:** appears and tries to say he still can't help, but Jack pushes him. Giving in, Daniel (Michael Shanks) agrees to help Sam and Jonas figure out how to find the chamber while Jack and Skaara (Alexis Cruz) go above to assist Teal'c (Christopher Judge) of Chulak.
 
-- **Daniel:** Major **Samantha Carter** (astrophysicist and Air Force officer) and Jonas Quinn open the chamber, full of artifacts, but not the Eye.
+- **Daniel:** Major **Samantha Carter** (Carmen Argenziano) (Amanda Tapping) (astrophysicist and Air Force officer) and Jonas Quinn (Corin Nemec) open the chamber, full of artifacts, but not the Eye.
 
 - In the pyramid, Skaara is mortally wounded while Jack and Teal’c fight valiantly to hold their ground. They are finally forced retreat to the underground chamber where Daniel concludes that the other ascended beings are the **Ancients** (The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence).
 
 - They discover a tablet, written in the Ancient language, which reveals information about a lost city of the Ancients. Daniel instructs Jonas to not lose it, and then departs.
 
-- **Carter:** and Jonas find another secret chamber, which Sam shoots open, revealing the Eye. Jack and Teal'c, with Skaara, appear, bedraggled from the **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) onslaught.
+- **Carter:** and Jonas find another secret chamber, which Sam shoots open, revealing the Eye. Jack and Teal'c, with Skaara, appear, bedraggled from the **Jaffa** (Shawn Stewart) (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators) onslaught.
 
-- Their leader, Her'ak, confronts SG-1, demanding the Eye. Jack simply threatens to destroy the Eye.
+- Their leader, Her'ak (Michael Adamthwaite), confronts SG-1, demanding the Eye. Jack simply threatens to destroy the Eye.
 
-- **Her'ak:** returns to the ship and informs Anubis, who tells Her'ak to inform O'Neill that he will destroy Abydos if he does not receive the eye.
+- **Her'ak:** returns to the ship and informs Anubis (David Palffy), who tells Her'ak to inform O'Neill (Richard Dean Anderson) that he will destroy Abydos if he does not receive the eye.
 
 - As Her'ak departs, Daniel confronts Anubis, and threatens to stop Anubis if he attacks Abydos. Anubis dismisses Daniel, saying he knows Daniel is ascended and unable to act, and reveals that he himself is partially ascended.
 
 **Part 3 of 4: A Discovery · Estimate ~30:22 to ~47:38**
 
-- In space, a fleet of Ha'tak vessels appear and Lord Yu contacts Anubis. Yu has finally convinced the other System Lords to take action against Anubis and now threatens to destroy him.
+- In space, a fleet of Ha'tak vessels appear and Lord Yu contacts Anubis (David Palffy). Yu has finally convinced the other System Lords to take action against Anubis and now threatens to destroy him.
 
 - **Daniel:** on the other hand, offers Anubis a deal: he will bring him the Eye if Anubis promises to leave Abydos unharmed forever. The **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) agrees.
 
-- **Daniel:** goes to SG-1, where he hears to his surprise that Skaara has died and ascended, realizing that Oma must be present. He advises the team of Anubis' partially ascended state: stuck between the mortal world and the ascended one.
+- **Daniel:** goes to SG-1, where he hears to his surprise that Skaara (Alexis Cruz) has died and ascended, realizing that Oma must be present. He advises the team of Anubis' partially ascended state: stuck between the mortal world and the ascended one.
 
 - **Anubis:** was thought dead but actually ascended. The Ancients, only accepting pure of Heart among their ranks, de-ascended him but not completely.
 
 - The shimmering energy that hides his true face keeps his form intact. He also informs them about his deal with Anubis because he wants SG-1 to find the lost city of the Ancients before Anubis can.
 
-- **O'Neill:** surrenders the Eye to Her'ak and the Jaffa leave. On the ship, Her'ak gives Anubis the Eye, and Anubis powers up a large weapon.
+- **O'Neill:** surrenders the Eye to Her'ak (Michael Adamthwaite) and the Jaffa (Shawn Stewart) leave. On the ship, Her'ak gives Anubis the Eye, and Anubis powers up a large weapon.
 
 - It fires on Yu's ships and destroys many of them. The few left retreat, unable to penetrate Anubis' shields, with Lord Yu, also still alive.
 
-- **Anubis:** plans to destroy Abydos anyway but Daniel appears and demands that he stop. Anubis refuses and goads Daniel into attacking him.
+- **Anubis:** plans to destroy Abydos anyway but Daniel (Michael Shanks) appears and demands that he stop. Anubis refuses and goads Daniel into attacking him.
 
-- Enraged, Daniel attempts to use his ascended powers to destroy Anubis, however, his attack is cut short and he is spirited away by Oma Desala. Anubis, now rid of his last obstacle, fires the super weapon at the pyramid on Abydos and Jack slips through the event horizon of the Abydos **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) just in time.
+- Enraged, Daniel attempts to use his ascended powers to destroy Anubis, however, his attack is cut short and he is spirited away by Oma Desala (Mel Harris). Anubis, now rid of his last obstacle, fires the super weapon at the pyramid on Abydos and Jack (Richard Dean Anderson) slips through the event horizon of the Abydos **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) just in time.
 
 **Part 4 of 4: Back at the SGC · Estimate ~47:38 to ~60:00**
 
-- Then the planet is destroyed as Jack arrives back on **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command), informing Carter, Teal'c of Chulak and Jonas that Abydos has been hit. As such, Sam calls on Sergeant **Walter Harriman** (the SGC's gate technician) to bring up a full gate diagnostics which he does.
+- Then the planet is destroyed as Jack (Richard Dean Anderson) arrives back on **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command), informing Carter (Carmen Argenziano), Teal'c (Christopher Judge) of Chulak and Jonas (Corin Nemec) that Abydos has been hit. As such, Sam calls on Sergeant **Walter Harriman** (Gary Jones) (the SGC's gate technician) to bring up a full gate diagnostics which he does.
 
-- Back at the SGC, they attempt to dial back to Abydos, but they are unable to connect. They fear that Abydos may have been obliterated by Anubis's super weapon. SG-1 continues to brief General Hammond about the situation and everything that transpired on Abydos.
+- Back at the SGC, they attempt to dial back to Abydos, but they are unable to connect. They fear that Abydos may have been obliterated by Anubis's (David Palffy) super weapon. SG-1 continues to brief General Hammond (Don S. Davis) about the situation and everything that transpired on Abydos.
 
 - **Carter:** and Walter continue dialing Abydos, as Carter refuses to believe that the planet is gone. Suddenly, after dozens of attempts, the Stargate establishes a wormhole to Abydos. Hammond allows SG-1 to return to Abydos to find out what has happened.
 
-- **SG-1:** goes through the gate and discovers Skaara and his people. Astonished and yet relieved, SG-1 asks Skaara what happened.
+- **SG-1:** goes through the gate and discovers Skaara (Alexis Cruz) and his people. Astonished and yet relieved, SG-1 asks Skaara what happened.
 
-- **Skaara:** tells them that Oma helped all the Abydonian people around the planet ascend and that the people and the Stargate are only an illusion. Skaara sadly informs them that he has not heard anything about Daniel's fate.
+- **Skaara:** tells them that Oma helped all the Abydonian (Terrance Leigh) people around the planet ascend and that the people and the Stargate are only an illusion. Skaara sadly informs them that he has not heard anything about Daniel's (Michael Shanks) fate.
 
 - Suddenly, all the people disappear. Relieved that the Abydonians had not perished during Anubis's attack, SG-1 then returns to Earth.
 
@@ -6022,43 +6022,43 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Full_Circle/T
 
 **Plot part 1 of 4 · Estimate ~0:00 to ~16:40**
 
-On Abydos, Skaara speaks with the Abydonian elders about Anubis, who will attack soon. In the middle of their council, Dr. Daniel Jackson appears, telling them that they will not fight alone. At the SGC, Colonel Jack O'Neill steps on an elevator, which malfunctions in the middle of the ride. Just as he tries to use the emergency phone, Daniel appears behind him and updates him on the situation with Anubis, who plans to get the "Eye of Ra" from Abydos, a key (along with five others) to using a superweapon. Jack demands to know why Daniel, with all the powers of the Ascended, can't stop Anubis himself, and Daniel tries to explain again what he is and is not allowed to do.
+On Abydos, Skaara (Alexis Cruz) speaks with the Abydonian (Terrance Leigh) elders about Anubis (David Palffy), who will attack soon. In the middle of their council, Dr. Daniel Jackson (Michael Shanks) appears, telling them that they will not fight alone. At the SGC, Colonel Jack O'Neill (Richard Dean Anderson) steps on an elevator, which malfunctions in the middle of the ride. Just as he tries to use the emergency phone, Daniel appears behind him and updates him on the situation with Anubis, who plans to get the "Eye of Ra" from Abydos, a key (along with five others) to using a superweapon. Jack demands to know why Daniel, with all the powers of the Ascended, can't stop Anubis himself, and Daniel tries to explain again what he is and is not allowed to do.
 
-]] Jack relays Daniel's Intel to Major General George S. Hammond and SG-1. When they ask where he got that kind of information, he reluctantly admits to seeing Daniel, and that it isn't the first time. No one seems terribly surprised to hear it, and Teal'c mentions that he, too, has seen Daniel.
+]] Jack relays Daniel's Intel to Major General George S. Hammond (Don S. Davis) and SG-1. When they ask where he got that kind of information, he reluctantly admits to seeing Daniel, and that it isn't the first time. No one seems terribly surprised to hear it, and Teal'c (Christopher Judge) mentions that he, too, has seen Daniel.
 
-Hammond approves the mission, and SG-1 goes to Abydos where they meet up with Skaara, who brings them into an underground chamber, where they hope to find the Eye. While Sam and Jonas explore the chamber, Jack asks Skaara if he's seeing anyone, and Skaara tells him that he's betrothed.
+Hammond approves the mission, and SG-1 goes to Abydos where they meet up with Skaara, who brings them into an underground chamber, where they hope to find the Eye. While Sam and Jonas (Corin Nemec) explore the chamber, Jack asks Skaara if he's seeing anyone, and Skaara tells him that he's betrothed.
 
 In the meantime, Anubis' mothership appears out of hyperspace and several ships fly to the pyramid, which is defended by Teal'c of Chulak and a number of Abydonians. When the ships and ground troops attack, Teal'c of Chulak radios Jack, who, irked by Daniel's absence, starts yelling for Daniel.
 
 **Plot part 2 of 4 · Estimate ~16:40 to ~30:22**
 
-Daniel appears and tries to say he still can't help, but Jack pushes him. Giving in, Daniel agrees to help Sam and Jonas figure out how to find the chamber while Jack and Skaara go above to assist Teal'c of Chulak. Daniel, Major Samantha Carter and Jonas Quinn open the chamber, full of artifacts, but not the Eye.
+Daniel (Michael Shanks) appears and tries to say he still can't help, but Jack pushes him. Giving in, Daniel agrees to help Sam and Jonas figure out how to find the chamber while Jack and Skaara (Alexis Cruz) go above to assist Teal'c (Christopher Judge) of Chulak. Daniel, Major Samantha Carter (Carmen Argenziano) (Amanda Tapping) and Jonas Quinn (Corin Nemec) open the chamber, full of artifacts, but not the Eye.
 
 In the pyramid, Skaara is mortally wounded while Jack and Teal’c fight valiantly to hold their ground. They are finally forced retreat to the underground chamber where Daniel concludes that the other ascended beings are the Ancients. They discover a tablet, written in the Ancient language, which reveals information about a lost city of the Ancients. Daniel instructs Jonas to not lose it, and then departs.
 
-Carter and Jonas find another secret chamber, which Sam shoots open, revealing the Eye. Jack and Teal'c, with Skaara, appear, bedraggled from the Jaffa onslaught. Their leader, Her'ak, confronts SG-1, demanding the Eye. Jack simply threatens to destroy the Eye. Her'ak returns to the ship and informs Anubis, who tells Her'ak to inform O'Neill that he will destroy Abydos if he does not receive the eye.
+Carter and Jonas find another secret chamber, which Sam shoots open, revealing the Eye. Jack and Teal'c, with Skaara, appear, bedraggled from the Jaffa (Shawn Stewart) onslaught. Their leader, Her'ak (Michael Adamthwaite), confronts SG-1, demanding the Eye. Jack simply threatens to destroy the Eye. Her'ak returns to the ship and informs Anubis (David Palffy), who tells Her'ak to inform O'Neill (Richard Dean Anderson) that he will destroy Abydos if he does not receive the eye.
 
 As Her'ak departs, Daniel confronts Anubis, and threatens to stop Anubis if he attacks Abydos. Anubis dismisses Daniel, saying he knows Daniel is ascended and unable to act, and reveals that he himself is partially ascended.
 
 **Plot part 3 of 4 · Estimate ~30:22 to ~47:38**
 
-In space, a fleet of Ha'tak vessels appear and Lord Yu contacts Anubis. Yu has finally convinced the other System Lords to take action against Anubis and now threatens to destroy him. Daniel, on the other hand, offers Anubis a deal: he will bring him the Eye if Anubis promises to leave Abydos unharmed forever. The Goa'uld agrees.
+In space, a fleet of Ha'tak vessels appear and Lord Yu contacts Anubis (David Palffy). Yu has finally convinced the other System Lords to take action against Anubis and now threatens to destroy him. Daniel (Michael Shanks), on the other hand, offers Anubis a deal: he will bring him the Eye if Anubis promises to leave Abydos unharmed forever. The Goa'uld agrees.
 
-Daniel goes to SG-1, where he hears to his surprise that Skaara has died and ascended, realizing that Oma must be present. He advises the team of Anubis' partially ascended state: stuck between the mortal world and the ascended one. Anubis was thought dead but actually ascended. The Ancients, only accepting pure of Heart among their ranks, de-ascended him but not completely. The shimmering energy that hides his true face keeps his form intact. He also informs them about his deal with Anubis because he wants SG-1 to find the lost city of the Ancients before Anubis can.
+Daniel goes to SG-1, where he hears to his surprise that Skaara (Alexis Cruz) has died and ascended, realizing that Oma must be present. He advises the team of Anubis' partially ascended state: stuck between the mortal world and the ascended one. Anubis was thought dead but actually ascended. The Ancients, only accepting pure of Heart among their ranks, de-ascended him but not completely. The shimmering energy that hides his true face keeps his form intact. He also informs them about his deal with Anubis because he wants SG-1 to find the lost city of the Ancients before Anubis can.
 
-the Eye]] O'Neill surrenders the Eye to Her'ak and the Jaffa leave. On the ship, Her'ak gives Anubis the Eye, and Anubis powers up a large weapon. It fires on Yu's ships and destroys many of them. The few left retreat, unable to penetrate Anubis' shields, with Lord Yu, also still alive. Anubis plans to destroy Abydos anyway but Daniel appears and demands that he stop. Anubis refuses and goads Daniel into attacking him.
+the Eye]] O'Neill (Richard Dean Anderson) surrenders the Eye to Her'ak (Michael Adamthwaite) and the Jaffa (Shawn Stewart) leave. On the ship, Her'ak gives Anubis the Eye, and Anubis powers up a large weapon. It fires on Yu's ships and destroys many of them. The few left retreat, unable to penetrate Anubis' shields, with Lord Yu, also still alive. Anubis plans to destroy Abydos anyway but Daniel appears and demands that he stop. Anubis refuses and goads Daniel into attacking him.
 
-Enraged, Daniel attempts to use his ascended powers to destroy Anubis, however, his attack is cut short and he is spirited away by Oma Desala. Anubis, now rid of his last obstacle, fires the super weapon at the pyramid on Abydos and Jack slips through the event horizon of the Abydos Stargate just in time.
+Enraged, Daniel attempts to use his ascended powers to destroy Anubis, however, his attack is cut short and he is spirited away by Oma Desala (Mel Harris). Anubis, now rid of his last obstacle, fires the super weapon at the pyramid on Abydos and Jack slips through the event horizon of the Abydos Stargate just in time.
 
 **Plot part 4 of 4 · Estimate ~47:38 to ~60:00**
 
-Then the planet is destroyed as Jack arrives back on Earth, informing Carter, Teal'c of Chulak and Jonas that Abydos has been hit. As such, Sam calls on Sergeant Walter Harriman to bring up a full gate diagnostics which he does.
+Then the planet is destroyed as Jack (Richard Dean Anderson) arrives back on Earth, informing Carter (Carmen Argenziano), Teal'c (Christopher Judge) of Chulak and Jonas (Corin Nemec) that Abydos has been hit. As such, Sam calls on Sergeant Walter Harriman (Gary Jones) to bring up a full gate diagnostics which he does.
 
-Back at the SGC, they attempt to dial back to Abydos, but they are unable to connect. They fear that Abydos may have been obliterated by Anubis's super weapon. SG-1 continues to brief General Hammond about the situation and everything that transpired on Abydos.
+Back at the SGC, they attempt to dial back to Abydos, but they are unable to connect. They fear that Abydos may have been obliterated by Anubis's (David Palffy) super weapon. SG-1 continues to brief General Hammond (Don S. Davis) about the situation and everything that transpired on Abydos.
 
 Carter and Walter continue dialing Abydos, as Carter refuses to believe that the planet is gone. Suddenly, after dozens of attempts, the Stargate establishes a wormhole to Abydos. Hammond allows SG-1 to return to Abydos to find out what has happened.
 
-SG-1 goes through the gate and discovers Skaara and his people. Astonished and yet relieved, SG-1 asks Skaara what happened. Skaara tells them that Oma helped all the Abydonian people around the planet ascend and that the people and the Stargate are only an illusion. Skaara sadly informs them that he has not heard anything about Daniel's fate. Suddenly, all the people disappear. Relieved that the Abydonians had not perished during Anubis's attack, SG-1 then returns to Earth.
+SG-1 goes through the gate and discovers Skaara (Alexis Cruz) and his people. Astonished and yet relieved, SG-1 asks Skaara what happened. Skaara tells them that Oma helped all the Abydonian (Terrance Leigh) people around the planet ascend and that the people and the Stargate are only an illusion. Skaara sadly informs them that he has not heard anything about Daniel's (Michael Shanks) fate. Suddenly, all the people disappear. Relieved that the Abydonians had not perished during Anubis's attack, SG-1 then returns to Earth.
 
 ### Characters
 
