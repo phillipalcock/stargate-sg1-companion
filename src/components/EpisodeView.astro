@@ -136,6 +136,8 @@ const goauldModules = import.meta.glob('../data/goauld/*.json', { eager: true, i
 const goauld: any = (Object.values(goauldModules).find((m: any) => m && m.code === d.code) as any) || null;
 const goauldLines: any[] = goauld && Array.isArray(goauld.lines) ? goauld.lines : [];
 const goauldForChunk = (n: number) => goauldLines.filter((l: any) => l.chunk === n);
+const goauldForPara = (paraIdx: number) =>
+  goauldLines.map((l: any, idx: number) => ({ l, idx })).filter(({ l }: any) => l.para === paraIdx);
 // Explained plot: Phil's template (titled parts, sub-headings, labelled
 // bullets, first-use definitions and character introductions), generated
 // from the same data. The Original plot view keeps the raw chunks.
@@ -333,6 +335,10 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   #hl-bar .hl-speed-label { font-size: 0.82rem; font-weight: 700; min-width: 4.6rem; text-align: center; }
   #hl-bar .hl-now { font-size: 0.85rem; font-weight: 800; color: #ffd75e; max-width: 12rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   body.hl-on #to-top { bottom: 5.6rem; }
+  .backstory-box { background: #fdf3d7; border: 2px solid var(--gold); border-radius: 10px; padding: 0.8rem 1rem; margin: 0 0 1rem; }
+  .backstory-box p { margin: 0.2rem 0; }
+  .backstory-box .bs-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #8a5c07; }
+  .backstory-box a { font-weight: 800; }
   .movie-banner { background: #fdf3d7; border: 1.5px solid var(--gold); border-radius: 10px; padding: 0.7rem 1rem; font-weight: 600; }
   .movie-banner a { font-weight: 800; }
   .film-card { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; background: #16222e; color: #fff; border-radius: 10px; padding: 2.2rem 1rem; }
@@ -345,6 +351,11 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   .goa-text { font-weight: 700; margin: 0.15rem 0; }
   .goa-meta { margin: 0.1rem 0; color: var(--muted, #5a6a76); font-size: 0.92rem; }
   .goa-list { padding-left: 1.3rem; }
+  .goa-index { padding-left: 1.3rem; }
+  .goa-index li { margin: 0.35rem 0; }
+  .goa-time { font-weight: 800; color: #8a5c07; white-space: nowrap; }
+  .goa-li { list-style: none; margin: 0.4rem 0; }
+  .goa-li .goa-callout { margin: 0; }
   .goa-list li { margin: 0.7rem 0; }
   .goa-list .goa-text { font-size: 1.02rem; }
   .goa-note { margin: 0.15rem 0; font-size: 0.92rem; }
@@ -396,6 +407,14 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
     <p>Episode {d.episode} of {seasonTotal} in Season {d.season} <span class="sub">· Episode {overallPos} of {overallTotal} overall</span></p>
     <div class="bar"><div class="fill" style={`width:${seasonPct}%`}></div></div>
   </div>
+)}
+
+{d.code === 'S01E01' && (
+  <aside class="backstory-box">
+    <span class="bs-tag">Backstory</span>
+    <p><strong><a href="/movie/">Backstory: Stargate, the 1994 movie</a></strong></p>
+    <p class="meta">This episode continues the film. The film page has everything, the same as every episode: full plot with an Explained version, Goa'uld with translations and timestamps, the before you watch briefing, references, cast, study questions and AI prompts.</p>
+  </aside>
 )}
 
 {(prev || next) && (
@@ -470,9 +489,6 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   </figure>
 )}
 
-{d.code === 'S01E01' && (
-  <p class="movie-banner">New here? <a href="/movie/">Start with the movie</a>: the 1994 film Stargate comes before this episode and sets up everything that follows.</p>
-)}
 
 <section id="summary">
   <h2>Summary</h2>
@@ -534,21 +550,26 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
                 {g.heading && <p class="expl-group">{g.heading}</p>}
                 <ul class="expl-list">
                   {g.bullets.map((b) => (
-                    <li>
-                      {b.marker && <span class="para-time">~{b.marker}</span>}
-                      {b.lead && <strong>{b.lead}:</strong>}{' '}
-                      <span set:html={b.html} />
-                    </li>
+                    <>
+                      <li>
+                        {b.marker && <span class="para-time">~{b.marker}</span>}
+                        {b.lead && <strong>{b.lead}:</strong>}{' '}
+                        <span set:html={b.html} />
+                      </li>
+                      {b.paraEnd && goauldForPara(b.paraIndex).map(({ l, idx }: any) => (
+                        <li class="goa-li">
+                          <aside class="goa-callout" id={`goa-line-${idx}`}>
+                            <span class="goa-tag">In Goa'uld</span>{' '}
+                            <span class="goa-time">~{fmtClock(l.time)} · {l.timeBasis === 'subtitle' ? 'Subtitle time' : 'Guide time'}</span>
+                            <p class="goa-text">&ldquo;{l.text}&rdquo;</p>
+                            <p class="goa-meta">{l.speaker} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</p>
+                          </aside>
+                        </li>
+                      ))}
+                    </>
                   ))}
                 </ul>
               </>
-            ))}
-            {goauldForChunk(i + 1).map((l: any) => (
-              <aside class="goa-callout">
-                <span class="goa-tag">In Goa'uld</span>
-                <p class="goa-text">&ldquo;{l.text}&rdquo;</p>
-                <p class="goa-meta">{l.speaker} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</p>
-              </aside>
             ))}
           </div>
         </details>
@@ -561,14 +582,17 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
         <summary>Plot part {i + 1} of {plotChunks.length}{i === 0 ? ' (open)' : ''} <span class="time-chip">{timings.estimated ? 'Guide time ' : ''}~{fmtClock(timings.chunks[i].start)} to ~{fmtClock(timings.chunks[i].end)}</span></summary>
         <div class="plot">
           {chunk.map((p, j) => (
-            <p><span class="para-time">~{fmtClock(timings.paraStart[i * CHUNK + j])}</span>{p}</p>
-          ))}
-          {goauldForChunk(i + 1).map((l: any) => (
-            <aside class="goa-callout">
-              <span class="goa-tag">In Goa'uld</span>
-              <p class="goa-text">&ldquo;{l.text}&rdquo;</p>
-              <p class="goa-meta">{l.speaker} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</p>
-            </aside>
+            <>
+              <p><span class="para-time">~{fmtClock(timings.paraStart[i * CHUNK + j])}</span>{p}</p>
+              {goauldForPara(i * CHUNK + j).map(({ l }: any) => (
+                <aside class="goa-callout">
+                  <span class="goa-tag">In Goa'uld</span>{' '}
+                  <span class="goa-time">~{fmtClock(l.time)} · {l.timeBasis === 'subtitle' ? 'Subtitle time' : 'Guide time'}</span>
+                  <p class="goa-text">&ldquo;{l.text}&rdquo;</p>
+                  <p class="goa-meta">{l.speaker} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</p>
+                </aside>
+              ))}
+            </>
           ))}
         </div>
       </details>
@@ -584,24 +608,42 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
     <h2>Goa'uld in this {isMovie ? 'film' : 'episode'}</h2>
     {goauldLines.length > 0 ? (
       <>
-        <p class="meta">Every line of Goa'uld spoken in this {isMovie ? 'film' : 'episode'}, in order, with its translation where a source gives one. Lines with no sourced translation are marked as such; nothing is guessed.</p>
-        <ol class="goa-list">
-          {goauldLines.map((l: any) => (
-            <li>
-              <p class="goa-text">&ldquo;{l.text}&rdquo;</p>
-              <p class="goa-meta">
-                {l.speaker}
-                {l.scene && <> · {l.scene}</>}
-                {!l.scene && l.chunk && <> · Plot part {l.chunk}</>}
-                {' · '}
-                {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}
-                {l.translatedInEpisode && <> (translated in the episode itself)</>}
-              </p>
-              {l.note && <p class="goa-note">{l.note}</p>}
-              <p class="goa-src">Source: {l.source}</p>
-            </li>
-          ))}
+        <p class="meta">The lines themselves sit inside the plot, at the moment each is spoken, with its time. This is the compact index: line, time, translation. Lines from scenes the plot text does not reach are listed in full at the end.</p>
+        <ol class="goa-index">
+          {goauldLines.filter((l: any) => l.para !== null && l.para !== undefined).map((l: any) => {
+            const idx = goauldLines.indexOf(l);
+            return (
+              <li>
+                <span class="goa-time">~{fmtClock(l.time)}</span>{' '}
+                <strong>&ldquo;{l.text}&rdquo;</strong>{' '}
+                <span class="goa-meta">{l.speaker} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</span>{' '}
+                <a href={`#goa-line-${idx}`}>Jump to line</a>
+              </li>
+            );
+          })}
         </ol>
+        {goauldLines.some((l: any) => l.para === null || l.para === undefined) && (
+          <>
+            <h3>Lines from scenes beyond the plot text</h3>
+            <p class="meta">The plot text for this {isMovie ? 'film' : 'episode'} ends before these scenes, so these lines have no plot position to sit in. They are listed here in full, in episode order.</p>
+            <ol class="goa-list">
+              {goauldLines.filter((l: any) => l.para === null || l.para === undefined).map((l: any) => (
+                <li>
+                  <p class="goa-text"><span class="goa-time">~{fmtClock(l.time)} · {l.timeBasis === 'subtitle' ? 'Subtitle time' : 'Guide time'}</span> &ldquo;{l.text}&rdquo;</p>
+                  <p class="goa-meta">
+                    {l.speaker}
+                    {l.scene && <> · {l.scene}</>}
+                    {' · '}
+                    {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}
+                    {l.translatedInEpisode && <> (translated in the episode itself)</>}
+                  </p>
+                  {l.note && <p class="goa-note">{l.note}</p>}
+                  <p class="goa-src">Source: {l.source}</p>
+                </li>
+              ))}
+            </ol>
+          </>
+        )}
       </>
     ) : (
       <p>{goauld.note || `No Goa'uld is spoken in this ${isMovie ? 'film' : 'episode'}. Checked against: ${(goauld.sourcesChecked || []).join('; ')}.`}</p>
@@ -779,6 +821,14 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
     <p class="meta" style="margin:0.5rem 0 0">Paste a prompt into Gemini or Claude with this episode's study sheet (.md), then make its keyframe images with the Nano Banana Pro prompts it gives you.</p>
   </details>
 </section>
+
+{d.code === 'S01E01' && (
+  <aside class="backstory-box">
+    <span class="bs-tag">Backstory</span>
+    <p><strong><a href="/movie/">Backstory: Stargate, the 1994 movie</a></strong></p>
+    <p class="meta">This episode continues the film. The film page has everything, the same as every episode: full plot with an Explained version, Goa'uld with translations and timestamps, the before you watch briefing, references, cast, study questions and AI prompts.</p>
+  </aside>
+)}
 
 {(prev || next) && (
   <div class="pn-cards focus-hide">

@@ -204,6 +204,16 @@ try {
   console.log(`Goa'uld: ${withLines} units with lines (${totalLines} lines: ${translated} with a sourced translation, ${noTranslation} with no published translation), ${checkedNone} checked with none spoken, ${unchecked} not yet checked.`);
   const s1 = gfiles.get('S01E01');
   if (!s1 || !Array.isArray(s1.lines) || s1.lines.length < 20) warns.push('GOAULD: S01E01 must carry its complete verified line set (at least 20 lines).');
+  let untimed = 0, unanchored = 0;
+  for (const [code, g] of gfiles) {
+    if (!Array.isArray(g.lines)) continue;
+    for (const l of g.lines) {
+      if (typeof l.time !== 'number' || !l.timeBasis) untimed++;
+      if (l.para === null || l.para === undefined) unanchored++;
+    }
+  }
+  console.log(`Goa'uld times: ${untimed} lines missing a time, ${unanchored} lines without an inline plot position (scenes beyond the episode plot text).`);
+  if (untimed > 0) warns.push(`GOAULD: ${untimed} lines have no time (every line needs a subtitle or guide time).`);
   if (unchecked > 0) warns.push(`GOAULD: ${unchecked} units not yet checked: ${uncheckedCodes.slice(0, 12).join(', ')}${uncheckedCodes.length > 12 ? ', ...' : ''}`);
 } catch (e) {
   warns.push(`goauld validation failed: ${e.message}`);

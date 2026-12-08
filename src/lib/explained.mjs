@@ -412,6 +412,10 @@ export function buildExplainedPlot(input, libLookup) {
         return { lead, text, paraIndex: b.paraIndex };
       });
     }
+    const flatBullets = outGroups.flatMap((g) => g.bullets);
+    flatBullets.forEach((b, i) => {
+      b.paraEnd = i === flatBullets.length - 1 || flatBullets[i + 1].paraIndex !== b.paraIndex;
+    });
     stats.parts++;
     return { title, titleSource: source, groups: outGroups };
   });

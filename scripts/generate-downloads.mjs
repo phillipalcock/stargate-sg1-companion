@@ -182,7 +182,7 @@ function episodeSheet(ep, level, standalone) {
     if (Array.isArray(goa.lines) && goa.lines.length > 0) {
       for (const l of goa.lines) {
         const where = l.scene ? l.scene : l.chunk ? `Plot part ${l.chunk}` : '';
-        out.push(`- **${l.speaker}**: "${l.text}"${where ? ` (${where})` : ''}`);
+        out.push(`- **${l.speaker}**: "${l.text}"${where ? ` (${where})` : ''}${typeof l.time === 'number' ? ` [~${fmtClock(l.time)}, ${l.timeBasis === 'subtitle' ? 'subtitle time' : 'guide time'}]` : ''}`);
         out.push(`  Translation: ${l.translation ? `"${l.translation}"` : 'No published translation'}${l.translatedInEpisode ? ' (translated in the episode itself)' : ''}`);
         if (l.note) out.push(`  Note: ${l.note}`);
         out.push(`  Source: ${l.source}`, '');

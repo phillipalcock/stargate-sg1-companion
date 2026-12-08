@@ -878,112 +878,112 @@ He then takes another sip of beer and the two sit there in silence.
 
 ### Goa'uld in this episode
 
-- **Apophis**: "Jaffa! Kree!" (Plot part 2)
+- **Apophis**: "Jaffa! Kree!" (Plot part 2) [~3:24, subtitle time]
   Translation: "Jaffa, attention! (Listen up, Jaffa!)"
   Source: Stargate Wiki Goa'uld language page, entry: Kree
 
-- **Apophis**: "Teal'c, kree!" (Plot part 3)
+- **Apophis**: "Teal'c, kree!" (Plot part 3) [~3:30, subtitle time]
   Translation: "Teal'c, attention!"
   Source: Stargate Wiki Goa'uld language page, entry: Kree
 
-- **Apophis**: "Kree! Jaffa!" (Plot part 3)
+- **Apophis**: "Kree! Jaffa!" (Plot part 3) [~4:29, subtitle time]
   Translation: "Attention, Jaffa!"
   Source: Stargate Wiki Goa'uld language page, entry: Kree
 
-- **Apophis**: "Teal'c. A'la spree." (Plot part 4)
+- **Apophis**: "Teal'c. A'la spree." (Plot part 4) [~4:34, subtitle time]
   Translation: No published translation
   Note: Apophis speaks to Teal'c as he turns back towards the Stargate at the end of the gate room attack.
   Source: Stargate Wiki episode transcript
 
-- **Daniel Jackson**: "Cha'hali! Cha'hali." (Plot part 11)
+- **Daniel Jackson**: "Cha'hali! Cha'hali." (Plot part 11) [~29:13, subtitle time]
   Translation: "Lower your guns." (translated in the episode itself)
   Source: The episode itself: Daniel gives the English straight after, to his own team, and the Abydonians lower their weapons
 
-- **Daniel Jackson**: "Sha're, ben quar ri, Jack and his friends need to see the vili tao an." (Plot part 12)
+- **Daniel Jackson**: "Sha're, ben quar ri, Jack and his friends need to see the vili tao an." (Plot part 12) [~33:57, subtitle time]
   Translation: No published translation
   Note: Daniel mixes Abydonian words (ben quar ri, vili tao an) into an English sentence. No published translation for the Abydonian words.
-  Source: Stargate Wiki episode transcript
+  Source: Stargate Wiki episode transcript; subtitle file
 
-- **Sha're**: "Bonni wai?" (Plot part 12)
+- **Sha're**: "Bonni wai?" (Plot part 12) [~34:02, subtitle time]
   Translation: No published translation
   Note: Sha're asks this as Daniel is leaving; he answers that he will not be long, and she says goodbye. No published translation.
   Source: Stargate Wiki episode transcript
 
-- **Skaara**: "Sha're, shim rota! Shim rota!" (Plot part 13)
+- **Skaara**: "Sha're, shim rota! Shim rota!" (Plot part 13) [~39:47, subtitle time]
   Translation: No published translation
   Note: Skaara shouts to Sha're as the Goa'uld seize her in the Abydos gate room attack. No published translation.
   Source: Stargate Wiki episode transcript
 
-- **Daniel Jackson**: "Tao qua Ra." (Plot part 14)
+- **Daniel Jackson**: "Tao qua Ra." (Plot part 14) [~41:58, subtitle time]
   Translation: "Ra is dead." (translated in the episode itself)
-  Source: The episode itself: Daniel says 'Ra is dead' immediately before the Abydonian sentence
+  Source: The episode itself: Daniel says 'Ra is dead' immediately before the Abydonian sentence; the subtitle file places the line at that moment
 
-- **Daniel Jackson**: "Ni-ya. Ni-ya." (Plot part 15)
+- **Daniel Jackson**: "Ni-ya. Ni-ya." (Plot part 15) [~43:12, subtitle time]
   Translation: No published translation
   Note: Daniel gestures for the Abydonians to gather round him as he says it (transcript stage direction). No published word translation.
   Source: Stargate Wiki episode transcript
 
-- **Teal'c**: "C-Chel nok, her." (Plot part 16)
+- **Teal'c**: "C-Chel nok, her." (Plot part 16) [~46:50, subtitle time]
   Translation: "Good luck."
   Note: Teal'c says this to Skaara in the cell, then speaks to him in English: 'Your death cannot help her.'
   Source: Stargate Wiki Goa'uld language page, entry: Chel nok (Good luck, very well wishes; The Ultimate Visual Guide and the RPG Lexicon)
 
-- **Skaara**: "Na ne!" (Plot part 16)
+- **Skaara**: "Na ne!" (Plot part 16) [~46:50, subtitle time]
   Translation: No published translation
   Note: Skaara's defiant reply in the cell on Chulak. No published translation.
   Source: Stargate Wiki episode transcript
 
-- **Daniel Jackson**: "Chappa'ai?" (Arriving on Chulak, meeting the locals)
-  Translation: "Stargate"
-  Source: Stargate Wiki Goa'uld language page, entry: Chappa'ai (citing Children of the Gods)
-
-- **A man of Chulak**: "Chappa'ai!" (Arriving on Chulak, meeting the locals)
-  Translation: "Stargate"
-  Source: Stargate Wiki Goa'uld language page, entry: Chappa'ai (citing Children of the Gods)
-
-- **A man of Chulak**: "Chula a lazla?" (Arriving on Chulak, meeting the locals)
-  Translation: "Do you choose?" (translated in the episode itself)
-  Source: Stargate Wiki Goa'uld language page, entry: Chula a lazla (RPG Lexicon); Daniel translates the sense in the episode: 'They want to know if we're here to choose.'
-
-- **Daniel Jackson**: "Arush?" (Arriving on Chulak, meeting the locals)
-  Translation: No published translation
-  Note: Daniel asks, in the local language, to be taken to a village or town. No published translation for the word itself.
-  Source: Stargate Wiki episode transcript
-
-- **A man of Chulak**: "Yah, alla. Chulak. Chulak." (Arriving on Chulak, meeting the locals)
-  Translation: No published translation
-  Note: The local answers and names his town, Chulak. No published translation for the rest of the line.
-  Source: Stargate Wiki episode transcript
-
-- **A man of Chulak**: "Atuhara a lazla." (In the town on Chulak, announced at the feast)
-  Translation: No published translation
-  Note: The line ends with lazla, 'choose' (see Chula a lazla above). The full phrase has no published translation.
-  Source: Stargate Wiki episode transcript
-
-- **Apophis**: "Yametha, re!" (Apophis's palace on Chulak: the captured airman is inspected)
+- **Apophis**: "Yametha, re!" (Apophis's palace on Chulak: the captured airman is inspected) [~52:52, subtitle time]
   Translation: No published translation
   Note: Apophis calls the Jaffa priestess forward to inspect the captured airman. No published translation.
   Source: Stargate Wiki episode transcript
 
-- **Teal'c**: "Shaka ha! Kree hol mel, Goa'uld!" (The choosing ceremony on Chulak)
+- **Daniel Jackson**: "Chappa'ai?" (Arriving on Chulak, meeting the locals) [~66:22, subtitle time]
+  Translation: "Stargate"
+  Source: Stargate Wiki Goa'uld language page, entry: Chappa'ai (citing Children of the Gods)
+
+- **A man of Chulak**: "Chappa'ai!" (Arriving on Chulak, meeting the locals) [~66:23, subtitle time]
+  Translation: "Stargate"
+  Source: Stargate Wiki Goa'uld language page, entry: Chappa'ai (citing Children of the Gods)
+
+- **A man of Chulak**: "Chula a lazla?" (Arriving on Chulak, meeting the locals) [~66:32, subtitle time]
+  Translation: "Do you choose?" (translated in the episode itself)
+  Source: Stargate Wiki Goa'uld language page, entry: Chula a lazla (RPG Lexicon); Daniel translates the sense in the episode: 'They want to know if we're here to choose.'
+
+- **Daniel Jackson**: "Arush?" (Arriving on Chulak, meeting the locals) [~67:00, subtitle time]
+  Translation: No published translation
+  Note: Daniel asks, in the local language, to be taken to a village or town. No published translation for the word itself.
+  Source: Stargate Wiki episode transcript
+
+- **A man of Chulak**: "Yah, alla. Chulak. Chulak." (Arriving on Chulak, meeting the locals) [~67:02, subtitle time]
+  Translation: No published translation
+  Note: The local answers and names his town, Chulak. No published translation for the rest of the line.
+  Source: Stargate Wiki episode transcript
+
+- **A man of Chulak**: "Atuhara a lazla." (In the town on Chulak, announced at the feast) [~68:26, subtitle time]
+  Translation: No published translation
+  Note: The line ends with lazla, 'choose' (see Chula a lazla above). The full phrase has no published translation.
+  Source: Stargate Wiki episode transcript
+
+- **Teal'c**: "Shaka ha! Kree hol mel, Goa'uld!" (The choosing ceremony on Chulak) [~74:12, subtitle time]
   Translation: "They are going to choose." (translated in the episode itself)
   Note: Word note from the Stargate Wiki Goa'uld language page: kree hol mel can also be read as 'stand by' or 'wait'.
   Source: The episode itself: Skaara translates for O'Neill straight after ('They're going to choose... who will be the children of the gods')
 
-- **Apophis**: "Jaffa!" (The choosing ceremony on Chulak)
+- **Apophis**: "Jaffa!" (The choosing ceremony on Chulak) [~74:38, subtitle time]
   Translation: No published translation
   Note: Apophis summons his Jaffa by name as he presents Sha're.
   Source: Stargate Wiki episode transcript
 
-- **Teal'c**: "Benna! Ya wan, ya daru!" (The choosing ceremony on Chulak: the prisoners are made to kneel)
+- **Teal'c**: "Benna! Ya wan, ya daru!" (The choosing ceremony on Chulak: the prisoners are made to kneel) [~75:16, subtitle time]
   Translation: "Kneel before your masters!" (translated in the episode itself)
   Source: The episode itself: Teal'c gives the English straight after the Goa'uld
 
-- **Teal'c**: "Benna, ya wan ya daru! Choose!" (The choosing ceremony on Chulak)
+- **Teal'c**: "Benna, ya wan ya daru! Choose!" (The choosing ceremony on Chulak) [~75:49, subtitle time]
   Translation: "Kneel before your masters! Choose!" (translated in the episode itself)
   Source: The episode itself: Teal'c repeats the command and adds the English word 'Choose!'
 
-- **Skaara**: "Na-nay, na nay!" (The escape from the palace on Chulak)
+- **Skaara**: "Na-nay, na nay!" (The escape from the palace on Chulak) [~76:59, subtitle time]
   Translation: No published translation
   Note: Skaara calls out to O'Neill during the escape. No published translation.
   Source: Stargate Wiki episode transcript
