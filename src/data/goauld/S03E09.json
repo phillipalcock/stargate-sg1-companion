@@ -1,0 +1,34 @@
+{
+  "code": "S03E09",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Rules of Engagement/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Kel vak and Shel kek)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 402,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Kel vak Jaffa.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c speaks this to Captain Rogers in the camp tent, and Rogers at once realises SG-1 are not from another quadrant. The language page lists 'Kel' on its own as a question word (where, when is, what). No published translation for the full line."
+    },
+    {
+      "chunk": 1,
+      "para": 2,
+      "time": 913,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Shel'kek.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c dismisses Rogers from the armoury tent, and Rogers leaves at once. The language page lists the similar 'Shal kek' as 'Dismissed', but the transcript spelling is 'Shel'kek', so the line is recorded without a translation rather than assumed to be the same phrase."
+    }
+  ]
+}

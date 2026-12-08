@@ -1,0 +1,34 @@
+{
+  "code": "S04E03",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Upgrades/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page dictionary (cached vocabulary)"
+  ],
+  "lines": [
+    {
+      "chunk": 2,
+      "para": 4,
+      "time": 1399,
+      "timeBasis": "guide",
+      "speaker": "Lead Jaffa",
+      "text": "Onak kree!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript (Upgrades/Transcript)",
+      "translatedInEpisode": false,
+      "note": "The lead Jaffa guarding the Stargate on the battleship planet shouts this as SG-1 come through the Gate. The language page gives \"Onak\" as Goa'uld or God and \"Kree\" as attention or listen, but the phrase as a whole has no entry, so no translation was assumed."
+    },
+    {
+      "chunk": 2,
+      "para": 5,
+      "time": 1567,
+      "timeBasis": "guide",
+      "speaker": "Jaffa",
+      "text": "Halt kree!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript (Upgrades/Transcript)",
+      "translatedInEpisode": false,
+      "note": "A Jaffa corners O'Neill and Carter over the collapsed Daniel Jackson and orders them to stop, mixing the English word \"Halt\" with the Goa'uld \"kree\". The language page gives \"Kree\" alone as attention or listen, but the mixed command as spoken has no published translation."
+    }
+  ]
+}

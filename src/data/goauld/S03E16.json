@@ -1,0 +1,22 @@
+{
+  "code": "S03E16",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Urgo (episode)/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary entry for Kree)"
+  ],
+  "lines": [
+    {
+      "chunk": 3,
+      "para": 11,
+      "time": 2905,
+      "timeBasis": "guide",
+      "speaker": "Urgo",
+      "text": "Kree!",
+      "translation": "Attention!",
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page, dictionary entry for Kree",
+      "translatedInEpisode": false,
+      "note": "Urgo, an alien program who speaks English throughout, drops this single Goa'uld word in as an exclamation while urging Teal'c to attack Togar: 'Kree! Jump him, give him a double jaffa, go on.' His earlier lowercase use of the same word inside a rambling English sentence ('Uh, kree. Anywhere.') was not recorded as a separate line."
+    }
+  ]
+}

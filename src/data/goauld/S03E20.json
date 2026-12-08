@@ -1,0 +1,46 @@
+{
+  "code": "S03E20",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Maternal Instinct/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page dictionary (cached vocabulary)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 0,
+      "time": 0,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Tak'ma'tay Bra'tac.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript (Maternal Instinct/Transcript)",
+      "translatedInEpisode": false,
+      "note": "Teal'c greets Bra'tac with this in the infirmary. The language page lists the similar greetings \"Tek'ma'te\" (friend, greeting of respect), \"Tal'ma'te\" (affectionate greeting, farewell) and \"Tak mal tiak\" (greeting, you are remembered), but none matches the transcript spelling \"Tak'ma'tay\", so no translation was assumed."
+    },
+    {
+      "chunk": 1,
+      "para": 0,
+      "time": 0,
+      "timeBasis": "guide",
+      "speaker": "Bra'tac",
+      "text": "Kra'mel'kara.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript (Maternal Instinct/Transcript)",
+      "translatedInEpisode": false,
+      "note": "Bra'tac says this single phrase to his dying apprentice Moac in the operating room, just before Moac dies. The language page has no entry for it and no published translation was found."
+    },
+    {
+      "chunk": 2,
+      "para": 5,
+      "time": 2968,
+      "timeBasis": "guide",
+      "speaker": "Head Jaffa",
+      "text": "Kree lo'tak.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript (Maternal Instinct/Transcript)",
+      "translatedInEpisode": false,
+      "note": "The head Jaffa says this to his troops after O'Neill orders them to drop their weapons outside the temple. The language page gives \"Kree\" alone as attention or listen, but \"lo'tak\" has no entry, so the line as a whole has no published translation."
+    }
+  ]
+}

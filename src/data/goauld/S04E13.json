@@ -1,0 +1,21 @@
+{
+  "code": "S04E13",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (The Curse/Transcript), read in full"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 535,
+      "timeBasis": "guide",
+      "speaker": "Daniel Jackson",
+      "text": "Hako kra terak shree.",
+      "translation": "Banished to oblivion.",
+      "source": "The episode itself: Daniel Jackson reads the line aloud from the Goa'uld symbols on the Isis jar and Teal'c translates it for him",
+      "translatedInEpisode": true,
+      "note": "The line is written in Goa'uld symbols on the canopic jar of Isis; Daniel Jackson reads it aloud over the phone and Teal'c gives the translation at once. Osiris, once awakened, speaks only English in this episode."
+    }
+  ]
+}

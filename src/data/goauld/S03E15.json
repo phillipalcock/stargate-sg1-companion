@@ -1,0 +1,22 @@
+{
+  "code": "S03E15",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Pretense/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for a matching entry)"
+  ],
+  "lines": [
+    {
+      "chunk": 2,
+      "para": 5,
+      "time": 3004,
+      "timeBasis": "guide",
+      "speaker": "Zipacna",
+      "text": "Re'nuk'tok.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Zipacna speaks this single word into a small communication device straight after the Triad verdict, and the Goa'uld attack on Tollana's ion cannons begins at once. No published translation."
+    }
+  ]
+}

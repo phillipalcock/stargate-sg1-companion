@@ -1,0 +1,105 @@
+{
+  "code": "S04E04",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Crossroads/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page dictionary (cached vocabulary)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 0,
+      "time": 0,
+      "timeBasis": "guide",
+      "speaker": "Shan'auc",
+      "text": "Tal matte, Teal'c.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript (Crossroads/Transcript)",
+      "translatedInEpisode": false,
+      "note": "Shan'auc greets Teal'c with this in the Gate room on her arrival. The language page lists the similar \"Tal'ma'te\" as an affectionate greeting or farewell, and \"Tek'ma'te\" as a greeting of respect, but neither matches the transcript spelling \"Tal matte\", so no translation was assumed."
+    },
+    {
+      "chunk": 1,
+      "para": 0,
+      "time": 0,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Kell matte!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript (Crossroads/Transcript)",
+      "translatedInEpisode": false,
+      "note": "Teal'c returns Shan'auc's greeting in the Gate room. The language page has no entry for \"Kell matte\" and no published translation was found."
+    },
+    {
+      "chunk": 1,
+      "para": 0,
+      "time": 0,
+      "timeBasis": "guide",
+      "speaker": "Shan'auc",
+      "text": "Taluk, mak kal'ma. Shal tai…shal tai…shal tai.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript (Crossroads/Transcript)",
+      "translatedInEpisode": false,
+      "note": "Shan'auc speaks this to her symbiote in the briefing room as it begins to emerge from her pouch, and it recedes. The language page gives \"Kal'ma\" as child, the name she uses for the symbiote, but the line as a whole has no entry and no published translation was found."
+    },
+    {
+      "chunk": 1,
+      "para": 2,
+      "time": 646,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Tal shak kree!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript (Crossroads/Transcript)",
+      "translatedInEpisode": false,
+      "note": "Teal'c shouts this at Shan'auc during their argument in her quarters. The language page lists the similar \"Tal shak!\" as attack, but the transcript line adds \"kree\", so the line as spoken has no exact entry and no translation was assumed."
+    },
+    {
+      "chunk": 1,
+      "para": 2,
+      "time": 646,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Kell shah Daniel Jackson!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript (Crossroads/Transcript)",
+      "translatedInEpisode": false,
+      "note": "Teal'c greets Daniel Jackson with this in the corridor the next morning. The language page has no entry for \"Kell shah\"; its \"Kel shak\" means what or what is going on, which does not fit a greeting and is spelled differently, so no translation was assumed."
+    },
+    {
+      "chunk": 1,
+      "para": 3,
+      "time": 1067,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Tal matte, Shan'auc.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript (Crossroads/Transcript)",
+      "translatedInEpisode": false,
+      "note": "Teal'c says this farewell to Shan'auc in the Tok'ra tunnels before leaving for Earth. As with her greeting on arrival, the similar dictionary entry \"Tal'ma'te\" is spelled differently, so no translation was assumed."
+    },
+    {
+      "chunk": 1,
+      "para": 3,
+      "time": 1067,
+      "timeBasis": "guide",
+      "speaker": "Shan'auc",
+      "text": "Tal matte, my love!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript (Crossroads/Transcript)",
+      "translatedInEpisode": false,
+      "note": "Shan'auc answers Teal'c's farewell with the same Goa'uld phrase, followed by the English words \"my love\". The phrase itself matches no dictionary entry exactly, so no translation was assumed."
+    },
+    {
+      "chunk": 2,
+      "para": 5,
+      "time": 2037,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Shan'auc, Tal mek. Creon te shree. Tal mek.",
+      "translation": "Our love does not end in death.",
+      "source": "The episode itself: Daniel Jackson translates the words aloud as Teal'c speaks them over Shan'auc's body in the Gate room.",
+      "translatedInEpisode": true
+    }
+  ]
+}

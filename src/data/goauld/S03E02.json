@@ -1,0 +1,22 @@
+{
+  "code": "S03E02",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Seth/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Tok'ra kree chok and Kree)"
+  ],
+  "lines": [
+    {
+      "chunk": 2,
+      "para": 5,
+      "time": 2307,
+      "timeBasis": "guide",
+      "speaker": "Seth",
+      "text": "Tok'ra kree chok!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Seth snarls this at Selmak in the escape tunnel when Jacob pulls his hood away, then attacks him with his ribbon device. 'Kree' on its own is the call to attention. No published translation for the phrase as transcribed."
+    }
+  ]
+}

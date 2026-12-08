@@ -1,0 +1,142 @@
+{
+  "code": "S03E01",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Into the Fire/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Kree, Kree tak, Kel nok shree, Ha'tak, Chappa'ai and Tal)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 195,
+      "timeBasis": "guide",
+      "speaker": "Hathor",
+      "text": "Jaffa! Kree mel!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Hathor calls to Trofsky as gunfire is heard in the pyramid, just after the symbiote is implanted in O'Neill. 'Kree' on its own is the call to attention. No published translation for the phrase as transcribed."
+    },
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 195,
+      "timeBasis": "guide",
+      "speaker": "Hathor",
+      "text": "Jaffa. Lok shak tal makka kree!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Hathor gives this order to Raleigh as she leaves the cryogenics room with her Jaffa guards. No published translation."
+    },
+    {
+      "chunk": 1,
+      "para": 2,
+      "time": 785,
+      "timeBasis": "guide",
+      "speaker": "Trofsky",
+      "text": "Jaffa! Chel'ets!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Trofsky orders his Jaffa forward as Makepeace's rescue team fights through the corridor. No published translation."
+    },
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 195,
+      "timeBasis": "guide",
+      "speaker": "Hathor",
+      "text": "Jaffa kree!",
+      "translation": "Jaffa, attention!",
+      "source": "Stargate Wiki Goa'uld language page, entry: Kree",
+      "translatedInEpisode": false,
+      "note": "Hathor summons her Jaffa when she confronts Raleigh in the cryogenics room and finds her with O'Neill's tank."
+    },
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 195,
+      "timeBasis": "guide",
+      "speaker": "Raleigh",
+      "text": "Kel'noc shree Jaffa!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Raleigh defies Hathor and declares herself Tok'ra, then says the sense in English: 'I am of the Tok'ra.' The language page lists the similar 'Kel nok shree Jaffa' as 'I am no Jaffa', but the transcript spelling is 'Kel'noc', so the line is recorded without a translation rather than assumed to be the same phrase."
+    },
+    {
+      "chunk": 1,
+      "para": 2,
+      "time": 785,
+      "timeBasis": "guide",
+      "speaker": "Trofsky",
+      "text": "Jaffa, ha'tak.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Trofsky gives the order at the Stargate clearing and the staff cannon towers rise and open fire. The language page lists 'Ha'tak' as 'Attack vessel, or simply attack', but here it is a spoken order in a sentence, so no full translation is recorded."
+    },
+    {
+      "chunk": 1,
+      "para": 3,
+      "time": 1636,
+      "timeBasis": "guide",
+      "speaker": "Trofsky",
+      "text": "Kree! Chappa'ai!",
+      "translation": "Attention! Stargate!",
+      "source": "Stargate Wiki Goa'uld language page, entries: Kree; Chappa'ai",
+      "translatedInEpisode": false,
+      "note": "Trofsky alerts his Jaffa as the Stargate begins to activate for Hammond's contact attempt."
+    },
+    {
+      "chunk": 2,
+      "para": 6,
+      "time": 3094,
+      "timeBasis": "guide",
+      "speaker": "O'Neill",
+      "text": "Jaffa, kree!",
+      "translation": "Jaffa, attention!",
+      "source": "Stargate Wiki Goa'uld language page, entry: Kree",
+      "translatedInEpisode": false,
+      "note": "O'Neill, pretending to be a Goa'uld host, calls out to Trofsky's Jaffa at the gate to buy time."
+    },
+    {
+      "chunk": 2,
+      "para": 6,
+      "time": 3094,
+      "timeBasis": "guide",
+      "speaker": "Trofsky",
+      "text": "Kel mak, Goa'uld! Kree tak!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Trofsky challenges O'Neill, who plainly does not understand him. The language page lists 'Kree tak?' as 'Is this a trick?', but that entry is a question and the transcript line ends with an exclamation, so it is not assumed to be the same line. No published translation for 'Kel mak'."
+    },
+    {
+      "chunk": 2,
+      "para": 6,
+      "time": 3094,
+      "timeBasis": "guide",
+      "speaker": "Trofsky",
+      "text": "Jaffa kree, Chappa'ai!",
+      "translation": "Jaffa, attention, the Stargate!",
+      "source": "Stargate Wiki Goa'uld language page, entries: Kree; Chappa'ai",
+      "translatedInEpisode": false,
+      "note": "Trofsky alerts his Jaffa as the Stargate activates behind O'Neill."
+    },
+    {
+      "chunk": 2,
+      "para": 6,
+      "time": 3094,
+      "timeBasis": "guide",
+      "speaker": "Bra'tac",
+      "text": "Jaffa! Tal bet! Tal bet!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Bra'tac orders Trofsky's surviving Jaffa to stand down after the fight at the gate, and they surrender. The language page lists 'Tal' on its own as 'Wait', but 'Tal bet' has no entry, so no full translation is recorded."
+    }
+  ]
+}

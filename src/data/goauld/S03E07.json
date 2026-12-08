@@ -1,0 +1,34 @@
+{
+  "code": "S03E07",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Deadman Switch/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Barokna)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 0,
+      "time": 0,
+      "timeBasis": "guide",
+      "speaker": "Aris Boch",
+      "text": "Barokna.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Aris Boch speaks this single word in the clearing and the door of his cloaked Goa'uld cargo ship becomes visible and opens. The episode does not name the language, and the language page has no entry for it, so it is recorded as the ship's spoken command word with no translation."
+    },
+    {
+      "chunk": 1,
+      "para": 2,
+      "time": 1171,
+      "timeBasis": "guide",
+      "speaker": "Daniel Jackson",
+      "text": "Barokna!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Daniel, working through what Aris Boch said earlier, repeats the word and the ship's door slides open, confirming it as the voice command. No published translation."
+    }
+  ]
+}

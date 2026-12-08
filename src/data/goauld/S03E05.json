@@ -1,0 +1,22 @@
+{
+  "code": "S03E05",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Learning Curve/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Kel mel and Kel)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 2,
+      "time": 1287,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Kel mel, Daniel Jackson.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c greets Daniel as he enters the Orban gate room, where Daniel is uncovering the mosaic around the DHD. The language page lists 'Kel' on its own as a question word (where, when is, what) and 'Hol mel' as 'Hold your fire', but 'Kel mel' has no entry, so no translation is recorded."
+    }
+  ]
+}

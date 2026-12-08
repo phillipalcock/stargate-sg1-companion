@@ -1,0 +1,118 @@
+{
+  "code": "S03E03",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Fair Game/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Shol'va, Onak, Kree, Tak and the conference lines)"
+  ],
+  "lines": [
+    {
+      "chunk": 2,
+      "para": 7,
+      "time": 1357,
+      "timeBasis": "guide",
+      "speaker": "Cronus",
+      "text": "Sholva!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Cronus spits this at Teal'c in the corridor outside the Goa'uld quarters. The language page lists 'Shol'va' as 'Traitor/heretic', but the transcript spelling is 'Sholva', without the apostrophe, so the line is recorded without a translation rather than assumed to be the same word."
+    },
+    {
+      "chunk": 2,
+      "para": 7,
+      "time": 1357,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Onak holka shaka!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c answers Cronus in Goa'uld in the corridor confrontation over the security cameras. The language page lists 'Onak' on its own as 'Goa'uld, God'. No published translation for the full line."
+    },
+    {
+      "chunk": 2,
+      "para": 7,
+      "time": 1357,
+      "timeBasis": "guide",
+      "speaker": "Cronus",
+      "text": "Treena arik croonaka shol’va!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Cronus replies to Teal'c before Daniel steps between them. No published translation."
+    },
+    {
+      "chunk": 2,
+      "para": 7,
+      "time": 1357,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Kelmar tokeem.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c's parting line to Cronus after Cronus orders him not to show his face again. No published translation."
+    },
+    {
+      "chunk": 2,
+      "para": 7,
+      "time": 1357,
+      "timeBasis": "guide",
+      "speaker": "Nirrti",
+      "text": "Onak arik kree.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Nirrti speaks during the System Lords' opening exchange at the conference table, before the lords turn on each other. Word notes from the language page: 'Onak' is 'Goa'uld, God' and 'Kree' is the call to attention. No published translation for the full line."
+    },
+    {
+      "chunk": 2,
+      "para": 7,
+      "time": 1357,
+      "timeBasis": "guide",
+      "speaker": "Cronus",
+      "text": "Koracca aseemu!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Cronus answers Nirrti at the conference table. No published translation."
+    },
+    {
+      "chunk": 2,
+      "para": 7,
+      "time": 1357,
+      "timeBasis": "guide",
+      "speaker": "Yu",
+      "text": "Kornak kree! Keena arik Asgard!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Yu thumps the table and answers the other lords. 'Kree' on its own is the call to attention. No published translation for the full line."
+    },
+    {
+      "chunk": 2,
+      "para": 7,
+      "time": 1357,
+      "timeBasis": "guide",
+      "speaker": "Cronus",
+      "text": "Gonach!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Cronus snaps this at O'Neill after O'Neill speaks out of turn, then storms out of the conference room. No published translation."
+    },
+    {
+      "chunk": 3,
+      "para": 11,
+      "time": 2905,
+      "timeBasis": "guide",
+      "speaker": "Nirrti",
+      "text": "Go'tak!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Nirrti snarls this as Yu accuses her of coveting Cronus' territory, just before Yu grabs her and she vanishes. The language page lists 'Tak' on its own as 'Trick', but 'Go'tak' has no entry, so no translation is recorded."
+    }
+  ]
+}
