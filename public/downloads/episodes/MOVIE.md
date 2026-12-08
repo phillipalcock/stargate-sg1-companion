@@ -181,6 +181,12 @@ O'Neil and his surviving men, Kawalsky (John Diehl) and Ferretti (French Stewart
 
 > **O'Neil:** I'll be seeing you around... Doctor Jackson.
 
+## Sidelines in this episode
+
+- **False gods, faith and religion:** Meanwhile Sha'uri leads Jackson to a room filled with writings, where he discovers the truth: the people of Abydos are ruled by an alien being posing as the god Ra, who has achieved immortal life inside a human body and forces the...
+
+- **Family, loss and what the job costs:** O'Neil has recently suffered the death of his son, who accidentally killed himself with his father's gun, and he has become sullen and morose.
+
 ## Goa'uld in this film
 
 The alien speech in the 1994 film is Ancient Egyptian, not Goa'uld: the film predates the Goa'uld language, which was created for the series. Egyptologist Stuart Tyson Smith was credited with ensuring the hieroglyphs and spoken Ancient Egyptian in the film were accurate (Wikipedia). Daniel translates the Egyptian in the film itself. No Goa'uld lines are recorded for the film.
