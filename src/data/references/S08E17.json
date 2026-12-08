@@ -1,0 +1,86 @@
+{
+  "callbacks": [
+    {
+      "laterCode": "S09E13",
+      "laterTitle": "Ripple Effect",
+      "note": "This comes back: watch what happens when a Teal'c (Christopher Judge) from an alternate reality refers to these events in Ripple Effect (S09E13), showing they happened in his reality too.",
+      "para": null,
+      "scene": "The Dakara weapon firing through every Stargate in the galaxy",
+      "source": "Stargate Wiki episode page, Notes",
+      "who": "Teal'c (Christopher Judge) from an alternate reality"
+    },
+    {
+      "para": null,
+      "scene": "Whole episode",
+      "laterCode": "S09E06",
+      "laterTitle": "Beachhead",
+      "who": "Vala Mal Doran (Claudia Black) and Nerus trade on what happened here",
+      "note": "This comes back: watch Vala Mal Doran (Claudia Black) and Nerus trade on what happened here when the Ori force their way through the supergate in Beachhead.",
+      "source": "Stargate Wiki, Beachhead episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "checked": true,
+  "code": "S08E17",
+  "memes": [],
+  "production": {
+    "broadcast": [
+      {
+        "source": "Stargate Wiki episode page, Awards",
+        "text": "The episode was nominated for a Leo Award for Dramatic Series: Best Visual Effects, and for a Primetime Emmy Award for Outstanding Special Visual Effects for a Series."
+      },
+      {
+        "source": "Stargate Wiki episode page, Notes",
+        "text": "Writers and producers Paul Mullie and Joseph Mallozzi cameo in a panning shot in an SGC corridor, shooting at the Replicators. The montage of gates activating at the end replays shots from earlier episodes: Juna from Double Jeopardy, Chulak from Family, Vyus from Past and Present, Hadante from Prisoners, the planet from Forever in a Day, and PJ2-445 from One False Step, that last shot flipped horizontally."
+      },
+      {
+        "source": "Stargate Wiki episode page, Notes",
+        "text": "The Dakara superweapon control panel appears to be the same prop as the Ancient control panel featured in Window of Opportunity (S04E06)."
+      }
+    ],
+    "commentary": [],
+    "explainers": [],
+    "goofs": [
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "During the Replicator attack on Stargate Command, a reused shot from Menace (S05E19) shows Teal'c (Christopher Judge) against the wall with the other soldiers, although he is over Dakara in this episode."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "Tolok states they control 5 Ha'tak, yet the previous scene clearly shows 6. After he sends 2 away, only 2 are left over the planet when Ba'al's fleet arrives, then 3 while Ba'al attacks, and 2 again when the Replicator fleet arrives."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "All the muzzle flashes in the slow motion shots just before the Dakara superweapon fires use a single image overlay in each clip. Real muzzle flashes would be similar between shots, but not completely identical."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "The visible energy wave from the superweapon that sweeps through Stargate Command would not stop at the base perimeter. Everyone on Earth with their eyes open would see it, effectively revealing the Stargate Program with no suitable cover story."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "A blast door flexes when the C-4 sticks are pressed onto it."
+      },
+      {
+        "source": "Stargate Wiki episode page, Notes",
+        "text": "When the Replicators are frozen in place on Dakara at about 34:30, a Replicator fixed to the side of the small wall next to the stairs can be seen and heard falling off."
+      }
+    ],
+    "homeMedia": [],
+    "locations": []
+  },
+  "references": [],
+  "rejected": [
+    {
+      "candidate": "Carter explaining Ba'al's part by referring to Avenger 2.0 (S07E09)",
+      "reason": "Avenger 2.0 is an earlier episode, so the reference points backward, not to a later callback from this episode."
+    },
+    {
+      "candidate": "The Dakara weapon being matched to the Replicator disruptor wave output, although the Replicators had already adapted to that output",
+      "reason": "The wiki page itself works through the logic and offers a possible in story answer, so it is a debated plot point, not a documented goof."
+    }
+  ],
+  "sourcesChecked": [
+    "Stargate Wiki episode page Reckoning, Part 2 (Notes, Goofs, Awards), read 2026-12-08",
+    "Repo export trivia field for S08E17, read 2026-12-08"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "code": "S06E19",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page The Changeling (Notes: Trivia, Production notes, Cultural references, Cast and crew, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The parts of the episode in which Teal'c is human were filmed in Coquitlam, in the Greater Vancouver Regional District, using trucks and uniforms from the Coquitlam Fire Department.",
+        "source": "Stargate Wiki episode page, Notes: Production notes"
+      },
+      {
+        "text": "The accident scene was filmed at the Taylor Way overpass, the real location named in the episode.",
+        "source": "Stargate Wiki episode page, Notes: Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Major Samantha Carter (Amanda Tapping) reacts to Jacob Carter (Carmen Argenziano) before he has come through the gate.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In the fire truck, the C on the back of Major Samantha Carter's (Amanda Tapping) coat is missing. At the accident scene it has returned.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Ending a radio call, Major Samantha Carter (Amanda Tapping) says \"over and out\". The two words are not used together: over ends a single message, out ends the conversation.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Teal'c (Christopher Judge) is dressed in scrubs, which hospital staff wear. As a patient he should be in a hospital gown.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "As the shot pans over the battlefield at about 24:28, one of the supposedly dead Jaffa moves his arm slightly.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At the picnic table outside the hospital, the hand positions of Teal'c (Christopher Judge) and Dr. Daniel Jackson (Michael Shanks) change between shots without either man moving them.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "While the team discusses giving tretonin to Teal'c and Bra'tac, Teal'c (Christopher Judge) is shivering in close up but very still in the wide shot.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "The Firehouse, Richard Dean Anderson's earlier TV movie",
+      "reason": "The wiki notes that the firehouse theme echoes the earlier film, but documents no creator for it, and the link is thematic rather than a reference made within the episode."
+    },
+    {
+      "candidate": "Doctor Who episode Amy's Choice",
+      "reason": "The wiki notes the similar two worlds premise, but Amy's Choice aired in 2010, seven years after this episode, so it is a later parallel and not a reference made here."
+    }
+  ]
+}

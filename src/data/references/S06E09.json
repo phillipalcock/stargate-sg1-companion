@@ -1,0 +1,51 @@
+{
+  "code": "S06E09",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Allegiance (Notes: Trivia, Cultural references, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "A Zat'nik'tel is heard opening, though no Zat is seen to open, probably because there were not enough Zat props available.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "A 420nm electromagnetic field is visible light, so the naquadah reactor at 50 percent output should be giving off bright blue violet light.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Shirtless Jaffa in the establishing shots have no symbiote pouches.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Electromagnetic spectrum",
+        "text": "The electromagnetic spectrum runs from radio waves through visible light to gamma rays. Visible light occupies roughly 400 to 700 nanometres, so a 420 nanometre field sits in the violet part of the visible range.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 6,
+      "scene": null,
+      "moment": "An unseen attacker with vision beyond the human range stalks the camp and drags victims away, and the episode's incidental music is written in homage to Predator.",
+      "kind": "homage",
+      "work": "Predator",
+      "creator": "John McTiernan",
+      "year": 1987,
+      "explainer": "Predator (1987), directed by John McTiernan, pits soldiers against a cloaked alien hunter that sees in infra red. This episode's cloaked attacker and score follow the same pattern.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": []
+}

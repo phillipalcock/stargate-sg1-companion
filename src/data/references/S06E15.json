@@ -1,0 +1,67 @@
+{
+  "code": "S06E15",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Paradise Lost (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "Most of the episode was shot at Pitt Lake, near Vancouver, as shown in the DVD documentary.",
+        "source": "Stargate Wiki episode page, Notes: Production notes (DVD documentary)"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "At about 31:39, during his paranoid episode, Colonel Jack O'Neill (Richard Dean Anderson) knocks a metal vase off a hay stack. In the next mid range shot the vase is back on top of the stack.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The ribcage of the skeleton closest to the camera is clearly plastic.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Episode title",
+      "moment": "The episode title names John Milton's Paradise Lost, and the wiki draws the parallel between Harold Maybourne (Tom McBeath) and Lucifer.",
+      "kind": "title reference",
+      "work": "Paradise Lost",
+      "creator": "John Milton",
+      "year": 1667,
+      "explainer": "Paradise Lost is John Milton's epic poem of 1667, telling the fall of Lucifer and the expulsion of Adam and Eve from Eden.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "Harold Maybourne (Tom McBeath) offers Colonel Jack O'Neill (Richard Dean Anderson) the gate address \"for what's behind door number one\".",
+      "kind": "direct quote",
+      "work": "Let's Make a Deal",
+      "creator": "Stefan Hatos and Monty Hall",
+      "year": 1963,
+      "explainer": "Let's Make a Deal is the American game show, first aired in 1963 and hosted by Monty Hall, in which contestants chose between prizes hidden behind numbered doors.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S08E13",
+      "laterTitle": "It's Good To Be King",
+      "who": "Harold Maybourne (Tom McBeath)",
+      "note": "This comes back: watch what happens when Harold Maybourne (Tom McBeath) is found again in It's Good To Be King (S08E13).",
+      "source": "Stargate Wiki episode page, Notes: Trivia"
+    }
+  ],
+  "rejected": []
+}

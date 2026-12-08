@@ -1,0 +1,83 @@
+{
+  "code": "S07E01",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "The AIM 120A air to air missile is steered by fins using aerodynamic forces and could not fly the trajectory shown in space, and the dogfights look atmospheric rather than zero gravity, a pattern the wiki notes has come to be called Star Wars physics.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 4,
+      "scene": null,
+      "moment": "Dr. Daniel Jackson (Michael Shanks), trying on his glasses, comments on Colonel Jack O'Neill (Richard Dean Anderson) and his hair, a nod to the different hair of Kurt Russell in the Stargate film and Richard Dean Anderson in the series",
+      "kind": "homage",
+      "work": "Stargate (film)",
+      "creator": "Roland Emmerich",
+      "year": 1994,
+      "explainer": "The 1994 feature film starred Kurt Russell as Jack O'Neil, with one l in the surname, before Richard Dean Anderson took the role for television.",
+      "source": "Stargate Wiki episode page, Production notes"
+    },
+    {
+      "para": null,
+      "scene": "Dr. Daniel Jackson greets Colonel Jack O'Neill after his return",
+      "moment": "Jackson calls O'Neill by the nickname Jim",
+      "kind": "homage",
+      "work": "Star Trek",
+      "creator": "Gene Roddenberry",
+      "year": 1966,
+      "explainer": "In the Star Trek films, James T. Kirk has to remind a resurrected Spock of the nickname Jim, and the wiki reads Jackson's use of Jim as a parallel for a friend returned from the dead.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 10,
+      "scene": null,
+      "moment": "The F-302 attack on the power core of Anubis' mothership, briefed and flown like a Death Star run, with O'Neill asking for the callsign Red Leader",
+      "kind": "homage",
+      "work": "Star Wars: Episode IV A New Hope",
+      "creator": "George Lucas",
+      "year": 1977,
+      "explainer": "Luke Skywalker flies with Red Squadron in the attack on the first Death Star, whose leader Garven Dreis used the callsign Red Leader. The wiki also compares the mothership power core and exhaust port, and the busier briefing, to A New Hope and Return of the Jedi (1983).",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Briefing at Stargate Command",
+      "laterCode": "S07E20",
+      "laterTitle": "Inauguration",
+      "who": "President Henry Hayes (William Devane) and Richard Woolsey (Robert Picardo)",
+      "note": "This comes back: watch what happens when scenes from this mission are played during the presidential review in Inauguration (S07E20).",
+      "source": "Stargate Wiki episode page, Inauguration episode page, Production notes, clip list"
+    },
+    {
+      "para": null,
+      "scene": "Whole episode",
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Joe Spencer, a barber in Indiana, lives this mission through the Ancient communication stones",
+      "note": "This comes back: watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.",
+      "source": "Stargate Wiki, Citizen Joe episode page (clip list), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Ha'tak hyperspace scenes as a reference",
+      "reason": "Stock footage reused from The Serpent's Lair (S02E01) is production reuse, not an in episode reference."
+    }
+  ]
+}

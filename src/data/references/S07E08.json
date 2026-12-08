@@ -1,0 +1,39 @@
+{
+  "code": "S07E08",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes at Sebrus' hangar were shot at Powertech Labs, which was also used in MacGyver as a Phoenix Labs location.",
+        "source": "Stargate Wiki episode page, Production notes"
+      },
+      {
+        "text": "The scenes at the Tech Con Group headquarters were shot at the Palisades West Tower.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "This is the 140th episode of the series, which surpasses the total for MacGyver (139 episodes). Richard Dean Anderson's own 140th episode is Birthright (S07E10), as he did not appear in Nightwalkers or Disclosure.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Plot similarity to the Star Trek: Voyager episode Drive",
+      "reason": "The wiki documents a striking similarity of plot, a friendly space race with sabotage, not a documented reference."
+    }
+  ]
+}

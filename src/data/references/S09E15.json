@@ -1,0 +1,47 @@
+{
+  "code": "S09E15",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S09E16",
+      "laterTitle": "Off the Grid",
+      "who": "Major General Henry Landry (Beau Bridges)",
+      "note": "This comes back: watch what happens when Major General Henry Landry (Beau Bridges) refers to the events of this episode in Off the Grid (S09E16).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    },
+    {
+      "para": 20,
+      "scene": null,
+      "laterCode": "S10E13",
+      "laterTitle": "The Road Not Taken",
+      "who": "Lt. Colonel Samantha Carter (Amanda Tapping)",
+      "note": "This comes back: watch what happens when the Prometheus appears again in an alternate reality in The Road Not Taken (S10E13).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Ethon as a shipped title reference to the eagle in the Prometheus myth",
+      "reason": "The wiki trivia explains the myth and the eagle's name, but gives no single work, creator and year that fits the reference schema, so no title reference was shipped."
+    },
+    {
+      "candidate": "Ethon as a sequel to Icon (S08E05)",
+      "reason": "That is a connection backward to an earlier episode, listed for the coordinator, not a callback forward from Ethon."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "code": "S07E10",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Mala refers to the Stargate by its English name, instead of Chappa'ai, its name in Goa'uld.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Several of the female Jaffa wear clothing that shows the stomach, including where the symbiote pouch should be, yet no pouch is visible on any of them, most noticeably on Neith and Ka'lel, whose belly is fully exposed.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Teal'c (Christopher Judge) says he is unaware of any Goa'uld allowing female Jaffa to become warriors, yet a female Serpent Guard was part of Apophis' attack on Stargate Command in Children of the Gods.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Teal'c and Ishta (Jolene Blalock) prepare to fight, she drops her cape behind her and he drops his jacket behind him, but neither object is on the ground when the fight begins, and Ishta leaves without picking up her cape yet wears it in the next scene.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Moloch",
+        "text": "Moloch, also written Moloc in this episode, is a Canaanite god associated in the Hebrew Bible with child sacrifice. Ishta states that under Moloc, female Jaffa children are sacrificed in fire immediately after birth.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": null,
+      "moment": "The Hak'tyl warrior Ka'lel carries the name Ka'lel",
+      "kind": "name drop",
+      "work": "Superman",
+      "creator": "Jerry Siegel and Joe Shuster",
+      "year": 1938,
+      "explainer": "Kal-El is the Kryptonian birth name of Superman in DC Comics, and the wiki documents Ka'lel as named after him.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 1,
+      "scene": null,
+      "laterCode": "S08E09",
+      "laterTitle": "Sacrifices",
+      "who": "Ishta (Jolene Blalock) and the Hak'tyl Resistance",
+      "note": "This comes back: watch what happens when Ishta (Jolene Blalock) and the Hak'tyl Resistance return in Sacrifices (S08E09).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": []
+}

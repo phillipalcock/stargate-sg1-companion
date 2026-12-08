@@ -1,0 +1,51 @@
+{
+  "code": "S07E17",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (https://stargate.fandom.com/wiki/Heroes) fetch failed on 8 December 2026, recorded as a gap",
+    "Repo export trivia field for this episode ( drawn from the Stargate Wiki Notes), checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "After the probe is destroyed, Dr. Cameron Balinsky stands up and pushes against the rock, and it wobbles.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "CMSgt. Walter Harriman's nametag still reads Norman Davis, although his name was established as Walter in the season 4 episode 2010.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "When SG-13 sit around a half destroyed column and Balinsky runs back yelling incoming, the column appears to wobble as the team stand up.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "When Teal'c (Christopher Judge) fires a Ma'Tok staff at MSgt. Sylvester Siler (Dan Shea), there is a noticeable delay between the impact and the stunt rigging pulling Siler back.",
+        "source": "Repo export trivia field, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "Nominated for the Hugo Award for Best Dramatic Presentation, Short Form (Andy Mikita and Robert C. Cooper), for Heroes and Heroes Part 2 together.",
+        "source": "Repo export trivia field, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "The Goa'uld probe resembling the Imperial Probe Droid in Star Wars: Episode V The Empire Strikes Back",
+      "reason": "The wiki documents a striking resemblance, not a documented homage or intent."
+    },
+    {
+      "candidate": "Similarity to the Babylon 5 episode And Now for a Word and the Battlestar Galactica episode Final Cut",
+      "reason": "The wiki documents similar documentary formats, not references made inside this episode."
+    }
+  ]
+}

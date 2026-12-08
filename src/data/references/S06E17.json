@@ -1,0 +1,48 @@
+{
+  "code": "S06E17",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Disclosure (Notes: Trivia, Production notes, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "The Stargate graphic on the monitor after the title sequence is upside down, with the 8th and 9th chevrons at the top. Earth's point of origin appears three times, 42 chevrons are shown in total, and the words under the display read \"Dial-up protocol\".",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Senator Robert Kinsey references the Foothold situation, though Smoke and Mirrors established that it was covered up. He may have learned of it from NID reports.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Colonel Chekov says the events of Nemesis were two years ago. They were three years ago.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S07E20",
+      "laterTitle": "Inauguration",
+      "who": "Major General George S. Hammond (Don S. Davis)",
+      "note": "This comes back: watch what happens when the politics of the Stargate Program return, with Major General George S. Hammond (Don S. Davis) again at the centre, in Inauguration (S07E20).",
+      "source": "Stargate Wiki episode page, Notes: Production notes"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Citizen Joe (S08E15) as a callback",
+      "reason": "Citizen Joe is named on this page only as another clip show to come. A shared format is not a documented return of this episode's events."
+    }
+  ]
+}

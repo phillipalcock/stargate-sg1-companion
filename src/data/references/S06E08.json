@@ -1,0 +1,122 @@
+{
+  "code": "S06E08",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page The Other Guys (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The exterior scenes on P5X-112 were filmed at the Richmond Sand Dunes.",
+        "source": "Stargate Wiki episode page, Notes: Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Teal'c (Christopher Judge) says SG-1 has saved the world eight times. The wiki counts 17 major threats averted before this episode.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Her'ak looks to the wrong side when addressing the individual members of SG-1.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "A railroad track can be seen in the background as SG-1 is captured near the Stargate.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Khonsu's throne room aboard the mothership",
+      "moment": "A Klingon bat'leth hangs on display above Khonsu's throne.",
+      "kind": "visual gag",
+      "work": "Star Trek",
+      "creator": "Gene Roddenberry",
+      "year": 1966,
+      "explainer": "The bat'leth is the curved sword carried by Klingon warriors in Star Trek.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Khonsu's throne room aboard the mothership",
+      "moment": "The Kurgan's sword from Highlander hangs on display above Khonsu's throne, beside the bat'leth.",
+      "kind": "visual gag",
+      "work": "Highlander",
+      "creator": "Gregory Widen",
+      "year": 1986,
+      "explainer": "In Highlander (1986), written by Gregory Widen, the Kurgan is the immortal villain whose broadsword is as distinctive as the bat'leth beside it here.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Aboard Khonsu's mothership",
+      "moment": "Dr. Simon Coombs (John Billingsley) declares that he and Dr. Jay Felger (Patrick McKenna) \"worship at the altar of Roddenberry\".",
+      "kind": "name drop",
+      "work": "Star Trek: Enterprise",
+      "creator": "Rick Berman and Brannon Braga",
+      "year": 2001,
+      "explainer": "Gene Roddenberry created Star Trek. The joke lands harder because John Billingsley, who plays Coombs, was Dr. Phlox in Star Trek: Enterprise.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Aboard Khonsu's mothership",
+      "moment": "Dr. Simon Coombs (John Billingsley) despairs that he and Dr. Jay Felger (Patrick McKenna) \"might as well be wearing red shirts\".",
+      "kind": "name drop",
+      "work": "Star Trek",
+      "creator": "Gene Roddenberry",
+      "year": 1966,
+      "explainer": "In the original Star Trek, crew members in red shirts were famously the ones most likely to be killed on a mission.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Aboard Khonsu's mothership",
+      "moment": "Frustrated, Dr. Jay Felger (Patrick McKenna) and Dr. Simon Coombs (John Billingsley) let out the exasperated \"Mmmmmmmh!\" that was a Curly Howard catchphrase.",
+      "kind": "homage",
+      "work": "The Three Stooges",
+      "creator": "Moe Howard, Larry Fine and Curly Howard",
+      "year": 1934,
+      "explainer": "The Three Stooges were the American comedy trio of Moe Howard, Larry Fine and Curly Howard, whose short films began in 1934.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S06E22",
+      "laterTitle": "Full Circle",
+      "who": "Her'ak (Michael Adamthwaite)",
+      "note": "This comes back: watch what happens when Her'ak (Michael Adamthwaite), who serves Khonsu here, faces SG-1 again in Full Circle (S06E22).",
+      "source": "Stargate Wiki Full Circle episode page, Notes: Trivia"
+    },
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S07E09",
+      "laterTitle": "Avenger 2.0",
+      "who": "Dr. Jay Felger (Patrick McKenna)",
+      "note": "This comes back: watch what happens when Dr. Jay Felger (Patrick McKenna) gets another chance to save the day in Avenger 2.0 (S07E09).",
+      "source": "Stargate Wiki episode page, Notes: Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Khonsu called \"Ginsu\" by O'Neill as a Ginsu knives reference",
+      "reason": "The wiki records the nickname in dialogue, but Cultural references do not document a Ginsu knives reference and no creator is documented for it."
+    },
+    {
+      "candidate": "The 2010 film The Other Guys",
+      "reason": "The film was released eight years after this episode aired, so it cannot be a reference made by the episode. The shared title and premise are a later parallel."
+    }
+  ]
+}

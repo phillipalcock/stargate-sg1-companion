@@ -1,0 +1,68 @@
+{
+  "code": "S09E05",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "Exterior scenes on P8X-412 were filmed at the Richmond Sand Dunes.",
+        "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+      }
+    ],
+    "goofs": [],
+    "commentary": [
+      {
+        "text": "The DVD commentary for this episode confirms that all the alien characters in the story are named after characters in a Shakespeare play. The play name was stripped from the repo export, so no play title is stated here.",
+        "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+      }
+    ],
+    "broadcast": [
+      {
+        "text": "This was the 179th episode of Stargate SG-1, passing the 178 episode run of Star Trek: The Next Generation.",
+        "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Qetesh",
+        "text": "Qetesh is a goddess in ancient Egyptian religion, adopted from Canaanite religion and associated with love and beauty. The episode names Qetesh as the Goa'uld who once used Vala Mal Doran as a host.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Dr. Carolyn Lam and the Prior plague scenes",
+      "laterCode": "S09E10",
+      "laterTitle": "The Fourth Horseman",
+      "who": "Dr. Carolyn Lam (Lexa Doig)",
+      "note": "This comes back: watch what happens when Dr. Carolyn Lam (Lexa Doig) refers to the events of this episode in The Fourth Horseman (S09E10).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    },
+    {
+      "para": null,
+      "scene": "Mission scenes from this episode",
+      "laterCode": "S09E14",
+      "laterTitle": "Stronghold",
+      "who": "Major Bryce Ferguson",
+      "note": "This comes back: watch what happens when Major Bryce Ferguson experiences Lt. Colonel Cameron Mitchell's (Ben Browder) memories of this mission in Stronghold (S09E14).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Vala Mal Doran's \"heard better plans\" exchange as a Farscape reference",
+      "reason": "The wiki trivia calls it only a probable Farscape reference, so it does not meet the documented standard."
+    },
+    {
+      "candidate": "Prior virus as a direct reference to Frozen (S06E04)",
+      "reason": "Dr. Carolyn Lam (Lexa Doig) refers to the events of Frozen and Dr. Daniel Jackson (Michael Shanks) compares the plague to the Ancient contagion. That is an in-series callback to an earlier episode, listed for the coordinator, not a callback forward from this episode."
+    }
+  ]
+}

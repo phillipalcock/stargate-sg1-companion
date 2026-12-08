@@ -1,0 +1,38 @@
+{
+  "code": "S09E04",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Richard Woolsey's later review of Vala Mal Doran's dealings",
+      "laterCode": "S09E09",
+      "laterTitle": "Prototype",
+      "who": "Richard Woolsey (Robert Picardo)",
+      "note": "This comes back: watch what happens when Richard Woolsey (Robert Picardo) refers to the events of this episode in Prototype (S09E09).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Vala Mal Doran's pulse pistol resembling a Farscape pulse pistol",
+      "reason": "Documented as a near identical prop resemblance, not as an in-episode reference to Farscape, so it was not shipped as a reference."
+    },
+    {
+      "candidate": "Arlos Kadawam actor Wallace Shawn's roles in The Princess Bride and Star Trek: Deep Space Nine",
+      "reason": "Those are casting notes about the actor, not references made by the episode."
+    }
+  ]
+}

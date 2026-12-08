@@ -1,0 +1,63 @@
+{
+  "code": "S07E15",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (https://stargate.fandom.com/wiki/Chimera) fetch failed on 8 December 2026, recorded as a gap",
+    "Repo export trivia field for this episode ( drawn from the Stargate Wiki Notes), checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "A tranquilizer dart is shown passing through a Goa'uld personal shield when Colonel Jack O'Neill (Richard Dean Anderson) takes down Osiris, although in The Nox a dart could not pass the shield, and that attempt is how the team learned of the shield.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "The opening shot presented as the University of Chicago is in fact a different school, a lower school affiliate, according to the wiki's Notes.",
+        "source": "Repo export trivia field, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Chimera",
+        "text": "The chimera is a fire breathing monster in Greek myth, made up of parts of a lion, a goat and a serpent. The wiki links the title to the composite threat of Sarah Gardner and Osiris sharing one body, and to the dream meetings in this episode.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 5,
+      "scene": null,
+      "moment": "Major Samantha Carter (Amanda Tapping): How can you not like Singin' in the Rain? Pete Shanahan replies that he has always been more of a Fred Astaire fan, and reserves the word classic for The French Connection, Dirty Harry and Serpico",
+      "kind": "name drop",
+      "work": "Singin' in the Rain",
+      "creator": "Gene Kelly and Stanley Donen",
+      "year": 1952,
+      "explainer": "Singin' in the Rain is a musical film about Hollywood's move from silent films to talkies, starring Gene Kelly, Donald O'Connor and Debbie Reynolds.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 5,
+      "scene": null,
+      "moment": "Pete Shanahan, on why he became a cop: I watched too much TV as a kid. Adam-12, Starsky and Hutch, Barney Miller",
+      "kind": "name drop",
+      "work": "Adam-12",
+      "creator": "Jack Webb",
+      "year": 1968,
+      "explainer": "Adam-12 follows two Los Angeles police officers on patrol. Pete Shanahan names it first in a list that continues with Starsky and Hutch (1975) and Barney Miller (1975), two other police series.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Major Samantha Carter humming the Stargate SG-1 theme in the elevator",
+      "reason": "A self reference to this series' own theme, not an outside work. The wiki also records that Amanda Tapping wanted to hum the MacGyver theme but could not remember the melody, which is not what was filmed."
+    }
+  ]
+}

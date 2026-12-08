@@ -1,0 +1,32 @@
+{
+  "code": "S09E14",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Killzone on PlayStation 2 played in the hospital room as a cultural reference",
+      "reason": "It is a visible product in the scene documented in trivia, with no documented commentary or joke built on it, so it was not shipped as a reference."
+    },
+    {
+      "candidate": "DeLuise and Sons pizza box as a cultural reference",
+      "reason": "Documented as an in-joke naming the director Peter DeLuise and his family, not a reference to an external work."
+    },
+    {
+      "candidate": "Ferguson and others referring to Threshold, Lost City Part 2, Ex Deus Machina, The Fourth Horseman, Reckoning, The Tok'ra Part 2, Chimera and Collateral Damage",
+      "reason": "Those are references backward from this episode, not callbacks forward from Stronghold."
+    }
+  ]
+}

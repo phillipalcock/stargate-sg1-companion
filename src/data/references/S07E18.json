@@ -1,0 +1,90 @@
+{
+  "code": "S07E18",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page at the supplied URL returned 404 on 8 December 2026, so the Notes were taken from the repo export trivia field, which reproduces that page's Notes",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "While Dr. Janet Fraiser (Teryl Rothery) talks to Colonel Jack O'Neill (Richard Dean Anderson), the flashlight on his FN P90 appears to sink into the weapon, likely because it was not properly fixed to the rail.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "SG-3, sent as backup for SG-13, is heard on the radio and radios Colonel Jack O'Neill (Richard Dean Anderson) during the battle, but is not mentioned at all during the rescue operation or the aftermath.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "While Colonel David Dixon (Adam Baldwin) and Colonel Jack O'Neill (Richard Dean Anderson) take cover behind a boulder, Dixon forces his body backwards and moves the set piece.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "In his scenes with Dr. Janet Fraiser (Teryl Rothery) and Dr. Daniel Jackson (Michael Shanks), Senior Airman Simon Wells wears an SG-18 patch, although he belongs to SG-13.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "When Dr. Janet Fraiser (Teryl Rothery) first tends to Wells, he lies face down among trees on ground covered with dead leaves, although in the previous episode he was injured where there were no trees and far fewer leaves.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "Dr. Daniel Jackson's camcorder appears to rotate by 180 degrees during the flashback, although he only picks it up after the flashback.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "When Major General George S. Hammond (Don S. Davis) tells Jackson his superiors have ordered the tape turned over, the photos on the computer, supposedly of the ruins, are actually of the Ancient device from Window of Opportunity.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "When Major Samantha Carter (Amanda Tapping) lists Richard Woolsey's credentials, she lists an LLB from Harvard. Harvard stopped offering the LLB on April 7, 1969, switching to the J.D.",
+        "source": "Repo export trivia field, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "Part 2 was the 150th episode of Stargate SG-1 to be aired.",
+        "source": "Repo export trivia field, Trivia"
+      },
+      {
+        "text": "Nominated for the Hugo Award for Best Dramatic Presentation, Short Form (Andy Mikita and Robert C. Cooper), and for Leo Awards for Best Picture Editing in a Dramatic Series (Eric Hill), Best Direction (Andy Mikita) and Best Supporting Performance by a Male (Don S. Davis).",
+        "source": "Repo export trivia field, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S07E20",
+      "laterTitle": "Inauguration",
+      "who": "Richard Woolsey (Robert Picardo)",
+      "note": "This comes back: watch what happens when Richard Woolsey (Robert Picardo) cites the events of this mission in Inauguration (S07E20).",
+      "source": "Stargate Wiki episode page, Inauguration episode page, Trivia"
+    },
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S09E13",
+      "laterTitle": "Ripple Effect",
+      "who": "Dr. Janet Fraiser (Teryl Rothery)",
+      "note": "This comes back: watch what happens when SG-1 meet a Dr. Janet Fraiser (Teryl Rothery) from an alternate reality in Ripple Effect (S09E13).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": null,
+      "scene": "Whole episode",
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Joe Spencer, a barber in Indiana, lives this mission through the Ancient communication stones",
+      "note": "This comes back: watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.",
+      "source": "Stargate Wiki, Citizen Joe episode page (clip list), read 2026-12-08"
+    }
+  ],
+  "rejected": []
+}

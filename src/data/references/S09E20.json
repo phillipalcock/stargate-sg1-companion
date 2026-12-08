@@ -1,0 +1,50 @@
+{
+  "code": "S09E20",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "Camelot described as the once and future home of Arthur.",
+      "kind": "paraphrase",
+      "work": "The Once and Future King",
+      "creator": "T. H. White",
+      "year": 1958,
+      "explainer": "The Once and Future King is T. H. White's novel retelling the King Arthur story, published in 1958 and the source of the once and future king phrase in modern use.",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 11,
+      "scene": null,
+      "laterCode": "S10E01",
+      "laterTitle": "Flesh and Blood",
+      "who": "SG-1",
+      "note": "This comes back: watch what happens when the cliffhanger from this episode continues in Flesh and Blood (S10E01).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Camelot as a title reference to Arthurian legend on its own",
+      "reason": "The task instruction allows Arthurian titles only where the wiki documents the connection. The documented T. H. White connection is shipped as a reference, so no separate bare title entry was added."
+    },
+    {
+      "candidate": "Mitchell and Jackson referring to Avalon Part 2, Babylon, Window of Opportunity and Reckoning",
+      "reason": "Those are references backward from this episode, listed for the coordinator, not callbacks forward from Camelot."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "The Ancient communication stones",
+      "laterCode": "S09E01",
+      "laterTitle": "Avalon, Part 1",
+      "who": "Lt. Colonel Cameron Mitchell (Ben Browder) arrives at the SGC having read this mission file",
+      "note": "This comes back: watch Lt. Colonel Cameron Mitchell (Ben Browder) walk into the SGC in Avalon having read this mission file cover to cover, stones and all.",
+      "source": "Stargate Wiki, Avalon episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "checked": true,
+  "code": "S08E15",
+  "memes": [],
+  "production": {
+    "broadcast": [
+      {
+        "source": "Stargate Wiki episode page, Notes",
+        "text": "This is the last clip show of the series, and the only SG-1 clip show in which Lt. General George S. Hammond (Don S. Davis) does not appear. The clips come from Within the Serpent's Grasp, The Serpent's Lair, The Fifth Race, 1969, A Hundred Days, Wormhole X-Treme!, Meridian, Abyss, Fallen, Orpheus, Evolution, Part 2, Heroes, Part 2 and Lost City, Part 2."
+      },
+      {
+        "source": "Stargate Wiki episode page, Notes",
+        "text": "Digital effects supervisor Bruce Woloshyn cameos as the garage sale homeowner who sells Joe Spencer the Ancient long range communication stone. In the brief flashback where O'Neill activates the stone, Dr. Daniel Jackson (Michael Shanks) has longer hair, but the style and shade differ noticeably from how Shanks wore it in the first two seasons, making it clear he is wearing a wig."
+      }
+    ],
+    "commentary": [],
+    "explainers": [],
+    "goofs": [
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "At the start, Brigadier General Jack O'Neill (Richard Dean Anderson) does not seem to recognize Joe Spencer (Dan Castellaneta), although O'Neill has been seeing visions of Joe's life for seven years. The visions would have been from Joe's perspective, so O'Neill may never have had a good look at Joe's face, even with Joe standing in front of mirrors as a barber."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "O'Neill references meeting a Johnson from the CIA about the Kinsey affair, clearly Kerry Johnson, who he is shown in a relationship with at the start of Threads (S08E18). On DVD releases that place this episode after Threads, O'Neill acts as though he does not know her yet."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "In the last scene, O'Neill is not wearing regulation shoes for the United States Air Force Service Dress Uniform, and his rank insignia is that of a Colonel, not a Brigadier General."
+      }
+    ],
+    "homeMedia": [
+      {
+        "source": "Stargate Wiki episode page, Notes",
+        "text": "On the European and Australian DVD releases of season 8, this is the eighteenth episode, not the fifteenth. The previous episode is Threads and the next is Moebius, Part 1 on those DVDs. Only the Region 1 DVD set has a commentary for this episode."
+      }
+    ],
+    "locations": [
+      {
+        "source": "Stargate Wiki episode page, Notes",
+        "text": "The park where Joe Spencer meets his wife Charlene Spencer (Deborah Theaker) to talk, and where he finally introduces her to Brigadier General Jack O'Neill (Richard Dean Anderson), is Charles Rummel Park in Burnaby, British Columbia."
+      }
+    ]
+  },
+  "references": [
+    {
+      "creator": "Matt Groening",
+      "explainer": "The Simpsons is an animated sitcom created by Matt Groening, first aired in 1989. Dan Castellaneta, who plays Joe Spencer, is the voice of Homer Simpson, and Mr. Burns is the show's miserly power plant owner.",
+      "kind": "homage",
+      "moment": "Joe Spencer (Dan Castellaneta) tells O'Neill, Between you and me, I totally see the analogy: Burns as Goa'uld. The casting is the joke in reverse: Homer Simpson's voice actor is hero worshipping O'Neill, whose favourite show is The Simpsons.",
+      "para": null,
+      "scene": "Joe confronts O'Neill in his kitchen",
+      "source": "Stargate Wiki episode page, Notes and Notable quotes",
+      "work": "The Simpsons",
+      "year": 1989
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Plot parallel with Steven Spielberg's Close Encounters of the Third Kind (1977), a working class Indiana father estranged from his family by his obsession with strange visions",
+      "reason": "The wiki page documents a strong similarity of plot, not a deliberate reference or homage made by the episode."
+    },
+    {
+      "candidate": "The title Citizen Joe echoing Citizen Kane (1941)",
+      "reason": "No source opened documents the title's origin, so the echo cannot be grounded."
+    },
+    {
+      "candidate": "Joe's stories named Holiday, The Light, The Sentinel and Seth being mocked as weak episodes",
+      "reason": "These are the show's own episode titles used as in jokes about itself, not references to outside works."
+    },
+    {
+      "candidate": "The thirteen clip episodes and the further missions Joe retells, from Brief Candle to Smoke and Mirrors",
+      "reason": "Citizen Joe points backward at earlier episodes. The callback entries belong on those earlier episodes' files, which are outside this season; the full list is passed to the coordinator for cross linking."
+    }
+  ],
+  "sourcesChecked": [
+    "Stargate Wiki episode page Citizen Joe (Notes and Goofs), read 2026-12-08",
+    "Repo export trivia field for S08E15, read 2026-12-08"
+  ]
+}

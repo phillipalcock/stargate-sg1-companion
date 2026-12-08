@@ -1,0 +1,92 @@
+{
+  "code": "S09E01",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "Sci Fi Channel cut the opening title sequence for this episode and Stargate: Atlantis to about 10 seconds for the original United States broadcast, showing the logo and a Created by credit, with main cast credits moved into the teaser. Sky One used the short sequence for Part 1 and restored a full sequence for Part 2, and United States syndication used the full sequence.",
+        "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Avalon",
+        "text": "Avalon is a legendary island in Arthurian tradition, associated with King Arthur, the sword Excalibur and Arthur's final resting place. The episode treats Avalon as a real Ancient vault on Earth.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 3,
+      "scene": null,
+      "moment": "Vala Mal Doran (Claudia Black) tells Lt. Colonel Cameron Mitchell (Ben Browder), in effect, that she would remember if they had met before.",
+      "kind": "paraphrase",
+      "work": "Farscape",
+      "creator": "Rockne S. O'Bannon",
+      "year": 1999,
+      "explainer": "Farscape is a science fiction series in which Ben Browder played John Crichton and Claudia Black played Aeryn Sun. The line is documented on the wiki as an ironic nod to that earlier pairing.",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    },
+    {
+      "para": null,
+      "scene": "Mitchell interview and reunion scenes",
+      "moment": "Lt. Colonel Cameron Mitchell (Ben Browder) says, \"Did I mention I'm on a mission from God?\" and \"Doesn't look like we're gettin' the band back together.\"",
+      "kind": "direct quote",
+      "work": "The Blues Brothers",
+      "creator": "John Landis",
+      "year": 1980,
+      "explainer": "The Blues Brothers is a musical comedy film about Jake and Elwood Blues reuniting their band, including the famous mission from God line.",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "Lt. Colonel Cameron Mitchell's (Ben Browder) F-302 crash in the Battle of Antarctica flashback mirrors Luke Skywalker's crash, including the line, \"Hang on back there.\"",
+      "kind": "visual gag",
+      "work": "Star Wars: Episode V - The Empire Strikes Back",
+      "creator": "Irvin Kershner",
+      "year": 1980,
+      "explainer": "The second Star Wars film, in which Luke Skywalker crash lands on Dagobah during his search for Yoda.",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "SG-1 candidate interviews and Merlin vault discussion",
+      "laterCode": "S09E14",
+      "laterTitle": "Stronghold",
+      "who": "Major Bryce Ferguson",
+      "note": "This comes back: watch what happens when Major Bryce Ferguson experiences Lt. Colonel Cameron Mitchell's (Ben Browder) memories of this mission in Stronghold (S09E14).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    },
+    {
+      "para": 3,
+      "scene": null,
+      "laterCode": "S09E18",
+      "laterTitle": "Arthur's Mantle",
+      "who": "SG-1",
+      "note": "This comes back: watch what happens when SG-1 follows the Holy Grail thread from Dr. Daniel Jackson's (Michael Shanks) Avalon account in Arthur's Mantle (S09E18).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Avalon as a title reference to Arthurian legend on its own",
+      "reason": "The task instruction for this season allows Arthurian titles only where the wiki documents the connection. The documented in-episode discussion is covered through the Holy Grail callback, so no separate title reference was shipped."
+    },
+    {
+      "candidate": "Mitchell reading the transmission stones file as a reference entry",
+      "reason": "Documented in trivia as a production nod to Ben Browder watching earlier episodes. It is recorded for the coordinator as a callback to Citizen Joe (S08E15), not as a cultural reference here."
+    }
+  ]
+}

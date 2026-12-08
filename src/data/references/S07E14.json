@@ -1,0 +1,52 @@
+{
+  "code": "S07E14",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (https://stargate.fandom.com/wiki/Fallout) fetch failed on 8 December 2026, recorded as a gap",
+    "Repo export trivia field for this episode ( drawn from the Stargate Wiki Notes), checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Major Samantha Carter (Amanda Tapping) sketches nuclear fusion on a blackboard and misspells Deuterium as deutrinium, although the wiki notes this may be a deliberate blend with the fictional metal Trinium.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "The Kelownan transmission reports an explosion and places the epicenter at the target coordinates. Since the target is underground, the correct term is hypocenter, as the epicenter is the point on the surface above it.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "The Madronans' homeworld is called Madronis here, but was called Madrona in both Touchstone and Disclosure.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "The Madronans are described as at a similar technology level to the Langarans, although they were depicted as an Iron Age culture in Touchstone and Disclosure.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "During the descent, Major Samantha Carter (Amanda Tapping) says they are passing through a river of molten rock while drilling straight down. After passing it, the rock would simply have flowed down the shaft and covered the digger.",
+        "source": "Repo export trivia field, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Deuterium",
+        "text": "Deuterium is an isotope of hydrogen with one proton and one neutron, used in fusion research. Major Samantha Carter (Amanda Tapping) writes about it on a blackboard in this episode, and misspells it.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Similarity to a 2003 film about drilling into a planet",
+      "reason": "The repo export strips the film title, and the wiki page fetch was rate limited in this run, so the title could not be verified from a source opened here and no reference was shipped."
+    }
+  ]
+}

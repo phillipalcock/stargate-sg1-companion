@@ -1,0 +1,70 @@
+{
+  "code": "S07E11",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (https://stargate.fandom.com/wiki/Evolution) fetch failed on 8 December 2026, recorded as a gap",
+    "Repo export trivia field for this episode ( drawn from the Stargate Wiki Notes), checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes at the rebel camp in Nicaragua were shot at the Mid-Valley Viewpoint of the Lower Seymour Conservation Reserve.",
+        "source": "Repo export trivia field, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When the Kull warrior walks into the ambush, Teal'c (Christopher Judge) uses an M249 Squad Automatic Weapon, actually a mocked up Daewoo K3, and the belt feeding it is visibly loaded with rosette crimped blank cartridges, although closeups after the ambush show more realistic looking rounds.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "Rafael and Chalo's Spanish accents are Mexican rather than Honduran, and Rogelio Duran's is American.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "Major Samantha Carter (Amanda Tapping) tells Major General George S. Hammond (Don S. Davis) that the Kull warrior died from pulmonary failure, and Hammond calls it a heart attack, which Carter confirms. Pulmonary failure concerns the lungs, not the heart.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "The two cockroaches seen on the ground of the shack where Dr. Daniel Jackson (Michael Shanks) and Dr. Bill Lee (Bill Dow) are held are a species not found in Honduras.",
+        "source": "Repo export trivia field, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Tartarus",
+        "text": "Tartarus is the deep place below the underworld in Greek myth, where the Titans were imprisoned and the damned were punished. The Kull warriors' home planet is named Tartarus in this episode.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) greets Ramius and attempts a Vulcan salute",
+      "kind": "visual gag",
+      "work": "Star Trek",
+      "creator": "Gene Roddenberry",
+      "year": 1966,
+      "explainer": "The Vulcan salute, a raised hand with the fingers parted, is the greeting used by Vulcans in Star Trek, most famously by Spock.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 3,
+      "scene": null,
+      "laterCode": "S07E20",
+      "laterTitle": "Inauguration",
+      "who": "President Henry Hayes (William Devane)",
+      "note": "This comes back: watch what happens when scenes from this mission are played during the presidential review in Inauguration (S07E20).",
+      "source": "Stargate Wiki episode page, Inauguration episode page, Production notes, clip list"
+    }
+  ],
+  "rejected": []
+}

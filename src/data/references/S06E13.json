@@ -1,0 +1,75 @@
+{
+  "code": "S06E13",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Sight Unseen (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "The chest X-ray film in Dr. Janet Fraiser's (Teryl Rothery) office is hanging upside down.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The crystals in the device carry Goa'uld writing, though the device is Ancient, not Goa'uld.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Colonel Jack O'Neill (Richard Dean Anderson) swipes his ID card the wrong way through the elevator reader.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Vernon Sharpe's Colorado licence is a Washington state licence with Colorado written over it, and George Washington's picture can still be seen.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At about 11 minutes, Colonel Jack O'Neill (Richard Dean Anderson) pumps gas with the pump lever in the off position.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Gulf War syndrome",
+        "text": "Gulf War syndrome, also called Gulf War illness, is a cluster of chronic symptoms reported by veterans of the 1990 to 1991 Gulf War. Vernon Sharpe's comments in the episode rest on his belief that his experiences left him affected by it.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 5,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) tells Vernon Sharpe that the creatures come from Melmac, the home planet of ALF.",
+      "kind": "name drop",
+      "work": "ALF",
+      "creator": "Paul Fusco and Tom Patchett",
+      "year": 1986,
+      "explainer": "ALF (1986) was the sitcom about a wisecracking alien from the planet Melmac living with a suburban family. It aired opposite Richard Dean Anderson's MacGyver.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "The Ancient device SG-1 brings back lets people see creatures from another phase of reality, the same premise as H. P. Lovecraft's short story \"From Beyond\".",
+      "kind": "homage",
+      "work": "From Beyond",
+      "creator": "H. P. Lovecraft",
+      "year": 1934,
+      "explainer": "\"From Beyond\" is H. P. Lovecraft's short story about a machine that stimulates the pineal gland and reveals creatures living alongside our reality. It was written in 1920 and first published in 1934.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "The device prop's later reuse in the Stargate: Atlantis episode Hide and Seek",
+      "reason": "Stargate: Atlantis episodes are not in the SG-1 export used for callback codes, and a prop reuse is not a story callback."
+    }
+  ]
+}

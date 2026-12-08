@@ -1,0 +1,45 @@
+{
+  "code": "S09E17",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [
+      {
+        "text": "In the DVD commentary, writer Joseph Mallozzi explains that Lt. Colonel Cameron Mitchell (Ben Browder) can recognize Mandarin and learned a retort for use when people talk about him in Mandarin.",
+        "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Closing movie night discussion",
+      "moment": "Lt. Colonel Cameron Mitchell (Ben Browder) says he has chosen Starship Troopers for SG-1's movie night, after a mission against the insect like R-75.",
+      "kind": "name drop",
+      "work": "Starship Troopers",
+      "creator": "Paul Verhoeven",
+      "year": 1997,
+      "explainer": "Starship Troopers is a film about a war between humans and an arachnid alien species, adapted from Robert A. Heinlein's 1959 novel.",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Working title The Blight as a title reference",
+      "reason": "A working title is a production fact only, with no documented external reference."
+    },
+    {
+      "candidate": "Teal'c and Mitchell discussing Affinity",
+      "reason": "That is a reference backward to an earlier episode, not a callback forward from The Scourge."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "S06E14",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Smoke and Mirrors (Notes: Trivia, Production notes, Cast and crew), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "In the week this episode premiered, the Sci Fi Channel also ran Foothold, the earlier episode whose events this story follows up.",
+        "source": "Stargate Wiki episode page, Notes: Trivia"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S06E17",
+      "laterTitle": "Disclosure",
+      "who": "Major Paul Davis (Colin Cunningham)",
+      "note": "This comes back: watch what happens when Major Paul Davis (Colin Cunningham) refers to the events of this episode at the Pentagon in Disclosure (S06E17).",
+      "source": "Stargate Wiki Disclosure episode page, Notes: Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Filming locations at Accent Inn Burnaby, Seaforth Armory, George Pearson Hospital and a private Vancouver home",
+      "reason": "These locations appear on a different Stargate wiki, not on the SGCommand episode page checked for this file, so they are not shipped."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "code": "S06E11",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Prometheus (Notes: Trivia, Production notes, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The exterior scenes at Area 37-92/NV were filmed at the Richmond Sand Dunes.",
+        "source": "Stargate Wiki episode page, Notes: Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "A fingerprint can be seen on Major Samantha Carter's (Amanda Tapping) welding goggles at 25:31. By 25:50 it is gone.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Wind in the corridor blows against Major Samantha Carter (Amanda Tapping), yet the hatch swings open against the wind, and she has to pull hard to close it when the wind should make closing easy.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S06E17",
+      "laterTitle": "Disclosure",
+      "who": "Major General George S. Hammond (Don S. Davis) and Major Paul Davis (Colin Cunningham)",
+      "note": "This comes back: watch what happens when Major General George S. Hammond (Don S. Davis) and Major Paul Davis (Colin Cunningham) present this ship to the ambassadors in Disclosure (S06E17).",
+      "source": "Stargate Wiki Disclosure episode page, Notes: Production notes (clip list)"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Prometheus as a title reference to the Greek myth",
+      "reason": "The episode page does not document the origin of the ship's name. The exchange about the name and its tragic origins appears in Unnatural Selection, and is not documented there as a title reference either."
+    }
+  ]
+}

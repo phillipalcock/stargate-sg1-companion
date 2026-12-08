@@ -1,0 +1,57 @@
+{
+  "code": "S07E20",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "This episode is set on President Henry Hayes' first day in office, yet Richard Woolsey (Robert Picardo) states the events of Heroes Part 2 took place less than a month ago, when Senator Robert Kinsey called Hayes his running mate and spoke of if elected. A first day is generally January 20 and an election is held in early November, leaving at least two and a half months between them.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Richard Woolsey (Robert Picardo) states the events of Entity took place two years ago, when it has in fact been three years.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to Peter DeLuise on the DVD commentary, General John P. Jumper said the White House set, the same interior set used in X-Men 2, was very close to the real thing, which he had visited many times.",
+        "source": "Stargate Wiki episode page, Production notes, citing DVD commentary"
+      },
+      {
+        "text": "The scotch President Henry Hayes (William Devane) drinks in his office is actually iced tea, according to the DVD commentary.",
+        "source": "Stargate Wiki episode page, Production notes, citing DVD commentary"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S07E22",
+      "laterTitle": "Lost City Part 2",
+      "who": "President Henry Hayes (William Devane)",
+      "note": "This comes back: watch what happens when President Henry Hayes (William Devane) takes up the disk of evidence Colonel Jack O'Neill (Richard Dean Anderson) and Harold Maybourne (Tom McBeath) collected, in Lost City Part 2 (S07E22).",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The White House set also used in X-Men 2 as a cultural reference",
+      "reason": "Set reuse is production history. It is recorded under commentary, from the DVD commentary, not as an in episode reference."
+    },
+    {
+      "candidate": "Individual clip sources as separate callbacks for every episode shown",
+      "reason": "The clips are mined as callbacks on the earlier episodes themselves, for Fallen, Lifeboat, Avenger 2.0, Evolution and Evolution Part 2, rather than repeated here."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "code": "S06E20",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Memento (Notes: Trivia, Production notes, Cultural references, Cast and crew, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The Wastelands of Anhur scenes on Tagrea were filmed at the Richmond Sand Dunes.",
+        "source": "Stargate Wiki episode page, Notes: Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "The Colonel rank insignia on Colonel William Ronson's (John Novak) uniform are fixed upside down on his shoulders.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "During the opening battle drill, the folds in the curtain used to make it look as if the Prometheus is in space can be seen behind the weapons officer.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The shot of the Naquadria reactor core being ejected comes from a port shown in Prometheus to be an airlock off the main hallways, the same airlock Frank Simmons was shot into space from. The shot appears to reuse that footage.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "At the end, Major Samantha Carter (Amanda Tapping) opens the Stargate and the opening sound is heard, but at the top corner of the screen the gate can be seen to be inactive.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "As SG-1 leaves the Prometheus, Colonel Jack O'Neill (Richard Dean Anderson) swings his FN P90 to his right as the transportation rings activate. The first two rings would hit the muzzle of the weapon.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "As SG-1 leaves the Prometheus for first contact with the Tagreans, cars from a highway can be seen at the back of the stage.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "As Major Samantha Carter (Amanda Tapping) dials the gate at the end, the glyph key beside the activation button is caught on the button and pressed with it. It is the Cetus glyph, which should already be lit as part of Earth's address.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [
+      {
+        "text": "The description on the DVD box incorrectly calls the X-303 the X-53.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 2,
+      "scene": null,
+      "moment": "Colonel William Ronson (John Novak) says, \"Let's hope the old man is right, or this is going to be a short ride,\" closely following a line of Han Solo's in Star Wars: Episode IV A New Hope.",
+      "kind": "paraphrase",
+      "work": "Star Wars: Episode IV A New Hope",
+      "creator": "George Lucas",
+      "year": 1977,
+      "explainer": "Han Solo, played by Harrison Ford, is the Corellian smuggler captain of the Millennium Falcon in the Star Wars films, beginning with the 1977 film.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": []
+}

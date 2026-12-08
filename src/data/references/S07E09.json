@@ -1,0 +1,131 @@
+{
+  "code": "S07E09",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "During the daydream sequence, Richard Dean Anderson can be seen moving quickly out of the frame when the camera pushes in on Dr. Jay Felger (Patrick McKenna).",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "On the DVD commentary, Martin Wood pronounced the title of this episode as Avenger Two Point Zero, rather than Avenger Two Point Oh.",
+        "source": "Stargate Wiki episode page, Production notes, citing DVD commentary"
+      },
+      {
+        "text": "According to the DVD commentaries, the weapon Major Samantha Carter (Amanda Tapping) uses, called the Carter Special, was created because the show could not use FN P90s, as the war in Iraq made the blank rounds difficult to get.",
+        "source": "Stargate Wiki episode page, Production notes, citing DVD commentary"
+      },
+      {
+        "text": "On the DVD commentary it is revealed that the final sparks from the plasma weapon at the beginning were not planned, which is why Carter jumps behind Colonel Jack O'Neill (Richard Dean Anderson).",
+        "source": "Stargate Wiki episode page, Production notes, citing DVD commentary"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson), on the new energy weapon: Phaser? Chloe replies: More like a photon torpedo",
+      "kind": "direct quote",
+      "work": "Star Trek",
+      "creator": "Gene Roddenberry",
+      "year": 1966,
+      "explainer": "Phasers and photon torpedoes are the standard hand and ship weapons of Starfleet in Star Trek, and the exchange measures Carter's new weapon against them.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "Dr. Jay Felger (Patrick McKenna): We're kinda like the intellectual Butch and Sundance of the SGC",
+      "kind": "name drop",
+      "work": "Butch Cassidy and the Sundance Kid",
+      "creator": "William Goldman",
+      "year": 1969,
+      "explainer": "The 1969 Western follows outlaws Butch Cassidy, played by Paul Newman, and the Sundance Kid, played by Robert Redford, as a working pair.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": null,
+      "moment": "Dr. Jay Felger packs a roll of duct tape, shown briefly but prominently in the foreground",
+      "kind": "visual gag",
+      "work": "The Red Green Show",
+      "creator": "Steve Smith and Rick Green",
+      "year": 1991,
+      "explainer": "The Red Green Show is a Canadian comedy in which duct tape is the universal repair material. Patrick McKenna (Dr. Jay Felger) was a regular on that show, and the DVD commentary confirms the tape is a reference to it.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": null,
+      "moment": "Dr. Jay Felger: Not as fast as the Flash",
+      "kind": "name drop",
+      "work": "The Flash",
+      "creator": "Gardner Fox and Harry Lampert",
+      "year": 1940,
+      "explainer": "The Flash is a DC Comics superhero defined by super speed, first appearing in Flash Comics number 1 in 1940.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": null,
+      "moment": "Television footage playing in Dr. Jay Felger's apartment shows the video game Primal, with a spinning ring portal like a Stargate",
+      "kind": "visual gag",
+      "work": "Primal",
+      "creator": "SCE Studio Cambridge",
+      "year": 2003,
+      "explainer": "Primal is a 2003 action adventure game whose portals are circular rings marked with symbols, close in design to a Stargate.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S07E13",
+      "laterTitle": "Grace",
+      "who": "Major Samantha Carter (Amanda Tapping)",
+      "note": "This comes back: watch what happens when the Prometheus flies home on a hyperdrive taken from a captured Al'kesh in Grace (S07E13), the ship Colonel Jack O'Neill (Richard Dean Anderson) and Teal'c (Christopher Judge) took in this episode.",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S07E20",
+      "laterTitle": "Inauguration",
+      "who": "Richard Woolsey (Robert Picardo)",
+      "note": "This comes back: watch what happens when Richard Woolsey (Robert Picardo) raises Ba'al's plot from this episode in Inauguration (S07E20).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "laterCode": "S08E17",
+      "laterTitle": "Reckoning Part 2",
+      "who": "Major Samantha Carter (Amanda Tapping) and Ba'al",
+      "note": "This comes back: watch what happens when Major Samantha Carter (Amanda Tapping) talks method with Ba'al in Reckoning Part 2 (S08E17).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": null,
+      "scene": "Whole episode",
+      "laterCode": "S09E06",
+      "laterTitle": "Beachhead",
+      "who": "Vala Mal Doran (Claudia Black) and Nerus trade on what happened here",
+      "note": "This comes back: watch Vala Mal Doran (Claudia Black) and Nerus trade on what happened here when the Ori force their way through the supergate in Beachhead.",
+      "source": "Stargate Wiki, Beachhead episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": []
+}

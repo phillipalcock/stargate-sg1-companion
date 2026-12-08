@@ -1,0 +1,64 @@
+{
+  "code": "S07E02",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "At the start, Colonel Jack O'Neill (Richard Dean Anderson) and Major Samantha Carter (Amanda Tapping) come through the Stargate, it shuts down, and two other people then walk down behind them, appearing from nowhere. The other two are seen coming through the gate only in the widescreen version.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Near the end, Jonas Quinn (Corin Nemec) makes two additional Zat'nik'tel shots that the CGI team did not edit out.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "During the shot of Kelowna's gate opening, the Kelownans watching are erroneously semi transparent.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The Kelownan soldier behind Dreylock in the warehouse scene disappears in the next scene when Jackson and Jonas ring into the facility.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "Anubis' mothership hanging over the Kelowna capital, staged like the city ships arriving over Earth cities",
+      "kind": "visual gag",
+      "work": "Independence Day",
+      "creator": "Roland Emmerich",
+      "year": 1996,
+      "explainer": "Independence Day (1996) was written by Dean Devlin and Roland Emmerich and directed by Emmerich, the same team behind the Stargate film, and its alien ships looming over cities are the comparison the wiki draws.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 11,
+      "scene": null,
+      "laterCode": "S07E12",
+      "laterTitle": "Evolution Part 2",
+      "who": "Major Samantha Carter (Amanda Tapping), Teal'c (Christopher Judge) and Jacob Carter (Carmen Argenziano)",
+      "note": "This comes back: watch what the team finds on Tartarus in Evolution Part 2 (S07E12), built on what Anubis learned when he probed Jonas Quinn (Corin Nemec) in this episode.",
+      "source": "Stargate Wiki episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Dog and the Dancing Monkeys as a cultural reference",
+      "reason": "It is Shamda's in universe story from Fallen (S07E01), a series callback, not an outside work."
+    }
+  ]
+}

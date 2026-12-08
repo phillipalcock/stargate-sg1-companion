@@ -1,0 +1,79 @@
+{
+  "code": "S06E06",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Abyss (Notes: Trivia, Production notes, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Buttons on the DHD come loose as Colonel Jack O'Neill (Richard Dean Anderson) falls against it, and one button falls off.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The shirt Colonel Jack O'Neill (Richard Dean Anderson) wears in the sarcophagus is intact in one shot, holed in the next, and intact again after that.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to the audio commentary, in most shots of Ba'al talking to Colonel Jack O'Neill, Cliff Simon is in fact talking to a stand in rather than to Richard Dean Anderson.",
+        "source": "Stargate Wiki episode page, Notes: Production notes (audio commentary)"
+      }
+    ],
+    "broadcast": [
+      {
+        "text": "Michael Shanks was nominated for a Leo Award for Best Male Guest Performance for this episode.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 7,
+      "scene": null,
+      "moment": "Dr. Daniel Jackson (Michael Shanks) visits the imprisoned Colonel Jack O'Neill (Richard Dean Anderson), who asks whether Daniel will be back for Groundhog Day.",
+      "kind": "name drop",
+      "work": "Groundhog Day",
+      "creator": "Harold Ramis",
+      "year": 1993,
+      "explainer": "In the 1993 film Groundhog Day, directed by Harold Ramis, Bill Murray's character relives the same day over and over, the position O'Neill is in as Ba'al kills and revives him.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S10E10",
+      "laterTitle": "The Quest",
+      "who": "Ba'al (Cliff Simon)",
+      "note": "This comes back: watch what happens when SG-1 and Adria confront Ba'al (Cliff Simon) and press him to give something up in The Quest (S10E10).",
+      "source": "Stargate Wiki episode page, Notes: Trivia"
+    },
+    {
+      "para": null,
+      "scene": "Whole episode",
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Joe Spencer, a barber in Indiana, lives this mission through the Ancient communication stones",
+      "note": "This comes back: watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.",
+      "source": "Stargate Wiki, Citizen Joe episode page (clip list), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "A Matter of Honor",
+      "reason": "The later connection documented in the Notes is to a tie in novel, not to an episode in the SG-1 export, so it cannot be coded as a callback."
+    },
+    {
+      "candidate": "Daniel's mention of Christmas in the same conversation",
+      "reason": "The wiki documents only the Groundhog Day reference for this exchange, so the Christmas mention is not shipped as a separate reference."
+    }
+  ]
+}

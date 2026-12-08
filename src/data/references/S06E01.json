@@ -1,0 +1,93 @@
+{
+  "code": "S06E01",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Redemption, Part 1 (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "TSgt. Connor is handed a P90 with the weapon pointed in an unsafe direction.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The reflection of the wormhole timer is not mirror inverted, as a true reflection would be.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "A control room image of the Stargate shows the gate inactive while the wormhole is active.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The glyphs for Sagittarius and Orion appear in the wrong places on the X-302 cockpit screen.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Lines painted on the elevator floor run into a wall, because that section of wall is a movable prop.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "The writers reveal on the DVD that the wormhole timer reflection, which looks like a mirroring error, was done deliberately.",
+        "source": "Stargate Wiki episode page, Notes: Goofs (citing the DVD writers)"
+      }
+    ],
+    "broadcast": [
+      {
+        "text": "This was the first original episode of the series to air on the Sci Fi Channel, after the show moved from Showtime following five seasons.",
+        "source": "Stargate Wiki episode page, Notes: Trivia"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Aboard the X-302 before its first flight",
+      "moment": "Asked whether everything is ready, Colonel Jack O'Neill (Richard Dean Anderson) answers, \"So was the Titanic.\"",
+      "kind": "name drop",
+      "work": "Titanic",
+      "creator": "RMS Titanic, White Star Line ocean liner",
+      "year": 1912,
+      "explainer": "RMS Titanic was the White Star Line ocean liner that sank on its maiden voyage in April 1912 after striking an iceberg. Its name is the standard shorthand for a vessel whose readiness was overstated.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Pre-flight checks in the X-302 cockpit",
+      "moment": "Running through the X-302 systems with Major Samantha Carter (Amanda Tapping), Colonel Jack O'Neill (Richard Dean Anderson) asks, \"Phasers?\"",
+      "kind": "name drop",
+      "work": "Star Trek",
+      "creator": "Gene Roddenberry",
+      "year": 1966,
+      "explainer": "Phasers are the standard directed energy weapons of Starfleet in Star Trek, first seen in the original series that began in 1966.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 65,
+      "scene": null,
+      "laterCode": "S06E17",
+      "laterTitle": "Disclosure",
+      "who": "Major General George S. Hammond (Don S. Davis) and Major Paul Davis (Colin Cunningham)",
+      "note": "This comes back: watch what happens when Major General George S. Hammond (Don S. Davis) and Major Paul Davis (Colin Cunningham) show the ambassadors footage from this attack in Disclosure (S06E17).",
+      "source": "Stargate Wiki Disclosure episode page, Notes: Production notes (clip list)"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The events of this episode as referenced in the Stargate: Atlantis episode First Strike",
+      "reason": "Stargate: Atlantis episodes are not in the SG-1 export used for callback codes, so the connection cannot be coded here."
+    },
+    {
+      "candidate": "The song from The Man in the Iron Mask heard in the episode",
+      "reason": "The wiki documents the song in Production notes as a production detail, not in Cultural references as a reference made by the episode."
+    }
+  ]
+}

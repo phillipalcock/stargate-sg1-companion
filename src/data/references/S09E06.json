@@ -1,0 +1,57 @@
+{
+  "code": "S09E06",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "Exterior scenes on Kallana were filmed at the Richmond Sand Dunes.",
+        "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+      }
+    ],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 2,
+      "scene": null,
+      "laterCode": "S09E07",
+      "laterTitle": "Ex Deus Machina",
+      "who": "Lt. Colonel Samantha Carter (Amanda Tapping)",
+      "note": "This comes back: watch what happens when Lt. Colonel Samantha Carter (Amanda Tapping) refers to the events of this episode in Ex Deus Machina (S09E07).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    },
+    {
+      "para": null,
+      "scene": "Beachhead mission briefing material",
+      "laterCode": "S09E10",
+      "laterTitle": "The Fourth Horseman",
+      "who": "Bra'tac (Tony Amendola) and Gerak (Louis Gossett Jr.)",
+      "note": "This comes back: watch what happens when Bra'tac (Tony Amendola) and Gerak (Louis Gossett Jr.) discuss the events of this episode in The Fourth Horseman (S09E10).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    },
+    {
+      "para": null,
+      "scene": "Vala Mal Doran's account of the Beachhead mission",
+      "laterCode": "S09E19",
+      "laterTitle": "Crusade",
+      "who": "Vala Mal Doran (Claudia Black)",
+      "note": "This comes back: watch what happens when Vala Mal Doran (Claudia Black) refers to the events of this episode in Crusade (S09E19).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Vala Mal Doran and Nerus referring to Prometheus Unbound, Avenger 2.0, Reckoning Part 2 and Threads",
+      "reason": "Those are references backward to earlier episodes, listed for the coordinator, not callbacks forward from Beachhead."
+    }
+  ]
+}

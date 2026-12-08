@@ -1,0 +1,52 @@
+{
+  "code": "S09E09",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "The stated two week Prometheus journey to a Milky Way planet is inconsistent with earlier stated travel times, including three weeks to the Pegasus galaxy in Prometheus Unbound and 18 days for Daedalus to reach Atlantis.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to the DVD commentary, the bullets fired at the observation window where Richard Woolsey (Robert Picardo) is sitting are actually paintballs filled with vaseline, shot at short distance.",
+        "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Khalek study material and the Prior disruptor project",
+      "laterCode": "S09E10",
+      "laterTitle": "The Fourth Horseman",
+      "who": "SG-1 and Major General Henry Landry (Beau Bridges)",
+      "note": "This comes back: watch what happens when SG-1 and Major General Henry Landry (Beau Bridges) discuss the events of this episode in The Fourth Horseman (S09E10).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Robert Picardo previously appearing in a Star Trek: Voyager episode also called Prototype",
+      "reason": "That is a casting and title coincidence documented in trivia, not a reference made by this episode."
+    },
+    {
+      "candidate": "Cut Mashur army material from a pre broadcast script draft reported by GateWorld",
+      "reason": "Cut script material is not in the finished episode, so no reference or callback was built from it."
+    },
+    {
+      "candidate": "Teal'c, Mitchell and Woolsey referring to Metamorphosis and The Ties That Bind",
+      "reason": "Those are references backward to earlier episodes, listed for the coordinator, not callbacks forward from Prototype."
+    }
+  ]
+}

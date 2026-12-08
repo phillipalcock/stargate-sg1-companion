@@ -1,0 +1,49 @@
+{
+  "code": "S09E18",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Lt. Colonel Samantha Carter (Amanda Tapping) states that M theory has eleven dimensions with the tenth and eleventh described in a way the wiki flags as wrong: in M theory there are nine spatial dimensions, plus time and an extra spatial dimension in the overview theory.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "M theory",
+        "text": "M theory is a framework in theoretical physics that unifies versions of string theory and is usually described as having eleven dimensions in total. The episode uses dimension shifting as the basis for Arthur's Mantle.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S09E20",
+      "laterTitle": "Camelot",
+      "who": "SG-1",
+      "note": "This comes back: watch what happens when SG-1 follows the lead from Merlin's library toward Camelot in Camelot (S09E20).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Arthur's Mantle as a title reference to Arthurian legend on its own",
+      "reason": "The task instruction for this season allows Arthurian titles only where the wiki documents the connection. No separate documented title origin was found in the trivia, so no title reference was shipped."
+    },
+    {
+      "candidate": "Jackson, Carter, Mitchell and Teal'c referring to Crystal Skull, Evolution Part 1 and Evolution Part 2",
+      "reason": "Those are references backward to earlier episodes, listed for the coordinator, not callbacks forward from Arthur's Mantle."
+    }
+  ]
+}

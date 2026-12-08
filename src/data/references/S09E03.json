@@ -1,0 +1,43 @@
+{
+  "code": "S09E03",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "Exterior scenes on P3X-421 were filmed at the Richmond Sand Dunes.",
+        "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+      }
+    ],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "SG-1 mission scenes retold through the communication device",
+      "laterCode": "S09E14",
+      "laterTitle": "Stronghold",
+      "who": "Major Bryce Ferguson",
+      "note": "This comes back: watch what happens when Major Bryce Ferguson experiences Lt. Colonel Cameron Mitchell's (Ben Browder) memories of this mission in Stronghold (S09E14).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Origin as a title reference to the Book of Origin alone",
+      "reason": "The Book of Origin is an in-universe Ori text introduced in this story arc, not a documented external work."
+    },
+    {
+      "candidate": "Original title Avalon, Part 3, renamed Origin during shooting",
+      "reason": "Documented production title fact, but it fits none of the six production categories in the schema, so it was not placed in broadcast."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "code": "S06E22",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Full Circle (Notes: Trivia, Production notes, Cast and crew, Goofs, Awards), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The exterior scenes on Abydos were filmed at the Richmond Sand Dunes.",
+        "source": "Stargate Wiki episode page, Notes: Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When SG-1 returns to Abydos at the end and enters the camp, truck tire marks can be seen in the sand.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Colonel Jack O'Neill (Richard Dean Anderson) returns from Abydos without his Desert Camouflage Uniform, in a t-shirt and tactical vest, but is wearing the uniform immediately afterwards in the Briefing Room.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "The episode won the Leo Award for Best Costume in a Dramatic Series, for Christina McQuarrie.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 11,
+      "scene": null,
+      "laterCode": "S08E17",
+      "laterTitle": "Reckoning Part 2",
+      "who": "Dr. Daniel Jackson (Michael Shanks)",
+      "note": "This comes back: watch what happens when the truth about Dr. Daniel Jackson's (Michael Shanks) disappearance from Abydos is revisited in Reckoning Part 2 (S08E17).",
+      "source": "Stargate Wiki episode page, Notes: Trivia"
+    },
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S07E01",
+      "laterTitle": "Fallen",
+      "who": "SG-1 and Dr. Daniel Jackson (Michael Shanks)",
+      "note": "This comes back: watch what happens when the search for the Lost City begins in Fallen (S07E01).",
+      "source": "Stargate Wiki episode page (episode header: part 1 of 3, followed by Fallen and Homecoming)"
+    }
+  ],
+  "rejected": []
+}

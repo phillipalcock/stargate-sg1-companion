@@ -1,0 +1,84 @@
+{
+  "code": "S06E04",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Frozen (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The Antarctic station in the episode is named White Rock Research Station after White Rock, British Columbia.",
+        "source": "Stargate Wiki episode page, Notes: Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Ayiana makes vocal noises while intubated, which a tracheal tube makes impossible.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Jonas Quinn (Corin Nemec) says the Giza Stargate was buried 2,000 years ago, against the established 5,000 years.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The claim that Antarctica was not at the South Pole 50 million years ago is incorrect, though the warmer, glacier free continent described for that era is accurate.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "The episode carries heavy product placement for North Face clothing, the first time consumer products were shown this way in the series.",
+        "source": "Stargate Wiki episode page, Notes: Production notes"
+      },
+      {
+        "text": "When the episode aired on Sky1 in the United Kingdom, the jacket logos were digitally blurred.",
+        "source": "Stargate Wiki episode page, Notes: Trivia"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Theory of evolution",
+        "text": "Evolution by natural selection, set out by Charles Darwin, is discussed in the episode as the team considers how Ayiana's people relate to modern humans. It is the scientific account of how populations of living things change over generations.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "O'Neill at Stargate Command after the Antarctic outbreak",
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) protests, \"D'oh. I forgot to tape The Simpsons. It's important to me.\"",
+      "kind": "direct quote",
+      "work": "The Simpsons",
+      "creator": "Matt Groening",
+      "year": 1989,
+      "explainer": "\"D'oh\" is the exasperated catchphrase of Homer Simpson in The Simpsons.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 7,
+      "scene": null,
+      "laterCode": "S09E05",
+      "laterTitle": "The Powers That Be",
+      "who": "Dr. Daniel Jackson (Michael Shanks) and SG-1",
+      "note": "This comes back: watch what happens when Dr. Daniel Jackson (Michael Shanks) and SG-1 meet a Prior spreading a plague much like this one in The Powers That Be (S09E05).",
+      "source": "Stargate Wiki episode page, Notes: Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Ayiana's reappearance in the Stargate: Atlantis pilot Rising",
+      "reason": "Stargate: Atlantis episodes are not in the SG-1 export used for callback codes, so the connection cannot be coded here."
+    },
+    {
+      "candidate": "Spies Like Us",
+      "reason": "The film appears only as a mention in the episode's Appearances listing, with no documented reference moment in the Notes."
+    }
+  ]
+}

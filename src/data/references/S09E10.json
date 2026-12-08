@@ -1,0 +1,70 @@
+{
+  "code": "S09E10",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The restaurant where Lt. Fischer spreads the infection is Elements Cafe at 3855 Henning Drive, Burnaby, British Columbia, across the street from Bridge Studios, where the series was filmed.",
+        "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+      }
+    ],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Four Horsemen of the Apocalypse",
+        "text": "The Four Horsemen appear in the Book of Revelation, chapter 6, as riders associated with conquest, war, famine and death. The episode title refers to the fourth horseman, Death, in an episode about a spreading plague.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Episode title",
+      "moment": "The title The Fourth Horseman names the fourth rider in Revelation 6, associated with sickness and death over the world.",
+      "kind": "title reference",
+      "work": "Book of Revelation",
+      "creator": "John of Patmos",
+      "year": 95,
+      "explainer": "The Book of Revelation is the final book of the New Testament, traditionally attributed to John of Patmos and written in the late first century.",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Alternate reality account of the plague outbreak",
+      "laterCode": "S09E13",
+      "laterTitle": "Ripple Effect",
+      "who": "Dr. Janet Fraiser (Teryl Rothery)",
+      "note": "This comes back: watch what happens when an alternate Dr. Janet Fraiser (Teryl Rothery) refers to the events of this episode in Ripple Effect (S09E13).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    },
+    {
+      "para": null,
+      "scene": "Prior plague and cure material",
+      "laterCode": "S09E19",
+      "laterTitle": "Crusade",
+      "who": "Lt. Colonel Samantha Carter (Amanda Tapping)",
+      "note": "This comes back: watch what happens when Lt. Colonel Samantha Carter (Amanda Tapping) refers to the events of this episode in Crusade (S09E19).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Carter's Prior disruptor readiness echoing Dr. Jay Felger in Avenger 2.0",
+      "reason": "Documented as a similarity in delivery, not a deliberate reference, and it points backward in any case."
+    },
+    {
+      "candidate": "Song Infinity heard in the lab as a music reference entry",
+      "reason": "The trivia names the track and its composers, but no documented in-scene significance was found, so no music reference was shipped."
+    }
+  ]
+}

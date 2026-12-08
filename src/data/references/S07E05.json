@@ -1,0 +1,59 @@
+{
+  "code": "S07E05",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "Fantasy Garden World, near Richmond, British Columbia, Canada, was the location used to film the village inside the dome. The wiki notes the same location was later used for the village on M65-PL8 in the Stargate: Atlantis episode Irresponsible.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When SG-1 enters the bubble for the first time, a large blocky shadow, presumably a camera, moves on the right hand side of the screen in the widescreen version.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "A church was shown by accident in the deep background, as mentioned in the DVD audio commentary.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 2,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) greets the boy with a drawn out Hello, Nevin",
+      "kind": "paraphrase",
+      "work": "Seinfeld",
+      "creator": "Larry David and Jerry Seinfeld",
+      "year": 1989,
+      "explainer": "In Seinfeld, Jerry Seinfeld greets his neighbour Newman with a contemptuous Hello, Newman, and the wiki reads O'Neill's greeting to Nevin as the same joke.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "The Link as a reference to the Cybermen in Doctor Who, Rise of the Cybermen",
+      "reason": "That Doctor Who episode aired in 2006, after this 2003 episode, so the Link cannot reference it. The wiki entry is a later similarity, not a reference."
+    },
+    {
+      "candidate": "Shared elements with The Outer Limits, Stream of Consciousness",
+      "reason": "The wiki documents shared elements and reuse of the same temple implant props. Prop reuse is production history, not an in episode reference."
+    },
+    {
+      "candidate": "Pallan's dome computer returning in Collateral Damage (S09E12)",
+      "reason": "The wiki documents the prop being reused as a Galaran memory transplant computer. Prop reuse is not a story callback, so no callback was recorded."
+    }
+  ]
+}

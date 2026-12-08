@@ -1,0 +1,53 @@
+{
+  "code": "S07E06",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page fetch failed in this run on 8 December 2026, so the Notes were taken from the repo export trivia field, which reproduces that page's Notes",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [
+      {
+        "text": "According to Peter DeLuise in the DVD commentary, Richard Dean Anderson's father passed away while filming this episode, so most shots of Colonel Jack O'Neill (Richard Dean Anderson) from behind were actually his photo double, Bill Nikolai.",
+        "source": "Repo export trivia field, citing the DVD commentary by Peter DeLuise"
+      }
+    ],
+    "broadcast": [
+      {
+        "text": "Won the Leo Award for Dramatic Series: Best Lead Performance by a Male (Michael Shanks), and Teryl Rothery was nominated for Best Supporting Performance by a Female.",
+        "source": "Repo export trivia field, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 1,
+      "scene": null,
+      "laterCode": "S07E20",
+      "laterTitle": "Inauguration",
+      "who": "Richard Woolsey (Robert Picardo)",
+      "note": "This comes back: watch what happens when Richard Woolsey (Robert Picardo) cites the events of this mission in his briefing in Inauguration (S07E20).",
+      "source": "Stargate Wiki episode page, Inauguration episode page, Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The Stromos as a reference to the USCSS Nostromo in Alien",
+      "reason": "The wiki only says the ship might be a reference. A theorised origin does not ship."
+    },
+    {
+      "candidate": "Plot similarities to Star Trek: The Next Generation, Masks, Star Trek: Voyager, Infinite Regress, and Doctor Who, The Ark in Space",
+      "reason": "The wiki documents similarities of premise, not a documented reference in the episode."
+    },
+    {
+      "candidate": "The premise returning in Stargate: Atlantis, The Ark",
+      "reason": "A similar premise in another series, with no episode code in the SG-1 export to record it against."
+    }
+  ]
+}

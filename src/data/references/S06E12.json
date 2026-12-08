@@ -1,0 +1,87 @@
+{
+  "code": "S06E12",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Unnatural Selection (Notes: Trivia, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "The time dilation escape figures do not add up: the crossing would take about 100 days at top speed, and the stated dilation factor of 10^4 would mean roughly 2,767 years passing on Earth.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Colonel Jack O'Neill (Richard Dean Anderson) tells Major General George S. Hammond (Don S. Davis) that everyone but Frank Simmons and the Goa'uld is fine, but Al Martell was also killed.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The flavours of the ice cream SG-1 are eating change when they are called to the bridge.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "First claims Colonel Jack O'Neill's (Richard Dean Anderson) IDC contains a 0, but a G.D.O. keypad has only 9 keys.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Major Samantha Carter (Amanda Tapping) speaks of hundreds of years passing inside the field, where Thor's timeline allows roughly 24 days.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "Andy Mikita was nominated for a Leo Award for Best Director for this episode.",
+        "source": "Stargate Wiki episode page, Awards"
+      },
+      {
+        "text": "The episode was nominated for a Leo Award for Best Visual Effects.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Time dilation",
+        "text": "Time dilation is the difference in elapsed time measured by two clocks in different states of motion or gravity, a prediction of relativity. The episode's trap depends on time running far faster inside the field than outside it.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Aboard the Prometheus",
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) wanted to name the ship Enterprise, and is overruled.",
+      "kind": "name drop",
+      "work": "Star Trek",
+      "creator": "Gene Roddenberry",
+      "year": 1966,
+      "explainer": "Enterprise is the name of the hero starships of Star Trek, beginning with the original series in 1966.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S06E17",
+      "laterTitle": "Disclosure",
+      "who": "Thor (voiced by Michael Shanks)",
+      "note": "This comes back: watch what happens when Thor (voiced by Michael Shanks) raises the events of this mission at the Pentagon in Disclosure (S06E17).",
+      "source": "Stargate Wiki Disclosure episode page, Notes: Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The name Prometheus and its tragic origins, raised in dialogue",
+      "reason": "The wiki documents the exchange about the name, but it does not document it as a title reference, and a mythological creator and year cannot be stated in the reference format."
+    },
+    {
+      "candidate": "Fifth's later returns in New Order and Gemini",
+      "reason": "Those later episodes are not named on this episode's page, so the connection is not documented in the sources checked here."
+    }
+  ]
+}

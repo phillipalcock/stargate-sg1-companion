@@ -1,0 +1,65 @@
+{
+  "code": "S06E02",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Redemption, Part 2 (Notes: Trivia, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Major Samantha Carter (Amanda Tapping) says \"unstable wormhole\" while the discussion is about a hyperspace window, apparently a slip in the line as delivered.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Debris in the embarkation room and the light panel on the ramp change between shots around the 16 minute mark.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The gate explodes 3,000,000 miles away and is seen almost at once, though its light would take about 17 seconds to arrive.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "The episode was nominated for a Gemini Award for Best Visual Effects.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Aboard the X-302 carrying the Stargate away from Earth",
+      "moment": "Told where the Stargate will end up once it is released, Colonel Jack O'Neill (Richard Dean Anderson) replies, \"Who cares, as long as it's a galaxy far, far away.\"",
+      "kind": "paraphrase",
+      "work": "Star Wars",
+      "creator": "George Lucas",
+      "year": 1977,
+      "explainer": "\"A galaxy far, far away\" is the opening phrase of the Star Wars films, from the first film in 1977.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Briefing room at Stargate Command",
+      "laterCode": "S06E11",
+      "laterTitle": "Prometheus",
+      "who": "Major General George S. Hammond (Don S. Davis)",
+      "note": "This comes back: watch what happens when the X-303, first mentioned here by Major General George S. Hammond (Don S. Davis), is unveiled in Prometheus (S06E11).",
+      "source": "Stargate Wiki episode page, Notes: Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Russian pressure over the later BC-304 Korolev in Season 9",
+      "reason": "The wiki raises the later Russian pressure in general terms but names no specific later episode, so no callback can be coded."
+    }
+  ]
+}

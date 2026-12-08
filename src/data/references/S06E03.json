@@ -1,0 +1,106 @@
+{
+  "code": "S06E03",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Descent (Notes: Trivia, Production notes, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The corridor sequence in which Colonel Jack O'Neill (Richard Dean Anderson) and Major Samantha Carter (Amanda Tapping) face drowning was shot at the Olympic pool in Vancouver, on a set that was slowly submerged.",
+        "source": "Stargate Wiki episode page, Notes: Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Teal'c's Jaffa mark appears backwards, because the footage of Teal'c was mirrored.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Teal'c (Christopher Judge) calls this Jonas Quinn's first mission, though SG-1 left on a mission at the end of Redemption, Part 2.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The water level over Major Samantha Carter's (Amanda Tapping) gun changes between shots as the corridor floods.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The team's radios still work after being submerged in salt water.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The flooding room stops rising abruptly before it reaches the ceiling, at about 34:20.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "The DVD commentary reveals that Teal'c's Jaffa mark appears backwards because Christopher Judge and Corin Nemec were filmed separately in the same seat, and the shot of Teal'c (Christopher Judge) was mirrored.",
+        "source": "Stargate Wiki episode page, Notes: Goofs (citing the DVD commentary)"
+      }
+    ],
+    "broadcast": [
+      {
+        "text": "New opening credits are used from this episode onward.",
+        "source": "Stargate Wiki episode page, Notes: Trivia"
+      },
+      {
+        "text": "The Next Time trailer at the end of the episode previewed Abyss rather than the following episode, Frozen.",
+        "source": "Stargate Wiki episode page, Notes: Trivia"
+      },
+      {
+        "text": "The episode was nominated for a Gemini Award for Best Visual Effects.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "Boarding the abandoned mothership, Colonel Jack O'Neill (Richard Dean Anderson) greets it in the manner of Montgomery Burns: \"Ahoy-hoy.\"",
+      "kind": "direct quote",
+      "work": "The Simpsons",
+      "creator": "Matt Groening",
+      "year": 1989,
+      "explainer": "Montgomery Burns, the elderly billionaire in The Simpsons, answers his telephone with the greeting \"Ahoy-hoy\".",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    },
+    {
+      "para": 1,
+      "scene": null,
+      "moment": "Settling into Anubis's command chair on the pel'tak, Colonel Jack O'Neill (Richard Dean Anderson) delivers a Montgomery Burns style \"Excellent.\"",
+      "kind": "direct quote",
+      "work": "The Simpsons",
+      "creator": "Matt Groening",
+      "year": 1989,
+      "explainer": "\"Excellent\" is the drawn out catchphrase of Montgomery Burns in The Simpsons, usually delivered while steepling his fingers.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S06E17",
+      "laterTitle": "Disclosure",
+      "who": "Colonel Chekov and the Chinese Ambassador",
+      "note": "This comes back: watch what happens when Colonel Chekov and the Chinese Ambassador discuss the cover story for this ship's loss in Disclosure (S06E17).",
+      "source": "Stargate Wiki Disclosure episode page, Notes: Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Peter DeLuise's Dagwood cameo as a SeaQuest DSV in-joke",
+      "reason": "Documented in Cast and crew as a casting in-joke, not in Cultural references as a reference made within the episode."
+    },
+    {
+      "candidate": "The Trojan Horse comparison in dialogue",
+      "reason": "The Trojan Horse appears only as a mention in the episode's Appearances listing, with no documented reference moment in the Notes."
+    }
+  ]
+}

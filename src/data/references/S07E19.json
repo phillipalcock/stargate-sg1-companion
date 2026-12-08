@@ -1,0 +1,48 @@
+{
+  "code": "S07E19",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "At the beginning, the team state they are in Los Angeles. But when Dr. Bill Lee (Bill Dow) is asked how far the explosion will extend, he is asked how big Orange County is. Los Angeles is in Los Angeles County, not Orange County.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Sekhmet",
+        "text": "Sekhmet is an Egyptian goddess, usually shown with a lioness head, associated with war, destruction and healing. Anna carries the genetic memory of the Goa'uld Sekhmet in this episode.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "Anna is held in a square cell in the middle of a large room, Major Samantha Carter (Amanda Tapping) and Agent Malcolm Barrett (Peter Flemming) trade a playful Hannibal Lecter and Clarice Starling exchange, and Dr. Keffler (Brad Greenquist) is interrogated in Lecter's manner",
+      "kind": "homage",
+      "work": "The Silence of the Lambs",
+      "creator": "Jonathan Demme",
+      "year": 1991,
+      "explainer": "The Silence of the Lambs is a film about FBI trainee Clarice Starling interviewing the imprisoned killer Hannibal Lecter, who is held in a cell set in the middle of a room.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Similarities to Alien Resurrection (1997)",
+      "reason": "The wiki documents a shared name and a shared hybrid premise, with one similar camera move, not a documented reference made inside this episode."
+    }
+  ]
+}

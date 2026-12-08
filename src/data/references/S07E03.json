@@ -1,0 +1,74 @@
+{
+  "code": "S07E03",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [
+      {
+        "text": "The DVD description of this episode incorrectly spells Asgard as Asgaard.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "explainers": [
+      {
+        "term": "Loki",
+        "text": "Loki is a god in Norse mythology, associated with mischief and shape changing. The Asgard scientist in this episode carries the name the Goa'uld and Asgard took from human myth.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "The young Colonel Jack O'Neill (Michael Welch) plays Gran Turismo 3 on a PlayStation 2",
+      "kind": "name drop",
+      "work": "Gran Turismo 3: A-Spec",
+      "creator": "Kazunori Yamauchi",
+      "year": 2001,
+      "explainer": "Gran Turismo 3 is a racing game in the long running Gran Turismo series, built around collecting and tuning production cars.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": "Duplicate O'Neill confronts Colonel Jack O'Neill",
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson): You stole my ass and made a mini-me",
+      "kind": "name drop",
+      "work": "Austin Powers: The Spy Who Shagged Me",
+      "creator": "Mike Myers",
+      "year": 1999,
+      "explainer": "Mini-Me is the small clone of Dr. Evil in the Austin Powers films, introduced in the second film, and O'Neill applies the name to his own young clone.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 11,
+      "scene": null,
+      "moment": "Young O'Neill: Seems he's been playing Dr. Moreau behind your back, about Loki's cloning work",
+      "kind": "name drop",
+      "work": "The Island of Doctor Moreau",
+      "creator": "H. G. Wells",
+      "year": 1896,
+      "explainer": "H. G. Wells's novel is about a scientist on an isolated island who creates animal and human hybrids, and the line compares Loki's secret genetic work to Moreau's.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "MTV generation and CNN lines as shipped references",
+      "reason": "Documented on the wiki as name drops, but they are passing channel mentions with no distinct moment in the plot text to anchor, so they were not shipped as references."
+    },
+    {
+      "candidate": "Young O'Neill reading Cracked magazine",
+      "reason": "Documented on the wiki, but it is a background prop with no plot anchor, so it was not shipped."
+    }
+  ]
+}

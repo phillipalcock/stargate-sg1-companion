@@ -1,0 +1,38 @@
+{
+  "code": "S07E16",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes around the Stargate on the Alpha Site were shot at the Reclaimed Gravel Pit of the Lower Seymour Conservation Reserve.",
+        "source": "Stargate Wiki episode page, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "When Colonel Jack O'Neill (Richard Dean Anderson), Teal'c (Christopher Judge) and Dr. Daniel Jackson (Michael Shanks) are in the hole dug by the Stargate while it is still active, the event horizon is seen from the back. From that side it should be transparent, but it was not.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "If the unstable vortex of the knocked over Stargate dug the foxhole, the edges of the crater should have been molten on contact, yet the stones are still round.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When the three climb out of the crater, Dr. Daniel Jackson (Michael Shanks) steps on the Stargate as he steps off the ladder, and the gate makes a dull hollow sound like striking plastic.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [],
+  "rejected": []
+}

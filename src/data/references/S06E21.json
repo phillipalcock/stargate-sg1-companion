@@ -1,0 +1,35 @@
+{
+  "code": "S06E21",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Prophecy (Notes: Trivia, Production notes, Cast and crew, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "At 36:33, as a Jaffa steps on the wall prop and is shot, the prop wall wobbles.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Major Samantha Carter (Amanda Tapping) says seeing the future goes against all the laws of physics as understood, though the team is already familiar with time travel and predestination paradoxes, as in 1969 and 2010.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Precognition",
+        "text": "Precognition is the claimed ability to see or know future events before they happen. No scientific evidence supports it, which is the position Major Samantha Carter (Amanda Tapping) takes when Jonas Quinn's visions begin.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [],
+  "rejected": []
+}

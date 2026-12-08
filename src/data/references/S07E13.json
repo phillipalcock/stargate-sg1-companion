@@ -1,0 +1,43 @@
+{
+  "code": "S07E13",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Dr. Daniel Jackson (Michael Shanks) mistakenly refers to Tagrea as P7X-009. That was the planet the Prometheus was intended to reach during its maiden voyage in Memento.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "According to the DVD commentary for Inauguration, Grace received the highest ratings of any television show on the Sci-Fi Channel, including all previous Stargate SG-1 episodes.",
+        "source": "Stargate Wiki episode page, Production notes"
+      },
+      {
+        "text": "Won the Leo Award for Dramatic Series: Best Lead Performance by a Female (Amanda Tapping).",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Plot similarities to Star Trek: The Next Generation, Night Terrors, Star Trek: Voyager, One, and Star Trek: Enterprise, Doctor's Orders",
+      "reason": "The wiki documents similar plots involving isolation, nebulae and hallucinations, not documented references in this episode."
+    },
+    {
+      "candidate": "Stargate: Atlantis, Grace Under Pressure, as a callback",
+      "reason": "The wiki says the Atlantis title is likely a reference to this episode. Likely is a theory, and the episode is not in the SG-1 export, so no callback was recorded."
+    }
+  ]
+}

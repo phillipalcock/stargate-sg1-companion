@@ -1,0 +1,60 @@
+{
+  "code": "S09E11",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "The full 60 second title sequence was restored for United States broadcast with this episode. It had already been used in the United Kingdom and the Republic of Ireland from Avalon, Part 2 onward.",
+        "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+      }
+    ],
+    "homeMedia": [
+      {
+        "text": "The Previously on Stargate SG-1 segment is missing from the Region 2 and Region 4 DVDs of this episode.",
+        "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+      }
+    ],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Episode title",
+      "moment": "The title The Fourth Horseman Part 2 continues the reference to the fourth rider in Revelation 6, associated with death and plague.",
+      "kind": "title reference",
+      "work": "Book of Revelation",
+      "creator": "John of Patmos",
+      "year": 95,
+      "explainer": "The Book of Revelation is the final book of the New Testament, traditionally attributed to John of Patmos and written in the late first century.",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Alternate reality account of the plague outbreak",
+      "laterCode": "S09E13",
+      "laterTitle": "Ripple Effect",
+      "who": "Dr. Janet Fraiser (Teryl Rothery)",
+      "note": "This comes back: watch what happens when an alternate Dr. Janet Fraiser (Teryl Rothery) refers to the events of this episode in Ripple Effect (S09E13).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Norwegian cheese in Mitchell's omelet recipe identified as Jarlsberg",
+      "reason": "The wiki trivia says only that it is most likely Jarlsberg, so the identification was not shipped as fact."
+    },
+    {
+      "candidate": "Lt. General George S. Hammond's later puppet, alternate reality and alternate timeline appearances",
+      "reason": "Those are later appearances of the character documented in trivia, but they do not revisit the events of this episode, so no callback was built from them."
+    }
+  ]
+}

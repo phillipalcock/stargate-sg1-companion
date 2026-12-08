@@ -1,0 +1,48 @@
+{
+  "code": "S06E07",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Shadow Play (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The Langara warehouse district scenes were shot at Rogers Sugar Mill.",
+        "source": "Stargate Wiki episode page, Notes: Production notes"
+      }
+    ],
+    "goofs": [],
+    "commentary": [
+      {
+        "text": "The audio commentary discusses the episode's parallel between Professor Kieran and John Forbes Nash Jr., the mathematician portrayed in A Beautiful Mind.",
+        "source": "Stargate Wiki episode page, Notes: Cultural references (audio commentary)"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Schizophrenia",
+        "text": "Schizophrenia is a mental disorder characterised by disruptions in thought processes, perceptions and emotional responsiveness, often including delusions and hallucinations. Dr. Janet Fraiser diagnoses Professor Kieran with it in the episode.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 3,
+      "scene": null,
+      "moment": "Professor Kieran, Jonas Quinn's former mentor, is losing his grip on reality to schizophrenia and conspiracy visions, a deliberate parallel with John Forbes Nash Jr. in A Beautiful Mind.",
+      "kind": "homage",
+      "work": "A Beautiful Mind",
+      "creator": "Ron Howard",
+      "year": 2001,
+      "explainer": "A Beautiful Mind (2001), directed by Ron Howard, tells the story of mathematician John Forbes Nash Jr. and his schizophrenia. Kieran's story follows the same shape.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": []
+}

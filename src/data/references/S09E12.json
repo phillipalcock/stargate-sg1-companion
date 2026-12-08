@@ -1,0 +1,38 @@
+{
+  "code": "S09E12",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 3,
+      "scene": null,
+      "laterCode": "S09E14",
+      "laterTitle": "Stronghold",
+      "who": "Lt. Colonel Cameron Mitchell (Ben Browder) and Major Bryce Ferguson",
+      "note": "This comes back: watch what happens when the Galaran memory technology and Lt. Colonel Cameron Mitchell's (Ben Browder) memories return in Stronghold (S09E14), and when Mitchell refers to the events of this episode there.",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Shared elements with the Star Trek: Voyager episode Ex Post Facto",
+      "reason": "The wiki presents this as a comparison of plot elements, not as a documented reference made by this episode."
+    },
+    {
+      "candidate": "Original pitch centred on Teal'c",
+      "reason": "A production pitch that was changed before filming is not a reference, meme or callback in the finished episode."
+    }
+  ]
+}

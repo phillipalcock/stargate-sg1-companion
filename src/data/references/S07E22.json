@@ -1,0 +1,120 @@
+{
+  "code": "S07E22",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (https://stargate.fandom.com/wiki/Lost_City_Part_2) fetch failed on 8 December 2026, recorded as a gap",
+    "Repo export trivia field for this episode ( drawn from the Stargate Wiki Notes), checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [
+      {
+        "text": "Since Lost City was originally conceived and written as a movie, a number of cuts described by the producers as painful had to be made, including the destruction of the USS Nimitz battle group seen from the deck of the USS Spruance, and SG-1 parachuting down to the Antarctic outpost rather than using the transportation rings.",
+        "source": "Repo export trivia field, citing DVD commentary"
+      },
+      {
+        "text": "As per the DVD commentary, the dome on Praclarush Taonas was originally intended to crumble as a result of the Tel'tak bumping into it during the fight between Bra'tac and Ronan, and was changed, for time and production costs, so that the transportation rings caused the collapse.",
+        "source": "Repo export trivia field, citing DVD commentary"
+      },
+      {
+        "text": "The Kull warriors ringing into the outpost near the end was a last minute addition to add tension. Only two were originally intended and only two were filmed, and the rest are the same two filmed from different camera angles.",
+        "source": "Repo export trivia field, citing DVD commentary"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [
+      {
+        "text": "Lost City Part 1 and Part 2 aired as separate episodes, but on the Season Seven DVD they were edited into one 85 minute feature length episode under the sole title Lost City, broken into two only for syndication purposes, as the producers note in the DVD commentary.",
+        "source": "Repo export trivia field, citing DVD commentary"
+      }
+    ],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": null,
+      "moment": "Ronan, fighting Bra'tac (Tony Amendola): You are weak, old man",
+      "kind": "paraphrase",
+      "work": "Star Wars: Episode IV A New Hope",
+      "creator": "George Lucas",
+      "year": 1977,
+      "explainer": "In A New Hope, Darth Vader tells Obi-Wan Kenobi, Your powers are weak, old man, during their lightsaber duel.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": null,
+      "moment": "The Battle of Antarctica, fought over the ice against Anubis' fleet",
+      "kind": "visual gag",
+      "work": "Star Wars: Episode V The Empire Strikes Back",
+      "creator": "Irvin Kershner",
+      "year": 1980,
+      "explainer": "The Battle of Hoth in The Empire Strikes Back is an assault by Imperial walkers and ships on a rebel base hidden in ice and snow, and the wiki compares the Antarctic battle's visual style to it.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) is left frozen in stasis as Major Samantha Carter (Amanda Tapping) looks on",
+      "kind": "visual gag",
+      "work": "Star Wars: Episode V The Empire Strikes Back",
+      "creator": "Irvin Kershner",
+      "year": 1980,
+      "explainer": "The Empire Strikes Back ends with Han Solo frozen in carbonite and carried away while Leia and the others look on.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": null,
+      "moment": "Major Samantha Carter (Amanda Tapping) begins to say something about her feelings and Colonel Jack O'Neill (Richard Dean Anderson) answers: I know",
+      "kind": "paraphrase",
+      "work": "Star Wars: Episode V The Empire Strikes Back",
+      "creator": "Irvin Kershner",
+      "year": 1980,
+      "explainer": "In The Empire Strikes Back, Leia tells Han Solo she loves him as he is lowered into the carbonite, and he answers, I know.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Battle of Antarctica",
+      "laterCode": "S09E01",
+      "laterTitle": "Avalon",
+      "who": "Lt. Colonel Cameron Mitchell (Ben Browder)",
+      "note": "This comes back: watch what happens when the pilot who led the squadron over Antarctica is named in Avalon (S09E01).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": 15,
+      "scene": null,
+      "laterCode": "S10E13",
+      "laterTitle": "The Road Not Taken",
+      "who": "Lt. Colonel Samantha Carter (Amanda Tapping)",
+      "note": "This comes back: watch what happens when Lt. Colonel Samantha Carter (Amanda Tapping) lands in an alternate reality built on this battle in The Road Not Taken (S10E13).",
+      "source": "Stargate Wiki episode page, Trivia"
+    },
+    {
+      "para": null,
+      "scene": "Whole episode",
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Joe Spencer, a barber in Indiana, lives this mission through the Ancient communication stones",
+      "note": "This comes back: watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.",
+      "source": "Stargate Wiki, Citizen Joe episode page (clip list), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "A possible MacGyver reference, Colonel Jack O'Neill arc welding with alligator clamps and a car battery",
+      "reason": "The wiki calls it a possible reference to the MacGyver episode Trumbo's World. Possible does not ship."
+    },
+    {
+      "candidate": "A section of President Henry Hayes' cut speech later used in Stargate: Continuum",
+      "reason": "A film, not an episode in the SG-1 export, so it cannot be recorded as an episode callback with a later code."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "code": "S06E10",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Cure (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The Pangar laboratory scenes were shot in a disused wing of Riverview Sanitarium.",
+        "source": "Stargate Wiki episode page, Notes: Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "A Zat'nik'tel is heard opening as Teal'c (Christopher Judge) tells Jonas Quinn (Corin Nemec) to stand aside, but his weapon stays closed.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S06E19",
+      "laterTitle": "The Changeling",
+      "who": "Teal'c (Christopher Judge) and Bra'tac (Tony Amendola)",
+      "note": "This comes back: watch what happens when Teal'c (Christopher Judge) and Bra'tac (Tony Amendola) are offered the tretonin developed from Egeria's legacy in The Changeling (S06E19).",
+      "source": "Stargate Wiki The Changeling episode page, Notes: Trivia"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Torchwood episode Meat as a similar story",
+      "reason": "The wiki notes the similar theme, but Meat aired in 2008, six years after Cure, so it is a later parallel and not a reference made by this episode."
+    }
+  ]
+}

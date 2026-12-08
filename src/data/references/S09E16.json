@@ -1,0 +1,32 @@
+{
+  "code": "S09E16",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Handgun resembling the one used by Hannibal King in Blade: Trinity",
+      "reason": "The wiki says only that it seems to be the same handgun, so the identification was not shipped."
+    },
+    {
+      "candidate": "Landry, Harriman and Nerus referring to Ethon, Endgame and Reckoning",
+      "reason": "Those are references backward from this episode, not callbacks forward from Off the Grid."
+    },
+    {
+      "candidate": "Stolen Stargates later used for the intergalactic gate bridge",
+      "reason": "The wiki presents this as likely, and it concerns Stargate: Atlantis infrastructure rather than a documented later SG-1 episode, so no callback was shipped."
+    }
+  ]
+}

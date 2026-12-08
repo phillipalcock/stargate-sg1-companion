@@ -1,0 +1,69 @@
+{
+  "code": "S06E05",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Nightwalkers (Notes: Trivia, Production notes, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The town in the episode is Steveston, British Columbia, Canada. The businesses Kisamos Greek Taverna and Steveston Coffee Co. can be seen on screen.",
+        "source": "Stargate Wiki episode page, Notes: Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "Flemming's computer reports 0.0 disk space used while its pie chart shows usage, and the capacity figures disagree, at 8.6 GB in one place and 9.6 GB in another.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Teal'c (Christopher Judge) calls the people of Earth \"humans\" rather than his usual \"Tau'ri\".",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Major Samantha Carter (Amanda Tapping) finishes picking a lock with a movement in the wrong direction for the lock shown.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Jonas Quinn (Corin Nemec) says \"encoded\" where the correct term for the discs' protection is \"encrypted\".",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Jonas Quinn (Corin Nemec) states that human cloning is illegal. There is no United States federal law against it, and none in Oregon or Colorado, though it is illegal in Canada.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "Peter F. Woeste was nominated for a Gemini Award for Best Photography for this episode.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Cloning",
+        "text": "Cloning is the production of genetically identical copies of a biological entity. Human cloning is the creation of a genetically identical copy of a human, and its legal status varies by country.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 4,
+      "scene": null,
+      "moment": "The sign outside Uncle Bill's Bar shows a Sherlock Holmes figure, complete with the drop stem pipe and deerstalker hat associated with the detective.",
+      "kind": "visual gag",
+      "work": "Sherlock Holmes",
+      "creator": "Arthur Conan Doyle",
+      "year": 1887,
+      "explainer": "Sherlock Holmes is Arthur Conan Doyle's consulting detective, introduced in A Study in Scarlet in 1887 and fixed in the public imagination with a deerstalker hat and curved pipe.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": []
+}

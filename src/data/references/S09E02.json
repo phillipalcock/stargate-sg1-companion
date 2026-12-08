@@ -1,0 +1,64 @@
+{
+  "code": "S09E02",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": 7,
+      "scene": null,
+      "moment": "The villagers whose bodies Dr. Daniel Jackson (Michael Shanks) and Vala Mal Doran (Claudia Black) inhabit are named Harrid Cicera and Sallis Cicera.",
+      "kind": "name drop",
+      "work": "When Harry Met Sally...",
+      "creator": "Rob Reiner",
+      "year": 1989,
+      "explainer": "When Harry Met Sally... is a romantic comedy film about Harry Burns and Sally Albright and their long friendship.",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S09E19",
+      "laterTitle": "Crusade",
+      "who": "Vala Mal Doran (Claudia Black)",
+      "note": "This comes back: watch what happens when Vala Mal Doran (Claudia Black) refers to the events of this mission in Crusade (S09E19).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    },
+    {
+      "para": null,
+      "scene": "Avalon vault and communication device scenes",
+      "laterCode": "S09E14",
+      "laterTitle": "Stronghold",
+      "who": "Major Bryce Ferguson",
+      "note": "This comes back: watch what happens when Major Bryce Ferguson experiences Lt. Colonel Cameron Mitchell's (Ben Browder) memories of this mission in Stronghold (S09E14).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    },
+    {
+      "para": 4,
+      "scene": null,
+      "laterCode": "S09E20",
+      "laterTitle": "Camelot",
+      "who": "Lt. Colonel Cameron Mitchell (Ben Browder)",
+      "note": "This comes back: watch what happens when Lt. Colonel Cameron Mitchell (Ben Browder) refers to the events of this mission in Camelot (S09E20).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "The universe is infinite puzzle answer as a cultural reference",
+      "reason": "It is an in-universe Ancient puzzle answer, not a reference to an external work."
+    }
+  ]
+}

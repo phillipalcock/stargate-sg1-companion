@@ -1,0 +1,113 @@
+{
+  "callbacks": [
+    {
+      "laterCode": "S10E07",
+      "laterTitle": "Counterstrike",
+      "note": "This comes back: Bra'tac (Tony Amendola) says the Jaffa have agreed to destroy the Dakara superweapon. Watch what happens when the weapon is used in Counterstrike (S10E07).",
+      "para": 5,
+      "scene": "The Free Jaffa leave the Dakara superweapon intact",
+      "source": "Stargate Wiki episode page, Notes",
+      "who": "The Dakara superweapon"
+    },
+    {
+      "laterCode": "S09E13",
+      "laterTitle": "Ripple Effect",
+      "note": "This comes back: watch what happens when a Teal'c (Christopher Judge) from an alternate reality refers to these events in Ripple Effect (S09E13), showing they happened in his reality too.",
+      "para": null,
+      "scene": "Daniel in the Astral Diner and Anubis's last plan",
+      "source": "Stargate Wiki episode page, Notes",
+      "who": "Teal'c (Christopher Judge) from an alternate reality"
+    },
+    {
+      "para": null,
+      "scene": "Whole episode",
+      "laterCode": "S09E06",
+      "laterTitle": "Beachhead",
+      "who": "Vala Mal Doran (Claudia Black) and Nerus trade on what happened here",
+      "note": "This comes back: watch Vala Mal Doran (Claudia Black) and Nerus trade on what happened here when the Ori force their way through the supergate in Beachhead.",
+      "source": "Stargate Wiki, Beachhead episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "checked": true,
+  "code": "S08E18",
+  "memes": [],
+  "production": {
+    "broadcast": [
+      {
+        "source": "Stargate Wiki episode page, Awards",
+        "text": "Amanda Tapping (Lt. Colonel Samantha Carter) won the Leo Award for Dramatic Series: Best Lead Performance by a Female for this episode. Michael Shanks (Dr. Daniel Jackson) was nominated for Best Lead Performance by a Male."
+      },
+      {
+        "source": "Stargate Wiki episode page, Notes",
+        "text": "This episode marks the final appearances of Jacob Carter and Selmak (Carmen Argenziano), Pete Shanahan (David DeLuise), Anubis and Oma Desala (Mel Harris). George Dzundza is the newest actor to play Anubis in this episode. Earlier portrayals were by David Palffy, by Dean Aylesworth and Rik Kiviaho in Reckoning, Part 1, and by Michael Shanks, Gavin Hood, Holly Ferguson, Amanda Tapping and Richard Dean Anderson in Lockdown (S08E03)."
+      },
+      {
+        "source": "Stargate Wiki episode page, Notes",
+        "text": "The Ascended Times newspaper Daniel reads is full of crew jokes. Its article on telepathic enhancement pods credits their creator as Assiv Isomoc, and the article itself is bylined Mere Gartin."
+      }
+    ],
+    "commentary": [],
+    "explainers": [],
+    "goofs": [
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "Several times, both Lt. Colonel Samantha Carter (Amanda Tapping) and Jacob Carter (Carmen Argenziano) refer to Jacob's near death in The Tok'ra, Part 2 (S02E12) as being four years ago. Either only four years have passed between the second and eighth seasons, or this is an error and it should be six to seven years."
+      },
+      {
+        "source": "Stargate Wiki episode page, Goofs",
+        "text": "Selmak was previously identified as female, but in this episode Selmak is referred to with male pronouns. The wiki notes that symbiotes do not really have a gender."
+      }
+    ],
+    "homeMedia": [
+      {
+        "source": "Stargate Wiki episode page, Notes",
+        "text": "The episode originally aired as a 63 minute piece, but an edited 45 minute version exists for syndication. The first DVD release of the season contained the shortened 45 minute version. After complaints, MGM offered a rebate: buyers could send the proof of purchase from the shortened episode to receive a DVD with the original episode. Later slimmer DVD releases of the season contained the full version."
+      },
+      {
+        "source": "Stargate Wiki episode page, Notes",
+        "text": "Neither version has a commentary on any of the Season 8 box sets. This is the only episode of season 8 that does not come with an audio commentary on the DVD."
+      }
+    ],
+    "locations": [
+      {
+        "source": "Stargate Wiki episode page, Notes",
+        "text": "The restaurant used for the Astral Diner is the set used for Der Waffle Haus in the series Dead Like Me."
+      }
+    ]
+  },
+  "references": [
+    {
+      "creator": "John Newton",
+      "explainer": "Anubis (George Dzundza), disguised as the diner customer Jim, re-enters the Astral Diner whistling the hymn while Oma Desala (Mel Harris) sits across from Dr. Daniel Jackson (Michael Shanks).",
+      "kind": "music reference",
+      "moment": "Anubis whistles Amazing Grace as he re-enters the diner",
+      "para": null,
+      "scene": "The Astral Diner, Anubis re-entering as Jim",
+      "source": "Stargate Wiki episode page, Notes",
+      "work": "Amazing Grace",
+      "year": 1779
+    },
+    {
+      "creator": "Isaac Asimov",
+      "explainer": "In The Ascended Times, the creator of the telepathic enhancement pods is named Assiv Isomoc, an obvious play on the name of science fiction author Isaac Asimov. The article itself is bylined Mere Gartin, a play on Stargate writer Martin Gero.",
+      "kind": "name drop",
+      "moment": "The Ascended Times credits pod creator Assiv Isomoc",
+      "para": 4,
+      "scene": "Daniel reading The Ascended Times in the Astral Diner",
+      "source": "Stargate Wiki episode page, Notes",
+      "work": "Isaac Asimov (name play)",
+      "year": null
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Lt. Colonel Samantha Carter (Amanda Tapping) and Brigadier General Jack O'Neill (Richard Dean Anderson) began their relationship at the end of this episode",
+      "reason": "Producer Joseph Mallozzi presents it as his own reading, with no official confirmation, so it is interpretation, not a documented fact."
+    }
+  ],
+  "sourcesChecked": [
+    "Stargate Wiki episode page Threads (Notes, Goofs, Awards), read 2026-12-08",
+    "Repo export trivia field for S08E18, read 2026-12-08",
+    "Repo export used to verify S10E07 Counterstrike and S09E13 Ripple Effect, read 2026-12-08"
+  ]
+}

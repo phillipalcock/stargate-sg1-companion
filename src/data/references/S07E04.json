@@ -1,0 +1,97 @@
+{
+  "code": "S07E04",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Two of the Jaffa executed on Erebus carry the symbol of Setesh, although Setesh had been stuck on Earth alone for millennia.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When SG-1 and SG-3 first arrive on Erebus, one of the unconscious Jaffa on the floor moves his head and feet, as if the actor fell in an uncomfortable position.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Colonel Jack O'Neill (Richard Dean Anderson) is sniping, the soldier to his right fires a weapon fitted with a PVS14 night vision monocular, which has no aiming reticule, and using it in daytime would wear out an expensive piece of kit.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "When Teal'c (Christopher Judge) strangles the Erebus commander, his arm is hindered by the commander's armour and comes nowhere close to his throat.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "According to the DVD commentary, Colonel Jack O'Neill (Richard Dean Anderson) only snipes Jaffa in the upper torso because of limits on violence in television shows.",
+        "source": "Stargate Wiki episode page, Production notes, citing DVD commentary"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Orpheus",
+        "text": "Orpheus is a musician in Greek myth who journeys into the underworld to bring back his wife Eurydice. The episode title follows Teal'c and SG-1 going into a slave camp to bring people out.",
+        "source": "Wikipedia"
+      },
+      {
+        "term": "Erebus",
+        "text": "Erebus is a place in Greek mythology through which the dead pass on their way to the underworld. Dr. Daniel Jackson (Michael Shanks) names the prison planet from that myth in the episode.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 3,
+      "scene": null,
+      "moment": "Major Samantha Carter (Amanda Tapping) tears apart a recent film about advanced aliens invading Earth whose weakness is water, while working out with Dr. Daniel Jackson (Michael Shanks)",
+      "kind": "paraphrase",
+      "work": "Signs",
+      "creator": "M. Night Shyamalan",
+      "year": 2002,
+      "explainer": "Signs is a film about a family facing an alien invasion, in which water proves harmful to the aliens.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 18,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson), on Teal'c: If he's really lost his mojo",
+      "kind": "name drop",
+      "work": "Austin Powers: The Spy Who Shagged Me",
+      "creator": "Mike Myers",
+      "year": 1999,
+      "explainer": "In the second Austin Powers film, Austin Powers has his mojo stolen and has to recover it, and O'Neill borrows the word for Teal'c's lost confidence.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill switches weapons with a soldier named Penhall",
+      "kind": "name drop",
+      "work": "21 Jump Street",
+      "creator": "Stephen J. Cannell",
+      "year": 1987,
+      "explainer": "Peter DeLuise, who wrote and directed this episode, played Officer Doug Penhall in 21 Jump Street, and the wiki documents the soldier's name as an inside joke.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Whole episode",
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Joe Spencer, a barber in Indiana, lives this mission through the Ancient communication stones",
+      "note": "This comes back: watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.",
+      "source": "Stargate Wiki, Citizen Joe episode page (clip list), read 2026-12-08"
+    }
+  ],
+  "rejected": []
+}

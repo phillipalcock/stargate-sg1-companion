@@ -1,0 +1,102 @@
+{
+  "code": "S06E16",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Metamorphosis (Notes: Trivia, Production notes, Cultural references, Goofs, Awards), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes around the Stargate on P3X-367 were shot at the Reclaimed Gravel Pit of the Lower Seymour Conservation Reserve.",
+        "source": "Stargate Wiki episode page, Notes: Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "The bullet stopped in mid air is far too long for an SS190 5.7mm round, carries a cannelure that no issue 5.7mm bullet has, and is pristine, with no rifling grooves from the barrel.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "The DHD symbols light up to show an outgoing wormhole as the teams arrive through an incoming one.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "MSgt. Walter Harriman (Gary Jones) calls Major Samantha Carter (Amanda Tapping) \"Sir\" instead of \"Ma'am\" as she orders the iris opened.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "The episode won the Leo Award for Best Make-Up in a Dramatic Series, for Jan Newman, Rachel Griffin, David Dupuis and Todd Masters.",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Eugenics",
+        "text": "Eugenics is the practice of selectively breeding a population to increase desired traits. Dr. Janet Fraiser uses the term for Nirrti's programme of breeding and altering the people of P3X-367.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "Nirrti uses a machine to turn ordinary people into mutants with powers including telekinesis and telepathy, one victim turns to water on reaching a medical facility, and a bullet is stopped in mid air, all mirroring the 2000 film X-Men.",
+      "kind": "homage",
+      "work": "X-Men",
+      "creator": "Bryan Singer",
+      "year": 2000,
+      "explainer": "X-Men (2000), directed by Bryan Singer, features a villain whose machine forcibly mutates ordinary humans, with one victim dissolving into water.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    },
+    {
+      "para": 5,
+      "scene": null,
+      "moment": "With Nirrti dead, Colonel Jack O'Neill (Richard Dean Anderson) announces, \"Hail, Dorothy, the wicked witch is dead,\" and explains the film and Margaret Hamilton to the others.",
+      "kind": "direct quote",
+      "work": "The Wizard of Oz",
+      "creator": "Victor Fleming",
+      "year": 1939,
+      "explainer": "In The Wizard of Oz (1939), Margaret Hamilton plays the Wicked Witch of the West, whose death the Munchkins celebrate. The film was directed by Victor Fleming from L. Frank Baum's novel.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    },
+    {
+      "para": 3,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson) asks the altered people, \"So if any of you can bend steel with your bare hands, or happen to be more powerful than a locomotive...\"",
+      "kind": "paraphrase",
+      "work": "Superman",
+      "creator": "Jerry Siegel and Joe Shuster",
+      "year": 1938,
+      "explainer": "Superman, created by Jerry Siegel and Joe Shuster in 1938, was introduced as able to bend steel and as more powerful than a locomotive.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 5,
+      "scene": null,
+      "laterCode": "S06E21",
+      "laterTitle": "Prophecy",
+      "who": "Jonas Quinn (Corin Nemec)",
+      "note": "This comes back: watch what happens when Jonas Quinn (Corin Nemec) starts seeing things before they happen in Prophecy (S06E21).",
+      "source": "Stargate Wiki episode page, Notes: Trivia"
+    },
+    {
+      "para": null,
+      "scene": "Nirrti's genetic machine",
+      "laterCode": "S09E09",
+      "laterTitle": "Prototype",
+      "who": "Teal'c (Christopher Judge), Lt. Colonel Cameron Mitchell (Ben Browder) and Richard Woolsey (Robert Picardo) argue over this precedent",
+      "note": "This comes back: watch Teal'c (Christopher Judge), Lt. Colonel Cameron Mitchell (Ben Browder) and Richard Woolsey (Robert Picardo) argue over what Nirrti did here when another enhanced human turns up in Prototype.",
+      "source": "Stargate Wiki, Prototype episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": []
+}

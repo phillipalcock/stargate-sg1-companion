@@ -1,0 +1,48 @@
+{
+  "code": "S09E07",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Deus ex machina",
+        "text": "Deus ex machina is a Latin phrase from classical theatre, literally god from the machine, for a plot device in which an unexpected power or event resolves a story problem. The episode title plays on the phrase and on Ba'al as a former god.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Destroyed building and Ba'al clone fallout",
+      "laterCode": "S09E14",
+      "laterTitle": "Stronghold",
+      "who": "Major Bryce Ferguson",
+      "note": "This comes back: watch what happens when Major Bryce Ferguson refers to the events of this episode, including the destroyed tower, in Stronghold (S09E14).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Ex Deus Machina as a shipped title reference with a creator and year",
+      "reason": "The wiki documents the title as a play on deus ex machina and on Ba'al as an ex god, but the device has no single creator or year that fits the reference schema, so the fact is kept in production explainers instead."
+    },
+    {
+      "candidate": "Gerak doing Richard Nixon's double peace sign as a cultural reference",
+      "reason": "Documented as an actor gesture in trivia, with no documented intent to reference Nixon in the scene, so it was not shipped."
+    },
+    {
+      "candidate": "Carter referring to Threads and Beachhead",
+      "reason": "Those are references backward to earlier episodes, not callbacks forward from this episode."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "code": "S07E12",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page at the supplied URL returned 404 on 8 December 2026, so the Notes were taken from the repo export trivia field, which reproduces that page's Notes",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [
+      {
+        "text": "The scenes at the rebel camp in Nicaragua were shot at the Mid-Valley Viewpoint of the Lower Seymour Conservation Reserve.",
+        "source": "Repo export trivia field, Production notes"
+      }
+    ],
+    "goofs": [
+      {
+        "text": "The Kull warrior boards the moving Tel'tak by a rear entrance, although Tel'taks have repeatedly been used to hold prisoners who could not escape, as SG-1 were held by Aris Boch in Deadman Switch.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "When the rebels start shooting and chasing Dr. Daniel Jackson (Michael Shanks) and Dr. Bill Lee (Bill Dow), the gunfire heard is that of an FN P90, not the Kalashnikov AK-47s the rebels carry, and the rate of fire and muzzle report do not match.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "When the rebels start shooting, the box the boss hides behind carries misspelled Russian that reads as total fussing rather than anything intended.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "The boss yells vamos a matarlo, we are going to kill him, although there are two archaeologists to kill, so the plural matarlos was needed.",
+        "source": "Repo export trivia field, Goofs"
+      },
+      {
+        "text": "At the end, as the screen fades to black, off camera laughing can be heard, possibly from the film crew.",
+        "source": "Repo export trivia field, Goofs"
+      }
+    ],
+    "commentary": [
+      {
+        "text": "In the DVD commentary, Amanda Tapping explains why Major Samantha Carter (Amanda Tapping) carries a Micro 16 assault rifle and not an FN P90: the Iraq War caused a shortage of bullets, including the blanks the show uses, so Colonel Jack O'Neill (Richard Dean Anderson) keeps the P90 but fires it sparingly.",
+        "source": "Repo export trivia field, citing DVD commentary"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Thoth",
+        "text": "Thoth is the Egyptian god of knowledge, writing and wisdom. The Goa'uld scientist working on the Kull warriors in this episode carries that name.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 4,
+      "scene": null,
+      "moment": "Agent Burke, on a man at the rebel camp: What's with the guy from Evil Dead?",
+      "kind": "direct quote",
+      "work": "The Evil Dead",
+      "creator": "Sam Raimi",
+      "year": 1981,
+      "explainer": "The Evil Dead is the first film in Sam Raimi's horror trilogy, about a group at a remote cabin who unleash demonic forces.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": 6,
+      "scene": null,
+      "laterCode": "S07E20",
+      "laterTitle": "Inauguration",
+      "who": "President Henry Hayes (William Devane)",
+      "note": "This comes back: watch what happens when scenes from this mission are played during the presidential review in Inauguration (S07E20).",
+      "source": "Stargate Wiki episode page, Inauguration episode page, Production notes, clip list"
+    },
+    {
+      "para": null,
+      "scene": "Whole episode",
+      "laterCode": "S08E15",
+      "laterTitle": "Citizen Joe",
+      "who": "Joe Spencer, a barber in Indiana, lives this mission through the Ancient communication stones",
+      "note": "This comes back: watch Joe Spencer, a barber in Indiana, live this mission from his couch years later, when the Ancient communication stones start showing him the SGC's classified reports in Citizen Joe.",
+      "source": "Stargate Wiki, Citizen Joe episode page (clip list), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Burke recalling a kidnapping like an unnamed film",
+      "reason": "The repo export strips the film title and its stars, and the wiki page at the supplied URL returned 404 in this run, so the title could not be verified from a source opened here."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "code": "S09E19",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [],
+    "commentary": [
+      {
+        "text": "According to the DVD audio commentary, a major thread of this storyline exists because Claudia Black (Vala Mal Doran) was pregnant at the time.",
+        "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+      }
+    ],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Vala Mal Doran's questions to SG-1 about fatherless conceptions",
+      "moment": "Teal'c (Christopher Judge) immediately names Darth Vader when Vala Mal Doran (Claudia Black) asks about virginal births or fatherless conceptions in Earth culture.",
+      "kind": "name drop",
+      "work": "Star Wars: Episode I - The Phantom Menace",
+      "creator": "George Lucas",
+      "year": 1999,
+      "explainer": "The Phantom Menace is the Star Wars film in which Shmi Skywalker says her son Anakin, the future Darth Vader, had no father.",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "memes": [],
+  "callbacks": [
+    {
+      "para": null,
+      "scene": "Russian battlecruiser promised in this episode",
+      "laterCode": "S09E20",
+      "laterTitle": "Camelot",
+      "who": "Colonel Chekov (Garry Chalk)",
+      "note": "This comes back: watch what happens when the Russians launch their new battlecruiser in Camelot (S09E20).",
+      "source": "Stargate Wiki episode page (Notes and Trivia via repo export), read 2026-12-08"
+    }
+  ],
+  "rejected": [
+    {
+      "candidate": "Lt. Colonel Cameron Mitchell naming King Arthur as born of a virgin",
+      "reason": "Documented in trivia with its supporting citations stripped from the export, and Arthurian material is allowed only where the wiki documents the connection clearly, so it was not shipped."
+    },
+    {
+      "candidate": "Vala, Carter and Chekov referring to Avalon Part 2, Origin, Beachhead, The Fourth Horseman and Redemption Part 2",
+      "reason": "Those are references backward from this episode, not callbacks forward from Crusade."
+    }
+  ]
+}

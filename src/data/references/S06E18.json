@@ -1,0 +1,62 @@
+{
+  "code": "S06E18",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page Forsaken (Notes: Trivia, Cultural references, Cast and crew, Goofs), read 8 December 2026",
+    "Repo export episode record (plot paragraphs, episode codes and titles), read 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "Colonel Jack O'Neill (Richard Dean Anderson) does not know a telescope cannot be used in daytime and shows no interest in the observations, against his established portrayal as a hobby astronomer since the pilot.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "Jonas Quinn (Corin Nemec) treats the name Sebrus, or Cerberus, as Celtic in origin. The name is from Greek mythology, the three headed hound that guards the underworld, with no known Celtic connection.",
+        "source": "Stargate Wiki episode page, Goofs"
+      },
+      {
+        "text": "In the book Jonas Quinn (Corin Nemec) consults, the ship's name is spelled Ceberus.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [],
+    "homeMedia": [],
+    "explainers": [
+      {
+        "term": "Cerberus",
+        "text": "Cerberus is the three headed hound of Greek mythology that guards the entrance to the underworld, stopping the dead from leaving. Jonas Quinn links the prison ship Sebrus to the name in the episode.",
+        "source": "Wikipedia"
+      }
+    ]
+  },
+  "references": [
+    {
+      "para": 3,
+      "scene": null,
+      "moment": "The golden headpiece Jonas Quinn (Corin Nemec) drops on the floor at Stargate Command is the same headpiece seen in the MacGyver episode \"The Treasure of Manco\".",
+      "kind": "visual gag",
+      "work": "MacGyver",
+      "creator": "Lee David Zlotoff",
+      "year": 1985,
+      "explainer": "MacGyver (1985), created by Lee David Zlotoff, starred Richard Dean Anderson, who plays Colonel Jack O'Neill here.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    },
+    {
+      "para": 0,
+      "scene": null,
+      "moment": "When Teal'c (Christopher Judge) says the Celts were formidable warriors, Colonel Jack O'Neill (Richard Dean Anderson) tells him, \"You've seen Braveheart too often.\"",
+      "kind": "name drop",
+      "work": "Braveheart",
+      "creator": "Mel Gibson",
+      "year": 1995,
+      "explainer": "Braveheart (1995), directed by and starring Mel Gibson, is the epic film of William Wallace and the Scottish wars against England.",
+      "source": "Stargate Wiki episode page, Notes: Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": []
+}

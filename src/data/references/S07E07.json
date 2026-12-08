@@ -1,0 +1,73 @@
+{
+  "code": "S07E07",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode page (Notes: Trivia, Production notes, Cultural references, Goofs), read 8 December 2026",
+    "Repo export trivia field for this episode, checked 8 December 2026"
+  ],
+  "production": {
+    "locations": [],
+    "goofs": [
+      {
+        "text": "At the beginning, a soldier using a ground penetrating radar device gets it stuck in a lifted position after firing a second consecutive ground stud in the same place. Later, after Dr. Daniel Jackson (Michael Shanks) and Chaka speak with the native Unas, a soldier uses the device again and it does not get stuck, verifying the first instance as a mishap.",
+        "source": "Stargate Wiki episode page, Goofs"
+      }
+    ],
+    "commentary": [],
+    "broadcast": [
+      {
+        "text": "Won the Leo Award for Dramatic Series: Best Make-Up (Jan Newman, Todd Masters, Lise Kuhr, Rachel Griffin, Dorothee Deichmann and Mike Fields).",
+        "source": "Stargate Wiki episode page, Awards"
+      }
+    ],
+    "homeMedia": [],
+    "explainers": []
+  },
+  "references": [
+    {
+      "para": null,
+      "scene": "Title card",
+      "moment": "The episode title, Enemy Mine",
+      "kind": "title reference",
+      "work": "Enemy Mine",
+      "creator": "Wolfgang Petersen",
+      "year": 1985,
+      "explainer": "Enemy Mine began as a novella by Barry B. Longyear and became a 1985 film in which a human and a reptilian alien must learn to communicate and cooperate to survive, the same shape as Dr. Daniel Jackson (Michael Shanks) and the Unas here.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": 5,
+      "scene": null,
+      "moment": "Two soldiers in the episode are named Penhall and Hanson",
+      "kind": "name drop",
+      "work": "21 Jump Street",
+      "creator": "Stephen J. Cannell",
+      "year": 1987,
+      "explainer": "Peter DeLuise starred in 21 Jump Street as Doug Penhall, opposite Johnny Depp as Tom Hanson, and the wiki documents both names, plus Steven Williams (General Maurice Vidrine) having played Captain Fuller in that show.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    },
+    {
+      "para": null,
+      "scene": null,
+      "moment": "Colonel Jack O'Neill (Richard Dean Anderson), on a situation that will not stop: Just keeps going and going",
+      "kind": "paraphrase",
+      "work": "Energizer Bunny",
+      "creator": "Energizer",
+      "year": 1989,
+      "explainer": "The Energizer Bunny is the drumming rabbit from Energizer battery advertising, used to show a battery that keeps going and going, and the phrase has entered general use for anything that continues endlessly.",
+      "source": "Stargate Wiki episode page, Cultural references"
+    }
+  ],
+  "memes": [],
+  "callbacks": [],
+  "rejected": [
+    {
+      "candidate": "Plot similarities to the Star Trek episode The Devil in the Dark",
+      "reason": "The wiki documents a similar mining plot and ending, not a documented reference or intent."
+    },
+    {
+      "candidate": "Unas lined up on a ridge resembling Zulu (1964)",
+      "reason": "The wiki documents a striking resemblance to the Rorke's Drift scene, not a documented homage."
+    }
+  ]
+}
