@@ -1,0 +1,80 @@
+---
+import { render } from 'astro:content';
+
+interface Props {
+  entry: any;
+  prev: any | null;
+  next: any | null;
+  libraryByName: Map<string, string>;
+}
+const { entry, prev, next, libraryByName } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+
+function chipList(names: string[]) {
+  return names.map((n) => ({ name: n, slug: libraryByName.get(n) }));
+}
+const groups = [
+  { label: 'Characters', items: chipList(d.characters) },
+  { label: 'Planets', items: chipList(d.planet) },
+  { label: 'Races', items: chipList(d.races) },
+  { label: 'Technology', items: chipList(d.technology) },
+  { label: 'Story arcs', items: chipList(d.arc) },
+  { label: 'Concepts', items: chipList(d.concepts) },
+].filter((g) => g.items.length > 0);
+---
+
+<style>
+  .download-btn {
+    display: inline-block;
+    border: 2px solid #1a1a1a;
+    padding: 0.45rem 0.9rem;
+    color: #1a1a1a;
+    text-decoration: none;
+    font-weight: bold;
+    background: #f4f4f4;
+    margin-right: 0.6rem;
+  }
+  .download-btn:hover { background: #e8e8e8; }
+</style>
+
+<p class="meta">{d.code} · Season {d.season}, Episode {d.episode} · First aired {d.airDate}</p>
+<h1>{d.title}</h1>
+<p class="meta">
+  Written by {d.writer} · Directed by {d.director}
+  {d.productionCode && <> · Production {d.productionCode}</>}
+  {d.runtime > 0 && <> · {d.runtime} minutes</>}
+  {d.tvmazeRating > 0 && <> · TVMaze rating {d.tvmazeRating}</>}
+</p>
+{d.image && <img class="still" src={d.image} alt={`Still from ${d.title}`} loading="lazy" />}
+
+<p>
+  <a class="download-btn" href={`/downloads/episodes/${d.code}.md`} download>
+    Download this episode (.md)
+  </a>
+  <span class="meta">Free study sheet for your notes app.</span>
+</p>
+
+{groups.map((g) => (
+  <section>
+    <h2>{g.label}</h2>
+    <ul class="chips">
+      {g.items.map((it) => (
+        <li>
+          {it.slug ? <a href={`/library/${it.slug}/`}>{it.name}</a> : it.name}
+        </li>
+      ))}
+    </ul>
+  </section>
+))}
+
+<Content />
+
+<nav class="prevnext">
+  <span>
+    {prev && <a href={`/episodes/${prev.id}/`}>← Previous: {prev.data.code} {prev.data.title}</a>}
+  </span>
+  <span>
+    {next && <a href={`/episodes/${next.id}/`}>Next: {next.data.code} {next.data.title} →</a>}
+  </span>
+</nav>

@@ -1,0 +1,33 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const episodes = (await getCollection('episodes')).sort(
+  (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
+);
+const seasons = [...new Set(episodes.map((e) => e.data.season))].map((s) => {
+  const inSeason = episodes.filter((e) => e.data.season === s && e.data.airDate);
+  const dates = inSeason.map((e) => e.data.airDate).sort();
+  return { season: s, premiere: dates[0], finale: dates[dates.length - 1], count: inSeason.length };
+});
+---
+
+<Base title="Timeline">
+  <h1>Timeline</h1>
+  <p class="meta">Series spans by season, from the episode air dates. Your own timeline entries from the Muse version are in the full export and can be added here as you write them.</p>
+  <table>
+    <thead>
+      <tr><th>Season</th><th>Premiere</th><th>Finale</th><th>Episodes</th></tr>
+    </thead>
+    <tbody>
+      {seasons.map((s) => (
+        <tr>
+          <td><a href="/episodes/">Season {s.season}</a></td>
+          <td>{s.premiere}</td>
+          <td>{s.finale}</td>
+          <td>{s.count}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</Base>

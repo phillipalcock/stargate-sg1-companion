@@ -1,0 +1,37 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+const library = (await getCollection('library')).sort((a, b) =>
+  a.data.name.localeCompare(b.data.name)
+);
+const categories = [...new Set(library.map((e) => e.data.category))].sort();
+const labels: Record<string, string> = {
+  character: 'Characters',
+  planet: 'Planets',
+  race: 'Races and factions',
+  technology: 'Technology',
+  arc: 'Story arcs',
+  concept: 'Philosophy concepts',
+};
+---
+
+<Base title="Library">
+  <h1>Library</h1>
+  <p class="meta">{library.length} entries. Each entry lists every episode it is linked to.</p>
+  {categories.map((c) => (
+    <section>
+      <h2>{labels[c] ?? c}</h2>
+      <ul>
+        {library
+          .filter((e) => e.data.category === c)
+          .map((e) => (
+            <li>
+              <a href={`/library/${e.data.slug}/`}>{e.data.name}</a>
+              <span class="meta"> · {e.data.episodeCount} episodes</span>
+            </li>
+          ))}
+      </ul>
+    </section>
+  ))}
+</Base>

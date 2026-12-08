@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const episodes = (await getCollection('episodes')).sort(
+  (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
+);
+const seasons = [...new Set(episodes.map((e) => e.data.season))];
+const countFor = (s: number) => episodes.filter((e) => e.data.season === s).length;
+---
+
+<Base title="Downloads">
+  <h1>Downloads</h1>
+  <p>
+    Every episode on this site has a free Markdown study sheet. Take the files and study the
+    episodes yourself, in any notes or Markdown app: Obsidian, Notion, Apple Notes, a plain text
+    editor, whatever you already use. No account, no cost, no catch.
+  </p>
+  <p>
+    Each sheet carries the episode's facts, summary and full plot, its characters, planets, races
+    and technology, guest cast, quotes, trivia and study questions, with space at the end for your
+    own notes.
+  </p>
+
+  <h2>Season packs</h2>
+  <p>One file per season, with every episode of that season in order.</p>
+  <ul>
+    {seasons.map((s) => (
+      <li>
+        <a href={`/downloads/seasons/season-${String(s).padStart(2, '0')}.md`} download>
+          Download Season {s} (.md)
+        </a>
+        <span class="meta"> · {countFor(s)} episodes</span>
+      </li>
+    ))}
+  </ul>
+
+  <h2>Single episodes</h2>
+  <p>
+    Every <a href="/episodes/">episode page</a> carries its own download button, including the
+    episode this site opens on, <a href="/">S01E01, Children of the Gods</a>. Open the episode you
+    are studying and take its sheet from there.
+  </p>
+</Base>

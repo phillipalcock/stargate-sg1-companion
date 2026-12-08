@@ -1,0 +1,39 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import questions from '../data/questions.json';
+
+const episodes = (await getCollection('episodes')).sort(
+  (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
+);
+const watched = episodes.filter((e) => e.data.watched);
+const questionCount = Object.values(questions).reduce((n, qs) => n + qs.length, 0);
+const seasons = [...new Set(episodes.map((e) => e.data.season))];
+---
+
+<Base title="Study Room">
+  <h1>Study Room</h1>
+  <p>
+    Watched: {watched.length} of {episodes.length} episodes. Preset study questions waiting: {questionCount},
+    three per episode, on each episode page. Your own notes, answers, glossary, timeline and reflections
+    live in the episode files and in the full export at <code>data/stargate-sg1-companion-export.json</code>.
+  </p>
+  {seasons.map((s) => {
+    const inSeason = episodes.filter((e) => e.data.season === s);
+    const qs = inSeason.reduce((n, e) => n + (questions[e.data.code]?.length ?? 0), 0);
+    return (
+      <section>
+        <h2>Season {s}</h2>
+        <p class="meta">
+          {inSeason.filter((e) => e.data.watched).length} of {inSeason.length} watched · {qs} study questions
+        </p>
+        <p>
+          Start at{' '}
+          <a href={`/episodes/${inSeason[0].id}/`}>
+            {inSeason[0].data.code} — {inSeason[0].data.title}
+          </a>
+        </p>
+      </section>
+    );
+  })}
+</Base>

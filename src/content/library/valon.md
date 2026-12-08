@@ -1,0 +1,18 @@
+---
+name: "Valon"
+slug: "valon"
+category: "planet"
+actor: ""
+faction: ""
+gateAddress: ""
+firstEpisode: "S05E15"
+lastEpisode: "S05E15"
+episodeCount: 1
+---
+# Valon
+
+World visited in S05E15 "Summit". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+
+## Episodes
+
+S05E15

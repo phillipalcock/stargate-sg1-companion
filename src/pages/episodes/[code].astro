@@ -1,0 +1,27 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import EpisodeView from '../../components/EpisodeView.astro';
+
+export async function getStaticPaths() {
+  const episodes = (await getCollection('episodes')).sort(
+    (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
+  );
+  return episodes.map((entry, i) => ({
+    params: { code: entry.id },
+    props: {
+      entry,
+      prev: i > 0 ? episodes[i - 1] : null,
+      next: i < episodes.length - 1 ? episodes[i + 1] : null,
+    },
+  }));
+}
+
+const { entry, prev, next } = Astro.props;
+const library = await getCollection('library');
+const libraryByName = new Map(library.map((e) => [e.data.name, e.data.slug]));
+---
+
+<Base title={`${entry.data.code} ${entry.data.title}`}>
+  <EpisodeView entry={entry} prev={prev} next={next} libraryByName={libraryByName} />
+</Base>

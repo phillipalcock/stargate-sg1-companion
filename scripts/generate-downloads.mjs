@@ -1,0 +1,166 @@
+// Generates the downloadable Markdown study sheets for The Stargate SG-1 Companion.
+//
+// Outputs (into public/, which Astro copies into the build):
+//   public/downloads/episodes/<CODE>.md   one self contained study sheet per episode (213)
+//   public/downloads/seasons/season-NN.md one combined pack per season (10)
+//
+// Sources: data/stargate-sg1-companion-export.json (summary, plot, guest cast,
+// quotes, trivia), src/content/episodes/*.md frontmatter (characters, planets,
+// races, technology, arcs) and src/data/questions.json (study questions).
+// Wired into the build: npm run build runs this script first.
+
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, existsSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const MONTHS = [
+  'January', 'February', 'March', 'April', 'May', 'June',
+  'July', 'August', 'September', 'October', 'November', 'December',
+];
+
+function formatDate(iso) {
+  if (!iso) return '';
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso);
+  if (!m) return iso;
+  return `${Number(m[3])} ${MONTHS[Number(m[2]) - 1]} ${m[1]}`;
+}
+
+// Minimal frontmatter reader for the generated episode content files.
+// Values are JSON shaped (quoted strings, numbers, booleans, string arrays).
+function parseFrontmatter(file) {
+  const text = readFileSync(file, 'utf8');
+  const end = text.indexOf('\n---', 3);
+  const block = text.slice(3, end).trim();
+  const data = {};
+  for (const line of block.split('\n')) {
+    const idx = line.indexOf(':');
+    if (idx === -1) continue;
+    const key = line.slice(0, idx).trim();
+    const raw = line.slice(idx + 1).trim();
+    try {
+      data[key] = JSON.parse(raw);
+    } catch {
+      data[key] = raw;
+    }
+  }
+  return data;
+}
+
+const exp = JSON.parse(readFileSync(path.join(root, 'data', 'stargate-sg1-companion-export.json'), 'utf8'));
+const questions = JSON.parse(readFileSync(path.join(root, 'src', 'data', 'questions.json'), 'utf8'));
+const exportDate = formatDate((exp.site?.exportedAt || '').slice(0, 10));
+
+const contentDir = path.join(root, 'src', 'content', 'episodes');
+const frontmatterByCode = new Map();
+for (const name of readdirSync(contentDir)) {
+  if (!name.endsWith('.md') || name.startsWith('_')) continue;
+  const fm = parseFrontmatter(path.join(contentDir, name));
+  if (fm.code) frontmatterByCode.set(fm.code, fm);
+}
+
+const episodes = [...exp.episodes].sort((a, b) => a.season - b.season || a.number - b.number);
+
+function listSection(heading, items) {
+  if (!items || items.length === 0) return [];
+  return [heading, '', ...items.map((i) => `- ${i}`), ''];
+}
+
+function episodeSheet(ep, level, standalone) {
+  const fm = frontmatterByCode.get(ep.code) || {};
+  const H = '#'.repeat(level);
+  const S = '#'.repeat(level + 1);
+  const out = [];
+
+  if (standalone) {
+    out.push(
+      'The Stargate SG-1 Companion: free study sheet.',
+      `Source data exported ${exportDate}. Take this file and study it in any notes or Markdown app.`,
+      ''
+    );
+  }
+  out.push(`${H} ${ep.code}: ${ep.title}`, '');
+
+  const facts = [`Season ${ep.season}, Episode ${ep.number}`];
+  if (ep.airDate) facts.push(`First aired ${formatDate(ep.airDate)}`);
+  if (ep.productionCode) facts.push(`Production code ${ep.productionCode}`);
+  if (ep.writer) facts.push(`Written by ${ep.writer}`);
+  if (ep.director) facts.push(`Directed by ${ep.director}`);
+  if (ep.runtime) facts.push(`Runtime ${ep.runtime} minutes`);
+  if (ep.tvmazeRating) facts.push(`TVMaze rating ${ep.tvmazeRating}`);
+  out.push(...facts.map((f) => `- ${f}`), '');
+
+  const summary = ep.summary || ep.wikiSynopsis || '';
+  if (summary) out.push(`${S} Summary`, '', summary.trim(), '');
+  if (ep.longPlot && ep.longPlot.trim()) {
+    out.push(`${S} Plot`, '', ...ep.longPlot.trim().split(/\n{2,}/).flatMap((p) => [p.trim(), '']));
+  }
+
+  out.push(...listSection(`${S} Characters`, fm.characters));
+  out.push(...listSection(`${S} Planets`, fm.planet));
+  out.push(...listSection(`${S} Races`, fm.races));
+  out.push(...listSection(`${S} Technology`, fm.technology));
+  out.push(...listSection(`${S} Story arcs`, fm.arc));
+
+  if (Array.isArray(ep.guestCast) && ep.guestCast.length > 0) {
+    out.push(`${S} Guest cast`, '', ...ep.guestCast.map((g) => `- ${g.character} (${g.actor})`), '');
+  }
+
+  const quoteGroups = Array.isArray(ep.quotes) ? ep.quotes : [];
+  const quoteLines = [];
+  for (const group of quoteGroups) {
+    for (const q of Array.isArray(group) ? group : [group]) {
+      if (!q || !q.line) continue;
+      const text = String(q.line).replace(/\n/g, '\n> ');
+      quoteLines.push(q.speaker ? `> **${q.speaker}:** ${text}` : `> ${text}`, '');
+    }
+  }
+  if (quoteLines.length > 0) out.push(`${S} Quotes`, '', ...quoteLines);
+
+  if (ep.trivia && ep.trivia.trim()) {
+    const items = ep.trivia.split('\n').map((t) => t.trim()).filter(Boolean);
+    if (items.length > 0) out.push(`${S} Trivia`, '', ...items.map((t) => `- ${t}`), '');
+  }
+
+  const qs = questions[ep.code] || [];
+  if (qs.length > 0) {
+    out.push(`${S} Study questions`, '', ...qs.map((q, i) => `${i + 1}. ${q}`), '');
+  }
+
+  out.push(`${S} My notes`, '', 'Write your own summary, key moments and questions here.', '');
+  return out.join('\n');
+}
+
+// Episode files
+const epDir = path.join(root, 'public', 'downloads', 'episodes');
+const seasonDir = path.join(root, 'public', 'downloads', 'seasons');
+for (const dir of [epDir, seasonDir]) {
+  if (existsSync(dir)) rmSync(dir, { recursive: true, force: true });
+  mkdirSync(dir, { recursive: true });
+}
+
+for (const ep of episodes) {
+  writeFileSync(path.join(epDir, `${ep.code}.md`), episodeSheet(ep, 1, true));
+}
+
+// Season packs
+const seasons = [...new Set(episodes.map((e) => e.season))].sort((a, b) => a - b);
+for (const s of seasons) {
+  const inSeason = episodes.filter((e) => e.season === s);
+  const out = [
+    `# Stargate SG-1: Season ${s}`,
+    '',
+    'The Stargate SG-1 Companion: season study pack.',
+    `Source data exported ${exportDate}. Take this file and study it in any notes or Markdown app.`,
+    '',
+    `Episodes in this pack: ${inSeason.length}, in order.`,
+    '',
+  ];
+  for (const ep of inSeason) {
+    out.push('---', '', episodeSheet(ep, 2, false));
+  }
+  const name = `season-${String(s).padStart(2, '0')}.md`;
+  writeFileSync(path.join(seasonDir, name), out.join('\n'));
+}
+
+console.log(`Downloads generated: ${episodes.length} episode sheets, ${seasons.length} season packs (export ${exportDate}).`);

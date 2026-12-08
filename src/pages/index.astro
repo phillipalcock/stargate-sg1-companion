@@ -1,0 +1,18 @@
+---
+import { getCollection, getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import EpisodeView from '../components/EpisodeView.astro';
+
+// The site opens straight at S01E01, no Mission Board.
+const episodes = (await getCollection('episodes')).sort(
+  (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
+);
+const first = await getEntry('episodes', 's01e01');
+const next = episodes.length > 1 ? episodes[1] : null;
+const library = await getCollection('library');
+const libraryByName = new Map(library.map((e) => [e.data.name, e.data.slug]));
+---
+
+<Base title={first.data.title}>
+  <EpisodeView entry={first} prev={null} next={next} libraryByName={libraryByName} />
+</Base>

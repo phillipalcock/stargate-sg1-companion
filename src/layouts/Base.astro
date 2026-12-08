@@ -1,0 +1,80 @@
+---
+interface Props {
+  title: string;
+}
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} · The Stargate SG-1 Companion</title>
+    <style>
+      body {
+        background: #ffffff;
+        color: #1a1a1a;
+        font-family: Georgia, 'Times New Roman', serif;
+        margin: 0;
+        line-height: 1.55;
+      }
+      header.site {
+        border-bottom: 2px solid #1a1a1a;
+        padding: 1rem 1.25rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        align-items: baseline;
+      }
+      header.site .brand {
+        font-weight: bold;
+        font-size: 1.25rem;
+        color: #1a1a1a;
+        text-decoration: none;
+      }
+      header.site nav a {
+        margin-right: 1rem;
+        color: #1a1a1a;
+      }
+      main {
+        max-width: 52rem;
+        margin: 0 auto;
+        padding: 1.5rem 1.25rem 3rem;
+      }
+      a { color: #0b5394; }
+      .meta { color: #555; font-size: 0.95rem; }
+      .chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+      .chips li {
+        border: 1px solid #bbb;
+        border-radius: 999px;
+        padding: 0.1rem 0.6rem;
+        font-size: 0.9rem;
+      }
+      .prevnext {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        border-top: 1px solid #ddd;
+        margin-top: 2.5rem;
+        padding-top: 1rem;
+      }
+      img.still { max-width: 100%; height: auto; border: 1px solid #ddd; }
+    </style>
+  </head>
+  <body>
+    <header class="site">
+      <a class="brand" href="/">The Stargate SG-1 Companion</a>
+      <nav>
+        <a href="/episodes/">Episodes</a>
+        <a href="/downloads/">Downloads</a>
+        <a href="/library/">Library</a>
+        <a href="/study-room/">Study Room</a>
+        <a href="/timeline/">Timeline</a>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+const episodes = (await getCollection('episodes')).sort(
+  (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
+);
+const seasons = [...new Set(episodes.map((e) => e.data.season))];
+---
+
+<Base title="Episodes">
+  <h1>Episodes</h1>
+  <p class="meta">All 213 episodes, in order. The site opens at S01E01 and works through them one by one.</p>
+  {seasons.map((s) => (
+    <section>
+      <h2>Season {s}</h2>
+      <p>
+        <a href={`/downloads/seasons/season-${String(s).padStart(2, '0')}.md`} download>
+          Download Season {s} (.md)
+        </a>
+        <span class="meta">The whole season as one study file.</span>
+      </p>
+      <ol>
+        {episodes
+          .filter((e) => e.data.season === s)
+          .map((e) => (
+            <li>
+              <a href={`/episodes/${e.id}/`}>
+                {e.data.code} — {e.data.title}
+              </a>
+              <span class="meta"> · {e.data.airDate}</span>
+            </li>
+          ))}
+      </ol>
+    </section>
+  ))}
+</Base>
