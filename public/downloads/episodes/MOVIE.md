@@ -87,6 +87,8 @@ Times are estimates, worked out from where each part sits in the episode. Check 
 
 - When the people spot Catherine's amulet with the Eye of Ra, they believe the travellers were sent by their god, Ra.
 
+> **Major line** [~23:17, estimate] **Daniel Jackson (James Spader):** "I can decipher the symbols on the Stargate but I need an order of alignment."
+
 **Part 3 of 4: Captured · Estimate ~59:42 to ~90:37**
 
 - **The people:** take the team to their walled city, Nagada, which protects them from a coming sandstorm. There Jackson (James Spader) is unknowingly married to Sha'uri (Mili Avital), the daughter of the people's leader, **Kasuf** (Erick Avari) (leader of the people of Abydos), while O'Neil (Kurt Russell) befriends Kasuf's son **Skaara** (Alexis Cruz) (Sha're's (Vaitiare Bandera) younger brother and Daniel's friend).
@@ -130,6 +132,8 @@ Jackson travels to the Air Force installation in Colorado, built inside a former
 **Plot part 2 of 4 · Estimate ~23:17 to ~59:42**
 
 Over the next two weeks, Jackson (James Spader) puzzles over the seven symbols in the centre of the cartouche. By chance he discovers they are not words but star constellations: six symbols give a destination in deep space, and the seventh is the point of origin. Major General W. O. West (Leon Rippy) shows him the ring itself, the Stargate found in 1928. Jackson quickly finds the point of origin symbol, the gate is activated, and a probe sent through reports a planet on the other side that can support human life.
+
+> **Major line** [~23:17, estimate] **Daniel Jackson (James Spader):** "I can decipher the symbols on the Stargate but I need an order of alignment."
 
 The military plans to send a reconnaissance team through, led by O'Neil (Kurt Russell), but the symbols on the gate at the far end are different, so Jackson volunteers to go along to realign the Stargate for the return trip. Catherine (Viveca Lindfors) gives Jackson her amulet for luck. The team steps through the gate and emerges in an Egyptian temple on a desert planet.
 
