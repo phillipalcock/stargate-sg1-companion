@@ -73,11 +73,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Flesh_and_Blood/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: The Escape · Estimate ~0:00 to ~20:27**
+**Part 1 of 4: The Escape · ~2:35 to ~23:17**
 
 - On board an **Ori** (Nicolas Von Zill) (Ascended beings, kin to the Ancients, who demand worship from mortals to feed their power) warship, **Vala Mal Doran** (Claudia Black) (con artist) gives birth to her miracle child, a baby girl with a Prior (Doug Abrahams) proclaiming that the baby girl who is the chosen Champion of the Ori and also the Orici will lead the Ori to victory over and any all unbelievers. The four Ori warships then head into hyperspace.
 
@@ -101,13 +101,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Flesh_and_Blo
 
 - She accuses Vala of trying to humanize her, but accepts the name nonetheless.
 
-> **Major line** [~11:30, estimate] **Vala Mal Doran (Claudia Black):** "She's been genetically altered – she'll be a fully grown figurehead in a day or so. If she takes after her mother she'll have a pretty good figure, too."
+> **Major line** [~11:01, subtitle time] **Vala Mal Doran (Claudia Black):** "She's been genetically altered – she'll be a fully grown figurehead in a day or so. If she takes after her mother she'll have a pretty good figure, too."
 
-> **Major event** [~15:00, estimate] First appearance: Adria.
+> **Major event** [~11:31, subtitle time] First appearance: Adria.
 
-> **Major line** [~15:00, estimate] **Vala Mal Doran (Claudia Black):** "You know, I never thought I'd agree with my father but now I'm starting to remember about how he used to go about, you nurture them, and you raise them, and you teach them the best that you can, and then all they do is break your heart. I always assumed that his experience was just tainted by me."
+> **Major line** [~11:31, subtitle time] **Vala Mal Doran (Claudia Black):** "You know, I never thought I'd agree with my father but now I'm starting to remember about how he used to go about, you nurture them, and you raise them, and you teach them the best that you can, and then all they do is break your heart. I always assumed that his experience was just tainted by me."
 
-**Part 2 of 4: Under Attack · Estimate ~20:27 to ~40:42**
+**Part 2 of 4: Under Attack · ~23:17 to ~38:05**
 
 - **Adria:** then proceeds to tell Vala (Claudia Black) the Ori's version of events. Adria claims that it was the **Ancients** (The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence) who tried to destroy the Ori (Nicolas Von Zill) for their beliefs, and not the other way around – and that the Ori most certainly do ascend their followers, contrary to what the Ancients have told them.
 
@@ -133,11 +133,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Flesh_and_Blo
 
 - **Adria:** is leading the conquest of the planet, on board a ship that has landed on the surface. Vala hopes to sway her daughter, challenging her decision to slaughter innocent people.
 
-> **Major line** [~20:27, estimate] **Vala Mal Doran (Claudia Black):** "Wow. She started off all sweet and innocent and now she's hell bent on domination of the galaxy."
+> **Major line** [~23:17, subtitle time] **Vala Mal Doran (Claudia Black):** "Wow. She started off all sweet and innocent and now she's hell bent on domination of the galaxy."
 
-> **Major event** [~37:12, estimate] Final appearance: Chulak (46 episodes across the series).
+> **Major event** [~37:14, subtitle time] Final appearance: Chulak (46 episodes across the series).
 
-**Part 3 of 4: A Discovery · Estimate ~40:42 to ~57:29**
+**Part 3 of 4: A Discovery · ~38:05 to ~41:28**
 
 - **Carter:** radios the Ori (Nicolas Von Zill) ships in the hopes of contacting any survivors of the Korolev, the Russian (Apollonia Vanova)-commanded Earth ship destroyed by the Ori. Daniel (Michael Shanks) finds his radio and responds, assuring Carter (Amanda Tapping) that he made it okay.
 
@@ -161,7 +161,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Flesh_and_Blo
 
 - Instead she is left unconscious on the floor while the Prior is left seething at the fact that he has been denied the chance to kill both Daniel and Vala.
 
-**Part 4 of 4: The Odyssey then jumps into hyperspace · Estimate ~57:29 to ~60:00**
+**Part 4 of 4: The Odyssey then jumps into hyperspace · ~41:28 to ~42:35**
 
 - The Odyssey then jumps into hyperspace, escaping while also narrowly avoiding a shot from one of the Ori (Nicolas Von Zill) ships.
 
@@ -169,7 +169,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Flesh_and_Blo
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~20:27**
+**Plot part 1 of 4 · ~2:35 to ~23:17**
 
 On board an Ori (Nicolas Von Zill) warship, Vala Mal Doran (Claudia Black) gives birth to her miracle child, a baby girl with a Prior (Doug Abrahams) proclaiming that the baby girl who is the chosen Champion of the Ori and also the Orici will lead the Ori to victory over and any all unbelievers. The four Ori warships then head into hyperspace.
 
@@ -182,22 +182,22 @@ In the aftermath of the battle, Lt. Colonel Samantha Carter (Amanda Tapping) is 
 
 On the Ori warship, Vala is shocked to see that her daughter has already begun changing, aging rapidly in a matter of hours up to the point where she is twelve years old. The girl is the "Orici", programmed with the knowledge of her race – and with their power – destined to lead the Ori on a campaign for galactic domination. Though attended by servants and worshipers, she remains a human child who yearns for love and approval from her mother.
 
-> **Major line** [~11:30, estimate] **Vala Mal Doran (Claudia Black):** "She's been genetically altered – she'll be a fully grown figurehead in a day or so. If she takes after her mother she'll have a pretty good figure, too."
+> **Major line** [~11:01, subtitle time] **Vala Mal Doran (Claudia Black):** "She's been genetically altered – she'll be a fully grown figurehead in a day or so. If she takes after her mother she'll have a pretty good figure, too."
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
 
 The Ori fleet has arrived in the Milky Way galaxy ("Camelot"), with Dr. Daniel Jackson (Michael Shanks) (who managed to ring off the Korolev as it was destroyed) and Vala on board one of their ships. Ori warriors roam the halls, while peasants serve as staff on the ship. Vala visits her child in the impressive "Orici's Room," and learns that the young girl knows and believes all that the Ori do about ascension. When Vala askes her name she says she is called "Orici". The girl, trying to get Vala's approval, wonders what Vala would have chosen for her name. Vala tells her that she always imaged if she had a girl she'd name her Adria. She accuses Vala of trying to humanize her, but accepts the name nonetheless.
 
-> **Major event** [~15:00, estimate] First appearance: Adria.
+> **Major event** [~11:31, subtitle time] First appearance: Adria.
 
-> **Major line** [~15:00, estimate] **Vala Mal Doran (Claudia Black):** "You know, I never thought I'd agree with my father but now I'm starting to remember about how he used to go about, you nurture them, and you raise them, and you teach them the best that you can, and then all they do is break your heart. I always assumed that his experience was just tainted by me."
+> **Major line** [~11:31, subtitle time] **Vala Mal Doran (Claudia Black):** "You know, I never thought I'd agree with my father but now I'm starting to remember about how he used to go about, you nurture them, and you raise them, and you teach them the best that you can, and then all they do is break your heart. I always assumed that his experience was just tainted by me."
 
-**Plot part 2 of 4 · Estimate ~20:27 to ~40:42**
+**Plot part 2 of 4 · ~23:17 to ~38:05**
 
 Adria then proceeds to tell Vala (Claudia Black) the Ori's version of events. Adria claims that it was the Ancients who tried to destroy the Ori (Nicolas Von Zill) for their beliefs, and not the other way around – and that the Ori most certainly do ascend their followers, contrary to what the Ancients have told them. She even further claims that it is the Ancients, and not the Ori, who drain power from their followers. They created human life in the Milky Way galaxy to gain enough power to destroy the Ori – making this bloody crusade a preemptive strike against the true "evil" with young Adria insisting that all those who cannot be made to follow the true path must be destroyed or all will be lost to evil. Vala wonders if it's a preemptive strike with young Adria stating that it does not matter what she calls it but the cause is just and the truth will see the Ori through to victory.
 
-> **Major line** [~20:27, estimate] **Vala Mal Doran (Claudia Black):** "Wow. She started off all sweet and innocent and now she's hell bent on domination of the galaxy."
+> **Major line** [~23:17, subtitle time] **Vala Mal Doran (Claudia Black):** "Wow. She started off all sweet and innocent and now she's hell bent on domination of the galaxy."
 
 > **Backstory: Bra'tac:** Bra'tac: Bra'tac of Chulak, Jaffa master and Teal'c's mentor, the rebellion's elder statesman at well over 130 years old.
 
@@ -208,9 +208,9 @@ Daniel (Michael Shanks) finds Vala asking her what has happened and she says she
 
 While Daniel and Vala deal with her daughter, the rest of the team joins Bra'tac and the Jaffa in an assault on three ships in orbit of the Jaffa planet Chulak. The Odyssey is left behind to finish repairs on its hyperdrive and then go back to Earth for full repairs. Adria is leading the conquest of the planet, on board a ship that has landed on the surface. Vala hopes to sway her daughter, challenging her decision to slaughter innocent people.
 
-> **Major event** [~37:12, estimate] Final appearance: Chulak (46 episodes across the series).
+> **Major event** [~37:14, subtitle time] Final appearance: Chulak (46 episodes across the series).
 
-**Plot part 3 of 4 · Estimate ~40:42 to ~57:29**
+**Plot part 3 of 4 · ~38:05 to ~41:28**
 
 Carter (Amanda Tapping) radios the Ori (Nicolas Von Zill) ships in the hopes of contacting any survivors of the Korolev, the Russian (Apollonia Vanova)-commanded Earth ship destroyed by the Ori. Daniel (Michael Shanks) finds his radio and responds, assuring Carter that he made it okay. He and Vala (Claudia Black) hope to stun Adria and capture her. It is learned that the Russians discovered that the Ori ships have a weakness: their shields flicker slightly at the moment their weapons fire, allowing Transportation rings onto the Ori ships. Daniel used this weakness at the last second as the ship was about to explode.
 
@@ -220,7 +220,7 @@ Inside the ship on the planet's surface, Vala attempts to convince Adria to ques
 
 Before they can leave the room, flames spring up in front of the door, and a Prior (Doug Abrahams) steps through. But before he can do anything significant, Daniel realizes that he is about to beamed aboard the Odyssey and grabs Vala, causing them both to be beamed to safety, but, to Vala's disappointment, leaving behind Adria, who she believes could have been a powerful ally if convinced to denounce the Ori. Instead she is left unconscious on the floor while the Prior is left seething at the fact that he has been denied the chance to kill both Daniel and Vala.
 
-**Plot part 4 of 4 · Estimate ~57:29 to ~60:00**
+**Plot part 4 of 4 · ~41:28 to ~42:35**
 
 The Odyssey then jumps into hyperspace, escaping while also narrowly avoiding a shot from one of the Ori (Nicolas Von Zill) ships.
 
@@ -473,11 +473,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Morpheus/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: A Discovery · Estimate ~0:00 to ~33:06**
+**Part 1 of 2: A Discovery · ~2:52 to ~36:29**
 
 - After learning that the **Ori** (Ascended beings, kin to the Ancients, who demand worship from mortals to feed their power) have successfully invaded six more planets, SG-1 goes off-world to **Vagonbrei** (World visited in S10E02 "Morpheus") in the hope of finding an Ancient weapon that Dr. **Daniel Jackson** (Michael Shanks) believes is the key to defeating the Ori. SG-1 and Red Team led by Dr. Reimer (Robin Mossley) travel through the gate and discover a village in which all the inhabitants died of a mysterious illness.
 
@@ -501,9 +501,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Morpheus/Tran
 
 - The pair chase it even though they are both on the verge of collapsing from exhaustion. Back at the village, Lt. Bernie Ackerman (Patrick Gilmore) dies in his sleep, while Dr. Reimer succumbs of a heart attack due to an overdose of amphetamines and other energy boosting drugs that they are using to stay awake.
 
-> **Major line** [~0:00, estimate] **Daniel Jackson (Michael Shanks):** "Oh, it's a Vagonbrei. One of the planets Arthur's knights went to in their quest for the Holy Grail. I got the gate address."
+> **Major line** [~2:52, subtitle time] **Daniel Jackson (Michael Shanks):** "Oh, it's a Vagonbrei. One of the planets Arthur's knights went to in their quest for the Holy Grail. I got the gate address."
 
-**Part 2 of 2: On Vagonbrei · Estimate ~33:06 to ~60:00**
+**Part 2 of 2: On Vagonbrei · ~36:29 to ~40:09**
 
 - Despite all of their efforts Carter (Amanda Tapping) and Jackson (Michael Shanks) nearly nod off several times and begin to rely on each other to stay awake. Several hours of hazy exhaustion pass, until a medical team sent to rescue them arrives and seals them in quarantine containers.
 
@@ -521,14 +521,14 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Morpheus/Tran
 
 ### Original plot text
 
-**Plot part 1 of 2 · Estimate ~0:00 to ~33:06**
+**Plot part 1 of 2 · ~2:52 to ~36:29**
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
 
 After learning that the Ori have successfully invaded six more planets, SG-1 goes off-world to Vagonbrei in the hope of finding an Ancient weapon that Dr. Daniel Jackson (Michael Shanks) believes is the key to defeating the Ori. SG-1 and Red Team led by Dr. Reimer (Robin Mossley) travel through the gate and discover a village in which all the inhabitants died of a mysterious illness. What is more curious is the fact that most of them seemed to have died in their beds.
 
-> **Major line** [~0:00, estimate] **Daniel Jackson (Michael Shanks):** "Oh, it's a Vagonbrei. One of the planets Arthur's knights went to in their quest for the Holy Grail. I got the gate address."
+> **Major line** [~2:52, subtitle time] **Daniel Jackson (Michael Shanks):** "Oh, it's a Vagonbrei. One of the planets Arthur's knights went to in their quest for the Holy Grail. I got the gate address."
 
 > **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
 
@@ -544,7 +544,7 @@ Meanwhile, on Earth, Vala Mal Doran (Claudia Black) attempts to cram for her psy
 
 On Vagonbrei, Teal'c and Mitchell trek through a cave to search for any animal that might have developed a resistance to the disease. They find one in the form of a strange lizard. The pair chase it even though they are both on the verge of collapsing from exhaustion. Back at the village, Lt. Bernie Ackerman (Patrick Gilmore) dies in his sleep, while Dr. Reimer succumbs of a heart attack due to an overdose of amphetamines and other energy boosting drugs that they are using to stay awake.
 
-**Plot part 2 of 2 · Estimate ~33:06 to ~60:00**
+**Plot part 2 of 2 · ~36:29 to ~40:09**
 
 Despite all of their efforts Carter (Amanda Tapping) and Jackson (Michael Shanks) nearly nod off several times and begin to rely on each other to stay awake. Several hours of hazy exhaustion pass, until a medical team sent to rescue them arrives and seals them in quarantine containers. Carter attempts to tell them of their condition but is too exhausted to speak. Both know that they will probably not be able to resist the urge to sleep any longer.
 
@@ -798,11 +798,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Pegasus_Project/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: On Castiana · Estimate ~0:00 to ~18:26**
+**Part 1 of 4: On Castiana · ~1:50 to ~16:24**
 
 - arriving at Atlantis (Chuck Campbell). With the threat of the **Ori** (Ascended beings, kin to the Ancients, who demand worship from mortals to feed their power) now pressing upon the Milky Way, SG-1 continues its desperate search for any way to stand up to them.
 
@@ -822,7 +822,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Pegasus_P
 
 - Then using a nuclear warhead, they will make the matter stream "jump" from the normal Stargate to the Supergate (the same plan that saved Earth in the season two episode "A Matter of Time". ) Unfortunately, the first test is unsuccessful.
 
-**Part 2 of 4: Compounding matters · Estimate ~18:26 to ~30:51**
+**Part 2 of 4: Compounding matters · ~16:24 to ~21:15**
 
 - Compounding matters, Atlantis (Chuck Campbell) detects a Wraith Hive Ship heading toward the Odyssey's position, but are unable to warn them due to interference from the black hole. They dial Stargate Command, who in turn, sends a message to **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) (positioned in a cloaked Al'kesh near the Supergate) who can relay the message to SG-1.
 
@@ -838,7 +838,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Pegasus_P
 
 - When he later descended to create the anti-Ori weapon, she was sent by the Others to watch him. Merlin was able to keep all his ascended knowledge when he retook human form and also many powers. Using these powers, he made the weapon.
 
-**Part 3 of 4: A Discovery · Estimate ~30:51 to ~50:47**
+**Part 3 of 4: A Discovery · ~21:15 to ~40:43**
 
 **Meanwhile**
 
@@ -864,7 +864,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Pegasus_P
 
 - It explodes, right next to the open Stargate.
 
-**Part 4 of 4: Suddenly · Estimate ~50:47 to ~60:00**
+**Part 4 of 4: Suddenly · ~40:43 to ~42:42**
 
 - Suddenly, on Teal'c's (Christopher Judge) end, the Stargate emits a blast of energy and then the matter stream jumps to the Supergate, which dials and the Ori ship that had come to observe is destroyed in the unstable vortex of the forming wormhole. By destroying the Wraith hive ship, they not only sealed off the gate to more invading Ori ships, but destroyed one of them in the process.
 
@@ -876,11 +876,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Pegasus_P
 
 - ), she is stopped at the last moment by the Others. After the confrontation, Daniel comes to the realization that the SGC and their allies cannot expect any assistance from the Ascended.
 
-> **Major event** [~56:21, estimate] Final appearance: P3W-451 (7 episodes across the series).
+> **Major event** [~42:37, estimate] Final appearance: P3W-451 (7 episodes across the series).
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~18:26**
+**Plot part 1 of 4 · ~1:50 to ~16:24**
 
 arriving at Atlantis (Chuck Campbell).]] With the threat of the Ori now pressing upon the Milky Way, SG-1 continues its desperate search for any way to stand up to them. Still rumored but undiscovered is a powerful weapon invented by Merlin (Matthew Walker), whom SG-1 learned was a Lantean scientist (Myrddin, also known as Moros) who returned to Earth from Atlantis 10,000 years ago
 
@@ -899,7 +899,7 @@ Continuing their search for the Sangraal, Dr. Daniel Jackson (Michael Shanks) an
 
 Meanwhile, Lt. Colonel (Joe Flanigan) Samantha Carter (Amanda Tapping), Dr. Rodney McKay, and Lt. Colonel Cameron Mitchell (Ben Browder) join the Odyssey for a dangerous mission. Having been unsuccessful in dialing out with the Supergate the Ori used to invade the Milky Way galaxy, the team hopes to dial in from Pegasus since the Supergate was designed to be dialed from another galaxy. Their plan is to plant a normal gate next to the Supergate and another next to a black hole in Pegasus. Due to relativistic effects of the black hole, once the two gates are connected they can virtually not be shut down. Then using a nuclear warhead, they will make the matter stream "jump" from the normal Stargate to the Supergate (the same plan that saved Earth in the season two episode "A Matter of Time".) Unfortunately, the first test is unsuccessful.
 
-**Plot part 2 of 4 · Estimate ~18:26 to ~30:51**
+**Plot part 2 of 4 · ~16:24 to ~21:15**
 
 Compounding matters, Atlantis (Chuck Campbell) detects a Wraith Hive Ship heading toward the Odyssey's position, but are unable to warn them due to interference from the black hole. They dial Stargate Command, who in turn, sends a message to Teal'c (Christopher Judge) (positioned in a cloaked Al'kesh near the Supergate) who can relay the message to SG-1.
 
@@ -909,7 +909,7 @@ She reveals to them that when the Lanteans resettled to Earth many millennia ago
 
 When he later descended to create the anti-Ori weapon, she was sent by the Others to watch him. Merlin was able to keep all his ascended knowledge when he retook human form and also many powers. Using these powers, he made the weapon.
 
-**Plot part 3 of 4 · Estimate ~30:51 to ~50:47**
+**Plot part 3 of 4 · ~21:15 to ~40:43**
 
 Meanwhile, McKay (David Hewlett) realizes that the problem isn't that they don't have enough power to make the matter stream transfer to the Supergate, but that they can't sustain the thermonuclear reactions long enough for it to obtain the desired reaction. They decide to set off two devices, one moments after the first to get the necessary result. Unfortunately, this also fails, and now Teal'c (Christopher Judge) is detecting an Ori warship heading toward the Supergate, possibly to rendezvous with others that are going to come through the gate. Carter (Amanda Tapping) tells him to extend his cloak around the gate on his end and wait it out.
 
@@ -921,15 +921,15 @@ Back at Atlantis, Daniel (Michael Shanks) and Weir (Torri Higginson) argue that 
 
 The Odyssey comes under attack by the Wraith. As the Odyssey gets hit, causing explosions inside the ship, Carter theorizes that they can lure the Hive ship into the black hole's pull and their systems should be affected too, including their Jamming code. Then the Odyssey can use the gravity well to slingshot away. The Wraith fall for the trap and as the Odyssey is flying away, they beam their last two thermonuclear devices aboard the hive ship. It explodes, right next to the open Stargate.
 
-**Plot part 4 of 4 · Estimate ~50:47 to ~60:00**
+**Plot part 4 of 4 · ~40:43 to ~42:42**
 
 Suddenly, on Teal'c's end, the Stargate emits a blast of energy and then the matter stream jumps to the Supergate, which dials and the Ori ship that had come to observe is destroyed in the unstable vortex of the forming wormhole. By destroying the Wraith hive ship, they not only sealed off the gate to more invading Ori ships, but destroyed one of them in the process. Even more amazing, the Stargate on the Pegasus end was not destroyed, meaning they have the Supergate blocked off indefinitely which has Sam, McKay (David Hewlett) and Mitchell (Ben Browder) stunned with Teal'c (Christopher Judge) remarking that today they've achieved a great victory.
 
 Meanwhile, Morgan (Sarah Strange) is persuaded by Daniel (Michael Shanks) to tell the group which planet they must go to and thus find Merlin's (Matthew Walker) weapon. However, just as she begins to mention something important about the weapon ("Merlin's weapon is not..."), she is stopped at the last moment by the Others. After the confrontation, Daniel comes to the realization that the SGC and their allies cannot expect any assistance from the Ascended.
 
-> **Major event** [~56:21, estimate] Final appearance: P3W-451 (7 episodes across the series).
+> **Major event** [~42:37, estimate] Final appearance: P3W-451 (7 episodes across the series).
 
-> **This comes back** [~56:21, estimate] This comes back: watch what happens when Dr. Daniel Jackson (Michael Shanks) and SG-1 return to Morgan Le Fay's interrupted words in The Quest (S10E10). (S10E10: The Quest)
+> **This comes back** [~42:37, estimate] This comes back: watch what happens when Dr. Daniel Jackson (Michael Shanks) and SG-1 return to Morgan Le Fay's interrupted words in The Quest (S10E10). (S10E10: The Quest)
 
 ### Characters
 
@@ -1007,7 +1007,7 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **This comes back** [~56:21, estimate] This comes back: watch what happens when Dr. Daniel Jackson (Michael Shanks) and SG-1 return to Morgan Le Fay's interrupted words in The Quest (S10E10). (S10E10: The Quest)
+- **This comes back** [~42:37, estimate] This comes back: watch what happens when Dr. Daniel Jackson (Michael Shanks) and SG-1 return to Morgan Le Fay's interrupted words in The Quest (S10E10). (S10E10: The Quest)
   Source: Stargate Wiki episode page, Notes
 
 ### Production and details
@@ -1197,11 +1197,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Insiders/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: On Camelot · Estimate ~0:00 to ~17:16**
+**Part 1 of 2: On Camelot · ~1:58 to ~9:35**
 
 - An Al'kesh bomber heads for Earth.
 
@@ -1211,7 +1211,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Insiders/Tran
 
 - As such, Ba'al is taken into custody.
 
-**Part 2 of 2: The Escape · Estimate ~17:16 to ~60:00**
+**Part 2 of 2: The Escape · ~9:35 to ~42:48**
 
 - **Ba'al:** informs SG-1 that his clones, which he had created to assist him, are now turning against him, and he is seeking SG-1's help in tracking them down and obliterating them.
 
@@ -1227,11 +1227,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Insiders/Tran
 
 - After learning that Baal's plan worked only because of Barrett, they question him, believing and soon confirming he has been the victim of brainwashing by The Trust. He is taken into custody. Carter apologizes for giving Baal the list of Stargate addresses, but Landry says that she did the right thing.
 
-> **Major line** [~40:00, estimate] **Vala Mal Doran (Claudia Black):** "With the purpose of wiping out all life in the galaxy except his own little corner, of course."
+> **Major line** [~21:04, estimate] **Vala Mal Doran (Claudia Black):** "With the purpose of wiping out all life in the galaxy except his own little corner, of course."
 
 ### Original plot text
 
-**Plot part 1 of 2 · Estimate ~0:00 to ~17:16**
+**Plot part 1 of 2 · ~1:58 to ~9:35**
 
 An Al'kesh bomber heads for Earth.
 
@@ -1250,7 +1250,7 @@ Via an intercom, CMSgt. Walter Harriman (Gary Jones) informs them that an Al'kes
 
 As such, Ba'al is taken into custody.
 
-**Plot part 2 of 2 · Estimate ~17:16 to ~60:00**
+**Plot part 2 of 2 · ~9:35 to ~42:48**
 
 Ba'al (Cliff Simon) informs SG-1 that his clones, which he had created to assist him, are now turning against him, and he is seeking SG-1's help in tracking them down and obliterating them. In exchange, he promises to assist SG-1 by giving them the key to finding the planet on which the Sangraal is located which Ba'al states is located amongst the Ancient list of Stargate addresses Jack O'Neill (Richard Dean Anderson) downloaded into the SGC computer. Agent Malcolm Barrett (Peter Flemming) arrives to take possession of Ba'al as part of his investigation into The Trust but Landry refuses.
 
@@ -1260,9 +1260,9 @@ Realizing that Ba'al's clones might turn over the location of the Sangraal to th
 
 Ba'al forces Carter to download the list of all gate addresses in the SGC computer - including the addresses of Ancient worlds that was installed by Colonel Jack O'Neill when he had the information from the Ancient Repository of knowledge in his brain. While Dr. Bill Lee (Bill Dow) and MSgt. Sylvester Siler (Dan Shea) attempt to pump Symbiote poison into the ventilation system, Mitchell (Ben Browder), Teal'c and Vala (Claudia Black) lead teams to corner the clones. Unfortunately, the clones use their combined locator beacons to overcome the SGC's jamming signals and beam out of the SGC to a Tel'tak in orbit.
 
-> **Major line** [~40:00, estimate] **Vala Mal Doran (Claudia Black):** "With the purpose of wiping out all life in the galaxy except his own little corner, of course."
+> **Major line** [~21:04, estimate] **Vala Mal Doran (Claudia Black):** "With the purpose of wiping out all life in the galaxy except his own little corner, of course."
 
-> **This comes back** [~40:00, estimate] This comes back: watch what happens when SG-1 next crosses paths with the Ba'al clones (Cliff Simon) who beamed out of Stargate Command, in Dominion (S10E19). (S10E19: Dominion)
+> **This comes back** [~21:04, estimate] This comes back: watch what happens when SG-1 next crosses paths with the Ba'al clones (Cliff Simon) who beamed out of Stargate Command, in Dominion (S10E19). (S10E19: Dominion)
 
 After learning that Baal's plan worked only because of Barrett, they question him, believing and soon confirming he has been the victim of brainwashing by The Trust. He is taken into custody. Carter apologizes for giving Baal the list of Stargate addresses, but Landry says that she did the right thing.
 
@@ -1339,7 +1339,7 @@ No Goa'uld is spoken in this episode.
   Spartacus is the epic film about a slave revolt against Rome. In its famous climax, Spartacus's captured men each claim "I'm Spartacus" to protect their leader, the same move every Ba'al clone makes when each insists he is the real Ba'al.
   Source: Stargate Wiki episode page, Notes
 
-- **This comes back** [~40:00, estimate] This comes back: watch what happens when SG-1 next crosses paths with the Ba'al clones (Cliff Simon) who beamed out of Stargate Command, in Dominion (S10E19). (S10E19: Dominion)
+- **This comes back** [~21:04, estimate] This comes back: watch what happens when SG-1 next crosses paths with the Ba'al clones (Cliff Simon) who beamed out of Stargate Command, in Dominion (S10E19). (S10E19: Dominion)
   Source: Stargate Wiki Dominion episode page, Notes, counting the Ba'als beamed out of Stargate Command in Insiders
 
 ### Production and details
@@ -1519,11 +1519,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Uninvited/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: Back at the SGC · Estimate ~0:00 to ~13:56**
+**Part 1 of 4: Back at the SGC · ~0:21 to ~8:05**
 
 - **Major General Henry Landry:** has ordered SG-1 and **Vala Mal Doran** (Claudia Black) (con artist) to join him at O'Neill's (Richard Dean Anderson) cabin so they get to know one another better -- and to take a break from the constant pressure of the **Ori** (Ascended beings, kin to the Ancients, who demand worship from mortals to feed their power). Driving his vintage black Mustang, Lt. Colonel **Cameron Mitchell** (Ben Browder) is the first to arrive despite getting lost.
 
@@ -1537,11 +1537,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Uninvited/Tra
 
 - On **P9J-333** (World visited in S10E05 "Uninvited"), Teal'c observes the brutality of whatever has ripped villagers apart. Back at the SGC, Carter and Vala discuss the possibility that this creature is Ori-related. Vala volunteers her extensive experience hunting rare, deadly creatures. If her help isn't wanted, she'll devise activities for quality time at the cabin.
 
-> **Major line** [~0:00, estimate] **Vala Mal Doran (Claudia Black):** "I'm sure Colonel Mitchell will be very pleased to hear he's got more special alone time with the General."
+> **Major line** [~0:21, estimate] **Vala Mal Doran (Claudia Black):** "I'm sure Colonel Mitchell will be very pleased to hear he's got more special alone time with the General."
 
-> **Major line** [~3:47, estimate] **Samantha Carter (Amanda Tapping):** "I'll let him know we're going to be delayed a little bit."
+> **Major line** [~1:05, subtitle time] **Samantha Carter (Amanda Tapping):** "I'll let him know we're going to be delayed a little bit."
 
-**Part 2 of 4: Captured · Estimate ~13:56 to ~33:22**
+**Part 2 of 4: Captured · ~8:05 to ~18:31**
 
 - **Carter:** sends Teal'c (Christopher Judge), Vala (Claudia Black), Reynolds (Eric Breker) and SG-3 and 25 back to P9J-333. Vala is thrilled; Teal'c is not, especially when Vala tries to negotiate splitting the money if they sell the captured creature.
 
@@ -1561,9 +1561,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Uninvited/Tra
 
 - Back at Stargate Command, Carter (Amanda Tapping) is wide-eyed when Vala, who has used the **Goa'uld** (Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords) healing device on the wounded of SG-25, actually sits in Landry's chair. But she draws the line when Vala attempts to put her feet on his desk.
 
-> **Major line** [~18:12, estimate] **Cameron Mitchell (Ben Browder):** "No. Truthfully I always hated the game. If you happen to have PlayStation I will happily kick your ass at Socom 3."
+> **Major line** [~9:16, estimate] **Cameron Mitchell (Ben Browder):** "No. Truthfully I always hated the game. If you happen to have PlayStation I will happily kick your ass at Socom 3."
 
-**Part 3 of 4: On P9J-333 · Estimate ~33:22 to ~46:33**
+**Part 3 of 4: On P9J-333 · ~18:31 to ~33:43**
 
 - Dr. D. Redden (Keegan Connor Tracy) performs an autopsy on the P9J-333 creature. A black worm-like animal emerges. Teal'c (Christopher Judge) shoots it with a Zat'nik'tel it before it can attack the doctor.
 
@@ -1577,7 +1577,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Uninvited/Tra
 
 - **Carter:** and Teal'c test the Sodan devices, hoping to attract the creatures. Emitting radiation, a worm transforms a docile host into a vicious mutant. When Teal'c has been cloaked for a short while, a worm appears. The device's own radiation has provided an inter-dimensional bridge.
 
-**Part 4 of 4: Mitchell follows a trail of blood to · Estimate ~46:33 to ~60:00**
+**Part 4 of 4: Mitchell follows a trail of blood to · ~33:43 to ~42:52**
 
 - **Mitchell:** follows a trail of blood to an invisible something. He orders that the cloaking device be turned off. The man using the device, a Trust (Jason Bryden) agent who has been observing the cabin, has been shot. Carter (Amanda Tapping) surmises something worse than a bear is in the woods.
 
@@ -1595,14 +1595,14 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Uninvited/Tra
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~13:56**
+**Plot part 1 of 4 · ~0:21 to ~8:05**
 
 > **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
 
 
 Major General Henry Landry has ordered SG-1 and Vala Mal Doran (Claudia Black) to join him at O'Neill's (Richard Dean Anderson) cabin so they get to know one another better -- and to take a break from the constant pressure of the Ori. Driving his vintage black Mustang, Lt. Colonel Cameron Mitchell (Ben Browder) is the first to arrive despite getting lost.
 
-> **Major line** [~0:00, estimate] **Vala Mal Doran (Claudia Black):** "I'm sure Colonel Mitchell will be very pleased to hear he's got more special alone time with the General."
+> **Major line** [~0:21, estimate] **Vala Mal Doran (Claudia Black):** "I'm sure Colonel Mitchell will be very pleased to hear he's got more special alone time with the General."
 
 > **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
 
@@ -1612,25 +1612,25 @@ Major General Henry Landry has ordered SG-1 and Vala Mal Doran (Claudia Black) t
 
 The others have been delayed. Teal'c (Christopher Judge) is off-world assisting SG-3. Lt. Colonel Samantha Carter (Amanda Tapping), in command of Stargate Command, can't join them until Teal'c and Reynolds (Eric Breker) return. Vala will travel with them. Dr. Daniel Jackson (Michael Shanks), in England, has found a private book collection concerning Merlin and Morgan Le Fay. Mitchell makes his first stuck-alone-with-your-boss faux pas when he remarks that Jackson is like a fat kid in a candy store, Landry reveals he was a big boy in his youth.
 
-> **Major line** [~3:47, estimate] **Samantha Carter (Amanda Tapping):** "I'll let him know we're going to be delayed a little bit."
+> **Major line** [~1:05, subtitle time] **Samantha Carter (Amanda Tapping):** "I'll let him know we're going to be delayed a little bit."
 
 They are not alone, however. An unseen observer is watching, using a cloaking field SG-1 has encountered before...
 
 On P9J-333, Teal'c observes the brutality of whatever has ripped villagers apart. Back at the SGC, Carter and Vala discuss the possibility that this creature is Ori-related. Vala volunteers her extensive experience hunting rare, deadly creatures. If her help isn't wanted, she'll devise activities for quality time at the cabin.
 
-**Plot part 2 of 4 · Estimate ~13:56 to ~33:22**
+**Plot part 2 of 4 · ~8:05 to ~18:31**
 
 Carter (Amanda Tapping) sends Teal'c, Vala, Reynolds (Eric Breker) and SG-3 and 25 back to P9J-333. Vala (Claudia Black) is thrilled; Teal'c (Christopher Judge) is not, especially when Vala tries to negotiate splitting the money if they sell the captured creature. On the planet, there is another attack. Vala runs to the Dial Home Device to summon help. The creature and Teal'c follow. Teal'c uses a grenade to kill it.
 
 During a raging storm, Mitchell (Ben Browder) loses his third chess game to Landry before admitting that he hates it. Landry has been pondering Mitchell's comments about not being in charge ("Insiders"). After Mitchell says he's used to a clearer chain of command, Landry points out that Mitchell made it his personal mission to bring SG-1 back together. Mitchell admits he wouldn't change anything, that he has learned he needs the rest of SG-1. Landry expresses his assurance in Mitchell, but adds that winning will require them to work together. Mitchell's job is to see that that happens.
 
-> **Major line** [~18:12, estimate] **Cameron Mitchell (Ben Browder):** "No. Truthfully I always hated the game. If you happen to have PlayStation I will happily kick your ass at Socom 3."
+> **Major line** [~9:16, estimate] **Cameron Mitchell (Ben Browder):** "No. Truthfully I always hated the game. If you happen to have PlayStation I will happily kick your ass at Socom 3."
 
 As Mitchell prepares for bed, the power fails. Hearing a noise, he grabs a pistol. In the process of investigating he nearly shoots Landry, armed with a shotgun, as they round the same corner from opposite directions. They agree to try not to shoot one another before morning before finally turning in.
 
 Next morning, with the power and phones still out, Mitchell prepares to leave, but the road is washed out. The colonel is horrified by the prospect of another day alone with Landry. Back at Stargate Command, Carter is wide-eyed when Vala, who has used the Goa'uld healing device on the wounded of SG-25, actually sits in Landry's chair. But she draws the line when Vala attempts to put her feet on his desk.
 
-**Plot part 3 of 4 · Estimate ~33:22 to ~46:33**
+**Plot part 3 of 4 · ~18:31 to ~33:43**
 
 Dr. D. Redden (Keegan Connor Tracy) performs an autopsy on the P9J-333 creature. A black worm-like animal emerges. Teal'c (Christopher Judge) shoots it with a Zat'nik'tel it before it can attack the doctor.
 
@@ -1642,7 +1642,7 @@ When another team returns with injuries, Carter (Amanda Tapping) concludes that 
 
 Carter and Teal'c test the Sodan devices, hoping to attract the creatures. Emitting radiation, a worm transforms a docile host into a vicious mutant. When Teal'c has been cloaked for a short while, a worm appears. The device's own radiation has provided an inter-dimensional bridge.
 
-**Plot part 4 of 4 · Estimate ~46:33 to ~60:00**
+**Plot part 4 of 4 · ~33:43 to ~42:52**
 
 Mitchell (Ben Browder) follows a trail of blood to an invisible something. He orders that the cloaking device be turned off. The man using the device, a Trust (Jason Bryden) agent who has been observing the cabin, has been shot. Carter (Amanda Tapping) surmises something worse than a bear is in the woods.
 
@@ -1906,11 +1906,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/200/Transcript) at the Stargate Wiki.
 
-**Part 1 of 1: Back at the SGC · Estimate ~0:00 to ~60:00**
+**Part 1 of 1: Back at the SGC · ~2:04 to ~42:54**
 
 - **Martin Lloyd:** returns to Stargate Command looking for assistance from SG-1 with his feature film script. The team is reluctant, especially Lt. Colonel **Cameron Mitchell** (Ben Browder), who is excited about his next off-world mission which marks his 200th trip through an event horizon.
 
@@ -1928,20 +1928,20 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/200/Transcrip
 
 - At the end of the episode, the focus shifts ten years into the future into the year 2016 and shows an interview with the Wormhole X-Treme! cast and crew celebrating their 200th episode as well as renewed plans for a movie.
 
-> **Major event** [~53:13, estimate] Final appearance: George Hammond (147 episodes across the series).
+> **Major event** [~39:19, estimate] Final appearance: George Hammond (147 episodes across the series).
 
 ### Original plot text
 
-**Plot part 1 of 1 · Estimate ~0:00 to ~60:00**
+**Plot part 1 of 1 · ~2:04 to ~42:54**
 
 > **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
 
 
 Martin Lloyd (Willie Garson) returns to Stargate Command looking for assistance from SG-1 with his feature film script. The team is reluctant, especially Lt. Colonel Cameron Mitchell (Ben Browder), who is excited about his next off-world mission which marks his 200th trip through an event horizon. However, when technical glitches prevent the team from gating off-world, they are stuck in the briefing room under the orders of Major General Henry Landry, because The Pentagon believes a successful science fiction film about intergalactic wormhole travel will serve as a good cover story to keep the Stargate Program a secret.
 
-> **Reference** [~0:00, estimate] Dr. Daniel Jackson (Michael Shanks) asks who would make a movie out of a series that only lasted three episodes, and Teal'c (Christopher Judge) replies that it had strong DVD sales. Martin Lloyd (Willie Garson) also threatens to take the movie to another studio and insists it will not reuse footage from the series. Points at **Firefly** by Joss Whedon (2002). Firefly was cancelled after 11 aired episodes, but strong DVD sales led to the feature film Serenity, which Joss Whedon moved from Fox to Universal to make.
+> **Reference** [~2:04, subtitle time] Dr. Daniel Jackson (Michael Shanks) asks who would make a movie out of a series that only lasted three episodes, and Teal'c (Christopher Judge) replies that it had strong DVD sales. Martin Lloyd (Willie Garson) also threatens to take the movie to another studio and insists it will not reuse footage from the series. Points at **Firefly** by Joss Whedon (2002). Firefly was cancelled after 11 aired episodes, but strong DVD sales led to the feature film Serenity, which Joss Whedon moved from Fox to Universal to make.
 
-> **Reference** [~0:00, estimate] In Martin Lloyd's (Willie Garson) pretend episode, the never before seen Furlings appear as four foot tall koala like beings with high pitched voices, living in a village similar to the Ewoks in Star Wars. Their look came from a joke photoshop session by art director James CD Robbins. Points at **Star Wars** by George Lucas (1977). Star Wars is George Lucas's space opera. Its Ewoks are small bear like inhabitants of the forest moon of Endor, introduced in Return of the Jedi, and the wiki compares the Furlings' village to theirs.
+> **Reference** [~2:04, subtitle time] In Martin Lloyd's (Willie Garson) pretend episode, the never before seen Furlings appear as four foot tall koala like beings with high pitched voices, living in a village similar to the Ewoks in Star Wars. Their look came from a joke photoshop session by art director James CD Robbins. Points at **Star Wars** by George Lucas (1977). Star Wars is George Lucas's space opera. Its Ewoks are small bear like inhabitants of the forest moon of Endor, introduced in Return of the Jedi, and the wiki compares the Furlings' village to theirs.
 
 > **Backstory: Jack O'Neill:** Jack O'Neill: Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
 
@@ -1951,23 +1951,23 @@ Martin Lloyd (Willie Garson) returns to Stargate Command looking for assistance 
 
 The notes session, however, quickly devolves into the team members pitching their own versions of a successful sci-fi film, including: a zombie invasion (from Mitchell); a previously unseen mission where Colonel Jack O'Neill (Richard Dean Anderson) became invisible (from Lt. Colonel Samantha Carter (Amanda Tapping)); "tributes" to The Wizard of Oz and Farscape (from Vala Mal Doran (Claudia Black)); and Teal'c as a private investigator (from Teal'c himself). Additionally featured are a vignette of the team's mental image of a "younger and edgier" SG-1 (sparked by the studio's suggestion to replace the original Wormhole (Peter DeLuise) X-Treme! cast), a suggested scene by Martin that turns out to be both scientifically inaccurate and highly derivative of Star Trek, a version of the original movie where all the characters are marionettes, and even an imagined wedding that features the return of Major General Jack O'Neill. Also, there's a hint that O'Neill could have been Mitchell's father, as SG-1 had traveled back in time to 1969 in "1969", but it turns out to be just a joke. However, the planning session is all for naught, since the studio ultimately decides to cancel the movie in favor of renewing the series.
 
-> **Reference** [~15:32, estimate] Vala Mal Doran (Claudia Black) pitches the Wizard of Oz story with herself as Dorothy, Lt. Colonel Samantha Carter (Amanda Tapping) as the Good Witch of the North, Lt. Colonel Cameron Mitchell (Ben Browder) as the Scarecrow, Dr. Daniel Jackson (Michael Shanks) as the Cowardly Lion, Teal'c (Christopher Judge) as the Tin Man and Major General Henry Landry (Beau Bridges) as the Great and Powerful Oz. The writers based the sequence on a fan painting hanging in their office. Points at **The Wizard of Oz** by Victor Fleming (1939). The Wizard of Oz is the classic film of Dorothy's journey through Oz with the Scarecrow, the Tin Man and the Cowardly Lion. The wiki notes the film has been referenced in Stargate SG-1 many times since Season 1.
+> **Reference** [~8:31, subtitle time] Vala Mal Doran (Claudia Black) pitches the Wizard of Oz story with herself as Dorothy, Lt. Colonel Samantha Carter (Amanda Tapping) as the Good Witch of the North, Lt. Colonel Cameron Mitchell (Ben Browder) as the Scarecrow, Dr. Daniel Jackson (Michael Shanks) as the Cowardly Lion, Teal'c (Christopher Judge) as the Tin Man and Major General Henry Landry (Beau Bridges) as the Great and Powerful Oz. The writers based the sequence on a fan painting hanging in their office. Points at **The Wizard of Oz** by Victor Fleming (1939). The Wizard of Oz is the classic film of Dorothy's journey through Oz with the Scarecrow, the Tin Man and the Cowardly Lion. The wiki notes the film has been referenced in Stargate SG-1 many times since Season 1.
 
-> **Reference** [~15:32, estimate] Vala Mal Doran's (Claudia Black) pitch becomes a full Farscape parody: Claudia Black reprises her former role of Aeryn Sun, Lt. Colonel Samantha Carter (Amanda Tapping) plays Chiana, Teal'c (Christopher Judge) plays Ka D'Argo, Thor plays Rygel, and the sequence parodies the show's invented swearwords, with Ben Browder (Lt. Colonel Cameron Mitchell) putting on a heavy Australian accent. Points at **Farscape** by Rockne S. O'Bannon (1999). Farscape is the science fiction series that starred Ben Browder as John Crichton and Claudia Black as Aeryn Sun, filmed in Australia and known for its invented swearwords such as frell and hazmot.
+> **Reference** [~8:31, subtitle time] Vala Mal Doran's (Claudia Black) pitch becomes a full Farscape parody: Claudia Black reprises her former role of Aeryn Sun, Lt. Colonel Samantha Carter (Amanda Tapping) plays Chiana, Teal'c (Christopher Judge) plays Ka D'Argo, Thor plays Rygel, and the sequence parodies the show's invented swearwords, with Ben Browder (Lt. Colonel Cameron Mitchell) putting on a heavy Australian accent. Points at **Farscape** by Rockne S. O'Bannon (1999). Farscape is the science fiction series that starred Ben Browder as John Crichton and Claudia Black as Aeryn Sun, filmed in Australia and known for its invented swearwords such as frell and hazmot.
 
-> **Reference** [~15:32, estimate] Martin Lloyd's (Willie Garson) suggested scene plays as an obvious Star Trek parody, shot on the Daedalus class bridge set in Star Trek style color coded uniforms, with the original series Enterprise engine room shown as a still, manned by series co-creator Brad Wright as a Scottish engineer, and Mitchell ordering Carter to reverse the polarity. Points at **Star Trek** by Gene Roddenberry (1966). Star Trek is Roddenberry's space exploration franchise. The parody borrows the bridge format of the original series and the uniforms of Star Trek: The Motion Picture, with Mitchell as a Kirk figure, Carter with an Uhura style earpiece, Jackson doing Spock's eyebrow and McCoy's speech patterns, and Teal'c at a Worf style weapons console in a Khan style open uniform.
+> **Reference** [~8:31, subtitle time] Martin Lloyd's (Willie Garson) suggested scene plays as an obvious Star Trek parody, shot on the Daedalus class bridge set in Star Trek style color coded uniforms, with the original series Enterprise engine room shown as a still, manned by series co-creator Brad Wright as a Scottish engineer, and Mitchell ordering Carter to reverse the polarity. Points at **Star Trek** by Gene Roddenberry (1966). Star Trek is Roddenberry's space exploration franchise. The parody borrows the bridge format of the original series and the uniforms of Star Trek: The Motion Picture, with Mitchell as a Kirk figure, Carter with an Uhura style earpiece, Jackson doing Spock's eyebrow and McCoy's speech patterns, and Teal'c at a Worf style weapons console in a Khan style open uniform.
 
-> **Reference** [~15:32, estimate] Trying to write down Lt. Colonel Samantha Carter's (Amanda Tapping) technobabble, Martin Lloyd (Willie Garson) mentions a flux capacitor, apparently mishearing her mention of the Gate's capacitors. Points at **Back to the Future** by Robert Zemeckis (1985). Back to the Future is the time travel film whose DeLorean time machine runs on a flux capacitor, a phrase that has become the standard shorthand for invented time travel technology.
+> **Reference** [~8:31, subtitle time] Trying to write down Lt. Colonel Samantha Carter's (Amanda Tapping) technobabble, Martin Lloyd (Willie Garson) mentions a flux capacitor, apparently mishearing her mention of the Gate's capacitors. Points at **Back to the Future** by Robert Zemeckis (1985). Back to the Future is the time travel film whose DeLorean time machine runs on a flux capacitor, a phrase that has become the standard shorthand for invented time travel technology.
 
-> **Reference** [~15:32, estimate] Lt. Colonel Cameron Mitchell (Ben Browder) suggests a Supermarionation version of the film, and the episode replays the plot of the original Stargate film with marionette versions of SG-1, ending with the puppets collapsing as their strings are cut when the Stargate shuts down. Points at **Team America: World Police** by Trey Parker (2004). Team America: World Police is a feature film performed entirely with marionettes in the Supermarionation style. Its puppets were made by the Chiodo Bros, who also made the puppets for this sequence, at about 25,000 US dollars per puppet according to Robert C. Cooper.
+> **Reference** [~8:31, subtitle time] Lt. Colonel Cameron Mitchell (Ben Browder) suggests a Supermarionation version of the film, and the episode replays the plot of the original Stargate film with marionette versions of SG-1, ending with the puppets collapsing as their strings are cut when the Stargate shuts down. Points at **Team America: World Police** by Trey Parker (2004). Team America: World Police is a feature film performed entirely with marionettes in the Supermarionation style. Its puppets were made by the Chiodo Bros, who also made the puppets for this sequence, at about 25,000 US dollars per puppet according to Robert C. Cooper.
 
-> **Reference** [~15:32, estimate] Teal'c (Christopher Judge) pitches himself as a private investigator in a fake trailer for Teal'c P.I., announced by Isaac Hayes, who previously played Tolok on the series. Points at **Shaft** by Gordon Parks (1971). Shaft is the 1971 film about Black private detective John Shaft. Isaac Hayes wrote and recorded its theme, and Hayes provides the voice over for the Teal'c P.I. trailer.
+> **Reference** [~8:31, subtitle time] Teal'c (Christopher Judge) pitches himself as a private investigator in a fake trailer for Teal'c P.I., announced by Isaac Hayes, who previously played Tolok on the series. Points at **Shaft** by Gordon Parks (1971). Shaft is the 1971 film about Black private detective John Shaft. Isaac Hayes wrote and recorded its theme, and Hayes provides the voice over for the Teal'c P.I. trailer.
 
 SG-1, Jack, General Landry and Harriman (Gary Jones) all later head through the Stargate to P2C-106 with Cameron believing that they're going on a mission when in actuality, there's a party being for him to celebrate his 200th trip through the Stargate.
 
 At the end of the episode, the focus shifts ten years into the future into the year 2016 and shows an interview with the Wormhole X-Treme! cast and crew celebrating their 200th episode as well as renewed plans for a movie.
 
-> **Major event** [~53:13, estimate] Final appearance: George Hammond (147 episodes across the series).
+> **Major event** [~39:19, estimate] Final appearance: George Hammond (147 episodes across the series).
 
 ### Characters
 
@@ -2058,23 +2058,23 @@ The only alien speech is untransliterated Furling chatter in the opening pitch s
 
 ### References and allusions
 
-- **Reference** [~15:32, estimate] Vala Mal Doran (Claudia Black) pitches the Wizard of Oz story with herself as Dorothy, Lt. Colonel Samantha Carter (Amanda Tapping) as the Good Witch of the North, Lt. Colonel Cameron Mitchell (Ben Browder) as the Scarecrow, Dr. Daniel Jackson (Michael Shanks) as the Cowardly Lion, Teal'c (Christopher Judge) as the Tin Man and Major General Henry Landry (Beau Bridges) as the Great and Powerful Oz. The writers based the sequence on a fan painting hanging in their office. Points at **The Wizard of Oz** by Victor Fleming (1939) (homage).
+- **Reference** [~8:31, subtitle time] Vala Mal Doran (Claudia Black) pitches the Wizard of Oz story with herself as Dorothy, Lt. Colonel Samantha Carter (Amanda Tapping) as the Good Witch of the North, Lt. Colonel Cameron Mitchell (Ben Browder) as the Scarecrow, Dr. Daniel Jackson (Michael Shanks) as the Cowardly Lion, Teal'c (Christopher Judge) as the Tin Man and Major General Henry Landry (Beau Bridges) as the Great and Powerful Oz. The writers based the sequence on a fan painting hanging in their office. Points at **The Wizard of Oz** by Victor Fleming (1939) (homage).
   The Wizard of Oz is the classic film of Dorothy's journey through Oz with the Scarecrow, the Tin Man and the Cowardly Lion. The wiki notes the film has been referenced in Stargate SG-1 many times since Season 1.
   Source: Stargate Wiki episode page, In-jokes and References (Wizard of Oz)
 
-- **Reference** [~15:32, estimate] Vala Mal Doran's (Claudia Black) pitch becomes a full Farscape parody: Claudia Black reprises her former role of Aeryn Sun, Lt. Colonel Samantha Carter (Amanda Tapping) plays Chiana, Teal'c (Christopher Judge) plays Ka D'Argo, Thor plays Rygel, and the sequence parodies the show's invented swearwords, with Ben Browder (Lt. Colonel Cameron Mitchell) putting on a heavy Australian accent. Points at **Farscape** by Rockne S. O'Bannon (1999) (homage).
+- **Reference** [~8:31, subtitle time] Vala Mal Doran's (Claudia Black) pitch becomes a full Farscape parody: Claudia Black reprises her former role of Aeryn Sun, Lt. Colonel Samantha Carter (Amanda Tapping) plays Chiana, Teal'c (Christopher Judge) plays Ka D'Argo, Thor plays Rygel, and the sequence parodies the show's invented swearwords, with Ben Browder (Lt. Colonel Cameron Mitchell) putting on a heavy Australian accent. Points at **Farscape** by Rockne S. O'Bannon (1999) (homage).
   Farscape is the science fiction series that starred Ben Browder as John Crichton and Claudia Black as Aeryn Sun, filmed in Australia and known for its invented swearwords such as frell and hazmot.
   Source: Stargate Wiki episode page, In-jokes and References (Farscape parody)
 
-- **Reference** [~15:32, estimate] Martin Lloyd's (Willie Garson) suggested scene plays as an obvious Star Trek parody, shot on the Daedalus class bridge set in Star Trek style color coded uniforms, with the original series Enterprise engine room shown as a still, manned by series co-creator Brad Wright as a Scottish engineer, and Mitchell ordering Carter to reverse the polarity. Points at **Star Trek** by Gene Roddenberry (1966) (homage).
+- **Reference** [~8:31, subtitle time] Martin Lloyd's (Willie Garson) suggested scene plays as an obvious Star Trek parody, shot on the Daedalus class bridge set in Star Trek style color coded uniforms, with the original series Enterprise engine room shown as a still, manned by series co-creator Brad Wright as a Scottish engineer, and Mitchell ordering Carter to reverse the polarity. Points at **Star Trek** by Gene Roddenberry (1966) (homage).
   Star Trek is Roddenberry's space exploration franchise. The parody borrows the bridge format of the original series and the uniforms of Star Trek: The Motion Picture, with Mitchell as a Kirk figure, Carter with an Uhura style earpiece, Jackson doing Spock's eyebrow and McCoy's speech patterns, and Teal'c at a Worf style weapons console in a Khan style open uniform.
   Source: Stargate Wiki episode page, In-jokes and References (Star Trek parody)
 
-- **Reference** [~0:00, estimate] Dr. Daniel Jackson (Michael Shanks) asks who would make a movie out of a series that only lasted three episodes, and Teal'c (Christopher Judge) replies that it had strong DVD sales. Martin Lloyd (Willie Garson) also threatens to take the movie to another studio and insists it will not reuse footage from the series. Points at **Firefly** by Joss Whedon (2002) (paraphrase).
+- **Reference** [~2:04, subtitle time] Dr. Daniel Jackson (Michael Shanks) asks who would make a movie out of a series that only lasted three episodes, and Teal'c (Christopher Judge) replies that it had strong DVD sales. Martin Lloyd (Willie Garson) also threatens to take the movie to another studio and insists it will not reuse footage from the series. Points at **Firefly** by Joss Whedon (2002) (paraphrase).
   Firefly was cancelled after 11 aired episodes, but strong DVD sales led to the feature film Serenity, which Joss Whedon moved from Fox to Universal to make.
   Source: Stargate Wiki episode page, In-jokes and References (Precredits sequence)
 
-- **Reference** [~15:32, estimate] Trying to write down Lt. Colonel Samantha Carter's (Amanda Tapping) technobabble, Martin Lloyd (Willie Garson) mentions a flux capacitor, apparently mishearing her mention of the Gate's capacitors. Points at **Back to the Future** by Robert Zemeckis (1985) (name drop).
+- **Reference** [~8:31, subtitle time] Trying to write down Lt. Colonel Samantha Carter's (Amanda Tapping) technobabble, Martin Lloyd (Willie Garson) mentions a flux capacitor, apparently mishearing her mention of the Gate's capacitors. Points at **Back to the Future** by Robert Zemeckis (1985) (name drop).
   Back to the Future is the time travel film whose DeLorean time machine runs on a flux capacitor, a phrase that has become the standard shorthand for invented time travel technology.
   Source: Stargate Wiki episode page, In-jokes and References (Cameron's 200th)
 
@@ -2082,7 +2082,7 @@ The only alien speech is untransliterated Furling chatter in the opening pitch s
   Monty Python and the Holy Grail is the troupe's Arthurian comedy. Its scenes are numbered in the script, and Scene 24 is one of its best known structural jokes.
   Source: Stargate Wiki episode page, In-jokes and References (Broken Stargate)
 
-- **Reference** [~15:32, estimate] Lt. Colonel Cameron Mitchell (Ben Browder) suggests a Supermarionation version of the film, and the episode replays the plot of the original Stargate film with marionette versions of SG-1, ending with the puppets collapsing as their strings are cut when the Stargate shuts down. Points at **Team America: World Police** by Trey Parker (2004) (homage).
+- **Reference** [~8:31, subtitle time] Lt. Colonel Cameron Mitchell (Ben Browder) suggests a Supermarionation version of the film, and the episode replays the plot of the original Stargate film with marionette versions of SG-1, ending with the puppets collapsing as their strings are cut when the Stargate shuts down. Points at **Team America: World Police** by Trey Parker (2004) (homage).
   Team America: World Police is a feature film performed entirely with marionettes in the Supermarionation style. Its puppets were made by the Chiodo Bros, who also made the puppets for this sequence, at about 25,000 US dollars per puppet according to Robert C. Cooper.
   Source: Stargate Wiki episode page, In-jokes and References (Puppet sequence)
 
@@ -2090,7 +2090,7 @@ The only alien speech is untransliterated Furling chatter in the opening pitch s
   Jumping the shark takes its name from a Happy Days episode in which Fonzie water skis over a shark. The phrase is now used for the moment a show passes its creative peak.
   Source: Stargate Wiki episode page, In-jokes and References (Puppet sequence)
 
-- **Reference** [~15:32, estimate] Teal'c (Christopher Judge) pitches himself as a private investigator in a fake trailer for Teal'c P.I., announced by Isaac Hayes, who previously played Tolok on the series. Points at **Shaft** by Gordon Parks (1971) (homage).
+- **Reference** [~8:31, subtitle time] Teal'c (Christopher Judge) pitches himself as a private investigator in a fake trailer for Teal'c P.I., announced by Isaac Hayes, who previously played Tolok on the series. Points at **Shaft** by Gordon Parks (1971) (homage).
   Shaft is the 1971 film about Black private detective John Shaft. Isaac Hayes wrote and recorded its theme, and Hayes provides the voice over for the Teal'c P.I. trailer.
   Source: Stargate Wiki episode page, In-jokes and References (Teal'c P.I.)
 
@@ -2106,7 +2106,7 @@ The only alien speech is untransliterated Furling chatter in the opening pitch s
   Bewitched is the sitcom in which Samantha Stephens, played by Elizabeth Montgomery, works magic with a nose twitch accompanied by a boing sound effect. The wiki also notes a nod to I Dream of Jeannie, whose title character blinks to perform magic.
   Source: Stargate Wiki episode page, In-jokes and References (Star Trek parody)
 
-- **Reference** [~0:00, estimate] In Martin Lloyd's (Willie Garson) pretend episode, the never before seen Furlings appear as four foot tall koala like beings with high pitched voices, living in a village similar to the Ewoks in Star Wars. Their look came from a joke photoshop session by art director James CD Robbins. Points at **Star Wars** by George Lucas (1977) (visual gag).
+- **Reference** [~2:04, subtitle time] In Martin Lloyd's (Willie Garson) pretend episode, the never before seen Furlings appear as four foot tall koala like beings with high pitched voices, living in a village similar to the Ewoks in Star Wars. Their look came from a joke photoshop session by art director James CD Robbins. Points at **Star Wars** by George Lucas (1977) (visual gag).
   Star Wars is George Lucas's space opera. Its Ewoks are small bear like inhabitants of the forest moon of Endor, introduced in Return of the Jedi, and the wiki compares the Furlings' village to theirs.
   Source: Stargate Wiki episode page, In-jokes and References (Precredits sequence)
 
@@ -2307,11 +2307,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Counterstrike/Transcript) at the Stargate Wiki.
 
-**Part 1 of 6: A Discovery · Estimate ~0:00 to ~17:53**
+**Part 1 of 6: A Discovery · ~1:06 to ~17:41**
 
 - On an alien world, **Adria** (Morena Baccarin) (the Orici: a human genetically engineered by the Ori) — the "Orici" and who is now a young woman in her mid twenties— addresses a gathering of the newest followers of Origin, a village of humans. SG-1, who are on a reconnaissance mission has secreted themselves amongst the crowd, posing as simple villagers.
 
@@ -2331,7 +2331,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Counterstrike
 
 - Three Ha'tak vessels then drop out of hyperspace in orbit and Odyssey on Carter's advice leaves to prevent a possible confrontation as they can't risk losing another ship. Bo'rel and his men attack and successfully zat Mitchell and Teal'c, capturing the two while Bor'el's men search for **Vala** (Claudia Black) (con artist), **Daniel** (Michael Shanks) and Carter.
 
-**Part 2 of 6: Captured · Estimate ~17:53 to ~30:36**
+**Part 2 of 6: Captured · ~17:41 to ~36:31**
 
 **Meanwhile**
 
@@ -2353,7 +2353,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Counterstrike
 
 - With help from Carter who has returned from the bridge, Mitchell and Teal'c escape from the Jaffa and decide to head for the Stargate.
 
-**Part 3 of 6: On Dakara · Estimate ~30:36 to ~44:23**
+**Part 3 of 6: On Dakara · ~36:31 to ~41:19**
 
 **Meanwhile**
 
@@ -2373,7 +2373,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Counterstrike
 
 - She plans to turn Vala into an icon for the followers of Origin as the mother of the Orici, and states that the Ori have special plans for Daniel, but does not mention what they are.
 
-**Part 4 of 6: Arrival · Estimate ~44:23 to ~53:01**
+**Part 4 of 6: Arrival · ~41:19 to ~41:27**
 
 - **Carter:** Mitchell (Ben Browder) and Teal’c go to the bridge and find it unmanned, Carter (Amanda Tapping) remains to try and override the primary systems. Mitchell and Teal’c encounter Bo'rel (Richard Whiten) and convince him that the vessel is under the control of a common enemy.
 
@@ -2387,7 +2387,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Counterstrike
 
 - **Daniel:** tells Adria about the Ancients with Adria stating that the Ancients won't interfere because as far as Adria herself is concerned, the Ori have free rein over the entire Milky Way Galaxy.
 
-**Part 5 of 6: The Escape · Estimate ~53:01 to ~59:04**
+**Part 5 of 6: The Escape · ~41:27 to ~42:27**
 
 - **Carter:** continues her attempts to deactivate the shielding and succeeds. On Emerson's (Matthew Glave) command, all of SG-1 are beamed off and the Odyssey (Darren Hird) jumps to hyperspace to avoid the wavefront of the superweapon which the Jaffa have deployed in a last ditch effort against the warship.
 
@@ -2397,21 +2397,21 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Counterstrike
 
 - Back at the SGC, SG-1 receives word that not only has Dakara been devastated but five more planets have fallen to the Ori, including Tau'ri allies **Hebridan** (World visited in S10E07 "Counterstrike") and **Langara** (Jonas Quinn's (Corin Nemec) homeworld, a world of rival nations (Kelowna, Terrania, the Andari Federation) sitting on rich naquadria deposits).
 
-> **Major event** [~57:49, estimate] Final appearance: Langara (8 episodes across the series).
+> **Major event** [~41:34, subtitle time] Final appearance: Langara (8 episodes across the series).
 
-**Part 6 of 6: On Dakara · Estimate ~59:04 to ~60:00**
+**Part 6 of 6: On Dakara · ~42:27 to ~42:49**
 
 - With the Dakara superweapon destroyed and the Ori continuing to convert countless planets, Merlin's anti-Ori weapon is now needed more than ever.
 
-> **Major event** [~59:04, estimate] The Free Jaffa Nation story arc closes in this episode.
+> **Major event** [~42:27, estimate] The Free Jaffa Nation story arc closes in this episode.
 
-> **Major event** [~59:04, estimate] Final appearance: Amaunet (6 episodes across the series).
+> **Major event** [~42:27, estimate] Final appearance: Amaunet (6 episodes across the series).
 
-> **Major event** [~59:04, estimate] Final appearance: Celestis (5 episodes across the series).
+> **Major event** [~42:27, estimate] Final appearance: Celestis (5 episodes across the series).
 
 ### Original plot text
 
-**Plot part 1 of 6 · Estimate ~0:00 to ~17:53**
+**Plot part 1 of 6 · ~1:06 to ~17:41**
 
 > **Backstory: Adria:** Adria: Adria, the Orici: a human genetically engineered by the Ori, born to Vala Mal Doran, carrying the Ori's knowledge and power in mortal form.
 
@@ -2427,7 +2427,7 @@ A while later, a team from the Odyssey return to the planet in hazmat suits and 
 
 SG-1 decides they cannot pass up the opportunity to examine the unmanned and completely accessible Ori warship left intact by the superweapon. Carter locates the bridge of the ship which is very similar in design to Ancient technology and Teal'c and Lt. Colonel Cameron Mitchell (Ben Browder) locate the ship's power source and plant C-4 on it. Unfortunately, they are not the only ones with the idea to explore the vessel, a group of Jaffa led by a jaffa named Bo'rel (Richard Whiten) is also aboard. During the confrontation the lights throughout the ship flicker and machinery within it begins to hum with activity. Bo'rel, with a rigid mind set of the superiority of the Jaffa, will do whatever he believes is necessary to fight the Ori threat—and captures Teal'c and Mitchell, telling them that he intends to seize the Ori warship for the Jaffa. Carter requests that the Odyssey beam them out but whatever it was that caused the lights to flicker earlier has raised the ship's shields and the beam out fails. Three Ha'tak vessels then drop out of hyperspace in orbit and Odyssey on Carter's advice leaves to prevent a possible confrontation as they can't risk losing another ship. Bo'rel and his men attack and successfully zat Mitchell and Teal'c, capturing the two while Bor'el's men search for Vala (Claudia Black), Daniel (Michael Shanks) and Carter.
 
-**Plot part 2 of 6 · Estimate ~17:53 to ~30:36**
+**Plot part 2 of 6 · ~17:41 to ~36:31**
 
 > **Backstory: Bra'tac:** Bra'tac: Bra'tac of Chulak, Jaffa master and Teal'c's mentor, the rebellion's elder statesman at well over 130 years old.
 
@@ -2442,7 +2442,7 @@ Adria (Morena Baccarin), who has apparently survived the attack, reappears and c
 
 With help from Carter who has returned from the bridge, Mitchell and Teal'c (Christopher Judge) escape from the Jaffa and decide to head for the Stargate.
 
-**Plot part 3 of 6 · Estimate ~30:36 to ~44:23**
+**Plot part 3 of 6 · ~36:31 to ~41:19**
 
 Meanwhile, Adria (Morena Baccarin), increasingly frustrated with the lack of answers responds by reviving a Jaffa warrior she had killed earlier and forces the Jaffa soldier to give up the location of the weapon that wiped out her new followers. With the information having been obtained, Adria then kills the Jaffa soldier again, this time for good by using her telekinesis to break his neck. She then reactivates and operates the Ori warship, without any apparent act except force of will, setting a course for Dakara.
 
@@ -2452,9 +2452,9 @@ On the Odyssey (Darren Hird), Marks's scans are coming up empty with Marks (Mart
 
 Adria tells Daniel (Michael Shanks) and Vala (Claudia Black), that soon the bulk of the Ori forces will arrive in this galaxy, and if all goes to plan, the Ori will completely control the entire Milky Way galaxy in less than a year. She also wants to keep both Daniel and Vala prisoner. She plans to turn Vala into an icon for the followers of Origin as the mother of the Orici, and states that the Ori have special plans for Daniel, but does not mention what they are.
 
-> **This comes back** [~40:45, estimate] This comes back: watch what Adria (Morena Baccarin) does with the plans she and the Ori say they have for Dr. Daniel Jackson (Michael Shanks) in The Shroud (S10E14). (S10E14: The Shroud)
+> **This comes back** [~38:55, subtitle time] This comes back: watch what Adria (Morena Baccarin) does with the plans she and the Ori say they have for Dr. Daniel Jackson (Michael Shanks) in The Shroud (S10E14). (S10E14: The Shroud)
 
-**Plot part 4 of 6 · Estimate ~44:23 to ~53:01**
+**Plot part 4 of 6 · ~41:19 to ~41:27**
 
 Carter (Amanda Tapping), Mitchell (Ben Browder) and Teal’c go to the bridge and find it unmanned, Carter remains to try and override the primary systems. Mitchell and Teal’c encounter Bo'rel (Richard Whiten) and convince him that the vessel is under the control of a common enemy. The ship arrives at Dakara and Mitchell decides to destroy the powercore using the C-4 they planted earlier. Unfortunately Adria (Morena Baccarin) has prevented the C-4 from detonating. The Jaffa attack the room she is holding Daniel (Michael Shanks) and Vala (Claudia Black) prisoner in, but she seals the door.
 
@@ -2464,7 +2464,7 @@ Se'tak orders that the Dakara superweapon be used once again so that it can wipe
 
 Daniel tells Adria about the Ancients with Adria stating that the Ancients won't interfere because as far as Adria herself is concerned, the Ori have free rein over the entire Milky Way Galaxy.
 
-**Plot part 5 of 6 · Estimate ~53:01 to ~59:04**
+**Plot part 5 of 6 · ~41:27 to ~42:27**
 
 Carter (Amanda Tapping) continues her attempts to deactivate the shielding and succeeds. On Emerson's (Matthew Glave) command, all of SG-1 are beamed off and the Odyssey (Darren Hird) jumps to hyperspace to avoid the wavefront of the superweapon which the Jaffa have deployed in a last ditch effort against the warship.
 
@@ -2474,17 +2474,17 @@ Bra'tac (Tony Amendola) and Landry manage to escape through the Stargate before 
 
 Back at the SGC, SG-1 receives word that not only has Dakara been devastated but five more planets have fallen to the Ori, including Tau'ri allies Hebridan and Langara.
 
-> **Major event** [~57:49, estimate] Final appearance: Langara (8 episodes across the series).
+> **Major event** [~41:34, subtitle time] Final appearance: Langara (8 episodes across the series).
 
-**Plot part 6 of 6 · Estimate ~59:04 to ~60:00**
+**Plot part 6 of 6 · ~42:27 to ~42:49**
 
 With the Dakara superweapon destroyed and the Ori continuing to convert countless planets, Merlin's anti-Ori weapon is now needed more than ever.
 
-> **Major event** [~59:04, estimate] The Free Jaffa Nation story arc closes in this episode.
+> **Major event** [~42:27, estimate] The Free Jaffa Nation story arc closes in this episode.
 
-> **Major event** [~59:04, estimate] Final appearance: Amaunet (6 episodes across the series).
+> **Major event** [~42:27, estimate] Final appearance: Amaunet (6 episodes across the series).
 
-> **Major event** [~59:04, estimate] Final appearance: Celestis (5 episodes across the series).
+> **Major event** [~42:27, estimate] Final appearance: Celestis (5 episodes across the series).
 
 ### Characters
 
@@ -2578,7 +2578,7 @@ No Goa'uld is spoken in this episode.
   Dr. Phil is the television talk show hosted by psychologist Phil McGraw, known for plain spoken advice lines. The episode plays his name against Sun Tzu and General Patton as possible sources for Landry's sayings.
   Source: Stargate Wiki episode page, Notable quotes and Appearances
 
-- **This comes back** [~40:45, estimate] This comes back: watch what Adria (Morena Baccarin) does with the plans she and the Ori say they have for Dr. Daniel Jackson (Michael Shanks) in The Shroud (S10E14). (S10E14: The Shroud)
+- **This comes back** [~38:55, subtitle time] This comes back: watch what Adria (Morena Baccarin) does with the plans she and the Ori say they have for Dr. Daniel Jackson (Michael Shanks) in The Shroud (S10E14). (S10E14: The Shroud)
   Source: Stargate Wiki episode page, Notes
 
 ### Production and details
@@ -2739,11 +2739,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Memento_Mori/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: Captured · Estimate ~0:00 to ~12:49**
+**Part 1 of 4: Captured · ~0:06 to ~10:29**
 
 - For some reason, **Vala Mal Doran** (Claudia Black) (con artist) is working as a waitress in Sol's Diner (Peter DeLuise). She gets along well with the customers and the cook. Suddenly, a pair of criminals attempt to rob the restaurant. Vala quickly takes them down in hand-to-hand combat much to everybody's surprise, including Vala's.
 
@@ -2755,7 +2755,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Memento_Mori/
 
 - Using a Goa'uld Memory recall device, the Trust attempts to forcibly retrieve Vala's repressed memories.
 
-**Part 2 of 4: The Escape · Estimate ~12:49 to ~35:03**
+**Part 2 of 4: The Escape · ~10:29 to ~29:25**
 
 **Meanwhile**
 
@@ -2785,11 +2785,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Memento_Mori/
 
 - She refuses to seek medical attention. Now the first scene of the episode is shown again, as the criminals enter and Vala defeats them.
 
-> **Major event** [~12:49, estimate] Final appearance: Zat'nik'tel (Zat gun) (23 episodes across the series).
+> **Major event** [~10:29, subtitle time] Final appearance: Zat'nik'tel (Zat gun) (23 episodes across the series).
 
-> **Major line** [~12:49, estimate] **Daniel Jackson (Michael Shanks):** "Um, look, I know it hasn't been easy for you... adjusting to your new life here, learning to trust other people, and, most importantly, refusing the temptation to fall back on your old ways. But you have worked hard to make a place for yourself with us and dinner tonight is my way of saying 'thank you'. Thank you for proving me right when I said we could take a chance on you."
+> **Major line** [~10:29, subtitle time] **Daniel Jackson (Michael Shanks):** "Um, look, I know it hasn't been easy for you... adjusting to your new life here, learning to trust other people, and, most importantly, refusing the temptation to fall back on your old ways. But you have worked hard to make a place for yourself with us and dinner tonight is my way of saying 'thank you'. Thank you for proving me right when I said we could take a chance on you."
 
-**Part 3 of 4: She is then taken to the local · Estimate ~35:03 to ~53:33**
+**Part 3 of 4: She is then taken to the local · ~29:25 to ~41:40**
 
 - She is then taken to the local police station, where Detective J. Ryan (Adrian Holmes) is suspicious of Vala's (Claudia Black) superior combat skills.
 
@@ -2811,7 +2811,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Memento_Mori/
 
 - As the flashbacks fade, Vala begins crying, suggesting that she finally remembers who she is. She lowers the gun with Daniel taking it from her and setting it aside before he pulls Vala into a hug just as the rest of SG-1 arrive.
 
-**Part 4 of 4: Back at the SGC · Estimate ~53:33 to ~60:00**
+**Part 4 of 4: Back at the SGC · ~41:40 to ~42:46**
 
 - Back at the SGC (Tyler McClendon), Vala (Claudia Black) recovers her memory and after telling everyone she's been cleared for active duty is given a gift by Major General Henry Landry.
 
@@ -2821,15 +2821,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Memento_Mori/
 
 - When Daniel denies that it was a date, the team merely walks out the room without saying a word.
 
-> **Major line** [~57:13, estimate] **Daniel Jackson (Michael Shanks):** "Say what you were going to say before I interrupted."
+> **Major line** [~42:07, estimate] **Daniel Jackson (Michael Shanks):** "Say what you were going to say before I interrupted."
 
-> **Major event** [~58:48, estimate] Final appearance: Sarcophagus (15 episodes across the series).
+> **Major event** [~42:29, estimate] Final appearance: Sarcophagus (15 episodes across the series).
 
-> **Major event** [~58:48, estimate] Final appearance: Staff weapon (Ma'Tok) (10 episodes across the series).
+> **Major event** [~42:29, estimate] Final appearance: Staff weapon (Ma'Tok) (10 episodes across the series).
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~12:49**
+**Plot part 1 of 4 · ~0:06 to ~10:29**
 
 For some reason, Vala Mal Doran (Claudia Black) is working as a waitress in Sol's Diner (Peter DeLuise). She gets along well with the customers and the cook. Suddenly, a pair of criminals attempt to rob the restaurant. Vala quickly takes them down in hand-to-hand combat much to everybody's surprise, including Vala's.
 
@@ -2844,7 +2844,7 @@ As she leaves the table to go to the bathroom, Vala is ambushed, drugged, and ki
 
 Vala wakes up in an abandoned warehouse, strapped to an alien machine. She has been captured by The Trust because Athena (Sonya Salomaa), a Goa'uld who knew Qetesh (for whom Vala had been a host), believes that Vala possesses repressed memories that can lead her to the Clava Thessara Infinitas, an unimaginable treasure left behind by the Ancients. Using a Goa'uld Memory recall device, the Trust attempts to forcibly retrieve Vala's repressed memories.
 
-**Plot part 2 of 4 · Estimate ~12:49 to ~35:03**
+**Plot part 2 of 4 · ~10:29 to ~29:25**
 
 > **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
 
@@ -2854,9 +2854,9 @@ Vala wakes up in an abandoned warehouse, strapped to an alien machine. She has b
 
 Meanwhile, Lt. Colonel Cameron Mitchell (Ben Browder), Teal'c (Christopher Judge), Lt. Colonel Samantha Carter (Amanda Tapping), and Daniel (Michael Shanks) manage to track down the locations of several Trust safe houses and simultaneously raid all of them. The safe house SG-1 raids turns out to be a dead end, but another team raids the correct safe house and a firefight ensues between the soldiers and the Trust. During the fight, a stray Zat'nik'tel bolt strikes the memory device, causing Vala (Claudia Black) to lose her memories. With both sides still fighting, a dazed and confused Vala manages to escape and disappear.
 
-> **Major event** [~12:49, estimate] Final appearance: Zat'nik'tel (Zat gun) (23 episodes across the series).
+> **Major event** [~10:29, subtitle time] Final appearance: Zat'nik'tel (Zat gun) (23 episodes across the series).
 
-> **Major line** [~12:49, estimate] **Daniel Jackson (Michael Shanks):** "Um, look, I know it hasn't been easy for you... adjusting to your new life here, learning to trust other people, and, most importantly, refusing the temptation to fall back on your old ways. But you have worked hard to make a place for yourself with us and dinner tonight is my way of saying 'thank you'. Thank you for proving me right when I said we could take a chance on you."
+> **Major line** [~10:29, subtitle time] **Daniel Jackson (Michael Shanks):** "Um, look, I know it hasn't been easy for you... adjusting to your new life here, learning to trust other people, and, most importantly, refusing the temptation to fall back on your old ways. But you have worked hard to make a place for yourself with us and dinner tonight is my way of saying 'thank you'. Thank you for proving me right when I said we could take a chance on you."
 
 Back at Stargate Command, Sam reports that the raids didn't turn up anything except for SG-15. Tragically, they lost all members of the team as well as three members of the local team with one witness reporting he saw Vala making a run for it. Teal'c then wonders why Vala hasn't attempted to contact the SGC (Tyler McClendon).
 
@@ -2864,7 +2864,7 @@ Daniel and Teal'c interrogate a man named Weaver (Brendan Beiser) (the man who w
 
 Meanwhile, a confused Vala wanders the streets of a city alone; being hungry, she enters a diner. When she tries to skip out on the bill, the owner, Sal (Don Stark), stops her. She confesses that she has no way to pay her bill ... and, in fact, she doesn't even remember who she is. She has no memory of her life before she walked into his diner. Sal offers her a job as a waitress, which she takes. Time passes, and Vala begins to get the hang of her new job. However, she experiences disturbing visions (pieces of her repressed memory) and has a nagging feeling that being a waitress just isn't her lot in life. She refuses to seek medical attention. Now the first scene of the episode is shown again, as the criminals enter and Vala defeats them.
 
-**Plot part 3 of 4 · Estimate ~35:03 to ~53:33**
+**Plot part 3 of 4 · ~29:25 to ~41:40**
 
 She is then taken to the local police station, where Detective J. Ryan (Adrian Holmes) is suspicious of Vala's superior combat skills. When Vala (Claudia Black) can't even tell him her real name, he decides to detain her and begins sending out fliers seeking to find anybody who can identify her. Both the SGC (Tyler McClendon) and Trust receive a flier and race to retrieve Vala. Trust agents disguised as Air Force personnel reach the police station first and take Vala with them. SG-1 arrives minutes later and, realizing what has happened, Mitchell (Ben Browder) commandeers a motorcycle and sets off in pursuit. A scared Vala then attacks the Trust agents, causing their car to crash. Mitchell catches up with them, but is injured by one of the Trust agents before he kills the man. Vala, unsure whether Mitchell is a friend or enemy, takes him prisoner.
 
@@ -2874,7 +2874,7 @@ Vala refuses to believe him but before she can do anything, she receives another
 
 As the flashbacks fade, Vala begins crying, suggesting that she finally remembers who she is. She lowers the gun with Daniel taking it from her and setting it aside before he pulls Vala into a hug just as the rest of SG-1 arrive.
 
-**Plot part 4 of 4 · Estimate ~53:33 to ~60:00**
+**Plot part 4 of 4 · ~41:40 to ~42:46**
 
 Back at the SGC (Tyler McClendon), Vala (Claudia Black) recovers her memory and after telling everyone she's been cleared for active duty is given a gift by Major General Henry Landry.
 
@@ -2882,13 +2882,13 @@ Vala opens the box and inside are SG-1 badges. As of this moment, she is now a f
 
 When Mitchell (Ben Browder) proposes going to a rib restaurant near his place to celebrate, Vala tells Daniel (Michael Shanks) that they'll have to finish their date next week.
 
-> **Major line** [~57:13, estimate] **Daniel Jackson (Michael Shanks):** "Say what you were going to say before I interrupted."
+> **Major line** [~42:07, estimate] **Daniel Jackson (Michael Shanks):** "Say what you were going to say before I interrupted."
 
 When Daniel denies that it was a date, the team merely walks out the room without saying a word.
 
-> **Major event** [~58:48, estimate] Final appearance: Sarcophagus (15 episodes across the series).
+> **Major event** [~42:29, estimate] Final appearance: Sarcophagus (15 episodes across the series).
 
-> **Major event** [~58:48, estimate] Final appearance: Staff weapon (Ma'Tok) (10 episodes across the series).
+> **Major event** [~42:29, estimate] Final appearance: Staff weapon (Ma'Tok) (10 episodes across the series).
 
 ### Characters
 
@@ -3179,11 +3179,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Company_of_Thieves/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: Negotiations · Estimate ~0:00 to ~12:59**
+**Part 1 of 4: Negotiations · ~2:31 to ~11:29**
 
 - **The Odyssey:** goes on a mission to explain the possibility of a second Supergate, only to fall into a trap organized by the Lucian Alliance.
 
@@ -3195,9 +3195,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Company_of_Th
 
 - **Anateo:** believes that his victory will enable him to overthrow Netan (Eric Steinberg), who he believes has failed the Alliance.
 
-> **Major line** [~5:47, estimate] **Vala Mal Doran (Claudia Black):** "People's lives are at stake, Daniel. Do you honestly think that I cheaped out on the ship and pocketed the difference? (an alarm goes off.)"
+> **Major line** [~2:31, subtitle time] **Vala Mal Doran (Claudia Black):** "People's lives are at stake, Daniel. Do you honestly think that I cheaped out on the ship and pocketed the difference? (an alarm goes off.)"
 
-**Part 2 of 4: Captured · Estimate ~12:59 to ~28:19**
+**Part 2 of 4: Captured · ~11:29 to ~28:29**
 
 - **The capture of the ship:** is a great victory, but Anateo (Rudolf Martin) wants more: he uses it as bait to try and capture SG-1. He is partially successful, capturing Daniel (Michael Shanks) and Vala (Claudia Black).
 
@@ -3211,7 +3211,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Company_of_Th
 
 - **Mitchell:** covertly transmits their conversations to **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)), who listens from a cloaked Tel'tak nearby. But when Teal'c is captured and brutally interrogated by Netan's men, Mitchell must think quickly. He convinces Netan that he's the man who can get answers from Teal'c.
 
-**Part 3 of 4: The Escape · Estimate ~28:19 to ~57:49**
+**Part 3 of 4: The Escape · ~28:29 to ~42:42**
 
 **Meanwhile**
 
@@ -3235,15 +3235,15 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Company_of_Th
 
 - **Netan's ship:** starts battling Tenat's ship as Teal'c (Christopher Judge) contacts the Odyssey for beam out. Marks (Martin Christopher) beams Teal'c and Mitchell to the Odyssey and it jumps to hyperspace as Netan destroys Tenat's ship, killing him.
 
-> **Major line** [~52:39, estimate] **Vala Mal Doran (Claudia Black):** "Life support seems to be failing. (to Teal'c.) Can you take over? (She changes crystals and the alarm stops.)"
+> **Major line** [~40:37, subtitle time] **Vala Mal Doran (Claudia Black):** "Life support seems to be failing. (to Teal'c.) Can you take over? (She changes crystals and the alarm stops.)"
 
-**Part 4 of 4: As the Odyssey makes its way home · Estimate ~57:49 to ~60:00**
+**Part 4 of 4: As the Odyssey makes its way home · ~42:42 to ~42:47**
 
 - As the Odyssey makes its way home, SG-1 reflects upon the fact that in addition to the **Ori** (Ascended beings, kin to the Ancients, who demand worship from mortals to feed their power), **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) is now officially at war with the Lucian Alliance.
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~12:59**
+**Plot part 1 of 4 · ~2:31 to ~11:29**
 
 The Odyssey goes on a mission to explain the possibility of a second Supergate, only to fall into a trap organized by the Lucian Alliance.
 
@@ -3260,13 +3260,13 @@ Three Goa'uld Ha'taks belonging to the Alliance begin attacking the Odyssey as i
 
 In desperation, Odyssey commander Colonel Paul Emerson (Matthew Glave) radios Stargate Command, informing them of the situation with Major General Henry Landry soon telling Lt. Colonel Cameron Mitchell (Ben Browder), Dr. Daniel Jackson (Michael Shanks) and Vala Mal Doran (Claudia Black) of what's happened.
 
-> **Major line** [~5:47, estimate] **Vala Mal Doran (Claudia Black):** "People's lives are at stake, Daniel. Do you honestly think that I cheaped out on the ship and pocketed the difference? (an alarm goes off.)"
+> **Major line** [~2:31, subtitle time] **Vala Mal Doran (Claudia Black):** "People's lives are at stake, Daniel. Do you honestly think that I cheaped out on the ship and pocketed the difference? (an alarm goes off.)"
 
-> **This comes back** [~5:47, estimate] This comes back: watch who takes command of the Odyssey after Colonel Paul Emerson (Matthew Glave) when the ship next appears in Family Ties (S10E18). (S10E18: Family Ties)
+> **This comes back** [~2:31, subtitle time] This comes back: watch who takes command of the Odyssey after Colonel Paul Emerson (Matthew Glave) when the ship next appears in Family Ties (S10E18). (S10E18: Family Ties)
 
 Carter and Emerson soon meet the man responsible: Anateo (Rudolf Martin). His right-hand man, Solek (Sean Campbell) threatens Emerson's life with Solek eventually shooting Emerson dead and in cold blood in the hope that it will force Carter to follow Anateo's orders. Anateo believes that his victory will enable him to overthrow Netan (Eric Steinberg), who he believes has failed the Alliance.
 
-**Plot part 2 of 4 · Estimate ~12:59 to ~28:19**
+**Plot part 2 of 4 · ~11:29 to ~28:29**
 
 The capture of the ship is a great victory, but Anateo (Rudolf Martin) wants more: he uses it as bait to try and capture SG-1. He is partially successful, capturing Daniel (Michael Shanks) and Vala (Claudia Black).
 
@@ -3278,7 +3278,7 @@ Mitchell visits Netan (Eric Steinberg) under the guise of Kefflin, one of Netan'
 
 Mitchell covertly transmits their conversations to Teal'c (Christopher Judge), who listens from a cloaked Tel'tak nearby. But when Teal'c is captured and brutally interrogated by Netan's men, Mitchell must think quickly. He convinces Netan that he's the man who can get answers from Teal'c.
 
-**Plot part 3 of 4 · Estimate ~28:19 to ~57:49**
+**Plot part 3 of 4 · ~28:29 to ~42:42**
 
 Meanwhile, on the Odyssey, Anateo (Rudolf Martin) forces Carter (Amanda Tapping) to bring the ship's systems back online, which she begins to do, stalling as long as she can while trying to secretly free the rest of the crew. She manages to cause a momentary brownout, which also unlocks a hatch in the cargo bay where the crew is being held. Daniel (Michael Shanks) and Vala (Claudia Black) escape and begin taking back the ship. When Anateo discovers what Carter has done, he threatens to shoot her, but Vala manages to beam him into space at the last minute. The crew retakes the ship without any further apparent issues and set to work on fixing the ship, focusing mostly on the hyperdrive.
 
@@ -3288,9 +3288,9 @@ Upon reaching the Odyssey and learning of Anateo's demise, Netan demands that th
 
 On the Odyssey, Vala desperately jams a control crystal into the hyperdrive engine system against Carter's better judgment. However, it is a lucky move as the system immediately begins to power up. Netan's ship starts battling Tenat's ship as Teal'c (Christopher Judge) contacts the Odyssey for beam out. Marks (Martin Christopher) beams Teal'c and Mitchell to the Odyssey and it jumps to hyperspace as Netan destroys Tenat's ship, killing him.
 
-> **Major line** [~52:39, estimate] **Vala Mal Doran (Claudia Black):** "Life support seems to be failing. (to Teal'c.) Can you take over? (She changes crystals and the alarm stops.)"
+> **Major line** [~40:37, subtitle time] **Vala Mal Doran (Claudia Black):** "Life support seems to be failing. (to Teal'c.) Can you take over? (She changes crystals and the alarm stops.)"
 
-**Plot part 4 of 4 · Estimate ~57:49 to ~60:00**
+**Plot part 4 of 4 · ~42:42 to ~42:47**
 
 As the Odyssey makes its way home, SG-1 reflects upon the fact that in addition to the Ori, Earth is now officially at war with the Lucian Alliance.
 
@@ -3371,7 +3371,7 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **This comes back** [~5:47, estimate] This comes back: watch who takes command of the Odyssey after Colonel Paul Emerson (Matthew Glave) when the ship next appears in Family Ties (S10E18). (S10E18: Family Ties)
+- **This comes back** [~2:31, subtitle time] This comes back: watch who takes command of the Odyssey after Colonel Paul Emerson (Matthew Glave) when the ship next appears in Family Ties (S10E18). (S10E18: Family Ties)
   Source: Stargate Wiki Family Ties episode page, Notes, and Company of Thieves episode page, Notes
 
 ### Production and details
@@ -3556,11 +3556,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Quest,_Part_1/Transcript) at the Stargate Wiki.
 
-**Part 1 of 3: Visions and Dreams · Estimate ~0:00 to ~20:10**
+**Part 1 of 3: Visions and Dreams · ~9:43 to ~25:33**
 
 - The Quest for the Holy Grail continues, as SG-1 hunts for the mythical "Sangraal" -- believed to actually be an Ancient device invented by Merlin, which can kill the ascended **Ori** (Ascended beings, kin to the Ancients, who demand worship from mortals to feed their power). The Ori have launched a bloody crusade to convert our galaxy to forcible worship, and SG-1 hopes that if their "gods" are destroyed the followers will cease their campaign.
 
@@ -3572,9 +3572,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Quest,_Pa
 
 - Lt. Colonel **Samantha Carter** (Amanda Tapping) (astrophysicist and Air Force officer) doubts that it's an actual dragon, believing it to be some form of advanced security system. Furthermore, an ancient scroll known as the Parchment of Virtues advises that seekers of the Sangraal must possess five virtues: prudence, charity, kindness, wisdom, and faith.
 
-> **Major event** [~9:24, estimate] Final appearance: Stargate (120 episodes across the series).
+> **Major event** [~20:10, subtitle time] Final appearance: Stargate (120 episodes across the series).
 
-**Part 2 of 3: The Escape · Estimate ~20:10 to ~59:47**
+**Part 2 of 3: The Escape · ~25:33 to ~36:16**
 
 - **The team finally:** has a solid lead on where the Merlin's anti-Ori weapon is, but Osric (Rod Loomis) refuses to show them the map that Morgan left behind, as the last group of travelers -- Ba'al (Cliff Simon) and his minions -- tried to steal it. At that moment Ori soldiers storm the city and declare the planet under Ori rule.
 
@@ -3608,21 +3608,21 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Quest,_Pa
 
 - Suddenly, the door behind the team closes shut and a massive dragon appears, breathing fire and poised to attack the team.
 
-> **Major line** [~40:33, estimate] **Daniel Jackson (Michael Shanks):** "Oh, just trying to figure out the location of Merlin's weapon so we can find it in time to defeat the Ori, hopefully save our galaxy. You?"
+> **Major line** [~25:33, estimate] **Daniel Jackson (Michael Shanks):** "Oh, just trying to figure out the location of Merlin's weapon so we can find it in time to defeat the Ori, hopefully save our galaxy. You?"
 
-**Part 3 of 3: TO BE CONTINUED.. · Estimate ~59:47 to ~60:00**
+**Part 3 of 3: TO BE CONTINUED.. · ~36:16 to ~42:52**
 
 - TO BE CONTINUED...
 
-> **Major event** [~59:47, estimate] Final appearance: Camelot (6 episodes across the series).
+> **Major event** [~36:16, estimate] Final appearance: Camelot (6 episodes across the series).
 
-> **Major event** [~59:47, estimate] Final appearance: Castiana (5 episodes across the series).
+> **Major event** [~36:16, estimate] Final appearance: Castiana (5 episodes across the series).
 
-> **Major event** [~59:47, estimate] Final appearance: Sahal (5 episodes across the series).
+> **Major event** [~36:16, estimate] Final appearance: Sahal (5 episodes across the series).
 
 ### Original plot text
 
-**Plot part 1 of 3 · Estimate ~0:00 to ~20:10**
+**Plot part 1 of 3 · ~9:43 to ~25:33**
 
 The Quest for the Holy Grail continues, as SG-1 hunts for the mythical "Sangraal" -- believed to actually be an Ancient device invented by Merlin, which can kill the ascended Ori. The Ori have launched a bloody crusade to convert our galaxy to forcible worship, and SG-1 hopes that if their "gods" are destroyed the followers will cease their campaign.
 
@@ -3636,17 +3636,17 @@ Late at night, both Dr. Daniel Jackson (Michael Shanks) and Vala Mal Doran (Clau
 
 The team visits a medieval-style village near that world's Stargate, where they meet Osric (Rod Loomis), a frail old librarian who keeps watch over the entire village's material related to the Sangraal. But they aren't the only ones looking for it: Ba'al (Cliff Simon) is also searching for the device, having passed through three days before.
 
-> **Major event** [~9:24, estimate] Final appearance: Stargate (120 episodes across the series).
+> **Major event** [~20:10, subtitle time] Final appearance: Stargate (120 episodes across the series).
 
 Osric warns them that many have come to him looking for the Sangraal, and have never returned from their quest. The way is perilous (the woods in which it is said to be located was cursed by Morgan Le Fay), and the legendary prize is guarded by a great dragon. Lt. Colonel Samantha Carter (Amanda Tapping) doubts that it's an actual dragon, believing it to be some form of advanced security system. Furthermore, an ancient scroll known as the Parchment of Virtues advises that seekers of the Sangraal must possess five virtues: prudence, charity, kindness, wisdom, and faith.
 
-**Plot part 2 of 3 · Estimate ~20:10 to ~59:47**
+**Plot part 2 of 3 · ~25:33 to ~36:16**
 
 The team finally has a solid lead on where the Merlin's anti-Ori weapon is, but Osric (Rod Loomis) refuses to show them the map that Morgan left behind, as the last group of travelers -- Ba'al (Cliff Simon) and his minions -- tried to steal it. At that moment Ori soldiers storm the city and declare the planet under Ori rule. With the help of a local Barkeep (Beverley Breuer), the team manages to escape the Ori troops, and convince Osric to lead them to the Sangraal.
 
 While moving closer to the forest, the team is surprised to find dozens of people frozen in time. Carter (Amanda Tapping) explains that the people are trapped in a time dilation field and a small corridor of real time leads further into the bubble. Using a special meter and by throwing rocks, the team manages to successfully navigate the maze. As they continue forward, they are greeted with a surprising sight: Ba'al, abandoned by his Jaffa and looking very put-out. The team confronts Ba'al, but fall into a trap. Ba'al reveals that he was lured here by a chest lying on the ground and was trapped for three days inside a powerful shield, and now the team is trapped inside as well. Daniel (Michael Shanks) then realizes that they must follow the five virtues literally. The team used prudence to navigate the time dilation maze, so the obvious answer is to use charity to escape. Each person places an item of value inside the chest and the shield deactivates. The team is about to kill Ba'al, but he informs them that he knows the dragon's true name, which may be an important password or access code, convincing the team to bring him along.
 
-> **This comes back** [~26:04, estimate] This comes back: watch what happens when SG-1 needs the dragon's true name that Ba'al (Cliff Simon) claims to know, in The Quest Part 2 (S10E11). (S10E11: The Quest Part 2)
+> **This comes back** [~25:33, estimate] This comes back: watch what happens when SG-1 needs the dragon's true name that Ba'al (Cliff Simon) claims to know, in The Quest Part 2 (S10E11). (S10E11: The Quest Part 2)
 
 > **The Crisis** Carter explains that the people are trapped in a time dilation field and a small corridor of real time leads further into the bubble.
 
@@ -3655,19 +3655,19 @@ While moving closer to the forest, the team is surprised to find dozens of peopl
 
 However, as they continue on their journey, Daniel suddenly confronts Osric. After observing him for some time, Daniel suspects Osric to be a spy for the Ori. Osric smiles and reveals himself to be Adria (Morena Baccarin) in disguise. She tells the team that all of the events leading up until now were orchestrated by her to make the team lead her straight to the Sangraal, including Vala's (Claudia Black) dream at the beginning of the episode. She then forces Daniel to help her find the weapon or she will kill the rest of SG-1. Daniel reluctantly agrees. They then enter a cave and find a small boy trapped in a cage. The team uses the virtue of kindness to open the cage, and a secret passage is revealed. They then use the virtue of wisdom to solve a series of riddles as the cave begins to collapse. Finally, the team arrives at a huge wall of fire, and are seemingly stumped on how to continue.
 
-> **Major line** [~40:33, estimate] **Daniel Jackson (Michael Shanks):** "Oh, just trying to figure out the location of Merlin's weapon so we can find it in time to defeat the Ori, hopefully save our galaxy. You?"
+> **Major line** [~25:33, estimate] **Daniel Jackson (Michael Shanks):** "Oh, just trying to figure out the location of Merlin's weapon so we can find it in time to defeat the Ori, hopefully save our galaxy. You?"
 
 Daniel, however, is convinced that he knows the way through. He uses the final virtue, faith, and walks through the wall of the flames. The flames disappear to reveal the Sangraal. Adria orders Daniel to take it and give it to her, but Daniel realizes that while inside the cavern, Adria cannot use her Ori abilities. He challenges her to take the Sangraal herself, but she refuses. He then attempts to pick it up himself, but it is just a hologram. Suddenly, the door behind the team closes shut and a massive dragon appears, breathing fire and poised to attack the team.
 
-**Plot part 3 of 3 · Estimate ~59:47 to ~60:00**
+**Plot part 3 of 3 · ~36:16 to ~42:52**
 
 TO BE CONTINUED...
 
-> **Major event** [~59:47, estimate] Final appearance: Camelot (6 episodes across the series).
+> **Major event** [~36:16, estimate] Final appearance: Camelot (6 episodes across the series).
 
-> **Major event** [~59:47, estimate] Final appearance: Castiana (5 episodes across the series).
+> **Major event** [~36:16, estimate] Final appearance: Castiana (5 episodes across the series).
 
-> **Major event** [~59:47, estimate] Final appearance: Sahal (5 episodes across the series).
+> **Major event** [~36:16, estimate] Final appearance: Sahal (5 episodes across the series).
 
 ### Characters
 
@@ -3740,7 +3740,7 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **This comes back** [~26:04, estimate] This comes back: watch what happens when SG-1 needs the dragon's true name that Ba'al (Cliff Simon) claims to know, in The Quest Part 2 (S10E11). (S10E11: The Quest Part 2)
+- **This comes back** [~25:33, estimate] This comes back: watch what happens when SG-1 needs the dragon's true name that Ba'al (Cliff Simon) claims to know, in The Quest Part 2 (S10E11). (S10E11: The Quest Part 2)
   Source: Stargate Wiki episode page, Notes and Plot
 
 ### Production and details
@@ -3923,11 +3923,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Quest,_Part_2/Transcript) at the Stargate Wiki.
 
-**Part 1 of 5: The Escape · Estimate ~0:00 to ~18:36**
+**Part 1 of 5: The Escape · ~0:56 to ~19:07**
 
 - The dragon attacks by breathing fire but **Adria** (Morena Baccarin) (the Orici: a human genetically engineered by the Ori (Steve Archer)) extends her personal shield to protect the team. SG-1 attempts to engage the dragon, but their firearms have no effect.
 
@@ -3961,7 +3961,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Quest,_Pa
 
 - **Vala:** looking around the cave a bit more, comments to the team about a fixture on the wall, Daniel quickly tells Vala to watch out as the Ancient Repository of knowledge tries to grab Vala, she successfully evades.
 
-**Part 2 of 5: A Discovery · Estimate ~18:36 to ~32:00**
+**Part 2 of 5: A Discovery · ~19:07 to ~28:32**
 
 - **Merlin:** is released from stasis, and mistakes the party for some of the Knights of the Round Table. Ba'al (Cliff Simon) begins to complain and Merlin (Matthew Walker) literally silences him with a wave of his hand.
 
@@ -3991,7 +3991,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Quest,_Pa
 
 - **Ba'al:** gets his voice back and says, "Merlin's little trick with my voice cords expired when he did." " Teal'c replies that it's "yet another reason to mourn his passing."
 
-**Part 3 of 5: Shocked at what has just happened · Estimate ~32:00 to ~45:22**
+**Part 3 of 5: Shocked at what has just happened · ~28:32 to ~36:41**
 
 - **Shocked at what:** has just happened, Daniel (Michael Shanks) wonders about Merlin's final words, but realizes that Merlin (Matthew Walker) must have uploaded his knowledge into the Repository of the Ancients.
 
@@ -4019,7 +4019,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Quest,_Pa
 
 - **Ba'al:** dismisses the idea as ridiculous because Carter is a human and, worse still, a woman.
 
-**Part 4 of 5: The Gate Activates · Estimate ~45:22 to ~57:22**
+**Part 4 of 5: The Gate Activates · ~36:41 to ~40:36**
 
 - **Mitchell:** and Vala (Claudia Black) realize that the Ancient knowledge is overwhelming Daniel (Michael Shanks). Vala begins to worry about Daniel's safety, and challenges Mitchell (Ben Browder) to tell Daniel not to continue.
 
@@ -4045,11 +4045,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Quest,_Pa
 
 - to which he replies "I'll be right behind you!" Mitchell walks through, and Adria overwhelms Daniel, who collapses.
 
-> **Major event** [~49:25, estimate] Final appearance: Ba'al (14 episodes across the series).
+> **Major event** [~40:36, estimate] Final appearance: Ba'al (14 episodes across the series).
 
-> **Major line** [~49:25, estimate] **Samantha Carter (Amanda Tapping):** "You know, if you're not going to help then you're really not much use to us. And if you're not much use to us then there's really no point in keeping you alive any longer. wouldn't you agree?"
+> **Major line** [~40:36, estimate] **Samantha Carter (Amanda Tapping):** "You know, if you're not going to help then you're really not much use to us. And if you're not much use to us then there's really no point in keeping you alive any longer. wouldn't you agree?"
 
-**Part 5 of 5: Back at the SGC · Estimate ~57:22 to ~60:00**
+**Part 5 of 5: Back at the SGC · ~40:36 to ~42:44**
 
 **Back at Stargate Command**
 
@@ -4059,7 +4059,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Quest,_Pa
 
 ### Original plot text
 
-**Plot part 1 of 5 · Estimate ~0:00 to ~18:36**
+**Plot part 1 of 5 · ~0:56 to ~19:07**
 
 > **Backstory: Adria:** Adria: Adria, the Orici: a human genetically engineered by the Ori, born to Vala Mal Doran, carrying the Ori's knowledge and power in mortal form.
 
@@ -4074,9 +4074,9 @@ The dragon attacks by breathing fire but Adria (Morena Baccarin) extends her per
 
 Mitchell decides that since the prior attempt to fire on the dragon failed, that perhaps a different method of attack would be more successful. He reasons that "bullets don't bounce off Holograms" and decides to use C-4, believing the dragon to be solid matter. They take cover in the tree line while preparing the attack, but Dr. Daniel Jackson (Michael Shanks) states that they have to defeat the Dragon as it is the final task, and that speaking the Dragon's true name will destroy it. Vala Mal Doran (Claudia Black) suggests it might be Darrell the Dragon, while Teal'c (Christopher Judge) suggests Puff. Ba'al (Cliff Simon) had previously stated that he knew the name of the guardian, but admits that this was a lie. Mitchell, having prepared the C-4, plans to run into the clearing and lure the dragon to the ground, giving him the opportunity to use the C-4 against the dragon's vulnerable underbelly. He prepares to run into the clearing, but is restrained by Teal'c, who silently convinces Mitchell that he should be the one to act as the bait. The plan is initially a success; the Dragon lands and Teal'c throws the C-4 into the dragon's mouth. Lt. Colonel Samantha Carter (Amanda Tapping) hits the detonator and a faint light is seen in and around the dragon's mouth but to the dismay of the team the dragon is unaffected, and proceeds to chase Teal'c.
 
-> **Reference** [~2:51, estimate] Guessing the dragon's name, Teal'c (Christopher Judge) suggests, "Puff." Points at **Puff, the Magic Dragon** by Peter Yarrow and Leonard Lipton (1963). Puff, the Magic Dragon is the folk song about a boy and his dragon friend, made famous by Peter, Paul and Mary. Teal'c offers the name while the team guesses at the guardian's true name.
+> **Reference** [~6:45, subtitle time] Guessing the dragon's name, Teal'c (Christopher Judge) suggests, "Puff." Points at **Puff, the Magic Dragon** by Peter Yarrow and Leonard Lipton (1963). Puff, the Magic Dragon is the folk song about a boy and his dragon friend, made famous by Peter, Paul and Mary. Teal'c offers the name while the team guesses at the guardian's true name.
 
-> **Reference** [~2:51, estimate] Guessing the dragon's name, Vala Mal Doran (Claudia Black) suggests, "Darrell the Dragon." Points at **Captain & Tennille** by Daryl Dragon and Toni Tennille (1975). Captain and Tennille were the husband and wife pop duo of Daryl Dragon, who performed as the Captain, and Toni Tennille. Vala's suggestion of Darrell the Dragon plays on the name of the duo's dragon named captain.
+> **Reference** [~6:45, subtitle time] Guessing the dragon's name, Vala Mal Doran (Claudia Black) suggests, "Darrell the Dragon." Points at **Captain & Tennille** by Daryl Dragon and Toni Tennille (1975). Captain and Tennille were the husband and wife pop duo of Daryl Dragon, who performed as the Captain, and Toni Tennille. Vala's suggestion of Darrell the Dragon plays on the name of the duo's dragon named captain.
 
 > **The Crisis** Mitchell decides that since the prior attempt to fire on the dragon failed, that perhaps a different method of attack would be more successful.
 
@@ -4084,7 +4084,7 @@ As Teal'c begins to run back, Daniel reasons that the guardian referenced in the
 
 The group returns to the mountain and surround the Sangraal. Daniel reaches for it, and they are transported to another chamber. However, they discover that Adria was not transported with them. Daniel and Carter assume it was a failsafe to stop the wrong people coming, to which Mitchell complains that Ba'al remains with them. Upon inspection of the cave they find a frozen body with an inscription: "Here lies Myrddin, archmage of the round". Daniel announces that the tests weren't designed to protect the Sangraal, they were designed to protect Merlin (Matthew Walker), who is in a stasis pod similar to the device in which Colonel Jack O'Neill (Richard Dean Anderson) was frozen in Antarctica. Morgan would have had to destroy the Sangraal that Merlin had created, or risk the wrath of the Others, so she did, but preserved Merlin in the hope that he would be able to reconstruct it. Vala looking around the cave a bit more, comments to the team about a fixture on the wall, Daniel quickly tells Vala to watch out as the Ancient Repository of knowledge tries to grab Vala, she successfully evades.
 
-**Plot part 2 of 5 · Estimate ~18:36 to ~32:00**
+**Plot part 2 of 5 · ~19:07 to ~28:32**
 
 Merlin (Matthew Walker) is released from stasis, and mistakes the party for some of the Knights of the Round Table. Ba'al (Cliff Simon) begins to complain and Merlin literally silences him with a wave of his hand. Daniel explains that they are not the Knights and also the current situation with them and the Ori (Steve Archer). Vala (Claudia Black) and Daniel remain with Merlin while the rest scout the area. They discover that they have changed locales and now find themselves in a desert environment not the verdant environment they were in prior. Teal'c (Christopher Judge) remains outside while the others head back in to tell Vala and Daniel the news.
 
@@ -4094,7 +4094,7 @@ Merlin agrees to help build a new Sangraal, but asks one thing in return: that t
 
 Hours later, Merlin is weakening with the stress of building the device, and insists he rest. Daniel tells him to take all the time he needs, but reminds him of what is at stake. Merlin muses to himself that he is too old and that there is not enough time. He says "Good luck, Dr. Jackson (Michael Shanks)." to Daniel and faces the Repository of the Ancients once more. A blinding white light comes from the device, and Merlin is thrown back to the ground dead. Ba'al gets his voice back and says, "Merlin's little trick with my voice cords expired when he did."" Teal'c replies that it's "yet another reason to mourn his passing.".
 
-**Plot part 3 of 5 · Estimate ~32:00 to ~45:22**
+**Plot part 3 of 5 · ~28:32 to ~36:41**
 
 Shocked at what has just happened, Daniel (Michael Shanks) wonders about Merlin's final words, but realizes that Merlin (Matthew Walker) must have uploaded his knowledge into the Repository of the Ancients. Although O'Neill’s (Richard Dean Anderson) previous encounters with the device had proved almost fatal and required intervention by the Asgard to save his life, Daniel speculates that Merlin had used the Repository to store only a limited amount of information, so as to not overwhelm the human brain. He faces the Repository of the Ancients, which downloads Merlin's knowledge into Daniel. Vala contacts Mitchell (Ben Browder) and tells him to come back quickly; he tells the others to remain outside working. Mitchell, upon returning sees Daniel lying unconscious with Vala (Claudia Black) holding him. After a while Daniel regains consciousness, holding his head in his hands. Mitchell asks if he is alright and Daniel replies as if he is Merlin, stating that Mitchell really is similar to Perceval. Mitchell and Vala realize that the Ancient knowledge is overwhelming Daniel. sees Daniel holding his head in his hands and saying that he will continue to build the device. Another shift occurs, leaving Merlin's body behind. The team outside confirms that they are now on a jungle planet, pleasing Ba'al (Cliff Simon) who did not enjoy working in the cold.
 
@@ -4104,7 +4104,7 @@ Daniel, moving at a much greater speed that Merlin was able to, completes the fi
 
 Carter (Amanda Tapping) and Ba'al are disagreeing about how to use the DHD to leave the planet. Carter reasons that, since they can't find a dialing program in the DHD, it must be stored in the obelisk that is next to the gate. Ba'al dismisses the idea as ridiculous because Carter is a human and, worse still, a woman.
 
-**Plot part 4 of 5 · Estimate ~45:22 to ~57:22**
+**Plot part 4 of 5 · ~36:41 to ~40:36**
 
 Mitchell (Ben Browder) and Vala (Claudia Black) realize that the Ancient knowledge is overwhelming Daniel (Michael Shanks). Vala begins to worry about Daniel's safety, and challenges Mitchell to tell Daniel not to continue. Mitchell reminds her about the time she flew into the Supergate and tells her that, "Now you know the hard part about being part of this team is not risking your own life, it's watching your friends take chances with theirs. Congratulations. Now you really are one of us.".
 
@@ -4112,13 +4112,13 @@ Daniel completes stage 2 of the Sangraal and again steps away from the repositor
 
 Carter (Amanda Tapping), struggling with the piece she believes is a way to activate the gate and leave the planet, reluctantly asks Ba'al (Cliff Simon) for help with it. With a smiling look, Ba'al asks why he should help her; Carter punches Ba'al, knocking him to the ground, and advises him that if he refuses to help, then he's no longer worth keeping around. His life now in the balance, Ba'al becomes cooperative. They are able to disable the safeguard preventing them from dialing out, but before they can act, an incoming wormhole registers. Carter informs Mitchell, and he and Vala head outside, while Daniel continues to rest. Adria's (Morena Baccarin) guards come through the gate and the team open fire. Mitchell and Vala arrive for support; Ba'al is shot.
 
-> **Major event** [~49:25, estimate] Final appearance: Ba'al (14 episodes across the series).
+> **Major event** [~40:36, estimate] Final appearance: Ba'al (14 episodes across the series).
 
-> **Major line** [~49:25, estimate] **Samantha Carter (Amanda Tapping):** "You know, if you're not going to help then you're really not much use to us. And if you're not much use to us then there's really no point in keeping you alive any longer. wouldn't you agree?"
+> **Major line** [~40:36, estimate] **Samantha Carter (Amanda Tapping):** "You know, if you're not going to help then you're really not much use to us. And if you're not much use to us then there's really no point in keeping you alive any longer. wouldn't you agree?"
 
 Adria arrives in the cave, finding the incomplete Sangraal and proclaiming her victory to Daniel. Daniel uses his new powers to create a lightning storm, as Oma Desala (Mel Harris) did on Kheb ("Maternal Instinct"), which kills the Ori (Steve Archer) guards. The team turns to see Daniel flung from the mouth of the cave, with Adria standing triumphantly above. Carter dials out and the team are ready to leave, but Adria uses her power to fire a stream of energy at the team. Daniel uses his powers and creates a force field to protect his friends who head to the gate. Carter tells Daniel to follow her, "We aren't leaving without you!!" to which he replies "I'll be right behind you!". Mitchell walks through, and Adria overwhelms Daniel, who collapses.
 
-**Plot part 5 of 5 · Estimate ~57:22 to ~60:00**
+**Plot part 5 of 5 · ~40:36 to ~42:44**
 
 Back at Stargate Command, Vala (Claudia Black) is looking for a way to go back and rescue Daniel (Michael Shanks), but the team is unable to determine the address from which they dialed in. Vala, frustrated, comments that Adria (Morena Baccarin) didn't have any trouble.
 
@@ -4188,11 +4188,11 @@ The only alien language spoken is Ancient: Daniel dismisses the dragon by speaki
 
 ### References and allusions
 
-- **Reference** [~2:51, estimate] Guessing the dragon's name, Teal'c (Christopher Judge) suggests, "Puff." Points at **Puff, the Magic Dragon** by Peter Yarrow and Leonard Lipton (1963) (music reference).
+- **Reference** [~6:45, subtitle time] Guessing the dragon's name, Teal'c (Christopher Judge) suggests, "Puff." Points at **Puff, the Magic Dragon** by Peter Yarrow and Leonard Lipton (1963) (music reference).
   Puff, the Magic Dragon is the folk song about a boy and his dragon friend, made famous by Peter, Paul and Mary. Teal'c offers the name while the team guesses at the guardian's true name.
   Source: Stargate Wiki episode page, Notes
 
-- **Reference** [~2:51, estimate] Guessing the dragon's name, Vala Mal Doran (Claudia Black) suggests, "Darrell the Dragon." Points at **Captain & Tennille** by Daryl Dragon and Toni Tennille (1975) (name drop).
+- **Reference** [~6:45, subtitle time] Guessing the dragon's name, Vala Mal Doran (Claudia Black) suggests, "Darrell the Dragon." Points at **Captain & Tennille** by Daryl Dragon and Toni Tennille (1975) (name drop).
   Captain and Tennille were the husband and wife pop duo of Daryl Dragon, who performed as the Captain, and Toni Tennille. Vala's suggestion of Darrell the Dragon plays on the name of the duo's dragon named captain.
   Source: Stargate Wiki episode page, Notes
 
@@ -4374,11 +4374,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Line_in_the_Sand/Transcript) at the Stargate Wiki.
 
-**Part 1 of 5: A Discovery · Estimate ~0:00 to ~14:11**
+**Part 1 of 5: A Discovery · ~1:44 to ~8:45**
 
 - **SG-1:** (sans Dr. Daniel Jackson (Michael Shanks)) return from a test run of a new device using Merlin's Arthur's Mantle to shift a person into a hidden dimension. In a debriefing the team learns that the planet **P9C-882** (Tiffany Lyndall-Knight) (World visited in S10E12 "Line in the Sand") has recently been visited by a Prior (Greg Anderson), and that he is returning soon.
 
@@ -4406,7 +4406,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Line_in_the_S
 
 - **Mitchell:** instructs Matar on firing a FN P90 Personal Defense Weapon, which Mitchell says is like a simple point and pull method. Many other villagers see the demonstration and decide to help.
 
-**Part 2 of 5: SG-1 defends the city with a barricade; · Estimate ~14:11 to ~18:42**
+**Part 2 of 5: SG-1 defends the city with a barricade; · ~8:45 to ~13:56**
 
 - **SG-1:** defends the city with a barricade; both sides take casualties. An Ori (Sean Tyson) general tells his men to flank the enemy. Mitchell (Ben Browder) notices and heads off to intercept them.
 
@@ -4416,7 +4416,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Line_in_the_S
 
 - **The battle outside:** has taken a turn for the worse, as most of the **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) weapons are now out of ammunition and their ten-second training did not include lessons in reloading their weapons. The villagers and Vala (Claudia Black) surrender.
 
-**Part 3 of 5: Captured · Estimate ~18:42 to ~30:48**
+**Part 3 of 5: Captured · ~13:56 to ~21:03**
 
 - **Mitchell:** asks Carter (Amanda Tapping) to help him with the generators. Carter, who is in a massive amount of pain, asks how many generators are working, and Mitchell (Ben Browder) replies "only one".
 
@@ -4442,7 +4442,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Line_in_the_S
 
 - **Carter:** awakes in a groggy state, and Mitchell says he's "been thinking, yes I know it’s a dangerous thing" about placing C-4 around the village as a distraction so that he can get Carter out. Carter persists that he can't save her due to her injuries and state, and he can also not leave the device as it would fall into enemy hands.
 
-**Part 4 of 5: On the ship · Estimate ~30:48 to ~50:25**
+**Part 4 of 5: On the ship · ~21:03 to ~37:57**
 
 - On the ship, Vala (Claudia Black) is joined by Tomin (Tim Guinee), who thinks he can convert her to Origin. He claims to have no feelings for her at all and that it is only the standing orders of the Orici that Vala not be harmed that stop him from burning her himself.
 
@@ -4480,9 +4480,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Line_in_the_S
 
 - **Following Carter's instructions he:** tries to interface the Ori crystal with the Ancient technology, then brings her laptop to Carter who, though in great pain, forces herself to try and make the device work.
 
-> **Major line** [~39:44, estimate] **Cameron Mitchell (Ben Browder):** "Listen up, folks. We're gonna try a little disappearing act here. Please remember to keep your arms and legs inside the village at all times until we come to a complete and final stop. Blank stares work, too."
+> **Major line** [~35:54, subtitle time] **Cameron Mitchell (Ben Browder):** "Listen up, folks. We're gonna try a little disappearing act here. Please remember to keep your arms and legs inside the village at all times until we come to a complete and final stop. Blank stares work, too."
 
-**Part 5 of 5: Under Attack · Estimate ~50:25 to ~60:00**
+**Part 5 of 5: Under Attack · ~37:57 to ~42:45**
 
 - **Tomin:** goes to the Prior (Greg Anderson) and questions him about proceeding with this course of action as the villagers have pledged their loyalty and will follow the teaching of Origin. He passionately believes that the Ori (Sean Tyson) would never want a village of innocents destroyed and indeed that his oath is to protect such followers of the Ori.
 
@@ -4506,7 +4506,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Line_in_the_S
 
 ### Original plot text
 
-**Plot part 1 of 5 · Estimate ~0:00 to ~14:11**
+**Plot part 1 of 5 · ~1:44 to ~8:45**
 
 > **Backstory: Samantha Carter:** Samantha Carter: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
 
@@ -4515,7 +4515,7 @@ SG-1 (sans Dr. Daniel Jackson (Michael Shanks)) return from a test run of a new 
 
 Upon arriving on the planet, SG-1 is greeted by the villager's leader Thilana (Aisha Hinds), a strong and principled young leader. She and Matar (Aaron Craven), her right-hand man, are extremely grateful for SG-1's assistance. Carter hooks up three Naquadah generators for a test run. After a phase shift distortion the village cloaks. In a blinding flash of light witnessed by SG-3 guarding the gate the village vanishes. Believing their job done, SG-3 dials home.
 
-> **This comes back** [~4:31, estimate] This comes back: watch for Lt. Colonel Cameron Mitchell (Ben Browder) referring back to this mission in Unending (S10E20). (S10E20: Unending)
+> **This comes back** [~3:59, subtitle time] This comes back: watch for Lt. Colonel Cameron Mitchell (Ben Browder) referring back to this mission in Unending (S10E20). (S10E20: Unending)
 
 Night falls and the villagers are celebrating with a feast. Thilana and the villagers thank the team for their good deeds. Unfortunately, a few seconds after another phase shift happens, decloaking the village. Carter reasons something is wrong with the generators and leaves to solve the problem. Back at the generator Carter tells the team that she built in a failsafe which, when the power supply is disrupted or fluctuates, causes the generators to shut down. She now has to find a way to feed the power more evenly but is not sure if she can do it on time.
 
@@ -4527,7 +4527,7 @@ Night falls and the villagers are celebrating with a feast. Thilana and the vill
 
 Day breaks, and Lt. Colonel Cameron Mitchell (Ben Browder) checks up on Carter who has been working all night. That moment Teal'c (Christopher Judge) reports in to warn of incoming ships approaching the city. Teal'c sees the ships depositing Transportation rings on the surface. He stays to stall the invaders from reaching the city. Matar now has doubts about SG-1's plan and tells Thilana to accept the teaching of the Ori (Sean Tyson). Thilana is resolute; she and her people were formerly slaves of the Goa'uld, and she will not be enslaved to false gods once again. Mitchell instructs Matar on firing a FN P90 Personal Defense Weapon, which Mitchell says is like a simple point and pull method. Many other villagers see the demonstration and decide to help.
 
-**Plot part 2 of 5 · Estimate ~14:11 to ~18:42**
+**Plot part 2 of 5 · ~8:45 to ~13:56**
 
 SG-1 defends the city with a barricade; both sides take casualties. An Ori (Sean Tyson) general tells his men to flank the enemy. Mitchell (Ben Browder) notices and heads off to intercept them.
 
@@ -4537,7 +4537,7 @@ Despite that, Carter sustains a severe wound from the Ori's staff weapon. The sh
 
 The battle outside has taken a turn for the worse, as most of the Earth weapons are now out of ammunition and their ten-second training did not include lessons in reloading their weapons. The villagers and Vala (Claudia Black) surrender.
 
-**Plot part 3 of 5 · Estimate ~18:42 to ~30:48**
+**Plot part 3 of 5 · ~13:56 to ~21:03**
 
 Mitchell (Ben Browder) asks Carter (Amanda Tapping) to help him with the generators. Carter, who is in a massive amount of pain, asks how many generators are working, and Mitchell replies "only one". Carter tells him to bypass the other two and just hook up the one that works and press the macro on the laptop, and then Carter passes out. An Ori (Sean Tyson) guard outside catches a glimpse of movement in the building and walks forward to investigate. Despite many different items showing up on the Laptop, Mitchell finds the macro and activates it. From the guard's perspective the building vanishes in front of him. He runs back and inquires the captured villagers about the building. Vala (Claudia Black) responds saying "perhaps it was the will of the gods.".
 
@@ -4549,7 +4549,7 @@ Back in the house, Carter wakes to Mitchell stitching her wound. In the corner o
 
 Teal'c (Christopher Judge) in hooded attire reappears in the village and finds Thilana (Aisha Hinds) attending to the wounded. She questions Teal'c about the rest of his team, but he was about to ask her the same question. Matar (Aaron Craven), seeing what the Ori have done, asks Thilana to accept the Ori and their teaching. She doesn't and still believes there is a way to win. Carter awakes in a groggy state, and Mitchell says he's "been thinking, yes I know it’s a dangerous thing" about placing C-4 around the village as a distraction so that he can get Carter out. Carter persists that he can't save her due to her injuries and state, and he can also not leave the device as it would fall into enemy hands.
 
-**Plot part 4 of 5 · Estimate ~30:48 to ~50:25**
+**Plot part 4 of 5 · ~21:03 to ~37:57**
 
 On the ship, Vala (Claudia Black) is joined by Tomin (Tim Guinee), who thinks he can convert her to Origin. He claims to have no feelings for her at all and that it is only the standing orders of the Orici that Vala not be harmed that stop him from burning her himself. In the middle of his reciting the book of Origin, Vala asks where in the book is the murdering of innocent lives preached. Tomin continues, and an argument between the two ensues. Vala, upon saying "the Ori (Sean Tyson) are not Gods" is slapped by Tomin, who leaves the room in a rage.
 
@@ -4557,11 +4557,11 @@ Meanwhile, back on the planet, Ori guards enter Teal'c's location and begin to q
 
 Carter (Amanda Tapping) wakes up again and has a talk with Mitchell (Ben Browder) about how she has spent "the last 10 years of science to take down and tell people about false gods". In her current condition, she believes her time is up and wonders if there is a God and if she believes in one. Mitchell reaffirms that whatever she believes in, she will survive. Outside, the Prior asks Teal'c about the vanishing building. Teal'c, typically, doesn't respond, and is assaulted by the Prior's power until he collapses. Mitchell now sees the Prior walk towards the area where the building vanished. The Prior stops in the same room as Mitchell and Carter are in and attempts to use his power to find them. A blinding light appears from the Priors staff but he can't find them. Mitchell smirks at how the Prior is now confused since his powers are not working. The Prior then threatens to destroy the village if they don't reveal themselves. When they do not answer, the Prior leaves.
 
-> **Major line** [~39:44, estimate] **Cameron Mitchell (Ben Browder):** "Listen up, folks. We're gonna try a little disappearing act here. Please remember to keep your arms and legs inside the village at all times until we come to a complete and final stop. Blank stares work, too."
+> **Major line** [~35:54, subtitle time] **Cameron Mitchell (Ben Browder):** "Listen up, folks. We're gonna try a little disappearing act here. Please remember to keep your arms and legs inside the village at all times until we come to a complete and final stop. Blank stares work, too."
 
 Thilana sees the Ori guards fleeing the city and Teal'c awakens. Matar bursts in with a few other villagers and proclaims that Teal'c must be sacrificed so that they can be seen as followers and be spared. Thilana says that "any god that wants a sacrifice is not a god". Matar, now nervous, hears Thilana and hands over his weapon. Meanwhile, Carter informs Mitchell that the original crystals had been replaced with Naquadah generators, of which two out of the three are disabled. The Ori staff weapons however are powered by a power crystal of Ori design, similar enough to Merlin's Ancient based device to be compatible and retaining enough energy to hide the village for at least a short time. Following Carter's instructions he tries to interface the Ori crystal with the Ancient technology, then brings her laptop to Carter who, though in great pain, forces herself to try and make the device work.
 
-**Plot part 5 of 5 · Estimate ~50:25 to ~60:00**
+**Plot part 5 of 5 · ~37:57 to ~42:45**
 
 Tomin (Tim Guinee) goes to the Prior (Greg Anderson) and questions him about proceeding with this course of action as the villagers have pledged their loyalty and will follow the teaching of Origin. He passionately believes that the Ori (Sean Tyson) would never want a village of innocents destroyed and indeed that his oath is to protect such followers of the Ori. It makes no difference to the Prior who dogmatically and blindly defends his actions. Telling him to witness the power of the Ori, he opens fire with the ships weapons and blasts the village from orbit, after which the ship prepares to depart.
 
@@ -4646,7 +4646,7 @@ No Goa'uld is spoken in this episode.
   The Simpsons is the animated sitcom created by Matt Groening. D'oh is the signature catchphrase of Homer Simpson, and the wiki notes the show is a favourite of Major General Jack O'Neill (Richard Dean Anderson), whose favourite pastime, fishing, is also Carter's laptop password in this episode.
   Source: Stargate Wiki episode page, Note
 
-- **This comes back** [~4:31, estimate] This comes back: watch for Lt. Colonel Cameron Mitchell (Ben Browder) referring back to this mission in Unending (S10E20). (S10E20: Unending)
+- **This comes back** [~3:59, subtitle time] This comes back: watch for Lt. Colonel Cameron Mitchell (Ben Browder) referring back to this mission in Unending (S10E20). (S10E20: Unending)
   Source: Stargate Wiki Unending episode page, Notes
 
 ### Production and details
@@ -4804,11 +4804,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Road_Not_Taken/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: Loss · Estimate ~0:00 to ~17:21**
+**Part 1 of 4: Loss · ~0:52 to ~9:59**
 
 - Lt. Colonel **Samantha Carter** (Amanda Tapping) (astrophysicist and Air Force officer) is experimenting with Merlin's Arthur's Mantle in one of Stargate Command's isolation rooms in hopes of creating a larger phase-shifted field. Lt. Colonel **Cameron Mitchell** (Ben Browder) enters and informs her that a recent sighting of the MIA Dr. Daniel Jackson (Michael Shanks) was a false alarm.
 
@@ -4840,9 +4840,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Road_Not_
 
 - They need Carter's help to finish Major Carter's work in order to power the Chair.
 
-> **Major line** [~0:00, estimate] **Samantha Carter (Amanda Tapping):** "Okay. What about Colonel Mitchell? Cameron Mitchell."
+> **Major line** [~0:52, subtitle time] **Samantha Carter (Amanda Tapping):** "Okay. What about Colonel Mitchell? Cameron Mitchell."
 
-**Part 2 of 4: A Wedding · Estimate ~17:21 to ~32:00**
+**Part 2 of 4: A Wedding · ~9:59 to ~23:27**
 
 - **Carter:** also discovers that the Carter (Amanda Tapping) of the other universe used to be married to Dr. Rodney McKay (David Hewlett), who is a dot com millionaire. **Vala Mal Doran** (Claudia Black) (con artist) is imprisoned at Area 51.
 
@@ -4870,7 +4870,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Road_Not_
 
 - **Carter:** learns the President instituted martial law and is disliked by many people.
 
-**Part 3 of 4: Back at the SGC · Estimate ~32:00 to ~48:52**
+**Part 3 of 4: Back at the SGC · ~23:27 to ~38:20**
 
 **Later**
 
@@ -4896,7 +4896,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Road_Not_
 
 - **Charlie:** orders the broadcaster to cut the transmission, and mention of her appearance is censored in print.
 
-**Part 4 of 4: Afterwards · Estimate ~48:52 to ~60:00**
+**Part 4 of 4: Afterwards · ~38:20 to ~42:51**
 
 - Afterwards, Carter (Amanda Tapping) is attacked and rendered unconscious by Secret (Mike Desabrais) Service Agents. She awakens on Air Force One with Landry.
 
@@ -4914,11 +4914,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Road_Not_
 
 - **The others embarrassingly:** say that, thinking she was stuck while phased, they had been taking turns keeping her company, talking with what turned out to be an empty room, for hours at a time. Vala gives her a hug.
 
-> **Major event** [~55:55, estimate] Final appearance: P4X-650 (8 episodes across the series).
+> **Major event** [~40:54, estimate] Final appearance: P4X-650 (8 episodes across the series).
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~17:21**
+**Plot part 1 of 4 · ~0:52 to ~9:59**
 
 > **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
 
@@ -4931,9 +4931,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Road_Not_
 
 Lt. Colonel Samantha Carter (Amanda Tapping) is experimenting with Merlin's Arthur's Mantle in one of Stargate Command's isolation rooms in hopes of creating a larger phase-shifted field. Lt. Colonel Cameron Mitchell (Ben Browder) enters and informs her that a recent sighting of the MIA Dr. Daniel Jackson (Michael Shanks) was a false alarm. Mitchell asks her to go to lunch with Teal'c (Christopher Judge) and himself so they can discuss the mission report. Carter wants to run one more test, and tells Mitchell that he can watch from the observation room.
 
-> **Major line** [~0:00, estimate] **Samantha Carter (Amanda Tapping):** "Okay. What about Colonel Mitchell? Cameron Mitchell."
+> **Major line** [~0:52, subtitle time] **Samantha Carter (Amanda Tapping):** "Okay. What about Colonel Mitchell? Cameron Mitchell."
 
-> **This comes back** [~0:00, estimate] This comes back: watch for Major General Henry Landry (Beau Bridges) referring back to the events of this episode in Bad Guys (S10E16). (S10E16: Bad Guys)
+> **This comes back** [~0:52, subtitle time] This comes back: watch for Major General Henry Landry (Beau Bridges) referring back to the events of this episode in Bad Guys (S10E16). (S10E16: Bad Guys)
 
 Carter activates the device and phases. While phase-shifted, she hears a strange sound. The device emits a strange glow which quickly encompasses the phase-shifted isolation room. As the glow subsides Carter reappears to the sound of blaring sirens. Mitchell is not in the observation room, which now looks a bit different, and there are signs of an explosion on the floor. Carter lowers the force field as Dr. Bill Lee (Bill Dow) enters. He asks "Major Carter" if she is all right. Carter is further puzzled when Major Evan Lorne (Kavan Smith) enters the room. Upon asking him why he is here and not on Atlantis, he says he has no idea what she's talking about, and mentions that he is the "leader of SG-1."
 
@@ -4943,7 +4943,7 @@ In the universe Carter is now in, when Anubis (David Palffy) attacked Earth thre
 
 > **The Crisis** In the universe Carter is now in, when Anubis attacked Earth three years earlier, the President of the United States was forced to reveal the existence of the Stargate Program to the world.
 
-**Plot part 2 of 4 · Estimate ~17:21 to ~32:00**
+**Plot part 2 of 4 · ~9:59 to ~23:27**
 
 Carter (Amanda Tapping) also discovers that the Carter of the other universe used to be married to Dr. Rodney McKay (David Hewlett), who is a dot com millionaire. Vala Mal Doran (Claudia Black) is imprisoned at Area 51. Atlantis has never been discovered. Daniel is missing still, and Lorne doesn't know where "former 302 pilot" Lt. Colonel Cameron Mitchell (Ben Browder) is. Also in this reality, the Tau'ri have cut ties with the Jaffa and other allies, and become isolationist.
 
@@ -4953,7 +4953,7 @@ After a few days of feverishly working on Earth's defense, the Ori ships appear.
 
 Shortly thereafter, Carter attends a celebratory party given by the President. But it is interrupted by a protester chanting “No security without freedom.” Security guards armed with a Rod of Anguish neutralize him. Landry and Carter are beamed onto Prometheus, which the president has commandeered as "Air Force One". Carter learns the President instituted martial law and is disliked by many people.
 
-**Plot part 3 of 4 · Estimate ~32:00 to ~48:52**
+**Plot part 3 of 4 · ~23:27 to ~38:20**
 
 Later, at the SGC, Carter (Amanda Tapping) watches the news and sees an F-302 fighter-interceptor bombing an Irish village. Hammond (Don S. Davis) asserts that they were bombing terrorists. Angry, Carter accuses him of using the 302's against political enemies. Hammond replies that the “threat is still out there” to which Carter replies “that’s the problem; it always will be”.
 
@@ -4963,7 +4963,7 @@ Lee (Bill Dow) finds the device she described, in the same cave in Glastonbury t
 
 Carter visits Mitchell (Ben Browder), now in a wheelchair and living in a dilapidated building; he is a depressed, bitter alcoholic and his apartment is strewn with garbage. After the dogfight over Antarctica, the wounded Mitchell was used as a tool to boost national morale. When he became troubled by the policies of the government and would no longer play along with their propaganda, they punished him by dropping him, and, no longer with access to good medical care, his condition worsened. He warns Carter about the price of non-compliance with the government. Carter spots a black car with tinted windows on the street outside Mitchell's building. She calls Landry's chief of staff, Charlie, and tells him she'll play ball. Landry arranges for Carter to deliver a live televised interview. During her speech, Carter states that as Presidential advisor she will push for the restoration of civil liberties. Charlie orders the broadcaster to cut the transmission, and mention of her appearance is censored in print.
 
-**Plot part 4 of 4 · Estimate ~48:52 to ~60:00**
+**Plot part 4 of 4 · ~38:20 to ~42:51**
 
 Afterwards, Carter (Amanda Tapping) is attacked and rendered unconscious by Secret (Mike Desabrais) Service Agents. She awakens on Air Force One with Landry. In a talk with her he says that public relations and the phase technology are important, that her world still has freedom and the Stargate program is one of the greatest secrets that the government has ever known. She then talks about General Hank Landry (Beau Bridges) and how he would not allow the rest of the galaxy to fall to the Ori.
 
@@ -4971,7 +4971,7 @@ Carter returns to the SGC to discover that McKay (David Hewlett) is now working 
 
 Back in Carter's world, Dr. Bill Lee (Bill Dow) uses a sound device to scan the isolation room. Carter suddenly reappears behind him in a flash of light and goes unnoticed until she says his name. Back in her lab, Carter talks with Vala (Claudia Black), Teal’c and Mitchell (Ben Browder). She has been gone for two weeks and no information about Daniel has surfaced. The others embarrassingly say that, thinking she was stuck while phased, they had been taking turns keeping her company, talking with what turned out to be an empty room, for hours at a time. Vala gives her a hug.
 
-> **Major event** [~55:55, estimate] Final appearance: P4X-650 (8 episodes across the series).
+> **Major event** [~40:54, estimate] Final appearance: P4X-650 (8 episodes across the series).
 
 ### Characters
 
@@ -5048,7 +5048,7 @@ No Goa'uld is spoken in this episode.
   The Road Not Taken is Robert Frost's poem about a traveller choosing between two roads in a wood, and reflecting on the choice. The wiki notes this episode is one of two in the Stargate canon named for a Frost poem, the other being the Stargate: Atlantis episode Before I Sleep, and that the title also alludes to the road the writers did not take in the original Lost City, Part 2 script, where the Stargate program was made public.
   Source: Stargate Wiki episode page, Notes
 
-- **This comes back** [~0:00, estimate] This comes back: watch for Major General Henry Landry (Beau Bridges) referring back to the events of this episode in Bad Guys (S10E16). (S10E16: Bad Guys)
+- **This comes back** [~0:52, subtitle time] This comes back: watch for Major General Henry Landry (Beau Bridges) referring back to the events of this episode in Bad Guys (S10E16). (S10E16: Bad Guys)
   Source: Stargate Wiki Bad Guys episode page, Notes
 
 ### Production and details
@@ -5240,11 +5240,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Shroud/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: Captured · Estimate ~0:00 to ~17:57**
+**Part 1 of 4: Captured · ~1:01 to ~17:24**
 
 - **SG-1:** discovers a planet recently visited by an **Ori** (Ascended beings, kin to the Ancients, who demand worship from mortals to feed their power) Prior. They learn from Tevaris (Christopher Gaze), the leader of the village, that this Prior, oddly, made no threats whatsoever and spoke only of the merits of Origin.
 
@@ -5270,11 +5270,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Shroud/Tr
 
 - Lt. Colonel **Samantha Carter** (Amanda Tapping) (astrophysicist and Air Force officer) reminds him the Supergate is currently being blocked by the black hole in the Pegasus Galaxy. Daniel explains that, in order for the plan to succeed, the gate connection must be broken, albeit with the assistance of SG-1.
 
-> **Major line** [~8:12, estimate] **Daniel Jackson (Michael Shanks):** "Jack, I wish I had proof. I wish I had a way to convince you, but I don't. Now, this is the only choice I had, and I took it. It's a good plan, it-it-it just happens to hinge on you guys believing in me, having a little faith... now, I thought you of all people might!!"
+> **Major line** [~5:45, estimate] **Daniel Jackson (Michael Shanks):** "Jack, I wish I had proof. I wish I had a way to convince you, but I don't. Now, this is the only choice I had, and I took it. It's a good plan, it-it-it just happens to hinge on you guys believing in me, having a little faith... now, I thought you of all people might!!"
 
-> **Major line** [~11:34, estimate] **Daniel Jackson (Michael Shanks):** "Yes it can. A Mark IX beamed directly behind the gate in the Pegasus galaxy will destroy that gate, the wormhole connection will be broken."
+> **Major line** [~5:45, estimate] **Daniel Jackson (Michael Shanks):** "Yes it can. A Mark IX beamed directly behind the gate in the Pegasus galaxy will destroy that gate, the wormhole connection will be broken."
 
-**Part 2 of 4: Major General Jack O'Neill · Estimate ~17:57 to ~31:46**
+**Part 2 of 4: Major General Jack O'Neill · ~17:24 to ~26:40**
 
 - Major General **Jack O'Neill** (Richard Dean Anderson), at Stargate Command, is briefed by the team before boarding the Odyssey. O'Neill and Daniel delve into a heated discussion about their personal lives.
 
@@ -5290,9 +5290,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Shroud/Tr
 
 - **Teal'c:** believes Jackson (Michael Shanks) is telling the truth, but the International Oversight Advisory has vetoed the plan even after the team and O'Neill modify it so they can complete it themselves with the intel Daniel gives them. Worse of all, Richard Woolsey (Robert Picardo) hesitantly informs them that Jackson's life is to be terminated immediately but the team convinces him to freeze Daniel in a stasis pod instead.
 
-> **Major event** [~24:07, estimate] Final appearance: Ancients (32 episodes across the series).
+> **Major event** [~17:58, subtitle time] Final appearance: Ancients (32 episodes across the series).
 
-**Part 3 of 4: Vala informs Daniel about Woolsey's intentions · Estimate ~31:46 to ~43:38**
+**Part 3 of 4: Vala informs Daniel about Woolsey's intentions · ~26:40 to ~36:15**
 
 - **Vala:** informs Daniel about Woolsey's intentions, which Jackson (Michael Shanks) had feared after the Khalek incident. Woolsey (Robert Picardo) visits Daniel to tell him that with Merlin's knowledge in his mind he is to be frozen in stasis, beamed straight into the Ancient pod in Antarctica.
 
@@ -5310,7 +5310,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Shroud/Tr
 
 - After exiting from hyperspace, SG-1 finds an Ori ship blocking their path to the Supergate. Ori guards appear behind Vala and Mitchell (Ben Browder) with weapons drawn. Mitchell carefully questions Carter on his radio. He thought she locked off the level. Carter replies with "Me too” as Adria (Morena Baccarin) stands before her.
 
-**Part 4 of 4: In the Infirmary · Estimate ~43:38 to ~60:00**
+**Part 4 of 4: In the Infirmary · ~36:15 to ~42:38**
 
 - The Odyssey exits hyperspace and immediately cloaks. O’Neill comments that the Ori ships can see them, but Jackson (Michael Shanks) tells him he activated the cloak.
 
@@ -5338,11 +5338,11 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/The_Shroud/Tr
 
 - **Mitchell:** states that though they may have made things worse right now, in the long run it may be their only chance to win the war if the Ori were in fact destroyed.
 
-> **Major event** [~56:03, estimate] Final appearance: Jack O'Neill (166 episodes across the series).
+> **Major event** [~42:33, subtitle time] Final appearance: Jack O'Neill (166 episodes across the series).
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~17:57**
+**Plot part 1 of 4 · ~1:01 to ~17:24**
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
@@ -5359,13 +5359,13 @@ While reciting Ori teachings to the villagers, Daniel is transported onto the Od
 
 Daniel explains that he let himself be captured as he knew Merlin's consciousness would protect his mind from Adria (Morena Baccarin). During Adria's attempted conversion of Daniel to Origin, Merlin's consciousness protected him, allowing him to remain himself while acquiring the abilities of a Prior. The reason Adria converted Jackson was that she had little choice but to trust him as she felt that he was the best chance of converting Earth (as well as Vala Mal Doran (Claudia Black), her biological mother).
 
-> **Major line** [~8:12, estimate] **Daniel Jackson (Michael Shanks):** "Jack, I wish I had proof. I wish I had a way to convince you, but I don't. Now, this is the only choice I had, and I took it. It's a good plan, it-it-it just happens to hinge on you guys believing in me, having a little faith... now, I thought you of all people might!!"
+> **Major line** [~5:45, estimate] **Daniel Jackson (Michael Shanks):** "Jack, I wish I had proof. I wish I had a way to convince you, but I don't. Now, this is the only choice I had, and I took it. It's a good plan, it-it-it just happens to hinge on you guys believing in me, having a little faith... now, I thought you of all people might!!"
 
 Daniel reveals his (and Merlin's) plan to SG-1: By allowing Adria to believe that he had been converted to Origin, Daniel and Merlin were able to work with Adria to complete the Sangraal. Merlin's consciousness surfaces for a moment and tells them that thanks to his protection, Daniel was able to successfully lie to Adria; even with her powers, she was unable to detect it. Adria hoped that the weapon would lead to a swift end to the war with the Ancients. Daniel secretly planned to complete the weapon, pilot an Ori ship through the Supergate, and use the device to eliminate the Ori once and for all. Lt. Colonel Samantha Carter (Amanda Tapping) reminds him the Supergate is currently being blocked by the black hole in the Pegasus Galaxy. Daniel explains that, in order for the plan to succeed, the gate connection must be broken, albeit with the assistance of SG-1.
 
-> **Major line** [~11:34, estimate] **Daniel Jackson (Michael Shanks):** "Yes it can. A Mark IX beamed directly behind the gate in the Pegasus galaxy will destroy that gate, the wormhole connection will be broken."
+> **Major line** [~5:45, estimate] **Daniel Jackson (Michael Shanks):** "Yes it can. A Mark IX beamed directly behind the gate in the Pegasus galaxy will destroy that gate, the wormhole connection will be broken."
 
-**Plot part 2 of 4 · Estimate ~17:57 to ~31:46**
+**Plot part 2 of 4 · ~17:24 to ~26:40**
 
 Major General Jack O'Neill (Richard Dean Anderson), at Stargate Command, is briefed by the team before boarding the Odyssey. O'Neill and Daniel delve into a heated discussion about their personal lives. Daniel explains that he has very little time before he reverts to his original form; therefore, the plan must be completed soon. Adria (Morena Baccarin) will be growing suspicious as to why he has not returned, and Merlin has altered Daniel's DNA so that after a specific passage of time he will revert to his normal state, losing both Merlin's knowledge and his abilities as a Prior.
 
@@ -5375,11 +5375,11 @@ O’Neill asks how the Supergate can be deactivated. Daniel says a Mark IX "Gate
 
 Teal'c (Christopher Judge), visiting Daniel, asks why Adria is not suspicious about him leaving Merlin's weapon unfinished. Daniel tells him that Adria told him to wait as she feared the Ancients would take action if it was completed. Daniel adds that the Ori need the entire galaxy converted in order to distract the Ancients so that they can use the weapon to destroy the Ancients from a safe distance. Daniel also explains why he was preaching on the planet: he was supposedly doing it to gather more followers on Adria's own orders, but unknown to her, he chose that particular planet because he knew SG-1 was going to go there and he wanted them to capture him.
 
-> **Major event** [~24:07, estimate] Final appearance: Ancients (32 episodes across the series).
+> **Major event** [~17:58, subtitle time] Final appearance: Ancients (32 episodes across the series).
 
 Teal'c believes Jackson (Michael Shanks) is telling the truth, but the International Oversight Advisory has vetoed the plan even after the team and O'Neill modify it so they can complete it themselves with the intel Daniel gives them. Worse of all, Richard Woolsey (Robert Picardo) hesitantly informs them that Jackson's life is to be terminated immediately but the team convinces him to freeze Daniel in a stasis pod instead.
 
-**Plot part 3 of 4 · Estimate ~31:46 to ~43:38**
+**Plot part 3 of 4 · ~26:40 to ~36:15**
 
 Vala (Claudia Black) informs Daniel about Woolsey's intentions, which Jackson (Michael Shanks) had feared after the Khalek incident. Woolsey (Robert Picardo) visits Daniel to tell him that with Merlin's knowledge in his mind he is to be frozen in stasis, beamed straight into the Ancient pod in Antarctica. Daniel overcomes the Prior disruptor and frees himself. Daniel beams Woolsey back along with the entire crew and beams up O'Neill (Richard Dean Anderson), as he trusts him to give the command to the Daedalus to destroy the Pegasus gate. They plot a course for the Supergate.
 
@@ -5389,7 +5389,7 @@ SG-1, minus Daniel and O'Neill, is ringed onto an Ori warship. After encounterin
 
 After exiting from hyperspace, SG-1 finds an Ori ship blocking their path to the Supergate. Ori guards appear behind Vala and Mitchell (Ben Browder) with weapons drawn. Mitchell carefully questions Carter on his radio. He thought she locked off the level. Carter replies with "Me too” as Adria (Morena Baccarin) stands before her.
 
-**Plot part 4 of 4 · Estimate ~43:38 to ~60:00**
+**Plot part 4 of 4 · ~36:15 to ~42:38**
 
 The Odyssey exits hyperspace and immediately cloaks. O’Neill comments that the Ori ships can see them, but Jackson (Michael Shanks) tells him he activated the cloak. O’Neill points out that the ship does not have a cloak and Daniel indicates that it does now, thanks to the Zero Point Module. The duo make preparations to interrupt the Pegasus gate, although O'Neill (Richard Dean Anderson) still remains somewhat suspicious of Daniel.
 
@@ -5397,7 +5397,7 @@ Daniel beams to the Ori ship and asks Carter (Amanda Tapping) and Teal’c how t
 
 Daniel wakes in the infirmary of the Odyssey and convinces O'Neill he no longer has Merlin's consciousness within him. The team wonders whether the device worked. Carter informs everyone that the Supergate has started dialing, and it soon activates. From the bridge the team watches as six Ori ships come through the gate and jump with the seventh into hyperspace. Mitchell states that though they may have made things worse right now, in the long run it may be their only chance to win the war if the Ori were in fact destroyed.
 
-> **Major event** [~56:03, estimate] Final appearance: Jack O'Neill (166 episodes across the series).
+> **Major event** [~42:33, subtitle time] Final appearance: Jack O'Neill (166 episodes across the series).
 
 ### Characters
 
@@ -5632,11 +5632,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Bounty/Transcript) at the Stargate Wiki.
 
-**Part 1 of 5: Under Attack · Estimate ~0:00 to ~13:38**
+**Part 1 of 5: Under Attack · ~1:20 to ~9:45**
 
 - Lt. Colonel **Cameron Mitchell** (Ben Browder) rings into a darkened room. Moving to the cargo he slices open a bag with his knife, finding kassa kernels inside.
 
@@ -5660,7 +5660,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Bounty/Transc
 
 - **Daniel:** meanwhile, is in a library conducting research when he encounters an attractive young woman who seductively offers to help him with his searches.
 
-**Part 2 of 5: Two alien bounty hunters are shown on · Estimate ~13:38 to ~29:06**
+**Part 2 of 5: Two alien bounty hunters are shown on · ~9:45 to ~18:40**
 
 - **Two alien bounty hunters:** are shown on board a Tel'tak scout ship, when suddenly the whole ship rocks, and it is revealed that the ship was shot by staff cannons mounted on another Tel'tak commanded by the Bounty hunter Odai Ventrell (Mike Dopud). The Tel'tak controlled by two aliens has it's shields drained, and one of the Aliens appear to operate the hyperdrive.
 
@@ -5678,7 +5678,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Bounty/Transc
 
 - **Carter:** at the conference, receives a call from Major General Henry Landry about the incident. Landry, believing this to be an isolated incident, tells her not to worry and to stay at the conference. Mitchell's cell phone has no service and he is unable to hear Landry's message.
 
-**Part 3 of 5: A Wedding · Estimate ~29:06 to ~40:13**
+**Part 3 of 5: A Wedding · ~18:40 to ~28:30**
 
 - **Carter:** walks onto the stage to deliver her presentation and is shot at by a sniper. The shot, however, passes directly through her—it was a holographic projection, luckily for Carter (Amanda Tapping) it passed through the projection of the device they were demonstrating, and the real Carter is backstage still safe and sound.
 
@@ -5698,9 +5698,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Bounty/Transc
 
 - Meanwhile, Darrell (David Lovgren) offers Vala (Claudia Black) some 'fire water' (which only puzzles her), then takes her into an auditorium where they sit as Darrell attempts to woo her. Vala stops him cold, telling him that unfortunately she is married, much to Darrell's disappointment.
 
-> **Major line** [~36:21, estimate] **Cameron Mitchell (Ben Browder):** "Intel looks good. We've got ourselves a space train full of evil Orville Redenbacher."
+> **Major line** [~27:50, subtitle time] **Cameron Mitchell (Ben Browder):** "Intel looks good. We've got ourselves a space train full of evil Orville Redenbacher."
 
-**Part 4 of 5: Mitchell calls Landry · Estimate ~40:13 to ~56:45**
+**Part 4 of 5: Mitchell calls Landry · ~28:30 to ~39:13**
 
 - **Mitchell:** calls Landry, but finds himself held at gunpoint. Ventrell (Mike Dopud) takes the phone and, using a device to mimic Mitchell's voice, tells General Landry to send backup. He then tells Mitchell (Ben Browder) to 'sit tight', for he intends to wait in order to get all of SG-1 at once.
 
@@ -5722,7 +5722,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Bounty/Transc
 
 - **Ventrell:** tells SG-1 that stopping him will not stop the bounty hunters. Mitchell replies that Netan's (Eric Steinberg) followers will see this incident as yet another failure on Netan's part.
 
-**Part 5 of 5: The Plan · Estimate ~56:45 to ~60:00**
+**Part 5 of 5: The Plan · ~39:13 to ~41:54**
 
 **Later**
 
@@ -5732,7 +5732,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Bounty/Transc
 
 ### Original plot text
 
-**Plot part 1 of 5 · Estimate ~0:00 to ~13:38**
+**Plot part 1 of 5 · ~1:20 to ~9:45**
 
 > **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
 
@@ -5751,7 +5751,7 @@ On board a Lucian Alliance Ha'tak, Netan (Eric Steinberg), the leader of the Luc
 
 Back on Earth, Vala convinces Mitchell to let her accompany him to his high school reunion in Auburn, Kansas, which he'd much rather avoid it seems. Carter and Dr. Bill Lee (Bill Dow) are at a scientific conference, presenting the "new" technologies of the Chimera holographic projector (revealed in "Covenant") and as it happens "busted" X-699 plasma cannon. Daniel, meanwhile, is in a library conducting research when he encounters an attractive young woman who seductively offers to help him with his searches.
 
-**Plot part 2 of 5 · Estimate ~13:38 to ~29:06**
+**Plot part 2 of 5 · ~9:45 to ~18:40**
 
 Two alien bounty hunters are shown on board a Tel'tak scout ship, when suddenly the whole ship rocks, and it is revealed that the ship was shot by staff cannons mounted on another Tel'tak commanded by the Bounty hunter Odai Ventrell (Mike Dopud). The Tel'tak controlled by two aliens has it's shields drained, and one of the Aliens appear to operate the hyperdrive. Ventrell's Tel'tak manages to destroy the other Tel'tak before it jumps into hyperspace. He then replies to himself: "Sorry boys, but I don't like competition."
 
@@ -5761,7 +5761,7 @@ Vala (Claudia Black) and Mitchell (Ben Browder) sit with his parents, and Vala m
 
 Carter (Amanda Tapping), at the conference, receives a call from Major General Henry Landry about the incident. Landry, believing this to be an isolated incident, tells her not to worry and to stay at the conference. Mitchell's cell phone has no service and he is unable to hear Landry's message.
 
-**Plot part 3 of 5 · Estimate ~29:06 to ~40:13**
+**Plot part 3 of 5 · ~18:40 to ~28:30**
 
 on display]] Carter (Amanda Tapping) walks onto the stage to deliver her presentation and is shot at by a sniper. The shot, however, passes directly through her—it was a holographic projection, luckily for Carter it passed through the projection of the device they were demonstrating, and the real Carter is backstage still safe and sound. A surprised Sam shuts off the device, and with Lee's (Bill Dow) help fixes the X-699 enough for a single shot. Carter walks onto the stage with the gun and shoots the sniper. The audience, believing this all to be part of the presentation, applaud them with a standing ovation.
 
@@ -5769,13 +5769,13 @@ Back in the Jaffa (Shawn Stewart) Encampment, a cloaked stranger enters the tent
 
 Mitchell (Ben Browder) receives another call from Landry but cannot hear anything intelligible. Two bounty hunters follow him in his search for a hard-line. One is using a mimic device. The other, Ventrell (Mike Dopud), leads the first bounty hunter into a closet and kills him, then continues to follow Mitchell.
 
-> **Major line** [~36:21, estimate] **Cameron Mitchell (Ben Browder):** "Intel looks good. We've got ourselves a space train full of evil Orville Redenbacher."
+> **Major line** [~27:50, subtitle time] **Cameron Mitchell (Ben Browder):** "Intel looks good. We've got ourselves a space train full of evil Orville Redenbacher."
 
 > **The Crisis** The other, Ventrell, leads the first bounty hunter into a closet and kills him, then continues to follow Mitchell.
 
 Meanwhile, Darrell (David Lovgren) offers Vala (Claudia Black) some 'fire water' (which only puzzles her), then takes her into an auditorium where they sit as Darrell attempts to woo her. Vala stops him cold, telling him that unfortunately she is married, much to Darrell's disappointment.
 
-**Plot part 4 of 5 · Estimate ~40:13 to ~56:45**
+**Plot part 4 of 5 · ~28:30 to ~39:13**
 
 Mitchell (Ben Browder) calls Landry, but finds himself held at gunpoint. Ventrell (Mike Dopud) takes the phone and, using a device to mimic Mitchell's voice, tells General Landry to send backup. He then tells Mitchell to 'sit tight', for he intends to wait in order to get all of SG-1 at once.
 
@@ -5785,9 +5785,9 @@ The bounty hunter pulls out a gun and fires once into the air. The crowd panics 
 
 A bewildered Ventrell is surprised to find himself held at gunpoint in his own ship. Carter explains that they found the ship, and then used the holographic projection technology to create the illusion that they had beamed into the gym. Ventrell tells SG-1 that stopping him will not stop the bounty hunters. Mitchell replies that Netan's (Eric Steinberg) followers will see this incident as yet another failure on Netan's part.
 
-> **Reference** [~53:45, estimate] After Odai Ventrell (Mike Dopud) is caught, Dr. Daniel Jackson (Michael Shanks) improvises a line similar to the famous Scooby-Doo villain quote: And I might've gotten away with it, too, if it wasn't for you meddling kids. Points at **Scooby-Doo** by William Hanna and Joseph Barbera (1969). Scooby-Doo is the long running animated mystery series in which the teenage gang's captured villains traditionally blame meddling kids for foiling them.
+> **Reference** [~36:51, estimate] After Odai Ventrell (Mike Dopud) is caught, Dr. Daniel Jackson (Michael Shanks) improvises a line similar to the famous Scooby-Doo villain quote: And I might've gotten away with it, too, if it wasn't for you meddling kids. Points at **Scooby-Doo** by William Hanna and Joseph Barbera (1969). Scooby-Doo is the long running animated mystery series in which the teenage gang's captured villains traditionally blame meddling kids for foiling them.
 
-**Plot part 5 of 5 · Estimate ~56:45 to ~60:00**
+**Plot part 5 of 5 · ~39:13 to ~41:54**
 
 Later, on Netan's flagship, an intruder dispatches Netan's guards and enters his quarters, but is shot by Ventrell (Mike Dopud). Netan (Eric Steinberg) tells Ventrell he will be richly rewarded. Ventrell points his gun at Netan and says that he will be, but not for saving him.
 
@@ -5879,7 +5879,7 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **Reference** [~53:45, estimate] After Odai Ventrell (Mike Dopud) is caught, Dr. Daniel Jackson (Michael Shanks) improvises a line similar to the famous Scooby-Doo villain quote: And I might've gotten away with it, too, if it wasn't for you meddling kids. Points at **Scooby-Doo** by William Hanna and Joseph Barbera (1969) (direct quote).
+- **Reference** [~36:51, estimate] After Odai Ventrell (Mike Dopud) is caught, Dr. Daniel Jackson (Michael Shanks) improvises a line similar to the famous Scooby-Doo villain quote: And I might've gotten away with it, too, if it wasn't for you meddling kids. Points at **Scooby-Doo** by William Hanna and Joseph Barbera (1969) (direct quote).
   Scooby-Doo is the long running animated mystery series in which the teenage gang's captured villains traditionally blame meddling kids for foiling them.
   Source: Stargate Wiki episode page, Notes
 
@@ -6058,11 +6058,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Bad_Guys/Transcript) at the Stargate Wiki.
 
-**Part 1 of 2: Negotiations · Estimate ~0:00 to ~26:04**
+**Part 1 of 2: Negotiations · ~0:06 to ~17:49**
 
 - The SG-1 team, minus Lt. Colonel Samantha Carter (Amanda Tapping) - who has gone to The Pentagon to brief them on the consequences the alternate **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) had in revealing the **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) program - set out to a planet in search of Clava Thessara Infinitas treasure (from the episode "Memento Mori"). Upon arriving at the planet they find they are in fact inside a museum, which is hosting a party.
 
@@ -6076,7 +6076,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Bad_Guys/Tran
 
 - Cicero (Joshua Malina), one of the hostages and a researcher at the museum, realizes that this is the incident that will prove his theories about the Stargate being a portal allowing travel to other worlds. He begins to assist SG-1, instructing them on what demands to make so as to pass themselves off as real rebels.
 
-**Part 2 of 2: Captured · Estimate ~26:04 to ~60:00**
+**Part 2 of 2: Captured · ~17:49 to ~34:00**
 
 - Jayem (Alistair Abell) Seran, a night-time security guard inside the museum, hopes to be a hero and contacts the authorities outside with an offer to help take down SG-1.
 
@@ -6098,7 +6098,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Bad_Guys/Tran
 
 ### Original plot text
 
-**Plot part 1 of 2 · Estimate ~0:00 to ~26:04**
+**Plot part 1 of 2 · ~0:06 to ~17:49**
 
 The SG-1 team, minus Lt. Colonel Samantha Carter (Amanda Tapping) - who has gone to The Pentagon to brief them on the consequences the alternate Earth had in revealing the Stargate program - set out to a planet in search of Clava Thessara Infinitas treasure (from the episode "Memento Mori"). Upon arriving at the planet they find they are in fact inside a museum, which is hosting a party. Choosing to follow protocol and return home - then make contact with the local inhabitants who are unaware of the Stargate through use of the MALP - the team discover that the Dial Home Device is only a replica constructed from drawings the natives found.
 
@@ -6111,7 +6111,7 @@ After "negotiations" begin, Dr. Daniel Jackson (Michael Shanks) suggests the loc
 
 Cicero (Joshua Malina), one of the hostages and a researcher at the museum, realizes that this is the incident that will prove his theories about the Stargate being a portal allowing travel to other worlds. He begins to assist SG-1, instructing them on what demands to make so as to pass themselves off as real rebels.
 
-**Plot part 2 of 2 · Estimate ~26:04 to ~60:00**
+**Plot part 2 of 2 · ~17:49 to ~34:00**
 
 Jayem (Alistair Abell) Seran, a night-time security guard inside the museum, hopes to be a hero and contacts the authorities outside with an offer to help take down SG-1.
 
@@ -6379,11 +6379,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Talion/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: A Discovery · Estimate ~0:00 to ~14:53**
+**Part 1 of 4: A Discovery · ~0:04 to ~17:01**
 
 - Representatives of the **Jaffa** (Humans genetically altered to carry larval Goa'uld, serving as the System Lords' armies and incubators), including **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) and **Bra'tac** (Tony Amendola) (Jaffa master and Teal'c's mentor), meet in a rare summit on **Dar Eshkalon** (World visited in S10E17 "Talion") to determine the future of their people in the face of the **Ori** (Ascended beings, kin to the Ancients, who demand worship from mortals to feed their power) threat. But their enemies are many, and a terrorist attack on the summit leaves many dead, including women and children.
 
@@ -6395,7 +6395,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Talion/Transc
 
 - But the stakes get even higher: SG-1 learns that Arkad may be stockpiling weapons-grade Naquadah for an attack on **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command). This is revealed from intelligence gathered from rebel Jaffa on an Ori controlled planet who are aware that Arkad has been stockpiling Naquadah for his masters claiming that he will control and bring more Jaffa worlds into Ori control.
 
-**Part 2 of 4: The Escape · Estimate ~14:53 to ~40:44**
+**Part 2 of 4: The Escape · ~17:01 to ~35:52**
 
 - **The enraged Teal'c:** is taking no prisoners, and his hunt leads him to Bak'al, a Jaffa terrorist working for Arkad (Craig Fairbrass). Bak'al does not fear death, because he believes the Ori will ascend him.
 
@@ -6423,9 +6423,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Talion/Transc
 
 - **Teal'c:** then throws a stun grenade before **Carter** (Amanda Tapping) (astrophysicist and Air Force officer), **Vala Mal Doran** (Claudia Black) (con artist) and Daniel which renders them unconscious before Lt. Colonel Cameron Mitchell (Ben Browder) finds and apprehends him. Teal'c overpowers Mitchell and continues on to Arkad's base.
 
-> **Major line** [~37:11, estimate] **Cameron Mitchell (Ben Browder):** "Teal'c, I know you're out there buddy. If you can hear me, I don't know what you think's going on here but we're here to help. (He's suddenly fired upon) Okay! that was a lie!"
+> **Major line** [~34:22, estimate] **Cameron Mitchell (Ben Browder):** "Teal'c, I know you're out there buddy. If you can hear me, I don't know what you think's going on here but we're here to help. (He's suddenly fired upon) Okay! that was a lie!"
 
-**Part 3 of 4: Arrival · Estimate ~40:44 to ~59:43**
+**Part 3 of 4: Arrival · ~35:52 to ~41:35**
 
 - **Teal'c:** then wages his battle against the Illac Renin and manages to kill many of them before he is taken down. He is brought before Arkad (Craig Fairbrass) who gives him a fighting staff and the two engage in combat.
 
@@ -6445,17 +6445,17 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Talion/Transc
 
 - **Teal'c:** also explains that he had killed the assassin that killed his mother and it was not Arkad as Arkad was too 'cowardly' to do the task himself but still, Arkad had claimed responsibility for the act.
 
-**Part 4 of 4: Bra'tac and Teal'c then embrace · Estimate ~59:43 to ~60:00**
+**Part 4 of 4: Bra'tac and Teal'c then embrace · ~41:35 to ~42:40**
 
 - **Bra'tac:** and Teal'c (Christopher Judge) then embrace.
 
-> **Major event** [~59:43, estimate] Final appearance: Bra'tac (27 episodes across the series).
+> **Major event** [~41:35, subtitle time] Final appearance: Bra'tac (27 episodes across the series).
 
-> **Major event** [~59:43, estimate] Final appearance: Dakara (16 episodes across the series).
+> **Major event** [~41:35, subtitle time] Final appearance: Dakara (16 episodes across the series).
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~14:53**
+**Plot part 1 of 4 · ~0:04 to ~17:01**
 
 > **Backstory: Bra'tac:** Bra'tac: Bra'tac of Chulak, Jaffa master and Teal'c's mentor, the rebellion's elder statesman at well over 130 years old.
 
@@ -6471,7 +6471,7 @@ Teal'c's search leads him to an alien bar, where the sympathetic owner points hi
 
 But the stakes get even higher: SG-1 learns that Arkad may be stockpiling weapons-grade Naquadah for an attack on Earth. This is revealed from intelligence gathered from rebel Jaffa on an Ori controlled planet who are aware that Arkad has been stockpiling Naquadah for his masters claiming that he will control and bring more Jaffa worlds into Ori control.
 
-**Plot part 2 of 4 · Estimate ~14:53 to ~40:44**
+**Plot part 2 of 4 · ~17:01 to ~35:52**
 
 The enraged Teal'c (Christopher Judge) is taking no prisoners, and his hunt leads him to Bak'al, a Jaffa terrorist working for Arkad (Craig Fairbrass). Bak'al does not fear death, because he believes the Ori will ascend him. But Teal'c is not here to argue religion or to watch Bak'al endure torture: he wants answers, and he has removed Bak'al's symbiote and replaced it with a bomb. Bak'al states that he is willing to die as the Ori will ascend him. Teal'c leaves the Jaffa who soon after explodes.
 
@@ -6484,9 +6484,9 @@ Arkad dials into the SGC, claiming that he can help prevent an attack on Earth. 
 
 SG-1 and SG-3 are dispatched to the Illac Renin's planet where they place a trap for Teal'c. However, two members of SG-3 are defeated before Mitchell finds them. Teal'c then throws a stun grenade before Carter (Amanda Tapping), Vala Mal Doran (Claudia Black) and Daniel which renders them unconscious before Lt. Colonel Cameron Mitchell (Ben Browder) finds and apprehends him. Teal'c overpowers Mitchell and continues on to Arkad's base.
 
-> **Major line** [~37:11, estimate] **Cameron Mitchell (Ben Browder):** "Teal'c, I know you're out there buddy. If you can hear me, I don't know what you think's going on here but we're here to help. (He's suddenly fired upon) Okay! that was a lie!"
+> **Major line** [~34:22, estimate] **Cameron Mitchell (Ben Browder):** "Teal'c, I know you're out there buddy. If you can hear me, I don't know what you think's going on here but we're here to help. (He's suddenly fired upon) Okay! that was a lie!"
 
-**Plot part 3 of 4 · Estimate ~40:44 to ~59:43**
+**Plot part 3 of 4 · ~35:52 to ~41:35**
 
 Teal'c (Christopher Judge) then wages his battle against the Illac Renin and manages to kill many of them before he is taken down. He is brought before Arkad (Craig Fairbrass) who gives him a fighting staff and the two engage in combat. He reveals some of his history at this point on how he admired Teal'c even when the former First Prime of Apophis (Peter Williams) had killed his family in order to kill his enemy Co'rak on Arkad's homeworld. He also states the truth on how he deceived the Tau'ri and has plans on leading an attack against them. Teal'c, wounded, puts little resistance before Arkad grabs a sword and stabs Teal'c, who was on the floor. At this point in time, Arkad reveals that he killed Teal'c's mother. Angered, Teal'c pushes Arkad back onto an assortment of bladed items and pulls the sword out from his body. He then spears Arkad with the blade which kills him once and for all.
 
@@ -6498,13 +6498,13 @@ As Mitchell (Ben Browder) watches from Observation, Landry arrives in and they d
 
 In the room, Bra'tac (Tony Amendola) having fully recovered speaks to Teal'c in a joking manner at how, when he was younger, Teal'c would not be as badly injured. Teal'c remarks that he is alive and Arkad is dead. Bra'tac states that there are many more corrupt Jaffa as he and that they would hunt them down, together. Bra'tac remarks that Teal'c was the son he never had. Teal'c also explains that he had killed the assassin that killed his mother and it was not Arkad as Arkad was too 'cowardly' to do the task himself but still, Arkad had claimed responsibility for the act.
 
-**Plot part 4 of 4 · Estimate ~59:43 to ~60:00**
+**Plot part 4 of 4 · ~41:35 to ~42:40**
 
 Bra'tac (Tony Amendola) and Teal'c (Christopher Judge) then embrace.
 
-> **Major event** [~59:43, estimate] Final appearance: Bra'tac (27 episodes across the series).
+> **Major event** [~41:35, subtitle time] Final appearance: Bra'tac (27 episodes across the series).
 
-> **Major event** [~59:43, estimate] Final appearance: Dakara (16 episodes across the series).
+> **Major event** [~41:35, subtitle time] Final appearance: Dakara (16 episodes across the series).
 
 ### Characters
 
@@ -6771,11 +6771,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Family_Ties/Transcript) at the Stargate Wiki.
 
-**Part 1 of 3: Arrival · Estimate ~0:00 to ~24:18**
+**Part 1 of 3: Arrival · ~0:39 to ~15:08**
 
 - Lt. Colonel **Samantha Carter** (Amanda Tapping) (astrophysicist and Air Force officer) and **Vala Mal Doran** (Claudia Black) (con artist) arrive at Stargate Command wearing civilian clothing, carrying a lot of shopping bags. Carter says that they've just had a "Girls Day Out".
 
@@ -6795,9 +6795,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Family_Ties/T
 
 - Detecting the Odyssey, the ships attempt to flee but are destroyed by missile fire, triggering a massive secondary explosion. With Jacek's intelligence having been proven correct, Jacek is given the sanctuary he asked for.
 
-> **Major line** [~0:00, estimate] **Vala Mal Doran (Claudia Black):** "Might I suggest a more liberal interpretation of the agreement? For instance the word sanctuary could mean anything from accommodations in an idyllic tropical setting to, say, lifetime incarceration in one of this planet's more unpleasant penal facilities."
+> **Major line** [~0:39, subtitle time] **Vala Mal Doran (Claudia Black):** "Might I suggest a more liberal interpretation of the agreement? For instance the word sanctuary could mean anything from accommodations in an idyllic tropical setting to, say, lifetime incarceration in one of this planet's more unpleasant penal facilities."
 
-**Part 2 of 3: While on Earth · Estimate ~24:18 to ~55:53**
+**Part 2 of 3: While on Earth · ~15:08 to ~42:03**
 
 - While on Earth, Jacek (Fred Willard) proves to be a less than honest citizen, holding a charity phone scam ("Little 'Pepito' needs a new set of kidneys.." ), selling "genuine stardust", and hustling senior citizen ladies in bingo games (with a cover charge).
 
@@ -6821,17 +6821,17 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Family_Ties/T
 
 - **Carter:** asks how Vala is doing and she explains that her father scammed them and they scammed him in return, with everything turning out OK in the end.
 
-**Part 3 of 3: Vala inquires about what the "boys" are · Estimate ~55:53 to ~60:00**
+**Part 3 of 3: Vala inquires about what the "boys" are · ~42:03 to ~42:08**
 
 - **Vala:** inquires about what the "boys" are doing. Carter (Amanda Tapping) explains that Mitchell (Ben Browder) is out on a date, Daniel (Michael Shanks) is exhausted and that **Teal'c** (Christopher Judge) (former First Prime of Apophis (Peter Williams)) has gone to see a play.
 
 - Sitting down at his play Teal'c nods side to side in surprise, noticing the crowd of predominantly females; Teal'c is discomforted to find out that the play is The Vagina Monologues.
 
-> **Major event** [~55:53, estimate] Final appearance: Dial-Home Device (DHD) (103 episodes across the series).
+> **Major event** [~42:03, subtitle time] Final appearance: Dial-Home Device (DHD) (103 episodes across the series).
 
 ### Original plot text
 
-**Plot part 1 of 3 · Estimate ~0:00 to ~24:18**
+**Plot part 1 of 3 · ~0:39 to ~15:08**
 
 > **Backstory: Cameron Mitchell:** Cameron Mitchell: Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
 
@@ -6841,7 +6841,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Family_Ties/T
 
 Lt. Colonel Samantha Carter (Amanda Tapping) and Vala Mal Doran (Claudia Black) arrive at Stargate Command wearing civilian clothing, carrying a lot of shopping bags. Carter says that they've just had a "Girls Day Out". Lt. Colonel Cameron Mitchell (Ben Browder) and MSgt. (Peter Kufluk) Sylvester Siler (Dan Shea) are talking about a TV show, and Vala says that she was sampling Earth's "cultural offerings". When Mitchell asks what these are, Carter adds "pedicures, mochaccinos, and Victoria's Secret." Siler, distracted by their rather provocative clothing (dresses, high heels, and boots) walks back down the hall and into a door that opened behind him. Mitchell reminds them that they're about to go off-world in about an hour, and suggests that they lose the heels.
 
-> **Major line** [~0:00, estimate] **Vala Mal Doran (Claudia Black):** "Might I suggest a more liberal interpretation of the agreement? For instance the word sanctuary could mean anything from accommodations in an idyllic tropical setting to, say, lifetime incarceration in one of this planet's more unpleasant penal facilities."
+> **Major line** [~0:39, subtitle time] **Vala Mal Doran (Claudia Black):** "Might I suggest a more liberal interpretation of the agreement? For instance the word sanctuary could mean anything from accommodations in an idyllic tropical setting to, say, lifetime incarceration in one of this planet's more unpleasant penal facilities."
 
 Major General Henry Landry is at the SGC and is contacted by a person from another world who reveals himself to be Jacek (Fred Willard), who claims to have information that would protect Earth against an attack by the Jaffa (Michael F. Roselli) Arkad. Arkad planned to use weapons grade Naquadah to destroy the enemies of the Ori. Carter states that Arkad was killed; however, Jacek states that his plans are already in motion, with cloaked Tel'tak cargo ships carrying weapons grade Naquadah, awaiting the order for the strike. Vala arrives and mentions Jacek's name - after which she reveals that Jacek is her father.
 
@@ -6851,7 +6851,7 @@ SG-1 goes to the planet Jacek told them about, traveling on the Odyssey which is
 
 > **The Crisis** Detecting the Odyssey, the ships attempt to flee but are destroyed by missile fire, triggering a massive secondary explosion.
 
-**Plot part 2 of 3 · Estimate ~24:18 to ~55:53**
+**Plot part 2 of 3 · ~15:08 to ~42:03**
 
 While on Earth, Jacek (Fred Willard) proves to be a less than honest citizen, holding a charity phone scam ("Little 'Pepito' needs a new set of kidneys.."), selling "genuine stardust", and hustling senior citizen ladies in bingo games (with a cover charge). It turns out that there was one ship that left before SG-1 arrived, and that it has reached Earth and is awaiting orders. Jacek found out about the cargo ship on Earth from a Jaffa (Michael F. Roselli) Te'rak he knew from a weapon smuggling operation he used to run. That was the reason why he made a deal with SGC - so he could come to Earth to take Naquadah, sell it, and then split the profit with a Jaffa.
 
@@ -6861,14 +6861,14 @@ The next scene shows the cargo ship Jacek stole on an unknown world where Jacek 
 
 The episode ends with Vala putting the new necklace her father gave her into a secret box where she kept the other jewelry he gave her, despite having told Jacek that she threw it away. She hears a knock at the door and hides the box beneath her bed after which Carter (Amanda Tapping) enters the room with a bottle and two glasses for a "girls' night in". Carter asks how Vala is doing and she explains that her father scammed them and they scammed him in return, with everything turning out OK in the end.
 
-**Plot part 3 of 3 · Estimate ~55:53 to ~60:00**
+**Plot part 3 of 3 · ~42:03 to ~42:08**
 
 > **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
 
 
 Vala (Claudia Black) inquires about what the "boys" are doing. Carter (Amanda Tapping) explains that Mitchell (Ben Browder) is out on a date, Daniel (Michael Shanks) is exhausted and that Teal'c (Christopher Judge) has gone to see a play. Sitting down at his play Teal'c nods side to side in surprise, noticing the crowd of predominantly females; Teal'c is discomforted to find out that the play is The Vagina Monologues.
 
-> **Major event** [~55:53, estimate] Final appearance: Dial-Home Device (DHD) (103 episodes across the series).
+> **Major event** [~42:03, subtitle time] Final appearance: Dial-Home Device (DHD) (103 episodes across the series).
 
 ### Characters
 
@@ -7134,11 +7134,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Dominion/Transcript) at the Stargate Wiki.
 
-**Part 1 of 3: A Discovery · Estimate ~0:00 to ~32:24**
+**Part 1 of 3: A Discovery · ~5:33 to ~27:26**
 
 - **Why:** Because **Adria** (Morena Baccarin) (the Orici: a human genetically engineered by the Ori) is able to sense deception within others, **Vala Mal Doran** (Claudia Black) (con artist) has hatched a plan: SG-1 implants false memories into Vala with the Galaran memory device, detailing her escaping from Stargate Command, as they had turned against her. Because Vala believes that these memories are entirely real, Adria does not realize that it is part of a deception.
 
@@ -7158,13 +7158,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Dominion/Tran
 
 - She tells Vala that she cannot allow them to kill her.
 
-> **Major line** [~0:00, estimate] **Vala Mal Doran (Claudia Black):** "Sorry. Um, seriously, though, substituting our memories was my idea. Brilliant, I know and incredibly brave! But it was the only way for the plan to work. So, if you are watching this, you have obviously made it back. And let me be the first to say, "well done," and enjoy the substantial pay rise that's been promised to you if the mission succeeds."
+> **Major line** [~5:33, subtitle time] **Vala Mal Doran (Claudia Black):** "Sorry. Um, seriously, though, substituting our memories was my idea. Brilliant, I know and incredibly brave! But it was the only way for the plan to work. So, if you are watching this, you have obviously made it back. And let me be the first to say, "well done," and enjoy the substantial pay rise that's been promised to you if the mission succeeds."
 
-> **Major line** [~18:20, estimate] **Vala Mal Doran (Claudia Black):** "Hello Gorgeous! If you're watching this you're obviously back at Stargate Command. And you're probably thinking everyone around you has gone completely wonko. With the exception of Daniel who, let's face it, was always a little bit—"
+> **Major line** [~17:43, estimate] **Vala Mal Doran (Claudia Black):** "Hello Gorgeous! If you're watching this you're obviously back at Stargate Command. And you're probably thinking everyone around you has gone completely wonko. With the exception of Daniel who, let's face it, was always a little bit—"
 
-> **Major event** [~23:03, estimate] Final appearance: Tok'ra (84 episodes across the series).
+> **Major event** [~23:49, subtitle time] Final appearance: Tok'ra (84 episodes across the series).
 
-**Part 2 of 3: In the Infirmary · Estimate ~32:24 to ~50:28**
+**Part 2 of 3: In the Infirmary · ~27:26 to ~41:54**
 
 - **Knowing that "this body":** is dying, Adria (Morena Baccarin) seals herself in the infirmary with Vala (Claudia Black). Using her Ori telekinetic powers to hold the doors closed, she begins preparations for ascension.
 
@@ -7176,7 +7176,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Dominion/Tran
 
 - **Carter:** (astrophysicist and Air Force officer) manages to cut off the coolant to the corridor. Adria says goodbye to her mother, then ascends, releasing Vala as the other team members rush through the now-open doors.
 
-**Part 3 of 3: SG-1 is left speculating whether the Ori · Estimate ~50:28 to ~60:00**
+**Part 3 of 3: SG-1 is left speculating whether the Ori · ~41:54 to ~42:48**
 
 - **SG-1:** is left speculating whether the Ori are dead as Ba'al (Cliff Simon) said, thereby leaving all their former power to Adria (Morena Baccarin), or whether Adria has joined them in their crusade. Carter (Amanda Tapping) suggests that regardless, Adria may be able to return in some form.
 
@@ -7184,41 +7184,41 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Dominion/Tran
 
 - **Vala:** says that, whether or not Ba'al and the Ori are still alive, they have dealt a heavy blow to the invading armies by depriving them of their leader.
 
-> **Major event** [~50:28, estimate] Final appearance: Adria (6 episodes across the series).
+> **Major event** [~41:54, subtitle time] Final appearance: Adria (6 episodes across the series).
 
-> **Major line** [~50:28, estimate] **Cameron Mitchell (Ben Browder):** "You didn't really think we'd invite you to a party and not disable your funky power, did you?"
+> **Major line** [~41:54, subtitle time] **Cameron Mitchell (Ben Browder):** "You didn't really think we'd invite you to a party and not disable your funky power, did you?"
 
-> **Major event** [~57:19, estimate] Final appearance: Goa'uld (198 episodes across the series).
+> **Major event** [~42:43, estimate] Final appearance: Goa'uld (198 episodes across the series).
 
-> **Major event** [~57:19, estimate] Final appearance: Iris (91 episodes across the series).
+> **Major event** [~42:43, estimate] Final appearance: Iris (91 episodes across the series).
 
 ### Original plot text
 
-**Plot part 1 of 3 · Estimate ~0:00 to ~32:24**
+**Plot part 1 of 3 · ~5:33 to ~27:26**
 
 > **Backstory: Adria:** Adria: Adria, the Orici: a human genetically engineered by the Ori, born to Vala Mal Doran, carrying the Ori's knowledge and power in mortal form.
 
 
 Because Adria (Morena Baccarin) is able to sense deception within others, Vala Mal Doran (Claudia Black) has hatched a plan: SG-1 implants false memories into Vala with the Galaran memory device, detailing her escaping from Stargate Command, as they had turned against her. Because Vala believes that these memories are entirely real, Adria does not realize that it is part of a deception. When Vala leads her in search of the Clava Thessara Infinitas, and take her to the planet SG-1 ambushes them with Prior disruptors to stop Adria from using her powers. However, Ba'al's (Cliff Simon) Jaffa (Paul Lazenby) beam in and kidnap Adria.
 
-> **Major line** [~0:00, estimate] **Vala Mal Doran (Claudia Black):** "Sorry. Um, seriously, though, substituting our memories was my idea. Brilliant, I know and incredibly brave! But it was the only way for the plan to work. So, if you are watching this, you have obviously made it back. And let me be the first to say, "well done," and enjoy the substantial pay rise that's been promised to you if the mission succeeds."
+> **Major line** [~5:33, subtitle time] **Vala Mal Doran (Claudia Black):** "Sorry. Um, seriously, though, substituting our memories was my idea. Brilliant, I know and incredibly brave! But it was the only way for the plan to work. So, if you are watching this, you have obviously made it back. And let me be the first to say, "well done," and enjoy the substantial pay rise that's been promised to you if the mission succeeds."
 
 Ba'al reveals that he is going to take control of her armies by implanting her with a symbiote. SG-1 rescues her, killing the Ba'al clone, but realize that the symbiote, another Ba'al clone, has already taken Adria as a host and controls her. He attempts to buy time to overcome the Prior disruptor, offering the information that the Ori are truly dead. When SG-1 informs him that they plan to swap him with a Tok'ra symbiote, he tells them it would not be strong enough to suppress Adria's personality. He also threatens to kill her instead of allowing them to succeed.
 
 .]] When the Tok'ra arrive, they say that the procedure will be very dangerous for Adria, but they agree to try. Vala tells Daniel that she is OK if Adria dies, since at least the Ori army will be deprived of a leader, but it is clear she is very upset.
 
-> **Major line** [~18:20, estimate] **Vala Mal Doran (Claudia Black):** "Hello Gorgeous! If you're watching this you're obviously back at Stargate Command. And you're probably thinking everyone around you has gone completely wonko. With the exception of Daniel who, let's face it, was always a little bit—"
+> **Major line** [~17:43, estimate] **Vala Mal Doran (Claudia Black):** "Hello Gorgeous! If you're watching this you're obviously back at Stargate Command. And you're probably thinking everyone around you has gone completely wonko. With the exception of Daniel who, let's face it, was always a little bit—"
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
 
 The Tok'ra surgical team begins to try to remove Ba'al. He releases symbiote toxin into Adria's bloodstream, leaving her on her deathbed, too weak to be blended with the Tok'ra symbiote. The Tok'ra surgeon explains to SG1 that when Adria does wake up she will be in terrible pain and die soon after. They decide that the most human thing will be to kill her with a larger toxin dose while she is still unconscious, but she wakes up and throws Dr. Daniel Jackson (Michael Shanks) and the guards across the room. She tells Vala that she cannot allow them to kill her.
 
-> **Major event** [~23:03, estimate] Final appearance: Tok'ra (84 episodes across the series).
+> **Major event** [~23:49, subtitle time] Final appearance: Tok'ra (84 episodes across the series).
 
 > **The Crisis** They decide that the most human thing will be to kill her with a larger toxin dose while she is still unconscious, but she wakes up and throws Dr.
 
-**Plot part 2 of 3 · Estimate ~32:24 to ~50:28**
+**Plot part 2 of 3 · ~27:26 to ~41:54**
 
 Knowing that "this body" is dying, Adria (Morena Baccarin) seals herself in the infirmary with Vala (Claudia Black). Using her Ori telekinetic powers to hold the doors closed, she begins preparations for ascension. Vala and Adria talk, and Adria says this wasn't her plan, but she will be able to accomplish even more after she ascends and becomes a full Ori. Vala asks her to show compassion and stop killing innocents, but Adria says she will leave the human parts of her behind.
 
@@ -7231,19 +7231,19 @@ Vala grabs one of the guards' guns from the floor and attempts to shoot Adria, b
 
 Carter (Amanda Tapping) manages to cut off the coolant to the corridor. Adria says goodbye to her mother, then ascends, releasing Vala as the other team members rush through the now-open doors.
 
-**Plot part 3 of 3 · Estimate ~50:28 to ~60:00**
+**Plot part 3 of 3 · ~41:54 to ~42:48**
 
 SG-1 is left speculating whether the Ori are dead as Ba'al (Cliff Simon) said, thereby leaving all their former power to Adria (Morena Baccarin), or whether Adria has joined them in their crusade. Carter (Amanda Tapping) suggests that regardless, Adria may be able to return in some form. Mitchell (Ben Browder) also says that he found another Ba'al clone on the ship--it's possible that the symbiote in Adria was just another clone and the original Ba'al is still out there as well.
 
-> **Major event** [~50:28, estimate] Final appearance: Adria (6 episodes across the series).
+> **Major event** [~41:54, subtitle time] Final appearance: Adria (6 episodes across the series).
 
-> **Major line** [~50:28, estimate] **Cameron Mitchell (Ben Browder):** "You didn't really think we'd invite you to a party and not disable your funky power, did you?"
+> **Major line** [~41:54, subtitle time] **Cameron Mitchell (Ben Browder):** "You didn't really think we'd invite you to a party and not disable your funky power, did you?"
 
 Vala (Claudia Black) says that, whether or not Ba'al and the Ori are still alive, they have dealt a heavy blow to the invading armies by depriving them of their leader.
 
-> **Major event** [~57:19, estimate] Final appearance: Goa'uld (198 episodes across the series).
+> **Major event** [~42:43, estimate] Final appearance: Goa'uld (198 episodes across the series).
 
-> **Major event** [~57:19, estimate] Final appearance: Iris (91 episodes across the series).
+> **Major event** [~42:43, estimate] Final appearance: Iris (91 episodes across the series).
 
 ### Characters
 
@@ -7517,11 +7517,11 @@ The full story is on the Music page of the site.
 
 ### Plot
 
-Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times for each part are anchored to the episode subtitle file, matched to the dialogue.
 
 Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Unending/Transcript) at the Stargate Wiki.
 
-**Part 1 of 4: The Escape · Estimate ~0:00 to ~13:49**
+**Part 1 of 4: The Escape · ~2:50 to ~13:09**
 
 - The **Asgard** (Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty) contact Stargate Command to arrange a rendezvous at the Asgard homeworld because they have news of great importance to share. During the boring journey **Vala Mal Doran** (Claudia Black) (con artist) arranges a surprise birthday party for Dr. **Daniel Jackson** (Michael Shanks), to which he responds with annoyance — since it is not his birthday (and she is only trying to alleviate her own boredom).
 
@@ -7541,13 +7541,13 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Unending/Tran
 
 - After quickly re-entering hyperspace, Carter realizes that the Ori warships are tracking the energy signature of the Asgard computer core, which has been interfaced with all of Odyssey's systems. With no alternative, Landry orders them to head for the nearest planet with an active **Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address) and off-load Odyssey ' s crew.
 
-> **Major line** [~0:00, estimate] **Vala Mal Doran (Claudia Black):** "Being stuck on this ship is worse than being stuck at SGC. I tell you last time I was this bored I took hostages."
+> **Major line** [~2:50, estimate] **Vala Mal Doran (Claudia Black):** "Being stuck on this ship is worse than being stuck at SGC. I tell you last time I was this bored I took hostages."
 
-> **Major event** [~2:11, estimate] Thor dies in this episode.
+> **Major event** [~4:23, subtitle time] Thor dies in this episode.
 
-> **Major line** [~2:11, estimate] **Thor (Michael Shanks):** "You are the Fifth Race. Your role is clear. If there is any hope in preserving the future, it lies with you and your people."
+> **Major line** [~4:23, subtitle time] **Thor (Michael Shanks):** "You are the Fifth Race. Your role is clear. If there is any hope in preserving the future, it lies with you and your people."
 
-**Part 2 of 4: A Discovery · Estimate ~13:49 to ~35:18**
+**Part 2 of 4: A Discovery · ~13:09 to ~38:45**
 
 - As soon as the crew including Major Kevin Marks (Martin Christopher) are all beamed off, SG-1 and Landry remain on board as Carter (Amanda Tapping) tries to disconnect the hyperdrive from the Asgard computer core, hoping to prevent the Ori from tracking the ship. The process is time-consuming, and the Ori ships quickly catch up to resume the attack.
 
@@ -7575,7 +7575,7 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Unending/Tran
 
 - **Vala:** exasperated and energized (and seemingly quite elated with the turn of recent 'romantic' events), volunteers to help Carter, hypothesizing that they could reverse time in the field up to the point they left the Asgard home world, and then disable the hyperdrive. Sam however rules this out as impossible, and attempts to explain that that's not how things works within the dilation field.
 
-**Part 3 of 4: Years pass · Estimate ~35:18 to ~55:09**
+**Part 3 of 4: Years pass · ~38:45 to ~39:35**
 
 - Years pass, as each member of the team attempts to deal with their isolation. Landry develops a gardening hobby, as the plants shoot up around all around him.
 
@@ -7607,9 +7607,9 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Unending/Tran
 
 - They open another hyperspace window and leave before they are destroyed, saving themselves as well as the Asgard's legacy.
 
-> **Major line** [~35:18, estimate] **Daniel Jackson (Michael Shanks):** "I told you to bring something to amuse yourself. I didn't mean me. Or the crew."
+> **Major line** [~38:45, estimate] **Daniel Jackson (Michael Shanks):** "I told you to bring something to amuse yourself. I didn't mean me. Or the crew."
 
-**Part 4 of 4: Back at the SGC · Estimate ~55:09 to ~60:00**
+**Part 4 of 4: Back at the SGC · ~39:35 to ~42:45**
 
 - Back at the SGC, Teal'c (Christopher Judge) refuses to reveal any of the events on the ship to the others, much to Vala's (Claudia Black) disappointment and frustration. She's convinced that over all that time she must have hooked up with someone, and is desperate to find out who - all her guesses incorrect, and unconfirmed by Teal'c.
 
@@ -7619,28 +7619,28 @@ Transcript: [Read the transcript](https://stargate.fandom.com/wiki/Unending/Tran
 
 - With that, SG-1 steps through the gate on their next mission.
 
-> **Major event** [~59:36, estimate] The Daniel Jackson and Ascension story arc closes in this episode.
+> **Major event** [~42:40, estimate] The Daniel Jackson and Ascension story arc closes in this episode.
 
-> **Major event** [~59:36, estimate] The Ori Arc story arc closes in this episode.
+> **Major event** [~42:40, estimate] The Ori Arc story arc closes in this episode.
 
-> **Major event** [~59:36, estimate] The series finale: the last episode of SG-1.
+> **Major event** [~42:40, estimate] The series finale: the last episode of SG-1.
 
 ### Original plot text
 
-**Plot part 1 of 4 · Estimate ~0:00 to ~13:49**
+**Plot part 1 of 4 · ~2:50 to ~13:09**
 
 > **Backstory: Daniel Jackson:** Daniel Jackson: Dr. Daniel Jackson, archaeologist and linguist, the man who deciphered the Stargate and SG-1's conscience.
 
 
 The Asgard contact Stargate Command to arrange a rendezvous at the Asgard homeworld because they have news of great importance to share. During the boring journey Vala Mal Doran (Claudia Black) arranges a surprise birthday party for Dr. Daniel Jackson (Michael Shanks), to which he responds with annoyance — since it is not his birthday (and she is only trying to alleviate her own boredom).
 
-> **Major line** [~0:00, estimate] **Vala Mal Doran (Claudia Black):** "Being stuck on this ship is worse than being stuck at SGC. I tell you last time I was this bored I took hostages."
+> **Major line** [~2:50, estimate] **Vala Mal Doran (Claudia Black):** "Being stuck on this ship is worse than being stuck at SGC. I tell you last time I was this bored I took hostages."
 
 When they arrive at the Asgard home world of Orilla they are greeted by Thor (Michael Shanks) who announces that the Odyssey will be given a complete copy of the Asgard's latest technology. Thor explains that the Asgard's final attempt to fix their inherent gene degradation was a failure yet again, and as a result the entire Asgard race has contracted a terminal illness. The damage from years of such experiments is so severe that they are also no longer able to ascend. However, rather than allowing themselves to slowly die out and have their technology plundered, the Asgard people have decided to give their most sophisticated technology and their entire knowledge base to the Tau'ri, the only race they trust enough to do so, upon whom Thor finally bestows the title "fifth race", before committing mass Suicide.
 
-> **Major event** [~2:11, estimate] Thor dies in this episode.
+> **Major event** [~4:23, subtitle time] Thor dies in this episode.
 
-> **Major line** [~2:11, estimate] **Thor (Michael Shanks):** "You are the Fifth Race. Your role is clear. If there is any hope in preserving the future, it lies with you and your people."
+> **Major line** [~4:23, subtitle time] **Thor (Michael Shanks):** "You are the Fifth Race. Your role is clear. If there is any hope in preserving the future, it lies with you and your people."
 
 is destroyed]] Just as the final installations are completed, three Ori warships exit hyperspace and attack Odyssey. The Asgard beam off the ship, and Odyssey flees. One Ori ship follows, the others turning on the Asgard. However, the Asgard self-destruct their own planet, as planned. With the Odyssey's shields damaged and the hyperdrive temporarily unusable because of the planet's destruction, Landry orders that they come about and use the new, as of yet untested by them, Asgard plasma beam weapons. This succeeds in penetrating the shields of the Ori warship and destroying it, much to Landry's relief and pleasure, as Mitchell (Ben Browder) remarks, "We got 'em".
 
@@ -7651,7 +7651,7 @@ is destroyed]] Just as the final installations are completed, three Ori warships
 
 After entering hyperspace, Lt. Colonel Samantha Carter (Amanda Tapping) discovers some strange readings from the new hyperdrive system, and suggests that they stop using it. Immediately after exiting hyperspace, two more Ori warships emerge. After quickly re-entering hyperspace, Carter realizes that the Ori warships are tracking the energy signature of the Asgard computer core, which has been interfaced with all of Odyssey's systems. With no alternative, Landry orders them to head for the nearest planet with an active Stargate and off-load Odyssey ' s crew.
 
-**Plot part 2 of 4 · Estimate ~13:49 to ~35:18**
+**Plot part 2 of 4 · ~13:09 to ~38:45**
 
 engages another Ori warship]] As soon as the crew including Major Kevin Marks (Martin Christopher) are all beamed off, SG-1 and Landry remain on board as Carter (Amanda Tapping) tries to disconnect the hyperdrive from the Asgard computer core, hoping to prevent the Ori from tracking the ship. The process is time-consuming, and the Ori ships quickly catch up to resume the attack. Odyssey takes several beam shots to the shields causing increasing reflexive damage. Gen Landry orders to concentrate the Odyssey ' s fire on only one target with Mitchell (Ben Browder) steering the ship while attempt to shoot at the same time as Daniel monitors the ship's status. The Asgard energy weapons penetrate the Ori warship's shields, inflicting serious damage. Odyssey's shields fail as a final beam is sent out by the remaining Ori ship. However, just before the beam makes contact - which would no doubt result in the loss of SG-1, Landry and the Asgard technology forever - Carter activates a time dilation field around the ship (one of the new integrated features of the Asgard technology).
 
@@ -7661,16 +7661,16 @@ During their initial months on board, Vala repeatedly tries to seduce Daniel, wh
 
 Vala, exasperated and energized (and seemingly quite elated with the turn of recent 'romantic' events), volunteers to help Carter, hypothesizing that they could reverse time in the field up to the point they left the Asgard home world, and then disable the hyperdrive. Sam however rules this out as impossible, and attempts to explain that that's not how things works within the dilation field.
 
-**Plot part 3 of 4 · Estimate ~35:18 to ~55:09**
+**Plot part 3 of 4 · ~38:45 to ~39:35**
 
 > **Backstory: Teal'c:** Teal'c: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
 
 
 in the Odyssey's Asgard knowledge room]] Years pass, as each member of the team attempts to deal with their isolation. Landry develops a gardening hobby, as the plants shoot up around all around him. Carter (Amanda Tapping) finally learns how to play the cello, something she'd always wished she had time to learn; Daniel (Michael Shanks) continues translating information in the database and with his never ending studies. Teal'c (Christopher Judge) and Mitchell (Ben Browder) spar with each ever more vigorously, as always. Daniel and Vala (Claudia Black) develop their romance, falling cushily into an easy, comfortable relationship. Mitchell also spends much time jogging throughout the ship, growing more frustrated and angry as the years pass him by. Scenes show him wrecking his cabin, and sitting staring longingly in a F-302 fighter-interceptor, contemplating escape (certain death). In another scene, Daniel holds a frustrated crying Vala. After many years, Landry succumbs to old age and dies. Teal'c however, having an extended lifespan, changes very little, except for a shock of gray streak in his hair.
 
-> **Major line** [~35:18, estimate] **Daniel Jackson (Michael Shanks):** "I told you to bring something to amuse yourself. I didn't mean me. Or the crew."
+> **Major line** [~38:45, estimate] **Daniel Jackson (Michael Shanks):** "I told you to bring something to amuse yourself. I didn't mean me. Or the crew."
 
-> **Reference** [~35:18, estimate] The song that played during the montage sequence of the years passing aboard the Odyssey was Have You Ever Seen the Rain? by Creedence Clearwater Revival. Points at **Have You Ever Seen the Rain?** by John Fogerty (1970). Have You Ever Seen the Rain? is a song written by John Fogerty and recorded by Creedence Clearwater Revival, released on the 1970 album Pendulum.
+> **Reference** [~38:45, estimate] The song that played during the montage sequence of the years passing aboard the Odyssey was Have You Ever Seen the Rain? by Creedence Clearwater Revival. Points at **Have You Ever Seen the Rain?** by John Fogerty (1970). Have You Ever Seen the Rain? is a song written by John Fogerty and recorded by Creedence Clearwater Revival, released on the 1970 album Pendulum.
 
 After fifty years, with everybody aging greatly (except for Teal'c), Carter finally figures out how to reverse time within an even smaller localized field. By reversing time back to slightly before the point of dilation (to avoid irresolvable paradoxes), they can stop the program being activated, and install a new program Carter has written onto a crystal to quickly disconnect the Asgard computer core from the hyperdrive. Unfortunately, in a last cruel irony, after maintaining the time dilation field for over 50 years, the ship's power supplies no longer have enough energy to complete the plan.
 
@@ -7678,7 +7678,7 @@ However, Mitchell directs Carter's attention to the Ori energy beam weapon; he t
 
 The ship explodes around Teal'c. Time begins to slow, stop, then slowly starts to reverse… 'followed' by the reversal of the ship's destruction, and then the causal beam. Time is re-set to the moment just before they would've been hit. Teal'c prevents Carter from activating the time dilation field much to Carter's amazement and gives her the control crystal that disconnects the Asgard computer core from the hyperdrive. They open another hyperspace window and leave before they are destroyed, saving themselves as well as the Asgard's legacy.
 
-**Plot part 4 of 4 · Estimate ~55:09 to ~60:00**
+**Plot part 4 of 4 · ~39:35 to ~42:45**
 
 Back at the SGC, Teal'c (Christopher Judge) refuses to reveal any of the events on the ship to the others, much to Vala's (Claudia Black) disappointment and frustration. She's convinced that over all that time she must have hooked up with someone, and is desperate to find out who - all her guesses incorrect, and unconfirmed by Teal'c. However, Daniel (Michael Shanks) jokes that Teal'c did reveal to him several bits of good advice that Daniel read in the Asgard database in the alternate timeline, but they're really just common aphorisms. SG-1 contemplates these words of wisdom — among them "life is too short"—as they prepare for another mission.
 
@@ -7686,11 +7686,11 @@ As the episode—and the series—comes to a close, the team says "Indeed" all a
 
 With that, SG-1 steps through the gate on their next mission.
 
-> **Major event** [~59:36, estimate] The Daniel Jackson and Ascension story arc closes in this episode.
+> **Major event** [~42:40, estimate] The Daniel Jackson and Ascension story arc closes in this episode.
 
-> **Major event** [~59:36, estimate] The Ori Arc story arc closes in this episode.
+> **Major event** [~42:40, estimate] The Ori Arc story arc closes in this episode.
 
-> **Major event** [~59:36, estimate] The series finale: the last episode of SG-1.
+> **Major event** [~42:40, estimate] The series finale: the last episode of SG-1.
 
 ### Characters
 
@@ -7752,7 +7752,7 @@ No Goa'uld is spoken in this episode.
 
 ### References and allusions
 
-- **Reference** [~35:18, estimate] The song that played during the montage sequence of the years passing aboard the Odyssey was Have You Ever Seen the Rain? by Creedence Clearwater Revival. Points at **Have You Ever Seen the Rain?** by John Fogerty (1970) (music reference).
+- **Reference** [~38:45, estimate] The song that played during the montage sequence of the years passing aboard the Odyssey was Have You Ever Seen the Rain? by Creedence Clearwater Revival. Points at **Have You Ever Seen the Rain?** by John Fogerty (1970) (music reference).
   Have You Ever Seen the Rain? is a song written by John Fogerty and recorded by Creedence Clearwater Revival, released on the 1970 album Pendulum.
   Source: Stargate Wiki episode page, Notes
 
