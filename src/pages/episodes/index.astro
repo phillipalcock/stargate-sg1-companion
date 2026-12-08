@@ -1,37 +1,173 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import { exportByCode, firstSentence, humanDate } from '../../lib/companion';
 
 const episodes = (await getCollection('episodes')).sort(
   (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
 );
 const seasons = [...new Set(episodes.map((e) => e.data.season))];
+const allArcs = [...new Set(episodes.flatMap((e) => e.data.arc))].sort();
+const allChars = [...new Set(episodes.flatMap((e) => e.data.characters))].sort();
+
+function seasonIntro(s: number) {
+  const inSeason = episodes.filter((e) => e.data.season === s);
+  const arcCounts = new Map<string, number>();
+  for (const e of inSeason) for (const a of e.data.arc) arcCounts.set(a, (arcCounts.get(a) || 0) + 1);
+  const arcs = [...arcCounts.entries()].sort((a, b) => b[1] - a[1]);
+  const top = [...inSeason].filter((e) => e.data.tvmazeRating > 0)
+    .sort((a, b) => b.data.tvmazeRating - a.data.tvmazeRating).slice(0, 3);
+  return { arcs, top, count: inSeason.length };
+}
 ---
 
-<Base title="Episodes">
-  <h1>Episodes</h1>
-  <p class="meta">All 213 episodes, in order. The site opens at S01E01 and works through them one by one.</p>
-  {seasons.map((s) => (
-    <section>
-      <h2>Season {s}</h2>
-      <p>
-        <a href={`/downloads/seasons/season-${String(s).padStart(2, '0')}.md`} download>
-          Download Season {s} (.md)
-        </a>
-        <span class="meta">The whole season as one study file.</span>
-      </p>
-      <ol>
-        {episodes
-          .filter((e) => e.data.season === s)
-          .map((e) => (
-            <li>
-              <a href={`/episodes/${e.id}/`}>
-                {e.data.code} — {e.data.title}
-              </a>
-              <span class="meta"> · {e.data.airDate}</span>
-            </li>
-          ))}
-      </ol>
-    </section>
-  ))}
+<Base title="Episodes" description="All 213 Stargate SG-1 episodes in order, as cards with stills, ratings and one line summaries, grouped by season with study pack downloads.">
+  <style>
+    .hero {
+      border: 2px solid var(--horizon); border-radius: var(--radius);
+      background: linear-gradient(135deg, var(--mist), #fff);
+      padding: 1.1rem 1.2rem; margin-bottom: 1.2rem;
+    }
+    .hero h1 { margin: 0 0 0.3rem; }
+    .hero p { margin: 0.3rem 0 0.8rem; max-width: 44rem; }
+    .season-jump { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0 1rem; }
+    .season-jump a {
+      background: var(--mist); border: 1.5px solid var(--line); border-radius: 999px;
+      padding: 0.25rem 0.8rem; text-decoration: none; font-weight: 700; font-size: 0.9rem;
+    }
+    .season-jump a:hover { background: var(--mist-2); }
+    .filters {
+      display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: end;
+      background: var(--mist); border: 1.5px solid var(--line); border-radius: var(--radius);
+      padding: 0.8rem 1rem; margin-bottom: 1.2rem;
+    }
+    .filters label { font-weight: 700; font-size: 0.88rem; display: grid; gap: 0.25rem; }
+    .filters select { font: inherit; font-size: 0.95rem; padding: 0.35rem 0.5rem; border-radius: 8px; border: 1.5px solid var(--line); background: #fff; max-width: 15rem; }
+    details.season {
+      border: 1.5px solid var(--line); border-radius: var(--radius);
+      padding: 0.5rem 1rem 1rem; margin: 0 0 1.2rem; background: #fff;
+    }
+    details.season > summary { cursor: pointer; font-size: 1.25rem; font-weight: 800; color: var(--horizon-dark); padding: 0.4rem 0; }
+    .season-intro { background: var(--mist); border-radius: var(--radius); padding: 0.7rem 1rem; margin: 0.5rem 0 0.9rem; font-size: 0.94rem; }
+    .season-intro p { margin: 0.25rem 0; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.9rem; }
+    .ep-card {
+      border: 1.5px solid var(--line); border-radius: var(--radius); overflow: hidden;
+      background: #fff; box-shadow: var(--shadow); display: flex; flex-direction: column;
+    }
+    .ep-card:hover { border-color: var(--horizon); }
+    .ep-card img { width: 100%; height: 128px; object-fit: cover; display: block; background: var(--mist-2); }
+    .ep-card .body { padding: 0.6rem 0.8rem 0.8rem; display: grid; gap: 0.25rem; }
+    .ep-card .code { font-weight: 800; color: var(--teal); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    .ep-card .ttl { font-weight: 700; line-height: 1.3; }
+    .ep-card .ttl a { color: var(--ink); text-decoration: none; }
+    .ep-card .ttl a:hover { color: var(--horizon); text-decoration: underline; }
+    .ep-card .sum { font-size: 0.88rem; color: var(--muted); line-height: 1.45; }
+    .ep-card .facts { font-size: 0.82rem; color: var(--muted); font-weight: 600; }
+    .no-hits { display: none; font-weight: 700; }
+  </style>
+
+  <section class="hero">
+    <h1>Episodes</h1>
+    <p>All 213 episodes, in order. Short cards, one idea each: a still, the facts, and one line of story. Open a season, pick an episode, and work through them one by one.</p>
+    <a class="btn btn-primary" href="/episodes/s01e01/">Start the journey at S01E01, Children of the Gods</a>
+    <a class="btn" href="/start-here/" style="margin-left:0.5rem">New to SG-1? The 20 essential episodes</a>
+  </section>
+
+  <nav class="season-jump" aria-label="Jump to a season">
+    {seasons.map((s) => <a href={`#season-${s}`}>Season {s}</a>)}
+  </nav>
+
+  <div class="filters" role="group" aria-label="Filter episodes">
+    <label>Season
+      <select id="f-season">
+        <option value="">All seasons</option>
+        {seasons.map((s) => <option value={s}>Season {s}</option>)}
+      </select>
+    </label>
+    <label>Story arc
+      <select id="f-arc">
+        <option value="">All arcs</option>
+        {allArcs.map((a) => <option value={a}>{a}</option>)}
+      </select>
+    </label>
+    <label>Character
+      <select id="f-char">
+        <option value="">All characters</option>
+        {allChars.map((c) => <option value={c}>{c}</option>)}
+      </select>
+    </label>
+    <button class="btn" id="f-clear" type="button">Clear filters</button>
+    <span class="meta" id="f-count"></span>
+  </div>
+
+  {seasons.map((s, si) => {
+    const intro = seasonIntro(s);
+    return (
+      <details class="season" id={`season-${s}`} open={si === 0}>
+        <summary>Season {s} · {intro.count} episodes</summary>
+        <div class="season-intro">
+          {intro.arcs.length > 0 && (
+            <p><strong>Story arcs:</strong> {intro.arcs.map(([a, n]) => `${a} (${n})`).join(' · ')}</p>
+          )}
+          {intro.top.length > 0 && (
+            <p><strong>Highest rated:</strong> {intro.top.map((e) => `${e.data.code} ${e.data.title} (${e.data.tvmazeRating})`).join(' · ')}</p>
+          )}
+          <p style="margin-top:0.5rem">
+            <a class="btn" href={`/downloads/seasons/season-${String(s).padStart(2, '0')}.md`} download>Download Season {s} study pack (.md)</a>
+          </p>
+        </div>
+        <div class="cards">
+          {episodes.filter((e) => e.data.season === s).map((e) => {
+            const exp = exportByCode.get(e.data.code);
+            const oneLine = exp ? firstSentence(exp.summary || exp.wikiSynopsis || '') : '';
+            return (
+              <article class="ep-card" data-season={e.data.season} data-arcs={e.data.arc.join('|')} data-chars={e.data.characters.join('|')}>
+                {e.data.image && <img src={e.data.image} alt="" loading="lazy" />}
+                <div class="body">
+                  <span class="code">{e.data.code}</span>
+                  <span class="ttl"><a href={`/episodes/${e.id}/`}>{e.data.title}</a></span>
+                  <span class="facts">{humanDate(e.data.airDate)}{e.data.runtime > 0 && <> · {e.data.runtime} min</>}{e.data.tvmazeRating > 0 && <> · ★ {e.data.tvmazeRating}</>}</span>
+                  {oneLine && <span class="sum">{oneLine}</span>}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </details>
+    );
+  })}
+  <p class="no-hits" id="no-hits">No episodes match those filters. Clear a filter to see more.</p>
+
+  <script>
+    const selS = document.getElementById('f-season');
+    const selA = document.getElementById('f-arc');
+    const selC = document.getElementById('f-char');
+    const countEl = document.getElementById('f-count');
+    const noHits = document.getElementById('no-hits');
+    const cards = [...document.querySelectorAll('.ep-card')];
+    const sections = [...document.querySelectorAll('details.season')];
+    function applyFilters() {
+      const s = selS.value, a = selA.value, c = selC.value;
+      let shown = 0;
+      for (const card of cards) {
+        const ok = (!s || card.dataset.season === s)
+          && (!a || (card.dataset.arcs || '').split('|').includes(a))
+          && (!c || (card.dataset.chars || '').split('|').includes(c));
+        card.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      }
+      for (const sec of sections) {
+        const any = [...sec.querySelectorAll('.ep-card')].some((x) => x.style.display !== 'none');
+        sec.style.display = any ? '' : 'none';
+        if (any && (s || a || c)) sec.open = true;
+      }
+      countEl.textContent = (s || a || c) ? `${shown} of ${cards.length} episodes shown` : '';
+      noHits.style.display = shown === 0 ? 'block' : 'none';
+    }
+    for (const sel of [selS, selA, selC]) sel.addEventListener('change', applyFilters);
+    document.getElementById('f-clear').addEventListener('click', () => {
+      selS.value = ''; selA.value = ''; selC.value = ''; applyFilters();
+    });
+  </script>
 </Base>
