@@ -393,6 +393,66 @@ try {
   warns.push(`goauld validation failed: ${e.message}`);
 }
 
+// ---- References, memes, callbacks and production coverage ----
+try {
+  const rdir = path.join(root, 'src', 'data', 'references');
+  const rfiles = new Map();
+  if (existsSync(rdir)) {
+    for (const name of readdirSync(rdir)) {
+      if (!name.endsWith('.json')) continue;
+      const r = JSON.parse(readFileSync(path.join(rdir, name), 'utf8'));
+      if (r.code) rfiles.set(r.code, r);
+    }
+  }
+  const allCodes = [...exp.episodes.map((x) => x.code), 'MOVIE'];
+  const codeSet = new Set(allCodes);
+  const paraCounts = new Map();
+  for (const e of exp.episodes) {
+    paraCounts.set(e.code, (e.longPlot || '').split(/\n{2,}/).map((p) => p.trim()).filter(Boolean).length);
+  }
+  {
+    const movieV2 = JSON.parse(readFileSync(path.join(root, 'src/data/movie.json'), 'utf8'));
+    paraCounts.set('MOVIE', (movieV2.longPlot || '').split(/\n{2,}/).map((p) => p.trim()).filter(Boolean).length);
+  }
+  let rChecked = 0, rUnchecked = 0, rRefs = 0, rMemes = 0, rCallbacks = 0, rRejected = 0;
+  let rNoRefs = 0, rNoMemes = 0, rNoCallbacks = 0;
+  const kindCounts = new Map();
+  const prodCounts = { locations: 0, goofs: 0, commentary: 0, broadcast: 0, homeMedia: 0, explainers: 0 };
+  const uncheckedRefs = [];
+  let dashHits = 0, badLater = 0, badPara = 0;
+  for (const code of allCodes) {
+    const r = rfiles.get(code);
+    if (!r || !r.checked) { rUnchecked++; uncheckedRefs.push(code); continue; }
+    rChecked++;
+    const refs = Array.isArray(r.references) ? r.references : [];
+    const memes = Array.isArray(r.memes) ? r.memes : [];
+    const cbs = Array.isArray(r.callbacks) ? r.callbacks : [];
+    rRefs += refs.length; rMemes += memes.length; rCallbacks += cbs.length;
+    rRejected += Array.isArray(r.rejected) ? r.rejected.length : 0;
+    if (!refs.length) rNoRefs++;
+    if (!memes.length) rNoMemes++;
+    if (!cbs.length) rNoCallbacks++;
+    for (const x of refs) kindCounts.set(x.kind || 'unspecified', (kindCounts.get(x.kind || 'unspecified') || 0) + 1);
+    const prod = r.production || {};
+    for (const k of Object.keys(prodCounts)) if (Array.isArray(prod[k])) prodCounts[k] += prod[k].length;
+    const raw = JSON.stringify(r);
+    if (/[—–]/.test(raw)) dashHits++;
+    for (const x of [...refs, ...memes, ...cbs]) {
+      if (typeof x.para === 'number' && x.para >= (paraCounts.get(code) || 0)) badPara++;
+    }
+    for (const cb of cbs) if (!codeSet.has(cb.laterCode)) badLater++;
+  }
+  console.log(`References: ${rChecked} units checked, ${rUnchecked} not yet checked. ${rRefs} references (${[...kindCounts.entries()].map(([k, v]) => `${k} ${v}`).join(', ')}), ${rNoRefs} units with none documented.`);
+  console.log(`Memes: ${rMemes} documented, ${rNoMemes} units with none. Callbacks: ${rCallbacks}, ${rNoCallbacks} units with none. Rejected candidates logged: ${rRejected}.`);
+  console.log(`Production: locations ${prodCounts.locations}, broadcast ${prodCounts.broadcast}, commentary ${prodCounts.commentary}, home media ${prodCounts.homeMedia}, goofs ${prodCounts.goofs}, explainers ${prodCounts.explainers}.`);
+  if (rUnchecked > 0) warns.push(`REFERENCES: ${rUnchecked} units not yet checked: ${uncheckedRefs.slice(0, 12).join(', ')}${uncheckedRefs.length > 12 ? ', ...' : ''}`);
+  if (dashHits > 0) warns.push(`REFERENCES: ${dashHits} data files contain an em or en dash.`);
+  if (badLater > 0) warns.push(`REFERENCES: ${badLater} callbacks name a laterCode that is not a real episode.`);
+  if (badPara > 0) warns.push(`REFERENCES: ${badPara} entries anchor to a paragraph past the end of the plot text (use para null with a scene label).`);
+} catch (e) {
+  warns.push(`references validation failed: ${e.message}`);
+}
+
 // ---- Before You Watch briefing coverage ----
 try {
   const bCtx = buildBriefingContext(exp);

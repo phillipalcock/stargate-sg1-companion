@@ -56,6 +56,27 @@ const goauldByCode = new Map();
     }
   }
 }
+const referencesByCode = new Map();
+{
+  const rdir = path.join(root, 'src', 'data', 'references');
+  if (existsSync(rdir)) {
+    for (const name of readdirSync(rdir)) {
+      if (!name.endsWith('.json')) continue;
+      const r = JSON.parse(readFileSync(path.join(rdir, name), 'utf8'));
+      if (r.code) referencesByCode.set(r.code, r);
+    }
+  }
+}
+// Reverse callback lookup: laterCode -> [{ fromCode, cb }], so the later
+// episode's sheet can carry the "You have seen this before" note from the
+// same record that puts "This comes back" on the earlier episode.
+const incomingByCode = new Map();
+for (const [fromCode, r] of referencesByCode) {
+  for (const cb of r.callbacks || []) {
+    if (!incomingByCode.has(cb.laterCode)) incomingByCode.set(cb.laterCode, []);
+    incomingByCode.get(cb.laterCode).push({ fromCode, cb });
+  }
+}
 const MONTHS = [
   'January', 'February', 'March', 'April', 'May', 'June',
   'July', 'August', 'September', 'October', 'November', 'December',
@@ -224,6 +245,16 @@ function episodeSheet(ep, level, standalone) {
       out.push(`- **${it.label}:** ${bAnn(it.text)}${it.link ? ' (The film has its own page on the site.)' : ''}`);
     }
     if (bRaw.catchUp.items.length) out.push('');
+    const incoming = incomingByCode.get(ep.code) || [];
+    if (incoming.length) {
+      out.push('**You have seen this before**', '');
+      for (const { fromCode, cb } of incoming) {
+        const fromTitle = fromCode === 'MOVIE' ? 'Stargate, the 1994 film' : (episodes.find((e) => e.code === fromCode)?.title || fromCode);
+        const label = fromCode === 'MOVIE' ? 'The film' : `${fromCode}: ${fromTitle}`;
+        out.push(`- **${label}:** ${cb.seenNote || String(cb.note || '').replace(/^This comes back:\s*/i, '')}`);
+      }
+      out.push('');
+    }
     if (bRaw.oneToWatch.watch.length || bRaw.oneToWatch.stakes || bRaw.oneToWatch.arcsLine) {
       out.push('**One to watch**', '');
       for (const w of bRaw.oneToWatch.watch) out.push(`- ${bAnn(w.line)}`);
@@ -287,6 +318,22 @@ function episodeSheet(ep, level, standalone) {
         for (const bl of backstoryLines(i)) out.push(bl, '');
         out.push(annParas[i], '');
         out.push(...momentLines(i));
+        {
+          const rd = referencesByCode.get(ep.code);
+          if (rd) {
+            const est = t.paraBasis ? t.paraBasis[i] === 'estimate' : t.estimated;
+            const when = ` [~${fmtClock(t.paraStart[i] || 0)}, ${est ? 'estimate' : 'subtitle time'}]`;
+            for (const r of (rd.references || []).filter((x) => x.para === i)) {
+              out.push(`> **Reference**${when} ${r.moment} Points at **${r.work}**${r.creator ? ` by ${r.creator}` : ''}${r.year ? ` (${r.year})` : ''}. ${r.explainer || ''}`, '');
+            }
+            for (const r of (rd.memes || []).filter((x) => x.para === i)) {
+              out.push(`> **Meme**${when} **${r.name}**: ${r.moment} ${r.usage || ''}`, '');
+            }
+            for (const r of (rd.callbacks || []).filter((x) => x.para === i)) {
+              out.push(`> **This comes back**${when} ${r.note} (${r.laterCode}: ${r.laterTitle || r.laterCode})`, '');
+            }
+          }
+        }
         {
           const cm = crisisMoment;
           const dc = !cm ? pickCrisis({ plotParagraphs: plotParas }) : null;
@@ -353,6 +400,63 @@ function episodeSheet(ep, level, standalone) {
       }
     } else {
       out.push(goa.note || "No Goa'uld is spoken in this episode.", '');
+    }
+  }
+
+  const rd = referencesByCode.get(ep.code);
+  if (rd) {
+    const t2 = ep.longPlot ? computeTimings(cleanPlotParagraphs(ep.longPlot), ep.runtime || 0, timingOverrides.get(ep.code) || null) : null;
+    const whenFor = (r) => {
+      if (typeof r.para === 'number' && t2) {
+        const est = t2.paraBasis ? t2.paraBasis[r.para] === 'estimate' : t2.estimated;
+        return ` [~${fmtClock(t2.paraStart[r.para] || 0)}, ${est ? 'estimate' : 'subtitle time'}]`;
+      }
+      return r.scene ? ` (${r.scene})` : '';
+    };
+    out.push(`${S} References and allusions`, '');
+    const refs = rd.references || [], memes = rd.memes || [], cbs = rd.callbacks || [];
+    if (refs.length || memes.length || cbs.length) {
+      for (const r of refs) {
+        out.push(`- **Reference**${whenFor(r)} ${r.moment} Points at **${r.work}**${r.creator ? ` by ${r.creator}` : ''}${r.year ? ` (${r.year})` : ''} (${r.kind}).`);
+        if (r.explainer) out.push(`  ${r.explainer}`);
+        if (r.source) out.push(`  Source: ${r.source}`);
+        out.push('');
+      }
+      for (const r of memes) {
+        out.push(`- **Meme**${whenFor(r)} **${r.name}**: ${r.moment}`);
+        if (r.usage) out.push(`  ${r.usage}`);
+        if (r.seeAlso) out.push(`  The full story of this one is told under ${r.seeAlso} in this Companion.`);
+        if (r.source) out.push(`  Source: ${r.source}`);
+        out.push('');
+      }
+      for (const r of cbs) {
+        out.push(`- **This comes back**${whenFor(r)} ${r.note} (${r.laterCode}: ${r.laterTitle || r.laterCode})`);
+        if (r.source) out.push(`  Source: ${r.source}`);
+        out.push('');
+      }
+    } else {
+      out.push(`No references, memes or callbacks are documented for this ${ep.code === 'MOVIE' ? 'film' : 'episode'} in the sources checked: ${(rd.sourcesChecked || []).join('; ')}.`, '');
+    }
+    out.push(`${S} Production and details`, '');
+    const prod = rd.production || {};
+    const prodCats = [
+      ['locations', 'Filming locations'], ['broadcast', 'Broadcast'], ['commentary', 'Commentary'],
+      ['homeMedia', 'Home media'], ['goofs', 'Goofs and errors'], ['explainers', 'The real world behind it'],
+    ];
+    let anyProd = false;
+    for (const [key, label] of prodCats) {
+      const items = Array.isArray(prod[key]) ? prod[key] : [];
+      if (!items.length) continue;
+      anyProd = true;
+      out.push(`**${label}**`, '');
+      for (const it of items) {
+        out.push(key === 'explainers' ? `- **${it.term}:** ${it.text}` : `- ${it.text}`);
+        if (it.source) out.push(`  Source: ${it.source}`);
+      }
+      out.push('');
+    }
+    if (!anyProd) {
+      out.push(`No production details are documented for this ${ep.code === 'MOVIE' ? 'film' : 'episode'} in the sources checked: ${(rd.sourcesChecked || []).join('; ')}.`, '');
     }
   }
 

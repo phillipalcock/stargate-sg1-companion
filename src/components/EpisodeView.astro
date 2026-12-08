@@ -230,6 +230,14 @@ for (let i = 0; i < plot.paragraphs.length; i += CHUNK) plotChunks.push(plot.par
 const timingOverride = (timingOverrideModules[`/src/data/timings/${d.code}.json`] as any)?.default || null;
 const timings = computeTimings(plot.paragraphs, d.runtime, timingOverride);
 const transcript = (transcriptsData as Record<string, { url: string; fallback?: string }>)[d.code] || null;
+// Time label for a plot paragraph, following the exactness rule: a real
+// subtitle anchored time where the timings data has one, otherwise the
+// guide time labelled Estimate on the element itself.
+const paraTimeLabel = (para: number) => {
+  const t = timings.paraStart[para] || 0;
+  const est = timings.paraBasis ? timings.paraBasis[para] === 'estimate' : timings.estimated;
+  return `~${fmtClock(t)} · ${est ? 'Estimate' : 'Subtitle time'}`;
+};
 
 const goauldModules = import.meta.glob('../data/goauld/*.json', { eager: true, import: 'default' }) as Record<string, any>;
 const goauld: any = (Object.values(goauldModules).find((m: any) => m && m.code === d.code) as any) || null;
@@ -237,6 +245,41 @@ const goauldLines: any[] = goauld && Array.isArray(goauld.lines) ? goauld.lines 
 const goauldForChunk = (n: number) => goauldLines.filter((l: any) => l.chunk === n);
 const goauldForPara = (paraIdx: number) =>
   goauldLines.map((l: any, idx: number) => ({ l, idx })).filter(({ l }: any) => l.para === paraIdx);
+// References, memes, callbacks and production details: one research pass
+// per episode, in src/data/references/<CODE>.json. References and memes sit
+// in the plot flow at their paragraph; callbacks point forward from this
+// episode, and the same record renders as "You have seen this before" in
+// the catch-up of the later episode it names.
+const refModules = import.meta.glob('../data/references/*.json', { eager: true, import: 'default' }) as Record<string, any>;
+const refsData: any = (Object.values(refModules).find((m: any) => m && m.code === d.code) as any) || null;
+const refList: any[] = refsData && Array.isArray(refsData.references) ? refsData.references : [];
+const memeList: any[] = refsData && Array.isArray(refsData.memes) ? refsData.memes : [];
+const callbackList: any[] = refsData && Array.isArray(refsData.callbacks) ? refsData.callbacks : [];
+const production: any = refsData && refsData.production ? refsData.production : null;
+const PROD_CATS: { key: string; label: string }[] = [
+  { key: 'locations', label: 'Filming locations' },
+  { key: 'broadcast', label: 'Broadcast' },
+  { key: 'commentary', label: 'Commentary' },
+  { key: 'homeMedia', label: 'Home media' },
+  { key: 'goofs', label: 'Goofs and errors' },
+  { key: 'explainers', label: 'The real world behind it' },
+];
+const prodCount = production ? PROD_CATS.reduce((n: number, c: any) => n + (Array.isArray(production[c.key]) ? production[c.key].length : 0), 0) : 0;
+const refsForPara = (paraIdx: number) => refList.filter((r: any) => r.para === paraIdx);
+const memesForPara = (paraIdx: number) => memeList.filter((r: any) => r.para === paraIdx);
+const callbacksForPara = (paraIdx: number) => callbackList.filter((r: any) => r.para === paraIdx);
+const titleForCode = (code: string) =>
+  code === 'MOVIE' ? 'Stargate, the 1994 film' : ((exportByCode.get(code) as any)?.title || code);
+const hrefForCode = (code: string) => (code === 'MOVIE' ? '/movie/' : `/episodes/${code.toLowerCase()}/`);
+const incomingCallbacks: any[] = [];
+for (const m of Object.values(refModules)) {
+  const f: any = m as any;
+  if (!f || !Array.isArray(f.callbacks)) continue;
+  for (const cb of f.callbacks) {
+    if (cb.laterCode === d.code) incomingCallbacks.push({ fromCode: f.code, ...cb });
+  }
+}
+incomingCallbacks.sort((a: any, b: any) => seriesOrder.indexOf(a.fromCode) - seriesOrder.indexOf(b.fromCode));
 // Explained plot: Phil's template (titled parts, sub-headings, labelled
 // bullets, first-use definitions and character introductions), generated
 // from the same data. The Original plot view keeps the raw chunks.
@@ -497,6 +540,16 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   .char-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: #5b3482; }
   .goa-li .line-callout, .goa-li .char-callout { margin: 0; }
   .goa-li .goa-callout { margin: 0; }
+  .ref-marker { border-left: 4px solid #2e6da4; background: #eef4fa; border-radius: 0 8px 8px 0; padding: 0.5rem 0.8rem; margin: 0.7rem 0 0.2rem; font-size: 0.94rem; }
+  .ref-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: #1c4e79; }
+  .meme-marker { border-left: 4px solid #7a4fa3; background: #f4effa; border-radius: 0 8px 8px 0; padding: 0.5rem 0.8rem; margin: 0.7rem 0 0.2rem; font-size: 0.94rem; }
+  .meme-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: #5b3482; }
+  .callback-callout { border-left: 4px solid var(--teal); background: #eef7f5; border-radius: 0 8px 8px 0; padding: 0.55rem 0.8rem; margin: 0.7rem 0 0.2rem; }
+  .callback-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: #0f5f56; }
+  .goa-li .ref-marker, .goa-li .meme-marker, .goa-li .callback-callout { margin: 0; }
+  .prod-list { padding-left: 1.2rem; }
+  .prod-list li { margin: 0.45rem 0; line-height: 1.5; }
+  .prod-src { display: block; font-size: 0.8rem; color: var(--muted, #5a6a76); }
   .goa-list li { margin: 0.7rem 0; }
   .goa-list .goa-text { font-size: 1.02rem; }
   .goa-note { margin: 0.15rem 0; font-size: 0.92rem; }
@@ -597,6 +650,8 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   <a href="#summary">Summary</a>
   <a href="#before-you-watch">Before you watch</a>
   <a href="#plot">Plot</a>
+  {refsData && <a href="#references">References</a>}
+  {refsData && <a href="#production">Production</a>}
   {quotes.length > 0 && <a href="#quotes">Quotes</a>}
   {trivia.length > 0 && <a href="#trivia">Trivia</a>}
   <a href="#mission-file">Mission file</a>
@@ -693,6 +748,19 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
       {it.link && <> <a href={it.link}>Open the film page</a>.</>}
     </p>
   ))}
+  {incomingCallbacks.length > 0 && (
+    <>
+      <p><span class="b-label">You have seen this before:</span></p>
+      <ul>
+        {incomingCallbacks.map((cb: any) => (
+          <li>
+            <a href={hrefForCode(cb.fromCode)}>{cb.fromCode === 'MOVIE' ? 'The film' : `${cb.fromCode}: ${titleForCode(cb.fromCode)}`}</a>:{' '}
+            {cb.seenNote || String(cb.note || '').replace(/^This comes back:\s*/i, '')}
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
 
   {(briefing.oneToWatch.watch.length > 0 || briefing.oneToWatch.stakes) && (
     <>
@@ -813,6 +881,29 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
                           </aside>
                         </li>
                       ))}
+                      {b.paraEnd && refsForPara(b.paraIndex).map((r: any) => (
+                        <li class="goa-li">
+                          <p class="ref-marker"><span class="ref-tag">Reference</span>{' '}
+                            <span class="goa-time">{paraTimeLabel(b.paraIndex)}</span>{' '}
+                            {r.moment} Points at <strong>{r.work}</strong>{r.creator ? <> by {r.creator}</> : ''}{r.year ? <> ({r.year})</> : ''}. {r.explainer}</p>
+                        </li>
+                      ))}
+                      {b.paraEnd && memesForPara(b.paraIndex).map((r: any) => (
+                        <li class="goa-li">
+                          <p class="meme-marker"><span class="meme-tag">Meme</span>{' '}
+                            <span class="goa-time">{paraTimeLabel(b.paraIndex)}</span>{' '}
+                            <strong>{r.name}</strong>: {r.moment} {r.usage}</p>
+                        </li>
+                      ))}
+                      {b.paraEnd && callbacksForPara(b.paraIndex).map((r: any) => (
+                        <li class="goa-li">
+                          <aside class="callback-callout">
+                            <span class="callback-tag">This comes back</span>{' '}
+                            <span class="goa-time">{paraTimeLabel(b.paraIndex)}</span>
+                            <p class="goa-note">{r.note} See <a href={hrefForCode(r.laterCode)}>{r.laterCode}: {r.laterTitle || titleForCode(r.laterCode)}</a>.</p>
+                          </aside>
+                        </li>
+                      ))}
                     </>
                   ))}
                 </ul>
@@ -876,6 +967,23 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
                   )}
                 </>
               ))}
+              {refsForPara(i * CHUNK + j).map((r: any) => (
+                <p class="ref-marker"><span class="ref-tag">Reference</span>{' '}
+                  <span class="goa-time">{paraTimeLabel(i * CHUNK + j)}</span>{' '}
+                  {r.moment} Points at <strong>{r.work}</strong>{r.creator ? <> by {r.creator}</> : ''}{r.year ? <> ({r.year})</> : ''}. {r.explainer}</p>
+              ))}
+              {memesForPara(i * CHUNK + j).map((r: any) => (
+                <p class="meme-marker"><span class="meme-tag">Meme</span>{' '}
+                  <span class="goa-time">{paraTimeLabel(i * CHUNK + j)}</span>{' '}
+                  <strong>{r.name}</strong>: {r.moment} {r.usage}</p>
+              ))}
+              {callbacksForPara(i * CHUNK + j).map((r: any) => (
+                <aside class="callback-callout">
+                  <span class="callback-tag">This comes back</span>{' '}
+                  <span class="goa-time">{paraTimeLabel(i * CHUNK + j)}</span>
+                  <p class="goa-note">{r.note} See <a href={hrefForCode(r.laterCode)}>{r.laterCode}: {r.laterTitle || titleForCode(r.laterCode)}</a>.</p>
+                </aside>
+              ))}
             </>
           ))}
         </div>
@@ -931,6 +1039,93 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
       </>
     ) : (
       <p>{goauld.note || `No Goa'uld is spoken in this ${isMovie ? 'film' : 'episode'}. Checked against: ${(goauld.sourcesChecked || []).join('; ')}.`}</p>
+    )}
+  </section>
+)}
+
+{refsData && (
+  <section id="references">
+    <h2>References and allusions</h2>
+    {refList.length > 0 || memeList.length > 0 || callbackList.length > 0 ? (
+      <>
+        <p class="meta">Each entry is documented in the source named with it, and the markers in the plot sit at the moment itself. This is the collected list.</p>
+        {refList.length > 0 && (
+          <>
+            <h3>References</h3>
+            <ol class="goa-list">
+              {refList.map((r: any) => (
+                <li>
+                  <p class="goa-text">{typeof r.para === 'number' ? <><span class="goa-time">{paraTimeLabel(r.para)}</span> </> : r.scene ? <><span class="goa-time">{r.scene}</span> </> : null}{r.moment}</p>
+                  <p class="goa-meta">Points at <strong>{r.work}</strong>{r.creator ? <> by {r.creator}</> : ''}{r.year ? <> ({r.year})</> : ''} · {r.kind}</p>
+                  {r.explainer && <p class="goa-note">{r.explainer}</p>}
+                  {r.source && <p class="goa-src">Source: {r.source}</p>}
+                </li>
+              ))}
+            </ol>
+          </>
+        )}
+        {memeList.length > 0 && (
+          <>
+            <h3>Memes and fandom shorthand</h3>
+            <ol class="goa-list">
+              {memeList.map((r: any) => (
+                <li>
+                  <p class="goa-text">{typeof r.para === 'number' ? <><span class="goa-time">{paraTimeLabel(r.para)}</span> </> : r.scene ? <><span class="goa-time">{r.scene}</span> </> : null}{r.name}</p>
+                  <p class="goa-meta">{r.moment}</p>
+                  {r.usage && <p class="goa-note">{r.usage}</p>}
+                  {r.seeAlso && <p class="goa-note">The full story of this one is told on <a href={hrefForCode(r.seeAlso)}>{r.seeAlso}: {titleForCode(r.seeAlso)}</a>.</p>}
+                  {r.source && <p class="goa-src">Source: {r.source}</p>}
+                </li>
+              ))}
+            </ol>
+          </>
+        )}
+        {callbackList.length > 0 && (
+          <>
+            <h3>This comes back</h3>
+            <ol class="goa-list">
+              {callbackList.map((r: any) => (
+                <li>
+                  <p class="goa-text">{typeof r.para === 'number' ? <><span class="goa-time">{paraTimeLabel(r.para)}</span> </> : r.scene ? <><span class="goa-time">{r.scene}</span> </> : null}Comes back in <a href={hrefForCode(r.laterCode)}>{r.laterCode}: {r.laterTitle || titleForCode(r.laterCode)}</a></p>
+                  <p class="goa-note">{r.note}</p>
+                  {r.source && <p class="goa-src">Source: {r.source}</p>}
+                </li>
+              ))}
+            </ol>
+          </>
+        )}
+      </>
+    ) : (
+      <p>No references, memes or callbacks are documented for this {isMovie ? 'film' : 'episode'} in the sources checked: {(refsData.sourcesChecked || []).join('; ')}.</p>
+    )}
+  </section>
+)}
+
+{refsData && (
+  <section id="production" class="card focus-hide">
+    <h2>Production and details</h2>
+    {prodCount > 0 ? (
+      <>
+        {PROD_CATS.map((c: any) => {
+          const items = production && Array.isArray(production[c.key]) ? production[c.key] : [];
+          if (items.length === 0) return null;
+          return (
+            <>
+              <h3>{c.label}</h3>
+              <ul class="prod-list">
+                {items.map((it: any) => (
+                  <li>
+                    {c.key === 'explainers' ? <><strong>{it.term}:</strong> {it.text}</> : it.text}
+                    {it.source && <span class="prod-src">Source: {it.source}</span>}
+                  </li>
+                ))}
+              </ul>
+            </>
+          );
+        })}
+      </>
+    ) : (
+      <p>No production details are documented for this {isMovie ? 'film' : 'episode'} in the sources checked: {(refsData.sourcesChecked || []).join('; ')}.</p>
     )}
   </section>
 )}
