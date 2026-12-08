@@ -376,7 +376,7 @@ explodes.]] SG-1 reunites near the facility entrance and quickly head for the St
 ### Study questions
 
 1. SG-1 travels to PX9-757 in "Upgrades". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Anise of the Tok'ra arrives on Earth to test Atanik armbands on SG-1, and notices that they cause the team to be physically augmented." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -516,7 +516,7 @@ Teal'c meets Tanith face-to-face before leaving the Tok'ra base, and though bare
 ### Study questions
 
 1. SG-1 travels to Chulak in "Crossroads". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Shan'auc, one of Teal'c's old flames and priestess of Chulak claims to have taught her symbiote to despise the Goa'uld." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -646,7 +646,7 @@ However, they realize that Martouf could well be one. This conclusion proves to 
 ### Study questions
 
 1. SG-1 travels to P6Y-325 in "Divide and Conquer". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "The Tok'ra and Tau'ri plan a treaty for their alliance." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1059,7 +1059,7 @@ It turns out that the Unas is taking him to another Unas, who is apparently his 
 ### Study questions
 
 1. SG-1 travels to P3X-888 in "The First Ones". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. What is the central problem in "The First Ones", and which character's choice decides how it ends?
 
 ### My notes
@@ -1555,7 +1555,7 @@ A while later, the SGC receives the message from Sam and the control room erupts
 ### Study questions
 
 1. SG-1 travels to Chulak in "Tangent". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Teal'c and Colonel Jack O'Neill test a Death Glider they acquired from Apophis in the past." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1671,7 +1671,7 @@ As Sam, Daniel and Fraiser tend to Rayner, Osiris' ship leaves the pyramids wher
 
 ### Study questions
 
-1. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+1. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 2. What is the central problem in "The Curse", and which character's choice decides how it ends?
 3. What does "The Curse" change for the team or the galaxy — what is different afterwards?
 
@@ -2661,7 +2661,7 @@ Darian attempts to help robot O'Neill as best he can, although the double tells 
 ### Study questions
 
 1. SG-1 travels to Altair in "Double Jeopardy". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1 arrives on Juna, where they are captured by Cronus' forces, where Cronus himself doesn't take the reunion well." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -2795,7 +2795,7 @@ It then cuts to a view of the two giant ships who are now in a stand-off with ea
 ### Study questions
 
 1. SG-1 travels to Vorash in "Exodus". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1 returns to Vorash in a Ha'tak vessel that once belonged to Cronus to help the Tok'ra move to a new planet." What causes this situation, and how is it resolved — or left open?
 
 ### My notes

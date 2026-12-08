@@ -320,7 +320,7 @@ At a palace and under the command of Apophis'
 ### Study questions
 
 1. SG-1 travels to Abydos in "Children of the Gods". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "One year after the original mission to Abydos, Earth's Stargate activates unexpectedly." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -466,7 +466,7 @@ For a second, SG-1 stand there, examining the Stargate before they head through 
 ### Study questions
 
 1. SG-1 travels to Abydos in "The Enemy Within". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "While Stargate Command and the military decide Teal'c's fate and unbeknownst to the team, a nearly-mature Goa'uld is slowly taking control of Major Charles Kawalsky." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1121,7 +1121,7 @@ SG-1 return to where the Stargate was, and are greeted by Anteaus and Nafrayu, w
 ### Study questions
 
 1. SG-1 travels to Gaia in "The Nox". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "After increased pressure to acquire advanced technology from their missions, SG-1 travel to the planet Gaia in order to capture a creature apparently capable of rendering itself invisible." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1619,7 +1619,7 @@ After a brief reconciliation, Drey'auc leaves with Rya'c, and Bra'tac takes them
 ### Study questions
 
 1. SG-1 travels to Chulak in "Bloodlines". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "In order to learn more about Goa'uld symbiotes, SG-1 returns to Chulak to retrieve one." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -2023,7 +2023,7 @@ The episode closes with Daniel, Carter, and Teal'c walking through a park with C
 ### Study questions
 
 1. SG-1 travels to Hanka in "Singularity". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1 arrives on the planet Hanka and learns that everyone, natives and Stargate Command personnel alike, has died from a mysterious disease." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -2355,7 +2355,7 @@ Back in the cave, O'Neill and Carter have fallen unconscious, only to be re-awak
 ### Study questions
 
 1. SG-1 travels to P4A-771 in "Solitudes". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "After fleeing from a planet full of Jaffa, a mysterious power surge from the Stargate separates Dr." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -2606,7 +2606,7 @@ As they prepare to take Daniel back to the SGC, Daniel suddenly awakens and fran
 ### Study questions
 
 1. SG-1 travels to Abydos in "There But for the Grace of God". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. What is the central problem in "There But for the Grace of God", and which character's choice decides how it ends?
 
 ### My notes
@@ -2854,7 +2854,7 @@ TO BE CONTINUED...
 ### Study questions
 
 1. SG-1 travels to Abydos in "Within the Serpent's Grasp". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "The Stargate Program is shut down after Senator Robert Kinsey's visit, but SG-1 still plans to stop the Goa'uld invasion." What causes this situation, and how is it resolved — or left open?
 
 ### My notes

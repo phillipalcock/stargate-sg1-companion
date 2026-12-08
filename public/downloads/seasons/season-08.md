@@ -420,7 +420,7 @@ It then cuts to a close up of a deep snow blizzard, and as it pans away, it's sh
 ### Study questions
 
 1. SG-1 travels to P4X-650 in "Lockdown". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "After Jack O'Neill is promoted to Brigadier General and commander of Stargate Command, and months after defeating Anubis' fleet, the Russians are combing the wreckage, where they encounter a strange entity." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -554,7 +554,7 @@ On Jack O'Neill's desk is a letter of Resignation. As the camera zooms in we see
 ### Study questions
 
 1. SG-1 travels to Amra in "Zero Hour". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Days before a visit from President Henry Hayes, Brigadier General Jack O'Neill has second thoughts about being the leader of Stargate Command." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1682,7 +1682,7 @@ Finally, it turns out that the Prometheus has sustained too much hull damage to 
 ### Study questions
 
 1. SG-1 travels to Oran in "Prometheus Unbound". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. What is the central problem in "Prometheus Unbound", and which character's choice decides how it ends?
 
 ### My notes
@@ -2533,7 +2533,7 @@ The final scene is of Sam and Jack, fishing at Jack's cabin. She remarks on how 
 ### Study questions
 
 1. SG-1 travels to Astral Diner in "Threads". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "After the defeat of the Replicators, Dr." What causes this situation, and how is it resolved — or left open?
 
 ### My notes

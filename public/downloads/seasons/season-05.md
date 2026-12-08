@@ -321,7 +321,7 @@ The team realizes that Teal'c has returned to them. Teal'c gladly admits that Ap
 ### Study questions
 
 1. SG-1 travels to Chulak in "Threshold". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Even after Apophis' death, Teal'c is still brainwashed." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -563,7 +563,7 @@ In the end Kaiael thanks them for their help and tells them that his people will
 ### Study questions
 
 1. SG-1 travels to P3R-233 in "The Fifth Man". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1 is forced to abandon Colonel Jack O'Neill and the team's fifth member, Lt." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -811,7 +811,7 @@ Back in the infirmary, Carter teases Cassandra about how she kissed Dominic and 
 ### Study questions
 
 1. SG-1 travels to Hanka in "Rite of Passage". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "On her sixteenth birthday, Cassandra Fraiser falls ill and begins exhibiting telekinesis." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1051,7 +1051,7 @@ Back on Earth, in the SGC briefing room, the surviving Russian backs up O'Neill'
 ### Study questions
 
 1. SG-1 travels to P2X-338 in "The Tomb". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "After a team from the Russian Stargate Program goes missing on P2X-338, SG-1 and another Russian team are sent to retrieve them." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1169,7 +1169,7 @@ Back at the SGC Hammond debriefs them and try to determine who was controlling T
 ### Study questions
 
 1. SG-1 travels to Sarita in "Between Two Fires". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "The Tollans are suddenly willing to give away their Ion cannons to the Tau'ri to protect Earth." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -2103,7 +2103,7 @@ TO BE CONTINUED...
 ### Study questions
 
 1. SG-1 travels to Bubastis in "Summit". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. What is the central problem in "Summit", and which character's choice decides how it ends?
 
 ### My notes
@@ -2223,7 +2223,7 @@ Daniel and Selmak leave the ship, which at this point is beyond a quick repair j
 ### Study questions
 
 1. SG-1 travels to Revanna in "Last Stand". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. What is the central problem in "Last Stand", and which character's choice decides how it ends?
 
 ### My notes
@@ -2345,7 +2345,7 @@ Fortunately, not long after, a Tok'ra ship piloted by Jalen appears to give them
 ### Study questions
 
 1. SG-1 travels to Revanna in "Fail Safe". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "An asteroid is on a collision course for Earth." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -2736,7 +2736,7 @@ The Jaffa bring Jack and Grogan to the Sentinel and demand that Carter's team lo
 ### Study questions
 
 1. SG-1 travels to Latona in "The Sentinel". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "The Goa'uld System Lord, Svarog, is planning on taking back Latona to his control." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -3029,7 +3029,7 @@ That night, O'Neill, Carter, and Teal'c are on their way out of the base to go o
 ### Study questions
 
 1. SG-1 travels to Adara in "Revelations". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. What is the central problem in "Revelations", and which character's choice decides how it ends?
 
 ### My notes

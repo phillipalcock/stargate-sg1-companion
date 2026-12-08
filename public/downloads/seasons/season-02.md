@@ -136,7 +136,7 @@ Jack, Sam, Teal'c, and Bra'tac arrive into the SGC's Embarkation Room, where the
 ### Study questions
 
 1. SG-1 travels to P3X-984 in "The Serpent's Lair". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "The Ha'tak vessels arrive over Earth, and SG-1 is captured after killing Klorel." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -281,7 +281,7 @@ A while later, Fraiser brings Cassandra to the SGC infirmary, where Cassandra te
 ### Study questions
 
 1. SG-1 travels to Gemmond in "In the Line of Duty". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "While on an evacuation mission, a symbiote takes Captain Samantha Carter as its host and makes its way to Earth in order to leave for another planet." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -767,7 +767,7 @@ Gairwyn materializes next to them and says that Thor gave her a message, "They a
 ### Study questions
 
 1. SG-1 travels to Cimmeria in "Thor's Chariot". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "The Goa'uld Heru'ur has discovered that Cimmeria is no longer protected by Thor's Hammer, which SG-1 destroyed to save Teal'c, and is enslaving the natives." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1026,7 +1026,7 @@ The parents go into the room together, and though difficult, Teal'c shoots Rya'c
 ### Study questions
 
 1. SG-1 travels to Chulak in "Family". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Teal'c and SG-1 return to Chulak to rescue Rya'c, who was taken by Apophis." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1159,7 +1159,7 @@ Seconds later, knowing full well that a Goa'uld ship is hovering overhead, Jack 
 ### Study questions
 
 1. SG-1 travels to Abydos in "Secrets". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "A year has elapsed since Skaara and Sha're were kidnapped, and the Abydonians unbury the gate in the hopes of their return with Dr." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -2284,7 +2284,7 @@ With the threat from Sokar gone, the Tok'ra give General Hammond a Tollan Invert
 ### Study questions
 
 1. SG-1 travels to Abydos in "Serpent's Song". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "While trying to find the Tok'ra, SG-1 witnesses the crash of a Death Glider piloted by their sworn enemy, Apophis." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -2752,7 +2752,7 @@ TO BE CONTINUED...
 ### Study questions
 
 1. SG-1 travels to Cimmeria in "Out of Mind". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Colonel Jack O'Neill is awakened from stasis in Stargate Command but finds out he is in the year 2077 and that the rest of his team, and everyone he knew, died." What causes this situation, and how is it resolved — or left open?
 
 ### My notes

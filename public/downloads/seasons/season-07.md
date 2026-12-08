@@ -149,7 +149,7 @@ TO BE CONTINUED...
 ### Study questions
 
 1. SG-1 travels to Lost City of the Ancients in "Fallen". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Jonas Quinn's search for the Lost City of the Ancients leads SG-1 to Vis Uban, where they find Dr." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -302,7 +302,7 @@ is destroyed.]] Fortunately, Ba'al's fleet exits hyperspace over Langara, and im
 ### Study questions
 
 1. SG-1 travels to Langara in "Homecoming". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Anubis captures Jonas Quinn, and learns from him the location of Langara, and of the Naquadria." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1239,7 +1239,7 @@ Later, Felger daydreams how Chloe kisses him passionately. While they are making
 ### Study questions
 
 1. SG-1 travels to K'tau in "Avenger 2.0". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "After his job is threatened, Dr." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -2129,7 +2129,7 @@ Delek announces that the Tok'ra will not come to the new Alpha Site since they c
 ### Study questions
 
 1. SG-1 travels to Alpha Site in "Death Knell". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "The Kull Warriors have infiltrated the Alpha Site, where work on a weapon to stop them is taking place." What causes this situation, and how is it resolved — or left open?
 
 ### My notes

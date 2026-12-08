@@ -254,7 +254,7 @@ Afterwards, Carter and Jacob visit Mark Carter in San Diego.
 
 ### Study questions
 
-1. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+1. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 2. The synopsis opens: "Jacob Carter/Selmak comes to Earth and tells SG-1 that a Goa'uld named Setesh is hiding on Earth." What causes this situation, and how is it resolved — or left open?
 3. What is the central problem in "Seth", and which character's choice decides how it ends?
 
@@ -393,7 +393,7 @@ Under the circumstances, both Yu and Cronus agree to the treaty without Earth gi
 ### Study questions
 
 1. SG-1 travels to Chulak in "Fair Game". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Just after Samantha Carter receives a promotion to Major, Colonel Jack O'Neill is beamed out of the middle of the ceremony and aboard a ship belonging to Thor of the Asgard." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -728,7 +728,7 @@ After the team goes through the mirror, they are able to capture the alternate T
 ### Study questions
 
 1. SG-1 travels to Ida in "Point of View". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. What is the central problem in "Point of View", and which character's choice decides how it ends?
 
 ### My notes
@@ -953,7 +953,7 @@ After saying goodbye, SG-1 step through the Stargate and return to Earth as Simo
 ### Study questions
 
 1. SG-1 travels to Medieval planet in "Demons". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1 arrives on a Medieval planet where the Christian inhabitants believe SG-1 to be "demons" because they arrived through the Stargate." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1061,7 +1061,7 @@ In order to prevent the boys from pointlessly slaughtering themselves, the team 
 ### Study questions
 
 1. SG-1 travels to Apophis' training planet in "Rules of Engagement". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1's efforts to retrieve SG-11 thought to be MIA gets them stunned and captured." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1185,7 +1185,7 @@ In the end, Daniel forgives Teal'c and realizes his own importance in the team. 
 ### Study questions
 
 1. SG-1 travels to P8X-873 in "Forever in a Day". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "The Abydonians are kidnapped and sent to P8X-873, which is controlled by Amaunet." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1418,7 +1418,7 @@ TO BE CONTINUED...
 ### Study questions
 
 1. SG-1 travels to Delmak in "Jolinar's Memories". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Martouf tells Major Samantha Carter that her father Jacob Carter has been captured by Sokar and sent to "hell", which is actually a prison moon Netu terraformed to make it resemble hell." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1545,7 +1545,7 @@ A while later, Apophis stands in Sokar's power base, having gained Sokar's army 
 ### Study questions
 
 1. SG-1 travels to Vorash in "The Devil You Know". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1 discovers that Apophis is a prisoner on Netu and is planning a revolt against Sokar." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -1791,7 +1791,7 @@ The Tollan are for the first time immensely grateful to SG-1. Skaara returns to 
 ### Study questions
 
 1. SG-1 travels to Tollana in "Pretense". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "The Tollans ask for SG-1's help when Klorel crashes on their new homeplanet, Tollana." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -2421,7 +2421,7 @@ Meanwhile, SG-1 and the Jaffa are at a standoff, both sides unwilling to bow to 
 ### Study questions
 
 1. SG-1 travels to Abydos in "Maternal Instinct". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Apophis has taken control of Sokar's forces and is racing the Tau'ri to search for the Harcesis, a child with all the knowledge of the Goa'uld, on Kheb." What causes this situation, and how is it resolved — or left open?
 
 ### My notes

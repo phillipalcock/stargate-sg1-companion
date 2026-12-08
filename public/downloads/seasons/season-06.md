@@ -564,7 +564,7 @@ While Jacob and Davis escape with the submarine, Jonas tries to activate the for
 
 ### Study questions
 
-1. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+1. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 2. The synopsis opens: "With Jonas Quinn now the fourth member of the team, SG-1's first mission is to investigate a supposedly abandoned Ha'tak vessel orbiting Earth." What causes this situation, and how is it resolved — or left open?
 3. What is the central problem in "Descent", and which character's choice decides how it ends?
 
@@ -812,7 +812,7 @@ Back at SGC Carter reveals that the substance in the syringe prevented the Goa'u
 ### Study questions
 
 1. SG-1 travels to Chulak in "Nightwalkers". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. What is the central problem in "Nightwalkers", and which character's choice decides how it ends?
 
 ### My notes
@@ -942,7 +942,7 @@ Daniel once again visits O'Neill in his cell, explaining his absence as having h
 ### Study questions
 
 1. SG-1 travels to Asdad in "Abyss". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Colonel Jack O'Neill, who was implanted with a Tok'ra to cure him of the illness of Antarctica, has been captured by Ba'al." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -2184,7 +2184,7 @@ Shortly thereafter, Wodan and Eggar bring in Evanov, who was apparently held in 
 ### Study questions
 
 1. SG-1 travels to P3X-367 in "Metamorphosis". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1 finds Nirrti continuing her enhanced evolution experiments on the residents of the planet P3X-367." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -2862,7 +2862,7 @@ SG-1 later visits the recovering Jonas and tells him of their success on the pla
 ### Study questions
 
 1. SG-1 travels to Langara in "Prophecy". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Mot is planning on taking over a planet of poor inhabitants." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
@@ -3016,7 +3016,7 @@ SG-1 goes through the gate and discovers Skaara and his people. Astonished and y
 ### Study questions
 
 1. SG-1 travels to Abydos in "Full Circle". What do they find there, and why does the mission matter?
-2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Anubis intends to wipe out all other System Lords in the galaxy." What causes this situation, and how is it resolved — or left open?
 
 ### My notes
