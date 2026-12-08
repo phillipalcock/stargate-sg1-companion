@@ -8,6 +8,7 @@ import { exportLibraryBySlug } from '../lib/companion';
 import { buildAiPrompts } from '../lib/prompts.mjs';
 // @ts-ignore plain JS timing helpers shared with the downloads script
 import { computeTimings, fmtClock } from '../lib/timings.mjs';
+import { buildActorForms, annotateActors, annotateActorsGroup, speakerWithActor } from '../lib/actors.mjs';
 // @ts-ignore plain JS explained plot generator shared with the downloads script
 import { buildExplainedPlot } from '../lib/explained.mjs';
 import transcriptsData from '../data/transcripts.json';
@@ -111,6 +112,17 @@ const promptInput = {
   context: 'site',
 };
 const aiPrompts = buildAiPrompts(promptInput);
+const actorData = buildActorForms({
+  guestCast: ep ? curatedGuestCast(ep) : [],
+  libraryCharacters: [...exportLibraryBySlug.values()].filter((l: any) => l.category === 'character'),
+  extraCast: isMovie && movieData ? movieData.cast : [],
+  priorityNames: d.characters || [],
+});
+const momentModules = import.meta.glob('../data/moments/*.json', { eager: true, import: 'default' }) as Record<string, any>;
+const momentsData: any = (Object.values(momentModules).find((m: any) => m && m.code === d.code) as any) || null;
+const momentsList: any[] = momentsData && Array.isArray(momentsData.moments) ? momentsData.moments : [];
+const momentsForPara = (paraIdx: number) =>
+  momentsList.filter((m: any) => m.para === paraIdx).sort((a: any, b: any) => (a.time || 0) - (b.time || 0));
 
 
 // Why this episode matters, built only from position and arc data.
@@ -153,6 +165,9 @@ const explained = explainedRaw
   ? {
       parts: explainedRaw.parts.map((part) => {
         const seenPara = new Set<number>();
+        const flatBullets = part.groups.flatMap((g) => g.bullets);
+        const annotatedTexts = annotateActorsGroup(flatBullets.map((b) => b.text), actorData.forms);
+        let bi = 0;
         return {
           title: part.title,
           groups: part.groups.map((g) => ({
@@ -163,7 +178,7 @@ const explained = explainedRaw
                 seenPara.add(b.paraIndex);
                 marker = fmtClock(timings.paraStart[b.paraIndex] || 0);
               }
-              return { lead: b.lead, html: mdInline(b.text), marker };
+              return { lead: b.lead, html: mdInline(annotatedTexts[bi++]), marker, paraIndex: b.paraIndex, paraEnd: b.paraEnd };
             }),
           })),
         };
@@ -171,6 +186,9 @@ const explained = explainedRaw
     }
   : null;
 
+const annotatedChunks = plotChunks.map((chunk) =>
+  annotateActorsGroup(chunk.map((p) => p.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')), actorData.forms)
+);
 const seasonPct = Math.round((d.episode / seasonTotal) * 100);
 const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : '';
 ---
@@ -355,6 +373,11 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   .goa-index li { margin: 0.35rem 0; }
   .goa-time { font-weight: 800; color: #8a5c07; white-space: nowrap; }
   .goa-li { list-style: none; margin: 0.4rem 0; }
+  .line-callout { border-left: 4px solid var(--horizon); background: #eef6fd; border-radius: 0 8px 8px 0; padding: 0.55rem 0.8rem; margin: 0.7rem 0 0.2rem; }
+  .line-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: #1c5d8f; }
+  .char-callout { border-left: 4px solid #7a4fa3; background: #f6f1fb; border-radius: 0 8px 8px 0; padding: 0.55rem 0.8rem; margin: 0.7rem 0 0.2rem; }
+  .char-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: #5b3482; }
+  .goa-li .line-callout, .goa-li .char-callout { margin: 0; }
   .goa-li .goa-callout { margin: 0; }
   .goa-list li { margin: 0.7rem 0; }
   .goa-list .goa-text { font-size: 1.02rem; }
@@ -556,13 +579,38 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
                         {b.lead && <strong>{b.lead}:</strong>}{' '}
                         <span set:html={b.html} />
                       </li>
+                      {b.paraEnd && momentsForPara(b.paraIndex).map((m: any) => (
+                        <>
+                          {(m.kind === 'line' || m.kind === 'both') && (
+                            <li class="goa-li">
+                              <aside class="line-callout">
+                                <span class="line-tag">Major line</span>{' '}
+                                <span class="goa-time">~{fmtClock(m.time)} · {m.timeBasis === 'subtitle' ? 'Subtitle time' : 'Estimate'}</span>
+                                <p class="goa-text">&ldquo;{m.quote}&rdquo;</p>
+                                <p class="goa-meta">{speakerWithActor(m.speaker, actorData.byFull)}</p>
+                                {m.note && <p class="goa-note">{m.note}</p>}
+                              </aside>
+                            </li>
+                          )}
+                          {(m.kind === 'character' || m.kind === 'both') && (
+                            <li class="goa-li">
+                              <aside class="char-callout">
+                                <span class="char-tag">Character moment</span>{' '}
+                                <span class="goa-time">~{fmtClock(m.time)} · {m.timeBasis === 'subtitle' ? 'Subtitle time' : 'Estimate'}</span>
+                                <p class="goa-meta" style="font-weight:700">{speakerWithActor(m.speaker, actorData.byFull)}</p>
+                                <p class="goa-note">{m.kind === 'both' ? m.characterNote : m.note}</p>
+                              </aside>
+                            </li>
+                          )}
+                        </>
+                      ))}
                       {b.paraEnd && goauldForPara(b.paraIndex).map(({ l, idx }: any) => (
                         <li class="goa-li">
                           <aside class="goa-callout" id={`goa-line-${idx}`}>
                             <span class="goa-tag">In Goa'uld</span>{' '}
                             <span class="goa-time">~{fmtClock(l.time)} · {l.timeBasis === 'subtitle' ? 'Subtitle time' : 'Estimate'}</span>
                             <p class="goa-text">&ldquo;{l.text}&rdquo;</p>
-                            <p class="goa-meta">{l.speaker} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</p>
+                            <p class="goa-meta">{speakerWithActor(l.speaker, actorData.byFull)} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</p>
                           </aside>
                         </li>
                       ))}
@@ -583,14 +631,35 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
         <div class="plot">
           {chunk.map((p, j) => (
             <>
-              <p><span class="para-time">~{fmtClock(timings.paraStart[i * CHUNK + j])}</span>{p}</p>
+              <p><span class="para-time">~{fmtClock(timings.paraStart[i * CHUNK + j])}</span><span set:html={annotatedChunks[i][j]} /></p>
               {goauldForPara(i * CHUNK + j).map(({ l }: any) => (
                 <aside class="goa-callout">
                   <span class="goa-tag">In Goa'uld</span>{' '}
                   <span class="goa-time">~{fmtClock(l.time)} · {l.timeBasis === 'subtitle' ? 'Subtitle time' : 'Estimate'}</span>
                   <p class="goa-text">&ldquo;{l.text}&rdquo;</p>
-                  <p class="goa-meta">{l.speaker} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</p>
+                  <p class="goa-meta">{speakerWithActor(l.speaker, actorData.byFull)} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</p>
                 </aside>
+              ))}
+              {momentsForPara(i * CHUNK + j).map((m: any) => (
+                <>
+                  {(m.kind === 'line' || m.kind === 'both') && (
+                    <aside class="line-callout">
+                      <span class="line-tag">Major line</span>{' '}
+                      <span class="goa-time">~{fmtClock(m.time)} · {m.timeBasis === 'subtitle' ? 'Subtitle time' : 'Estimate'}</span>
+                      <p class="goa-text">&ldquo;{m.quote}&rdquo;</p>
+                      <p class="goa-meta">{speakerWithActor(m.speaker, actorData.byFull)}</p>
+                      {m.note && <p class="goa-note">{m.note}</p>}
+                    </aside>
+                  )}
+                  {(m.kind === 'character' || m.kind === 'both') && (
+                    <aside class="char-callout">
+                      <span class="char-tag">Character moment</span>{' '}
+                      <span class="goa-time">~{fmtClock(m.time)} · {m.timeBasis === 'subtitle' ? 'Subtitle time' : 'Estimate'}</span>
+                      <p class="goa-meta" style="font-weight:700">{speakerWithActor(m.speaker, actorData.byFull)}</p>
+                      <p class="goa-note">{m.kind === 'both' ? m.characterNote : m.note}</p>
+                    </aside>
+                  )}
+                </>
               ))}
             </>
           ))}
@@ -616,7 +685,7 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
               <li>
                 <span class="goa-time">~{fmtClock(l.time)}</span>{' '}
                 <strong>&ldquo;{l.text}&rdquo;</strong>{' '}
-                <span class="goa-meta">{l.speaker} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</span>{' '}
+                <span class="goa-meta">{speakerWithActor(l.speaker, actorData.byFull)} · {l.translation ? <>&ldquo;{l.translation}&rdquo;</> : 'No published translation'}</span>{' '}
                 <a href={`#goa-line-${idx}`}>Jump to line</a>
               </li>
             );

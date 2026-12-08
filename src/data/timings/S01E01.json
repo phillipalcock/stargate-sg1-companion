@@ -1,5 +1,5 @@
 {
- "source": "Subtitle anchored: the episode subtitle file (Subscene season pack, BluRay) matched line by line to the Stargate Wiki transcript dialogue. Part boundaries sit on the subtitled dialogue of the scene each part opens with; beats inside a part are placed in proportion within its anchored span.",
+ "source": "Subtitle anchored and scene checked: part boundaries sit on the start of the transcript scene each part opens with, timed from the episode subtitle file (Subscene season pack, BluRay) matched to the Stargate Wiki transcript dialogue; the two sources agree at every boundary. Beats inside a part are placed in proportion within its anchored span.",
  "chunks": [
   {
    "start": 0,
@@ -23,10 +23,10 @@
   },
   {
    "start": 466,
-   "end": 835
+   "end": 960
   },
   {
-   "start": 835,
+   "start": 960,
    "end": 1340
   },
   {
@@ -35,10 +35,10 @@
   },
   {
    "start": 1646,
-   "end": 1730
+   "end": 1722
   },
   {
-   "start": 1730,
+   "start": 1722,
    "end": 1748
   },
   {
@@ -116,25 +116,25 @@
   404,
   436,
   466,
-  535,
-  620,
-  722,
-  835,
-  908,
-  1034,
-  1194,
+  559,
+  672,
+  808,
+  960,
+  1015,
+  1110,
+  1230,
   1340,
   1460,
   1499,
   1554,
   1646,
-  1683,
-  1700,
-  1719,
-  1730,
-  1735,
-  1736,
-  1745,
+  1679,
+  1695,
+  1712,
+  1722,
+  1729,
+  1731,
+  1744,
   1748,
   1850,
   1947,

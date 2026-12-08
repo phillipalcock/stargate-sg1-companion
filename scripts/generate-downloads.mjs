@@ -15,6 +15,7 @@ import { fileURLToPath } from 'node:url';
 import { buildAiPrompts, assemblePromptInput, cleanPlotParagraphs } from '../src/lib/prompts.mjs';
 import { buildExplainedPlot } from '../src/lib/explained.mjs';
 import { computeTimings, fmtClock } from '../src/lib/timings.mjs';
+import { buildActorForms, annotateActors, annotateActorsGroup, speakerWithActor } from '../src/lib/actors.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const transcripts = JSON.parse(readFileSync(path.join(root, 'src/data/transcripts.json'), 'utf8'));
@@ -25,6 +26,17 @@ const timingOverrides = new Map();
     for (const name of readdirSync(tdir)) {
       if (!/^S\d{2}E\d{2}\.json$/.test(name)) continue;
       timingOverrides.set(name.replace('.json', ''), JSON.parse(readFileSync(path.join(tdir, name), 'utf8')));
+    }
+  }
+}
+const momentsByCode = new Map();
+{
+  const mdir = path.join(root, 'src', 'data', 'moments');
+  if (existsSync(mdir)) {
+    for (const name of readdirSync(mdir)) {
+      if (!name.endsWith('.json')) continue;
+      const m = JSON.parse(readFileSync(path.join(mdir, name), 'utf8'));
+      if (m.code) momentsByCode.set(m.code, m);
     }
   }
 }
@@ -104,8 +116,30 @@ function listSection(heading, items) {
   return [heading, '', ...items.map((i) => `- ${i}`), ''];
 }
 
+const libraryCharacters = (exp.library || []).filter((l) => l.category === 'character');
 function episodeSheet(ep, level, standalone) {
   const fm = frontmatterByCode.get(ep.code) || {};
+  const actorData = buildActorForms({
+    guestCast: ep.guestCast || [],
+    libraryCharacters,
+    extraCast: ep.code === 'MOVIE' ? (fm.__movieCast || []) : [],
+    priorityNames: fm.characters || [],
+  });
+  const sheetMoments = (momentsByCode.get(ep.code)?.moments || []).slice().sort((a, b) => (a.time || 0) - (b.time || 0));
+  const momentLines = (paraIdx) => {
+    const lines = [];
+    for (const m of sheetMoments.filter((x) => x.para === paraIdx)) {
+      const when = typeof m.time === 'number' ? ` [~${fmtClock(m.time)}, ${m.timeBasis === 'subtitle' ? 'subtitle time' : 'estimate'}]` : '';
+      if (m.kind === 'line' || m.kind === 'both') {
+        lines.push(`> **Major line**${when} **${speakerWithActor(m.speaker, actorData.byFull)}:** "${m.quote}"`, '');
+        if (m.note) lines.push(`> ${m.note}`, '');
+      }
+      if (m.kind === 'character' || m.kind === 'both') {
+        lines.push(`> **Character moment**${when} **${speakerWithActor(m.speaker, actorData.byFull)}:** ${m.kind === 'both' ? m.characterNote : m.note}`, '');
+      }
+    }
+    return lines;
+  };
   const H = '#'.repeat(level);
   const S = '#'.repeat(level + 1);
   const out = [];
@@ -148,21 +182,33 @@ function episodeSheet(ep, level, standalone) {
       explained.parts.forEach((part, i) => {
         const c = t.chunks[i];
         out.push(`**Part ${i + 1} of ${explained.parts.length}: ${part.title} · ${t.estimated ? 'Estimate ' : ''}~${fmtClock(c.start)} to ~${fmtClock(c.end)}**`, '');
+        const flatB = part.groups.flatMap((g) => g.bullets);
+        const annB = annotateActorsGroup(flatB.map((b) => b.text), actorData.forms);
+        let bi2 = 0;
         for (const g of part.groups) {
           if (g.heading) out.push(`**${g.heading}**`, '');
-          for (const b of g.bullets) out.push(`- ${b.lead ? `**${b.lead}:** ` : ''}${b.text}`, '');
+          for (const b of g.bullets) out.push(`- ${b.lead ? `**${b.lead}:** ` : ''}${annB[bi2++]}`, '');
         }
+        const partParas = new Set(part.groups.flatMap((g) => g.bullets.map((b) => b.paraIndex)));
+        for (const pi of [...partParas].sort((a, b) => a - b)) out.push(...momentLines(pi));
       });
     }
 
     out.push(`${S} Original plot text`, '');
-    plotParas.forEach((p, i) => {
-      if (i % 4 === 0) {
-        const c = t.chunks[i / 4];
-        out.push(`**Plot part ${i / 4 + 1} of ${t.chunks.length} · ${t.estimated ? 'Estimate ' : ''}~${fmtClock(c.start)} to ~${fmtClock(c.end)}**`, '');
+    {
+      const annParas = [];
+      for (let ci = 0; ci < plotParas.length; ci += 4) {
+        annParas.push(...annotateActorsGroup(plotParas.slice(ci, ci + 4), actorData.forms));
       }
-      out.push(p, '');
-    });
+      plotParas.forEach((p, i) => {
+        if (i % 4 === 0) {
+          const c = t.chunks[i / 4];
+          out.push(`**Plot part ${i / 4 + 1} of ${t.chunks.length} · ${t.estimated ? 'Estimate ' : ''}~${fmtClock(c.start)} to ~${fmtClock(c.end)}**`, '');
+        }
+        out.push(annParas[i], '');
+        out.push(...momentLines(i));
+      });
+    }
   }
 
   out.push(...listSection(`${S} Characters`, fm.characters));

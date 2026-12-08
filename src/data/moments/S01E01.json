@@ -1,0 +1,50 @@
+{
+  "code": "S01E01",
+  "checked": true,
+  "moments": [
+    {
+      "para": 22,
+      "time": 763,
+      "timeBasis": "subtitle",
+      "kind": "character",
+      "speaker": "Jack O'Neill",
+      "note": "Hammond reads O'Neill his original Abydos orders out loud: find a threat and destroy the gate. This sets up O'Neill: on that mission he disobeyed an order he believed was wrong, and he has carried the weight of it ever since. Watch what he does when the same order comes round again, minutes later in this episode.",
+      "source": "Flagged by Phil while watching (about 13:02); anchored to the subtitle file (Hammond states the orders from 12:43) and the Stargate Wiki transcript",
+      "philFlag": true
+    },
+    {
+      "para": 22,
+      "time": 831,
+      "timeBasis": "subtitle",
+      "kind": "line",
+      "speaker": "George Hammond",
+      "quote": "But somehow, it got unburied.",
+      "note": "The Abydos gate was buried after the first mission, which should have sealed it for good. Hammond's line establishes that it has been opened again, and it sets the whole series in motion: if the gate could be unburied once, burying it again may not end the threat.",
+      "source": "Flagged by Phil while watching (about 13:52); subtitle file gives the line at 13:51, Hammond speaking. The Stargate Wiki transcript renders it 'Well, somehow it got unburied.'",
+      "philFlag": true
+    },
+    {
+      "para": 23,
+      "time": 861,
+      "timeBasis": "subtitle",
+      "kind": "both",
+      "speaker": "Jack O'Neill",
+      "quote": "General, you can't do that.",
+      "note": "Hammond has just ordered a bomb sent through to Abydos. O'Neill says this to his commanding officer's face.",
+      "characterNote": "This is the disobeyed orders beat come round again. The man who defied an order in secret on Abydos now refuses openly, in front of the General, and then confesses what he did and why: the people of Abydos are no threat, and they deserve to be left alone. This sets up O'Neill: he will defy an order he believes is wrong, and take the consequences himself.",
+      "source": "Flagged by Phil while watching (about 14:25); subtitle file gives the line at 14:21, O'Neill speaking, with the confession following from 14:50",
+      "philFlag": true
+    },
+    {
+      "para": 25,
+      "time": 1170,
+      "timeBasis": "subtitle",
+      "kind": "line",
+      "speaker": "Jack O'Neill",
+      "quote": "He'll know this came from me and not from someone...",
+      "note": "Flagged by Phil at about 19:30 as another key part. As the gate dials Abydos, O'Neill explains the tissue box: Daniel Jackson has allergies, so a box of tissues tells him the message is from Jack and can be trusted. The gate engages around the flag point and the box goes through.",
+      "source": "Flagged by Phil while watching (about 19:30, no description given); beat identified from the subtitle file: the allergy explanation runs 19:18 to 19:24, the dialling whir is at 19:30 and chevron seven locks at 19:47.",
+      "philFlag": true
+    }
+  ]
+}

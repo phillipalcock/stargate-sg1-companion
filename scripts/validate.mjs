@@ -8,6 +8,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildAiPrompts, assemblePromptInput, cleanPlotParagraphs } from '../src/lib/prompts.mjs';
 import { buildExplainedPlot } from '../src/lib/explained.mjs';
+import { buildActorForms, annotateActors, annotateActorsGroup } from '../src/lib/actors.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const fails = [];
@@ -177,6 +178,73 @@ try {
   if (noExplained.length) warns.push(`EXPLAINED PLOT: episodes with no explained version or an untitled part: ${noExplained.join(', ')}`);
 } catch (e) {
   warns.push(`explained plot validation failed: ${e.message}`);
+}
+
+// ---- Moments (major lines and character moments) + actor names ----
+try {
+  const mdir = path.join(root, 'src', 'data', 'moments');
+  let mFiles = 0, mTotal = 0, mPhil = 0;
+  if (existsSync(mdir)) {
+    for (const name of readdirSync(mdir)) {
+      if (!name.endsWith('.json')) continue;
+      const m = JSON.parse(readFileSync(path.join(mdir, name), 'utf8'));
+      mFiles++;
+      mTotal += (m.moments || []).length;
+      mPhil += (m.moments || []).filter((x) => x.philFlag).length;
+    }
+  }
+  console.log(`Moments: ${mTotal} flagged moments in ${mFiles} episode files (${mPhil} flagged by Phil).`);
+
+  // Actor names: annotate S01E01 explained parts 1 and 6 and spot check.
+  const libChars = (exp.library || []).filter((l) => l.category === 'character');
+  const fmByCodeA = new Map();
+  {
+    const epDir = path.join(root, 'src', 'content', 'episodes');
+    for (const name of readdirSync(epDir)) {
+      if (!name.endsWith('.md')) continue;
+      const text = readFileSync(path.join(epDir, name), 'utf8');
+      const end = text.indexOf('\n---', 3);
+      const data = {};
+      for (const line of text.slice(3, end).trim().split('\n')) {
+        const idx = line.indexOf(':');
+        if (idx === -1) continue;
+        const key = line.slice(0, idx).trim();
+        const raw = line.slice(idx + 1).trim();
+        try { data[key] = JSON.parse(raw); } catch { data[key] = raw; }
+      }
+      if (data.code) fmByCodeA.set(data.code, data);
+    }
+  }
+  const libByNameA = new Map((exp.library || []).map((l) => [l.name, l]));
+  const libBySlugA = new Map((exp.library || []).map((l) => [l.slug, l]));
+  const annotatePart = (ep, partIdx) => {
+    const fm = fmByCodeA.get(ep.code) || {};
+    const input = assemblePromptInput({ fm, ep, questions: questions[ep.code] || [], libByName: libByNameA, libBySlug: libBySlugA, countsBySlug: new Map(), context: 'sheet' });
+    const ex = buildExplainedPlot(input, (name) => libByNameA.get(name) || null);
+    if (!ex || !ex.parts[partIdx]) return '';
+    const ad = buildActorForms({ guestCast: ep.guestCast || [], libraryCharacters: libChars, priorityNames: fm.characters || [] });
+    const texts = ex.parts[partIdx].groups.flatMap((g) => g.bullets).map((b) => b.text);
+    return annotateActorsGroup(texts, ad.forms).join('\n').replace(/\*\*/g, '');
+  };
+  const s1 = exp.episodes.find((e) => e.code === 'S01E01');
+  const part6 = annotatePart(s1, 5);
+  const need6 = ["O'Neill (Richard Dean Anderson)", 'Hammond (Don S. Davis)', 'Kawalsky (Jay Acovone)', 'Samuels (Robert Wisden)', 'Ferretti (Brent Stait)'];
+  const hasName = (txt, n) => txt.includes(n) || txt.includes(n.replace(' (', "'s ("));
+  const missing6 = need6.filter((n) => !hasName(part6, n));
+  if (missing6.length) warns.push(`ACTOR NAMES: S01E01 Part 6 is missing: ${missing6.join('; ')}`);
+  const part1 = annotatePart(s1, 0);
+  const need1 = ["O'Neill (Richard Dean Anderson)", 'Daniel Jackson (Michael Shanks)'];
+  const missing1 = need1.filter((n) => !hasName(part1, n));
+  if (missing1.length) warns.push(`ACTOR NAMES: S01E01 Part 1 is missing: ${missing1.join('; ')}`);
+  let covered = 0;
+  for (const ep of exp.episodes) {
+    const fm = fmByCodeA.get(ep.code) || {};
+    const ad = buildActorForms({ guestCast: ep.guestCast || [], libraryCharacters: libChars, priorityNames: fm.characters || [] });
+    if (ad.forms.length > 0) covered++;
+  }
+  console.log(`Actor names: cast data gives annotation forms for ${covered} of ${exp.episodes.length} episodes; S01E01 Parts 1 and 6 spot checks ${missing1.length + missing6.length === 0 ? 'pass' : 'FAILED'}.`);
+} catch (e) {
+  warns.push(`moments/actor validation failed: ${e.message}`);
 }
 
 // ---- Goa'uld language coverage ----
