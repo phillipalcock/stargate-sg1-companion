@@ -11,9 +11,11 @@ episodeCount: 6
 ---
 # Vorash
 
-A Tok'ra base world, evacuated and its sun destroyed by SG-1 and the Tok'ra to wipe out Apophis's fleet.
+Vorash was a desert planet in the Milky Way, the only planet with a breathable atmosphere in its system. The Tok'ra established a base there, and it served as their main base in the episodes listed below, from "Jolinar's Memories" (S03E12) onwards.
 
-In Exodus (S04E22) the Tok'ra abandon Vorash and SG-1 uses a Stargate dialled to a black hole to detonate Vorash's star, destroying most of Apophis's fleet in the blast.
+In "Exodus" (S04E22), the Tok'ra plan to move to a world without a Stargate, taking Vorash's gate with them, but Tanith betrays the plan to Apophis, who brings his fleet to attack. Jacob Carter and Samantha Carter (Amanda Tapping) instead dial P3W-451 and launch Vorash's Stargate into its sun, driving the star supernova. The blast destroys Apophis's fleet and the planet Vorash itself, and the shockwave throws the Tau'ri Ha'tak and Apophis's mothership into another galaxy, as "Enemies" (S05E01) opens.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

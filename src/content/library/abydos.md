@@ -11,9 +11,13 @@ episodeCount: 26
 ---
 # Abydos
 
-Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind.
+Abydos is a desert planet in the Milky Way and the home of the Abydonians. It was an early destination reached from Earth through the Stargate, first during an expedition in 1939 and later as the first destination of Earth's modern Stargate program. About 5,000 people lived there, at a Copper Age level, mining naquadah.
 
-Abydos was the first world visited through the Stargate in the 1994 film. Its people were enslaved by Ra. SG-1 returns in Children of the Gods, and the planet is later destroyed by Anubis in Full Circle (S06E22).
+Under the Goa'uld Ra, the human inhabitants were forced to mine naquadah until they rebelled and Ra was killed. Kasuf (Erick Avari) led the Abydonians, and his children Skaara (Alexis Cruz) and Sha're (Vaitiare Bandera) are central to the early story. Daniel Jackson (Michael Shanks) first stayed behind on Abydos, and SG-1 returns there in Children of the Gods and later episodes.
+
+In 2003, Anubis (David Palffy) destroyed Abydos in Full Circle (S06E22). The Abydonians were helped to ascend by Oma Desala (Mel Harris), so the planet was left with no population.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

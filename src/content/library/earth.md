@@ -4,16 +4,20 @@ slug: "earth"
 category: "planet"
 actor: ""
 faction: ""
-gateAddress: ""
+gateAddress: "28 · 26 · 05 · 36 · 11 · 29"
 firstEpisode: "S01E01"
 lastEpisode: "S10E20"
 episodeCount: 189
 ---
 # Earth
 
-Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command.
+Earth, known as Terra in Ancient, Midgard to the humans settled by the Asgard, and Tau'ri in Goa'uld, is the third planet in the Solar system in the Milky Way and the homeworld of humanity. The Wiki puts its population at 7.8 billion, at an Information Age level, ruled by the Tau'ri in the present and by the Ancients and the Goa'uld in the past. Its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command.
 
-Earth's gate was found at Giza in 1928, buried for millennia after the rebellion against Ra. Earth is the one world the Goa'uld never managed to conquer, protected by the iris, the Asgard treaty, and eventually its own battlecruisers.
+Earth's gate was found at Giza in 1928, buried for millennia after the rebellion against Ra, who had controlled Earth until about 3,000 BCE. Thanks to the rediscovery of the Stargate, the Tau'ri learned that humans live on many other planets, each with their own cultures, and Earth built one of the largest human populations of any known world during its long isolation from the gate network.
+
+Earth is the one world the Goa'uld never managed to conquer, protected by the iris, the Asgard treaty, and eventually its own battlecruisers. In 2004 Anubis (David Palffy) attacked with a massive fleet in the Battle of Antarctica, and his ships were destroyed by drone weapons fired from the Ancient outpost in Antarctica. Earth remains the base for SG-1 and for every episode linked in this entry, from Children of the Gods to Unending.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Serras-dia
 
-World visited in S10E18 "Family Ties". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+Serras-dia is a planet in the Milky Way with a Stargate, inhabited and ruled by humans.
+
+It is where Jacek and his daughter Vala Mal Doran (Claudia Black) spent one afternoon on the run from the authorities. Vala remembers the trip in "Family Ties" (S10E18), while visiting a woodland glade on Earth. The Stargate Wiki records nothing more about the planet.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Reol homeworld
 
-World visited in S05E04 "The Fifth Man". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+The Reol homeworld is a planet in the Milky Way with a Stargate. It was the home of the Reol, a primitive people, for generations.
+
+The Goa'uld came and attacked the planet, almost wiping out the population. A small group of Reol escaped to a new planet to start rebuilding their civilisation, and no one holds the homeworld now. It is mentioned in "The Fifth Man" (S05E04).
+
+Source: Stargate Wiki.
 
 ## Episodes
 

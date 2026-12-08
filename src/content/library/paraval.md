@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Paraval
 
-World visited in S04E04 "Crossroads". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+Paraval is a planet in the Milky Way and the homeworld of Hebron. The Stargate Wiki notes that it is unknown whether Paraval has a Stargate.
+
+The Goa'uld enslaved the planet a generation before Hebron became host to Tanith, and the Goa'uld still hold it, where its own people once ruled. Paraval is mentioned in "Crossroads" (S04E04), and the Stargate Wiki records little more about it than Hebron's origin and its enslavement.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

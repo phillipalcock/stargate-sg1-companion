@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Tevaris' planet
 
-World visited in S10E14 "The Shroud". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+Tevaris' planet is an unnamed pre-industrial planet in the Milky Way, inhabited and ruled by humans. The Ori pressured its people into believing the Ori were gods.
+
+The Prior sent to the planet in "The Shroud" (S10E14) is Daniel Jackson (Michael Shanks), changed into a Prior by Adria. He tries a soft sell approach on Tevaris, the leader of the village. SG-1 arrives, reports back to Hank Landry, and later, with the help of the crew of the Odyssey, beams Daniel aboard the ship and flees into hyperspace while Cameron Mitchell (Ben Browder) sedates him with a zat'nik'tel.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Ramius' homeworld
 
-World visited in S07E11 "Evolution". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+Ramius' homeworld is a planet in the Milky Way with at least one moon and a Stargate. It was the homeworld of Ramius, a minor System Lord, and was controlled by the Goa'uld, with Jaffa among its population.
+
+In "Evolution, Part 1" (S07E11), Ramius is killed on this planet by a Kull warrior. The Stargate Wiki records nothing further about the planet's terrain, people or later status.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Beta Site
 
-World visited in S07E16 "Death Knell". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+The Beta Site is the Tau'ri's secondary offworld base, on a planet in the Milky Way. The Stargate Wiki lists Tau'ri as its people, advanced technology, and Tau'ri rule, with the offworld base as its point of interest.
+
+The Beta Site is mentioned in Death Knell (S07E16), the single episode linked here. In that story the Alpha Site has been compromised by Anubis (David Palffy), and survivors and planning fall back on Earth's other offworld bases. The Wiki lead records the Beta Site in one line and gives no terrain, population or gate address for its planet.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

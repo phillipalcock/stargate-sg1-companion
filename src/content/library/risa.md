@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Risa
 
-World in the Stargate SG-1 series. Reference entry created when the duplicate "Risa system" entry was merged into it.
+Risa is a star system in the Milky Way, treated in this library as a planet entry. It once safely sustained a Tok'ra base under the command of Malek.
+
+In "Allegiance" (S06E09), a Goa'uld attack by Anubis in this system compelled the Tok'ra to flee for Earth, but they were forced to divert to the Alpha Site instead. The Stargate Wiki page for the Risa system records nothing more: no planet name, terrain or gate address.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

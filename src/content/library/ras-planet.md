@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Ra's planet
 
-World visited in S05E02 "Threshold". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+Ra's planet is an unnamed planet in the Milky Way with a Stargate. It was once under Ra's domination and later held by Apophis, and it is uninhabited now.
+
+Apophis attacked the planet, bombarding it from orbit. The entire surface was devastated and many Jaffa died in the attack. The planet is seen in flashback in "Threshold" (S05E02).
+
+Source: Stargate Wiki.
 
 ## Episodes
 

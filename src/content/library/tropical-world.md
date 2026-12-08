@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Tropical world
 
-World visited in S04E10 "Beneath the Surface". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+The tropical world is an unnamed planet in the Milky Way with a Stargate and long beaches, ruled by its human inhabitants.
+
+In "Beneath the Surface" (S04E10), the Tau'ri take the workers freed from P3R-118 to this planet, so they can live without Calder's oppression and on a world that is not undergoing an ice age. Whether the miners kept contact with the Tau'ri afterwards is unknown. The Stargate Wiki records nothing more about the planet.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

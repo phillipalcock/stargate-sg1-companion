@@ -9,9 +9,14 @@ firstEpisode: "S02E11"
 lastEpisode: "S02E11"
 episodeCount: 1
 ---
+
 # Marloon
 
-World visited in S02E11 "The Tok'ra". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+Marloon is a planet mentioned only in passing. The Stargate Wiki records a single fact about it: Martouf (J.R. Bourne) had visited Marloon, and said it had beautiful oceans.
+
+That remark comes in "The Tok'ra, Part 1" (S02E11), the planet's only linked episode. Nothing else is recorded about Marloon: no population, no ruler, no terrain beyond those oceans, and no visit by SG-1.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

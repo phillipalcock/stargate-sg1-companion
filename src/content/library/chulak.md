@@ -11,9 +11,13 @@ episodeCount: 46
 ---
 # Chulak
 
-Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement.
+Chulak is a planet approximately 2,000 light years from Earth, and the true home of Teal'c (Christopher Judge). It is a mountainous, heavily foliated world with vast coniferous forests, three continents divided by oceans and small island chains, and one small distant moon. Its two suns give it hot days and cool nights, and its day lasts 21 standard hours.
 
-Chulak is where Teal'c served as First Prime of Apophis before defecting in the pilot. It recurs throughout the series as Jaffa politics shift from servitude to rebellion.
+Chulak was originally part of Cronus's empire, which the Wiki notes is shown by its Greek like structures, and was then conquered by his mortal enemy Apophis (Peter Williams), who became its ruler. SG-1 and SG-2 went to Chulak in Children of the Gods after an address was glimpsed on Abydos. SG-1 was taken prisoner there, and Teal'c, Apophis's First Prime, defected and helped the team and the Abydonian prisoners escape to Earth.
+
+The Jaffa Rebellion began on Chulak, as the planet was the first to denounce the Goa'uld as false gods, and its Jaffa became strong supporters of the rebellion. Chulak later fell to the Ori, the first planet they conquered in their invasion, but it has presumably since been freed from their control after the Ori's defeat, and it stands under the Free Jaffa Nation.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

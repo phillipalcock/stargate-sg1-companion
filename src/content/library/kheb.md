@@ -11,9 +11,11 @@ episodeCount: 8
 ---
 # Kheb
 
-World where the Ancient Oma Desala once taught and raised the Harcesis child Shifu; a place of meditation and ascension lore.
+Kheb, also known as P9C-292, is the planet where Oma Desala (Mel Harris) had established a retreat to teach others the ways of ascension. Bra'tac (Tony Amendola) describes it as an untouched wilderness with great mountains and a single temple in a valley distant from the Stargate. The Wiki lists no population in the present, pre technological conditions, and Oma Desala in the past.
 
-Daniel Jackson seeks Kheb in Maternal Instinct (S03E20) looking for Sha're's child. What he learns there — that the child must be protected and his own urge to fight resisted — shapes his later path to ascension.
+Daniel Jackson (Michael Shanks) seeks Kheb in Maternal Instinct (S03E20), looking for Sha're's Harcesis child, Shifu, who was being raised there. What he learns at the temple, that the child must be protected and his own urge to fight resisted, shapes his later path to ascension. Kheb is a place of meditation and ascension lore in the other episodes linked here, named whenever Oma and Shifu are discussed.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

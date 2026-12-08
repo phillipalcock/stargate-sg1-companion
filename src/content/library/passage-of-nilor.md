@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Passage of Nilor
 
-World visited in S03E03 "Fair Game". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+The Passage of Nilor is an area of the Milky Way galaxy, not a settled world, and it used to be under Asgard control. Its status is recorded as active.
+
+In 1999, in "Fair Game" (S03E03), the Asgard allowed the Goa'uld access to the passage in return for the System Lords agreeing to add Earth to the Protected Planets Treaty. After the Asgard's destruction, who controls the passage is unknown. The Stargate Wiki records nothing further about it.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

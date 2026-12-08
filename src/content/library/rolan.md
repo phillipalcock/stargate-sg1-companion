@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Rolan
 
-World visited in S10E15 "Bounty". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+Rolan is a planet in the Milky Way near Lucian Alliance shipping routes, and it is held by the Lucian Alliance. It is unknown whether the planet has a Stargate.
+
+Rolan is mentioned in "Bounty" (S10E15), where another transport has been hit near the planet and SG-1 has destroyed a third Lucian Alliance freighter full of Kassa near this world. The Stargate Wiki records nothing more about it: no population, terrain or gate address.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

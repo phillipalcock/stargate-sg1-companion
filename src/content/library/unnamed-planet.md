@@ -11,7 +11,9 @@ episodeCount: 1
 ---
 # Unnamed planet
 
-World visited in S10E18 "Family Ties". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+This unnamed planet is listed from "Family Ties" (S10E18). The Stargate Wiki has no separate planet page under this name, and this entry's own record states nothing more than the episode it comes from: no name, terrain, population, ruler or gate address is documented for it.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

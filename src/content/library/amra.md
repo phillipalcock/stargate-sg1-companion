@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Amra
 
-World visited in S08E04 "Zero Hour". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+Amra is a planet in the Milky Way named in Zero Hour (S08E04). It is populated by a race of humans known as the Amrans, who rule the planet themselves, according to the Stargate Wiki.
+
+The Wiki records one named place: the Plains of Goran, which are sacred ground to the Amran Plainsman. It gives no terrain beyond that, no population figure and no gate address, and Amra appears only as a mention in its single linked episode.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

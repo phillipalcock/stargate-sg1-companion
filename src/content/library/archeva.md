@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Archeva
 
-World in the Stargate SG-1 series. Reference entry created when the duplicate "Archeva system" entry was merged into it.
+Archeva is named in Ex Deus Machina (S09E07) as a system, not as a visited planet. The Stargate Wiki has no planet page for Archeva, and records the name only through the Archeva system in the Milky Way.
+
+The Wiki says the Archeva system was where Ba'al (Cliff Simon) had been spotted after the Battle of Dakara. It records no stars or orbiting worlds for the system, and says it is unknown whether there was a Stargate in the system at all. Nothing more about Archeva is recorded.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

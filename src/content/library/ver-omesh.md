@@ -11,7 +11,11 @@ episodeCount: 1
 ---
 # Ver Omesh
 
-World visited in S10E12 "Line in the Sand". Reference entry created from the Stargate Wiki appearances list — a stub to grow as you watch.
+Ver Omesh is a planet in the Alteran Home Galaxy, inhabited by humans who were formerly held by the Ori and now rule themselves. Its population were Ori worshippers, and the planet was home to Articus and Markon, two men named in the Book of Origin.
+
+Ver Omesh is mentioned in "Line in the Sand" (S10E12), through the Book of Origin. The Stargate Wiki records nothing more about it: no terrain, technology or gate address.
+
+Source: Stargate Wiki.
 
 ## Episodes
 
