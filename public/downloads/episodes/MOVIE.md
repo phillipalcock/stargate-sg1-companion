@@ -107,6 +107,8 @@ In the middle of the night an alien spacecraft lands on the pyramid behind the t
 
 Kawalsky (John Diehl) finds another cartouche with the return coordinates in the same room, but the seventh symbol has worn off and is indecipherable. Heading back to the temple, O'Neil and Jackson are captured and brought before Ra. Ra shows them the bomb O'Neil planted, and in the struggle Jackson is killed.
 
+> **The Crisis** Ra shows them the bomb O'Neil planted, and in the struggle Jackson is killed.
+
 Jackson awakens in a sarcophagus and encounters Ra, who tells him he plans to send the nuclear bomb back to Earth with a load of naquadah, increasing its power a hundredfold. Ra orders Jackson to kill his comrades in front of the Abydonians, to validate Ra's position as their god; if he refuses, Ra will kill him, his comrades and all the Abydonians.
 
 **Plot part 4 of 4 · Estimate ~90:37 to ~121:00**
