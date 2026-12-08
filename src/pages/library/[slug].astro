@@ -2,6 +2,8 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { exportLibraryBySlug } from '../../lib/companion';
+import { collectCharacterMoments } from '../../lib/charactermoments.mjs';
+import { fmtClock } from '../../lib/timings.mjs';
 import facesData from '../../data/character-faces.json';
 
 
@@ -20,6 +22,14 @@ const face = d.category === 'character'
   : null;
 const episodes = await getCollection('episodes');
 const byCode = new Map(episodes.map((e) => [e.data.code, e]));
+
+// Character moments: a collection view of the episode moments data (the
+// episode pages are the source). Only characters who have character
+// moments in the data get the section.
+const momentModules = import.meta.glob('../../data/moments/*.json', { eager: true, import: 'default' }) as Record<string, any>;
+const characterMoments = d.category === 'character'
+  ? (collectCharacterMoments(Object.values(momentModules)).get(d.name) || [])
+  : [];
 
 // Split the body: prose before the Episodes section, and the episode codes.
 const body = entry.body || '';
@@ -106,6 +116,27 @@ const catLabels: Record<string, string> = {
 
   {d.episodeCount === 0 && (
     <p class="meta">No episode links are recorded for this entry in the data yet. It is kept in the library so the gap is visible, and it is hidden from the library index and search until links exist.{inMovie ? ' It does appear in the 1994 film; see the film link below.' : ''}</p>
+  )}
+
+  {characterMoments.length > 0 && (
+    <section>
+      <h2>Character moments</h2>
+      <p class="meta">The moments in the episode pages where this character is set up under pressure, collected here in episode order. The note text is the episode page's own.</p>
+      <ul class="ep-chips" style="flex-direction:column;align-items:stretch;gap:0.6rem">
+        {characterMoments.map((cm: any) => {
+          const ep = byCode.get(cm.code);
+          return (
+            <li>
+              {ep
+                ? <a href={`/episodes/${ep.id}/`}>{cm.code}: {ep.data.title}</a>
+                : cm.code}
+              {typeof cm.time === 'number' && <> · ~{fmtClock(cm.time)} · {cm.timeBasis === 'subtitle' ? 'Subtitle time' : 'Estimate'}</>}
+              <div style="font-weight:400;margin-top:0.25rem">{cm.note}</div>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
   )}
 
   {(codes.length > 0 || inMovie) && (

@@ -16,6 +16,7 @@ import { buildBackstoryInserts } from '../src/lib/backstory.mjs';
 import { buildBriefingContext, buildBriefing, setMovieSummary, musicEpisodeNotes } from '../src/lib/briefing.mjs';
 import { deriveMajorEvents, parseDeaths } from '../src/lib/events.mjs';
 import { deriveMajorLines } from '../src/lib/majorlines.mjs';
+import { collectCharacterMoments } from '../src/lib/charactermoments.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const fails = [];
@@ -747,6 +748,43 @@ console.log(`Transcripts: ${direct} direct transcript links and ${fb} episode pa
   }
 } catch (e) {
   warns.push(`transcript/timing validation failed: ${e.message}`);
+}
+
+// Character moments collection: the library character pages collect the
+// episode moments data (kind "character"/"both"). Every collected moment
+// must resolve to a library character entry of the same name, carry its
+// trait note, and point at an episode in that character's own Episodes
+// list; any mismatch is a failure, because the library section is a
+// collection view of the same records.
+{
+  const mdir = path.join(root, 'src', 'data', 'moments');
+  const files = existsSync(mdir)
+    ? readdirSync(mdir).filter((n) => n.endsWith('.json')).map((n) => JSON.parse(readFileSync(path.join(mdir, n), 'utf8')))
+    : [];
+  const collected = collectCharacterMoments(files);
+  const charByName = new Map();
+  for (const name of readdirSync(path.join(root, 'src', 'content', 'library')).filter((n) => n.endsWith('.md'))) {
+    const text = readFileSync(path.join(root, 'src', 'content', 'library', name), 'utf8');
+    const fm = text.split('---')[1] || '';
+    if (!/category: "character"/.test(fm)) continue;
+    const nm = (fm.match(/name: "(.*)"/) || [])[1];
+    const eps = new Set([...text.matchAll(/S\d{2}E\d{2}/g)].map((m) => m[0]));
+    if (nm) charByName.set(nm, eps);
+  }
+  let total = 0;
+  for (const [speaker, list] of collected) {
+    total += list.length;
+    const eps = charByName.get(speaker);
+    if (!eps) {
+      fails.push(`CHARACTER MOMENTS: speaker "${speaker}" has character moments but no library character entry of that name.`);
+      continue;
+    }
+    for (const rec of list) {
+      if (!rec.note) fails.push(`CHARACTER MOMENTS: ${speaker} moment in ${rec.code} carries no trait note.`);
+      if (!eps.has(rec.code)) fails.push(`CHARACTER MOMENTS: ${speaker} moment in ${rec.code}, but that episode is not in the character's library Episodes list.`);
+    }
+  }
+  console.log(`Character moments: ${total} collected across ${collected.size} characters (library collection view verified against the episode moments data).`);
 }
 
 console.log(`Library: ${seenNames.size} entries, ${zero.length} with zero links.`);
