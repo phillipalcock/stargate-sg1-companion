@@ -147,7 +147,7 @@ TO BE CONTINUED...
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -176,6 +176,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E01, "Avalon", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E01: Avalon, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Lt. Colonel Cameron Mitchell is at Stargate Command staring at the Stargate for the first time. (2) Since Jackson can't be separated from Vala for the time being, he has to miss his trip on the Daedalus to Atlantis, meaning that he won't make his much-desired trip there. (3) TO BE CONTINUED... Slide 5, main characters: Bra'tac, Cameron Mitchell, Daniel Jackson, George Hammond, Jack O'Neill. Slide 6, the world: Dakara. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Avalon", and which character's choice decides how it ends? 2. What does "Avalon" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Avalon" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E01, "Avalon", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Lt. Colonel Cameron Mitchell comes to the SGC to be the newest member of SG-1, but he soon learns from General Hank Landry, O'Neill's successor, that the team has disbanded. However, when Vala arrives on Earth with a tablet that supposedly tells the location of an Ancient treasure, Daniel cannot help but be intrigued. The character to watch is Samantha Carter. The main world of the episode: Dakara. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Avalon", and which character's choice decides how it ends? 2. What does "Avalon" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Avalon" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E01, "Avalon", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Lt. Colonel Cameron Mitchell comes to the SGC to be the newest member of SG-1, but he soon learns from General Hank Landry, O'Neill's successor, that the team has disbanded. However, when Vala arrives on Earth with a tablet that supposedly tells the location of an Ancient treasure, Daniel cannot help but be intrigued. Then introduce the main characters: Bra'tac, Cameron Mitchell, Daniel Jackson, George Hammond, Jack O'Neill. Then show the world: Dakara. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Avalon", and which character's choice decides how it ends? 2. What does "Avalon" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Avalon" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Nobody's perfect. Everyone has some sort of character flaw. What's yours?" (Landry) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E01, "Avalon". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Nobody's perfect. Everyone has some sort of character flaw. What's yours?" (Landry, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Lt. Colonel Cameron Mitchell is at Stargate Command staring at the Stargate for the first time. Since Jackson can't be separated from Vala for the time being, he has to miss his trip on the Daedalus to Atlantis, meaning that he won't make his much-desired trip there. TO BE CONTINUED... For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E01, "Avalon": the key scene. Lt. Colonel Cameron Mitchell comes to the SGC to be the newest member of SG-1, but he soon learns from General Hank Landry, O'Neill's successor, that the team has disbanded. However, when Vala arrives on Earth with a tablet that supposedly tells the location of an Ancient treasure, Daniel cannot help but be intrigued. Setting: Dakara, Sacred Jaffa world holding an Ancient weapon capable of affecting all life in the galaxy. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -318,7 +355,7 @@ TO BE CONTINUED...
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -347,6 +384,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E02, "Avalon Part 2", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E02: Avalon Part 2, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Dr. Daniel Jackson solves their puzzle, a logic/Ancient Proverb hybrid. He and Vala Mal Doran correctly assume that Lt. Colonel Cameron Mitchell and Teal'c are facing a similar test. (2) Daniel and Vala arrive back at "home" after what was apparently six hours of "prostration". (3) TO BE CONTINUED... Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Teal'c, Vala Mal Doran. Slide 6, the world: Celestis. Story arcs to draw out: Daniel Jackson and Ascension, The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Avalon Part 2", and which character's choice decides how it ends? 2. What does "Avalon Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Avalon Part 2" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E02, "Avalon Part 2", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Daniel Jackson and Vala are seemingly transported into the bodies of two people in a distant galaxy on a planet populated by worshippers of a strange authority. The character to watch is Teal'c. The main world of the episode: Celestis. Story arcs to draw out: Daniel Jackson and Ascension, The Free Jaffa Nation, The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Avalon Part 2", and which character's choice decides how it ends? 2. What does "Avalon Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Avalon Part 2" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E02, "Avalon Part 2", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Daniel Jackson and Vala are seemingly transported into the bodies of two people in a distant galaxy on a planet populated by worshippers of a strange authority. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Teal'c, Vala Mal Doran. Then show the world: Celestis. Story arcs to draw out: Daniel Jackson and Ascension, The Free Jaffa Nation, The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Avalon Part 2", and which character's choice decides how it ends? 2. What does "Avalon Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Avalon Part 2" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Truth of Spirit. What'd you take?" (Jackson) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E02, "Avalon Part 2". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Truth of Spirit. What'd you take?" (Jackson, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Dr. Daniel Jackson solves their puzzle, a logic/Ancient Proverb hybrid. He and Vala Mal Doran correctly assume that Lt. Colonel Cameron Mitchell and Teal'c are facing a similar test. Daniel and Vala arrive back at "home" after what was apparently six hours of "prostration". TO BE CONTINUED... For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E02, "Avalon Part 2": the key scene. Daniel Jackson and Vala are seemingly transported into the bodies of two people in a distant galaxy on a planet populated by worshippers of a strange authority. Setting: Celestis, Home of the Ori in their home galaxy, and seat of the Doci and the City of the Gods. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -472,7 +546,7 @@ Vala meanwhile releases the Kor mak bracelets from her and Daniel. Daniel discus
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -501,6 +575,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E03, "Origin", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E03: Origin, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Dr. Daniel Jackson and Vala Mal Doran, still in the bodies of Harrid Cicera and Sallis Cicera, are taken by a Prior of the Ori to the City of the Gods, on the Plains of Celestis. (2) Back at Stargate Command, Mitchell and a team of guards go to confront the Prior meeting with Gerak, who demands an explanation. (3) Vala meanwhile releases the Kor mak bracelets from her and Daniel. Daniel discusses whether or not the Ancients will continue to protect them from the Ori. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Jack O'Neill, Teal'c, Vala Mal Doran. Slide 6, the world: Celestis. Themes and philosophy to draw out: False Gods. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Origin", and which character's choice decides how it ends? 2. What does "Origin" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Origin" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E03, "Origin", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Stargate Command encounters missionaries for a race of "gods" known as the Ori, who have zero tolerance for disbelievers. The character to watch is Teal'c. The main world of the episode: Celestis. Themes and philosophy to draw out: False Gods. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Origin", and which character's choice decides how it ends? 2. What does "Origin" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Origin" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E03, "Origin", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Stargate Command encounters missionaries for a race of "gods" known as the Ori, who have zero tolerance for disbelievers. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Jack O'Neill, Teal'c, Vala Mal Doran. Then show the world: Celestis. Themes and philosophy to draw out: False Gods. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Origin", and which character's choice decides how it ends? 2. What does "Origin" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Origin" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Tell you what. Why don't we flip to the end and let's see how it all turns out, hm?" (Vala) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E03, "Origin". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Tell you what. Why don't we flip to the end and let's see how it all turns out, hm?" (Vala, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Dr. Daniel Jackson and Vala Mal Doran, still in the bodies of Harrid Cicera and Sallis Cicera, are taken by a Prior of the Ori to the City of the Gods, on the Plains of Celestis. Back at Stargate Command, Mitchell and a team of guards go to confront the Prior meeting with Gerak, who demands an explanation. Vala meanwhile releases the Kor mak bracelets from her and Daniel. Daniel discusses whether or not the Ancients will continue to protect them from the Ori. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E03, "Origin": the key scene. Stargate Command encounters missionaries for a race of "gods" known as the Ori, who have zero tolerance for disbelievers. Setting: Celestis, Home of the Ori in their home galaxy, and seat of the Doci and the City of the Gods. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -631,7 +742,7 @@ Daniel tells Landry the bad news. Landry then informs Daniel that he has agreed 
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -660,6 +771,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E04, "The Ties That Bind", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E04: The Ties That Bind, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Dr. Daniel Jackson is seeing off Vala Mal Doran, as she prepares to leave through the Stargate. (2) When Arlos sees Vala again, she lies to him about why she left him, and he tells her that he will only help her if she will bring him back his mother's necklace. Vala, however, has already sold it. (3) Daniel tells Landry the bad news. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Teal'c, Vala Mal Doran, Walter Harriman. Slide 6, the world: Adora. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc, The Replicator War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Adora in "The Ties That Bind". What do they find there, and why does the mission matter? 2. This episode forms part of Tau'ri-Lucian Alliance war. What leads into it, and what has changed by the end? 3. The synopsis opens: "After Vala Mal Doran removes the Kor mak bracelets binding Dr." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E04, "The Ties That Bind", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: In order to free themselves of the bond created by the Kor mak bracelets, Daniel and Vala must locate and return the items she stole from the bracelets' previous owner. The character to watch is Teal'c. The main world of the episode: Adora. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc, The Replicator War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Adora in "The Ties That Bind". What do they find there, and why does the mission matter? 2. This episode forms part of Tau'ri-Lucian Alliance war. What leads into it, and what has changed by the end? 3. The synopsis opens: "After Vala Mal Doran removes the Kor mak bracelets binding Dr." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E04, "The Ties That Bind", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: In order to free themselves of the bond created by the Kor mak bracelets, Daniel and Vala must locate and return the items she stole from the bracelets' previous owner. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Teal'c, Vala Mal Doran, Walter Harriman. Then show the world: Adora. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc, The Replicator War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Adora in "The Ties That Bind". What do they find there, and why does the mission matter? 2. This episode forms part of Tau'ri-Lucian Alliance war. What leads into it, and what has changed by the end? 3. The synopsis opens: "After Vala Mal Doran removes the Kor mak bracelets binding Dr." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "You told me you stole them!" (Jackson) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E04, "The Ties That Bind". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "You told me you stole them!" (Jackson, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Dr. Daniel Jackson is seeing off Vala Mal Doran, as she prepares to leave through the Stargate. When Arlos sees Vala again, she lies to him about why she left him, and he tells her that he will only help her if she will bring him back his mother's necklace. Vala, however, has already sold it. Daniel tells Landry the bad news. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E04, "The Ties That Bind": the key scene. In order to free themselves of the bond created by the Kor mak bracelets, Daniel and Vala must locate and return the items she stole from the bracelets' previous owner. Setting: Adora, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -790,7 +938,7 @@ It then cuts to Vala, Daniel and Teal'c who silently watch as the Prior leaves w
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -819,6 +967,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E05, "The Powers That Be", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E05: The Powers That Be, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Because nothing but time will dissolve the link between them, Dr. (2) They finally deliberate on Vala's fate, they tell her that they have decided they will not sentence her to death, BUT will be imprisoned for life. (3) It then cuts to Vala, Daniel and Teal'c who silently watch as the Prior leaves with the villagers bowing to the Prior as he passes. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Teal'c, Vala Mal Doran, Walter Harriman. Slide 6, the world: P8X-412. Themes and philosophy to draw out: False Gods. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to P8X-412 in "The Powers That Be". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "P8X-412, a planet formerly belonging to Qetesh (the Goa'uld who once possessed Vala Mal Doran) has been visited by a Prior." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E05, "The Powers That Be", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: SG-1 and Vala go to a planet where she is still worshipped as Qetesh, and in order to prove to the people that the Ori aren't truly gods, she tells them the truth about herself. However, she is then forced to stand trial and possibly be executed. The character to watch is Teal'c. The main world of the episode: P8X-412. Themes and philosophy to draw out: False Gods. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to P8X-412 in "The Powers That Be". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "P8X-412, a planet formerly belonging to Qetesh (the Goa'uld who once possessed Vala Mal Doran) has been visited by a Prior." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E05, "The Powers That Be", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: SG-1 and Vala go to a planet where she is still worshipped as Qetesh, and in order to prove to the people that the Ori aren't truly gods, she tells them the truth about herself. However, she is then forced to stand trial and possibly be executed. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Teal'c, Vala Mal Doran, Walter Harriman. Then show the world: P8X-412. Themes and philosophy to draw out: False Gods. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to P8X-412 in "The Powers That Be". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "P8X-412, a planet formerly belonging to Qetesh (the Goa'uld who once possessed Vala Mal Doran) has been visited by a Prior." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "What makes you think they're going to tell you the truth? You're supposed to be my faithful servant." (Vala) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E05, "The Powers That Be". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "What makes you think they're going to tell you the truth? You're supposed to be my faithful servant." (Vala, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Because nothing but time will dissolve the link between them, Dr. They finally deliberate on Vala's fate, they tell her that they have decided they will not sentence her to death, BUT will be imprisoned for life. It then cuts to Vala, Daniel and Teal'c who silently watch as the Prior leaves with the villagers bowing to the Prior as he passes. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E05, "The Powers That Be": the key scene. SG-1 and Vala go to a planet where she is still worshipped as Qetesh, and in order to prove to the people that the Ori aren't truly gods, she tells them the truth about herself. However, she is then forced to stand trial and possibly be executed. Setting: P8X-412, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -970,7 +1155,7 @@ Vala vanishes after the explosion, which puts Daniel in danger, but SG-1 soon re
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -999,6 +1184,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E06, "Beachhead", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E06: Beachhead, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) On Kallana, a group of Jaffa meet a Prior who wants to know about them joining the Ori and bowing to the teachings of Origin. (2) Suddenly, a bombardment of energy weapons rains down from above. (3) Vala vanishes after the explosion, which puts Daniel in danger, but SG-1 soon realizes that the effect of the bracelets have begun to wear off. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Vala Mal Doran. Slide 6, the world: Kallana. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Kallana in "Beachhead". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "The Ori plan to use Kallana, a Jaffa stronghold, to stage an invasion of the Milky Way." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E06, "Beachhead", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: When the Ori create a force field around a free Jaffa planet, General Landry orders Carter to use a weapon that she designed against the Ori's forces. The character to watch is Teal'c. The main world of the episode: Kallana. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Kallana in "Beachhead". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "The Ori plan to use Kallana, a Jaffa stronghold, to stage an invasion of the Milky Way." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E06, "Beachhead", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: When the Ori create a force field around a free Jaffa planet, General Landry orders Carter to use a weapon that she designed against the Ori's forces. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Vala Mal Doran. Then show the world: Kallana. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Kallana in "Beachhead". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "The Ori plan to use Kallana, a Jaffa stronghold, to stage an invasion of the Milky Way." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "You boys aren't gonna let people from two different planets beat you at your own silly game are you?" (Vala) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E06, "Beachhead". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "You boys aren't gonna let people from two different planets beat you at your own silly game are you?" (Vala, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: On Kallana, a group of Jaffa meet a Prior who wants to know about them joining the Ori and bowing to the teachings of Origin. Suddenly, a bombardment of energy weapons rains down from above. Vala vanishes after the explosion, which puts Daniel in danger, but SG-1 soon realizes that the effect of the bracelets have begun to wear off. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E06, "Beachhead": the key scene. When the Ori create a force field around a free Jaffa planet, General Landry orders Carter to use a weapon that she designed against the Ori's forces. Setting: Kallana, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -1135,7 +1357,7 @@ Carter, however, discovers that Ba'al had been experimenting with cloning techno
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -1164,6 +1386,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E07, "Ex Deus Machina", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E07: Ex Deus Machina, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) With Vala Mal Doran missing in action after the incident at Kallana, Lt. Colonel Cameron Mitchell unites Lt. Colonel Samantha Carter, Dr. (2) Ba'al does not even bother hiding. (3) Carter, however, discovers that Ba'al had been experimenting with cloning technology; the Ba'al that Gerak killed is one of many new Ba'al clones that are now on Earth, free to do as they please. Slide 5, main characters: Ba'al, Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c. Slide 6, the world: Archeva. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Archeva in "Ex Deus Machina". What do they find there, and why does the mission matter? 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end? 3. The synopsis opens: "A Jaffa is somehow found dead on Earth." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E07, "Ex Deus Machina", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: A System Lord is found hiding on Earth, and he threatens to activate a naquadah bomb hidden somewhere in the United States if the SGC tries to go after him. The character to watch is Teal'c. The main world of the episode: Archeva. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Archeva in "Ex Deus Machina". What do they find there, and why does the mission matter? 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end? 3. The synopsis opens: "A Jaffa is somehow found dead on Earth." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E07, "Ex Deus Machina", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: A System Lord is found hiding on Earth, and he threatens to activate a naquadah bomb hidden somewhere in the United States if the SGC tries to go after him. Then introduce the main characters: Ba'al, Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c. Then show the world: Archeva. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Archeva in "Ex Deus Machina". What do they find there, and why does the mission matter? 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end? 3. The synopsis opens: "A Jaffa is somehow found dead on Earth." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "He still refuses to speak?" (Gerak) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E07, "Ex Deus Machina". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "He still refuses to speak?" (Gerak, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: With Vala Mal Doran missing in action after the incident at Kallana, Lt. Colonel Cameron Mitchell unites Lt. Colonel Samantha Carter, Dr. Ba'al does not even bother hiding. Carter, however, discovers that Ba'al had been experimenting with cloning technology; the Ba'al that Gerak killed is one of many new Ba'al clones that are now on Earth, free to do as they please. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E07, "Ex Deus Machina": the key scene. A System Lord is found hiding on Earth, and he threatens to activate a naquadah bomb hidden somewhere in the United States if the SGC tries to go after him. Setting: Archeva, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -1278,7 +1537,7 @@ Meanwhile, at the SGC, Dr. Carolyn Lam and her team save Volnek's life after a l
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -1307,6 +1566,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E08, "Babylon", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E08: Babylon, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) SG-1 goes in search of the Sodan, a lost tribe of rebel Jaffa predating Teal'c's defection by thousands of years. In an ambush by cloaked Sodan warriors, Lt. (2) Meanwhile, at the SGC, Dr. Carolyn Lam and her team save Volnek's life after a long operation. He recovers thanks to Tretonin, but refuses to tell them anything, even when interrogated by Teal'c. (3) Back on the Sodan planet, Mitchell and Jolan end up fighting in the match because Jolan is Volnek's brother. Jolan apparently kills Mitchell, but it turns out to be a ruse. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Slide 6, the world: P9G-844. Story arcs to draw out: The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Babylon", and which character's choice decides how it ends? 2. What does "Babylon" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Babylon" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E08, "Babylon", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Offworld, SG-1 is attacked by Jaffa of the Sodan, and Mitchell is wounded in a fight with one of them. Thinking that the Jaffa was killed, the other Jaffa take Mitchell back to their village to be trained for a fight to the death. The character to watch is Teal'c. The main world of the episode: P9G-844. Story arcs to draw out: The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Babylon", and which character's choice decides how it ends? 2. What does "Babylon" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Babylon" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E08, "Babylon", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Offworld, SG-1 is attacked by Jaffa of the Sodan, and Mitchell is wounded in a fight with one of them. Thinking that the Jaffa was killed, the other Jaffa take Mitchell back to their village to be trained for a fight to the death. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Then show the world: P9G-844. Story arcs to draw out: The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Babylon", and which character's choice decides how it ends? 2. What does "Babylon" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Babylon" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "I'm getting that "grasping at straws" feeling." (Mitchell) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E08, "Babylon". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "I'm getting that "grasping at straws" feeling." (Mitchell, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: SG-1 goes in search of the Sodan, a lost tribe of rebel Jaffa predating Teal'c's defection by thousands of years. In an ambush by cloaked Sodan warriors, Lt. Meanwhile, at the SGC, Dr. Carolyn Lam and her team save Volnek's life after a long operation. He recovers thanks to Tretonin, but refuses to tell them anything, even when interrogated by Teal'c. Back on the Sodan planet, Mitchell and Jolan end up fighting in the match because Jolan is Volnek's brother. Jolan apparently kills Mitchell, but it turns out to be a ruse. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E08, "Babylon": the key scene. Offworld, SG-1 is attacked by Jaffa of the Sodan, and Mitchell is wounded in a fight with one of them. Thinking that the Jaffa was killed, the other Jaffa take Mitchell back to their village to be trained for a fight to the death. Setting: P9G-844, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -1443,7 +1739,7 @@ At the end, Woolsey apologizes to Daniel, and although Daniel can't forgive him,
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -1472,6 +1768,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E09, "Prototype", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E09: Prototype, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) While Major General Henry Landry walks through the corridors of Stargate Command, Lt. (2) However, when Daniel searches through the database at the lab, he finds out that Khalek is a genetic human-Goa'uld hybrid created by Anubis, Khalek is more or less the son of Anubis. (3) At the end, Woolsey apologizes to Daniel, and although Daniel can't forgive him, he tells Woolsey that he wishes he'd been wrong and Woolsey had been right. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Slide 6, the world: P3X-584. Themes and philosophy to draw out: War and Science Ethics. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to P4X-650 in "Prototype". What do they find there, and why does the mission matter? 2. This episode forms part of Khalek's attack on Stargate Command. What leads into it, and what has changed by the end? 3. The synopsis opens: "A seeming glitch in a Stargate throws SG-1 off course and onto another planet." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E09, "Prototype", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: SG-1 finds a Goa'uld-Human hybrid in stasis in an abandoned Goa'uld lab and take it back to Earth to study, where they learn it was created using Anubis' DNA. The character to watch is Teal'c. The main world of the episode: P3X-584. Themes and philosophy to draw out: War and Science Ethics. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to P4X-650 in "Prototype". What do they find there, and why does the mission matter? 2. This episode forms part of Khalek's attack on Stargate Command. What leads into it, and what has changed by the end? 3. The synopsis opens: "A seeming glitch in a Stargate throws SG-1 off course and onto another planet." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E09, "Prototype", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: SG-1 finds a Goa'uld-Human hybrid in stasis in an abandoned Goa'uld lab and take it back to Earth to study, where they learn it was created using Anubis' DNA. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Then show the world: P3X-584. Themes and philosophy to draw out: War and Science Ethics. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to P4X-650 in "Prototype". What do they find there, and why does the mission matter? 2. This episode forms part of Khalek's attack on Stargate Command. What leads into it, and what has changed by the end? 3. The synopsis opens: "A seeming glitch in a Stargate throws SG-1 off course and onto another planet." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "What? I was looking for the lightswitch." (Mitchell) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E09, "Prototype". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "What? I was looking for the lightswitch." (Mitchell, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: While Major General Henry Landry walks through the corridors of Stargate Command, Lt. However, when Daniel searches through the database at the lab, he finds out that Khalek is a genetic human-Goa'uld hybrid created by Anubis, Khalek is more or less the son of Anubis. At the end, Woolsey apologizes to Daniel, and although Daniel can't forgive him, he tells Woolsey that he wishes he'd been wrong and Woolsey had been right. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E09, "Prototype": the key scene. SG-1 finds a Goa'uld-Human hybrid in stasis in an abandoned Goa'uld lab and take it back to Earth to study, where they learn it was created using Anubis' DNA. Setting: P3X-584, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -1615,7 +1948,7 @@ TO BE CONTINUED...
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -1644,6 +1977,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E10, "The Fourth Horseman", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E10: The Fourth Horseman, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Colonel Barnes and Lt. Fischer return from an undercover mission on P2X-885 that has fallen to the Ori. (2) While Carter is still working on the device, a young boy suddenly appears. It's Orlin, an Ancient who returned to make some startling revelations about the Ori and their true intentions. (3) TO BE CONTINUED... Slide 5, main characters: Bra'tac, Cameron Mitchell, Daniel Jackson, George Hammond, Lt. Gen. George Hammond. Slide 6, the world: Celestis. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "The Fourth Horseman", and which character's choice decides how it ends? 2. What does "The Fourth Horseman" change for the team or the galaxy, what is different afterwards? 3. Which moment in "The Fourth Horseman" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E10, "The Fourth Horseman", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: After an SGC officer returns to Earth after unknowingly being infected with the Ancient Plague, the virus quickly spreads throughout the United States. Not wanting the Ori to gain control of the Milky Way Galaxy, Orlin yet again descends to help Carter find a cure. The character to watch is Teal'c. The main world of the episode: Celestis. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "The Fourth Horseman", and which character's choice decides how it ends? 2. What does "The Fourth Horseman" change for the team or the galaxy, what is different afterwards? 3. Which moment in "The Fourth Horseman" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E10, "The Fourth Horseman", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: After an SGC officer returns to Earth after unknowingly being infected with the Ancient Plague, the virus quickly spreads throughout the United States. Not wanting the Ori to gain control of the Milky Way Galaxy, Orlin yet again descends to help Carter find a cure. Then introduce the main characters: Bra'tac, Cameron Mitchell, Daniel Jackson, George Hammond, Lt. Gen. George Hammond. Then show the world: Celestis. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "The Fourth Horseman", and which character's choice decides how it ends? 2. What does "The Fourth Horseman" change for the team or the galaxy, what is different afterwards? 3. Which moment in "The Fourth Horseman" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Colonel Carter! I've read your proposal." (Landry) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E10, "The Fourth Horseman". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Colonel Carter! I've read your proposal." (Landry, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Colonel Barnes and Lt. Fischer return from an undercover mission on P2X-885 that has fallen to the Ori. While Carter is still working on the device, a young boy suddenly appears. It's Orlin, an Ancient who returned to make some startling revelations about the Ori and their true intentions. TO BE CONTINUED... For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E10, "The Fourth Horseman": the key scene. After an SGC officer returns to Earth after unknowingly being infected with the Ancient Plague, the virus quickly spreads throughout the United States. Not wanting the Ori to gain control of the Milky Way Galaxy, Orlin yet again descends to help Carter find a cure. Setting: Celestis, Home of the Ori in their home galaxy, and seat of the Doci and the City of the Gods. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -1768,7 +2138,7 @@ Unfortunately, the effect has taken its toll on Orlin who soon becomes a normal 
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -1797,6 +2167,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E11, "The Fourth Horseman Part 2", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E11: The Fourth Horseman Part 2, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Gerak tries to convince the Jaffa High Council to follow the Ori as a Prior now. However Teal'c plans to fight against him on Chulak. (2) Back on Earth, Gerak goes into the Stargate Command infirmary, but hesitates to use his powers. (3) Unfortunately, the effect has taken its toll on Orlin who soon becomes a normal human being with possible brain damage and with no memories at all. Slide 5, main characters: Bra'tac, Cameron Mitchell, Daniel Jackson, George Hammond, Lt. Gen. George Hammond. Slide 6, the world: Chulak. Story arcs to draw out: The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "The Fourth Horseman Part 2", and which character's choice decides how it ends? 2. What does "The Fourth Horseman Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "The Fourth Horseman Part 2" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E11, "The Fourth Horseman Part 2", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Members of the SGC start to become infected while Mitchell and Daniel try to capture the Prior. The character to watch is Teal'c. The main world of the episode: Chulak. Story arcs to draw out: The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "The Fourth Horseman Part 2", and which character's choice decides how it ends? 2. What does "The Fourth Horseman Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "The Fourth Horseman Part 2" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E11, "The Fourth Horseman Part 2", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Members of the SGC start to become infected while Mitchell and Daniel try to capture the Prior. Then introduce the main characters: Bra'tac, Cameron Mitchell, Daniel Jackson, George Hammond, Lt. Gen. George Hammond. Then show the world: Chulak. Story arcs to draw out: The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "The Fourth Horseman Part 2", and which character's choice decides how it ends? 2. What does "The Fourth Horseman Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "The Fourth Horseman Part 2" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "How will we know when it is working?" (Jolan) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E11, "The Fourth Horseman Part 2". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "How will we know when it is working?" (Jolan, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Gerak tries to convince the Jaffa High Council to follow the Ori as a Prior now. However Teal'c plans to fight against him on Chulak. Back on Earth, Gerak goes into the Stargate Command infirmary, but hesitates to use his powers. Unfortunately, the effect has taken its toll on Orlin who soon becomes a normal human being with possible brain damage and with no memories at all. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E11, "The Fourth Horseman Part 2": the key scene. Members of the SGC start to become infected while Mitchell and Daniel try to capture the Prior. Setting: Chulak, Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -1916,7 +2323,7 @@ At the SGC, Mitchell talks with Major General Henry Landry who knows about his p
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -1945,6 +2352,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E12, "Collateral Damage", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E12: Collateral Damage, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) SG-1 establishes diplomatic relations with the Galarans, a moderately advanced human civilization that has enjoyed generations of peace under the Asgard Protected Planets Treaty. (2) Teal'c and Dr. Daniel Jackson, meanwhile, are searching for clues in Dr. Varrick's records, but are frustrated that parts of it are censored. (3) At the SGC, Mitchell talks with Major General Henry Landry who knows about his past because he has read Mitchell's service record. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Slide 6, the world: Galar. Story arcs to draw out: The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Galar in "Collateral Damage". What do they find there, and why does the mission matter? 2. This episode forms part of Murder of Reya Varrick. What leads into it, and what has changed by the end? 3. The synopsis opens: "The Galarans have the technology to implant memories into people's minds." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E12, "Collateral Damage", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: When SG-1 travels to an Asgard protected planet, Colonel Mitchell is accused of a murder he did not commit--but has memories showing he did. The character to watch is Teal'c. The main world of the episode: Galar. Story arcs to draw out: The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Galar in "Collateral Damage". What do they find there, and why does the mission matter? 2. This episode forms part of Murder of Reya Varrick. What leads into it, and what has changed by the end? 3. The synopsis opens: "The Galarans have the technology to implant memories into people's minds." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E12, "Collateral Damage", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: When SG-1 travels to an Asgard protected planet, Colonel Mitchell is accused of a murder he did not commit--but has memories showing he did. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Then show the world: Galar. Story arcs to draw out: The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Galar in "Collateral Damage". What do they find there, and why does the mission matter? 2. This episode forms part of Murder of Reya Varrick. What leads into it, and what has changed by the end? 3. The synopsis opens: "The Galarans have the technology to implant memories into people's minds." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "So, do you... live here on your own?" (Mitchell) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E12, "Collateral Damage". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "So, do you... live here on your own?" (Mitchell, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: SG-1 establishes diplomatic relations with the Galarans, a moderately advanced human civilization that has enjoyed generations of peace under the Asgard Protected Planets Treaty. Teal'c and Dr. Daniel Jackson, meanwhile, are searching for clues in Dr. Varrick's records, but are frustrated that parts of it are censored. At the SGC, Mitchell talks with Major General Henry Landry who knows about his past because he has read Mitchell's service record. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E12, "Collateral Damage": the key scene. When SG-1 travels to an Asgard protected planet, Colonel Mitchell is accused of a murder he did not commit--but has memories showing he did. Setting: Galar, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -2094,7 +2538,7 @@ Finally, the last team assembles. After Carter, Jackson, and Teal'c share an emo
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -2123,6 +2567,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E13, "Ripple Effect", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E13: Ripple Effect, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) An unscheduled offworld activation has summoned Major General Henry Landry and Dr. Carolyn Lam to the control room. (2) at a Black hole Staffed only by the green and black SG-1s, the Prometheus heads off. But the black team soon launches a plot to take command of the ship by breaking into the armory. (3) Finally, the last team assembles. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Janet Fraiser, Martouf, Samantha Carter. Slide 6, the world: Chulak. Story arcs to draw out: The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Chulak in "Ripple Effect". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish with Alternate SG-1. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 returns early from a routine mission, believing differently than Major General Henry Landry key details about their mission." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E13, "Ripple Effect", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Alternate realities coming together at Stargate Command create alternate versions of SG-1 and some of their fallen allies. The character to watch is Teal'c. The main world of the episode: Chulak. Story arcs to draw out: The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Chulak in "Ripple Effect". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish with Alternate SG-1. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 returns early from a routine mission, believing differently than Major General Henry Landry key details about their mission." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E13, "Ripple Effect", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Alternate realities coming together at Stargate Command create alternate versions of SG-1 and some of their fallen allies. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Janet Fraiser, Martouf, Samantha Carter. Then show the world: Chulak. Story arcs to draw out: The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Chulak in "Ripple Effect". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish with Alternate SG-1. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 returns early from a routine mission, believing differently than Major General Henry Landry key details about their mission." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Right, finally someone who can keep up with you, huh?" (Mitchell) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E13, "Ripple Effect". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Right, finally someone who can keep up with you, huh?" (Mitchell, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: An unscheduled offworld activation has summoned Major General Henry Landry and Dr. Carolyn Lam to the control room. at a Black hole Staffed only by the green and black SG-1s, the Prometheus heads off. But the black team soon launches a plot to take command of the ship by breaking into the armory. Finally, the last team assembles. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E13, "Ripple Effect": the key scene. Alternate realities coming together at Stargate Command create alternate versions of SG-1 and some of their fallen allies. Setting: Chulak, Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -2256,7 +2737,7 @@ On the SGC locker room, Teal'c thanks Mitchell, but he rebuffs the gesture, sayi
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -2285,6 +2766,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E14, "Stronghold", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E14: Stronghold, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) The Jaffa High Council is debating over a proposal to dissolve the Council and have free election for the new government, when one by one the supporters of this action turn against it. (2) On Dakara, Bra'tac confronts Maz'rai about the brainwashing. Once alone, Maz'rai removes his symbiote to attempt the dangerous Rite of M'al Sharran. (3) On the SGC locker room, Teal'c thanks Mitchell, but he rebuffs the gesture, saying that it is his job. Slide 5, main characters: Ba'al, Bra'tac, Cameron Mitchell, Daniel Jackson, Samantha Carter. Slide 6, the world: Chulak. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Chulak in "Stronghold". What do they find there, and why does the mission matter? 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end? 3. What is the central problem in "Stronghold", and which character's choice decides how it ends? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E14, "Stronghold", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Ba'al kidnaps and brainwashes members of the Jaffa High Council in a bid to seize control of the Jaffa. Meanwhile, Mitchell debates whether to reveal the Stargate program to a dying friend who was once in line for his SG-1 position. The character to watch is Teal'c. The main world of the episode: Chulak. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Chulak in "Stronghold". What do they find there, and why does the mission matter? 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end? 3. What is the central problem in "Stronghold", and which character's choice decides how it ends? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E14, "Stronghold", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Ba'al kidnaps and brainwashes members of the Jaffa High Council in a bid to seize control of the Jaffa. Meanwhile, Mitchell debates whether to reveal the Stargate program to a dying friend who was once in line for his SG-1 position. Then introduce the main characters: Ba'al, Bra'tac, Cameron Mitchell, Daniel Jackson, Samantha Carter. Then show the world: Chulak. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Chulak in "Stronghold". What do they find there, and why does the mission matter? 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end? 3. What is the central problem in "Stronghold", and which character's choice decides how it ends? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "How's the big important top secret job?" (Ferguson) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E14, "Stronghold". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "How's the big important top secret job?" (Ferguson, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: The Jaffa High Council is debating over a proposal to dissolve the Council and have free election for the new government, when one by one the supporters of this action turn against it. On Dakara, Bra'tac confronts Maz'rai about the brainwashing. Once alone, Maz'rai removes his symbiote to attempt the dangerous Rite of M'al Sharran. On the SGC locker room, Teal'c thanks Mitchell, but he rebuffs the gesture, saying that it is his job. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E14, "Stronghold": the key scene. Ba'al kidnaps and brainwashes members of the Jaffa High Council in a bid to seize control of the Jaffa. Meanwhile, Mitchell debates whether to reveal the Stargate program to a dying friend who was once in line for his SG-1 position. Setting: Chulak, Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -2453,7 +2971,7 @@ A while later, Mitchell visits Daniel is his office after having personally deli
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -2482,6 +3000,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E15, "Ethon", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E15: Ethon, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Stargate Command is contacted by Jared Kane from Tegalus, who reveals to them that his nation, the Rand Protectorate, was given an Ori satellite weapon when they became followers of the Ori. (2) Back on the Bridge, Wormack tells Carter that's a negative because the Control Room no longer has life support. (3) A while later, Mitchell visits Daniel is his office after having personally delivered a letter to Pendergast's family about his death. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Slide 6, the world: Tegalus. Themes and philosophy to draw out: The Greater Good. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Tegalus in "Ethon". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "Jared Kane, of the Rand Protectorate, defies orders and travels through the Stargate to Earth." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E15, "Ethon", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: SG-1 and the Prometheus travel to Tegalus to stop the Rand Protectorate from using an Ori-supplied superweapon to destroy their enemies, the Caledonians. But things turn grim when Daniel is captured and the Prometheus is caught in a firefight. The character to watch is Teal'c. The main world of the episode: Tegalus. Themes and philosophy to draw out: The Greater Good. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Tegalus in "Ethon". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "Jared Kane, of the Rand Protectorate, defies orders and travels through the Stargate to Earth." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E15, "Ethon", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: SG-1 and the Prometheus travel to Tegalus to stop the Rand Protectorate from using an Ori-supplied superweapon to destroy their enemies, the Caledonians. But things turn grim when Daniel is captured and the Prometheus is caught in a firefight. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Then show the world: Tegalus. Themes and philosophy to draw out: The Greater Good. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Tegalus in "Ethon". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "Jared Kane, of the Rand Protectorate, defies orders and travels through the Stargate to Earth." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Kane, I, I have to ask... Leda?" (Jackson) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E15, "Ethon". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Kane, I, I have to ask... Leda?" (Jackson, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Stargate Command is contacted by Jared Kane from Tegalus, who reveals to them that his nation, the Rand Protectorate, was given an Ori satellite weapon when they became followers of the Ori. Back on the Bridge, Wormack tells Carter that's a negative because the Control Room no longer has life support. A while later, Mitchell visits Daniel is his office after having personally delivered a letter to Pendergast's family about his death. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E15, "Ethon": the key scene. SG-1 and the Prometheus travel to Tegalus to stop the Rand Protectorate from using an Ori-supplied superweapon to destroy their enemies, the Caledonians. But things turn grim when Daniel is captured and the Prometheus is caught in a firefight. Setting: Tegalus, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -2637,7 +3192,7 @@ As SG-1 go their separate ways, Mitchell stares at his gun and remarks that it w
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -2666,6 +3221,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E16, "Off the Grid", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E16: Off the Grid, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) While investigating the nature of an addictive corn-like crop grown on an P6G-452, found by accident by SG-3, SG-1 gets into a firefight with members of the Lucian Alliance. (2) Seconds later, Marks reports that Ba'al's ship has been destroyed. (3) As SG-1 go their separate ways, Mitchell stares at his gun and remarks that it was a good day before he too heads off. Slide 5, main characters: Ba'al, Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c. Slide 6, the world: P6G-452. Story arcs to draw out: The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to P6G-452 in "Off the Grid". What do they find there, and why does the mission matter? 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end? 3. The synopsis opens: "During a failed mission to learn about the new, extremely addictive Lucian Alliance crop called Kassa, the planet's Stargate is beamed away before SG-1 can escape." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E16, "Off the Grid", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: The SGC learns that the organization of traders and mercenaries known as the Lucian Alliance is distributing a highly-addictive drug and SG-1 goes to investigate. But the situation becomes complicated when the planet's Stargate disappears, and SG-1 is held responsible. The character to watch is Teal'c. The main world of the episode: P6G-452. Story arcs to draw out: The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to P6G-452 in "Off the Grid". What do they find there, and why does the mission matter? 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end? 3. The synopsis opens: "During a failed mission to learn about the new, extremely addictive Lucian Alliance crop called Kassa, the planet's Stargate is beamed away before SG-1 can escape." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E16, "Off the Grid", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: The SGC learns that the organization of traders and mercenaries known as the Lucian Alliance is distributing a highly-addictive drug and SG-1 goes to investigate. But the situation becomes complicated when the planet's Stargate disappears, and SG-1 is held responsible. Then introduce the main characters: Ba'al, Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c. Then show the world: P6G-452. Story arcs to draw out: The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to P6G-452 in "Off the Grid". What do they find there, and why does the mission matter? 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end? 3. The synopsis opens: "During a failed mission to learn about the new, extremely addictive Lucian Alliance crop called Kassa, the planet's Stargate is beamed away before SG-1 can escape." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "What did you say to them?" (Carter) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E16, "Off the Grid". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "What did you say to them?" (Carter, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: While investigating the nature of an addictive corn-like crop grown on an P6G-452, found by accident by SG-3, SG-1 gets into a firefight with members of the Lucian Alliance. Seconds later, Marks reports that Ba'al's ship has been destroyed. As SG-1 go their separate ways, Mitchell stares at his gun and remarks that it was a good day before he too heads off. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E16, "Off the Grid": the key scene. The SGC learns that the organization of traders and mercenaries known as the Lucian Alliance is distributing a highly-addictive drug and SG-1 goes to investigate. But the situation becomes complicated when the planet's Stargate disappears, and SG-1 is held responsible. Setting: P6G-452, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -2790,7 +3382,7 @@ Thus SG-1 try to reach the research facility where Carter would be able to send 
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -2819,6 +3411,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E17, "The Scourge", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E17: The Scourge, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) SG-1 prepare for a mission off-world, only for Major General Henry Landry to cancel the mission. (2) Following emergency routine, SG-1 and the diplomats are sent to the surface and try to make their way to a research station, at which point they are attacked by the bugs, who escaped the base and burrowed through the earth. (3) Thus SG-1 try to reach the research facility where Carter would be able to send a signal to the Odyssey to pick them up. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Slide 6, the world: Gamma Site. Story arcs to draw out: The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Gamma Site in "The Scourge". What do they find there, and why does the mission matter? 2. This episode forms part of Escape from the Gamma Site. What leads into it, and what has changed by the end? 3. The synopsis opens: "After SG-1 is forced into "babysitting duty" for International Oversight Advisory representatives at the Gamma Site, a swarm of bugs that the scientists at the Gamma Site are investigating somehow turn carnivorous before escaping captivity." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E17, "The Scourge", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: While a group of foreign delegates are touring the Gamma Site, a swarm of alien bugs linked to the Ori escapes containment and adapt to become carnivorous. The character to watch is Teal'c. The main world of the episode: Gamma Site. Story arcs to draw out: The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Gamma Site in "The Scourge". What do they find there, and why does the mission matter? 2. This episode forms part of Escape from the Gamma Site. What leads into it, and what has changed by the end? 3. The synopsis opens: "After SG-1 is forced into "babysitting duty" for International Oversight Advisory representatives at the Gamma Site, a swarm of bugs that the scientists at the Gamma Site are investigating somehow turn carnivorous before escaping captivity." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E17, "The Scourge", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: While a group of foreign delegates are touring the Gamma Site, a swarm of alien bugs linked to the Ori escapes containment and adapt to become carnivorous. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Then show the world: Gamma Site. Story arcs to draw out: The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Gamma Site in "The Scourge". What do they find there, and why does the mission matter? 2. This episode forms part of Escape from the Gamma Site. What leads into it, and what has changed by the end? 3. The synopsis opens: "After SG-1 is forced into "babysitting duty" for International Oversight Advisory representatives at the Gamma Site, a swarm of bugs that the scientists at the Gamma Site are investigating somehow turn carnivorous before escaping captivity." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "We're assigned to baby sitting duty?!" (Mitchell) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E17, "The Scourge". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "We're assigned to baby sitting duty?!" (Mitchell, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: SG-1 prepare for a mission off-world, only for Major General Henry Landry to cancel the mission. Following emergency routine, SG-1 and the diplomats are sent to the surface and try to make their way to a research station, at which point they are attacked by the bugs, who escaped the base and burrowed through the earth. Thus SG-1 try to reach the research facility where Carter would be able to send a signal to the Odyssey to pick them up. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E17, "The Scourge": the key scene. While a group of foreign delegates are touring the Gamma Site, a swarm of alien bugs linked to the Ori escapes containment and adapt to become carnivorous. Setting: Gamma Site, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -2937,7 +3566,7 @@ Back in the regular dimension, Dr. Lee is further tinkering with the device and 
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -2966,6 +3595,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E18, "Arthur's Mantle", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E18: Arthur's Mantle, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Lt. Colonel Samantha Carter has been trying for weeks to find a way to access an Ancient device found in Merlin's cave in "Avalon", so far without success. (2) In the meantime, Major General Henry Landry sends SG-3 and SG-22 to support Teal'c's team when he does not report in; Mitchell, still invisible and intangible to the rest of the base, decides to tag along to help. (3) Back in the regular dimension, Dr. Lee is further tinkering with the device and accidentally drains nearly all of its power. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Slide 6, the world: Camelot. Story arcs to draw out: Daniel Jackson and Ascension, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Arthur's Mantle", and which character's choice decides how it ends? 2. What does "Arthur's Mantle" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Arthur's Mantle" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E18, "Arthur's Mantle", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Carter and Mitchell find themselves trapped on another plane, out of phase and invisible to everyone else. While Sam attempts to reverse the procedure, Mitchell goes after an assassin who is wiping out the Sodan. The character to watch is Teal'c. The main world of the episode: Camelot. Story arcs to draw out: Daniel Jackson and Ascension, The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Arthur's Mantle", and which character's choice decides how it ends? 2. What does "Arthur's Mantle" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Arthur's Mantle" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E18, "Arthur's Mantle", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Carter and Mitchell find themselves trapped on another plane, out of phase and invisible to everyone else. While Sam attempts to reverse the procedure, Mitchell goes after an assassin who is wiping out the Sodan. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Then show the world: Camelot. Story arcs to draw out: Daniel Jackson and Ascension, The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Arthur's Mantle", and which character's choice decides how it ends? 2. What does "Arthur's Mantle" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Arthur's Mantle" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Out of phase? What does that mean?" (Mitchell) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E18, "Arthur's Mantle". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Out of phase? What does that mean?" (Mitchell, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Lt. Colonel Samantha Carter has been trying for weeks to find a way to access an Ancient device found in Merlin's cave in "Avalon", so far without success. In the meantime, Major General Henry Landry sends SG-3 and SG-22 to support Teal'c's team when he does not report in; Mitchell, still invisible and intangible to the rest of the base, decides to tag along to help. Back in the regular dimension, Dr. Lee is further tinkering with the device and accidentally drains nearly all of its power. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E18, "Arthur's Mantle": the key scene. Carter and Mitchell find themselves trapped on another plane, out of phase and invisible to everyone else. While Sam attempts to reverse the procedure, Mitchell goes after an assassin who is wiping out the Sodan. Setting: Camelot, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -3089,7 +3755,7 @@ After hearing their argument, Landry eventually gives them the go-ahead, and SG-
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -3118,6 +3784,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E19, "Crusade", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E19: Crusade, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) A very pregnant Vala Mal Doran makes contact with Stargate Command, using the Long-range communication device to speak through Dr. Daniel Jackson. (2) surrounded by Ori followers. (3) After hearing their argument, Landry eventually gives them the go-ahead, and SG-1 depart for their newest mission: find Merlin's weapon. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Vala Mal Doran. Slide 6, the world: Camelot. Story arcs to draw out: Daniel Jackson and Ascension, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Celestis in "Crusade". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "Vala Mal Doran uses a Long-range communication device from the Alteran Home Galaxy to make contact with Earth through Dr." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E19, "Crusade", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Using an Ancient communication device, Vala contacts the SGC through Daniel and informs them of what's been happening in the Ori's galaxy. The character to watch is Teal'c. The main world of the episode: Camelot. Story arcs to draw out: Daniel Jackson and Ascension, The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Celestis in "Crusade". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "Vala Mal Doran uses a Long-range communication device from the Alteran Home Galaxy to make contact with Earth through Dr." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E19, "Crusade", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Using an Ancient communication device, Vala contacts the SGC through Daniel and informs them of what's been happening in the Ori's galaxy. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Vala Mal Doran. Then show the world: Camelot. Story arcs to draw out: Daniel Jackson and Ascension, The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Celestis in "Crusade". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "Vala Mal Doran uses a Long-range communication device from the Alteran Home Galaxy to make contact with Earth through Dr." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "How is this possible? (Points at an effeminate Jackson who is actually Vala in his body)" (Mitchell) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E19, "Crusade". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "How is this possible? (Points at an effeminate Jackson who is actually Vala in his body)" (Mitchell, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: A very pregnant Vala Mal Doran makes contact with Stargate Command, using the Long-range communication device to speak through Dr. Daniel Jackson. surrounded by Ori followers. After hearing their argument, Landry eventually gives them the go-ahead, and SG-1 depart for their newest mission: find Merlin's weapon. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E19, "Crusade": the key scene. Using an Ancient communication device, Vala contacts the SGC through Daniel and informs them of what's been happening in the Ori's galaxy. Setting: Camelot, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -3279,7 +3982,7 @@ Meanwhile, on board one of the Ori warships, Vala Mal Doran is similarly helples
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -3308,6 +4011,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S09E20, "Camelot", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E20: Camelot, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) arrives at Camelot in search of Merlin's weapon SG-1 has traveled to the planet Camelot, which is believed to be the hiding place of Merlin's weapon, despite not knowing precisely what it looks like or does. (2) Meanwhile, Teal'c flies an unmarked Tel'tak into Lucian Alliance territory, where he is captured and brought before Netan. (3) Meanwhile, on board one of the Ori warships, Vala Mal Doran is similarly helpless as she witnesses the battle through a large observation window and contemplates her soon-to-be-born child, before realizing seconds later, to her horror, that her labor has started … Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Vala Mal Doran. Slide 6, the world: Camelot. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Camelot", and which character's choice decides how it ends? 2. What does "Camelot" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Camelot" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S09E20, "Camelot", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: The team learns of an ancient weapons system in the village of Camelot on an alien planet. The character to watch is Teal'c. The main world of the episode: Camelot. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Camelot", and which character's choice decides how it ends? 2. What does "Camelot" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Camelot" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S09E20, "Camelot", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: The team learns of an ancient weapons system in the village of Camelot on an alien planet. Then introduce the main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Vala Mal Doran. Then show the world: Camelot. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Camelot", and which character's choice decides how it ends? 2. What does "Camelot" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Camelot" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "So all you had to do was shoot the control crystals?" (Mitchell) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S09E20, "Camelot". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "So all you had to do was shoot the control crystals?" (Mitchell, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: arrives at Camelot in search of Merlin's weapon SG-1 has traveled to the planet Camelot, which is believed to be the hiding place of Merlin's weapon, despite not knowing precisely what it looks like or does. Meanwhile, Teal'c flies an unmarked Tel'tak into Lucian Alliance territory, where he is captured and brought before Netan. Meanwhile, on board one of the Ori warships, Vala Mal Doran is similarly helpless as she witnesses the battle through a large observation window and contemplates her soon-to-be-born child, before realizing seconds later, to her horror, that her labor has started … For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S09E20, "Camelot": the key scene. The team learns of an ancient weapons system in the village of Camelot on an alien planet. Setting: Camelot, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 

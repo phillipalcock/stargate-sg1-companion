@@ -154,7 +154,7 @@ TO BE CONTINUED...
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -183,6 +183,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E01, "Fallen", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E01: Fallen, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) On an alien planet with a mass of Ancient ruins, four humans are wandering the ruins. The older man, Shamda tells the younger three a tale he has already spoken to them not too long ago. (2) has the plans of Anubis' mothership. Later, Jonas visits Jackson in his quarters, and theorized that since Anubis is only half-ascended, he still doesn't know everything about the Ancients. (3) TO BE CONTINUED... Slide 5, main characters: Anubis, Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser. Slide 6, the world: Abydos. Themes and philosophy to draw out: Free Will. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Lost City of the Ancients in "Fallen". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "Jonas Quinn's search for the Lost City of the Ancients leads SG-1 to Vis Uban, where they find Dr." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E01, "Fallen", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: SG-1 searches a planet for the City of the Lost only to find Daniel, alive but without memory of his former life. The character to watch is Teal'c. The main world of the episode: Abydos. Themes and philosophy to draw out: Free Will. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Lost City of the Ancients in "Fallen". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "Jonas Quinn's search for the Lost City of the Ancients leads SG-1 to Vis Uban, where they find Dr." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E01, "Fallen", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: SG-1 searches a planet for the City of the Lost only to find Daniel, alive but without memory of his former life. Then introduce the main characters: Anubis, Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser. Then show the world: Abydos. Themes and philosophy to draw out: Free Will. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Lost City of the Ancients in "Fallen". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "Jonas Quinn's search for the Lost City of the Ancients leads SG-1 to Vis Uban, where they find Dr." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "You really have no memory of who I am?" (Hammond) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E01, "Fallen". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "You really have no memory of who I am?" (Hammond, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: On an alien planet with a mass of Ancient ruins, four humans are wandering the ruins. The older man, Shamda tells the younger three a tale he has already spoken to them not too long ago. has the plans of Anubis' mothership. Later, Jonas visits Jackson in his quarters, and theorized that since Anubis is only half-ascended, he still doesn't know everything about the Ancients. TO BE CONTINUED... For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E01, "Fallen": the key scene. SG-1 searches a planet for the City of the Lost only to find Daniel, alive but without memory of his former life. Setting: Abydos, Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -339,7 +376,7 @@ is destroyed.]] Fortunately, Ba'al's fleet exits hyperspace over Langara, and im
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -368,6 +405,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E02, "Homecoming", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E02: Homecoming, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Major Samantha Carter and Colonel Jack O'Neill arrive back in Stargate Command from Vis Uban and reports to Major General George S. (2) Dreylock presents the team Ambassadors Noor and Sevaarin of the Andari Federation and Tirania Confederacy. They see the Stargate activate, where Teal'c comes through. (3) Sometime later in the SGC, Jonas has recovered from his injury, and is prepared to move back to Langara, as Dreylock announces that he is no longer a traitor, and his experience with SG-1 the past year will prove vital to defend the planet from any possible future attacks. Slide 5, main characters: Anubis, Ba'al, Daniel Jackson, George Hammond, Jack O'Neill. Slide 6, the world: Langara. Story arcs to draw out: Anubis Ascendant, Daniel Jackson and Ascension, The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Langara in "Homecoming". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "Anubis captures Jonas Quinn, and learns from him the location of Langara, and of the Naquadria." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E02, "Homecoming", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Sam and Jack travel to Kelowna to oppose Anubis. The character to watch is Teal'c. The main world of the episode: Langara. Story arcs to draw out: Anubis Ascendant, Daniel Jackson and Ascension, The Goa'uld War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Langara in "Homecoming". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "Anubis captures Jonas Quinn, and learns from him the location of Langara, and of the Naquadria." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E02, "Homecoming", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Sam and Jack travel to Kelowna to oppose Anubis. Then introduce the main characters: Anubis, Ba'al, Daniel Jackson, George Hammond, Jack O'Neill. Then show the world: Langara. Story arcs to draw out: Anubis Ascendant, Daniel Jackson and Ascension, The Goa'uld War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Langara in "Homecoming". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "Anubis captures Jonas Quinn, and learns from him the location of Langara, and of the Naquadria." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "I'm hiding. What's yours?" (Jackson) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E02, "Homecoming". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "I'm hiding. What's yours?" (Jackson, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Major Samantha Carter and Colonel Jack O'Neill arrive back in Stargate Command from Vis Uban and reports to Major General George S. Dreylock presents the team Ambassadors Noor and Sevaarin of the Andari Federation and Tirania Confederacy. They see the Stargate activate, where Teal'c comes through. Sometime later in the SGC, Jonas has recovered from his injury, and is prepared to move back to Langara, as Dreylock announces that he is no longer a traitor, and his experience with SG-1 the past year will prove vital to defend the planet from any possible future attacks. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E02, "Homecoming": the key scene. Sam and Jack travel to Kelowna to oppose Anubis. Setting: Langara, Jonas Quinn's homeworld, a world of rival nations (Kelowna, Terrania, the Andari Federation) sitting on rich naquadria deposits. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -513,7 +587,7 @@ Some time later, O'Neill drops his clone off outside Mountain Springs High Schoo
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -542,6 +616,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E03, "Fragile Balance", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E03: Fragile Balance, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Major Samantha Carter arrives at Stargate Command and meets up with Major General George S. Hammond, where she is informed of an intruder on the base. (2) Fraiser explains to O'Neill that his degeneration may take days or weeks. The side effects will include fatigue and the shut down of vital internal organs. (3) Some time later, O'Neill drops his clone off outside Mountain Springs High School; it is clear Thor was able to save him. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Jacob Carter, Janet Fraiser. Slide 6, the world: Earth and Stargate Command. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. This episode forms part of Loki's kidnapping of Jack O'Neill. What leads into it, and what has changed by the end? 2. The synopsis opens: "A teenager claiming to be Colonel Jack O'Neill arrives at Stargate Command." What causes this situation, and how is it resolved, or left open? 3. What is the central problem in "Fragile Balance", and which character's choice decides how it ends? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E03, "Fragile Balance", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: SG-1 discovers that Jack has apparently regressed to the age of a teenager, and there is some mysterious connection to alien abductees and the Asgard. The character to watch is Teal'c. The main world of the episode: Earth and Stargate Command. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. This episode forms part of Loki's kidnapping of Jack O'Neill. What leads into it, and what has changed by the end? 2. The synopsis opens: "A teenager claiming to be Colonel Jack O'Neill arrives at Stargate Command." What causes this situation, and how is it resolved, or left open? 3. What is the central problem in "Fragile Balance", and which character's choice decides how it ends? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E03, "Fragile Balance", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: SG-1 discovers that Jack has apparently regressed to the age of a teenager, and there is some mysterious connection to alien abductees and the Asgard. Then introduce the main characters: Daniel Jackson, George Hammond, Jack O'Neill, Jacob Carter, Janet Fraiser. Then show the world: Earth and Stargate Command. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. This episode forms part of Loki's kidnapping of Jack O'Neill. What leads into it, and what has changed by the end? 2. The synopsis opens: "A teenager claiming to be Colonel Jack O'Neill arrives at Stargate Command." What causes this situation, and how is it resolved, or left open? 3. What is the central problem in "Fragile Balance", and which character's choice decides how it ends? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "This is the security breach?" (Jackson) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E03, "Fragile Balance". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "This is the security breach?" (Jackson, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Major Samantha Carter arrives at Stargate Command and meets up with Major General George S. Hammond, where she is informed of an intruder on the base. Fraiser explains to O'Neill that his degeneration may take days or weeks. The side effects will include fatigue and the shut down of vital internal organs. Some time later, O'Neill drops his clone off outside Mountain Springs High School; it is clear Thor was able to save him. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E03, "Fragile Balance": the key scene. SG-1 discovers that Jack has apparently regressed to the age of a teenager, and there is some mysterious connection to alien abductees and the Asgard. Setting: Stargate Command and the Earth locations of this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -711,7 +822,7 @@ In the end, Teal'c has gained his confidence back, and is able to kelno'reem aga
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -740,6 +851,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E04, "Orpheus", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E04: Orpheus, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) At Stargate Command, the Stargate is dialed. SG-1 radios in and says that they are under fire and retreating. Major General George S. (2) With this new information, Jackson believes that the rebels were trying to gate to the Alpha Site, and is angered by the fact that he did nothing to intervene, because it would break the highest law of the Ancients. (3) In the end, Teal'c has gained his confidence back, and is able to kelno'reem again, despite it no longer being necessary. Teal'c tells Jackson that O'Neill declared that Teal'c has his "mojo" back. Slide 5, main characters: Bra'tac, Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser. Slide 6, the world: Alpha Site. Story arcs to draw out: Anubis Ascendant, Daniel Jackson and Ascension, The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Erebus in "Orpheus". What do they find there, and why does the mission matter? 2. This episode forms part of Jaffa Rebellion. What leads into it, and what has changed by the end? 3. The synopsis opens: "Teal'c is shot on a mission and is determined to make his recovery as quick as possible, since Rya'c and Bra'tac have been captured and work as slaves on Erebus." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E04, "Orpheus", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: eal'c's son Rya'c and Bra'tac are prisoners at a Jaffa death camp. SG-1, however, will not let their friends meet a lethal end and are determined to rescue them. The character to watch is Teal'c. The main world of the episode: Alpha Site. Story arcs to draw out: Anubis Ascendant, Daniel Jackson and Ascension, The Goa'uld War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Erebus in "Orpheus". What do they find there, and why does the mission matter? 2. This episode forms part of Jaffa Rebellion. What leads into it, and what has changed by the end? 3. The synopsis opens: "Teal'c is shot on a mission and is determined to make his recovery as quick as possible, since Rya'c and Bra'tac have been captured and work as slaves on Erebus." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E04, "Orpheus", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: eal'c's son Rya'c and Bra'tac are prisoners at a Jaffa death camp. SG-1, however, will not let their friends meet a lethal end and are determined to rescue them. Then introduce the main characters: Bra'tac, Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser. Then show the world: Alpha Site. Story arcs to draw out: Anubis Ascendant, Daniel Jackson and Ascension, The Goa'uld War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Erebus in "Orpheus". What do they find there, and why does the mission matter? 2. This episode forms part of Jaffa Rebellion. What leads into it, and what has changed by the end? 3. The synopsis opens: "Teal'c is shot on a mission and is determined to make his recovery as quick as possible, since Rya'c and Bra'tac have been captured and work as slaves on Erebus." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Why do you watch those movies if all you're gonna do is cut 'em up?" (Jackson) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E04, "Orpheus". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Why do you watch those movies if all you're gonna do is cut 'em up?" (Jackson, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: At Stargate Command, the Stargate is dialed. SG-1 radios in and says that they are under fire and retreating. Major General George S. With this new information, Jackson believes that the rebels were trying to gate to the Alpha Site, and is angered by the fact that he did nothing to intervene, because it would break the highest law of the Ancients. In the end, Teal'c has gained his confidence back, and is able to kelno'reem again, despite it no longer being necessary. Teal'c tells Jackson that O'Neill declared that Teal'c has his "mojo" back. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E04, "Orpheus": the key scene. eal'c's son Rya'c and Bra'tac are prisoners at a Jaffa death camp. SG-1, however, will not let their friends meet a lethal end and are determined to rescue them. Setting: Alpha Site, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -878,7 +1026,7 @@ Some time later, the SGC sends more people and by outfitting them two or three a
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -907,6 +1055,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E05, "Revisions", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E05: Revisions, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) finds a dome on P3X-289. Stargate Command sends a MALP through the Stargate to P3X-289, a planet with a highly toxic atmosphere, including finding Sulfur dioxide, Carbon monoxide, Methane and Ammonia. (2) walks away, and Jackson chases after her. Carter then notices everybody freezing again. Jackson witnesses Evalla walking away. Jackson tries to stop her, but she walks round a corner. (3) Some time later, the SGC sends more people and by outfitting them two or three at a time in Hazmat suits, helps the entire village to relocate to another planet. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, Teal'c. Slide 6, the world: P3X-289. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to P3X-289 in "Revisions". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish on P3X-289. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 finds a civilization living in a Dome on an unlivable planet." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E05, "Revisions", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: On a toxic planet, SG-1 finds a dome that protects its inhabitants, which are all linked to a computer, and one by one people begin disappearing without anyone else noticing. The character to watch is Teal'c. The main world of the episode: P3X-289. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to P3X-289 in "Revisions". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish on P3X-289. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 finds a civilization living in a Dome on an unlivable planet." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E05, "Revisions", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: On a toxic planet, SG-1 finds a dome that protects its inhabitants, which are all linked to a computer, and one by one people begin disappearing without anyone else noticing. Then introduce the main characters: Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, Teal'c. Then show the world: P3X-289. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to P3X-289 in "Revisions". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish on P3X-289. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 finds a civilization living in a Dome on an unlivable planet." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "How many planets have you been to?" (Nevin) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E05, "Revisions". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "How many planets have you been to?" (Nevin, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: finds a dome on P3X-289. Stargate Command sends a MALP through the Stargate to P3X-289, a planet with a highly toxic atmosphere, including finding Sulfur dioxide, Carbon monoxide, Methane and Ammonia. walks away, and Jackson chases after her. Carter then notices everybody freezing again. Jackson witnesses Evalla walking away. Jackson tries to stop her, but she walks round a corner. Some time later, the SGC sends more people and by outfitting them two or three at a time in Hazmat suits, helps the entire village to relocate to another planet. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E05, "Revisions": the key scene. On a toxic planet, SG-1 finds a dome that protects its inhabitants, which are all linked to a computer, and one by one people begin disappearing without anyone else noticing. Setting: P3X-289, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -1019,7 +1204,7 @@ Daniel Jackson are removed.]] SG-1 provides a Naquadah generator to repower the 
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -1048,6 +1233,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E06, "Lifeboat", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E06: Lifeboat, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) on P2A-347. While exploring P2A-347, SG-1 encounters a crashed alien space ship containing a plethora of Stasis pods. (2) Pharrin begs Teal'c and Carter to each host some of his people. Since they are the last survivors of their planet, he believes every one is precious. (3) Daniel Jackson are removed. SG-1 provides a Naquadah generator to repower the Stromos. Slide 5, main characters: Janet Fraiser, Walter Harriman. Slide 6, the world: Ardena. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Lifeboat", and which character's choice decides how it ends? 2. What does "Lifeboat" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Lifeboat" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E06, "Lifeboat", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Daniel is possessed by the personalities of dozens of different individuals after boarding a ship holding bodies in suspended animation. The character to watch is Walter Harriman. The main world of the episode: Ardena. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Lifeboat", and which character's choice decides how it ends? 2. What does "Lifeboat" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Lifeboat" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E06, "Lifeboat", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Daniel is possessed by the personalities of dozens of different individuals after boarding a ship holding bodies in suspended animation. Then introduce the main characters: Janet Fraiser, Walter Harriman. Then show the world: Ardena. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Lifeboat", and which character's choice decides how it ends? 2. What does "Lifeboat" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Lifeboat" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Well then is Dr. Jackson suffering from some sort of mental illness?" (Hammond) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E06, "Lifeboat". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Well then is Dr. Jackson suffering from some sort of mental illness?" (Hammond, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: on P2A-347. While exploring P2A-347, SG-1 encounters a crashed alien space ship containing a plethora of Stasis pods. Pharrin begs Teal'c and Carter to each host some of his people. Since they are the last survivors of their planet, he believes every one is precious. Daniel Jackson are removed. SG-1 provides a Naquadah generator to repower the Stromos. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E06, "Lifeboat": the key scene. Daniel is possessed by the personalities of dozens of different individuals after boarding a ship holding bodies in suspended animation. Setting: Ardena, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -1191,7 +1413,7 @@ They immediately head back to the camp and start preparing to evacuate through t
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -1220,6 +1442,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E07, "Enemy Mine", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E07: Enemy Mine, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) After being on the planet P3X-403 for three months, Colonel Martin Edwards, who is in charge of the survey operation on the planet, is informed that they have found a significant amount of Naquadah deposits which could be mined to meet The Pentagon's need for the production of BC-303s and battle cruisers. (2) Back at SGC, Edwards is informed by General Maurice Vidrine who is in charge of the BC-303 production (possibly also commander of the Air Force Space Command) that the Pentagon wants his team to head back to P3X-403 and commence mining operations. (3) They immediately head back to the camp and start preparing to evacuate through the Stargate. While they are doing this the Unas surround the camp. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, Teal'c. Slide 6, the world: Burrock's World. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to P3X-403 in "Enemy Mine". What do they find there, and why does the mission matter? 2. This episode forms part of Standoff on P3X-403. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-11 is attempting to mine Naquadah on P3X-403 and have alarmed a number of native Unas, after they were provoked on their sacred ground." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E07, "Enemy Mine", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: An abandoned Naquadah mine is found but the Unas on the planet refuse to surrender it because they consider it holy ground. The character to watch is Teal'c. The main world of the episode: Burrock's World. Story arcs to draw out: The Goa'uld War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to P3X-403 in "Enemy Mine". What do they find there, and why does the mission matter? 2. This episode forms part of Standoff on P3X-403. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-11 is attempting to mine Naquadah on P3X-403 and have alarmed a number of native Unas, after they were provoked on their sacred ground." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E07, "Enemy Mine", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: An abandoned Naquadah mine is found but the Unas on the planet refuse to surrender it because they consider it holy ground. Then introduce the main characters: Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, Teal'c. Then show the world: Burrock's World. Story arcs to draw out: The Goa'uld War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to P3X-403 in "Enemy Mine". What do they find there, and why does the mission matter? 2. This episode forms part of Standoff on P3X-403. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-11 is attempting to mine Naquadah on P3X-403 and have alarmed a number of native Unas, after they were provoked on their sacred ground." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "You found all those and you didn't contact me?" (Jackson) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E07, "Enemy Mine". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "You found all those and you didn't contact me?" (Jackson, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: After being on the planet P3X-403 for three months, Colonel Martin Edwards, who is in charge of the survey operation on the planet, is informed that they have found a significant amount of Naquadah deposits which could be mined to meet The Pentagon's need for the production of BC-303s and battle cruisers. Back at SGC, Edwards is informed by General Maurice Vidrine who is in charge of the BC-303 production (possibly also commander of the Air Force Space Command) that the Pentagon wants his team to head back to P3X-403 and commence mining operations. They immediately head back to the camp and start preparing to evacuate through the Stargate. While they are doing this the Unas surround the camp. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E07, "Enemy Mine": the key scene. An abandoned Naquadah mine is found but the Unas on the planet refuse to surrender it because they consider it holy ground. Setting: Burrock's World, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -1341,7 +1600,7 @@ Later, at the SGC, Carter receives word that Warrick has been hired by Montrose 
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -1366,6 +1625,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E08, "Space Race", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E08: Space Race, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Major Samantha Carter is called to Stargate Command to meet Warrick Finn, the Serrakin SG-1 rescued from an uncharted planet. (2) is stranded in the corona. Once they are successful, the Sebrus blasts out of the sun's coronasphere and on Carter's suggestion, they use the sun's gravity to slingshot back into the race. (3) Later, at the SGC, Carter receives word that Warrick has been hired by Montrose to co-pilot on her new contract from Tech Con and Earth has an ion engine to study. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Jonas Quinn, Samantha Carter. Slide 6, the world: Hebridan. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Hebridan in "Space Race". What do they find there, and why does the mission matter? 2. This episode forms part of Loop of Kon Garat. What leads into it, and what has changed by the end? 3. The synopsis opens: "Warrick Finn from Hebridan comes to Earth and asks Major Samantha Carter for assistance to win an annual Hebridian race in exchange for advanced technology." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E08, "Space Race", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Carter joins an alien in a space race, but they soon learn that someone is sabotaging the ships. The character to watch is Teal'c. The main world of the episode: Hebridan. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Hebridan in "Space Race". What do they find there, and why does the mission matter? 2. This episode forms part of Loop of Kon Garat. What leads into it, and what has changed by the end? 3. The synopsis opens: "Warrick Finn from Hebridan comes to Earth and asks Major Samantha Carter for assistance to win an annual Hebridian race in exchange for advanced technology." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E08, "Space Race", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Carter joins an alien in a space race, but they soon learn that someone is sabotaging the ships. Then introduce the main characters: Daniel Jackson, George Hammond, Jack O'Neill, Jonas Quinn, Samantha Carter. Then show the world: Hebridan. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Hebridan in "Space Race". What do they find there, and why does the mission matter? 2. This episode forms part of Loop of Kon Garat. What leads into it, and what has changed by the end? 3. The synopsis opens: "Warrick Finn from Hebridan comes to Earth and asks Major Samantha Carter for assistance to win an annual Hebridian race in exchange for advanced technology." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "That's just what I thought." (Jackson) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E08, "Space Race". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "That's just what I thought." (Jackson, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Major Samantha Carter is called to Stargate Command to meet Warrick Finn, the Serrakin SG-1 rescued from an uncharted planet. is stranded in the corona. Once they are successful, the Sebrus blasts out of the sun's coronasphere and on Carter's suggestion, they use the sun's gravity to slingshot back into the race. Later, at the SGC, Carter receives word that Warrick has been hired by Montrose to co-pilot on her new contract from Tech Con and Earth has an ion engine to study. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E08, "Space Race": the key scene. Carter joins an alien in a space race, but they soon learn that someone is sabotaging the ships. Setting: Hebridan, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -1496,7 +1792,7 @@ Later, Felger daydreams how Chloe kisses him passionately. While they are making
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -1525,6 +1821,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E09, "Avenger 2.0", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E09: Avenger 2.0, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Dr. Jay Felger and his assistant Chloe Angstrom are working on some kind of Plasma weapon at Stargate Command. (2) Later, SGC calls back all off-world teams, but several teams can't come back because the entire gate system has gone offline, and now only SGC can dial anywhere. (3) Later, Felger daydreams how Chloe kisses him passionately. While they are making out on a lab bench, O'Neill and Carter suddenly appear and see them. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, Teal'c. Slide 6, the world: K'tau. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to K'tau in "Avenger 2.0". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "After his job is threatened, Dr." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E09, "Avenger 2.0", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Dr. Felger creates a virus that will disable other gates, but after a test run, the virus spreads, disabling the entire gate network. The character to watch is Teal'c. The main world of the episode: K'tau. Story arcs to draw out: The Goa'uld War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to K'tau in "Avenger 2.0". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "After his job is threatened, Dr." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E09, "Avenger 2.0", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Dr. Felger creates a virus that will disable other gates, but after a test run, the virus spreads, disabling the entire gate network. Then introduce the main characters: Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, Teal'c. Then show the world: K'tau. Story arcs to draw out: The Goa'uld War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to K'tau in "Avenger 2.0". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "After his job is threatened, Dr." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "He doesn't know I'm standing here, does he?" (Felger) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E09, "Avenger 2.0". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "He doesn't know I'm standing here, does he?" (Felger, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Dr. Jay Felger and his assistant Chloe Angstrom are working on some kind of Plasma weapon at Stargate Command. Later, SGC calls back all off-world teams, but several teams can't come back because the entire gate system has gone offline, and now only SGC can dial anywhere. Later, Felger daydreams how Chloe kisses him passionately. While they are making out on a lab bench, O'Neill and Carter suddenly appear and see them. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E09, "Avenger 2.0": the key scene. Dr. Felger creates a virus that will disable other gates, but after a test run, the virus spreads, disabling the entire gate network. Setting: K'tau, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -1660,7 +1993,7 @@ Just as they do so, Teal'c and Ishta kiss passionately.
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -1689,6 +2022,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E10, "Birthright", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E10: Birthright, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) On an alien planet a Jaffa named Ryk'l walks through the forest and is confronted by SG-1. He wants to help them but they are ambushed and he is killed by attacking Jaffa. (2) Ishta has Daniel and Teal'c held captive and tells them they will be killed if the other four women do not return in good health. Ishta and Neith leave with a raiding party. (3) Just as they do so, Teal'c and Ishta kiss passionately. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter. Slide 6, the world: Chulak. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Hak'tyl in "Birthright". What do they find there, and why does the mission matter? 2. This episode forms part of Jaffa Rebellion. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 encounter the Hak'tyl Resistance, a group of rebel Jaffa females who renounced their "god" Moloc as a false one, after realizing he had ordered all young females to be put to death." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E10, "Birthright", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: SG-1 meets a group of female Jaffa who have rebelled against their System Lord, and due to the Jaffas' short supply of symbiotes, SG-1 offers to give them Tretonin. The character to watch is Teal'c. The main world of the episode: Chulak. Story arcs to draw out: The Goa'uld War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Hak'tyl in "Birthright". What do they find there, and why does the mission matter? 2. This episode forms part of Jaffa Rebellion. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 encounter the Hak'tyl Resistance, a group of rebel Jaffa females who renounced their "god" Moloc as a false one, after realizing he had ordered all young females to be put to death." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E10, "Birthright", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: SG-1 meets a group of female Jaffa who have rebelled against their System Lord, and due to the Jaffas' short supply of symbiotes, SG-1 offers to give them Tretonin. Then introduce the main characters: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter. Then show the world: Chulak. Story arcs to draw out: The Goa'uld War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Hak'tyl in "Birthright". What do they find there, and why does the mission matter? 2. This episode forms part of Jaffa Rebellion. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 encounter the Hak'tyl Resistance, a group of rebel Jaffa females who renounced their "god" Moloc as a false one, after realizing he had ordered all young females to be put to death." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Wh, to m... to mate with? No, no I don't think so." (Jackson) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E10, "Birthright". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Wh, to m... to mate with? No, no I don't think so." (Jackson, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: On an alien planet a Jaffa named Ryk'l walks through the forest and is confronted by SG-1. He wants to help them but they are ambushed and he is killed by attacking Jaffa. Ishta has Daniel and Teal'c held captive and tells them they will be killed if the other four women do not return in good health. Ishta and Neith leave with a raiding party. Just as they do so, Teal'c and Ishta kiss passionately. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E10, "Birthright": the key scene. SG-1 meets a group of female Jaffa who have rebelled against their System Lord, and due to the Jaffas' short supply of symbiotes, SG-1 offers to give them Tretonin. Setting: Chulak, Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -1816,7 +2186,7 @@ TO BE CONTINUED...
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -1845,6 +2215,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E11, "Evolution", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E11: Evolution, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) On an unnamed planet, Teal'c and Bra'tac visit a place where many dead Jaffa lie. They find a dead Goa'uld named Tilgath who wanted to forge an alliance with Ramius, whom they think betrayed Tilgath. (2) At the SGC, the others plan to capture one of the "super soldiers" alive by stunning him with a small dart that should penetrate his armor. (3) TO BE CONTINUED... Slide 5, main characters: Bra'tac, Daniel Jackson, George Hammond, Jack O'Neill, Jacob Carter. Slide 6, the world: Ramius' homeworld. Story arcs to draw out: Anubis Ascendant, Daniel Jackson and Ascension, The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Evolution", and which character's choice decides how it ends? 2. What does "Evolution" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Evolution" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E11, "Evolution", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Daniel is taken hostage when he goes to South America in search of an alien device, while Carter and Teal'c investigate the appearance of a powerful new enemy. The character to watch is Teal'c. The main world of the episode: Ramius' homeworld. Story arcs to draw out: Anubis Ascendant, Daniel Jackson and Ascension, The Goa'uld War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Evolution", and which character's choice decides how it ends? 2. What does "Evolution" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Evolution" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E11, "Evolution", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Daniel is taken hostage when he goes to South America in search of an alien device, while Carter and Teal'c investigate the appearance of a powerful new enemy. Then introduce the main characters: Bra'tac, Daniel Jackson, George Hammond, Jack O'Neill, Jacob Carter. Then show the world: Ramius' homeworld. Story arcs to draw out: Anubis Ascendant, Daniel Jackson and Ascension, The Goa'uld War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Evolution", and which character's choice decides how it ends? 2. What does "Evolution" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Evolution" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Not much faith in Plan A?" (Reynolds) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E11, "Evolution". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Not much faith in Plan A?" (Reynolds, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: On an unnamed planet, Teal'c and Bra'tac visit a place where many dead Jaffa lie. They find a dead Goa'uld named Tilgath who wanted to forge an alliance with Ramius, whom they think betrayed Tilgath. At the SGC, the others plan to capture one of the "super soldiers" alive by stunning him with a small dart that should penetrate his armor. TO BE CONTINUED... For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E11, "Evolution": the key scene. Daniel is taken hostage when he goes to South America in search of an alien device, while Carter and Teal'c investigate the appearance of a powerful new enemy. Setting: Ramius' homeworld, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -1991,7 +2398,7 @@ Back at SGC, SG-1 is reunited. Carter tells Hammond that all they did was delay 
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -2020,6 +2427,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E12, "Evolution Part 2", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E12: Evolution Part 2, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) In the guerrilla camp, Dr. Daniel Jackson is questioned by their leader Rafael but refuses to tell him anything about the artifact. Rafael starts to torture Jackson with electricity. (2) In the rebel camp Jackson is further questioned about Telchak and the device and is shocked to see that the Ancient healing device was activated. He tells Rafael that it is dangerous. (3) Back at SGC, SG-1 is reunited. Carter tells Hammond that all they did was delay Anubis' ability to create more super soldiers, but he still has an army of hundreds. Slide 5, main characters: Anubis, Bra'tac, Daniel Jackson, George Hammond, Jack O'Neill. Slide 6, the world: Pangar. Story arcs to draw out: Anubis Ascendant, The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Evolution Part 2", and which character's choice decides how it ends? 2. What does "Evolution Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Evolution Part 2" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E12, "Evolution Part 2", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Jack is sent to rescue Daniel, while Carter and Teal'c investigate the appearance of a powerful new enemy intent on wiping out the System Lords one by one. The character to watch is Teal'c. The main world of the episode: Pangar. Story arcs to draw out: Anubis Ascendant, The Goa'uld War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Evolution Part 2", and which character's choice decides how it ends? 2. What does "Evolution Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Evolution Part 2" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E12, "Evolution Part 2", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Jack is sent to rescue Daniel, while Carter and Teal'c investigate the appearance of a powerful new enemy intent on wiping out the System Lords one by one. Then introduce the main characters: Anubis, Bra'tac, Daniel Jackson, George Hammond, Jack O'Neill. Then show the world: Pangar. Story arcs to draw out: Anubis Ascendant, The Goa'uld War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Evolution Part 2", and which character's choice decides how it ends? 2. What does "Evolution Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Evolution Part 2" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Shouldn't be a problem, sir. When do you leave?" (Carter) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E12, "Evolution Part 2". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Shouldn't be a problem, sir. When do you leave?" (Carter, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: In the guerrilla camp, Dr. Daniel Jackson is questioned by their leader Rafael but refuses to tell him anything about the artifact. Rafael starts to torture Jackson with electricity. In the rebel camp Jackson is further questioned about Telchak and the device and is shocked to see that the Ancient healing device was activated. He tells Rafael that it is dangerous. Back at SGC, SG-1 is reunited. Carter tells Hammond that all they did was delay Anubis' ability to create more super soldiers, but he still has an army of hundreds. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E12, "Evolution Part 2": the key scene. Jack is sent to rescue Daniel, while Carter and Teal'c investigate the appearance of a powerful new enemy intent on wiping out the System Lords one by one. Setting: Pangar, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -2141,7 +2585,7 @@ Carter contacts the alien ship and offers them the solution to escaping the nebu
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -2170,6 +2614,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E13, "Grace", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E13: Grace, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) The Prometheus is traveling back to Earth with a Hyperspace engine from an Al'kesh. Every couple of hours, the Prometheus has to drop out of hyperspace to cool down the Al'kesh hyperspace engine. (2) Jackson then reappears and tells her that the "nebula" may be a living being, which is why she and the alien ship are stuck inside. (3) Carter contacts the alien ship and offers them the solution to escaping the nebula in exchange for the return of the Prometheus crew and safe passage once they are out of the nebula. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Jacob Carter, Samantha Carter. Slide 6, the world: Interstellar cloud. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Interstellar cloud in "Grace". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish in the Interstellar cloud. What leads into it, and what has changed by the end? 3. The synopsis opens: "While on a journey to Earth, the Prometheus makes first contact with an Unidentified spaceship and is attacked." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E13, "Grace", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: When Carter goes on a mission to retrieve the Prometheus , she awakens to find herself alone on the ship and starts experiencing strange things. The character to watch is Teal'c. The main world of the episode: Interstellar cloud. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Interstellar cloud in "Grace". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish in the Interstellar cloud. What leads into it, and what has changed by the end? 3. The synopsis opens: "While on a journey to Earth, the Prometheus makes first contact with an Unidentified spaceship and is attacked." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E13, "Grace", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: When Carter goes on a mission to retrieve the Prometheus , she awakens to find herself alone on the ship and starts experiencing strange things. Then introduce the main characters: Daniel Jackson, George Hammond, Jack O'Neill, Jacob Carter, Samantha Carter. Then show the world: Interstellar cloud. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Interstellar cloud in "Grace". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish in the Interstellar cloud. What leads into it, and what has changed by the end? 3. The synopsis opens: "While on a journey to Earth, the Prometheus makes first contact with an Unidentified spaceship and is attacked." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "So this thing is different from a nebula how?" (Ronson) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E13, "Grace". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "So this thing is different from a nebula how?" (Ronson, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: The Prometheus is traveling back to Earth with a Hyperspace engine from an Al'kesh. Every couple of hours, the Prometheus has to drop out of hyperspace to cool down the Al'kesh hyperspace engine. Jackson then reappears and tells her that the "nebula" may be a living being, which is why she and the alien ship are stuck inside. Carter contacts the alien ship and offers them the solution to escaping the nebula in exchange for the return of the Prometheus crew and safe passage once they are out of the nebula. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E13, "Grace": the key scene. When Carter goes on a mission to retrieve the Prometheus , she awakens to find herself alone on the ship and starts experiencing strange things. Setting: Interstellar cloud, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -2300,7 +2781,7 @@ After this mission the team returns to SGC where Kianna gets medical treatment, 
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -2329,6 +2810,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E14, "Fallout", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E14: Fallout, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Jonas Quinn returns to Stargate Command, because there is a problem on Kelowna. (2) Back in the digger they also have several problems but thanks to the Goa'uld, Quinn, and Carter they are able to solve them each in turn. (3) After this mission the team returns to SGC where Kianna gets medical treatment, although her symbiote dies. She reveals that the Goa'uld was impressed by them and that she saved her life. Slide 5, main characters: George Hammond, Jack O'Neill, Jonas Quinn, Samantha Carter, Teal'c. Slide 6, the world: Langara. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Langara in "Fallout". What do they find there, and why does the mission matter? 2. This episode forms part of Fallout incident. What leads into it, and what has changed by the end? 3. The synopsis opens: "Jonas Quinn arrives back to Earth for help, due to the mining of the Naquadria, Langara experiences several violent tremors, and will face an earthquake that will destroy Kelowna." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E14, "Fallout", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: The SGC team is reunited with Jonas Quinn, who asks for their assistance as he's discovered a naquadriah chain reaction threatens to destroy Kalowona. The character to watch is Teal'c. The main world of the episode: Langara. Story arcs to draw out: The Goa'uld War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Langara in "Fallout". What do they find there, and why does the mission matter? 2. This episode forms part of Fallout incident. What leads into it, and what has changed by the end? 3. The synopsis opens: "Jonas Quinn arrives back to Earth for help, due to the mining of the Naquadria, Langara experiences several violent tremors, and will face an earthquake that will destroy Kelowna." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E14, "Fallout", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: The SGC team is reunited with Jonas Quinn, who asks for their assistance as he's discovered a naquadriah chain reaction threatens to destroy Kalowona. Then introduce the main characters: George Hammond, Jack O'Neill, Jonas Quinn, Samantha Carter, Teal'c. Then show the world: Langara. Story arcs to draw out: The Goa'uld War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Langara in "Fallout". What do they find there, and why does the mission matter? 2. This episode forms part of Fallout incident. What leads into it, and what has changed by the end? 3. The synopsis opens: "Jonas Quinn arrives back to Earth for help, due to the mining of the Naquadria, Langara experiences several violent tremors, and will face an earthquake that will destroy Kelowna." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "If you knew more of our history you'd understand our reluctance to believe Kelownan propaganda." (Eremal) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E14, "Fallout". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "If you knew more of our history you'd understand our reluctance to believe Kelownan propaganda." (Eremal, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Jonas Quinn returns to Stargate Command, because there is a problem on Kelowna. Back in the digger they also have several problems but thanks to the Goa'uld, Quinn, and Carter they are able to solve them each in turn. After this mission the team returns to SGC where Kianna gets medical treatment, although her symbiote dies. She reveals that the Goa'uld was impressed by them and that she saved her life. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E14, "Fallout": the key scene. The SGC team is reunited with Jonas Quinn, who asks for their assistance as he's discovered a naquadriah chain reaction threatens to destroy Kalowona. Setting: Langara, Jonas Quinn's homeworld, a world of rival nations (Kelowna, Terrania, the Andari Federation) sitting on rich naquadria deposits. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -2453,7 +2971,7 @@ At the SGC, Sarah wakes up with a start; Daniel, sitting at her bedside, explain
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -2482,6 +3000,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E15, "Chimera", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E15: Chimera, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Dr. Daniel Jackson is sitting in a room full of artifacts and books, studying them. A woman appears in the room to help. She introduces herself as Sarah Gardner. (2) The next morning at the SGC, Daniel is extremely tired and talks with Sam and Teal'c about his dream. They think it possibly has something to do with his time as an ascended being. (3) At the SGC, Sarah wakes up with a start; Daniel, sitting at her bedside, explains that they captured her and had the Tok'ra extract Osiris. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, Teal'c. Slide 6, the world: Abydos. Story arcs to draw out: Daniel Jackson and Ascension, The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Chimera", and which character's choice decides how it ends? 2. What does "Chimera" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Chimera" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E15, "Chimera", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Samantha Carter begins a relationship with a detective, from whom she must hide her life at Stargate Command. Daniel comes face to face with the Goa'uld who has taken his former girlfriend as a host. The character to watch is Teal'c. The main world of the episode: Abydos. Story arcs to draw out: Daniel Jackson and Ascension, The Goa'uld War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Chimera", and which character's choice decides how it ends? 2. What does "Chimera" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Chimera" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E15, "Chimera", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Samantha Carter begins a relationship with a detective, from whom she must hide her life at Stargate Command. Daniel comes face to face with the Goa'uld who has taken his former girlfriend as a host. Then introduce the main characters: Daniel Jackson, George Hammond, Jack O'Neill, Samantha Carter, Teal'c. Then show the world: Abydos. Story arcs to draw out: Daniel Jackson and Ascension, The Goa'uld War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Chimera", and which character's choice decides how it ends? 2. What does "Chimera" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Chimera" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "I feel compelled to warn you. Most of the guys I've dated recently have died." (Carter) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E15, "Chimera". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "I feel compelled to warn you. Most of the guys I've dated recently have died." (Carter, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Dr. Daniel Jackson is sitting in a room full of artifacts and books, studying them. A woman appears in the room to help. She introduces herself as Sarah Gardner. The next morning at the SGC, Daniel is extremely tired and talks with Sam and Teal'c about his dream. They think it possibly has something to do with his time as an ascended being. At the SGC, Sarah wakes up with a start; Daniel, sitting at her bedside, explains that they captured her and had the Tok'ra extract Osiris. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E15, "Chimera": the key scene. Samantha Carter begins a relationship with a detective, from whom she must hide her life at Stargate Command. Daniel comes face to face with the Goa'uld who has taken his former girlfriend as a host. Setting: Abydos, Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -2610,7 +3165,7 @@ Delek announces that the Tok'ra will not come to the new Alpha Site since they c
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -2639,6 +3194,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E16, "Death Knell", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E16: Death Knell, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Major Samantha Carter and Jacob Carter are at the Alpha Site working on the prototype of a weapon that would kill the Kull Warriors that Anubis has built. (2) Carter is being chased through the woods by the Kull warrior. Several dead bodies found by both indicate that the Kull has already caused significant destruction. (3) Delek announces that the Tok'ra will not come to the new Alpha Site since they cannot operate with full disclosure to the Tau'ri. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Jacob Carter, Samantha Carter. Slide 6, the world: Alpha Site. Story arcs to draw out: Anubis Ascendant, The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Alpha Site in "Death Knell". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "The Kull Warriors have infiltrated the Alpha Site, where work on a weapon to stop them is taking place." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E16, "Death Knell", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: When Anubis's Kull warriors attack the Alpha site, the self destruct is initiated, but not everyone is evacuated safely. Teal'c and Jack scour the surrounding area for Major Carter. Meanwhile, unrest amongst the allies increases as the possibility of a mole emerges. The character to watch is Teal'c. The main world of the episode: Alpha Site. Story arcs to draw out: Anubis Ascendant, The Goa'uld War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Alpha Site in "Death Knell". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "The Kull Warriors have infiltrated the Alpha Site, where work on a weapon to stop them is taking place." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E16, "Death Knell", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: When Anubis's Kull warriors attack the Alpha site, the self destruct is initiated, but not everyone is evacuated safely. Teal'c and Jack scour the surrounding area for Major Carter. Meanwhile, unrest amongst the allies increases as the possibility of a mole emerges. Then introduce the main characters: Daniel Jackson, George Hammond, Jack O'Neill, Jacob Carter, Samantha Carter. Then show the world: Alpha Site. Story arcs to draw out: Anubis Ascendant, The Goa'uld War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Alpha Site in "Death Knell". What do they find there, and why does the mission matter? 2. This episode forms part of The Goa'uld War. What leads into it, and what has changed by the end? 3. The synopsis opens: "The Kull Warriors have infiltrated the Alpha Site, where work on a weapon to stop them is taking place." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Have you not had your coffee this morning?" (Carter) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E16, "Death Knell". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Have you not had your coffee this morning?" (Carter, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Major Samantha Carter and Jacob Carter are at the Alpha Site working on the prototype of a weapon that would kill the Kull Warriors that Anubis has built. Carter is being chased through the woods by the Kull warrior. Several dead bodies found by both indicate that the Kull has already caused significant destruction. Delek announces that the Tok'ra will not come to the new Alpha Site since they cannot operate with full disclosure to the Tau'ri. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E16, "Death Knell": the key scene. When Anubis's Kull warriors attack the Alpha site, the self destruct is initiated, but not everyone is evacuated safely. Teal'c and Jack scour the surrounding area for Major Carter. Meanwhile, unrest amongst the allies increases as the possibility of a mole emerges. Setting: Alpha Site, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -2771,7 +3363,7 @@ TO BE CONTINUED...
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -2800,6 +3392,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E17, "Heroes", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E17: Heroes, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) It is revealed to the viewer that the President of the United States, nearing the end of his time in office, has grown concerned over how the public will react if the Stargate Program becomes public knowledge after he leaves office. (2) Unfortunately, unbeknownst to the SGC, the probe had dispatched a sub-space signal before it was destroyed, and a Goa'uld strike force appears soon afterwards to engage the explorers. (3) TO BE CONTINUED... Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Robert Kinsey. Slide 6, the world: P2X-787. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Heroes", and which character's choice decides how it ends? 2. What does "Heroes" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Heroes" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E17, "Heroes", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: A film crew comes to the SGC to document the normal functions of the SGC. The character to watch is Teal'c. The main world of the episode: P2X-787. Story arcs to draw out: The Goa'uld War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Heroes", and which character's choice decides how it ends? 2. What does "Heroes" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Heroes" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E17, "Heroes", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: A film crew comes to the SGC to document the normal functions of the SGC. Then introduce the main characters: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Robert Kinsey. Then show the world: P2X-787. Story arcs to draw out: The Goa'uld War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Heroes", and which character's choice decides how it ends? 2. What does "Heroes" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Heroes" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Is that Colonel O'Neill? (he catches up with him)" (Bregman) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E17, "Heroes". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Is that Colonel O'Neill? (he catches up with him)" (Bregman, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: It is revealed to the viewer that the President of the United States, nearing the end of his time in office, has grown concerned over how the public will react if the Stargate Program becomes public knowledge after he leaves office. Unfortunately, unbeknownst to the SGC, the probe had dispatched a sub-space signal before it was destroyed, and a Goa'uld strike force appears soon afterwards to engage the explorers. TO BE CONTINUED... For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E17, "Heroes": the key scene. A film crew comes to the SGC to document the normal functions of the SGC. Setting: P2X-787, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -2941,7 +3570,7 @@ It is revealed that Wells, who was saved by Janet, had a newly born baby daughte
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -2970,6 +3599,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E18, "Heroes Part 2", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E18: Heroes Part 2, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Led by Colonel O'Neill, SG-1, SG-5 and SG-7 charge into a firestorm of combat on P3X-666 to back up the besieged SG-3 and SG-13 while at the same time providing cover for Dr. (2) In addition, Agent Richard Woolsey conducts an investigation into Stargate Command, with many of Major General George S. Hammond's, Dr. Daniel Jackson's, and Carter's operational decisions questioned. (3) It is revealed that Wells, who was saved by Janet, had a newly born baby daughter. She was named after Janet. The show ends with Jack finally sitting down for an interview with Emmett Bregman. Slide 5, main characters: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter. Slide 6, the world: P3X-666. Themes and philosophy to draw out: Sacrifice. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Heroes Part 2", and which character's choice decides how it ends? 2. What does "Heroes Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Heroes Part 2" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E18, "Heroes Part 2", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: SGC is wracked by tragedy when one of their own is killed in a Goa'uld ambush. The character to watch is Teal'c. The main world of the episode: P3X-666. Themes and philosophy to draw out: Sacrifice. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Heroes Part 2", and which character's choice decides how it ends? 2. What does "Heroes Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Heroes Part 2" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E18, "Heroes Part 2", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: SGC is wracked by tragedy when one of their own is killed in a Goa'uld ambush. Then introduce the main characters: Daniel Jackson, George Hammond, Jack O'Neill, Janet Fraiser, Samantha Carter. Then show the world: P3X-666. Themes and philosophy to draw out: Sacrifice. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Heroes Part 2", and which character's choice decides how it ends? 2. What does "Heroes Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Heroes Part 2" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "I've chosen to prepare a written testimony." (Hammond) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E18, "Heroes Part 2". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "I've chosen to prepare a written testimony." (Hammond, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Led by Colonel O'Neill, SG-1, SG-5 and SG-7 charge into a firestorm of combat on P3X-666 to back up the besieged SG-3 and SG-13 while at the same time providing cover for Dr. In addition, Agent Richard Woolsey conducts an investigation into Stargate Command, with many of Major General George S. Hammond's, Dr. Daniel Jackson's, and Carter's operational decisions questioned. It is revealed that Wells, who was saved by Janet, had a newly born baby daughter. She was named after Janet. The show ends with Jack finally sitting down for an interview with Emmett Bregman. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E18, "Heroes Part 2": the key scene. SGC is wracked by tragedy when one of their own is killed in a Goa'uld ambush. Setting: P3X-666, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -3075,7 +3741,7 @@ Ark bomb.]] Anna manages to escape her cell, as does Keffler when he hears about
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -3104,6 +3770,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E19, "Resurrection", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E19: Resurrection, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Keffler. SG-1 arrives at a warehouse in Los Angeles where a rogue element of the NID was previously operating. Nearly everyone involved has been killed in a wholesale massacre. (2) As they continue searching the warehouse's labs, SG-1 discovers the nature of the experiment as well as the horrifying truth about Anna: Anna is not an ordinary human being. (3) Ark bomb. Anna manages to escape her cell, as does Keffler when he hears about her escape. Slide 5, main characters: Daniel Jackson, Samantha Carter, Teal'c. Slide 6, the world: Amaunet. Story arcs to draw out: The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Argos in "Resurrection". What do they find there, and why does the mission matter? 2. This episode forms part of Rogue NID investigation. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 minus Colonel Jack O'Neill are in Los Angeles where the NID Agent Malcolm Barrett discovers a Rogue NID experiment." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E19, "Resurrection", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Sam, Teal'c, and Daniel head to a warehouse where they hope to find a rogue NID operation. Instead, they find a girl held prisoner there and a bigger mystery than they ever expected. The character to watch is Teal'c. The main world of the episode: Amaunet. Story arcs to draw out: The Goa'uld War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Argos in "Resurrection". What do they find there, and why does the mission matter? 2. This episode forms part of Rogue NID investigation. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 minus Colonel Jack O'Neill are in Los Angeles where the NID Agent Malcolm Barrett discovers a Rogue NID experiment." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E19, "Resurrection", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Sam, Teal'c, and Daniel head to a warehouse where they hope to find a rogue NID operation. Instead, they find a girl held prisoner there and a bigger mystery than they ever expected. Then introduce the main characters: Daniel Jackson, Samantha Carter, Teal'c. Then show the world: Amaunet. Story arcs to draw out: The Goa'uld War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Argos in "Resurrection". What do they find there, and why does the mission matter? 2. This episode forms part of Rogue NID investigation. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 minus Colonel Jack O'Neill are in Los Angeles where the NID Agent Malcolm Barrett discovers a Rogue NID experiment." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Sounds like a real sweetheart. What happened to her?" (Barrett) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E19, "Resurrection". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Sounds like a real sweetheart. What happened to her?" (Barrett, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Keffler. SG-1 arrives at a warehouse in Los Angeles where a rogue element of the NID was previously operating. Nearly everyone involved has been killed in a wholesale massacre. As they continue searching the warehouse's labs, SG-1 discovers the nature of the experiment as well as the horrifying truth about Anna: Anna is not an ordinary human being. Ark bomb. Anna manages to escape her cell, as does Keffler when he hears about her escape. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E19, "Resurrection": the key scene. Sam, Teal'c, and Daniel head to a warehouse where they hope to find a rogue NID operation. Instead, they find a girl held prisoner there and a bigger mystery than they ever expected. Setting: Amaunet, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -3217,7 +3920,7 @@ In secret, Woolsey meets with General Maynard to reveal his suspicions concernin
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -3246,6 +3949,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E20, "Inauguration", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E20: Inauguration, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) The newly-elected President of the United States, Henry Hayes, walks through the White House, followed by an aide who tells him about current events. (2) Following a break, they discuss other “mistakes” at the SGC and Woolsey complains about the close relationships between the team members of SG-1 (namely Major Samantha Carter and Colonel Jack O'Neill). (3) In secret, Woolsey meets with General Maynard to reveal his suspicions concerning the vice-president and his tactics. Slide 5, main characters: George Hammond, Robert Kinsey. Slide 6, the world: Abydos. Story arcs to draw out: Anubis Ascendant, The Goa'uld War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Abydos in "Inauguration". What do they find there, and why does the mission matter? 2. This episode forms part of Inauguration of Henry Hayes. What leads into it, and what has changed by the end? 3. The synopsis opens: "The newly inaugurated President of the United States, Henry Hayes, is briefed on the Stargate Program by his Vice President, Robert Kinsey." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E20, "Inauguration", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: The United States has a new President. Vice President (former Senator) Kinsey tries, once again, to take control of the Stargate Program, by persuading the new President that it is unsafe under Hammond's command. The character to watch is George Hammond. The main world of the episode: Abydos. Story arcs to draw out: Anubis Ascendant, The Goa'uld War. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. SG-1 travels to Abydos in "Inauguration". What do they find there, and why does the mission matter? 2. This episode forms part of Inauguration of Henry Hayes. What leads into it, and what has changed by the end? 3. The synopsis opens: "The newly inaugurated President of the United States, Henry Hayes, is briefed on the Stargate Program by his Vice President, Robert Kinsey." What causes this situation, and how is it resolved, or left open? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E20, "Inauguration", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: The United States has a new President. Vice President (former Senator) Kinsey tries, once again, to take control of the Stargate Program, by persuading the new President that it is unsafe under Hammond's command. Then introduce the main characters: George Hammond, Robert Kinsey. Then show the world: Abydos. Story arcs to draw out: Anubis Ascendant, The Goa'uld War. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. SG-1 travels to Abydos in "Inauguration". What do they find there, and why does the mission matter? 2. This episode forms part of Inauguration of Henry Hayes. What leads into it, and what has changed by the end? 3. The synopsis opens: "The newly inaugurated President of the United States, Henry Hayes, is briefed on the Stargate Program by his Vice President, Robert Kinsey." What causes this situation, and how is it resolved, or left open? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "What are you talking about?" (Hayes) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E20, "Inauguration". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "What are you talking about?" (Hayes, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: The newly-elected President of the United States, Henry Hayes, walks through the White House, followed by an aide who tells him about current events. Following a break, they discuss other “mistakes” at the SGC and Woolsey complains about the close relationships between the team members of SG-1 (namely Major Samantha Carter and Colonel Jack O'Neill). In secret, Woolsey meets with General Maynard to reveal his suspicions concerning the vice-president and his tactics. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E20, "Inauguration": the key scene. The United States has a new President. Vice President (former Senator) Kinsey tries, once again, to take control of the Stargate Program, by persuading the new President that it is unsafe under Hammond's command. Setting: Abydos, Desert world from the original film and the pilot, home of Kasuf and Skaara, where Daniel Jackson first stayed behind. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -3433,7 +4173,7 @@ That Monday, Jackson walks into the briefing room where he finds it filled with 
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -3462,6 +4202,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E21, "Lost City", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E21: Lost City, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) working on a crossword while shaving. Colonel Jack O'Neill is at home, shaving. On the bathroom mirror in front of him hangs an unfinished crossword puzzle which he is trying to solve. (2) As an Al'kesh approaches their position, Daniel begins to run toward the device but is pulled back by O'Neill. (3) That Monday, Jackson walks into the briefing room where he finds it filled with boxes of mission reports. Elizabeth Weir is there too and stands alone at the window, looking out at the Stargate. Slide 5, main characters: Anubis, Bra'tac, Daniel Jackson, George Hammond, Jack O'Neill. Slide 6, the world: Chulak. Story arcs to draw out: Anubis Ascendant, The Goa'uld War, The Search for the Lost City. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Lost City", and which character's choice decides how it ends? 2. What does "Lost City" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Lost City" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E21, "Lost City", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: The SGC learns that Anubis is planning to attack Earth, so Jack once again downloads Ancient knowledge, hoping to find Ancient weapons capable of stopping the impending attack. The character to watch is Teal'c. The main world of the episode: Chulak. Story arcs to draw out: Anubis Ascendant, The Goa'uld War, The Search for the Lost City. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Lost City", and which character's choice decides how it ends? 2. What does "Lost City" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Lost City" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E21, "Lost City", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: The SGC learns that Anubis is planning to attack Earth, so Jack once again downloads Ancient knowledge, hoping to find Ancient weapons capable of stopping the impending attack. Then introduce the main characters: Anubis, Bra'tac, Daniel Jackson, George Hammond, Jack O'Neill. Then show the world: Chulak. Story arcs to draw out: Anubis Ascendant, The Goa'uld War, The Search for the Lost City. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Lost City", and which character's choice decides how it ends? 2. What does "Lost City" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Lost City" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "The fate of the world is hanging in the balance and you've been sitting in your truck finishing this?" (Carter) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E21, "Lost City". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "The fate of the world is hanging in the balance and you've been sitting in your truck finishing this?" (Carter, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: working on a crossword while shaving. Colonel Jack O'Neill is at home, shaving. On the bathroom mirror in front of him hangs an unfinished crossword puzzle which he is trying to solve. As an Al'kesh approaches their position, Daniel begins to run toward the device but is pulled back by O'Neill. That Monday, Jackson walks into the briefing room where he finds it filled with boxes of mission reports. Elizabeth Weir is there too and stands alone at the window, looking out at the Stargate. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E21, "Lost City": the key scene. The SGC learns that Anubis is planning to attack Earth, so Jack once again downloads Ancient knowledge, hoping to find Ancient weapons capable of stopping the impending attack. Setting: Chulak, Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
@@ -3613,7 +4390,7 @@ Carter then questions why they had to come all the way to Praclarush if the Lost
 
 ### AI recreation prompts
 
-Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+Copy a prompt into Nano Banana Pro in Gemini for an image. Use the NotebookLM prompts with this sheet as the source for a slide deck, an audio overview or a video overview. Use the shorts prompts in Gemini or Claude with this sheet to script vertical videos. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
 
 #### Scene image (Nano Banana Pro)
 
@@ -3642,6 +4419,43 @@ Steps:
 Prompt:
 
 Make a slide deck about Stargate SG-1 S07E22, "Lost City Part 2", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S07E22: Lost City Part 2, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Dr. Daniel Jackson and Colonel Jack O'Neill sit in Dr. Jackson's lab. At a desk, O'Neill attempts to finish his crossword puzzle as Daniel thumbs through a book across the room. (2) In Ronan's Tel'tak, which has been loaded with SG-1's supplies, the team, including Teal'c, Bra'tac, and Ronan, set off for Praclarush in hyperspace. (3) Carter then questions why they had to come all the way to Praclarush if the Lost City was on Earth the whole time. Slide 5, main characters: Anubis, Bra'tac, Daniel Jackson, George Hammond, Jack O'Neill. Slide 6, the world: Atlantis. Story arcs to draw out: Anubis Ascendant, The Goa'uld War, The Search for the Lost City. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Lost City Part 2", and which character's choice decides how it ends? 2. What does "Lost City Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Lost City Part 2" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
+#### NotebookLM audio overview
+
+Steps:
+
+1. Keep this file: it is the source for the audio overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Audio Overview. Deep Dive gives the full two host discussion; Brief, Critique and Debate are the other formats if you want a shorter or sharper take.
+4. Tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Two hosts discuss Stargate SG-1 S07E22, "Lost City Part 2", in a NotebookLM audio overview for a fan studying the series episode by episode. Use only the study sheet source. Do not add facts that are not in the source. Open with the story in brief: Using Jack's Ancient knowledge, SG-1 goes to a planet in search of Ancient weapons but soon learn that the weapons are actually hidden on Earth. Will SG-1 be able to make it back in time before Anubis' attack begins? The character to watch is Teal'c. The main world of the episode: Atlantis. Story arcs to draw out: Anubis Ascendant, The Goa'uld War, The Search for the Lost City. Then work through these three study questions as discussion points, one at a time, talking each one through before moving on: 1. What is the central problem in "Lost City Part 2", and which character's choice decides how it ends? 2. What does "Lost City Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Lost City Part 2" best shows what this series is about, and why? End with one question for the listener to think about before the next episode. Tone: warm, curious and plain spoken. No spoilers for later episodes.
+
+#### NotebookLM video overview
+
+Steps:
+
+1. Keep this file: it is the source for the video overview.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Video Overview, tap customise, paste the prompt below, and generate.
+
+Prompt:
+
+Make a narrated video overview of Stargate SG-1 S07E22, "Lost City Part 2", using only the study sheet source. Do not add facts that are not in the source. Open on the key scene: Using Jack's Ancient knowledge, SG-1 goes to a planet in search of Ancient weapons but soon learn that the weapons are actually hidden on Earth. Will SG-1 be able to make it back in time before Anubis' attack begins? Then introduce the main characters: Anubis, Bra'tac, Daniel Jackson, George Hammond, Jack O'Neill. Then show the world: Atlantis. Story arcs to draw out: Anubis Ascendant, The Goa'uld War, The Search for the Lost City. Visual style: cinematic science fiction, in-universe locations, uniforms and technology, deep teal and blue tones with warm highlights, dramatic lighting, photorealistic detail, and no likeness of any real actor. Close with a final frame that shows these three study questions on screen as discussion prompts: 1. What is the central problem in "Lost City Part 2", and which character's choice decides how it ends? 2. What does "Lost City Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Lost City Part 2" best shows what this series is about, and why? Narration in plain language, paced for a viewer studying the episode.
+
+#### Shorts pack
+
+Hook line for the recap short: "Well, have you got everything you need? I think there's still a sink in the kitchen." (Weir) (a real line from this episode).
+
+##### 60 second recap short
+
+Make a 60 second vertical short (9:16) recapping Stargate SG-1 S07E22, "Lost City Part 2". Use only the facts in this episode's study sheet, which is attached or pasted with this prompt. Do not add facts that are not in the sheet. Start with this hook as the exact first spoken line and the first on-screen text: "Well, have you got everything you need? I think there's still a sink in the kitchen." (Weir, quoted in this episode). Then structure the script as timed beats: 0 to 5 seconds, the hook. 5 to 20 seconds, the setup. 20 to 45 seconds, the turn and the stakes. 45 to 60 seconds, how it lands, ending with one study question as the closing on-screen text. Base the beats on this story: Dr. Daniel Jackson and Colonel Jack O'Neill sit in Dr. Jackson's lab. At a desk, O'Neill attempts to finish his crossword puzzle as Daniel thumbs through a book across the room. In Ronan's Tel'tak, which has been loaded with SG-1's supplies, the team, including Teal'c, Bra'tac, and Ronan, set off for Praclarush in hyperspace. Carter then questions why they had to come all the way to Praclarush if the Lost City was on Earth the whole time. For every beat, give three things: the spoken line, the on-screen text (five words or fewer), and a Nano Banana Pro keyframe image prompt for that beat (vertical 9:16, cinematic science fiction, in-universe characters and locations, no likeness of any real actor, no text in the image). Keep the spoken script to about 130 words in total, in plain language.
+
+##### One moment short: the key scene
+
+Make one vertical short (9:16) about a single moment from Stargate SG-1 S07E22, "Lost City Part 2": the key scene. Using Jack's Ancient knowledge, SG-1 goes to a planet in search of Ancient weapons but soon learn that the weapons are actually hidden on Earth. Will SG-1 be able to make it back in time before Anubis' attack begins? Setting: Atlantis, the world SG-1 visits in this episode. Write a 30 to 45 second script: the hook line first, then the moment itself, then one line on why this moment matters to the series. Give the on-screen text lines for the short, five words or fewer each. Give one Nano Banana Pro keyframe image prompt for the moment (vertical 9:16, cinematic science fiction, in-universe characters and locations, dramatic lighting, no likeness of any real actor, no text in the image). Finish with 3 title suggestions for the short and a one line caption for posting it. Use only the facts in this prompt and the episode's study sheet. Do not invent dialogue or events.
 
 ### My notes
 
