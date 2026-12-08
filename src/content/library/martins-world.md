@@ -4,7 +4,7 @@ slug: "martins-world"
 category: "planet"
 actor: ""
 faction: ""
-gateAddress: ""
+gateAddress: "24 · 12 · 32 · 07 · 11 · 34"
 firstEpisode: "S04E11"
 lastEpisode: "S05E12"
 episodeCount: 2

@@ -4,7 +4,7 @@ slug: "latona"
 category: "planet"
 actor: ""
 faction: ""
-gateAddress: ""
+gateAddress: "16 · 34 · 28 · 12 · 04 · 07"
 firstEpisode: "S05E20"
 lastEpisode: "S05E20"
 episodeCount: 1

@@ -4,7 +4,7 @@ slug: "osrics-planet"
 category: "planet"
 actor: ""
 faction: ""
-gateAddress: ""
+gateAddress: "30 · 19 · 34 · 09 · 33 · 18"
 firstEpisode: "S10E10"
 lastEpisode: "S10E19"
 episodeCount: 3

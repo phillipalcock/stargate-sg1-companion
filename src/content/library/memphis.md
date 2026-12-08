@@ -4,7 +4,7 @@ slug: "memphis"
 category: "planet"
 actor: ""
 faction: ""
-gateAddress: ""
+gateAddress: "21 · 13 · 26 · 17 · 05 · 37"
 firstEpisode: "S05E14"
 lastEpisode: "S05E14"
 episodeCount: 1

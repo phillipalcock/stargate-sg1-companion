@@ -7,11 +7,11 @@ faction: "Ancients"
 gateAddress: ""
 firstEpisode: "S03E20"
 lastEpisode: "S08E18"
-episodeCount: 4
+episodeCount: 3
 ---
 # Oma Desala
 
-Oma Desala is an ascended Ancient who helps mortals toward ascension against the rules of her own kind, played by Mel Harris. She is the moral counterweight of the ascended plane: where the Ancients enforce non interference absolutely, Oma acts, accepts punishment for acting, and acts again.
+Oma Desala is an ascended Ancient who helps mortals toward ascension against the rules of her own kind, played by Mel Harris in human form and by Carla Boudreau in her ascended form. She is the moral counterweight of the ascended plane: where the Ancients enforce non interference absolutely, Oma acts, accepts punishment for acting, and acts again.
 
 Before the series, Oma had been ascended for a very long time and had already broken the Ancients' highest rule many times, building the temple on Kheb as a place where mortals could prepare for ascension and guiding seekers who found their way there. The wiki also records her oldest mistake: long ago she was tricked into helping the Goa'uld Anubis (David Palffy) ascend, believing his deception, and the Ancients' punishment of Anubis, and their watch on her, both follow from that error.
 
@@ -25,4 +25,4 @@ Source: Stargate Wiki.
 
 ## Episodes
 
-S03E20, S05E21, S08E16, S08E18
+S03E20, S05E21, S08E18

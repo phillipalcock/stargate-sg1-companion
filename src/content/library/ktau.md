@@ -4,7 +4,7 @@ slug: "ktau"
 category: "planet"
 actor: ""
 faction: ""
-gateAddress: ""
+gateAddress: "18 · 02 · 30 · 12 · 26 · 33"
 firstEpisode: "S05E05"
 lastEpisode: "S09E13"
 episodeCount: 5
