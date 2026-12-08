@@ -1,0 +1,2803 @@
+# Stargate SG-1: Season 4
+
+The Stargate SG-1 Companion: season study pack.
+Source data exported 8 December 2026. Take this file and study it in any notes or Markdown app.
+
+Episodes in this pack: 22, in order.
+
+---
+
+## S04E01: Small Victories
+
+- Season 4, Episode 1
+- First aired 30 June 2000
+- Production code 401
+- Written by Robert C. Cooper
+- Directed by Martin Wood
+- Runtime 60 minutes
+- TVMaze rating 8.1
+
+### Summary
+
+While Carter helps the Asgard fight the replicators galaxies away, Teal'c, Daniel, and O'Neill must contain them on Earth.
+
+### Plot
+
+Confident that the destruction of Thor's ship the Biliskner in the atmosphere had ended the Replicator threat to Earth, SG-1 had managed to return when Stargate Command had put up the second Stargate. They are shocked when they hear news that a Russian Foxtrot class submarine has been hijacked by creatures with descriptions matching the Replicators.
+
+To make matters worse, the Russians picked up the Asgard ship as it entered the atmosphere and according to both Major Paul Davis and Major General George S. Hammond, this has also created a huge political mess.
+
+As the team prepares to move out, Thor arrives through the Stargate and enlists SG-1 to aid him. The war with the Replicators is going badly, and the robotic invaders are at the doorstep of the Asgard homeworld.
+
+As Colonel Jack O'Neill, Dr. Daniel Jackson and Teal'c go to deal with the hijacked submarine, Major Samantha Carter goes with Thor to help find a way to stop the Replicators.
+
+At the submarine, O'Neill, Jackson, and Teal'c decide to penetrate the submarine and try to obtain some intelligence on how to stop the Replicators before they can take control of the submarine. Unfortunately, the Replicators begin to attack, and the team is forced to fall back. Teal'c is injured and at least one member of the scout team is killed. Meanwhile, at the Asgard homeworld, Carter sees the incomplete Asgard ship, dubbed the O'Neill, designed to fight the Replicators and witnesses a short, one-sided naval battle in an attempt to stem the advance of the Replicators. Currently, five Asgard ships are in battle with three Replicator-controlled ships. Unfortunately, she still cannot come up with a way to defeat them. They are then contacted that the five Asgard ships have been destroyed. The Replicators aren't attacking them because Thor's ship has less advanced technology than the ones the Replicator control.
+
+After some study from video recordings and Replicator samples extracted from Teal'c's wound, Jackson theorizes that the Replicators are made out of the same materials as the objects they consume, and since most of the Replicators are made out of the submarine, contact with the water will cause them to rust and deteriorate and short out. Unfortunately, at least one of the Replicators is the survivor from Thor's ship, and would be made from materials resistant to seawater, so the team must go back into the submarine and ensure that the surviving Replicator is destroyed before sinking the sub. Back on the Asgard homeworld, Carter suddenly comes up with a daring plan. Because Replicators are attracted to new technology, she decides to use the O'Neill as a lure to draw the Replicators into hyperspace and destroy them by making the O'Neill self-destruct, since Asgard shields are offline when flying through hyperspace. Thor balks at the plan, but eventually relents. The Replicators take the bait and are destroyed. Thor admits that the Asgard homeworld is now safe for the time being, but adds that Replicators are never fooled the same way twice, and that they will return.
+
+Back on Earth, O'Neill and Teal'c penetrate the submarine and find the original Replicator. They destroy the Replicator, but when they try to escape, the other Replicators block their path. At the same time, the Replicators finally manage to take full control of the submarine and attempt to steer it into the open sea. O'Neill orders the forces outside to destroy the submarine and prepares for the end, but before they are overwhelmed by Replicators, Thor beams them onto his ship, saving their lives. The Replicator threat is over for now. Thor promises that when the Asgard defeat the Replicators, he will come to assist them in their war against the Goa'uld. Jack offers for Thor to come fishing but he beams them down.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Janet Fraiser
+- Samantha Carter
+- Teal'c
+- Thor
+- Walter Harriman
+
+### Planets
+
+- Ida
+- P3X-234
+
+### Races
+
+- Asgard
+- Goa'uld
+- Jaffa
+- Replicators
+
+### Technology
+
+- Iris
+
+### Story arcs
+
+- The Goa'uld War
+- The Replicator War
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Janet Fraiser (Teryl Rothery)
+- Thor (Michael Shanks)
+- Major Paul Davis (Colin Cunningham)
+- Sgt. Sylvester Siler (Dan Shea)
+- Yuri (Yurij Kis)
+- Boris (Dmitry Chepovetsky)
+- Major Wood (Martin Wood)
+- Alex Baker (Paul Wu)
+
+### Quotes
+
+> **Hammond:** Permission to shower granted. In fact, I insist on it, Colonel.
+
+> **Jackson:** I wasn't going to say anything...
+
+> **Carter:** Still going fishing?
+
+> **Carter:** Yeah. I think I've had enough relaxation for a while, sir.
+
+> **Davis:** The Pentagon has requested that we take steps to preserve a number of specimens for study.
+
+> **Davis:** That's why I'm here. You people are the closest things to experts we've got.
+
+> **Thor:** The Asgard have tried to stop them. You have demonstrated their weakness may be found from a less sophisticated approach. We are no longer capable of such thinking.
+
+> **Jackson:** Wait a minute, you're actually saying that you need someone dumber than you are?
+
+### Trivia
+
+- This episode features a change in character look for a couple of characters- Teal'c now has a goatee and Major Samantha Carter's hair is longer than it has been in previous seasons.
+- Spoiler: This is not the last time a ship is named after a member of SG-1. In "New Order, Part 2", it is revealed that Thor's new ship is named the Daniel Jackson.
+- This episode takes place over a week after the events of "Nemesis". Long enough, at least, for Carter's hair to grow noticeably.
+- Spoiler: The Beta Gate is brought into service in this episode and serves as the primary gate until its destruction in "Redemption, Part 2".
+- This is the first Stargate SG-1 premiere not to involve the Goa'uld.
+- One of the Blackbird crew members asks the other "What could that noise be?" and the other answers "Maybe these are the bugs from the previous episode."(to be precise he says "Maybe it's that insect from the previous episode."). In the DVD commentary for this episode, Martin Wood noted that they didn't provide subtitles for this scene because they liked keeping it as an in-joke.
+- When Thor leaves Earth at the end of the episode, it is the same clip from the episode "Fair Game".
+- In a DVD interview, Amanda Tapping said that while filming her scenes with Thor, the puppet's arm touched her bottom. She slapped and then apologized to Thor before she realized she was talking to a puppet.
+- According to the audio commentary, this episode is the first use of the rear screen projector to put a real event horizon behind the actors saving the visual effects budget.
+- According to the audio commentary, several space shots of the Battle of Othala were budgeted for but cut to reallocate those funds to the effects shots for Replicator attack on Earth.
+- Major Paul Davis states that the United States Navy has dispatched the Los Angeles-class USS Dallas to torpedo the Russian submarine Blackbird. This is a possible reference to the novel and film , in which the Soviet sub Red October is hunted by USS Dallas.
+- After learning he will not be able to go fishing, Colonel Jack O'Neill says "D'oh". It is the comical catchphrase of Homer Simpson, from the animated series The Simpsons.
+- A clip from this episode was featured in the film .
+- Yurij Kis (Yuri) previously played Disciple 3 in the Stargate SG-1 episode "Seth".
+- Paul Wu (Alex Baker) previously played Chu in the Stargate SG-1 episode "The Enemy Within" and Mongol Rider in the episode "Emancipation".
+- The two crew members of the Russian submarine at the beginning of the episode speak Ukrainian (first one) and Russian (the one that opens the hatch, although he has poor pronunciation). Ukrainian and Russian are not close enough for most speakers to easily understand each other without prior familiarity with the other language (a reasonable equivalent to their "closeness" might be e.g. Italian and Spanish or Czech and Polish). Even if a native speaker of Ukrainian, for whatever reason (could be e.g. descent from Russia near the border with Ukraine, or mixed Russian-Ukrainian parentage), was se
+- When O'Neill and Teal'c approach the sub, you can see O'Neill from Teal'c's monitor while Teal'c is looking the other way.
+- As Thor opens the Stargate and arrives at Stargate Command, the window into the control room is visibly damaged and jutting out of the frame.
+- On the background shots of the harbor (when SG-1 enters the command center and on a wide view at around 26.05) there is a ship standing guard next to the sub. It's actually a Russian destroyer (Sovremenny Class).
+- Throughout this episode red marker dots can be seen for actors and digital effects artists to use. They are quite often used on TV and movies as a way for actors to know look here and stand here as well as digital effects artists to know where to place digital effects in post production.
+- In this episode and later over the entire series, almost all Russian words have typos. The torpedo tube hatch watched by Yuri and Boris has big red letters spelling out "ЗАПРИЩЕТСЯ", which is a misspelling of "запрещается" (in English it may be something like "forbedin" instead of "forbidden"). The battery station door is also mismarked. In Russian it is named "Compartment for accumulators" ("аккумуляторный отсек"), not "battery station". And the word "battery" also was written with a typo: "баттерийная станция" ("bateri station") instead of "батарейная станция".
+- When SG-1, minus Dr. Daniel Jackson, return through the second Stargate Teal'c says that Thor was retrieved while passing through the Stargate on P4X-234. However, in "Nemesis" he said he was manually dialing P3X-234.
+
+### Study questions
+
+1. SG-1 travels to Ida in "Small Victories". What do they find there, and why does the mission matter?
+2. This episode forms part of Asgard-Replicator war. What leads into it, and what has changed by the end?
+3. The synopsis opens: "Despite the defeat of the Replicators, one survived the crash and managed to infest the Russian submarine Blackbird to replicate a new army." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E02: The Other Side
+
+- Season 4, Episode 2
+- First aired 7 July 2000
+- Production code 402
+- Written by Brad Wright
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.7
+
+### Summary
+
+An alien race, the Eurondans, contact the SGC and ask for help. SG-1 delivers humanitarian aid to the aliens, who have been devastated by war by a hostile power, but must make a decision when Alar, the Eurondan's representative, asks for military assistance against their enemy.
+
+### Plot
+
+The Stargate Command technical team examining the logs of the Stargate, which has activated three times in the last hour, each time with small impacts on the Iris. Studying the information recorded during the activations, they detect an extremely slow radio message. For the first time in the history of the SGC, humans from another planet calling themselves the Eurondan "call home"; dialing the Earth's Stargate without first being contacted by the Tau'ri. Major Samantha Carter realizes to her regret that the three impacts were messengers attempting to reach Earth. Asking for help from the SGC, the Eurondan claim that they are under attack from an unstoppable and unspeakable enemy.
+
+SG-1 arrives and initially assists. Using a Eurondan device Colonel Jack O'Neill shoots down an unmanned reconnaissance drone. This allows the Eurondans to demonstrate their advanced technology; their aircraft are remotely controlled by a neural interface and their underground base is protected by an energy shield, powered by nuclear fusion reactors. However, the reactors are fueled by heavy water, of which the Eurondans have no more supplies. As a result, their defenses are breaking down. Despite imminent defeat, the Eurondans are unwilling to use the Stargate to find a new home because a large majority of their people are trapped in suspended animation and would believe that they've fought the war for nothing if they abandon it.
+
+The SG-1 team is impressed by Eurondan military technology. The Eurondan leader, Alar offers to provide knowledge of all their technology in exchange for a continuous supply of heavy water. For the first time, it appears that the SGC has finally found an advanced culture willing to offer them the means to defeat the Goa'uld. However, Dr. Daniel Jackson is skeptical of the Eurondans, concerned that the arrangement has been conducted without any knowledge of the Eurondan's enemy or why the war started. The Eurondans themselves refuse to disclose any information and are apparently disturbed by discussing the enemy and their decadent ways. However, O'Neill is authorized to negotiate on behalf of Earth and becomes irritated with Jackson's objections, not wanting to jeopardize their potential alliance.
+
+Carter and Jackson return to the SGC, Carter reporting to Major General George S. Hammond that the Eurondans are "at least a hundred years ahead of us, maybe more," and that they are willing to share all of it. Hammond notes Jackson's disproval, and reminds him that Apophis is alive and in a position to wipe the human race off the face of the Earth. Daniel agrees that saving lives is good, but reminding Hammond of his own proclamation that the SGC would operate under the highest ethical standard, notes that their actions in providing heavy water would be going much further than that. Doing so would be turning the tide in a world war they know nothing about, against an enemy they know nothing about. It may be the right way to get the Eurondans' technology, but is it the right thing to do? Carter admits he has a point, and Hammond agrees with the idea that they need to know more about the Eurondans' war.
+
+If SG-1 initially notice the fact that the Eurondans are all Caucasian, they do not comment on it. During negotiations, Daniel asks about their enemy, but despite Carter confirming that Hammond also wants to know, O'Neill orders him to shut up. However, Alar has made several veiled objections to the presence of Teal'c during their time there, and after the meeting, asks O'Neill to not have him return because he is "not of their kind". O'Neill suspects that this is not because he is a Jaffa, as his First Prime mark makes him quite distinct, but because he is of a darker complexion. The men are supposed to return to the SGC, but O'Neill stops Daniel from finishing the dial out, apologizes to him and prompts him to ask questions, "lots of questions."
+
+Sneaking around for answers, O'Neill and Teal'c find the stasis room and discovers that the population preserved in suspended animation comprises nearly identical caucasian Nordic-looking individuals. Asking Farrell questions under the pretense that they will be allies, Jackson learns that the enemy, which is feared and reviled, are sometimes called 'Breeders' by the Eurondans. They are called this because they had no respect for "genetic purity", breeding without care or plan, and that they are made up of a diverse population. Carter notices pipes extending from the bottom of the facility to the surface (which did not make sense because of the poisoned atmosphere) and realizes that to build a bunker of such size and depth would have required many years of planning and construction before this supposed "war" began. Alar replies to this by stating the war was "inevitable."
+
+The Eurondans are all from the same phenotype, populating their society through planned breeding and even through cloning, ensuring the continuance and purity of their people. It was, in fact, they who had originally started the current war, poisoning the atmosphere in an attempt to kill off those who would not submit to their eugenicist beliefs on reproduction. Unwilling to support attempted genocide, O'Neill (and Teal'c, to Alar's frustration) commandeers many of the Eurondans' remote fighters under the pretense of helping out. They instead escort the Breeder bombers to Eurondan territory, with O'Neill finishing up by crashing one fighter right above the shielded bunker which houses the command center and technology of the Eurondans. Alar attempts to shoot him but is easily stopped by Teal'c. SG-1 leaves the facility as it begins to fall apart due to the Breeders' heavy bombing, O'Neill warning Alar not to follow.
+
+Alar frantically offers to teach Earth all he knows in exchange for safe passage through the gate. Jack simply turns away, stepping through the gate last, and then orders the iris closed behind him. A slight impact is registered on the iris moments later. Hammond guesses that SG-1 was unsuccessful in obtaining Eurondan technology while Sam stares at Jack, obviously stunned and lost for words over what has happened.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Earth
+- Euronda
+
+### Races
+
+- Goa'uld
+- Jaffa
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Iris
+- Stargate
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Alar (René Auberjonois)
+- Farrell (Anne Marie DeLuise)
+- Sgt. Sylvester Siler (Dan Shea)
+- Eurondan Soldier (Kyle Cassie)
+- Zombie Pilot (Kris Keeler)
+- Controller (Stephen Park)
+- SF Guard (Peter DeLuise)
+- MSgt. Farrell (Rob Farrell)
+- SSgt. Shandler (Nickolas Baric)
+- Eurondan Soldier (Mike Dopud)
+- Eurondan Soldier (Jason Calder)
+- Eurondan in stasis (Sasha Piltsin)
+
+### Quotes
+
+> **Carter:** Colonel, Sir, this is the fifth incoming wormhole in the last hour and a half.
+
+> **Carter:** I haven't left yet.
+
+> (O'Neill, Teal'c and Jackson are about to travel to Euronda) O'Neill: You've got that look.
+
+> **Jackson:** The one that says, "I have misgivings about this mission, but deep down I know we're doing the right thing?"
+
+> **Jackson:** Oh.
+
+> (O'Neill is about to pilot one of the autofighters.)
+
+> **Jackson:** Their world is in flames and we're giving them gasoline!
+
+> **Jackson:** I was speaking metaphorically.
+
+### Trivia
+
+- Dr. Daniel Jackson states that his grandfather is Dutch. His grandfather Dr. Nicholas Ballard had previously been seen with a Dutch accent in "Crystal Skull".
+- The book, Stargate SG-1: Alliances, is set just after this episode and deals with the consequences of Colonel Jack O'Neill's actions.
+- The Eurondans show obvious resemblances, through their actions and racial ideology, to the Nazis during World War II. Their dependence on heavy water recalls the for the Nazi nuclear program, and the embattled bunker suggests the in 1945. Also the Eurondans have a clear technological advantage over the Breeders, but show a severe lack of resources. This is also a clear allusion to WWII, as the Nazis were in a similar situation throughout the war. While they had an advantage in technology, they were unable to replenish their forces. Further, Alar's wish to follow SG-1 back to safety so that he
+- Not only is Alar and Euronda an allusion to Nazi Germany, but there are also similarities and allusions to Communist North Korea such as Alar telling the story about how Euronda and the "Bunker" were his "father's vision" ... which is similar to that of the Founder of Communist North Korea Kim II Sung; who was then followed by his son, Kim Jung II, and now HIS son... Kim Jong Un.... Establishing the "Kim Dynasty"; a ruling hereditary dictatorship that enforces strict "genetic purity" policies over North Koreans and pursues controversial eugenics experiments to achieve this goal.
+- The Eurondan Bunker is a redress of the Stargate Command set. The angled braces on the side walls are the same as in the SGC.
+- The shot of the Eurondan defense field is a reuse of the Goa'uld force field generator in "Into the Fire".
+- According to the audio commentary, the ariel shots are stock footage from the film .
+- Director Peter DeLuise can be seen at the beginning of the episode as the SF Guard yelling "Move! Move! Move! Move!"
+- Ryan Kosmynka (Breeder Pilot) is the Second Assistant Director for Stargate SG-1.
+- Rene Auberjonois (Alar) is known for playing Odo in Star Trek: Deep Space Nine. He is the third Star Trek veteran to appear in the franchise after Armin Shimerman in "The Nox" and Dwight Schultz in "The Gamekeeper".
+- Anne Marie Loder (Farrell) is writer/director Peter DeLuise's girlfriend and future wife.
+- Mike Dopud (Eurondan Soldier 2) previously played Jaffa in the Stargate SG-1 episode "Within the Serpent's Grasp" and Jaffa in the episode "Family".
+- Jason Calder (Eurondan Soldier 3) previously played Jaffa in the Stargate SG-1 episode "Bloodlines", Jaffa in the episode "Within the Serpent's Grasp", Bra'tac's apprentice 2 in the episode "The Serpent's Lair", SF Guard in the episode "Need" and Unnamed Neraida in the episode "Spirits".
+- When O'Neill is about to shoot down the Breeder reconnaissance drone, he describes it as an old Biplane. It looks like a delta-winged aircraft.
+
+### Study questions
+
+1. SG-1 travels to Euronda in "The Other Side". What do they find there, and why does the mission matter?
+2. This episode forms part of Eurondan-Breeder war. What leads into it, and what has changed by the end?
+3. The synopsis opens: "The Eurondans, who have an ancestral history with the Tau'ri, contact Earth and request their assistance to win a generations-long war." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E03: Upgrades
+
+- Season 4, Episode 3
+- First aired 14 July 2000
+- Production code 403
+- Written by David Rich
+- Directed by Martin Wood
+- Runtime 60 minutes
+- TVMaze rating 8.2
+
+### Summary
+
+The Tok'ra ask the SG-1 to test some mysterious alien armbands, and they prove to confer vast super strength and speed on its wearers. SG-1 put their new-found "powers" to good use, but it soon becomes clear the armbands have a time limit that endanger the team in the midst of a critical mission.
+
+### Plot
+
+The SG-1 team (except for Teal'c) becomes guinea pigs for an experiment by the Tok'ra Anise. The experiment uses special armbands, created by a race called the Ataniks, to enhance all their natural abilities. The armbands do not work where there is a symbiote present, so they won't work on the Tok'ra or Teal'c. While wearing the armbands, their strength, speed, agility, and metabolism (and therefore appetite) are all increased massively. At the same time, the device decreases their ability to make rational decisions.
+
+This new sense of invulnerability leads the three to rash actions, such as going to a local steak house in defiance of a direct order and getting into a brawl.
+
+As the experiment goes on, Anise brings forth a proposal from the Tok'ra High Council to use SG-1's new abilities to destroy a new type of Battleship that Apophis is constructing. An internal attempt at sabotage by the Tok'ra had already failed, but they believe that SG-1 with their new abilities could succeed. Hammond refuses despite Anise and her host Freya's assertions that the new Battleship would give Apophis the edge he needs to gain dominance over the rest of the Goa'uld System Lords, Earth and the rest of the galaxy as he believes Anise has just been manipulating them for exactly this reason and that SG-1 are too judgmentally impaired to perform the mission. Despite orders from Hammond to stand down, SG-1 study the Battleship schematics anyway intending to perform the mission while Hammond consults Teal'c on whether the ship is the threat Anise claims it is. Teal'c confirms that it is as it has many advancements over the Goa'uld Ha'tak-class vessels the Goa'uld currently use and as it needs to be destroyed, offers to go by himself to do it. Hammond refuses however as the Stargate on the planet is heavily guarded and Teal'c would be more likely to be killed than succeed.
+
+Studying the schematics of the ship and the surrounding area, Major Samantha Carter determines that if they enter the Stargate at a high rate of speed, they will exit at the same speed and can easily take out all of the Jaffa guarding the Stargate though dealing with the ship itself will be much harder as its not enough to just plant C-4 as they have to take out the Battleship's power core which is sealed in impenetrable trinium. However, Carter determines that the power core is linked to a cooling system in the facility and if they blow up the cooling pipes, the power core will overheat and explode and destroy the Battleship. While the cooling pipes are protected by Goa'uld force fields, with their ability to run at superhuman speed, they will be able to run right through them. Having come up with a plan, SG-1 arm themselves and enter the Stargate Operations room at superspeed where they drug the technicians manning the room, dial the Stargate and lock off the Embarkation room and Stargate Operations room. Teal'c attempts to stop them, but Colonel Jack O'Neill tells him to stay behind and the rest of SG-1 go through the Stargate at superspeed.
+
+When Dr. Janet Fraiser finds anti-bodies in their blood that would kill the virus that causes the enhanced powers, Major General George S. Hammond sends Teal'c to assist them. takes out the Jaffa.]] Arriving on PX9-757 where the Battleship is, SG-1 take out all the Jaffa guarding the Stargate at superspeed without getting hit once despite being fired at with a staff cannon.
+
+Arriving at the facility, SG-1 easily take out the Jaffa guarding the entrance and begin to make their way through it only to discover two Jaffa carrying weapons-grade Naquadah. As they can use it to make more naquadah generators, Dr. Daniel Jackson goes after the naquadah while O'Neill and Carter go after the cooling system for the Battleship. Using his superspeed, Jackson easily knocks out the two Jaffa carrying the naquadah and when another one arrives and threatens him with a staff weapon while he is collecting the naquadah in a bag, Jackson simply throws one of the blocks of naquadah into the standing Jaffa at superspeed, knocking him out and leaves to meet up with O'Neill and Carter. As Carter theorized, she and O'Neill are able to get through the force field surrounding the cooling system without any trouble and plant C-4 with a five-minute timer on the pipes. As it will take ten minutes for the power core to overheat after that, it will give them fifteen minutes to get back to the Stargate and Earth which they believe to be enough time. After planting the C-4, O'Neill and Carter start to head for the exit and meet up with Jackson who has begun struggling with carrying the naquadah. Daniel Jackson's armband fails.]] As O'Neill and Carter start to leave at superspeed, Jackson collapses and the armband comes off as his immune system has neutralized the virus it uses to interact with and change the human body, reversing the changes it had created in him. As O'Neill and Carter try to help Jackson, two Jaffa corner them, but as one prepares to fire, he is shot with a Zat'nik'tel and collapses. O'Neill and Carter are able to dodge the shot the second Jaffa fires at them and he is shot with a zat too by Teal'c who Hammond sent to help them. While Teal'c carries Jackson, who wakes up, out of the facility, O'Neill and Carter deal with a patrol of Jaffa that are nearby then go after them. However, while O'Neill makes it through a force field that appears in the corridor, the armband's effects on Carter wear off and she bounces off the force field and is left trapped as the armband then comes off. O'Neill tries to go after her, but he bounces off the force field as well and his armband comes off too. Jackson and Teal'c reach the exit, but realizing something is wrong, try to go back only to find their way blocked by a force field. Even though the C-4 will blow soon and the ship soon after that, Jackson and Teal'c decide not to leave without their friends. Jack O'Neill refuses to leave Major Samantha Carter behind.]] Trying to rescue Carter, O'Neill uses a piece of metal from nearby to break open a nearby control panel and fiddles with it to no avail to try to take the force field down. Getting desperate to save Carter as he cares for her more than he should due to their ranks and working relationship, O'Neill desperately smashes at the force field and control panel to no avail and refuses to leave her despite her pleas. As two Jaffa approach and Carter and O'Neill prepare to defend themselves, the C-4 explodes, taking out the cooling system and apparently the shield generator as the force field separating Carter and O'Neill and the one blocking Jackson and Teal'c go down. The explosion also knocks the Jaffa off their feet, allowing O'Neill and Carter to flee without further problems from them though Carter tries to grab the naquadah which O'Neill has her leave as it will slow them down.
+
+explodes.]] SG-1 reunites near the facility entrance and quickly head for the Stargate before the power core explodes and takes out everything. On the path back to the Stargate, the group is ambushed by two Jaffa, but Teal'c zats them. Getting near the Stargate, O'Neill, Carter and Jackson stop, exhausted while Teal'c goes to the Dial Home Device to dial Earth, zatting a Jaffa that has regained consciousness nearby. After the Stargate is dialed, O'Neill, Carter and Jackson quickly make their way to it as Teal'c goes back to help them. The Battleship explodes as they run, sending out a wave of destruction through the whole area. SG-1 makes it through the Stargate just in time to avoid the blastwave and safely make it back to Earth where they are not court-martialed as they were under the influence of alien technology at the time of their actions.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Janet Fraiser
+- Samantha Carter
+- Teal'c
+
+### Planets
+
+- Earth
+- PX9-757
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Tok'ra
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Iris
+- Stargate
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Anise (Vanessa Angel)
+- Dr. Janet Fraiser (Teryl Rothery)
+- Sgt. Sylvester Siler (Dan Shea)
+- Technician Vern Alberts (Bill Nikolai)
+- Technician Laura Davis (Laara Sadiq)
+- SSgt. Westerholm (Tracy Westerholm)
+- Jaffa Commander (Shawn Reis)
+- Jaffa Commander (Fraser Aitcheson)
+- Waitress (Kristina Copeland)
+- SF Guard (Daniel B. Melles)
+- Big Guy (Frank Topol)
+- MSgt. Connor (Peter Kufluk)
+- Major Wood (Martin Wood)
+- Jaffa (Shawn Stewart)
+
+### Quotes
+
+> **Carter:** Sir?
+
+> (Freya/Anise and Marnon walk through the gate, Jack appears to be noticing how beautiful Freya is)
+
+> **Jackson:** Yep, that looks like trouble to me.
+
+> **Anise:** This is Marnon, you may call me Anise.
+
+> **Jackson:** Anise?
+
+> **Anise:** It means 'Noble strength.'
+
+> **Jackson:** Um, I'm Daniel, it means, uh... 'God is my Judge.'
+
+> **Anise:** Your strength is five times that of a normal human.
+
+### Trivia
+
+- There are several grammar and spelling errors within Major Samantha Carter's book on wormhole physics. Suffice to say if you type 5000 words per minute, you are many many times more likely to have spelling and grammar errors.
+- Teal'c has become much more proficient at boxing compared to his last attempt at it in "The Fifth Race."
+- This episode marks the final appearance of SSgt. Laura Davis (Laara Sadiq) on the series.
+- A scene was filmed which showed Dr. Daniel Jackson stealing the Naquadah, but did not make it into the episode. However, it was shown in flashback in "Divide and Conquer".
+- Anise was introduced as a means to combat the ratings climb achieved by Star Trek: Voyager's introduction of a sexy female cast member, Seven of Nine (played by Jeri Ryan) a couple of years earlier. Peter DeLuise explained that after reviewing the ratings and determining that the series was performing fine as it was, the character of Anise was scrapped. Vanessa Angel also auditioned for the role of Seven of Nine on Voyager, prior to Jeri Ryan accepting the role.
+- Amanda Tapping performed the Billiard trick shot herself.
+- At one point, Jackson states that the inscription on his armband says, "With great power comes great responsibility", which is in fact the motto used in the Spider-Man comics.
+- This is the only episode of Stargate SG-1 written by David Rich. According to Joseph Mallozzi, while David Rich wrote the first draft of the script, the episode was completely rewritten (a page 1 rewrite) by Robert C. Cooper. Due to Writers Guild rules, whoever writes the first draft gets full credit for the episode.
+- Shawn Reis (Jaffa) previously played Apophis' Jaffa commander in the Stargate SG-1 episode "Point of View".
+- Fraser Aitcheson (Apophis' Jaffa commander) previously played Hathor's Jaffa in the Stargate SG-1 episodes "Out of Mind", "Into the Fire" and Jaffa in the episode "Point of View", Netu denizen 1 in the episode "Jolinar's Memories" and Jaffa in the episode "Maternal Instinct".
+- Shawn Stewart (Jaffa) previously played Jaffa in the Stargate SG-1 episode "Bloodlines", Jaffa in the episode "There But for the Grace of God" and Bra'tac's apprentice 1 in the episode "The Serpent's Lair".
+- At the start of the episode, Earth's Alpha Gate's point of origin symbol is seen on the ring. This could not be possible as it was on board Thor's ship when it crashed into the Pacific Ocean, and so the gate in Stargate Command was Earth's Beta Gate, which has a different point of origin symbol.
+- The plural of "court-martial" is "courts-martial", not "court-martials".
+- When SG-1 went through the Stargate and SSgt. Laura Davis tells Major General George S. Hammond that she cannot close the gate, we see the Access Denied bar appear over the activated gate. On the computer, the Stargate then shuts off, but we still hear it working and see the bluish light emanating through the blast door.
+- When Colonel Jack O'Neill runs in slow motion towards Carter, the fires behind flicker at normal speed.
+
+### Study questions
+
+1. SG-1 travels to PX9-757 in "Upgrades". What do they find there, and why does the mission matter?
+2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+3. The synopsis opens: "Anise of the Tok'ra arrives on Earth to test Atanik armbands on SG-1, and notices that they cause the team to be physically augmented." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E04: Crossroads
+
+- Season 4, Episode 4
+- First aired 21 July 2000
+- Production code 404
+- Written by Katharyn Powers
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.8
+
+### Summary
+
+Teal'c's former love Shan'auc travels to Earth to ask for assistance - she has a way to tap into the memories of her symbiote and convince it that the Goa'uld are evil.
+
+### Plot
+
+An old acquaintance of Teal'c's comes to Earth claiming to be able to communicate with her larval Goa'uld and even influence it to the cause of the Tok'ra and Tau'ri. Though Stargate Command wants to believe Shan'auc, Teal'c is not convinced. Shan'auc is offended and is about to leave, but she collapses, apparently because the Goa'uld inside her is fully grown and ready to take a host. She recovers somewhat, but will soon die for lack of a larval symbiote to sustain her immune system.
+
+Teal'c determines to try to reproduce her method of communication with the symbiote, which involves entering a deep meditative state. While meditating, he sees a vision of Cronus killing his father Ronac, thereby verifying Shan'auc's claim. The vision which the symbiote chose indicates to him that the symbiote hates its host greatly, even while being beholden to it for its life.
+
+Anise of the Tok'ra is summoned, as the symbiote apparently wishes to join the ranks of the Tok'ra. She offers to take the matter before the Tok'ra High Council. The next morning, word comes that the Tok'ra have accepted Shan'auc's offer to trade the fully grown symbiote for a new larval Goa'uld. They meet Hebron, who has volunteered to be the host for the symbiote, but Shan'auc collapses, and the symbiote is forced to jump from her body to his. The Goa'uld successfully melds with its new host, but Shan'auc is unconscious, and near death.
+
+The Goa'uld which has taken up residence in Hebron reveals its name to be Tanith, and Hebron is apparently alive and well also. Shan'auc remains very weak, but the symbiote they have given her seems to be healing her. However, Colonel Jack O'Neill is somewhat doubtful of the entire process, and is not convinced that it is really Hebron speaking. He is also annoyed by the Tok'ra's apparent unwillingness to give the Tau'ri all of the genetic knowledge which Tanith possesses. O'Neill decides that SG-1 will return to Earth immediately, as apparently there is no use in arguing the point with the Tok'ra. Teal'c is a step behind as they leave, and reveals to Shan'auc that he intends to leave the SGC, and return with her to Chulak when she is healthy, so that they can teach others to commune with their own symbiotes. Shan'auc confirms a suspicion voiced earlier by O'Neill, calling Teal'c, "my love."
+
+Later that night, Shan'auc goes to see Tanith/Hebron, hoping to talk to him. He reveals that he is not what she thought, and that he did not have a change of heart as she had thought. Instead he used her as a means of getting close enough to the Tok'ra to destroy them. He tells her that now she will receive her "reward."
+
+Back on Earth, Teal'c informs the SGC of his intent to return to Chulak for good. However, after saying this, the Stargate is activated from off-world by the Tok'ra, interrupting the discussion. Anise arrives with the body of Shan'auc, whose larva appears to have died of natural causes, apparently as a result of the delay in getting her a new larva. In mourning, Teal'c attempts to commune with his larval Goa'uld again. He sees the same vision as before, but realizes how it was that his father was killed by Cronos - Cronos crushed the larva in order to introduce its blood directly into the bloodstream of its host; this is apparently the slowest and most painful death a Jaffa can endure. He comes out of the meditative state, and declares to O'Neill that Shan'auc was murdered.
+
+SG-1 immediately return to the planet where the Tok'ra are currently staying, and reveal that their autopsy on Shan'auc has confirmed Teal'c revelation. Anise correctly deduces that Teal'c has returned for revenge, and though she tells him that it will not be possible, he immediately goes in search of Tanith, allowing no one to bar his path. It eventually takes five or six Tok'ra to restrain him.
+
+Anise explains that they have decided to allow Tanith to believe he has succeeded in infiltrating their ranks, and by controlling the information he receives, they hope to deceive the Goa'uld, while hopefully gaining further intelligence at some point from Tanith. O'Neill realizes that they had already suspected the truth when Shan'auc was found dead. Anise further defends the Tok'ra's actions, saying that Hebron was well aware of the risks, and that they will attempt to remove Tanith from him once he is no longer deceived.
+
+Teal'c meets Tanith face-to-face before leaving the Tok'ra base, and though barely able to contain himself, manages to say (half-truthfully) to Tanith, "[I wanted] to look upon you, and know Shan'auc's sacrifice will not be in vain." Tanith promises that it will not, and expresses a desire to someday see Teal'c again. Teal'c promises in return that they will certainly meet again someday.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Janet Fraiser
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Chulak
+- Earth
+- Junior
+- Paraval
+- Vorash
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Tok'ra
+
+### Technology
+
+- Iris
+- Stargate
+- Zat'nik'tel (Zat gun)
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Anise (Vanessa Angel)
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Janet Fraiser (Teryl Rothery)
+- Tanith (Peter Wingfield)
+- Shau'nac (Musetta Vander)
+- Cronus (Ron Halder)
+- Ronac (Sean Millington)
+- Sgt. Ziplinski (T.M. Sandulak)
+- Jaffa Guard (Hugo Steele)
+- Jaffa (Shawn Stewart)
+- SF Guard (James Michalopolous)
+- Tok'ra (Peter DeLuise)
+- Tok'ra (Jason Calder)
+
+### Quotes
+
+> (Shan'auc has just arrived through the Gate after everyone expected Bra'tac)
+
+> (The conversation between O'Neill and Shan'auc shortly after her arrival)
+
+> (Brief pause, General Hammond enters)
+
+> **Carter:** History?
+
+> **Jackson:** She's a temple priestess.
+
+> **Jackson:** So they don't do a lot of dating.
+
+> (The Tok'ra Anise tells SG-1 about the Tok'ra Queen)
+
+> **Anise:** The great Queen Egeria, she broke from the Goa'uld over 2000 years ago, her offspring became the Tok'ra.
+
+> **Jackson:** Egeria, Roman goddess of fountains?
+
+### Trivia
+
+- A subtle clue as to the true nature of Tanith's purpose happens when Shan'auc collapses and her symbiote briefly emerges. The only person in the room it hisses at is Teal'c, the Jaffa traitor.
+- Egeria is first mentioned in this episode and will appear in "Cure".
+- Teal'c and Shan'auc spend the night together and start a romantic relationship. In the second season episode "Family", it was revealed that Drey'auc had her marriage to Teal'c removed so that she could marry Fro'tak, so Teal'c is not married at this time.
+- In this episode it states that allowing a symbiote's blood to enter the Jaffa's bloodstream is an immensely painful way to die. This is also mentioned in Season 1's cliffhanger, where Apophis says that removal of a Jaffa's Prim'ta is the most painful way to die.
+- Tanith enters his host Hebron through the front of the neck not the back.
+- In this episode we see that Goa'uld seem to choose their own names.
+- According to the audio commentary, Teal'c's outburst at the end was not in the original script but added by director Peter DeLuise to add suspense.
+- According to the audio commentary, the intended final scene of the episode involving Teal'c having a funeral for Shan'auc was cut for time.
+- According to the audio commentary for "Exodus" the original script ended with Teal'c killing Tanith but Brad Wright changed it shortly before shooting began.
+- The reveal of Tanith in his room at the end of the episode was inspired by the reveal of Hannibal Lecter in The Silence of the Lambs.
+- Director Peter DeLuise cameos as the first Tok'ra that Teal'c knocks down. Peter previously played SF Guard in the Stargate SG-1 episode "Show and Tell", Interviewer in the episode "Point of View", Villager in the episode "Demons" and Young Urgo in the episode "Urgo".
+- Peter Wingfield (Hebron/Tanith) is best known for playing Dr. James Watson on Sanctuary and Methos on Highlander: The Series.
+- Vanessa Angel (Anise/Freya) is best known for playing Lisa in Weird Science.
+- Sean Millington (Ronac) previously played Slave in Turban in the Stargate SG-1 episode "Children of the Gods".
+- Jason Calder (Tok'ra) previously played Jaffa in the Stargate SG-1 episode "Bloodlines", Jaffa in the episode "Within the Serpent's Grasp", Bra'tac's apprentice 2 in the episode "The Serpent's Lair", SF Guard in the episode "Need", Unnamed Neraida in the episode "Spirits" and Eurondan Soldier 3 in the episode "The Other Side".
+- Shawn Stewart (Jaffa) previously played Jaffa in the Stargate SG-1 episode "Bloodlines", Jaffa in the episode "There But for the Grace of God" and Bra'tac's apprentice 1 in the episode "The Serpent's Lair".
+- Hugo Steele (Jaffa) previously played Jaffa in the Stargate SG-1 episode "Point of View".
+- Moments after Tanith breaks through Shan'auc's dress, at the very next shot of her, the dress is intact. It is entirely plausible that the break in her dress is not as easily seen considering the design of the dress.
+- When the group arrives on Vorash, all five figures emerging from the Stargate wear trousers. In the next (non-CGI) scene Shan'auc wears a dress. This is most likely the reuse of the scene from "Jolinar's Memories" in which the fifth person was Martouf/Lantash.
+- At 37:07, although dead, Shan'auc's closed eyelids flutter momentarily.
+- In the episode "1969", Teal'c mentioned that a Jaffa can be taken host by their own matured prim'ta. However, it was never explored in this episode why this would not be an acceptable solution for Shan'auc and her matured symbiote. Presumably, the writers intended to retcon this and to not allow it, and this should instead be a goof for that episode.
+
+### Study questions
+
+1. SG-1 travels to Chulak in "Crossroads". What do they find there, and why does the mission matter?
+2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+3. The synopsis opens: "Shan'auc, one of Teal'c's old flames and priestess of Chulak claims to have taught her symbiote to despise the Goa'uld." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E05: Divide and Conquer
+
+- Season 4, Episode 5
+- First aired 28 July 2000
+- Production code 405
+- Written by Tor Alexander Valenza
+- Directed by Martin Wood
+- Runtime 60 minutes
+- TVMaze rating 8.4
+
+### Summary
+
+During a meeting of the Tok'ra High Council, one of the SGC soldiers goes berserk and attacks them before taking his own life. It soon becomes clear that the Goa'uld have a new weapon - a mind control technique that can turn anyone into a preprogrammed assassin. SGC soon realizes that Jack and Sam may be the next programmed assassins.
+
+### Plot
+
+A meeting is taking place on Vorash between Stargate Command personnel and the Tok'ra for the purpose of discussing a treaty summit; one issue is which day it should be set. One of the SGC men, Major Thomas Graham, goes berserk when he sees Supreme High Councilor Per'sus and starts shooting up the place with a Goa'uld weapon. He kills several people and finally himself. The Tok'ra say that it is not Major Graham's fault. They inform the other summit attendees that Graham is a victim of Goa'uld mind-control technology - a Za'tarc. This technology couldn't be proven to exist, until now. Nevertheless, Freya/Anise says that she can detect any other Za'tarcs that might be in SGC, thanks to a device she invented. However the device isn't without flaws.
+
+Back at SGC Anise starts to check the SGC personnel (while the Tok'ra do the same on their base), beginning with Major Graham's team. She then finds out that Lt. Louise Astor is also a Za'tarc. Astor agrees to undergo a procedure to remove the programming, but because it is very painful she demands it to stop and finally becomes violent. She breaks free and shoots at several people before she kills herself with a gunshot to the head.
+
+Later, SG-1 is tested and they find out that Colonel Jack O'Neill and Major Samantha Carter also seem to be Za'tarcs. O'Neill and Carter are incarcerated, with the intention of sedating and restraining them during the summit. After being told that an autopsy of someone who has undergone the procedure might help to refine it, O'Neill agrees - he says Carter's brain is far more valuable than his. Carter gets injected with the sedative, and realizes that she and O'Neill were lying, but not consciously, about one of their previous missions. She asks for a moment alone with O'Neill, and says that there was something she and he were not admitting - "given their working relationship and military ranks." He understands her meaning and is then retested. He relates the incident as before, adding this time that he did not leave Carter on Apophis' ship because he cares about her "a lot more than I'm supposed to". Carter is retested, and like Colonel O'Neill she is also finally determined to not be a Za'tarc.
+
+However, they realize that Martouf could well be one. This conclusion proves to be true, and when the Fake President appears, he starts to fire on him. He is shot multiple times by security before Teal'c and Carter manage to neutralize him with a Zat'nik'tel to prevent him self destructing. His body is preserved in order to later be autopsied, so that his death would contribute to anti-Za'tarc knowledge for the Tok'ra.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Janet Fraiser
+- Martouf
+- Samantha Carter
+- Teal'c
+
+### Planets
+
+- Earth
+- P6Y-325
+- PX9-757
+- Vorash
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Tok'ra
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Iris
+- Stargate
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Anise (Vanessa Angel)
+- Dr. Janet Fraiser (Teryl Rothery)
+- Martouf (JR Bourne)
+- Lt. Astor (Lauren K. Robek)
+- Per'sus (Andrew Jackson)
+- Technician Vern Alberts (Bill Nikolai)
+- Major Graham (Phillip Mitchell)
+- The President (Roger Allford)
+- Sgt. Ziplinski (T.M. Sandulak)
+- Major Wood (Martin Wood)
+- MSgt. Farrell (Rob Farrell)
+- MSgt. Sylvester Siler (Dan Shea)
+- Loney (John MacDonald)
+- Tok'ra (John Sampson)
+- Bodyguard (Alexander Kalugin)
+
+### Quotes
+
+> **Martouf:** In 2,000 years, the Tok'ra have never bowed to Goa'uld terrorism; we will not start now.
+
+> **Freya:** Either way, it is true that any of your personnel who may have encountered the Goa'uld in the last two months may have fallen victim.
+
+> **Martouf:** The problem is, za'tarc programming is virtually impossible to detect.
+
+> **Freya:** That is not true.
+
+> **Martouf:** Your method is unproven.
+
+> **Freya:** It worked on one previous occasion.
+
+> **Martouf:** Even that is in question.
+
+> **Freya:** It is all we have right now.
+
+### Trivia
+
+- This episode is the first admission by both Colonel Jack O'Neill and Major Samantha Carter regarding their feelings for each other. It has been hinted at numerous times but never admitted by either character.
+- This is the first mention of the newly created SG-15.
+- The process of writing the first Tau'ri-Tok'ra Treaty can be seen in this episode. As mentioned by Dr. Daniel Jackson, later in "Lost City, Part 1", it is inspired by Dr. Elizabeth Weir's work.
+- Spoiler: Lantash, Martouf's symbiote, survived the death of his host, appearing later in the Season 5 two-part story "Summit" and "Last Stand".
+- Spoiler: Martouf appears again in Season 9's "Ripple Effect", as a member of the SG-1 from an alternate reality. In that reality, he joined Stargate Command to be closer to Lt. Colonel Samantha Carter, though their romantic relationship didn't last.
+- This episode marks the final appearance of Freya/Anise. It also marks the only time that Freya appears without Anise taking control. However, Anise is mentioned in the later episode Tangent.
+- When O'Neill volunteers to go through with the procedure, he mentions "I've done the drugged out, strapped-to-the-bed thing." This is likely a reference to the events in the Season 1 episode "The Broca Divide".
+- Za'tarcs are only mentioned again in two more episodes: "Summit" and "Allegiance". It is never revealed whether Martouf's sacrifice was of any use. No other Za'tarc has been encountered since this episode (as far as the audience knows).
+- The title is the English equivalent for the old Latin proverb divide et impera.
+- According to the DVD audio commentary, in the scene that flashes back to the events in "Upgrades", where Carter and O'Neill are trapped on opposite sides of the Goa'uld force field, lines were written, but the actors chose not to say them.
+- Part of the flashback of Lt. Louise Astor's mission to P6Y-325 was reused footage from the Season 3 episode "Into the Fire".
+- The flashback of Jackson taking the weapons-grade Naquadah bars were scenes not in the episode "Upgrades". Presumably they were shot during the shooting of that episode but did not make it into the final cut.
+- In one scene, O'Neill receives bad news and remarks with "D'oh," a catchphrase from what is O'Neill's favorite show, The Simpsons; he did the same thing in a prior episode "Small Victories" and in the next episode, "Window of Opportunity".
+- The device used for testing people if they are Za'tarcs is very similar to the Voight-Kampff machine used by in the movie, Blade Runner, to determine if someone is a human or a replicant.
+- As per usual, O'Neill mispronounces a new or difficult word - substituting it with a more "familiar" Earth word - in this case Xanax instead of the Goa'uld mind control technique Za'tarc. Xanax is an anti-anxiety drug.
+- This was the last of nine episodes of Stargate SG-1 to be written by Tor Alexander Valenza.
+- Phillip Mitchell (Major Thomas Graham) previously played Jaffa #2 in the Stargate SG-1 episode "The Serpent's Lair".
+- John Sampson (Tok'ra) previously played East German Guard 2 in the Stargate SG-1 episode "The Gamekeeper".
+- Alexander Kalugin (Bodyguard) previously played Rogue NID member 1 in the Stargate SG-1 episode "Shades of Grey".
+- When O'Neill and Carter are being retested for being a Za'tarc, the "eyepiece" of the Za'tarc detector flips from being extended when viewing the person being tested to being retracted when viewing Anise.
+- In the flashback of Jackson taking weapons-grade Naquadah during the events in the episode "Upgrades", the number of bars varies. Initially, there appear to be three, then changes to four when the camera-angle switches, and then changes again to five as one bar is thrown to take out a Jaffa solider. Jackson begins zipping up his backpack instead of (or prior to) retrieving the bar that was thrown, which does not make sense if he wanted as much of it as possible. Based on information explained earlier in the episode, Jackson should be able to easily carry the weight of what two Jaffa were carry
+- After Carter speaks with O'Neill, she turns her head and says "Retest him." However, she had just asked for the room to be cleared so they could speak in private, thus it is unclear who she could be talking to.
+
+### Study questions
+
+1. SG-1 travels to P6Y-325 in "Divide and Conquer". What do they find there, and why does the mission matter?
+2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+3. The synopsis opens: "The Tok'ra and Tau'ri plan a treaty for their alliance." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E06: Window of Opportunity
+
+- Season 4, Episode 6
+- First aired 4 August 2000
+- Production code 406
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 8.9
+
+### Summary
+
+When an alien scientist activates a device that the Ancients created for time alterations, Jack and Teal'c get caught in a time loop.
+
+### Plot
+
+SG-1 is currently assigned to P4X-639, a planet experiencing a coronal mass emission from its sun, causing a geomagnetic storm that Major Samantha Carter is measuring. Dr. Daniel Jackson, meanwhile, is examining the writing on a device in line with the Stargate with an alien archaeologist named Malakai. Daniel observes that the writing on the device is similar to Latin. While he is thinking aloud about the nature of the machine itself, Malakai urges Daniel and his teammates to leave due to the incipient emission.
+
+A sensor device that Malakai is holding suddenly alerts him that the geomagnetic storm has reached its peak and that he has to act immediately. He pulls out a concealed weapon and stuns Daniel before starting the machine. Carter, meanwhile, has finished the preparations for her readings and Colonel Jack O'Neill calls for Daniel, who fails to respond. Suddenly the Stargate activates behind them and they duck out of the way of the kawoosh. Meanwhile, on Earth, the Stargate has activated at the same moment, causing a series of electrical arcs around the Stargate. On P4X-639, O'Neill and Teal'c go to Malakai while Carter tends to Daniel, but after a moment a flash strikes the three at the altar and the scene flashes into white.
+
+Suddenly, O'Neill is at breakfast, eating Froot Loops, and is sitting with Daniel and Carter, in the middle of Daniel asking O'Neill his opinion of something. He asks them if they had just been on another planet, to which the others say no, and say they're going to be late for their briefing.
+
+The briefing is about the upcoming mission to P4X-639, which SG-15 had visited two weeks earlier, measuring the solar activity. Teal'c and O'Neill both observe that they've already been through this briefing, to go to the planet and set up a remote observatory, which according to them they had just been doing. The others are skeptical about his foreknowledge of the briefing, except for Daniel who observes that O'Neill never reads the reports ahead of time.
+
+At that moment, an unscheduled off-world activation occurs, and Teal'c and O'Neill both give details about what is about to happen: SG-12 is returning ahead of schedule and one of their number has been injured.
+
+O'Neill and Teal'c are both inspected by Dr. Janet Fraiser while they relate the details of the mission that has not yet happened. Based on the odd occurrences, Major General George S. Hammond decides to postpone the mission until they know what's going on. Daniel stops O'Neill in the hallway afterward to ask about details of the ruins, whereupon he is run into by MSgt. Sylvester Siler, which O'Neill implies he'd known would happen and did not stop. Some time after this, Hammond confirms that O'Neill and Teal'c are in perfect health, but before they can be put on active duty there is an unscheduled off-world activation, accompanied by the same arc lightning effect seen before. A moment later, there is a flash of light and O'Neill is again at breakfast at the same moment Daniel asks his original question.
+
+They once again go into the briefing, with O'Neill unsuccessfully trying to convince them he knows what they will say (which are all obvious statements in context) until the return of SG-12. They are once again examined by Dr. Frasier, whereupon Hammond walks in, but O'Neill forestalls him before he can postpone the mission this time. O'Neill then again meets Daniel in the hallway, where is once again run into by Sgt. Siler, but this time before that happens Daniel reveals that the writings are a variation of Ancient. Teal'c and O'Neill then visit Hammond, this time successfully convincing him to let them return to the planet.
+
+activates, again.]] Once they are on the planet, they encounter Malakai, who at first feigns ignorance. While examining Malakai's bag, O'Neill sees an image of the man's wife. Before they can get further, however, the machine activates automatically, and Malakai makes a slip, giving Carter's name before he's been told what it is. O'Neill orders Malakai to shut it off but he refuses, and Daniel has no idea how, even though he can read Ancient. Before they can continue, however, there is a flash of white and O'Neill is once again at breakfast with Daniel and Carter.
+
+When Teal'c and O'Neill get to the briefing, they take the initiative of explaining that they're in a time loop and try to get out of being examined by Dr. Frasier this time (unsuccessfully). O'Neill and Teal'c then meet Daniel in his office, presumably at the time of the accident in the hallway in previous loops, and they stress him translating the writing on the altar, but he points out that that wouldn't allow them to operate the machine. In a briefing with Carter immediately after, she hypothesizes that since the arc lightning energizing the gate was transferred to Earth via the Stargate, they should attempt to dial out before Malakai can dial in. They attempt to do so but cannot dial out, and while they are attempting to find the problem, the incoming wormhole activates and the loop begins again.
+
+O'Neill and Teal'c experience loop after loop. They are seen in Daniel's office attempting to get him to translate the writing on the altar, but he explains that he can't translate it in less than a day. O'Neill attempts to play a recording he made of the same conversation in the last loop, but the recording ceased to exist when the loop began again. Daniel points out that the only way they can help is by learning Latin and remembering from one loop to another.
+
+Carter, meanwhile, has discovered that the Ancient device on P4X-639 simultaneously activates 14 Stargates, including Earth and Alaris, the planet SG-12 had been stationed on, cutting them all off from the normal flow of time in the rest of the universe.
+
+O'Neill and Teal'c begin learning Latin so that they can begin learning Ancient, and O'Neill mentions to Teal'c that Daniel always asks a question but he hadn't been listening the first time. Teal'c points out that he also has to "endure some discomfort." The loop begins again, whereupon it is shown that at the moment of the loop's start, Teal'c is hit in the face by an Airman opening a door.
+
+There is a montage of scenes from various loops: O'Neill and Teal'c have become quite proficient in the language at a certain point since they correct Daniel's translation, then O'Neill takes up juggling, then Teal'c does and again becoming proficient at it. Jack finally "takes a loop off" and tells Teal'c that if they don't get out of it soon, he'll go crazy. His exact words are: "I'm telling you Teal'c, If we don't get out of this soon I'm going to lose it... Lose it, it means go crazy, nuts, insane, bonzo, no longer in possession of ones faculties, three fries short of a Happy Meal... WACKO!"
+
+In a loop after this, while O'Neill and Teal'c are in charge of the translation while Daniel seems to be learning from them, Daniel makes an offhand remark that the two of them could do anything they wanted with no consequences since they know the loop would reset at the end anyway. Getting an idea, they both suddenly leave.
+
+For several loops, the two indulge in whatever behavior they feel like. Teal'c takes revenge upon the Airman who opens the door in his face by violently slamming it back on him. O'Neill tries pottery, bicycles through the base, golfs with Teal'c to Alaris through the gate (and shouting at Gen. Hammond for interrupting his back swing), and resigns his commission from the Air Force so that he can kiss Carter.
+
+Finally, Daniel has finished the translation and confirmed that the planet was once an Ancient outpost, but was wiped out by some unidentified disaster at some point in the past. In order to avoid this, the Ancients on the planet built a time machine to go back and change their fate, but the machine never worked properly, only creating a loop repeating over and over. Faced with this, the Ancients shut down the machine and let the end come.
+
+SG-1 returns to the planet to break the loop, but Malakai is expecting them and has the altar blocked by a Goa'uld force shield. In attempting to talk Malakai into shutting down the machine, he reveals that the reason why he's doing it is to see his wife again, who died twelve years earlier. However, since she died of a congenital heart condition there is no way to save her. O'Neill tells him that he wouldn't be able to stand going through her death again, telling him of the death of his own son and that he could never go through that again. Malakai agrees and shuts down the device before it begins again.
+
+Back on the base, O'Neill, Carter, and Daniel are at breakfast. O'Neill comments on how the oatmeal is a nice change of pace from the Froot Loops he has been eating. Carter informs them that the Tok'ra had been trying to reach them for over three months, but the loop could have lasted for longer, there is no clear indication how long exactly it had lasted. Daniel asks O'Neill if he ever did anything "crazy" without fear of consequences while trapped in the loops. O'Neill states that he asked that before, but instead of elaborating he gives a long look at Carter and continues eating.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Janet Fraiser
+- Samantha Carter
+- Teal'c
+
+### Planets
+
+- Alaris
+- Earth
+- P4X-639
+- Tollana
+
+### Races
+
+- Ancients
+- Asgard
+- Goa'uld
+- Jaffa
+- Tok'ra
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Iris
+- Stargate
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Dr. Janet Fraiser (Teryl Rothery)
+- Malikai (Robin Mossley)
+- Sgt. Sylvester Siler (Dan Shea)
+- Technician Vern Alberts (Bill Nikolai)
+- SMSgt. Russell Benson (Daniel Bacon)
+- Door Airman (Cam Cronin)
+- MSgt. Connor (Peter Kufluk)
+- Sgt. Ziplinski (T.M. Sandulak)
+- SF Guard (Peter DeLuise)
+- Malakai's wife (Nicole Forest)
+
+### Quotes
+
+> (During the second loop)
+
+> **Carter:** We haven't been to P4X-639.
+
+> **Jackson:** Of course that's what I was gonna say.
+
+> (O'Neill and Teal'c are attempting to convince Hammond)
+
+> (Confronting Malakai)
+
+> **Jackson:** Uhh.. I do!
+
+> **Jackson:** Section 23 ends with a reference to Perennial Adventus.
+
+> **Jackson:** (surprised) Good.
+
+### Trivia
+
+- The Ancient contagion is first mentioned in this episode; it emerges as a key plot element in later seasons.
+- After the Stargate is automatically dialed at the beginning of the episode and the unstable vortex fades, the event horizon is not visible. Though this could be because it is linked to 14 different Stargates at the same time, so an entrance might not be able to be established.
+- At the end it is said the Tok'ra have been trying to reach them for over three months. No set values are given, and we don't know when the Tok'ra began to try to contact Earth. With this, considering an average of 30 days to a month: 30(3 months)= 90 days. 90(24 hours)=2,160 hours. 10 hours per loop approximately, so 2,160/10=216. Teal'c and Colonel Jack O'Neill experienced a minimum of 216 loops, possibly many more.
+- The novel Stargate SG-1: Relativity identifies the Ancient scientist Janus as the creator of the device in this episode along with other time travel devices.
+- To simplify continuity, the prop department glued Froot Loops to O'Neill's breakfast spoon, so that in each take, exactly the same loops would be in the same spots.
+- According to the commentary, because so many repeated scenes are stripped down to their basics once the setting has already been established, the director was finding this episode coming up short of a regular 42 minute episode. Usually episodes need to be edited down for time, taking out shots of people entering rooms, etc. ("Shoeleather", they call that footage), but for this one they had to add more scenes - many of the light-hearted scenes (the juggling, the pottery, golfing through the Stargate, biking through the base, O'Neill's "condiment face" art) were added to extend the running time
+- In an interview, the producers said that for some time they had been looking for a chance to show someone "golfing through gate." When principal filming for this episode was complete and they realized they were short of footage, they seized the "opportunity" to depict the golfing scene, along with the other humorous clips. The producers also said in the interview that they enjoyed this episode because instead of the usual intellectual combination of Major Samantha Carter and Dr. Daniel Jackson solving puzzles, it instead was up to Teal'c and O'Neill to find the solution.
+- The book O'Neill and Teal'c use to study Ancient is Latin for the Novice, by Dr. Joseph Mallozzi Ph.D. In reality, Joseph Mallozzi co-wrote the episode (with Paul Mullie).
+- Also according to the commentary, because so many of the scenes were repeats, the shooting days went very quickly - the crew had less set-up to do between shots with most scenes being the same, and the actors only had to deviate from their previous take/scene slightly. Everyone was enjoying going home at the end of the day on time or early during this episode.
+- The Star Trek: The Next Generation episode "Cause and Effect" had a similar premise to this episode, but involving the entire Enterprise crew trapped in a loop with nobody having a clear memory of the loop apart from a growing sense of deja-vu in the form of flashes of insight into prior loops.
+- The film Groundhog Day, which was partly an inspiration for this episode, involves a man who is forced to relive the same day over and over. In fact, O'Neill even makes a brief reference to the movie near the end of the episode.
+- In one scene, O'Neill and Teal'c are with Hammond in his office when there is an off world activation alarm. O'Neill says "D'oh" as they leave the office. "D'oh" is a catchphrase from what is O'Neill's favorite show, The Simpsons; he did the same thing in the prior episodes "Small Victories" and "Divide and Conquer".
+- Peter DeLuise, the show's director, briefly appears as an SF Guard who helps Jackson recover from being repeatedly knocked down by MSgt. Sylvester Siler, at least for two loops.
+- This is the first of seventy-four episodes of Stargate SG-1, Stargate: Atlantis and Stargate Universe written by Joseph Mallozzi and Paul Mullie. While it was the first to be aired the first episode written by the duo it was "Scorched Earth". This was also the last episode Mallozzi and Mullie were credited as co-producers. By the next episode to air, "Watergate", they had been promoted to producers.
+- Nicole Forest (Malakai's wife) is the production accountant for Stargate SG-1. She is also the wife of Peter F. Woeste.
+- The Meteorological data collection system is installed too low to the ground close to the ruins. A real meteorological data collection system would not get proper readings. The ruins would block the wind and rain.
+
+### Study questions
+
+1. SG-1 travels to P4X-639 in "Window of Opportunity". What do they find there, and why does the mission matter?
+2. This episode forms part of Skirmish with Malakai. What leads into it, and what has changed by the end?
+3. The synopsis opens: "On a routine mission to P4X-639, SG-1 meets an alien archaeologist Malakai operating an Ancient device." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E07: Watergate
+
+- Season 4, Episode 7
+- First aired 11 August 2000
+- Production code 407
+- Written by Robert C. Cooper
+- Directed by Martin Wood
+- Runtime 60 minutes
+- TVMaze rating 7.5
+
+### Summary
+
+The Russians ask for assistance when they reveal they have the second Stargate, but it has become locked onto an alien water planet, not only preventing the SGC's Gate from functioning but endangering the Russian base.
+
+### Plot
+
+SG-1 is about to go on a mission to scout a planet for a possible new homeworld for the Enkarans but the Stargate won't connect. Stargate Command realizes they can't use the gate because the Russians have recovered the Stargate that was onboard Thor's ship, the Biliskner, when it crashed on Earth from a Replicator attack. The Russian gate is "stuck" on an outgoing wormhole, preventing the American gate from being activated.
+
+At the request of Dr. Svetlana Markov, SG-1 is sent to investigate why this is. SG-1 and Markov fly to the Russian base and enter the facility. During the search, they discover that all base personnel are dead, seemingly from a nerve gas. After failing to turn off the Russian Stargate, it is discovered that the radio signal from the Nuclear powered reconnaissance drone is keeping the gate open and cannot be shut down from this side.
+
+Markov, Dr. Daniel Jackson and Major Samantha Carter go through to the Water planet to turn off the drone, while Colonel Jack O'Neill and Teal'c search the base. They manage to find Colonel Harold Maybourne in a freezer, but when they take him out, he is miraculously revived, and small, watery alien beings come out of him. The water vapor alien then enters Teal'c, and use him to go to the Stargate. O'Neill attempts to stop him, but Teal'c opens the gate, and the aliens come out of Teal'c and go through the Stargate.
+
+Meanwhile, on the other side, it is discovered that the water that has submerged the civilization are actually aliens, the same kind that infected Maybourne. After the beings go through the Stargate to their homeworld, Markov, Jackson and Carter are sent back to Earth, having had their sub crushed and having been captured by the aliens.
+
+The Russian Stargate program is subsequently shut down and Maybourne is arrested. (NB: These two events are not shown in the TV broadcast.)
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Harry Maybourne
+- Jack O'Neill
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Earth
+- P3W-451
+- P5S-381
+- Water planet
+
+### Races
+
+- Goa'uld
+- Jaffa
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Stargate
+
+### Story arcs
+
+- The Replicator War
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Col. Harry Maybourne (Tom McBeath)
+- Dr. Svetlana Markov (Marina Sirtis)
+- Co-Pilot (Darryl Scheelar)
+- MSgt. Connor (Peter Kufluk)
+- Major Wood (Martin Wood)
+
+### Quotes
+
+> **Carter:** There was a minor seismic event that matches the time in our power log exactly.
+
+> **Carter:** Yes sir. And there's only one explanation I can think of.
+
+> **Jackson:** The Russians have a Stargate?
+
+> **Carter:** How do you know about the SGC?
+
+> **Markov:** I have read extensive files on all of you.
+
+> **Markov:** I learned to read English at the age of 6, it's not difficult.
+
+> **Co-Pilot:** Sir, we have a visual on the runway. It appears to be iced over and there's no response from the control tower.
+
+> **Markov:** We're going to have to jump.
+
+### Trivia
+
+- The Russians' possession of a Dial Home Device is used to gain some influence on the Stargate Command up until it is destroyed in the Season 5 episode "48 Hours".
+- The water tank Dr. Svetlana Markov climbs and the machine adjacent to it each have "БPAУН БОЁPH" on a manufacturing plate, which translates as "BROWN BOURNE."
+- Colonel Jack O'Neill remarks that he has never been in a submarine before, apparently playing into Svetlana's "Russian humor," since both parties know that he was aboard a Russian submarine Blackbird in Season 4 episode "Small Victories". Another hypothesis is that it was a test for Svetlana to see how much she knew.
+- When SG-1 is about to embark on their mission at the beginning of the episode, the conversation which they are having involves the relocation of the Enkarans. The Enkarans and their new home are later shown in "Scorched Earth".
+- This episode reveals what happened to the Dial Home Device from Egypt. It was found by the Nazis in North Africa and confiscated by the Russians after World War II.
+- This episode will mark the last time SG-1 would use the H&K MP5A3 submachine gun. They would switch to the FN P90 Personal Defense Weapon in the next episode "The First Ones".
+- This episode takes place approximately two months after the events of "Small Victories", the more than three months during which Earth was trapped in a time loop in "Window of Opportunity" notwithstanding.
+- The episode title is a reference to the infamous that brought down President Richard Nixon.
+- Kurt Russell, who played Colonel Jack O'Neill in the original Stargate movie, visited the Stargate Command set during filming of this episode.
+- According to the DVD commentaries, the actual ending of the show where O'Neill proposes that the two races had just exchanged hostages was not the intended ending, which is why the episode appears to end so abruptly.
+- The set used for the Russian Stargate facility is the Port Mann Power Station. It was used for Harlan's factory in the Season 1 episode "Tin Man" and later in the episodes "Beneath the Surface" and "Proving Ground". The scenes at Kuybyshev Airbase were shot at the .
+- According to the DVD commentaries, the C-130 was loaned from the . Second Unit Director Andy Mikita was able to accompany the flight crew in the air and film the shots out the back of the plane.
+- To film the underwater shots into the window of the Mini-Sub the production placed a 500 gallon fish tank filled with glycerin and water to simulate the ocean.
+- Svetlana mentions that there are 47 personnel on the base. This is likely a reference to the frequent use of the number 47 on Star Trek: The Next Generation.
+- Dr. Daniel Jackson's interaction with the aquatic lifeforms is reminiscent of the film .
+- O'Neill: Holy frozen badguy! This is most likely a take on the old Batman show from the `60's in which Robin would say "Holy (something here)" in every episode. According to the DVD commentaries, this was an ab lib from Richard Dean Anderson.
+- The idea of the Soviets/Russians encountering an sentient ocean on another world is similiar to the version of .
+- Marina Sirtis (Dr. Svetlana Markov) is best known for playing Counselor Deanna Troi in Star Trek: The Next Generation. She is the fourth Star Trek veteran to appear in the franchise after Armin Shimerman in "The Nox", Dwight Schultz in "The Gamekeeper", and Rene Auberjonois in "The Other Side".
+- Darryl Scheelar (Co-Pilot) previously played Cop in the Stargate SG-1 episode "Holiday".
+- Most Russian text seen in this episode contains numerous spelling errors. When Svetlana turns on the computer on the base, the "words" that appear on its monitor are meaningless sequences of Cyrillic.
+- At the start of the episode when the Stargate fails to lock in the point of origin, it shows: instead of . The Alpha Gate ( ) should be the one the Russians have and the SGC gate should be the Beta Gate ( ). Since SG-1 teleported the Alpha Gate into the Biliskner which crash landed into the ocean allowing the Russians to retrieve it. This is a frequent error in seasons 4 and 5 as there was only one Stargate prop (with the symbol) which had a rotating ring.
+- Svetlana is clad in a "rain" pattern camouflage parka during the parachute jump. While several Warsaw Pact countries (such as Poland, East Germany, and ) did issue this pattern, neither the USSR nor the Russian Federation ever did. This one is most likely the "vzor 60 - jehlici" ("pattern 60 - needles" - 60 represents the year 1960, when this uniform was introduced to the service) of Czechoslovak Army. See camopedia.org.
+
+### Study questions
+
+1. SG-1 travels to P3W-451 in "Watergate". What do they find there, and why does the mission matter?
+2. This episode forms part of Rogue NID investigation. What leads into it, and what has changed by the end?
+3. The synopsis opens: "Stargate Command is unable to activate their Stargate." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E08: The First Ones
+
+- Season 4, Episode 8
+- First aired 18 August 2000
+- Production code 408
+- Written by Peter DeLuise
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.5
+
+### Summary
+
+An archaeological team makes an amazing discovery - a planet holding primordial Goa'uld symbiotes. But the planet also is home to the Unas, the first race that acted as a host to the symbiote, and the team and SG-1 are soon in danger from the symbiotes.
+
+### Plot
+
+fossil.]] After three weeks with SG-11 on P3X-888, Dr. Daniel Jackson is certain that the Goa'uld originated there. The story begins with Daniel boxing a fossilized Goa'uld queen, and making the "significant" discovery that they have no Naquadah in their blood stream.
+
+Suddenly, the camp is attacked by an Unas who knocks out Daniel before dragging him away while the rest of SG-11 presumably give chase.
+
+The Stargate opens on Earth, giving SG-11's IDC. Major General George S. Hammond opens the Iris and only one person comes through. Dr. Robert Rothman announces a member of his team is dead, and Daniel has been taken by what he believes is an Unas.
+
+Immediately, Hammond tells Colonel Jack O'Neill he is permitted to go with SG-1 and SG-2, and to take FN P90 Personal Defense Weapons.
+
+SG-1 arrives on the planet, but they cannot make radio contact with SG-11. They eventually make it to the base camp from which the archaeologists were operating, but it is deserted, except for the body of Loder.
+
+Minutes later, Major Gil Hawkins is found in a daze, unable to give a coherent account of what has happened. It appears that the rest of SG-11 is probably dead.
+
+As the search for Daniel continues, Daniel is having a hard time keeping pace with his captor, who is allowing him to walk but has tied his wrists, and is pulling him on a sort of leash. Upon finding a stream, Daniel attempts to communicate his desire for water, and the Unas allows him to drink, but only if he scoops the water with his hands. He lets down the leash (which is attached to his wrists), and Daniel sees an opportunity for escape. He wades across the stream, which the Unas is apparently unwilling to enter, but the Unas beats him to the other side somehow. Daniel turns around to go back across, but sees something in the stream swimming towards him.
+
+He manages to get out of the stream before it reaches him, but it leaps out of the water, aiming for Daniel's head. The Unas swipes it out of the air, and rips it in half, revealing it to be a Goa'uld. At this point, relations begin to warm somewhat between them, and though Daniel is still concerned that he may be the Unas' next meal, he is somewhat more cooperative. They finally reach the Unas' cave, where the Unas roasts the dead Goa'uld over a fire, and offers the head to Daniel to eat. After inventing a "toss the Goa'uld head" game, in which Daniel manages to amuse the Unas, Daniel shows him some "real" food, which the Unas eats and enjoys.
+
+Daniel is allowed to explore the cave, and the pictographs on its walls, along with clues like the bony neck protector which the Unas wears indicate to him that the Unas which did not get taken as hosts by the Goa'uld have moved into the caves in order to avoid being taken. However, while exploring the cave, the Unas does something which changes the mood drastically, drawing another pictograph which indicates to Daniel that he has been 'marked for death'.
+
+attacks Teal'c.]] Meanwhile, the rescue team stops to rest. O'Neill is suspicious of Hawkins' recent behavior/mental lapses, and asks Rothman if he thinks anything is wrong with him.
+
+Rothman doesn't think so, but unseen by the rest of the group, Hawkins' eyes flash.
+
+The next morning, Teal'c has discovered that the waters are teeming with Goa'uld, and he asks the rest of the team to relinquish their weapons, knowing that any of them could have become a Goa'uld during the night. Since Teal'c, being a Jaffa, is the only one who could not possibly have been taken as a host, O'Neill agrees, and they put down their weapons. Teal'c radios to the two members of SG-2 guarding the Stargate, and tells them to come and pick the rest of the team up. He volunteers to go on alone to retrieve Daniel Jackson. Everyone else is bound hand and foot.
+
+A short while later, we see that Major Hawkins is surreptitiously attempting to break his (relatively weak) bonds. When O'Neill sarcastically asks "Alright, anyone with a snake in their head, raise your hand," Hawkins manages to break the bonds on his wrists, raising his hand in doing so. He picks up a P90, and is about to shoot O'Neill, when Teal'c comes out of the nearby woods and fires multiple shots from his staff weapon into Hawkins. Teal'c cuts everyone's bonds, explaining that he knew if any of them had been taken by a Goa'uld, he would be strong enough to break his bonds. However, as Teal'c cuts Rothman's bonds, he sees that Rothman, too, has blood on his wrists, but before he can react, Rothman knocks him backwards and grabs his staff. He manages to shoot Captain Michael Griff in the shoulder before O'Neill takes him down with his P90. SG-1 continue their quest to find Daniel, while the rest of the group stays behind to bury the dead and then return to the Stargate.
+
+When Daniel wakes up the next morning, his captor is still asleep, and briefly considers bashing in the Unas' skull with a large rock. He cannot bring himself to do it, however, owing to his total uncertainty about what the Unas really intends to do with him. The Unas' hand appears to be bleeding (apparently a gunshot wound from earlier), and Daniel offers to help him with his injury. He removes the bullet, whereupon he attempts to ask for his freedom (see quote below). However, the Unas does not seem agreeable, and takes him further back into the cave. Daniel makes markings on the walls as they go, and SG-1 manage to find the cave and follow the markings.
+
+It turns out that the Unas is taking him to another Unas, who is apparently his senior. The older Unas starts for Daniel, but Daniel's captor intercedes, apparently trying to convince him that Daniel is "Chaka," a word which Daniel has been attempting to figure out for some time now. This stops the Unas, but at this moment, SG-1 arrives. Daniel tells them not to shoot, and they don't, but the elder Unas roars loudly, causing many other Unas to appear from within the caves. The situation begins to look very bad, but Daniel has a flash of insight, and realizes that his captor had captured him in order to fulfill some rite of passage, and that though the intent of the rite of passage was apparently to bring back a captive and kill it, the Unas now desires that Daniel actually be made a member of the clan. The clan does not appear to like the idea, and one of the Unas attempts to kill Daniel. Daniel, however, having learned a couple of words in Unas during his time with his captor, yells what he believes to mean "No, danger!!" The Unas pauses, but charges again, and SG-1 is forced to fire upon him. Though they shoot 15-20 rounds into him, he is still alive, and makes another charge. Daniel's captor, however, stands up to the elder, and ends up dispatching him fairly easily. This victory makes him the alpha male of the clan, at which point he again seems to invite Daniel to join. Daniel declines, but they appear to have parted on friendly terms, with an invitation to Daniel to return someday.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Cimmeria
+- Earth
+- P3X-888
+- P3X-888 moons
+
+### Races
+
+- Goa'uld
+- Jaffa
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Iris
+- Stargate
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Unas (Vincent Hammond)
+- Chaka (Dion Johnstone)
+- Dr. Robert Rothman (Jason Schombing)
+- Major Gil Hawkins (Barry W. Levy)
+- Major Ben Pierce (Rob Lee)
+- Major Michael Griff (Russell Ferrier)
+- Major Coburn (Steve Bacic)
+- MSgt. Connor (Peter Kufluk)
+- Loder (Todd Scott)
+
+### Quotes
+
+> **Jackson:** This is nothing that you need to be worried about. This is a radio. It's so my friends can find me, and shoot you.
+
+> **Rothman:** (sleeping) Nguh... (O'Neill hits him) What!? Colonel?
+
+> **Rothman:** Weird?
+
+> **Rothman:** Different?
+
+> **Rothman:** Odd?
+
+> **Rothman:** I'm still not awake yet Colonel, I'm sorry.
+
+> **Rothman:** No. It's not my thing.
+
+> **Rothman:** People. I mean, give me a million-year-old fossil and I'll tell you what it had for breakfast but I, I'm not too good at people. They're too recent.
+
+### Trivia
+
+- This episode marks the switch of the SG unit's primary firearm from the H&K MP5A3 submachine gun to the FN P90 Personal Defense Weapon. Both are multi-purpose squad based submachine guns, although the P-90 fires armor-piercing rounds at a greater rate of fire with no accuracy loss. They both have similar range (medium to short distance) although the P-90 also has a greater muzzle velocity and ammunition capacity, so it is a definite upgrade for the team.
+- When Dr. Daniel Jackson and Chaka are eating in the cave, Jackson mentions, "I met my father-in-law like this" which is a reference to the original Stargate movie. Specifically, the scene where Jackson gives Kasuf a 5th Avenue.
+- It is confirmed that Goa'ulds have blue blood, and we learn that the Unas have green blood.
+- This is the first appearance of Unas as a race, as opposed to simply an alternate type of Goa'uld host.
+- This episode marks the death of Dr. Robert Rothman.
+- According to Peter DeLuise in the audio commentary, the character Loder was named after his then girlfriend and future wife Anne Marie Loder and the character of Major Ben Pierce was named for Brad Wright's nephew.
+- According to Peter DeLuise in the audio commentary, the production used a for the piece of symbiote that Chaka eats.
+- This episode is a typical storyline between Jackson and the Unas Chaka, who do not understand each other, and have conflicting needs to trust each other and to be suspicious. In fact, a later episode featuring that Unas is called "Enemy Mine", possibly also because the Unas resemble the Drac. Still, situations of mistrust, survival and a language barrier are common and repeating in film and in television, as this episode is similar to the Star Trek: The Next Generation episode "Darmok", Enemy Mine and the film before it. The name "Chaka" itself is possibly a reference to the "Darmok" episode,
+- According to Peter DeLuise in the audio commentary, the color of the Unas' blood and the name of Major Gil Hawkins was based on the movie Predator. Vincent Hammond (Unas Elder) portrayed a Predator in the sequel.
+- According to Peter DeLuise in the audio commentary, the Unas clan was inspired by the movie .
+- A drawing of Chaka appears in the show Sanctuary in episode 8 of the first season entitled "Edward".
+- This is the first of seventeen episodes of Stargate SG-1 and Stargate: Atlantis written by Peter DeLuise.
+- Jason Hawkins (SG-2 Member) is the set dresser for Stargate SG-1. He was forced to make a cameo after the extra didn't show.
+- Vincent Hammond (Unas Elder) previously played Ruax in the Stargate SG-1 episode "Thor's Hammer".
+- Dion Johnstone (Chaka) previously played Captain Nelson in the Stargate SG-1 episode "Rules of Engagement", Na'onak in the episodes "Jolinar's Memories" and "The Devil You Know" and Stragoth 2 in "Foothold".
+- Rob Lee (Major Ben Pierce) previously played Scientist in the Stargate SG-1 episode "The Torment of Tantalus".
+- Todd Scott (Loder) previously played Tok'ra in the Stargate SG-1 episode "Crossroads".
+- Both Colonel Jack O'Neill and Teal'c refer to Major Michael Patrick Coburn as Sergeant.
+- Jackson is an expert in archaeology and has never shown any knowledge of either before or after this episode. In fact, it is a common misconception among people not familiar with either discipline (such as science fiction writers) that people familiar with one are knowledgeable in the other.
+- The scratch made by the Unas on Jackson's face changes positions between shots.
+- When the Unas Elder approaches Chaka, one of his chin horns gets stuck in the clothes and snaps back, making the rubber mask obvious.
+
+### Study questions
+
+1. SG-1 travels to P3X-888 in "The First Ones". What do they find there, and why does the mission matter?
+2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+3. What is the central problem in "The First Ones", and which character's choice decides how it ends?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E09: Scorched Earth
+
+- Season 4, Episode 9
+- First aired 25 August 2000
+- Production code 409
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Martin Wood
+- Runtime 60 minutes
+- TVMaze rating 7.6
+
+### Summary
+
+SG-1 helps transfer the residents of a Goa'uld slave planet to a new world, but soon find the planet is the target of a terraforming effort that will wipe out its new inhabitants.
+
+### Plot
+
+After several months of searching, Stargate Command finally locates a planet suitable to the unique requirements of the Enkarans. The Enkarans are very sensitive to solar radiation, and thus need a planet with a high ozone concentration in order to survive.
+
+However, two weeks after resettling the Enkarans on P5S-381, SG-1 discovers that an alien ship is terraforming the planet, making it suitable for a sulfur-based life form. These changes will kill the Enkarans, when it reaches their village the following day. The Enkarans refuse to leave, since they are too many and because there is no other planet they can settle on.
+
+After Major General George S. Hammond refuses to grant the ammunition required to mount an offensive against the enormous vessel, Colonel Jack O'Neill decides that their only option is to try and communicate with whatever lifeforms might be on the ship. SG-1 sets up a radio transmitter and within a short space of time they are transported on board the alien vessel.
+
+They are greeted on board by a biomechanical life form generated by the ship to appear in the image of the Enkarans. The creature calls itself Lotan. He explains to them that the ship was built by the last of a now-extinct race known as the Gadmeer.
+
+The Gadmeer were a 10,000-year-old, highly advanced race of sulfur-based creatures, overcome by a stronger military power. Rather than embrace extinction, the Gadmeer filled the ship with genetic samples of its race, and of plants and animals from their world. The ship's computers were filled with all the knowledge, art, music and philosophy of the Gadmeer. The ship's computer was programmed to search for the most suitable planet where the Gadmeer civilization could be reborn. Now that the terraforming process has started it can't be stopped because there is not enough energy to start on a new planet. So the team is caught in the position of deciding whether to help the Enkarans or let the spaceship terraform the planet.
+
+Jack O'Neill is adamant that the Enkarans be saved, stating that they shouldn't care about an already extinct species but Dr. Daniel Jackson remains convinced that there is a way for both races to survive. Whilst Daniel goes back to try and convince the Gadmeer to find another planet to terraform, O'Neill tries to devise a way to launch an attack on the ship. After much hesitation, O'Neill orders Major Samantha Carter to convert the Naquadah generator, which was going to power the Enkaran village for the coming year, into a Naquadah bomb which will detonate when the ship passes the location of it.
+
+Meanwhile, Daniel convinces Lotan to see the Enkarans and to see what he will destroy. Although Lotan agrees that he doesn't want the Enkaran civilization to be destroyed, he has to follow his program and so the terraforming continues. However Daniel is finally able to convince Lotan to stop the terraforming temporarily, shortly before the ship reaches the village of the Enkarans. Then the ship detects the Naqahdah bomb, briefly brings it inside to see if it can be disarmed, then is ejected into the atmosphere where it detonates harmlessly.
+
+With the situation still unresolved, Daniel suggests that Lotan search through the millions of planets that the ship had scanned for one that would be suitable for the Enkarans. It is revealed that, while searching for a planet suitable for the Gadmeer, the spaceship had located another planet that would be well-suited for the Enkarans. The planet was rejected as a suitable candidate for the terraforming process for three reasons: #The planet was too large for the ship to terraform due to its limited supply of raw materials #The planet had a core temperature too high and, as the planet the SGC moved the Enkarans to was quite cold, this would only benefit the people #There were already intelligent lifeforms on the planet. As it turns out, this planet is Enkara, the original Enkaran home world.
+
+The team manages a compromise that satisfies both sides. The alien ship will carry the Enkarans back to their homeworld, which has no Stargate, and the ship can return and continue with its terraforming. Jack sarcastically says in reference to Lotan "and he's mentioning this now?", to which Daniel responds that he didn't know, and "technically he is only a day and a half old". Lotan then decides to stay with the Enkarans on Hedrazar's invitation, since he was created in their image.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Samantha Carter
+- Teal'c
+
+### Planets
+
+- Earth
+- Enkara
+- Gadmeer homeworld
+- P5S-381
+
+### Races
+
+- Goa'uld
+- Jaffa
+
+### Technology
+
+- Dial-Home Device (DHD)
+
+### Guest cast
+
+- Lotan (Brian Markinson)
+- Hedrazar (Marilyn Norry)
+- Eliam (Alessandro Juliani)
+- Nikka (Nikki Smook)
+- Caleb (Rob Court)
+- Sgt. Sylvester Siler (Dan Shea)
+- Major Wood (Martin Wood)
+
+### Quotes
+
+> **Carter:** The atmosphere in the wake of the ship shows a high incidence of sulfur dioxide.
+
+> **Carter:** I don't think so, Sir. Take a look at this.
+
+> (Jack looks into the microscope)
+
+> (Discussing what to do about the alien ship)
+
+> **Jackson:** Any intelligence capable of engineering something like that must be capable of reason.
+
+> **Carter:** Question is will they listen?
+
+> (On board the alien ship)
+
+> **Carter:** Sir?
+
+### Trivia
+
+- The Enkarans were first mentioned (albeit in passing) at the beginning of "Watergate".
+- The Enkarans are likely a separate humanoid species from Humans on Earth since the Enkaran homeworld does not have a Stargate. Otherwise, the Goa'uld would have had to transplant them from Earth to Enkara by ship, which is unlikely, or Enkara previously had a Stargate but it was removed from the planet.
+- According to the commentary, although this was the first episode written by Joseph Mallozzi and Paul Mullie it was the second to air as "Window of Opportunity" aired first.
+- Mallozzi told fans in an online chat that the original ending of "Scorched Earth" was quite different and much darker. In the original version of the script, Lotan blew up the ship and destroyed the Gadmeer civilization. There was to have been some closure dialogue between Colonel Jack O'Neill and Dr. Daniel Jackson, along the lines of O'Neill saying, "When all is said and done, I'm glad I didn't blow up the ship." Jackson replies, "I'm glad you didn't either." They share a smile, and walk out.
+- The set of the interior of Lotan's ship is the same set (although redressed) as Thor's ship the Biliskner in "Nemesis" where Teal'c and Major Samantha Carter are beamed into. The lighting panels are also the same but positioned horizontally.
+- The Gadmeer control consoles on the ship are later re-purposed to Goa'uld control consoles in "Exodus" when Carter is dialing the gate from the mother ship.
+- O'Neill: Not exactly E.T. E.T. the Extra-Terrestrial is a 1982 movie about an alien life form that visits earth. The movie was an enormous commercial success, and lead to the creation of a video game with the same title.
+- Nikki Smook (Nikka) is the wife of Executive Producer and Richard Dean Anderson's business partner in Gekko Film Corp. Michael Greenburg.
+- Alessandro Juliani (Eliam) is best known for his roles as Lt. Felix Gaeta on Battlestar Galactica and Dr. Emil Hamilton on Smallville.
+- Brian Markinson (Lotan) is best known for playing Inspector Dillon on Continuum.
+- When Major Samantha Carter holds a briefing about the Gadmeer terraformer at the beginning, the depiction of the ship labels it as a terraformer even though they haven't actually determined that yet. It is not until the next scene that Carter decides that they are dealing with a terraforming ship from looking at microbe samples.
+- When Carter hands the photos to Major General George S. Hammond, a line can be seen on the bottom of the photo: "This photograph is the property of the U.S. Airforce. Duplication or distribution of this item will result in court marshal...." It should read "Air Force" and "court martial."
+- As long as the Enkaran population is not too large, it may have been feasible for them to be temporarily housed at the SGC because the facility is so far below ground, solar radiation would not be an issue. In general, it is not too difficult to block enough solar radiation for the Enkarans to survive indoors. However, in the episode, these options were immediately discarded.
+- The dark side of P3X-797 (Land of the Dark) might have also been a viable place to relocate the Enkarans. At least twice prior, the inhabitants were welcoming of refugees living on their planet. This option was also not explored.
+
+### Study questions
+
+1. SG-1 travels to Enkara in "Scorched Earth". What do they find there, and why does the mission matter?
+2. This episode forms part of Rescue of the Enkarans. What leads into it, and what has changed by the end?
+3. The synopsis opens: "SG-1 has relocated the Enkarans to a planet suitable for them." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E10: Beneath the Surface
+
+- Season 4, Episode 10
+- First aired 1 September 2000
+- Production code 410
+- Written by Heather E. Ash
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.5
+
+### Summary
+
+SG-1 are brainwashed and given memories of new lives and put to work as mining slaves on an alien world. While Hammond tries to find out if they're still alive, the SG-1 must struggle with their returning memories and plot their escape.
+
+### Plot
+
+An advanced alien city sits in the middle of a planetary ice age. The elements rage around it, but the city remains protected by a giant dome. Deep underground, the working class maintains the systems that power the great city — though they do not even know it exists.
+
+Four of these workers are SG-1. Colonel Jack O'Neill, Major Samantha Carter and Dr. Daniel Jackson line up for the afternoon meal. Kegan, the young woman who dishes out their food, is not happy to see Carter. She refuses to give her bread, and a scuffle ensues. Daniel and Jack end up in a fight, but Teal'c grabs the colonel and tries to stop him. He tries to convince them that they are friends — that all four of them are part of something called "SG-1." Teal'c is dragged away shouting, "We do not belong here!"
+
+The memories of SG-1 have been wiped out — or at least covered by false memories. They know of O'Neill as "Jonah," Carter as "Thera," and Jackson as "Karlan." Teal'c, they believe, is called "Tor."
+
+While O'Neill and Carter seem to know each other well, Jackson is estranged to them. He spends his time with Kegan, his friend. Living conditions for the workers are rough, and their days are hard — but they believe it is an honor to serve, that they are helping their people survive an ice age.
+
+On Earth, Major General George S. Hammond is in contact with Administrator Calder — one of the alien city's local leaders. SG-1 has been missing for many days. Calder explains that the group had gone out to explore the nearby glacier region, and never returned. Hammond sends an SG team, led by Major Michael Griff, to look for them.
+
+Beneath the surface of the planet, Jackson begins to dream about the Stargate and about O'Neill — but cannot figure out what the shimmering circle of water is. Slowly, his memories start to resurface. He believes that Jonah and Thera — and even Tor — may have once been his friends, and that they are supposed to be doing something bigger, something more important. His friend Kegan tries to dissuade him, believing that Carter and O'Neill are only trying to win special treatment from Brenna, the workers' foreman.
+
+But Jackson continues his search for the truth. He realizes that he cannot remember very far into his own past, and finds that strange. He speaks to Teal'c when he returns—but the Jaffa tells him he was night sick and does not know him.
+
+In Administrator Calder's office, Brenna has brought some of Sam's ideas to share with her supervisor. Carter has many good ideas for improving efficiency at the plant, but Calder isn't interested; he worries that one day, she might make things so efficient that the system does not require workers at all. He is interested only in maintaining power—both literally and figuratively — and keeping the working class subjugated to the people above whom they serve. Sam's ideas are rejected.
+
+Major Griff's team returns to Earth, reporting that no sign of SG-1 was found on the glacier. Beyond that, though, Griff expresses doubt that O'Neill would have ever let his team go out there, and that if Administrator Calder said that was the case, he must be lying.
+
+Later, while moving to release the pressure from one of the machines, Teal'c passes out. The pressure rises dramatically, threatening to explode and take out the entire section. Daniel, Jack and Sam work together to save the facility. Daniel takes the opportunity to try and get to know the two better, and learns that Sam has had the same dream—a dream about the Stargate. They agree to meet after lights out.
+
+Carter, Jackson and O'Neill continue to slowly remember more and more of their pasts. Sam recalls details about the SGC — names like "SG-1," "DHD," "GDO." Jack begins to remember his feelings for Carter, and the two grow closer. Personalities begin to resurface as they continue to dig deeper — expressions, like Jack's "for cryin' out loud," escape. Sam inadvertently refers to O'Neill as "sir."
+
+In a dream, O'Neill remembers seeing the city and speaking with Calder. He confronted him about the slave labor underground, and refused to recommend trade with this world. Calder had SG-1 captured and stamped them with new personalities in order to keep the secret slave labor from being revealed.
+
+Brenna is dissatisfied with Calder's treatment of the workers. Some days later, she reports back again: SG-1 has been seen meeting together late at night, and there is evidence that they are beginning to remember. The memory stamp ordered by Calder is not keeping its hold. In addition, Teal'c is now dying. He cannot remember to kelno'reem, the Jaffa meditation process that allows his symbiote to cure him of illness. Calder orders O'Neill, Carter and Jackson expelled to the surface, to die in the cold.
+
+General Hammond has very few choices other than breaking off diplomatic relations with the planet. Instead, he orders Griff to draw up plans for a covert search and rescue operation. Fortunately, the mission is not needed. Brenna, herself a worker, decides to act against Calder rather than expelling SG-1 to die on the surface. She brings all four of them into her office and tells them that their suspicions about false memories are true. Brenna explains who they really are — but before she can help them to escape the facility, Calder arrives with two armed guards. He shoots Brenna in the shoulder for her disloyalty, and turns his weapon to SG-1.
+
+Teal'c awakens suddenly and overpowers the guards, and O'Neill grabs Calder's weapon. Teal'c explains that he undid his bandages (covering his symbiote pouch) in the night. When he realized he was different from everyone else, he began to remember who he really was. He put himself into a deep state of kelno'reem through the night, and woke up healed.
+
+Before they escape, O'Neill drags Calder in front of the workers and tells them the truth — that they are slaves to the city above. To prove it, Jack shoots out a skylight overhead. Instead of ice and snow burying the workers, they feel the warm rays of the sun.
+
+Brenna tells SG-1 that their memories will return in time, especially once they are home. They will take her with them to receive treatment for her wound, and promise to relocate the workers to a tropical world they have recently found. Calder and his people will have to work for themselves for a change.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Janet Fraiser
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Earth
+- P3R-118
+- Tropical world
+
+### Races
+
+- Goa'uld
+- Jaffa
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Stargate
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Janet Fraiser (Teryl Rothery)
+- Kegan (Kim Hawthorne)
+- Brenna (Alison Matthews)
+- Administrator Calder (Laurie Murdoch)
+- Major Michael Griff (Russell Ferrier)
+- Attendant (Brian Drummond)
+- Worker (Jase Anthony Griffith)
+- Worker (Bruce Campbell)
+- Worker (Peter DeLuise)
+- Worker (Ocean Bloom)
+- Calder's Bodyguard (Brad Loree)
+- Worker (Brad Kelly)
+- Worker (Brett Chan)
+- Calder's Bodyguard (Tony Morelli)
+
+### Quotes
+
+> **Jackson:** Big night-sick guy with the uh...
+
+> **Carter:** Tor.
+
+> **Jackson:** He said we were part of something called SG-1.
+
+> **Carter:** A team?
+
+> **Jackson:** I don't know. Look, I just think I'm supposed to be doing something more important.
+
+> **Carter:** We're helping our people survive an ice age.
+
+> **Jackson:** Look, I just have this feeling that all of us are part of this bigger, grander thing.
+
+> **Jackson:** You do?
+
+### Trivia
+
+- All of the team members are addressed by different names while under the effects of the memory stamp: Teal'c is named Tor, Colonel Jack O'Neill is named Jonah, Dr. Daniel Jackson is named Karlan, and Major Samantha Carter is named Thera.
+- Teal'c's beard is removed sometime before the start of the episode, presumably to conceal his alien origin.
+- As mentioned above Teal'c's beard, which he started sporting at the start of the season, is removed. However all of SG-1 had something done to alter their appearance. O'Neill had a noticeable beard growing, Carter's hair was cut much shorter, and Jackson was without glasses throughout the episode.
+- According to the DVD commentaries, Thera and Jonah were supposed to kiss to confirm that they were in a relationship, but this was dropped because O'Neill had already kissed Carter earlier in the season in "Window of Opportunity".
+- The guns used by Administrator Calder and his body guards are actually Nintendo " " with their barrels sawed off.
+- The factory set is the Port Mann Power Station and was used previously in the episodes "Tin Man" and "Watergate" and later in "Proving Ground".
+- The Star Trek: Voyager two-parter "Workforce" and "Workforce, Part II", which aired six months later, shares significant plot elements with this episode. Both draw heavily from the 1927 silent film, .
+- While on the surface, O'Neill's description is a misguided reference to Major General George S. Hammond, this is also yet another reference to the fact that both O'Neill, the character, and Richard Dean Anderson, the actor, have the same favorite television show - The Simpsons.
+- At one point O'Neill says that in another life he handled dangerous explosives, which is a reference to Richard Dean Anderson's previous role as MacGyver.
+- When O'Neill (as Jonah) takes the bowl from another worker, he looks at the mound of food and says, "That means something." This is likely a reference to a scene in the film Close Encounters of the Third Kind where Roy Neary (Richard Dreyfus) shapes a mound from his mashed potatoes.
+- Director Peter DeLuise cameos as a Worker. Peter previously played SF Guard in the Stargate SG-1 episode "Show and Tell", Interviewer in the episode "Point of View", Villager in the episode "Demons", Young Urgo in the episode "Urgo" and Tok'ra in the episode "Crossroads".
+- Kim Hawthorne (Kegan) would later play Dr. Keri Mason in Stargate Infinity.
+- Brett Chan (Worker) previously played Jaffa in the Stargate SG-1 episode "Into the Fire".
+- Brad Kelly (Worker) previously played Untouched Guard 2 in the Stargate SG-1 episode "The Broca Divide", Big Prisoner in the episode "Prisoners" and Netu denizen 3 in the episode "Jolinar's Memories".
+- Brad Loree (Calder's Bodyguard 1) previously played Jaffa in the Stargate SG-1 episode "Within the Serpent's Grasp".
+- Tony Morelli (Calder's Bodyguard 2) previously played Bedrosian Soldier 2 in the Stargate SG-1 episode "New Ground".
+- The shot of the Stargate activating in the first scene set at Stargate Command shows all the equipment covered in tarps and no M2 Browning present. When Major Michael Griff returns from P3R-118 the equipment is back to normal. This is because the first shot is a reuse from "Within the Serpent's Grasp" when the Stargate Program was shut down.
+
+### Study questions
+
+1. SG-1 travels to P3R-118 in "Beneath the Surface". What do they find there, and why does the mission matter?
+2. This episode forms part of Escape from P3R-118. What leads into it, and what has changed by the end?
+3. The synopsis opens: "Major Samantha Carter, Dr." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E11: Point of No Return
+
+- Season 4, Episode 11
+- First aired 8 September 2000
+- Production code 411
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by William Gereghty
+- Runtime 60 minutes
+- TVMaze rating 7.7
+
+### Summary
+
+Martin Lloyd, a conspiracy nutjob, calls up the SGC but has accurate knowledge of the Stargate. Martin claims to own a spaceship and is dismissed as a crackpot, but a series of incidents suggests that there may be more to his claims.
+
+### Plot
+
+Martin Lloyd telephones Stargate Command and gets their attention by describing the Stargate and mentioning Colonel Jack O'Neill by name. He goes on to request a face-to-face meeting.
+
+While O'Neill meets with the man, the rest of the team listens in. Martin explains that he is from outer space, and that he doesn't belong on Earth. O'Neill continues to stall him, even hunting through a local forest to find his spaceship, while Major Samantha Carter, Dr. Daniel Jackson and Teal'c (using his Murray for the first time) head to Martin's house to investigate further. There, what the team finds is of very little of use. He is a conspiracy theorist who catalogs everything. The main find, however, is a cabinet full of prescription drugs, and . As the team is searching Martin's house, a mysterious group of men observe them through cameras planted throughout.
+
+Out in the woods, O'Neill and Martin have been unable to find anything and give up their search. O'Neill convinces Martin that he should stop taking his medications to help him remember more; he has a vision in which he see seven symbols; a Stargate address, with Earth as a point of origin. O'Neill now is convinced that there is more to Martin than meets the eye.
+
+While this is going on, Jackson and Carter meet with Martin's psychiatrist, Dr. Peter Tanner. He gives them Martin's work address. Jackson and Carter go to what appears to be an empty warehouse, and are captured and interrogated by the four men watching them earlier. Unable to make contact with Carter, O’Neill goes to the doctor's office but finds it deserted.
+
+As Martin continues skipping his medications, he remembers the location of his spaceship, and leads O'Neill to it. O'Neill calls in a team to analyze the ship; to get a better understanding of Martin's species. Martin further remembers that he had companions with him when he landed, fellow soldiers; his world was at war with powerful creatures that demanded Godlike worship; the Goa'uld.
+
+They set a trap for the four men, by opening the ship's cockpit, and using Martin as bait. When they take Martin, O'Neill and Teal'c follow them to a warehouse where Jackson and Carter are being held. O'Neill and Teal'c free them, and find Martin tied up in the back of the van. As this happens, Martin's ship explodes, leaving a massive crater behind.
+
+Martin now remembers everything; the five of them were soldiers, deserters that left their world behind and came to Earth to hide. Martin, learning of the existence of a Stargate on Earth, wanted to return home; but his compatriots overruled him and drugged him into amnesia. O'Neill takes Martin back to his home world only to find a smoldering ruin where a great city once stood.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Janet Fraiser
+- Samantha Carter
+- Teal'c
+
+### Planets
+
+- Earth
+- Junior
+- Martin's world
+- P30-255
+- P5X-327
+
+### Races
+
+- Goa'uld
+- Jaffa
+
+### Technology
+
+- Dial-Home Device (DHD)
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Dr. Janet Fraiser (Teryl Rothery)
+- Martin Lloyd (Willie Garson)
+- Dr. Peter Tanner (Robert Lewis)
+- Ted (Matthew Bennett)
+- Bob (Mar Andersons)
+- Sgt. Clark Peters (Francis Boyle)
+- MSgt. Connor (Peter Kufluk)
+- Refugee (John Sampson)
+
+### Quotes
+
+> **Carter:** Does anyone know what this meeting's all about?
+
+> **Jackson:** No, but I hope it's important, I was right in the middle of translating that cuneiform tablet we found on P3O-255.
+
+> **Carter:** I still have to finish recalibrating MALP 3K's sensors for long-term reconnaissance on P5X-3D7.
+
+> **Hammond:** Early this morning, at approximately 04:00 hours, the base switchboard received the following call...
+
+> (Hammond switches on a tape recorder)
+
+> **Martin:** Hello. This is a message for Colonel Jack O'Neill and anyone else who's listening. I know this call's being monitored, but don't bother setting up a trace. I'm at a phone booth in Butte, Montana, and I'll be long gone before your black-ops teams can get here. You're not dealing with an amateur. I know all about Roswell and the Kennedy cover-ups, and the...
+
+> **Hammond:** (fast-forwarding) He goes on like that for a while.
+
+> **Martin:** ...and the CIA-sanctioned microwave harassment, and—
+
+### Trivia
+
+- This episode introduces Martin Lloyd, who would later appear as the creator of Wormhole X-Treme! in the 100th and 200th episodes of Stargate SG-1.
+- Another proof that Peter Tanner is a fake psychiatrist: when the list of medications is read out, two of the drugs mentioned have the effect of cancelling each other out. He did not recognize this.
+- During the first scene in the motel room Teal'c displays a fascination with the massage function on his bed, shown by the fact you can audibly hear him add money to the timer multiple times during the scene.
+- This is the first episode where Teal'c is called "Murray", a name that would be used regularly at later times in the show.
+- When Martin explains his interpretation of the Stargate Program to O'Neill, O'Neill replies by saying: "Sounds like a good idea for a TV show." There is irony in that statement, as Martin later goes on to develop a television show based on his experiences with the Stargate Program as seen in "Wormhole X-Treme!".
+- The first time a civilian approached O'Neill was in the episode "Secrets", where the reporter was killed in an "accident".
+- Stories in Tabloid Teal'c is reading:
+- Joseph Mallozzi has stated that this episode is closer to his original vision than any Stargate episode he has written.
+- While in the motel room, Teal'c and Colonel Jack O'Neill are watching the 1951 movie The Day the Earth Stood Still, about (among other things) an alien who visits Earth and appears to be human.
+- This is the first episode of season 4 which wasn't directed by either Martin Wood or Peter DeLuise. With this being episode 11 of the 22-episode season 4, Wood and DeLuise had directed between them almost the first half of the season. In contrast Wood and Deluise between them would direct five of the second half of the season.
+- Matthew Bennett (Ted) would later become best known for his portrayal of Aaron Doral in Battlestar Galactica.
+- John Sampson (Unnamed Refugee) previously played East German Guard 2 in the Stargate SG-1 episode "The Gamekeeper" and Tok'ra in the episode "Divide and Conquer".
+
+### Study questions
+
+1. SG-1 travels to Martin's world in "Point of No Return". What do they find there, and why does the mission matter?
+2. This episode forms part of Skirmish with Martin's people. What leads into it, and what has changed by the end?
+3. The synopsis opens: "Stargate Command is contacted by Martin Lloyd, who needs to speak to Colonel Jack O'Neill." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E12: Tangent
+
+- Season 4, Episode 12
+- First aired 15 September 2000
+- Production code 412
+- Written by Michael Cassutt
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.7
+
+### Summary
+
+A test of the X-301, an experimental aircraft adapted from two Goa'uld death gliders, goes awry sending O'Neill and Teal'c hurtling out of Earth's orbit.
+
+### Plot
+
+Teal'c is test-flying the X-301 Interceptor, an experimental United States Air Force fighter assembled from parts of two of Apophis' Death Gliders (recovered after Apophis' attack on Earth) and human tech. It can achieve escape velocity with virtually no G-forces for the pilots, and even Carter doesn't fully understand how it works. Lt. General Maurice Vidrine is impressed (though not as much by O'Neill's sense of humor.)
+
+The next test is aerial combat, with the SGC serving as Mission Control Center. Colonel Jack O'Neill joins Teal'c in the X-301, but they overshoot the attack run, heading directly out into space. "We are no longer in control of the vehicle. I repeat, we have lost control and cannot eject. Please advise."
+
+Once they're moving at a million miles an hour through space, propulsion shuts down. Apophis' recorded voice states that he installed booby traps (aka Recall devices) in his gliders, so none of his betrayers would be able to use his craft, and they would return to his homeworld... after a very long time.
+
+Affected by the time lag it takes for radio signals to reach the X-301, Major Samantha Carter and Major Paul Davis at the SGC - with O'Neill and Teal'c on the glider - collaborate on a plan to slingshot them around Jupiter: The rocket motors of the AIM 120A air-to-air missiles, never fired during the weapons test, are still under their control. Unfortunately, the missiles don't have enough thrust and one breaks away from its mounting, hits the glider causing some damage, forcing O'Neill and Teal'c to reduce life support to freezing temperatures and very low oxygen levels.
+
+Dr. Daniel Jackson contacted allies capable of spaceflight. Anise of the Tok'ra throws him a secret bone by saying she will not risk exposing a covert operative on a Goa'uld-occupied world, even though a Tel'tak is within a day or so of Earth. Carter pinpoints the world, she and Daniel 'gate there and are picked up by Transportation rings. Fortunately, it is the Tok'ra operative, Jacob Carter, who quickly reigns in his temper (he was preparing to destroy part of the planet) once he realizes his friends' lives are at stake. The ship will reach the X-301 in roughly 24 hours.
+
+With 12 hours of air remaining, Teal'c decides to go into an extremely deep state of kelno'reem, slowing his heart rate, reducing his oxygen consumption. O'Neill asks who he'll talk to. Teal'c renders O'Neill speechless with his depth of feeling and friendship.
+
+Jacob pushes the cargo ship beyond maximum safe velocity, resulting in the hyperspace engines crashing within spitting distance of two Ha'taks. Daniel stalls them by saying he's the Great and Powerful Oz in Goa'uld. They launch gliders in response, but Jacob and Carter repair the engines and the ship is able to re-enter hyperspace.
+
+Upon arrival, Teal'c and O'Neill are asleep, near death. Jacob nudges the X-301 with the cargo ship, waking O'Neill into an amusing but dangerous daze from oxygen deprivation. Fortunately, he understands enough to wake Teal'c up by throwing a pen at him. Obeying Carter's instructions, they saturate their lungs with the remaining oxygen, open the glider's canopy, exhale and push away. Five meters from the glider, Jacob rings them aboard. Though they fall over to the floor, they're both alive.
+
+A while later, the SGC receives the message from Sam and the control room erupts with joy at the news that the rescue has been a success.
+
+### Characters
+
+- Apophis
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Jacob Carter
+- Samantha Carter
+- Teal'c
+
+### Planets
+
+- Chulak
+- Netu
+- P2C-257
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Tok'ra
+- Tollan
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Gen. Jacob Carter (Carmen Argenziano)
+- Apophis (Peter Williams)
+- Major Paul Davis (Colin Cunningham)
+- Lt. Gen. Maurice Vidrine (Steven Williams)
+- MSgt. Connor (Peter Kufluk)
+
+### Quotes
+
+> **Hammond:** While we're waiting I have someone who'd like to meet your team.
+
+> **Davis:** Colonel Jack O'Neill, Major Samantha Carter, Doctor Daniel Jackson, allow me to introduce to you: Lieutenant General Vidrine.
+
+> **Vidrine:** Colonel.
+
+> **Vidrine:** Major.
+
+> **Carter:** General.
+
+> **Vidrine:** Doctor.
+
+> **Jackson:** General.
+
+> **Vidrine:** Light that candle boys.
+
+### Trivia
+
+- The X-301 Interceptor is not seen again after this episode. Colonel Jack O'Neill remembers it vividly in "Exodus", "Fail Safe" and "Redemption, Part 1".
+- At the end of the episode, Teal'c and O'Neill are briefly exposed to vacuum without space suits. This is survivable as long as they are re-compressed quickly. However, they are seen keeping their eyes open which would not be advisable in a vacuum.
+- O'Neill refers to not wanting to freeze to death again, in reference to "Solitudes."
+- The AIM 120A air-to-air missiles the X-301 has are equipped with shield frequency modulators which theoretically should enable the missiles to pass through Goa'uld shields. However, this is never brought up again in the series.
+- The shot of P2C-257 is a reuse of the planet Terella from the episode "Need".
+- According to the audio commentary, the glass on the X-301 had to be removed to avoid reflections and CGI glass had to be added back in post production.
+- The Great and Powerful Oz is one of Stargate SG-1's many references to The Wizard of Oz. According to producer Brad Wright, Robert C. Cooper wrote an Oz reference in an early script, and especially with Richard Dean Anderson's tendency to ad-lib, it grew from there.
+- There is an allusion to Star Trek: Dr. Daniel Jackson says to Jacob Carter: "We were hoping you could beam them out." to which Jacob replies, "What, who am I? Scotty?"
+- O'Neill's line "Cheyenne, we have a problem" is a reference to . The general structure of the episode, and the celebration at the SGC at the end, also reference the 1995 film.
+- When Major Samantha Carter tells Jacob Carter to "Punch it" before jumping to hyperspace, this is a reference to Star Wars in which Han Solo tells his Wookiee co-pilot to "Punch It" before jumping to hyperspace. She also says the same line to Teal'c in "The Serpent's Lair".
+- According to the audio commentary, the shot of the X-301 exiting the atmosphere was inspired by the film The Right Stuff.
+- This is the only episode of Stargate SG-1 written by Michael Cassutt.
+- Steven Williams (Lt. General Maurice Vidrine) previously played Capt. Adam Fulleron alongside Peter DeLuise on and Mr. X in The X-Files.
+- According to United States Air Force regulations, Lt. General Maurice Vidrine's mustache would not be allowed. To e within regulation, it would have to end at the corner of his mouth.
+- After Jacob takes Carter and Jackson aboard his ship, it is unclear how they were able to get a message back to Stargate Command to give an update besides using the Stargate. However, it would be extremely dangerous at that point to dial the gate in order to radio the SGC. Note that even if a MALP was next to the stargate, MALPs are not capable of operating a Dial Home Device. Alternatively, the use of any long-range Goa'uld communication device would necessitate the SGC having a compatible receiver device, which has not been established to be available.
+- Teal'c remarks that the X-301 Interceptor will take several hundred years to reach Apophis' homeworld as it is traveling at sublight speeds. If the ship is indeed traveling at a slow (in interstellar terms) 1,000,000 mph the trip to even the nearest star ( ) would take about 2,700 years. Also, traveling at 1,000,000 mph, the trip to Jupiter itself would have taken the X-301 over two weeks at the two planets' closest approach (or some 3 weeks at mean distance, about a month at maximum distance). However, the craft only stopped accelerating once its drive shut down some time later than when its
+- When O'Neill and Teal'c are ringed aboard Selmak's Tel'tak, the door between compartments is closed, but in the next shot from the front of the ship, the door is opened. It should be opened the whole time since Jackson didn't close the door behind him.
+- After the unsuccessful burn of the rockets to change the trajectory of the X-301, the reflection of Teal'c in the window faces the same direction as Teal'c himself.
+- The X-301 is stated to have been equipped with AIM-120A AMRAAMs, a missile that by this date had been out of production for nearly a decade. In fact, at this time the AIM-120C AMRAAM was the latest version in use by the USAF, having begun production four years earlier in 1996. It would not make sense for a bleeding edge, human-alien hybrid spacecraft to not utilize the latest weapons technology (especially given their situation at the time). Furthermore, since the AMRAAM is a missile designed purely for atmospheric combat (relying on wings for directional control and being built with non-space
+
+### Study questions
+
+1. SG-1 travels to Chulak in "Tangent". What do they find there, and why does the mission matter?
+2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+3. The synopsis opens: "Teal'c and Colonel Jack O'Neill test a Death Glider they acquired from Apophis in the past." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E13: The Curse
+
+- Season 4, Episode 13
+- First aired 22 September 2000
+- Production code 413
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Andy Mikita
+- Runtime 60 minutes
+- TVMaze rating 8
+
+### Summary
+
+When Daniel Jackson's old archeology professor, Dr. Jordan, dies in a mysterious lab explosion, Daniel must return to visit his old academic stomping grounds.
+
+### Plot
+
+Dr. Daniel Jackson reads in a magazine that his archaeology professor, Dr. David Jordan, has died in a lab explosion. He attends the funeral, where he is reunited with colleagues whom he knew before he began speaking about his 'wild theories' concerning the Egyptian gods. Dr. Steven Rayner is not pleased to see Dr. Jackson because of Dr. Jackson's theories. Dr. Sarah Gardner, with whom Daniel had a relationship before he entered the Stargate Program, is happy to see him.
+
+Gardner shows Jackson the artifacts from the Stewart expedition, which are rumored to be cursed. Sarah realizes a gold amulet is missing. Jackson goes to the storage area of the museum, where he finds an Egyptian burial jar which Dr. Jordan had been forbidden to open by the Egyptian government. Jackson calls Major Samantha Carter to inform her that the canopic jar has Egyptian hieroglyphs and Goa'uld symbols on it. Jackson takes the jar to the SGC. Jackson calls Teal'c, fishing in Minnesota with Colonel Jack O'Neill, for help with a translation from Goa'uld of the line "banished to oblivion."
+
+Jackson explains to Major General George S. Hammond and Carter that the jar is related to the myth of the mother of the Egyptian gods, Isis, who was thrown into the Nile along with Osiris by Setesh. Furthermore, the record of the expedition that found the jars records two jars having been found. Jackson returns to Chicago in search of the other jar. Rayner tells Daniel that the Osiris jar was destroyed in the explosion of the lab and denies knowledge of the missing amulet.
+
+Samantha Carter performs an MRI on the canopic jar of Isis, and finds inside it a Goa'uld symbiote. Dr. Janet Fraiser removes the symbiote from its jar. It is dead, but in perfect condition. The jar was meant to keep the symbiote alive indefinitely, but when the jar's seal was broken, it died.
+
+On Dr. Jordan's computer, Gardner finds an e-mail he received on the night of his death, which reveals that the carbon dating analysis on the missing gold amulet proved it to be about 10,000 years old. Dr. Gardner realizes that Dr. Jackson's theories have been right all along. Gardner also realizes that the results of the test were sent to Dr. Rayner.
+
+escapes using Transportation rings]] Jackson tells Gardner that he believes Dr. Rayner stole the amulet and killed Jordan, the Curator, and the technician who performed analysis on amulet. Jackson returns to the SGC to inform the team that he thinks that Steven Rayner has been possessed by the Goa'uld Osiris, and is in possession of a gold amulet which could be Goa'uld. Carter, Jackson, and Dr. Fraiser head to a temple near Cairo, Egypt to find Rayner.
+
+At the temple, Rayner uses the amulet to remove a Goa'uld hand device from the wall, but he is attacked by Gardner, who is instead revealed to be possessed by the Goa'uld Osiris.
+
+When Sam, Daniel, and Fraiser enter, she attacks them also. She raises a pyramidal spacecraft and escapes via the rings after threatening to one day return.
+
+As Sam, Daniel and Fraiser tend to Rayner, Osiris' ship leaves the pyramids where it was stationed and heads for outer space.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Janet Fraiser
+- Samantha Carter
+- Teal'c
+
+### Planets
+
+- Earth
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Tok'ra
+
+### Technology
+
+- Stargate
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Dr. Janet Fraiser (Teryl Rothery)
+- Dr. Sarah Gardner (Anna-Louise Plowman)
+- Dr. Steven Rayner (Ben Bass)
+- Sgt. Sylvester Siler (Dan Shea)
+- Curator (Lorena Gale)
+- Dr. David Jordan (David Abbott)
+
+### Quotes
+
+> **Gardner:** I've looked for signs of you out on the fringes. There's been no papers, no research projects. It's like you fell off the face of the Earth.
+
+> **Jackson:** Yeah, it is a little like that, isn't it?
+
+> **Rayner:** As I recall, the last time I saw you, you were giving a lecture to an empty room.
+
+> **Jackson:** Well it was full when I started.
+
+> **Carter:** Actually, sir, I have a few projects on the go.
+
+> **Carter:** As strange as it may sound sir, yes.
+
+> **Hammond:** Incommunicado.
+
+> **Hammond:** I stand corrected.
+
+### Trivia
+
+- Sarah Gardner's surname is not stated in this episode (although it is in the script) but is later revealed in "The Fifth Man".
+- Osiris' ship class is never seen again after this episode.
+- Dr. Steven Rayner's line "Maybe the world wasn't ready to hear that the pyramids were built by aliens... or was it men from Atlantis?" is lifted almost word-for-word from Dr. Daniel Jackson's first scene in the Stargate feature film, where the audience at his lecture begins to mock the theory that aliens constructed the Great Pyramids.
+- Jackson also snatches the magazine out of Colonel Jack O'Neill's hands in a similar way his character takes the newspaper out of the hands of a guard in the Stargate movie.
+- The yellow device with which Jackson is seen going over some artifacts is a GPS tracking device. It is later used by Major Samantha Carter as a GPS in Egypt.
+- Osiris asks about the Stargate, but she has never heard a human say the word, and the Goa'uld and the ancient humans only addressed it as a Chappa'ai. It is possible though, that some Goa'uld refer to it as a Stargate, and not Chappa'ai. Indeed, given the Ancient Egyptian in the original film translated as 'Stargate' and the Supergate was referred to as a 'Chappa'ko', it's quite likely that Chappa'ai translates directly as 'Stargate' (Chappa meaning 'Gate' and 'ai' meaning Star). From a real-world perspective, this is probably a script oversight.
+- The Goa'uld symbiote that Dr. Janet Fraiser dissects is actually a prim'ta prop, which would make it far too young to take a host.
+- The exterior scenes in Egypt were filmed at the Richmond Sand Dunes. The scenes at University of Chicago Museum were filmed at the . The scenes at Jonathan J. O'Neill's cabin were shot at the Caretaker's Cottage at Murdo Frazer Park. The funeral scene was shot at .
+- When Sarah is looking in Dr. David Jordan's computer for any tests he may have done on the jars, one of the directories is labeled "Chessmaster 2000" - the first entry of the Chessmaster series, released in 1986.
+- Joseph Mallozzi told fans in an online chat that the last names of Dr. David Jordan, Sheldon Stewart, Sarah Gardner, and Dr. Steven Rayner are all based on characters.
+- The episode's title is a reference to the , a long-held superstition that thieves and archaeologists who disturbed mummies and other Egyptian antiquities be cursed with bad luck, illness, or death.
+- Lorena Gale (Curator) is best known for her role as the priest Elosha on Battlestar Galactica.
+- In the temple scenes, there is a beam of sunlight coming from the ceiling, above the entrance. However, when an overhead shot of the temple is shown, the entire temple is covered with sand and there is no window visible.
+- Nominated Leo for "Best Visual Effects of Dramatic Series" (Michelle Comens, Shannon Gurney, Kent Matheson, Judy D. Shane, Erik Ellefsen, Jason Macza, Rosano Lepri and Bruce Woloshyn)
+
+### Study questions
+
+1. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+2. What is the central problem in "The Curse", and which character's choice decides how it ends?
+3. What does "The Curse" change for the team or the galaxy — what is different afterwards?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E14: The Serpent's Venom
+
+- Season 4, Episode 14
+- First aired 29 September 2000
+- Production code 414
+- Written by Peter DeLuise
+- Directed by Martin Wood
+- Runtime 60 minutes
+- TVMaze rating 7.9
+
+### Summary
+
+While visiting Chulak to gather support for a Jaffa rebellion, Teal'c is captured by the Goa'uld. The rest of SG-1, unaware of his fate, are dispatched by the Tok'ra to thwart a burgeoning alliance between Apophis and Heru-ur.
+
+### Plot
+
+Late at night, on Chulak, Teal'c meets with two Jaffa, Rak'nor, and Ma'kar, to pitch his idea in the possibility of a great rebellion against the false gods, the Goa'uld. All goes well until the end of the meeting, when Rak'nor reveals that the meeting was a trap to capture the Shol'va (traitor).
+
+Selmak/Jacob Carter is at Stargate Command, "on vacation", when a transmission comes through the Stargate from the Tok'ra. They have intercepted a transmission (thanks to Tanith) between Heru'ur and Apophis (currently the two most powerful Goa'uld in the galaxy), who intend to meet. Though Heru'ur is ostensibly allied with the System Lords against Apophis, it seems as though he is attempting to forge a deal with Apophis behind their backs. Such an alliance would prove too much for anyone in the galaxy to oppose, ultimately resulting in the complete domination of Apophis over the entire galaxy. Selmak states that their best bet would be to attempt to sabotage the meeting, causing Heru'ur and Apophis to war against each other, decimating both armies and returning the balance of power to the System Lords, which for the time being would be preferable to one, all-powerful Goa'uld.
+
+Selmak knows that the meeting is to take place in a minefield left behind by the extinct Tobin; a minefield which will actively seek out and destroy any use of weapons by either party. The plan is to reach the minefield before the meeting, and reprogram one of the mines to target Apophis' mothership. If he thinks Heru'ur is behind the attack, Selmak believes he will retreat, then order his armies to attack Heru'ur's planet. The catch comes in the difficulty of reprogramming the mine - the mines apparently change location somewhat randomly, and the Tok'ra have been unable to translate a text which they believe is the manual for how the mines work. Fortunately, with Dr. Daniel Jackson's help, they complete their translation, and Selmak believes that, due to the way the mines operate, it should actually be possible to teleport a mine onboard their vessel, and as long as they move their ship along with the mine, it should be unable to tell the difference between deep space and the inside of their vessel.
+
+Meanwhile, Teal'c is being heavily tortured on Heru'ur's Ha'tak by Terok, a lesser Goa'uld. Both Rak'nor and Terok attempt to convince him that the Goa'uld are gods, telling him that they are only doing it for his own good. Teal'c is steadfast, however, and frustrates even Terok by his constancy.
+
+SG-1 and Selmak arrive in the Tobin system, where the meeting is to take place. They teleport one of the mines aboard, and Selmak maneuvers the ship through the minefield, having to both avoid other mines and keep their mine centered in the ship. At first, they can't even find an access panel on the mine, but they eventually take a chance, and an access panel opens up on the bottom. They begin attempting to reprogram, but they have a close call, and the mine almost touches the inside of their vessel. Suddenly, Apophis' mothership arrives, and they are forced to cloak. At the same time, green lights begin flashing on the control panel, which is apparently a "very bad" thing, so Colonel Jack O'Neill is forced to take the controls so that Selmak can assist in the reprogramming. According to Jackson, the mine is due to explode in five minutes if they cannot enter a certain code.
+
+Heru'ur and Apophis begin the meeting, and Heru'ur offers the alliance as expected. Heru'ur also offers a gift, as a token of his goodwill - to SG-1's horror, that gift is Teal'c. Apophis accepts the offer, the alliance is sealed, and Heru'ur commands Terok to send Teal'c over to Apophis. Terok goes to get Teal'c, and decides to kill him himself, knowing that Apophis can (and will) simply resurrect him with a Sarcophagus. Rak'nor finally breaks down, as he cannot watch someone who has suffered so bravely be killed, and attacks Terok with his own Rod of Anguish.
+
+At the last minute, Major Samantha Carter realizes they are making a mathematical error in the code they are attempting, which solves their problem. They succeed in reprogramming the mine, but when the mine is ringed off the ship, it does nothing. Since they have completed their part of the mission, they decide to attempt a rescue of Teal'c by intercepting him during the ring transport between the motherships, just as he saved them from Sokar. However, they barely miss the teleportation, and since it was necessary to decloak to use the rings, they are discovered. At this moment, the Tok'ra operative aboard Apophis' ship activates the beacon which will attract the mine to Apophis' ship.
+
+However, it was not Teal'c who was transported to Apophis' ship, but Terok, still unconscious from the use of the torture device. Apophis is convinced that Heru'ur is mocking him, and then the mine impacts Apophis' ship. Apophis uncloaks at least ten other motherships (the Goa'uld have never before managed to cloak a mothership), and makes short work of Heru'ur's mothership. However, the mines activate, and begin attacking Apophis' remaining motherships. Selmak's Tel'tak's sensors pick up a Death Glider which apparently managed to escape Heru'ur's ship before it exploded. They assume it may be Heru'ur himself, and give chase, sending a transmission asking which god the pilot worships. The pilot responds with a Tok'ra passphrase, and Jacob Carter reveals his identity to the pilot. The pilot is Rak'nor, who has Teal'c aboard, alive, though very weak.
+
+Though Teal'c has been rescued, the mission is a failure, because Heru'ur is dead, and Apophis is alive and will surely absorb the remnants of Heru'ur's fleet, making himself the most powerful Goa'uld in the galaxy by far.
+
+### Characters
+
+- Apophis
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Jacob Carter
+- Samantha Carter
+- Teal'c
+
+### Planets
+
+- Chulak
+- Earth
+- Netu
+- P3X-888
+- Tichenor
+- Tobin
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Tok'ra
+
+### Technology
+
+- Iris
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Gen. Jacob Carter (Carmen Argenziano)
+- Apophis (Peter Williams)
+- Rak'nor (Obi Ndefo)
+- Heru'ur (Douglas Arthurs)
+- Terok (Paul Koslo)
+- SMSgt. Russell Benson (Daniel Bacon)
+- Red Guard (Wren Robertz)
+- Red Guard (Nicholas Harrison)
+- Heru'ur's Jaffa (Chris Duggan)
+- Ma'kar (Art Kitching)
+- Jaffa Boy (Kyle Hogg)
+- Sgt. Sylvester Siler (Dan Shea)
+- Major Wood (Martin Wood)
+- Apophis' concubine (Carla Boudreau)
+
+### Quotes
+
+> **Jacob:** I was gonna tell you, Jack.
+
+> **Hammond:** Sounds very risky.
+
+> **Jacob:** Obviously I'll need Dr. Jackson and there may be some complicated mathematical calculations to be done so Sam would be a big help, too. (Brief pause - O'Neill clears his throat) Of course, Colonel O'Neill is always lots of fun to have around.
+
+> (The elevator doors open, and Jackson is seen crouching down on the floor of the hallway, stuffing two very large backpacks completely full of books)
+
+> **Jackson:** I could use a hand, here.
+
+> **Jackson:** You wanna try to reprogram that mine without the proper translation?
+
+> **Jackson:** Well, I have one, but I just couldn't find Beck's Ancient Phoenecian Symbology on CD at Archaeology.com, so...
+
+> (O'Neill pushes Jackson's glasses back up onto his nose)
+
+### Trivia
+
+- Spoiler: Terok tells Teal'c that Bra'tac was captured and tortured to death. Although Teal'c does not believe him, it was not actually proven to be a lie until Bra'tac's next appearance in "Threshold" over nine months later.
+- Jacob has been vacationing on Earth, probably since rescuing Colonel Jack O'Neill and Teal'c a few weeks ago ("Tangent"). His Tel'tak has sat cloaked on a classified U.S. military airstrip.
+- A Goa'uld Tel'tak can transport an object out through the Transportation rings while cloaked, but cannot receive a matter stream while still in stealth mode or at least can't intercept one. This problem is not present in the Season 9 episode "Beachhead" though in that case the ship was not trying to intercept the matter stream as SG-1 was trying to do here.
+- In this episode one Ha'tak ship is destroyed by Apophis. This is the seventh since Stargate Command's inception. Though as many as eleven could have been destroyed as the ten Apophis brought with him he used as a shield against the mines.
+- This episode marks the final chronological appearance of both Horus and Serpent Guards, although a few dead Serpent Guards are seen aboard Apophis' mothership in "Enemies", and both continue to appear in flashbacks and alternate timelines. Serpent Guards do appear during the Dakara superweapon sequence from "Reckoning, Part 2", but this is stock footage from "Family". Horus guards also appear in "Moebius, Part 1" when SG-1 initially travel back to Ancient Egypt.
+- This episode marks the death of Heru'ur, the fifth powerful Goa'uld to be killed since the beginning of the series; this time by Apophis and not by SG-1, though they indirectly cause his death. The previous were Ra, Hathor, Setesh and Sokar.
+- Jacob Carter tells Rak'nor that they will meet on the third moon of Tichenor. This planet is named for James Tichenor, who works in various roles on Stargate SG-1, including second unit director, writer and mostly as a visual effects producer (also on Stargate: Atlantis).
+- In the beginning scenes of this episode, some of the musical score from the episode "Window of Opportunity" is used.
+- The opening shot of Chulak is a reuse from "Children of the Gods" with some added tents.
+- According to the audio commentary, the script for this episode was much larger in scale initially but had to be cut back for budget reasons.
+- Carla Boudreau (Apophis' concubine) previously played Oma Desala in the Stargate SG-1 episode "Maternal Instinct".
+- On the DVDs of this episode, there is an SFX error at the 37:07 mark. For the two seconds just as the Tel'tak cuts into the matter stream of the transportation rings, you can clearly see undetailed 3d models of Heru'ur's Ha'tak and the Tel'tak, before it renders. As if the sequence had not been processed beyond its animatic for those 48 frames.
+- Right after Jacob says "Don't touch it anywhere but inside the opening!", Dr. Daniel Jackson can be seen touching the outside of the mine with his notebook as he slides underneath it (around 23:50). He might have gotten away with it, though, since the book only touches the same part that Major Samantha Carter previously touched to open the mine.
+- In the episode "Tangent", Jacob states he had to uncloak the ship in order to transport Carter and Jackson on board. In this episode however, Jacob deploys the Tobin mine from the same ship, while cloaked.
+
+### Study questions
+
+1. SG-1 travels to Tobin in "The Serpent's Venom". What do they find there, and why does the mission matter?
+2. This episode forms part of Jaffa Rebellion. What leads into it, and what has changed by the end?
+3. The synopsis opens: "SG-1 and Selmak receive solid intel that Apophis and Heru'ur are forming an alliance to rule the galaxy." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E15: Chain Reaction
+
+- Season 4, Episode 15
+- First aired 5 January 2001
+- Production code 415
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Martin Wood
+- Runtime 60 minutes
+- TVMaze rating 8.2
+
+### Summary
+
+When General Hammond announces he is stepping down as head of the SGC, O'Neill suspects that there is more to his decision than he is letting on.
+
+### Plot
+
+On an alien planet, SG-1 is ambushed by the Goa'uld. Major Samantha Carter manages to dial out and transmit the SG-1 IDC back to Stargate Command. On the other end, the SGC receives their radio call and Colonel Jack O'Neill's explanation of the situation. Major General George S. Hammond, in violation of procedure, orders the Iris to be opened. Goa'uld energy blasts start coming through the Stargate, hitting the insides of the gate room. SG-1 makes it through just in time before General Hammond closes the iris.
+
+In the debrief afterwards, O'Neill thanks Hammond for opening the iris. Hammond gravely responds that had he followed procedure, they would all be dead. He then announces to the SG-1 team that he has decided to retire. O'Neill doesn't believe him and later tries to talk him out of it as Hammond is leaving his office. Afterwards, he exchanges personal words of farewell with each of the SG-1 members, including Teal'c: "On Chulak, when a great warrior retires from the field of battle, it is customary to sing a song of lament. --- Fortunately, we are not on Chulak."
+
+The SGC is put under the command of Major General Henry Bauer, who quickly turns the SGC on its head. He divides up SG-1, putting Teal'c in SG-3, the marine combat team, Dr. Daniel Jackson behind a desk, and Carter to oversee the development of a new Naquadah-enhanced bomb. O'Neill, after complaining, is asked to take a vacation and rethink his insubordination.
+
+O'Neill, predictably, goes to see Hammond, who insists it will just take time to get used to the new CO. But after much coaxing from O'Neill, Hammond reveals that he was forced to retire by the NID, who threatened him by picking up his granddaughters for a ride and then return them unharmed from school one day.
+
+Meanwhile, at the SGC, Teal'c and SG-3 go to a Goa'uld-held world on P3S-452 to gather more refined naquadah for the "Doomsday device" that Carter is now working on. They return with Lt. Morrison wounded, and Major Wade dead, but a sufficient amount of naquadah. Bauer doesn't care about the casualties, and is content that the naquadah was retrieved.
+
+O'Neill then goes to see ex-Colonel Harold Maybourne, behind bars where O'Neill had put him in "Watergate". He gets him out of jail, and Maybourne takes O'Neill to his apartment, currently purchased off the books, where they would hopefully be able to procure information from Maybourne's computer to blackmail the NID with. But Maybourne's access codes have been removed, and several minutes later, a black-ops team with mini-uzis and MP5K submachine guns bursts in. O'Neill and Maybourne barely manage to escape through a hidden door.
+
+Carter finds out that the test planet for the naquadah bomb has life on it, and protests, to no avail. The bomb is sent by MALP to the planet, with a secondary observation MALP following. Daniel bursts into the gate room, warning Bauer that the planet contains naquadah in the soil, which will amplify the effects of the explosion. Carter realizes that this is why the planet was chosen in the first place; many Goa'uld strongholds are laced with naquadah, and utilizing this fact may be to their advantage. However, in this case it may create an explosion that would consume the whole planet. Bauer insists that if this happens, the Stargate will be destroyed and Earth will feel no effects from the bomb.
+
+O'Neill and Maybourne now have to blackmail someone high in the NID in order to get what they want. They go to Senator Robert Kinsey's house, the politician who almost had the SGC shut down. Getting him to lead them up to his office, O'Neill holds him at gunpoint while Maybourne accesses his computer.
+
+At the SGC, the bomb is set off. Exactly as Carter expected, the bomb starts a chain reaction, and the explosion destroys the observation MALP. The planet is destroyed, but the Stargate is not: the energy from the explosion provides it power, keeping the wormhole active, and transmitting deadly radiation through the Stargate back to the SGC. Carter orders the iris closed, but it will not hold forever. Carter urges the now in-over-his-head Bauer to order the evacuation of the base.
+
+At a security station on Level 16, Teal'c, Daniel, Carter, and Bauer monitor the gate room. Carter explains there's still a chance that the wormhole will collapse after the theoretical 38-minute limit. Otherwise, the radiation will melt through the iris, and even if they were to engage the self-destruct, the Stargate would most likely survive, and with the planet on the other side turned into a ball of plasma able to power the gate for months, even its burial under a mountain wouldn't stop the radiation.
+
+In Senator Kinsey's house, Maybourne has succeeded in accessing the NID sites. Over threats and curses from Kinsey, O'Neill figures out that the password must be "Oscar", the name of Kinsey's dog. They get information that link Kinsey to numerous illegal NID actions, including Maybourne's Area 51 operation, the Russian operation from "Watergate", and the blackmailing of Hammond. O'Neill delivers his offer: re-instate Hammond, or he'll give the information to the press. Unfortunately, Mrs. Kinsey has meanwhile called the NID, who have just rolled up to the front door. While they don't dare come in with Kinsey's party guests downstairs, O'Neill and Maybourne have no way out.
+
+There is a tense minute at the SGC when the 38-minute window comes and goes. Bauer declares for there to be no point in remaining, and starts to head towards the surface. The team follows him, but Teal'c turns and stays one more minute. At 38 minutes and 34.12 seconds, the gate deactivates.
+
+When Senator Kinsey exits the house with O'Neill and Maybourne accompanying, NID personnel are prevented from moving to apprehend the pair by the press, whom O'Neill called to create a diversion. The press pester Kinsey about his presidential ambitions, and Kinsey launches into his usual politicking while O'Neill and Maybourne get away.
+
+Later, back at the SGC, Hammond has been re-instated. He thanks O'Neill for what he's done and asks how he can ever repay him. Suddenly, there's a phone call for O'Neill from Maybourne; Maybourne emailed himself a copy of the incriminating evidence, and used it to get himself transferred to a prison with reduced security, from which he escaped. He is currently on a tropical island. O'Neill hangs up the phone and tells Hammond that one day, he would like the General to "buy back my soul".
+
+Meanwhile, on the unnamed tropical island, Maybourne is busy having a good time and is even seen dancing with an unknown woman.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Harry Maybourne
+- Jack O'Neill
+- Robert Kinsey
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Chulak
+- Earth
+- P3S-452
+
+### Races
+
+- Goa'uld
+- Jaffa
+
+### Technology
+
+- Iris
+- Stargate
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Robert Kinsey (Ronny Cox)
+- Col. Harry Maybourne (Tom McBeath)
+- Major Gen. Henry Bauer (Lawrence Dane)
+- Sgt. Sylvester Siler (Dan Shea)
+- Mrs. Kinsey (Patti Allan)
+- Reporter (Mark Pawson)
+- Aide (Jacquie Janzen)
+- Maid (Gina Stockdale)
+- Reporter (Norma Wick)
+- MSgt. Connor (Peter Kufluk)
+- Major Wood (Martin Wood)
+- Kinsey's Bodyguard (Dan Rizzuto)
+- SG Officer (Joe Blair)
+
+### Quotes
+
+> **Bauer:** Colonel!
+
+> (Entering Maybourne's empty apartment)
+
+> (At Senator Kinsey's house)
+
+> **Kinsey:** And aren't you supposed to be in a federal prison, Colonel?
+
+> **Maybourne:** Colonel O'Neill graciously asked the president to help me dig up some information about my former associates.
+
+> **Kinsey:** (scoff) And you trust this man?
+
+> **Kinsey:** Oh. And what are you going to do?
+
+> **Maybourne:** Jack... what are you doing?
+
+### Trivia
+
+- Spoiler: The evidence Colonel Jack O'Neill and Colonel Harold Maybourne collected against Kinsey is later seen in "Inauguration" and "Lost City, Part 2".
+- This episode marks the only appearance of Tessa and Kayla, Major General George S. Hammond's oft-mentioned granddaughters, on the series.
+- Towards the end of the episode both O'Neill and Hammond are wearing radiation dosimeters to measure their potential exposure.
+- According to the DVD commentary, Senator Robert Kinsey's dog Oscar actually belongs to Richard Dean Anderson.
+- The original ending to this episode saw Maybourne walking free and O'Neill looking the other way. The producers decided not to go forward with this idea as it would be too out of character for O'Neill.
+- The house used for the Kinsey Residence is reused for George S. Hammond's house. The scenes on the beach were shot at Sunset Beach Park. The scenes at Harold Maybourne's safehouse were shot at Kensington Place.
+- According to the DVD commentaries, there are many references to the movie The Silence of the Lambs. As Lecter does with Clarice in the movie, Colonel Harold Maybourne refers to quid pro quo, should Colonel Jack O'Neill really want to get help from him. Another reference is the final telephone conversation between O'Neill and Maybourne, the latter calling from an exotic place, just as Lecter called Clarice Starling at the end of The Silence of the Lambs.
+- O'Neill: Afternoon, ma'am. I'm Mr. Starsky, this is... Hutch. Starsky and Hutch (1975-79) was an American television show that aired on the ABC network. The show featured two Californian policemen, Detective David Starsky (Paul Michael Glaser) and Ken 'Hutch' Hutchinson (David Soul), involved in gritty, often violent, plotlines.
+- Lawrence Dane, who portrayed Major General Henry Bauer in this episode, auditioned for the role of Major General George S. Hammond when the series was being cast.
+- Jacquie Janzen (Aide) previously played Nurse in the Stargate SG-1 episode "Crystal Skull".
+- Joe Blair (SG Officer) previously played Jaffa in the Stargate SG-1 episode "There But for the Grace of God" and Bedrosian Soldier 6 in the episode "New Ground".
+- Mike Cook (NID Operative) previously played Bedrosian Soldier 5 in the Stargate SG-1 episode "New Ground".
+
+### Study questions
+
+1. SG-1 travels to Chulak in "Chain Reaction". What do they find there, and why does the mission matter?
+2. This episode forms part of Rogue NID investigation. What leads into it, and what has changed by the end?
+3. What is the central problem in "Chain Reaction", and which character's choice decides how it ends?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E16: 2010
+
+- Season 4, Episode 16
+- First aired 12 January 2001
+- Production code 416
+- Written by Brad Wright
+- Directed by Andy Mikita
+- Runtime 60 minutes
+- TVMaze rating 8.3
+
+### Summary
+
+Nine years in the future, the Goa'uld have been defeated thanks to an alliance with an advanced alien race. However, Carter finds out that most of the human race has secretly been rendered sterile by Earth's new allies.
+
+### Plot
+
+The episode begins with Samantha Carter breakfasting with her husband Joseph Faxon as they discuss their fertility problems. They also mention the Aschen, an advanced civilization who possess a very high grade of medical and other technology.
+
+It turns out that the year is 2010, a 10-year jump into the future from the previous episode. Earth has transformed into a seeming paradise of long life and perfect health thanks to an alliance with the Aschen Confederation. It is the 10-year anniversary of SG-1's first encountering the Aschen, and there is going to be a ceremony commemorating the event. The Stargate now serves as a public gateway to other worlds and stands in the J.R. Reed Space Terminal. With the help of the Aschen, the Goa'uld have been defeated; the President of the United States is SG-1 nemesis Robert Kinsey. During the ten year anniversary ceremonies, the former SG-1 members are all present—minus Jack O'Neill. It also turns out that Major General George S. Hammond is dead.
+
+At this point in time, Sam and her husband, Ambassador Joseph Faxon, are trying to get pregnant, but so far no luck. Their doctor, an Aschen, says there's nothing wrong with either of them and that they should just keep trying. When she tells Dr. Janet Fraiser, Janet asks Sam to come by her office for an examination. Janet mentions that she is bored, given the near absence of disease thanks to Aschen medical technology. Sam agrees to be examined by her, and Janet makes a shocking discovery: Sam has been sterilized. She'll never be able to have children. Sam is devastated, not only because she can't have children, but because her Aschen doctor lied to her by telling her there was nothing wrong with her. Both wonder if this problem has occurred anywhere else in the world. They use the Aschen computer at Sam's lab to do a search, under the guise of running simulations of the collapse of Jupiter into a star.
+
+Sam and Janet soon discover a dark secret: Aschen medical treatments have made 91% of humans infertile, allowing them to bloodlessly take over the Earth through a long-term invasion. They appear to have killed General Hammond when he became suspicious.
+
+The former members of Stargate Command and SG-1 realize that it will be impossible to defeat the Aschen, so their best hope of victory lies in preventing Earth from ever meeting the Aschen. Using the advanced sensors the Aschen have, they can pinpoint when a massive solar flare will happen, allowing them to repeat the same form of time travel they used previously to travel to and from 1969. They plan to send a warning to the past, using the centrally located, very public and heavily defended, Aschen-controlled Stargate. Sam visits retired O'Neill for his help. But as he never trusted the Aschen, and is bitter that his word was ignored, he refuses.
+
+They need to obtain a GDO in order to cause Stargate Command to open the Iris. So Sam and Daniel visit the former SGC, which is now turned into a museum, and meet O'Neill. But they find the one on display was a replica; Walter, now working there as the Operations Tech Advisor, explains the only remaining GDO is in the Oval Office, on President Kinsey's desk. Sam has to ask her husband, who is an ambassador to the Aschen, to steal it for them by swapping it out with the museum replica while meeting with Kinsey. In the course of this, Sam discovers that he knew about the Aschen plan to decrease human fertility to stop overpopulation, though they had told him they would only make 1/3 of the population infertile.
+
+Within Aschen's computer room they now have the time of next solar flare and Joe has successfully brought the GDO from Kinsey. But in exchange he makes O'Neill promise that Carter be kept out of the final assault on the Stargate.
+
+]] To get control of the Stargate, they enlist the help of Teal'c and another Jaffa. They are able to break through the strong defense measures surrounding the Stargate and dial the gate. However, as the former SG-1 members try to get to Jack, to send his hand-written note through the gate, they are killed one by one, with each getting a bit closer. After the deaths of Teal'c, Jack, and Dr. Daniel Jackson, Sam breaks away from her husband and rushes to the Stargate. Her husband starts yelling that they shut off the security system because he is the ambassador, but his demands are ignored. She grabs the note from O'Neill's hand and begins to run towards the gate. As she is cut down by the lasers, she just barely manages to throw the note, stained with his blood, through the gate. Janet is the only survivor, as she had traveled to Chulak to set things up with Teal'c before the attack began.
+
+Back in 2000, Stargate Command receives an incoming transmission, accompanied by an SG-1 IDC, and through the gate comes a small, crumpled paper note. Written on it, in Colonel Jack O'Neill's handwriting (and unknowingly to them as of then, spots of his blood), is a simple message: "UNDER NO CIRCUMSTANCES GO TO P4C-970. COLONEL JACK O'NEILL". Not wanting to take any chances, General Hammond orders P4C-970 be locked out of the dialing computer immediately to prevent the planet from ever being contacted.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Janet Fraiser
+- Robert Kinsey
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Aschen Prime
+- Chulak
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Tok'ra
+- Tollan
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Iris
+- Stargate
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Janet Fraiser (Teryl Rothery)
+- Robert Kinsey (Ronny Cox)
+- Ambassador Joseph Faxon (Christopher Cousins)
+- Mollem (Dion Luther)
+- Kid (Bryce Hodgson)
+- Dialer (David Neale)
+- Guide (Linnea Johnson)
+- Waitress (Liza Huget)
+- Space Terminal Guard (Jon Kralt)
+
+### Quotes
+
+> **Carter:** I'm fine, right?
+
+> **Fraiser:** Sam, I don't know how the Aschen doctor could have missed it, and frankly I don't think he possibly could have.
+
+> **Carter:** What?
+
+> **Fraiser:** You can't have children.
+
+> **Waitress:** Will there be anything else?
+
+> **Jackson:** Apparently not...
+
+> **Carter:** I'm asking you to put that behind us...
+
+> **Tour guide:** All righty everyone, everyone please step all the way out. We've arrived at Level 28. Can anyone guess at what special room is on this floor?
+
+### Trivia
+
+- Spoiler: The story of this episode is followed up in the Season Five episode "2001", in which Stargate Command makes contact with the Aschen, through encountering them on a different planet.
+- This episode is one of four to feature Teal'c without his golden Apophis tattoo. The other episodes are "The Gamekeeper" , "The Changeling", and "Threshold".
+- Colonel Jack O'Neill's reference to the lack of fish in his pond is also featured in "The Curse", "Threads", "Moebius, Part 2" and "200".
+- In the Embarkation room at the Stargate Command museum, curiously, a banner is displayed which bears the logo of the Bedrosian forces from "New Ground".
+- It is said in the episode that Major General George S. Hammond died of a heart attack in 2004. The actor, Don S. Davis, would later die in 2008 of the same cause.
+- O'Neill says to Samantha Carter, "I'm retired Carter, lose the 'sir'." This mirrors "Children of the Gods" in which O'Neill told Major Charles Kawalsky, "I'm retired Kawalsky, lose the salute."
+- This is the first episode where Senator Robert Kinsey becomes President of the United States in an alternate timeline. The second is "Moebius, Part 1" and "Moebius, Part 2".
+- The scenes at the J.R. Reed Space Terminal were filmed at the . It was previously used for the planet Svoriin in "Bane".
+- In the scene featuring O'Neill and Carter outside the former's cabin, Carter's mouth does not always line up with what she's saying. According to the audio commentary the director or producers changed the way "Aschen" was going to be pronounced after this scene was filmed and had to redub it in post production. Though the actress seems to be putting the emphasis on the first syllable, the audio dubbing places it on the second syllable.
+- The title of this episode is a homage to Arthur C. Clarke's novel . The "Jupiter ignition project" is also an homage as Jupiter is converted into a second sun at the end of the novel. Coincidentally, Arthur C. Clarke's Space Odyssey series used the term "StarGate" to refer to one of its major plot devices, the monolith. This episode is also the first part of a short story arc continued in the episode "2001", the title of which is a homage to Clarke's novel 2001: A Space Odyssey.
+- This episode establishes MSgt. Harriman's first name as Walter, due to an ad lib of Richard Dean Anderson's. The name is a reference to from the series .
+- In the tour scene a tourist has his picture taken in front of the replica Stargate while doing the Vulcan salute from Star Trek.
+- O'Neill mentions wanting to tell their past selves about the Super Bowl, World Series, and Grey Cup for 2004. Super Bowl XXXVIII was Carolina Panthers 29 vs New England Patriots 32. 2004 World Series Boston Red Sox 4 games to none against the St. Louis Cardinals. 92nd Grey Cup Toronto Argonauts 27 vs BC Lions 19.
+- Jon Kralt (Space Terminal Guard) previously played SG-X Soldier in the Stargate SG-1 episode "Rules of Engagement".
+- Giorgio Miyashita (Asian Guy in Red Shirt) previously played Goa'uld in Male host in the Stargate SG-1 episode "Children of the Gods".
+- The events of this episode begin on July 27, 2010, which is erroneously indicated to be a Thursday on Joseph Faxon's newspaper. In actuality, it was a Tuesday.
+- O'Neill talks about the peace of not having to save the world and having a pond with no pesky fish. Looking closely at the end of the scene, a carp can be seen swimming in the pond at the surface gulping air. However, the comment was most likely meant to be sarcastic, as most of his comments are.
+- In the episode "1969" the use of a solar flare for time travel requires precise timing, and a miscalculation of "a few seconds" can result in missing the target time frame by decades. However, in this episode the issue isn't even brought up, and there's no possibility of having planned the exact moment the note gets sent through the wormhole. Given the critical nature of the mission, it's inconceivable that Carter would have failed to take this into account.
+- At Stargate Command, Carter dismisses the idea of sending a radio message, as the Stargate terminal has an EM dampening field that would block radio signals. However, GDOs work with radio signals as well, and thus shouldn't work either.
+- Carter considers that sending the message back in time would erase their current reality and change the course of history. In the episode "1969", the implicit time travel theory is rather that the past cannot be changed (causal loop).
+- When Carter visits O'Neill, a crewmember can be seen walking behind the truck in the driveway as she knocks on the door.
+
+### Study questions
+
+1. What is the central problem in "2010", and which character's choice decides how it ends?
+2. What does "2010" change for the team or the galaxy — what is different afterwards?
+3. Which moment in "2010" best shows what this series is about, and why?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E17: Absolute Power
+
+- Season 4, Episode 17
+- First aired 19 January 2001
+- Production code 417
+- Written by Robert C. Cooper
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.4
+
+### Summary
+
+Daniel recovers Apophis's son, the Harcesis. He has the memories of all the Goa'uld, which the SGC wants to obtain so that they can defeat their enemies. Daniel is given all the knowledge, but soon begins to use it in a tyrannical fashion.
+
+### Plot
+
+SG-1 arrive on Abydos after Kasuf has asked for their help in investigating a strange incident; a wind blew out of an active Stargate with a mysterious voice calling Sha're's name. Kasuf leads them to the place where the voice was heard. Major Samantha Carter's instruments report a buildup of static electricity as Daniel hears a voice call his name. A wind swirls into a tornado. Dr. Daniel Jackson identifies himself and the vortex dissipates, leaving a young boy who says he is Shifu, the Harcesis. Being a Harcesis, Shifu has the genetic memory of all previous Goa'uld that came before his parents, Apophis and Amaunet. He says that Oma Desala, on Kheb, taught him how to suppress this knowledge. The boy is unnaturally old considering he was last seen as a newborn only a year ago (see "Maternal Instinct").
+
+SG-1 takes Shifu to Stargate Command where Dr. Janet Fraiser discovers traces of nanites (the same as those from the episode "Brief Candle") in his system, which explain his accelerated growth, but they are inactive. Since the treaty between the Tau'ri and the Tok'ra states that they must share all potential sources of information related to the Goa'uld, the Tok'ra are told of Shifu. The Tok’ra communicate plans to use a Memory recall device in order to access his memories. In the meantime, Dr. Jackson talks to Shifu about Sha're and how she passed a message to him through the ribbon device (see "Forever in a Day"). Jackson quickly inquires about his Goa'uld memories. Shifu, quoting Oma, says the evil in his mind is too strong to resist so, “the only way to win is to deny it battle.” Daniel, knowing the importance of the knowledge, asks him to remember. Shifu simply touches Daniel, who collapses.
+
+probes Daniel's mind to "teach" him that his sub-conscious is too powerful.]] Jackson awakens with the Goa'uld knowledge in his head and begins to spout plans for a satellite, capable of detecting Goa'uld vessels thousands of light years away as well as easily destroying them, the perfect basis for an anti-Goa'uld defense system. Even Carter is unable to completely understand the device. Jackson demands the Tok'ra not be involved as any spy in their ranks would alert the Goa'uld before the project could come to fruition. In addition, only a network of these satellites orbiting Earth will create an effective shield. Thankfully, Shifu, having imparted this useful knowledge, does not have to remember anything.
+
+Later, in a full briefing with Major Paul Davis from the Pentagon, Daniel explains that the entire SGC must focus its resources into raw Naquadah retrieval. Jackson insists that the Russians be kept in the dark, even though this violates a treaty, and the project be completed in only a year, effectively doubling the cost to $160 billion, according to Davis. Labor will be strategically divided to maintain security. Daniel then supplies Major Davis with a list of "personal requirements". Colonel Jack O'Neill goes to talk to Jackson after the meeting. O'Neill has been put in charge of the retrieval operations, it was either that or retire again. Jackson has sent Teal'c off-world somewhere on a mission he refuses to discuss.
+
+A while later, Apophis is brought before a Goa'uld System Lord with Apophis begging for mercy. The being in question does not respond and instead begins torturing Apophis with a hand device before revealing that the Goa'uld System Lord in question is none than Daniel himself.
+
+One year later, Jackson wakes in a large house, apparently his, with Shifu also living there. Carter, no longer with the project, forces her way in to confront Jackson, claiming to know his "plan." She accusingly claims the "strategic division of labor" was an effort to keep anyone from catching on to the big picture: world take-over. Jackson has her jailed, brushing off her statements as "insanity." O'Neill visits Carter where they talk about Jackson, and an incident involving Teal'c that Daniel allegedly caused. The two remain unaware that Daniel is secretly watching them.
+
+O'Neill decides to speak with Jackson, who has been watching Carter and O'Neill. He arrives at Jackson's compound the day of the launch.
+
+Inviting O’Neill to watch the launch, they ring to an underground control room from a concealed set of Transportation rings. O’Neill jokes about Carter's rantings about Jackson. The launch goes perfectly, dispersing 288 AG-3 (anti-Goa’uld) satellites into orbit. With a Goa'uld defense in place, the President of the United States plans to reveal the Stargate's existence to the public.
+
+in orbit]] However, the launch brings about an international crisis with Russia and China, who put their forces on high alert over these new "communications satellites." As the Russians prepare to destroy an AG-3, Jackson advises the Chairman of the Joint Chiefs of Staff (General Maurice Vidrine, promoted from Lt. General in "Tangent") to make a demonstration by taking out a Russian satellite with the AG-3 system, which only succeeds in infuriating the Russians into launching more anti-satellite weapons.
+
+In a bold move, Daniel commandeers the AG-3 system, targeting and obliterating Moscow, but not before O'Neill tries to stop the man by pulling a gun and shooting at Daniel. However, the bullets are harmlessly stopped by a Goa'uld personal shield around Daniel.
+
+Daniel awakes in the infirmary at the SGC, and the dreary scenario turns out to be naught but a dream. Fraiser says she has no idea what is wrong with him. The rest of SG-1, Major General George S. Hammond, and the Tok'ra, Aldwin, are discussing what to do with Shifu. Aldwin suggests using a Za'tarc detector to test Shifu's claims about being a Harcesis, as the device doubles as a . Aldwin and Carter begins to question him.
+
+Sam asks what he did to Daniel and Shifu explains through the dream, he was teaching Daniel: "The evil in my subconscious is too strong to resist." Shifu turns to where the newly awakened Daniel is now standing in the doorway, who finishes for Shifu by saying, "The only way to win is to deny it battle."
+
+Daniel assures them that Shifu is Harcesis. Shifu thanks Jackson for telling him about his mother, turns into a glowing energy entity, characteristic of ascended beings, activates, and then disappears through the Stargate.
+
+### Characters
+
+- Apophis
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Janet Fraiser
+- Kasuf
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Abydos
+- Amaunet
+- Earth
+- Kheb
+- Shifu
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Tok'ra
+
+### Technology
+
+- Iris
+- Stargate
+
+### Story arcs
+
+- Daniel Jackson and Ascension
+- The Goa'uld War
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Janet Fraiser (Teryl Rothery)
+- Apophis (Peter Williams)
+- Major Paul Davis (Colin Cunningham)
+- Lt. Gen. Maurice Vidrine (Steven Williams)
+- Kasuf (Erick Avari)
+- Aldwin (William deVry)
+- Shifu (Lane Gates)
+- Assistant (Michelle Harrison)
+- Left Tech (Yee Jee Tso)
+- Amy Jensen (Coleen Christie)
+- Maid (June B. Wilde)
+- Right Tech (Jenn Forgie)
+- Rear Tech (Barbara Fixx)
+- Jackson's house security (Andrew Hedge)
+
+### Quotes
+
+> **Teal’c:** He is born with all the genetic memory of all the Goa’uld who came before him.
+
+> **Hammond:** That must be an awfully big burden for a young child to carry.
+
+> **Teal’c:** That is why all Goa’uld are born evil.
+
+> **Shifu:** Oma teaches, the true nature of a man is decided in the battle between his conscious mind and the desires of his subconscious. Oma teaches, the evil of my subconscious is too strong to resist. The only way to win is to deny the battle.
+
+> **Kasuf:** Yes. It spoke the name of my daughter, may she rest in peace. I'm not the only one who heard it. Many fear it is a sign that the gods are returning.
+
+> **Kasuf:** I said many, not I. But look, it is easy to understand, in the days of Ra, when we returned from a journey a great storm would blow through the desert.
+
+> **Carter:** We're talking about a wind that blew out of an active Stargate.
+
+> **Jackson:** And formed a sandstorm.
+
+### Trivia
+
+- A scene was deleted where Colonel Jack O'Neill discovered that Teal'c was still alive. Dr. Daniel Jackson was harvesting him for blood transfusions so he could use Goa'uld technology. This shows that Jaffa have Naquadah in their blood, and could conceivably use Goa'uld devices like the Kara kesh and Goa'uld healing device. However, since this scene was never broadcast, its canonicity is in question. In "Bloodlines" the Jaffa priest overseeing Rya'c's symbiote ceremony was using what appeared to be a Goa'uld healing device, supporting this theory.
+- This episode marks the final appearance of Kasuf on the series.
+- When Teal'c suggests that Apophis may have used Goa'uld technology to cause Shifu to mature abnormally quickly, Jackson says they know that is possible, referring to the events of "Brief Candle".
+- The exterior scenes on Abydos were filmed at the Richmond Sand Dunes.
+- The title comes from 's axiom that "Power tends to corrupt, and absolute power corrupts absolutely. Great men are almost always bad men."
+- O'Neill: Daniel! Try to keep it in Kansas, huh? O'Neill once again references The Wizard of Oz, a 1939 film adapted from 's children's story, "The Wonderful Wizard of Oz". The main character, Dorothy is swept up by a tornado, and taken away from Kansas.
+- Jackson explains that the name "Shifu" means light. The name is most likely the Chinese word 师傅 (shifu) which actually means "master" and is often used as an honorific title for various skilled workers and martial arts teachers. The Chinese word for light is 光 (guang).
+
+### Study questions
+
+1. SG-1 travels to Abydos in "Absolute Power". What do they find there, and why does the mission matter?
+2. The synopsis opens: "The Harcesis, named Shifu, has been found on Abydos and taken to Earth by SG-1, where they ask him how to defeat the Goa'uld once and for all." What causes this situation, and how is it resolved — or left open?
+3. What is the central problem in "Absolute Power", and which character's choice decides how it ends?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E18: The Light
+
+- Season 4, Episode 18
+- First aired 26 January 2001
+- Production code 418
+- Written by James Phillips
+- Directed by Peter F. Woeste
+- Runtime 60 minutes
+- TVMaze rating 7.3
+
+### Summary
+
+A member of another SG team, returning from an alien planet, commits suicide. The rest of his team begins to go into comas, and Daniel, who also visited the planet, attempts suicide. SG-1 must determine the cause before it is too late.
+
+### Plot
+
+SG-5 along with Dr. Daniel Jackson discovers a deserted Goa'uld palace on P4X-347. One of the rooms in the palace contains a pedestal that generates a huge, cascading light show that mesmerizes everyone.
+
+commits suicide.]] Back on Earth, Major Samantha Carter along with Lt. Dean Barber from SG-5 prepare to leave for the planet, but Barber commits suicide by running into the energy vortex of the unstable wormhole. As a result, the rest of SG-5 and Jackson are recalled from the planet. As usual, Jackson is impatient to return to the planet to continue working on various devices and translations within the palace. As the day progress, Jackson gets more frustrated and decides that he needs to return to P4X-347 to continue work. Colonel Jack O'Neill tells him that they will return the next morning, and Major General George S. Hammond refuses to send him earlier.
+
+The next morning, Daniel fails to report in, and when Jack investigates, he finds Daniel moments away from committing suicide from depression. Jack is able to stop him and later takes him to the SGC infirmary where Dr. Janet Fraiser detects a significantly low level of neural activity that appears to be drug withdrawal. The rest of SG-5 is also displaying similarly low levels of neural activity.
+
+While Jackson is in the infirmary, the rest of SG-1 go to the planet and discover the same room with the light show. The three of them are hypnotized by it, although Carter is not able to detect any other form of radiation. As the team continues to explore the palace, they find a young boy, Loran. He claims that his parents have left, but will return soon. SG-1 takes various environmental samples, along with blood samples from Loran and O'Neill returns to Earth to deliver them to Dr. Fraiser.
+
+Within a short amount of time, O'Neill begins to exhibit similar symptoms as SG-5. Jackson is continuing to deteriorate and the rest of SG-5 has already succumbed to the symptoms and ultimately died from the effects. As Daniel's neural activity continues to drop, Dr. Fraiser has no choice but to send him back to the planet and hope that whatever is in the palace will be able to save him. Once he reaches the planet, Jackson begins to slowly recover.
+
+SG-1, once Jackson recovers; manage to figure out how to shut off the light generating pedestal. Since they have a few hours before the withdrawal symptoms begin, Teal'c, O'Neill, and Carter explore the countryside outside of the palace with Jack and Carter both being the first to display symptoms as they get into an argument over Jack having rank over Carter. On a nearby beach, they find the remains of two humans - most likely Loran's parents. As they begin to feel the effects of withdrawal, they quickly return to the palace where they begin to feel better almost immediately upon their arrival.
+
+Jackson, on the other hand, stayed back to translate has been feeling fine the entire time. They reason that the light itself is not causing the addiction, but rather something else. After examining the pedestal, they learn that it emits radiation without the light. O'Neill confronts Loran; he shows the team the control panel and how to disable the device. Teal'c is able to figure out how to shut down the device slowly, to wean the team off the radiation.
+
+After a few weeks, SG-1 can return home and they tell Loran that he can come with them.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Janet Fraiser
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Chulak
+- Earth
+- Loran's planet
+- P4X-347
+
+### Races
+
+- Goa'uld
+- Jaffa
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Iris
+- Stargate
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Janet Fraiser (Teryl Rothery)
+- Loran (Kristian Ayre)
+- Sgt. Dean Barber (Link Baker)
+
+### Quotes
+
+> **Barber:** Sir?
+
+> **Carter:** What'd you bet on?
+
+> **Barber:** Yes, Sir.
+
+> **Carter:** What sport?
+
+> **Carter:** What sport did you bet on?
+
+> **Carter:** Daniel bet on curling?
+
+> **Carter:** Okay. You don't want to tell me what the bet is, that's fine.
+
+> **Carter:** So sir, are you sure you'd rather take the weekend off than come with me to see this place?
+
+### Trivia
+
+- It is stated in the audio commentary that Loran is about 15 years old. Kristian Ayre the actor who played him was 23 at the time.
+- This episode also marks the first time Teal'c mentions his age; at 101 years old, 47 days from being 102 years old.
+- Along with the previous episode, "Absolute Power", this is the second episode in a row showing Dr. Daniel Jackson as being uncharacteristically impatient and aggressive.
+- When Colonel Jack O'Neill is in the infirmary and says, "All those years of ' '," he is referring to the ad campaign prevalent in the '80s and early '90s as a part of the U.S.-led war on drugs, aiming to discourage kids from doing illegal recreational drugs by offering various ways of saying no.
+- This is the only episode of Stargate SG-1 written by James Phillips.
+- Major General George S. Hammond refers to Barber as "lieutenant" in the Briefing Room, but the end credits list Barber as a "sergeant". The Stargate SG-1: The DVD Collection 28 confirms he is a lieutenant.
+- Before going to the planet, O'Neill says that they will go through the gate in MOPP 2 (Mission Oriented Protective Posture Level 2). When they go through the gate, they are in MOPP 3.
+- When we first see Jackson's apartment building, there is bright sunshine and the building is dry. When O'Neill finds Jackson on the balcony, the ground is wet and the sky is overcast.
+- When Loran is showing Teal'c his toy gun, he first has it in his right hand. In the following cut it is in his left hand before giving it to Teal'c.
+- Won Leo for "Best Production Design of Dramatic Series" (Richard Hudolin, Bridget McGuire, Brentan Harron, Doug McLean, Ivana Vasak, Mark Davidson and Robert Davidson)
+
+### Study questions
+
+1. SG-1 travels to P4X-347 in "The Light". What do they find there, and why does the mission matter?
+2. What is the central problem in "The Light", and which character's choice decides how it ends?
+3. What does "The Light" change for the team or the galaxy — what is different afterwards?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E19: Prodigy
+
+- Season 4, Episode 19
+- First aired 2 February 2001
+- Production code 419
+- Written by Brad Wright, Joseph Mallozzi & Paul Mullie
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 8.2
+
+### Summary
+
+During a visit to the Air Force Academy, Carter makes the acquaintance of Jennifer Hailey, a promising young cadet with great potential, but also a rebellious streak. Carter decides to show her what she can look forward to if she stays the course - by bringing her through the Stargate.
+
+### Plot
+
+While Colonel Jack O'Neill and Teal'c are visiting an off-world research facility on a moon and Dr. Daniel Jackson is on a mission with SG-11, Major Samantha Carter is sent to the Air Force Academy to give a lecture on wormholes. During her stay, Carter meets Cadet Jennifer Hailey, a cocky, insubordinate, brilliant cadet, who even finds a mistake in one of Carter's equations. Carter believes that Hailey would be a great asset to Stargate Command and tries to convince her stay in the academy, although she always gets in trouble and is even threatened with expulsion for breaking an upperclassman's nose.
+
+O'Neill and the scientists stationed at the facility in the meantime begin to butt heads. The scientists are irritated that O'Neill seems paranoid about everything, while O'Neill believes that the scientists are not being careful enough in their research. While exploring the moon, the team discovers an alien lifeform similar to a Will o' the wisp that can fly, pass through solid matter, and act intelligently. Despite O'Neill's protests, the scientists capture one for further study. The scientists believe that it may be an energy based life form and that it would be one of the greatest discoveries for mankind.
+
+Meanwhile, back on Earth, Carter discovers that most of Hailey's negative attitude stems from boredom and frustration with the courses she is taking. Hailey is so brilliant that none of the classes at the academy challenge her. However, Hailey is also angry about being constantly compared to Carter who managed to get a high score in every class she attended and even win a lot of awards during her own time at the Academy.
+
+Carter gets permission to reveal her work and gives her a tour through the SGC with Major General George S. Hammond expressing disapproval, simply because Hailey's file says otherwise. Carter, on the other hand strongly disagrees, stating that if Hailey can get one glimpse of her possible future, then Hailey will graduate at the top of her class and also become an officer worthy of serving under Hammond's command.
+
+Hours later, Sam and Hailey prepare to go off-world with Hailey being left stunned when she sees the Stargate in action for the first time.
+
+They arrive at the same moon as the research facility where O'Neill and Teal'c are located.
+
+At the facility, things are not going well. Two scientists venture out into the forest to find more wisps, but the wisps are apparently aware that one of their numbers had been captured, and the scientists are mercilessly attacked. One scientist, Dr. Bill Thompson, is killed when the wisps pass through him several times and every time they do so burn the person. The other, Dr. Bill Lee, is injured, but manages to run and warn the others. In the fight, a zat shot aimed at wisps also hits a man, and the wisps leave that man alone afterwards; it is guessed that it is due to temporary electrical change in the skin caused by being zatted. The team on the moon is forced to take shelter in the main building. Carter runs an electric current through the aluminum walls of the facility to keep the wisps out, but since it was last serviced by the scientist who was killed, no one else knows how long the power should last, and it could cut out at any minute.
+
+There Carter and Hailey clash about what to do. Carter thinks the wisps are angry at one of their number being imprisoned; Hailey thinks they turned violent as a result of substantial changes in the magnetic field present around the moon, caused by the moon passing over a magnetic pole of the gas giant. If Hailey is right, the creatures should return to being peaceful in a few hours. But if Carter is right, waiting will only make things worse. There isn't enough evidence to decide whose hypothesis might be correct either way, nor is each mutually exclusive.
+
+Finally O'Neill decides to let himself be shot with a Zat'nik'tel, to reproduce the effect that happened to the man zatted, so that for some time he shall be immune to the wisps and can run to the Stargate. Hailey doesn't understand why O'Neill is risking his life since if it turns out she is right, time should solve everything. Carter explains that assuming Carter is right means O'Neill risks his own life; assuming Hailey is right means risking everyone else's. So for O'Neill, the choice is easy. He will have Teal'c zap him, then run to the Stargate and use its energy to create a field large enough to give the others safe passage from the building to the gate.
+
+The plan works, although Teal'c has to use the zat a second time on the wisps to give O'Neill time to complete the protective field. That done, the team run for the gate as the wisps flee into the forest. SG-1, Hailey, and the remaining scientists escape to Earth, and an excited Hailey decides to stay in the Air Force so she can work at the SGC after graduating.
+
+### Characters
+
+- George Hammond
+- Jack O'Neill
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Chulak
+- Earth
+- M4C-862
+
+### Races
+
+- Goa'uld
+- Jaffa
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Stargate
+- Zat'nik'tel (Zat gun)
+
+### Guest cast
+
+- Dr. Bill Lee (Bill Dow)
+- Jennifer Hailey (Elisabeth Rosen)
+- Dr. Duncan Hamilton (Hrothgar Mathews)
+- Gen. Michael Kerrigan (Michael Kopsa)
+- Major Michael Griff (Russell Ferrier)
+- Dr. Bill Thompson (Roger Haskett)
+- Cadet (Ivon R. Bartok)
+- Prof. Monroe (Keith Martin Gordey)
+- Sgt. Walter Harriman (Gary Jones)
+- MSgt. Connor (Peter Kufluk)
+- Gen. Michael Kerrigan (Paul Mullie)
+
+### Trivia
+
+- This episode marks the first appearance of Bill Dow as Dr. Bill Lee on the series; Lee would return as a recurring character throughout the remainder of Stargate SG-1, several episodes of Stargate: Atlantis and Stargate Universe.
+- When Major Samantha Carter is speaking to Cadet Jennifer Hailey her striking an upperclassmen and asks what Hailey was thinking, Hailey answers "Swing High." One of the United States Air Force recruiting slogans around that time was "Aim High."
+- During the DVD commentary for this episode, Joseph Mallozzi and Paul Mullie sing lyrics they made up to the tune of the show's theme.
+- The Air Force Academy scenes were filmed at the Science Center in Vancouver.
+- Hailey: We'll hold them off with those phaser thingies. Phasers are the weaponry used in the various Star Trek series.
+- A photo of writer Paul Mullie can be seen on Brigadier General Michael Kerrigan's desk.
+- This episode marks the appearance of General Michael E. Ryan, the actual at the time, playing himself. This appearance is part of a long running participation by the real American Air Force due to the positive way it was portrayed on the show throughout its run.
+- An actress by the name of Jennifer Halley tried out for the part of "Jennifer Hailey", but didn't successfully win the role. She later appeared in the episode, "The Tomb" as the Russian soldier Lt. Tolinev.
+- Ivon R. Bartok (Cadet Hess) is the assistant to Michael Greenburg and Richard Dean Anderson.
+- Michael Shanks (Dr. Daniel Jackson) does not appear in this episode due to the fact that Shanks was preparing to direct the episode "Double Jeopardy" during the filming of this episode. This is the first episode of the series in which he does not appear. Consequently, it is also the first episode to feature only one character from the original film.
+- Michael Kopsa (Brigadier General Michael Kerrigan) previously played News Anchor in the Stargate SG-1 episode "There But for the Grace of God".
+- Roger Haskett (Bill Thompson) previously played Doctor in the Stargate SG-1 episodes "The Tok'ra, Part 1" and "The Tok'ra, Part 2".
+- Bill Dow (Dr. Bill Lee) is best known for playing Dr. Charles Burks on The X-Files.
+- When the scientists discover the swarm of the alien beings, a can be seen driving by in the background. This can be seen on the DVD at approximately 23:20 (to the viewer's right/scientists' left).
+- When Carter and Hailey travel through the Stargate, Carter enters the gate to Jennifer's left but when they emerge, Carter is instead on Hailey's right.
+- Hailey is supposed to have broken the nose of an upperclassman, leading to her possible expulsion. However, she is shown to be wearing the insignia of a USAFA Cadet 1/c, and is thus a "senior" by civilian terminology. It is possible, as she is an "unranked" 1/c, as judged by her insignia, that she struck a higher ranked cadet. This is also supported by the fact that she appears in Season 5 as a Second Lieutenant. If she had been in a lower class, she would not have been commissioned in time to appear at that rank.
+- After Hailey enters Kerrigan's office, you can notice that there are drawer pulls facing Hailey & Carter. Presumably Kerrigan would sit behind his desk with the desk between himself & the door. The desk is turned backwards & nobody on the set dressing staff noticed.
+- Contrary to Carter's claim, the two hypotheses are not mutually exclusive. The creatures could have become more agitated due to the magnetic position of the moon, then triggered by the capture.
+- When Colonel Jack O'Neill comes to greet Carter and Cadet Hailey at the Stargate, the film crew can be seen in the reflection of his sunglasses.
+
+### Study questions
+
+1. SG-1 travels to M4C-862 in "Prodigy". What do they find there, and why does the mission matter?
+2. This episode forms part of Escape from M4C-862. What leads into it, and what has changed by the end?
+3. The synopsis opens: "Cadet Jennifer Hailey gets Major Samantha Carter's attention after noticing her intelligence, which rivals Carter's." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E20: Entity
+
+- Season 4, Episode 20
+- First aired 9 February 2001
+- Production code 420
+- Written by Peter DeLuise
+- Directed by Allan Lee
+- Runtime 60 minutes
+- TVMaze rating 8.2
+
+### Summary
+
+The SGC is infected by an alien probe that downloads itself into the base computers, accessing sensitive data on the SGC and its personnel.
+
+### Plot
+
+When Stargate Command dials P9C-372 and send a MALP, they discover highly advanced life. Suddenly the MALP seems to start flying, and before the connection is lost, the computers overload. Colonel Jack O'Neill cuts power to the gate manually, but computers are behaving as if controlled by an intelligence. Soon SG-1 realizes an alien life force has taken over the base's computer system. It uses cameras to follow their actions and shuts down the computers if necessary. When Major Samantha Carter wants to reboot the SGC's network, formatting drives and rebooting from the unnetworked backups from the day before, everything seems to be normal again. Only a minute later, a section is detected infested by the program/being, which had stored itself on the drive of a MALP. When SG-1 break their way into the MALP-room, the entity has used the MALP, then other machines and all computers in the room to build a supercomputer. It runs on the battery powering the emergency lights in the room.
+
+Dr. Daniel Jackson argues instead of destroying the machine as O'Neill suggests, they should use the interface it provided (a keyboard and monitor). Carter asks the entity what it wants, and after a reply from the machine, an electric current runs from the keyboard to her fingers. She faints and is brought to the infirmary. Finally, through Carter, the entity is able to communicate its intentions: to destroy the threat Earth poses to its homeworld. SG-1 finds out that when the SGC had sent a MALP to the world, the Earth radio equipment needed to control their robot interfered with the aliens on the world, destroying many of them. Interpreting the action as an attack, the alien entity was sent to infiltrate the SGC's computer system and destroy the facility. While matter can only travel the way a gate was dialed, the entity, like radio waves, could use the radio carrier wave to get into the computer (though when the gate was shut down, it had not had time to complete the total destruction it intended).
+
+Angered with the fact that it uses Carter as host, O'Neill tells the alien that if it stays in Carter's body, the SGC would send wave after wave of MALPs to his planet unless it gave Carter back. In agony, Carter's body breaks free from the restraints it was put in, is trapped in the hall and (picture) emits an energy beam to the mainframe (via the lights and power outlets in the hall). O'Neill zat's Carter's body once but it does nothing. O'Neill is forced to zat her again (which should kill her). Carter falls to the floor. In the medical room Carter is on life support with O'Neill sitting watching over her. Dr. Janet Fraiser comes in and asks if Sam ever told him about her living will (that she doesn't want any extraordinary means) to which he replies, "Yeah, she told me." Dr. Frasier tells O'Neill there is no brain activity of any kind and that "I think it's time to let her go." O'Neill quietly asks Dr. Frasier to "wait a minute, huh?" Back in the MALP room, SG-1 sees "I AM HERE" written again and again on the screen. They realize it might be Carter, and Dr. Fraiser connects Carter's body to the supercomputer. Immediately a power surge enters the body, and the supercomputer shuts down. Carter's consciousness, restrained while the entity was in her body, is now returned to her body, and she is soon conscious again. Hammond orders the planet locked out of the dialing computer.
+
+### Characters
+
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Janet Fraiser
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Earth
+- P9C-372
+
+### Races
+
+- Asgard
+- Goa'uld
+- Jaffa
+- Tok'ra
+
+### Technology
+
+- Iris
+- Stargate
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Janet Fraiser (Teryl Rothery)
+- Sgt. Sylvester Siler (Dan Shea)
+- MSgt. Connor (Peter Kufluk)
+
+### Quotes
+
+> (Immediately after sending the MALP through the gate)
+
+> **Jackson:** No, I'd say anxious.
+
+> **Jackson:** Why?
+
+> **Hammond:** What's it doing?
+
+> **Carter:** Flying, Sir.
+
+> **Jackson:** Apparently that can.
+
+> **Carter:** Sir, very high frequency oscillations are being transmitted on a feedback loop.
+
+> **Jackson:** They may be trying to communicate.
+
+### Trivia
+
+- According to the personnel files the Entity pulls up, Colonel Jack O'Neill's D.O.B. is October 20, 1952, Major Samantha Carter's is December 29, 1968 and Dr. Daniel Jackson's listed as April 1, 1965 but was stated to be July 8 in "Forever in a Day".
+- When the Entity looks up O'Neill's personnel file, the display reads "John O'Neill." Traditionally, "Jack" and "John" are hypocorisms of Jonathan.
+- This is the 2nd time Carter's body is invaded by a being that ends up sacrificing itself and sparing her life. Jolinar of Malkshur did the very same in "In the Line of Duty".
+- This is similar to the Stargate: Atlantis episode "The Intruder" in which a Wraith computer virus takes control of the Daedalus. The events of this episode are also referred to there.
+- This episode is the only one to be shot completely in HD until the Season 8 premiere episode, "New Order, Part 1". Starting with "Nemesis" all episodes were shot completely in 35 mm. Previous episodes were all filmed in 16 mm (except the effect shots).
+- The actions of Carter's mind while in the MALP Storage Room computer are very similar to the actions of the Alien "Entity" known as Jerry in 's . In Sphere, the hostile Alien refers to himself as an "Entity," possibly responsible for the title of the episode. The Alien speaks to the team through the computer systems, at one point posting the message "I AM HERE." on the computers. This is, of course, identical to the message posted by Carter. This is one of many Stargate SG-1 episodes bearing an extreme likeness to novels written by Michael Crichton. Other episodes have resembled , , and very c
+- One of the files it skips by reads " ". Van Cleef was an American actor best known as a star of spaghetti Westerns, holding starring roles in the -directed .
+- This is the only episode of Stargate SG-1 directed by editor Allan Lee.
+- While Jackson and Carter are in the control room explaining what happened to Major General George S. Hammond, the Earth patch on Jackson's left sleeve can be seen switching between shots from being crooked and partially detached from the velcro to being straight and in its proper place.
+- In the Briefing Room when the Entity is reading Jackson's file, at the bottom of the screen, it shows his birthday as being April 1, however in the season 3 episode, "Forever in a Day," he himself establishes that his birthday is July 8.
+- The Entity transferred Carter's mind to its mainframe yet there was nothing to power it as O'Neill had severed the power supply.
+- O'Neill verbally interrupts the entity while it is using the voice emulator which should not be possible. The entity first types out what it wants to say before the emulator starts speaking making it impossible to be 'cut off' in mid sentence.
+- Whilst heading to MALP Storage Room, MSgt. Sylvester Siler's uniform states his name as Dan Shea.
+
+### Study questions
+
+1. What is the central problem in "Entity", and which character's choice decides how it ends?
+2. What does "Entity" change for the team or the galaxy — what is different afterwards?
+3. Which moment in "Entity" best shows what this series is about, and why?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E21: Double Jeopardy
+
+- Season 4, Episode 21
+- First aired 16 February 2001
+- Production code 421
+- Written by Robert C. Cooper
+- Directed by Michael Shanks
+- Runtime 60 minutes
+- TVMaze rating 7.5
+
+### Summary
+
+SG-1 returns to a planet they helped free from Goa'uld enslavement, but its people are not happy to see them. Instead they are angry that the Goa'uld came back when SG-1 told them they wouldn't. Complicating matters, SG-1 doesn't remember their previous visit.
+
+### Plot
+
+On the world Juna, the Stargate activates and SG-1 comes through. However they are soon attacked by Jaffa and the natives of Juna. One of the natives named Darian recognizes them and asks them how they dare to return. SG-1 is captured but Colonel Jack O'Neill escapes. Captain Samantha Carter, Dr. Daniel Jackson, and Teal'c are brought to a pyramid and confronted by Sindar, the First Prime of Cronus. SG-1 is then imprisoned and, in their cell, they discuss what to do next.
+
+In the evening Darian goes home but finds O'Neill waiting for him. O'Neill asks him what has happened on this world. Darian explains that SG-1 helped them free their world from Heru'ur but then Cronus came and enslaved them again. He also tells the Colonel that this time he won't believe them. O'Neill leaves.
+
+The next day Cronus appears and the prisoners are brought before him. O'Neill sneaks in the base, disguised as a warrior of Juna, and has to watch as Cronus orders Darian to kill Daniel with a Staff weapon. Darian is at first reluctant, but obeys when the Jaffa hold their weapons on his people. The shot blasts Daniel's head from his shoulders only to reveal that he is in fact a robot, much to the shock of the Juna and Cronus. Cronus sends the natives of Juna away and commands Carter and Teal'c to tell him what they are. They don't answer, and so are sent to Cronus' Ha'tak to be questioned. Darian goes home and tells his wife what has happened.
+
+At Stargate Command the Gate is activated and they are contacted by Harlan, who they then let in. He tells them that they should help their robot doubles (from "Tin Man") who have started to go on missions and now are missing. Both Major General George S. Hammond and Colonel Jack O'Neill are reluctant about rescuing the doubles. Harlan then shows them the coordinates of the world and they remember having visited it previously. They dial the Gate, send a MALP through and see the robot O'Neill, who has overcome the Gate's Jaffa guards. Shortly thereafter Darian arrives and they explain the situation.
+
+SG-1 (without Dr. Daniel Jackson) then goes through the gate to help.
+
+The two O'Neills get into an argument, which devolves into the beginnings of a wrestling match, but eventually they agree to work together.
+
+On the ship a Goa'uld named Ja'din questions the robot Carter and Teal'c, but they refuse to answer. She then tells Cronus that Teal'c wants to speak with him and he agrees. Teal'c is brought to Cronus but he kills the Jaffa and attacks Cronus. However, before he can kill the System Lord a Jaffa frees his master. The female Goa'uld again questions Carter and she tells her how to reactivate the energy source of the destroyed Daniel. This turns out to be a self-destruct command as well. The "dead" robot explodes, killing the Goa'uld and freeing Carter.
+
+In Darian's home, SG-1 and their remaining doubles make a plan to free the others and kill Cronus. Later a Jaffa brings O'Neill in the pyramid but are ambushed by Darian, SG-1, and the doubles, who kill the Jaffa. The robot O'Neill is critically damaged in the firefight. The team is then beamed on board by the robot Carter. Teal'c helps his double but he is also overwhelmed. Before Cronus can kill him (in the same way as he killed his father Ronac, by crushing his symbiote) he is shot by the robot Teal'c, who then dies, his last words being "For our father".
+
+In another section of the ship, the robot Carter accesses the ship's controls through a powerful forcefield, cutting off all sections, but fatally damaging herself as well.
+
+Darian attempts to help robot O'Neill as best he can, although the double tells him not to bother. Darian knows enough that as a machine, he could be repaired, but robot O'Neill reveals that he is running out of power and any repairs would come too late for him. In the end O'Neill beams down to the pyramid and tells Darian that Cronus is dead. He informs his counterpart that the copies went down in the line of duty, but "the real ones" are OK. Robot O'Neill asks him "Are we still so far from real for you?" and O'Neill agrees that they aren't. He watches as his double finally dies. Afterwards SG-1 secures Cronus' ship for themselves.
+
+### Characters
+
+- George Hammond
+- Jack O'Neill
+- Samantha Carter
+- Teal'c
+
+### Planets
+
+- Altair
+- Earth
+- Juna
+
+### Races
+
+- Asgard
+- Goa'uld
+- Jaffa
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Iris
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Cronus (Ron Halder)
+- Harlan (Jay Brazeau)
+- Darian (Matthew Harrison)
+- Sindar (Bill Croft)
+- Ja'din (Belinda Waymouth)
+- SMSgt. Russell Benson (Daniel Bacon)
+- Jaffa (John DeSantis)
+- Hira (Tracey Hway)
+- Jaffa (Paul Stafford)
+- Juna Warrior (Michael Jonsson)
+- MSgt. Connor (Peter Kufluk)
+- Juna warrior (James Michalopolous)
+
+### Quotes
+
+> **Cronus:** The treaty between the System Lords and the Asgard does not protect you here. I once told you, that if you were ever at my mercy, I would not be kind. (to Teal'c) You will not be fortunate enough to die as quickly as your father did at my hand, Shol'va. Your fate will be much worse. You will all pay for your sins.
+
+> **Benson:** Sir, we're receiving a signal on the IDC frequency, but this is not an authorized SGC code.
+
+> **Carter:** It says "Comtrya."
+
+> **Hammond:** What does it mean?
+
+> **Hammond:** The one who duplicated you?
+
+> **Carter:** I admit he was annoying, but he wasn't a serious threat.
+
+> **Hammond:** Open the iris!
+
+> (Jack gives Carter a look)
+
+### Trivia
+
+- This episode serves as a sequel to the season 1 episode "Tin Man", where the Android SG-1 team first appeared. The artificial Dr. Daniel Jackson wears a bandana covering his hair, as he was created when Jackson (and Shanks) had long hair. He also does not need to wear glasses. Android Colonel Jack O'Neill's hair had much less grey and Android Captain Samantha Carter's haircut is different, showing that they have remained the same since their creation in "Tin Man". Additionally, the team is equipped with H&K MP5A3 submachine guns (their previous standard issue SMG) and Teal'c has an USAS-12 aut
+- The android storyline is continued in the novel Stargate SG-1: Hydra, where a rogue NID operation manages to create further android duplicates of SG-1 in an attempt to further their own goals, culminating in the creation of the 'Theta team', twisted psychopathic and sociopathic versions of the originals- created through the use of the Goa'uld programming taken from Junior- interested in nothing more than their own survival.
+- This episode marks the death of Cronus, the sixth powerful Goa'uld who is killed by SG-1 – although, technically, he is killed by android Teal'c. The previous were Ra, Hathor, Setesh, Sokar and Heru'ur.
+- In the audio commentary, it was revealed that the set where Robo-Sam and Robo-Teal'c are being interrogated is the same set that was used in the episode, "Absolute Power", most notably in the scene where O'Neill confronts Jackson with Jackson later destroying Moscow.
+- When android O'Neill and Colonel Jack O'Neill meet up on P3X-729, and the original O'Neill asks, "What's that mean?" in response to android O'Neill's claim that he does the job better, android O'Neill says, "Better? It means BET-TER, stronger, faster," a reference to The Six Million Dollar Man, a television series about a former astronaut with bionic implants.
+- A clip from this episode was featured in the film .
+- This is the only episode of Stargate SG-1 directed by actor Michael Shanks who plays Dr. Daniel Jackson. As such, Shanks only appears in this episode as the android version of Jackson who is killed in the first ten minutes of the episode. In addition, this episode also marks Shanks' directorial debut.
+- Michael Jonsson (Juna Warrior) previously played Apophis' Jaffa commander in the Stargate SG-1 episode "The Serpent's Lair".
+- Efosa Otuomagie (Jaffa) previously played SF Guard in the Stargate SG-1 episode "Tin Man", Jaffa in "Family" and Airman 1st Class Billingsley in "1969".
+- James Michalopoulos (Juna warrior) previously played SF Guard in the Stargate SG-1 episode "Crossroads".
+- When Android SG-1 comes through the gate at the start of the episode and when Jackson takes cover by the Dial Home Device he bumps into it, causing it to wobble.
+- When Harlan gives Major Samantha Carter the gate coordinates there is a brief view of the computer screen, on it the designation is P2X 729, but all other references in the show are to P3X 729.
+
+### Study questions
+
+1. SG-1 travels to Altair in "Double Jeopardy". What do they find there, and why does the mission matter?
+2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+3. The synopsis opens: "SG-1 arrives on Juna, where they are captured by Cronus' forces, where Cronus himself doesn't take the reunion well." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S04E22: Exodus
+
+- Season 4, Episode 22
+- First aired 23 February 2001
+- Production code 422
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by David Warry-Smith
+- Runtime 60 minutes
+- TVMaze rating 8.2
+
+### Summary
+
+The SGC are loaning their Goa'uld Mothership to their good friends and allies, the Tok'ra, so they will be able to move to a planet that is not on the gate system. However, Tanith is caught out and tells Apophis where the Tok'ra are.
+
+### Plot
+
+A Goa'uld Ha'tak appears in orbit of the planet Vorash, the current main base of the Tok'ra. SG-1 transports down, much to Tanith's surprise. Colonel Jack O'Neill and Teal'c meet with the Tok'ra High Council where they reveal to Tanith that they know all about him being a traitor. He is then imprisoned and Teal'c visits him. He informs Tanith about what will happen to him and they also talk about Shan'auc.
+
+On the ship the Tok'ra prepare to evacuate while Jacob Carter talks with Jack about the ship and the Goa'uld. Jack states that they are lending the ship in exchange for learning how it works; Jacob reminds him about the time when the Air Force tried to retrofit a Death Glider. Jack states that they have been smart enough to steal the Ha'tak in the first place, more so than the Tok'ra have even thought to do. Jacob points out that SG-1 has been knocking down System Lords one by one, resulting in more power hungry Goa'uld to take their place, reducing the Tok'ra chances to defeat the Goa'uld once and for all. They have a plan but are still working on it.
+
+In his cell Tanith talks with a guard and then collapses (and is said to be dead by the guard). When the guards enter the cell, he overthrows them and flees.
+
+He returns to the surface and uses a long range visual communication device to contact Apophis. Teal'c then searches for him together with the Tok'ra.
+
+Meanwhile, Jack and Dr. Daniel Jackson are informed by Major Samantha Carter and Jacob that Apophis is coming and that they plan to destroy his fleet by blowing up Vorash' sun. This would be done by throwing the Stargate currently on Vorash into the sun while it is connected to P3W-451 – the planet where they found the black hole. The gate would suck in enough mass from the star to cause it to supernova. Jack agrees to the plan. Later Daniel talks with Teal'c about his revenge on Tanith with Teal'c stating that in the future he will not be capable of such restrain.
+
+After the Tok'ra are all evacuated, SG-1 and Jacob fly to the sun where they are able to connect the Stargate on board to P3W-451 as planned. They then send it to the sun and wish to flee. Suddenly an Al'kesh, a Goa'uld mid-range bomber, de-cloaks and attacks. Although Teal'c fires back he can only make one hit. Finally the Al'kesh is able to damage the ship, so that they can't enter hyperspace. Jack and Teal'c then board a Death Glider to fly to the Al'kesh but before they can fire it flies back to the planet. Teal'c follows it, despite Jack's worries.
+
+On the Ha'tak Jacob and Sam start to repair the ship's systems.
+
+At the planet Teal'c and Jack are able to destroy the Al'kesh (much to Tanith's shock, who was waiting for it on the planet) but they are caught in the explosion. Jack can only send an emergency call to the Ha'tak, where Jacob and Sam are partly successful with their repairs.
+
+Back on the planet Jack and Teal'c are unharmed although their glider crash-landed. They intend to go to the Tok'ra base to find Tanith. However, Apophis' fleet appears and he sends two Jaffa to retrieve Tanith. The repairs on the Ha'tak are finally complete and so they can hide from Apophis.
+
+At the location of the rings Teal'c is shot and presumably killed in the back with a staff weapon, and Jack is stunned by a Zat'nik'tel, but he (Jack) is able to kill the two Jaffa attacking them before ringing back to the Ha'tak.
+
+Later, on board the mothership, Tanith meets Apophis with Apophis noting that Tanith is injured. Tanith assures Apophis that the wound will heal with Apophis asking about the Tok'ra.
+
+Tanith admits that his effects were stopped but he has managed to get a gift that will make the journey seem worthwhile for Apophis.
+
+On cue, two Serpent Guards emerge and dump Teal'c's lifeless body before Apophis with Apophis commenting that it's the shol'va.
+
+On the Ha'tak, Jacob launches all the Ha'tak's gliders, which are programmed to flee the solar system. Apophis follows them but soon realizes that it was a trick. In the meantime Jack is rescued from the planet by his teammates. Finally, the sun explodes and SG-1 flees, while Apophis' fleet is destroyed.
+
+Suddenly SG-1's flight through hyperspace is interrupted and when Jacob scans the area they realize that they crossed four million light years in mere seconds which leaves Sam stunned as she tells her father that what they've just done is apparently impossible.
+
+Jacob then reveals that it's going to take them 125 years to return to the Milky Way. Suddenly, Apophis' mothership then appears, trapped with them far from home.
+
+It then cuts to a view of the two giant ships who are now in a stand-off with each other.
+
+### Characters
+
+- Apophis
+- Daniel Jackson
+- Jack O'Neill
+- Jacob Carter
+- Samantha Carter
+- Teal'c
+
+### Planets
+
+- Earth
+- P3W-451
+- Unnamed galaxy
+- Vorash
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Tok'ra
+
+### Story arcs
+
+- The Goa'uld War
+
+### Guest cast
+
+- Gen. Jacob Carter (Carmen Argenziano)
+- Apophis (Peter Williams)
+- Tanith (Peter Wingfield)
+- Jalen (Kirsten Alter)
+- Red Jaffa (Kenton Reid)
+- First Guard (Malik McCall)
+- Apophis' Red Guard (Paul Norman)
+- Tok'ra # 2 (Anastasia Bandey)
+- Tok'ra Guard (Dan Rizzuto)
+
+### Quotes
+
+> **Tanith:** What is happening?
+
+> **Jalen:** Defense systems picked up a mother ship entering orbit.
+
+> **Tanith:** We must evacuate immediately.
+
+> **Jalen:** We have been expecting it.
+
+> (SG-1 and Jacob ring down to the Tok'ra base)
+
+> **Jacob:** We didn't want to give him any warning.
+
+> **Jacob:** Not that we know of. We'll see soon enough.
+
+> **Jacob:** Well, thanks to the mother ship you're so graciously lending us...
+
+### Trivia
+
+- This episode marks the first appearance of a Goa'uld Al'kesh Medium-Range Bomber. It is fast and extremely maneuverable and capable of cloaking like a Tel'tak but equipped with Staff cannons and Plasma charges.
+- In this episode thirteen Ha'tak ships are destroyed by SG-1. This brings the total of Ha'tak ships destroyed by SG-1 up to twenty since Stargate Command's inception.
+- The fourth season is the only one in which Bra'tac doesn't appear though he does play a relatively major off-screen role in "Crossroads" and "The Serpent's Venom"
+- The Goa'uld control consoles that Major Samantha Carter is using to dial the Stargate from the mother ship is a re-purposed prop used for the Gadmeer control consoles in "Scorched Earth".
+- This is the last season finale that ends on a cliffhanger until Season Nine's "Camelot."
+- The first scene of this episode starts with a view of the exterior of a spaceship, moving past a stationary camera. This may be a tribute to Star Wars, in which all of the films start in this fashion. There is also a scene on Vorash where the camera pans over a long, dragon-like skeleton, also reminiscent of Star Wars Episode IV.
+- Don S. Davis (Major General George S. Hammond) does not appear in this episode.
+- Dan Rizzuto (Tok'ra Guard) previously played Kinsey's Bodyguard in the Stargate SG-1 episode "Chain Reaction".
+- The event horizon being "pulled" into the gate, as it did in "A Matter of Time", should have still occurred while the gate was inside the cargo bay.
+- When releasing the clamps, there are no glyphs visible on the Stargate.
+- Twelve minutes in, as a Tok'ra guard deploys his Zat'nik'tel it doesn't deploy all the way and he leans it forward slightly to get it to fully deploy.
+- When the two Jaffa ring down to Vorash to pick up Tanith, the Jaffa on the left has his "skirt" on backwards. In his following scene, the "skirt" is the right way.
+- Nominated Primetime Emmy for "Outstanding Special Visual Effects for a Series" (James Tichenor, Shannon Gurney, Bruce Woloshyn, Robin Hackl, Doug Campbell, Debora Dunphy, Kent Matheson, Craig Van Den Biggelaar and Rod Bland)
+
+### Study questions
+
+1. SG-1 travels to Vorash in "Exodus". What do they find there, and why does the mission matter?
+2. This episode forms part of Tau'ri-Goa'uld War. What leads into it, and what has changed by the end?
+3. The synopsis opens: "SG-1 returns to Vorash in a Ha'tak vessel that once belonged to Cronus to help the Tok'ra move to a new planet." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.

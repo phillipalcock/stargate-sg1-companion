@@ -1,0 +1,2720 @@
+# Stargate SG-1: Season 10
+
+The Stargate SG-1 Companion: season study pack.
+Source data exported 8 December 2026. Take this file and study it in any notes or Markdown app.
+
+Episodes in this pack: 20, in order.
+
+---
+
+## S10E01: Flesh and Blood
+
+- Season 10, Episode 1
+- First aired 14 July 2006
+- Production code 1001
+- Written by Robert C. Cooper
+- Directed by William Waring
+- Runtime 60 minutes
+- TVMaze rating 7.8
+
+### Summary
+
+As the Ori gain power with their invasion of Chulak, Vala's daughter Adria ages years in a matter of hours and the secret of her conception is revealed.
+
+### Plot
+
+On board an Ori warship, Vala Mal Doran gives birth to her miracle child, a baby girl with a Prior proclaiming that the baby girl who is the chosen Champion of the Ori and also the Orici will lead the Ori to victory over and any all unbelievers. The four Ori warships then head into hyperspace.
+
+In the aftermath of the battle, Lt. Colonel Samantha Carter is floating in space near the Stargate (she lost her magnetic grip when the Supergate came online, which has her left stranded in space). She radios for help but gets no responses whatsoever. Worse still, she only has a few hours of life support left. Her transmission for help eventually reaches Lt. Colonel Cameron Mitchell, her fellow SG-1 team member and also SG-1's new team leader who is lying unconscious in an X-302 hyperspace fighter that in a flashback is what Mitchell used to successfully escape the Korolev mere seconds before it exploded after the Ori warships attacked it. They talk about what happened, only to be interrupted when they both hear Colonel Paul Emerson, the commander of the Earth ship Odyssey. Mitchell gets permission to board the Odyssey but the crew of the Odyssey are unable to beam Carter back on board, simply because their beaming technology is offline due to damage sustained in the Battle of P3Y-229 and also because they're still undergoing repairs. When the Asgard beams fail, Mitchell chooses to bring the Odyssey directly to Carter despite Carter's misgivings. The plan soon works and Carter is eventually brought on board thanks to Mitchell who gets a little help from Kvsair.
+
+On the Ori warship, Vala is shocked to see that her daughter has already begun changing, aging rapidly in a matter of hours up to the point where she is twelve years old. The girl is the "Orici", programmed with the knowledge of her race – and with their power – destined to lead the Ori on a campaign for galactic domination. Though attended by servants and worshipers, she remains a human child who yearns for love and approval from her mother.
+
+The Ori fleet has arrived in the Milky Way galaxy ("Camelot"), with Dr. Daniel Jackson (who managed to ring off the Korolev as it was destroyed) and Vala on board one of their ships. Ori warriors roam the halls, while peasants serve as staff on the ship. Vala visits her child in the impressive "Orici's Room," and learns that the young girl knows and believes all that the Ori do about ascension. When Vala askes her name she says she is called "Orici". The girl, trying to get Vala's approval, wonders what Vala would have chosen for her name. Vala tells her that she always imaged if she had a girl she'd name her Adria. She accuses Vala of trying to humanize her, but accepts the name nonetheless.
+
+Adria then proceeds to tell Vala the Ori's version of events. Adria claims that it was the Ancients who tried to destroy the Ori for their beliefs, and not the other way around – and that the Ori most certainly do ascend their followers, contrary to what the Ancients have told them. She even further claims that it is the Ancients, and not the Ori, who drain power from their followers. They created human life in the Milky Way galaxy to gain enough power to destroy the Ori – making this bloody crusade a preemptive strike against the true "evil" with young Adria insisting that all those who cannot be made to follow the true path must be destroyed or all will be lost to evil. Vala wonders if it's a preemptive strike with young Adria stating that it does not matter what she calls it but the cause is just and the truth will see the Ori through to victory.
+
+Elsewhere, the Odyssey squares off against the sole remaining ship of the Lucian Alliance fleet, whose crew, more importantly the leader Netan have decided that Teal'c talked them into joining the battle against the Ori ships to weaken the Lucian fleet. Both ships are heavily damaged, but the Lucian Ha'tak mothership has no weapons functionality. Unfortunately, two more Lucian ships exit hyperspace in the vicinity. Three more Ha'taks, however, exit hyperspace nearby as well – commanded not by the Alliance, but by Bra'tac. Before a firefight can ensue, the two fresh Lucian ships open fire on and destroy the disabled original before leaving. Luckily, Carter and Kvasir manage to fix the Odyssey's Asgard transporter in time and beam Teal'c aboard just as the ship is destroyed.
+
+Daniel finds Vala asking her what has happened and she says she had a baby. When he asks about the child she begins to rant about how her father was right about children and how they cause problems. She explains to him that baby was the Ori's way to sneak one of thier own over the border and it's the their way of cheating the ascended rules. Since the Ori cannot come to this galaxy without confronting the Ancients, they created Adria to lead thier armies. Vala tells Daniel that she gave the girl the name Adria, who was her stepmother, "a witch of a woman".
+
+While Daniel and Vala deal with her daughter, the rest of the team joins Bra'tac and the Jaffa in an assault on three ships in orbit of the Jaffa planet Chulak. The Odyssey is left behind to finish repairs on its hyperdrive and then go back to Earth for full repairs. Adria is leading the conquest of the planet, on board a ship that has landed on the surface. Vala hopes to sway her daughter, challenging her decision to slaughter innocent people.
+
+Carter radios the Ori ships in the hopes of contacting any survivors of the Korolev, the Russian-commanded Earth ship destroyed by the Ori. Daniel finds his radio and responds, assuring Carter that he made it okay. He and Vala hope to stun Adria and capture her. It is learned that the Russians discovered that the Ori ships have a weakness: their shields flicker slightly at the moment their weapons fire, allowing Transportation rings onto the Ori ships. Daniel used this weakness at the last second as the ship was about to explode.
+
+Meanwhile, two of Bra'tac's three Ha'taks have been destroyed. The crew attempts to send a powerful explosive aboard an Ori warship, taking advantage of the shield "flicker". Unfortunately, this does not work, and Bra'tac resolves to ram the Ori ship. As the ship heads towards destruction, the Odyssey suddenly drops out of hyperspace, having come to help. At Mitchell's order, the Odyssey beams aboard himself, Teal'c, Carter and Bra'tac upon whom he'd planted a locator beacon just in case they came to help. Seconds later, the Ha'tak impacts the Ori shields, following Carter's prediction that it would not even come into contact with the ship's hull with the Ha'tak being destroyed while the Ori ship moves on, unaffected.
+
+Inside the ship on the planet's surface, Vala attempts to convince Adria to question her faith in the Ori, but Daniel enters before his cue being pushed by her husband Tomin with his weapon. Tomin had realized that Daniel is not one of the Ori soldiers. Tomin attempts to shoot Daniel with his staff weapon, but Vala jumps into the path of the blast. As Adria and Tomin rush to Vala's side, Daniel stuns them using the Ori stun weapon mounted on his wrist.
+
+Before they can leave the room, flames spring up in front of the door, and a Prior steps through. But before he can do anything significant, Daniel realizes that he is about to beamed aboard the Odyssey and grabs Vala, causing them both to be beamed to safety, but, to Vala's disappointment, leaving behind Adria, who she believes could have been a powerful ally if convinced to denounce the Ori. Instead she is left unconscious on the floor while the Prior is left seething at the fact that he has been denied the chance to kill both Daniel and Vala.
+
+The Odyssey then jumps into hyperspace, escaping while also narrowly avoiding a shot from one of the Ori ships.
+
+As SG-1 recuperates and discuss Adria, the Ori have complete superiority in the Milky Way. Mitchell says that he's not giving up and that he will fight to his dying breath but he believes that they need a new plan.
+
+### Characters
+
+- Adria
+- Bra'tac
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Chulak
+- Dakara
+- Earth
+- P3Y-229
+
+### Races
+
+- Ancients
+- Asgard
+- Goa'uld
+- Jaffa
+- Ori
+
+### Story arcs
+
+- Daniel Jackson and Ascension
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Master Bra'tac (Tony Amendola)
+- Col. Chekhov (Garry Chalk)
+- Richard Woolsey (Robert Picardo)
+- Col. Paul Emerson (Matthew Glave)
+- Netan (Eric Steinberg)
+- Tomin (Tim Guinee)
+- Adria (12 yrs) (Brenna O'Brien)
+- Adria (7 yrs) (Jodelle Ferland)
+- Kevin Marks (Martin Christopher)
+- Prior (Doug Abrahams)
+- Kvasir (Trevor Devall)
+- Adria (4 yrs) (Emma Rose)
+- Nursemaid (Gwenda Lorenzetti)
+- Russian Weapons Officer (Apollonia Vanova)
+- Lucian Alliance Officer (Bruno Verdoni)
+- Lucian Alliance Officer (Brett Wise)
+- Ori Guardsman (Nicolas Von Zill)
+
+### Quotes
+
+> **Emerson:** Why would the first wave just leave us behind? They had to know there were survivors.
+
+> **Mitchell:** They need witnesses. Their goal is not to kill us all, it's to convert us. Their wish is to go forth and tell everybody how they kicked our asses.
+
+> **Vala:** You know, I never thought I'd agree with my father but now I'm starting to remember about how he used to go about, you nurture them, and you raise them, and you teach them the best that you can, and then all they do is break your heart. I always assumed that his experience was just tainted by me.
+
+> **Jackson:** What are you talking about?
+
+> **Vala:** Wow. She started off all sweet and innocent and now she's hell bent on domination of the galaxy.
+
+> **Jackson:** What? How old is she?
+
+> **Vala:** A few hours. The Ori used me to sneak one of their own over the border.
+
+> **Vala:** She's been genetically altered – she'll be a fully grown figurehead in a day or so. If she takes after her mother she'll have a pretty good figure, too.
+
+### Trivia
+
+- This episode marks the final appearance of Chulak and Garry Chalk (Colonel Chekov) on the series.
+- Richard Woolsey tells Major General Henry Landry that the International Oversight Advisory is considering using the Atlantis Zero Point Module in the Antarctic outpost. The debate, which included Dr. Elizabeth Weir, later took place in the Stargate: Atlantis Season 3 premiere episode, "No Man's Land" which aired directly after this episode.
+- The youngest version of Adria is played by Robert C. Cooper's daughter, Emma Rose.
+- Robert Picardo (Richard Woolsey) previously appeared in an episode of Star Trek: Voyager which was also entitled "Flesh and Blood".
+- "Flesh and Blood" marks actress Claudia Black's ("Vala Mal Doran") first appearance as a series regular and also her first ever appearance in the opening credits. Black first appeared in the mid-season eight episode "Prometheus Unbound," then returned for eight episodes (six at the beginning and two at the end) of season nine and during those appearances, she was either credited as a Guest Star or Special Guest Star.
+- This is the second Stargate SG-1 season premiere that doesn't feature an appearance from Jack O'Neill. The first being "New Order, Part 1".
+- This is Gary Jones' (CMSgt. Walter Harriman) 100th episode.
+- Beau Bridges (Major General Henry Landry), Robert Picardo (Richard Woolsey) and Gary Jones (CMSgt. Walter Harriman) all guest starred in the Stargate: Atlantis episode "No Man's Land", which was originally broadcast on the same day (July 14, 2006).
+- Doug Abrahams (Prior) previously played Commander Hale in the Stargate SG-1 episodes "Shadow Play" and "Homecoming".
+
+### Study questions
+
+1. SG-1 travels to Chulak in "Flesh and Blood". What do they find there, and why does the mission matter?
+2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
+3. The synopsis opens: "Four Ori warships arrive through the Supergate and wiped out most of the fleet protecting the Milky Way." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E02: Morpheus
+
+- Season 10, Episode 2
+- First aired 21 July 2006
+- Production code 1002
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Andy Mikita
+- Runtime 60 minutes
+- TVMaze rating 7.4
+
+### Summary
+
+The team goes off-world seeking a weapon against the Ori and ends up in serious trouble. Meanwhile, Landry is faced with having to decide whether or not Vala can be trusted to remain at the SGC.
+
+### Plot
+
+After learning that the Ori have successfully invaded six more planets, SG-1 goes off-world to Vagonbrei in the hope of finding an Ancient weapon that Dr. Daniel Jackson believes is the key to defeating the Ori. SG-1 and Red Team led by Dr. Reimer travel through the gate and discover a village in which all the inhabitants died of a mysterious illness. What is more curious is the fact that most of them seemed to have died in their beds.
+
+But before they can decipher what the cause of this is, they themselves are infected by the plague they come to know as "the curse of Morgan Le Fay," which is really a parasite that feeds on melatonin and serotonin. They discover that this induces the urge to sleep, and once the brain falls into its dormant sleep state, the parasite feeds even more and becomes larger and larger until the infected person suffers a fatal stroke. Lt. Colonel Cameron Mitchell and Teal'c set out to find any sort of cure or treatment for the disease that might exist in the natural environment of the planet, while Jackson and Lt. Colonel Samantha Carter continue to search for evidence of the weapon that Merlin created to fight the Ori. All are simultaneously fighting a desperate battle to stay awake.
+
+Meanwhile, on Earth, Vala Mal Doran attempts to cram for her psychiatric evaluation which she worries will be incredibly difficult, even though Major General Henry Landry assures her it will be very simple. When she finally does take the examination, she is so nervous that she attempts to fake the exam and as a result makes a fool of herself, much to the genuine surprise and bewilderment of the examiner. As Vala continues to worry about her future, she is visited by Richard Woolsey who offers to ensure she passes her evaluation if she agrees to act as a spy by keeping the International Oversight Advisory informed of confidential goings-on at Stargate Command.
+
+On Vagonbrei, Teal'c and Mitchell trek through a cave to search for any animal that might have developed a resistance to the disease. They find one in the form of a strange lizard. The pair chase it even though they are both on the verge of collapsing from exhaustion. Back at the village, Lt. Bernie Ackerman dies in his sleep, while Dr. Reimer succumbs of a heart attack due to an overdose of amphetamines and other energy boosting drugs that they are using to stay awake.
+
+Despite all of their efforts Carter and Jackson nearly nod off several times and begin to rely on each other to stay awake. Several hours of hazy exhaustion pass, until a medical team sent to rescue them arrives and seals them in quarantine containers. Carter attempts to tell them of their condition but is too exhausted to speak. Both know that they will probably not be able to resist the urge to sleep any longer.
+
+In the cave Mitchell and Teal'c finally catch up with the lizard, and Teal'c tackles it and catches it in a bag. At this point though Mitchell collapses and is unable to get up, despite many attempts of aid by Teal'c. Teal'c is forced to leave him behind and makes his way up to the entrance of the cave, whereupon he too collapses. The medical team that "helped" Carter and Jackson arrives though, and it's at this point that they figure out that the lizard must be a part of a treatment.
+
+The episode shifts back to Earth, where all of the team members seem to be perfectly fine. They talk about how the medical teams were able to synthesize a cure from the lizard and they have spent many hours sleeping - and how Jackson was able to discover the next clue to the location of Merlin's weapon - Atlantis. Based on a reference in the library on Vagonbrei, Daniel thinks that the location that they are searching for might be in the Atlantis database. They are then informed that there is a situation in the gate room - and upon going there quickly learn that it is Vala, who is demanding that they dial the gate to wherever she wants to go. At this point Landry informs Vala that she really passed the test and that Woolsey's offer was part of it. The episode ends with everyone satisfied (although Woolsey is a bit miffed about Vala's sexual accusation against him), and the team preparing to go to Atlantis for the first time.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+
+### Planets
+
+- Camelot
+- Castiana
+- Earth
+- Sahal
+- Vagonbrei
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+
+### Technology
+
+- Stargate
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Richard Woolsey (Robert Picardo)
+- Dr. Hutchison (Ben Ratner)
+- Dr. Reimer (Robin Mossley)
+- Lt. Bernie Ackerman (Patrick Gilmore)
+- Med. Tech Hunter (Chris Bradford)
+- Grimsby (Toby Berner)
+- TSgt. Mecker (Sean Tyson)
+- SF Guard (Justin Doran)
+- Peters (Darren Hird)
+
+### Quotes
+
+> **Jackson:** (runs towards the rest of SG-1,with a book in his hand and yells) I got it. Got it. Uh, I made the connection. Sir Gawain to Gwalchmei. Culhwch and Olwen. Verus Gen Bree.
+
+> **Carter:** (turns to Mitchell) And you say I'm hard to understand.
+
+> **Jackson:** (gesticulates) Oh, it's a Vagonbrei. One of the planets Arthur's knights went to in their quest for the Holy Grail. I got the gate address.
+
+> **Landry:** You can't cram for a psychiatric evaluation.
+
+> **Vala:** That's what they want you to think.
+
+> **Vala:** (reading) You are in a desert. You see a tortoise that's lying on his back in the hot sun. You recognize his plight, but do nothing to help. Why?' ... Hmm. Why...? Ah: 'Because... you are also... a tortoise...'
+
+> **Hutchinson:** Vala. I'm Dr. Hutchinson. Have a seat. So, how are you feeling?
+
+> **Vala:** Very well. Very well. Well you know all things considered. I mean you'd assume I'd be a prime candidate for acculturation difficulty, enduring feelings of displacement and alienation. Perhaps even a little paranoid ideation. The truth is I was able to adopt an abstract attitude, which allowed me to release some of my repressed feelings, ultimately providing me with a cathartic actualization. How a
+
+### Trivia
+
+- At the beginning of the episode, when SG-1 is walking into the corridor from the gate room, a technician can be seen wheeling the Replicator disruptor created by Colonel Jack O'Neill in "New Order, Part 2" on a cart.
+- When Vala Mal Doran is studying for her psychiatric evaluation, one of the questions she researches (involving a tortoise in a desert) is from the from the movie Blade Runner, designed to test if the subject is a .
+- Vala tells Major General Henry Landry she thinks Dr. Hutchison has . This is a genetic condition where a person has 2 X chromosomes along with a Y chromosome. It results in infertility along with reduced sexual characteristics.
+- During a briefing at the beginning of the episode Dr. Daniel Jackson mentions a Knight of the Round Table - Sir Gawain. Lt. Colonel Cameron Mitchell remarks, "Wasn't he one of the Knights who say Ni?" referring to Monty Python and the Holy Grail.
+- The title of the episode is a reference to the ancient Greek god of sleep and dreams, .
+- When SG-1 escorts Dr. Reimer, Grimsby and Lt. Bernie Ackerman back to the town, Teal'c stops and Lt. Colonel Samantha Carter asks what's wrong, and Teal'c answers with "Birds" then Carter goes "What birds?". The same was done in Season 1's "The First Commandment", except who said it was switched around.
+- Jackson refers to the events of "The Enemy Within", "Beachhead" and "Crusade".
+- This episode takes place eight days after the events of "Flesh and Blood".
+- Mitchell states that he regretted watching Deuce Bigalow: European Gigolo almost immediately.
+- Robert Picardo (Richard Woolsey) also guest starred in the Stargate: Atlantis episode "Misbegotten", which was originally broadcast on the same day (July 21, 2006).
+- Robin Mossley (Dr. Reimer) previously played Malakai in the Stargate SG-1 episode "Window of Opportunity".
+- Ben Ratner (Dr. Hutchison) previously played Studio Executive in the Stargate SG-1 episode "Wormhole X-Treme!".
+- Toby Berner (Grimsby) previously played Scientist in the Stargate: Atlantis episode "Grace Under Pressure".
+- Chris Bradford (Medical Technician) previously played Marine in several episodes of Stargate: Atlantis.
+
+### Study questions
+
+1. SG-1 travels to Vagonbrei in "Morpheus". What do they find there, and why does the mission matter?
+2. This episode forms part of Sleep parasite outbreak. What leads into it, and what has changed by the end?
+3. The synopsis opens: "After six more worlds fell to the Ori, Dr." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E03: The Pegasus Project
+
+- Season 10, Episode 3
+- First aired 28 July 2006
+- Production code 1003
+- Written by Brad Wright
+- Directed by William Waring
+- Runtime 60 minutes
+- TVMaze rating 8.4
+
+### Summary
+
+Daniel and Vala travel to Atlantis in search of Merlin's anti-Ori weapon, while Sam and Mitchell join forces with Dr. McKay to lock out the Ori supergate.
+
+### Plot
+
+arriving at Atlantis.]] With the threat of the Ori now pressing upon the Milky Way, SG-1 continues its desperate search for any way to stand up to them. Still rumored but undiscovered is a powerful weapon invented by Merlin, whom SG-1 learned was a Lantean scientist (Myrddin, also known as Moros) who returned to Earth from Atlantis 10,000 years ago
+
+Merlin was once ascended, but chose to retake human form to create a weapon that can destroy ascended beings in order to fight the Ori—and to keep that work hidden from the others of his kind who have a strict rule of non-interference with un-ascended mortals.
+
+Continuing their search for the Sangraal, Dr. Daniel Jackson and Vala Mal Doran visit the Ancient city of Atlantis, now an Earth outpost in the Pegasus galaxy and inhabited by the Atlantis expedition. In the city's Holo room, they consult with the city's teaching computer's interface, a holographic projection of a 30 to 40-year-old woman. After several unsuccessful inquires, Vala becomes impatient and forces Daniel to ask the computer directly about the old English names of the planets Castiana and Sahal. To Daniel's surprise, the hologram returns the names, Taoth Vaclarush and Valos Cor, along with their Stargate addresses.
+
+Meanwhile, Lt. Colonel Samantha Carter, Dr. Rodney McKay, and Lt. Colonel Cameron Mitchell join the Odyssey for a dangerous mission. Having been unsuccessful in dialing out with the Supergate the Ori used to invade the Milky Way galaxy, the team hopes to dial in from Pegasus since the Supergate was designed to be dialed from another galaxy. Their plan is to plant a normal gate next to the Supergate and another next to a black hole in Pegasus. Due to relativistic effects of the black hole, once the two gates are connected they can virtually not be shut down. Then using a nuclear warhead, they will make the matter stream "jump" from the normal Stargate to the Supergate (the same plan that saved Earth in the season two episode "A Matter of Time".) Unfortunately, the first test is unsuccessful.
+
+Compounding matters, Atlantis detects a Wraith Hive Ship heading toward the Odyssey's position, but are unable to warn them due to interference from the black hole. They dial Stargate Command, who in turn, sends a message to Teal'c (positioned in a cloaked Al'kesh near the Supergate) who can relay the message to SG-1.
+
+Later, Daniel, Weir, and Vala are stunned to learn that they have not been speaking with a holographic interface at all: She is an ascended Lantean, the real Morgan Le Fay, who is walking the line of breaking her vow of non-interference to help the humans battle the Ori. She saw using the teaching interface she created during her time in Atlantis as an opportunity to pass along the information without violating the Ascended's rules.
+
+She reveals to them that when the Lanteans resettled to Earth many millennia ago, they found only a harsh land and primitive peoples. There was no hope to rebuild their great society, so they spread out, some seeding ancient civilizations, others living out their lives in secluded meditation. In this later fashion Morgan and Merlin both one day learned to ascend.
+
+When he later descended to create the anti-Ori weapon, she was sent by the Others to watch him. Merlin was able to keep all his ascended knowledge when he retook human form and also many powers. Using these powers, he made the weapon.
+
+Meanwhile, McKay realizes that the problem isn't that they don't have enough power to make the matter stream transfer to the Supergate, but that they can't sustain the thermonuclear reactions long enough for it to obtain the desired reaction. They decide to set off two devices, one moments after the first to get the necessary result. Unfortunately, this also fails, and now Teal'c is detecting an Ori warship heading toward the Supergate, possibly to rendezvous with others that are going to come through the gate. Carter tells him to extend his cloak around the gate on his end and wait it out.
+
+However, moments later, Teal'c receives the message from SGC about the Wraith ship and relays the info to the Odyssey. This leaves everyone stunned while McKay, the only member of the Atlantis expedition on board the Odyssey remarks with disbelief, "Oh, Wraith. That's not good".
+
+Back at Atlantis, Daniel and Weir argue that in Arthurian legend Merlin and Morgan were rivals. If she was sent to watch him and, if necessary, stop him, would she really be helping them to find the technology now? Morgan admits that its true that she and Merlin were once rivals, but she came to realize that he was right about the threat that the Ori pose. They realize that she is breaking the vow of non-interference just by talking to them and that she is a part of a small group of Ascended Ancients who feel that they need to get involved for their own sake because the Ori will go after the Ancients after they conquer the Milky Way. However, this small group of Ascended Ancients are afraid of the consequences that will result from their interference.
+
+The Odyssey comes under attack by the Wraith. As the Odyssey gets hit, causing explosions inside the ship, Carter theorizes that they can lure the Hive ship into the black hole's pull and their systems should be affected too, including their Jamming code. Then the Odyssey can use the gravity well to slingshot away. The Wraith fall for the trap and as the Odyssey is flying away, they beam their last two thermonuclear devices aboard the hive ship. It explodes, right next to the open Stargate.
+
+Suddenly, on Teal'c's end, the Stargate emits a blast of energy and then the matter stream jumps to the Supergate, which dials and the Ori ship that had come to observe is destroyed in the unstable vortex of the forming wormhole. By destroying the Wraith hive ship, they not only sealed off the gate to more invading Ori ships, but destroyed one of them in the process. Even more amazing, the Stargate on the Pegasus end was not destroyed, meaning they have the Supergate blocked off indefinitely which has Sam, McKay and Mitchell stunned with Teal'c remarking that today they've achieved a great victory.
+
+Meanwhile, Morgan is persuaded by Daniel to tell the group which planet they must go to and thus find Merlin's weapon. However, just as she begins to mention something important about the weapon ("Merlin's weapon is not..."), she is stopped at the last moment by the Others. After the confrontation, Daniel comes to the realization that the SGC and their allies cannot expect any assistance from the Ascended.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Castiana
+- Earth
+- Gamma Site
+- P3W-451
+- P3Y-229
+- PGG-002
+- Praclarush
+- Sahal
+
+### Races
+
+- Ancients
+- Asgard
+- Jaffa
+- Ori
+
+### Technology
+
+- Dial-Home Device (DHD)
+
+### Story arcs
+
+- Daniel Jackson and Ascension
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Rodney McKay (David Hewlett)
+- Col. Paul Emerson (Matthew Glave)
+- Dr. Elizabeth Weir (Torri Higginson)
+- Merlin (Matthew Walker)
+- Morgan le Fay (Sarah Strange)
+- Lt. Colonel John Sheppard (Joe Flanigan)
+- Dr. Radek Zelenka (David Nykl)
+- Lt. Womack (Chelah Horsdal)
+- Atlantis Technician (Chuck Campbell)
+- Scientist (Lalo Espejo)
+- Marine (Mario Ferrante)
+- Smitty (Tony Baretta)
+
+### Quotes
+
+> **Mitchell:** I gotta tell you, Sheppard, it's a nice place you got here.
+
+> **Sheppard:** Thanks, we just painted. Well, good luck. And listen, if McKay gives you a hard time, just....
+
+> **Mitchell:** Shoot him.
+
+> **Sheppard:** Also, he's mortally allergic to citrus.
+
+> **Mitchell:** Really?
+
+> **Sheppard:** (pulls a lemon from his pocket) I keep one with me at all times. It's just a comfort to know it's there. (tosses the lemon to Mitchell)
+
+> **Mitchell:** That's good Intel. Thanks.
+
+> **McKay:** I just wanted to thank you for being there for me in a time of great personal need. Well ... actually, you weren't there, I was alone in the dark, but um ... um, it sure seemed like you were.
+
+### Trivia
+
+- This episode acts as a Stargate SG-1/Stargate: Atlantis crossover episode, featuring five characters from Atlantis.
+- Variations of the Stargate: Atlantis theme are present throughout the episode.
+- The Gamma Site was apparently reconstructed after its destruction in "The Scourge", or rebuilt on another planet, and was used to relay a message to Teal'c's position next to the Supergate in order to send a message to the Odyssey that a Hive ship was approaching their position.
+- Morgan Le Fay, when disguised as a hologram, says that Dr. Elizabeth Weir was the first human to arrive in Atlantis after it was abandoned by the Lanteans. This seemingly contradicts "Rising", where Colonel Marshall Sumner goes through the Stargate first. However, in "Before I Sleep", it is revealed that Elizabeth Weir, having traveled back in time, is left in Atlantis after the Lanteans abandon the city. She awakened every 3,300 years or so to rotate the Zero Point Modules. This would mean that she was the first human to set foot in Atlantis after the Lanteans abandoned the city.
+- When Dr. Rodney McKay thanks Lt. Colonel Samantha Carter for being there for him in a time of "great personal need", he is describing the events that occurred in the Stargate: Atlantis Season 2 episode, "Grace Under Pressure" where McKay was left stranded in a crashed Puddle Jumper and had to rely on a hallucination of Carter until he could be rescued.
+- Lt. Colonel Cameron Mitchell claimed that Lt. Colonel John Sheppard told him "under threat of impending death, [McKay] could work absolute miracles" is a callback to Sheppard's line in the Stargate: Atlantis Season 2 episode, "Inferno": "Well, I've discovered you're pretty good under the threat of impending death."
+- This is the only Stargate SG-1 episode to involve the Wraith, the main antagonists of Stargate: Atlantis.
+- It is Mitchell's idea to slingshot Odyssey around the black hole. This is possibly a reference to the same maneuver that Ben Browder's character in Farscape performed multiple times.
+- The battle between the Odyssey and the Wraith hive ship around a black hole bears a certain similarity to the premise of the early video game , produced in 1961.
+- In "The Quest, Part 1" it's revealed that what Morgan Le Fay was trying to tell them was that the Sangraal was not on Castiana, Sahal, or Vagonbrei but a planet whose address was made up of symbols from the Stargate addresses of the three planets in question combined.
+- In Stargate: The Ark of Truth, it's revealed that Morgan was exiled for trying to help SG-1 but remained an Ascended being. She returns to aid SG-1 once again in the Alteran Home Galaxy to defeat Adria and the Ori once and for all.
+- Ben Browder breaks the fourth wall in this episode, pausing to give the camera a pointed look after listening to McKay's long-winded explanation of the difference between a black hole's accretion disk and the black hole itself.
+- This is the only appearance of Atlantis outside of Stargate: Atlantis.
+- This is the first and only time that Joe Flanigan (Lt. Colonel John Sheppard), David Nykl (Dr. Radek Zelenka) and Chuck Campbell (Chuck) guest star on the series, but David Hewlett (Dr. Rodney McKay) and Torri Higginson (Dr. Elizabeth Weir) both appeared previously. Hewlett was in "48 Hours", "Redemption, Part 1", "Redemption, Part 2", "Moebius, Part 1", and "Moebius, Part 2", and Higginson was previously in "New Order, Part 1" and "New Order, Part 2."
+- This is the first and only appearance of the normal version of Rodney McKay on Stargate SG-1 after the events of "Redemption, Part 2", given that the McKay who appeared in "Moebius, Part 1" and "Moebius, Part 2" was from an alternate timeline and the one who appeared in "The Road Not Taken" was from an alternate reality.
+- Mitchell refers to the events of "A Matter of Time" while Dr. Daniel Jackson refers to those of "Lost City, Part 2".
+- At least eighteen days have passed since the events of "Morpheus" as it takes eighteen days for a BC-304 to travel from Earth to Atlantis.
+- Joe Flanigan (John Sheppard), David Hewlett (Rodney McKay), Torri Higginson (Elizabeth Weir), David Nykl (Radek Zelenka) and Chuck Campbell (Chuck) all appeared in the Stargate: Atlantis episode "Irresistible", which was originally broadcast on the same day (July 28, 2006).
+- Beau Bridges (Major General Henry Landry) does not appear in this episode. Presumably to make up for his appearance in "No Man's Land".
+- Claudia Black (Vala Mal Doran) previously played Cassandra, a scientist living in Atlantis at the time of its destruction, in the Hercules: The Legendary Journeys episode "Atlantis".
+
+### Study questions
+
+1. SG-1 travels to Castiana in "The Pegasus Project". What do they find there, and why does the mission matter?
+2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
+3. The synopsis opens: "A clue for the Sangraal leads SG-1 to Atlantis." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E04: Insiders
+
+- Season 10, Episode 4
+- First aired 4 August 2006
+- Production code 1004
+- Written by Alan McCullough
+- Directed by Peter F. Woeste
+- Runtime 60 minutes
+- TVMaze rating 7.5
+
+### Summary
+
+Stargate Command faces off against their old nemesis Ba'al and his clones as Landry spars with the NID and Agent Barrett.
+
+### Plot
+
+An Al'kesh bomber heads for Earth.
+
+In the Briefing Room of Stargate Command, SG-1 composed of Lt. Colonels Cameron Mitchell and Samantha Carter, Teal'c and Vala Mal Doran are busy updating Major General Henry Landry on the search for Merlin's Sangraal that could defeat the Ori. Landry informs them that Dr. Daniel Jackson is working at Camelot to decipher the texts in Merlin's library.
+
+Via an intercom, CMSgt. Walter Harriman informs them that an Al'kesh has entered Earth's atmosphere and is heading towards the SGC. When the vessel does not respond to hails, Landry orders it to be shot down by an F-16 Fighting Falcon and it crash lands. To everyone's surprise, the pilot is none other than Ba'al.
+
+As such, Ba'al is taken into custody.
+
+Ba'al informs SG-1 that his clones, which he had created to assist him, are now turning against him, and he is seeking SG-1's help in tracking them down and obliterating them. In exchange, he promises to assist SG-1 by giving them the key to finding the planet on which the Sangraal is located which Ba'al states is located amongst the Ancient list of Stargate addresses Jack O'Neill downloaded into the SGC computer. Agent Malcolm Barrett arrives to take possession of Ba'al as part of his investigation into The Trust but Landry refuses.
+
+Realizing that Ba'al's clones might turn over the location of the Sangraal to the Ori, the team sets to work capturing the clones and bringing them back to the SGC. Soon, there are twenty Ba'al clones in isolation at the SGC, all claiming to be the real Ba'al. Barrett not willing to wait, goes to interrogate one of the prisoners but is overpowered and all the clones escape and take Barrett and Carter hostage.
+
+Ba'al forces Carter to download the list of all gate addresses in the SGC computer - including the addresses of Ancient worlds that was installed by Colonel Jack O'Neill when he had the information from the Ancient Repository of knowledge in his brain. While Dr. Bill Lee and MSgt. Sylvester Siler attempt to pump Symbiote poison into the ventilation system, Mitchell, Teal'c and Vala lead teams to corner the clones. Unfortunately, the clones use their combined locator beacons to overcome the SGC's jamming signals and beam out of the SGC to a Tel'tak in orbit.
+
+After learning that Baal's plan worked only because of Barrett, they question him, believing and soon confirming he has been the victim of brainwashing by The Trust. He is taken into custody. Carter apologizes for giving Baal the list of Stargate addresses, but Landry says that she did the right thing.
+
+### Characters
+
+- Ba'al
+- Cameron Mitchell
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Camelot
+- Castiana
+- Dakara
+- P3R-272
+- Sahal
+- Selenis
+
+### Races
+
+- Asgard
+- Goa'uld
+- Jaffa
+- Ori
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Bill Lee (Bill Dow)
+- Ba'al (Cliff Simon)
+- Agent Malcolm Barrett (Peter Flemming)
+- Scientist (Lesley Ewen)
+- Sgt. Sylvester Siler (Dan Shea)
+- Caffey (Paul Christie)
+- TSgt. Kraushaar (Hector Navarro)
+- Airman McKay (Clayton Watmough)
+- Jaffa (Barry Nerling)
+- SF Guard (Guyle Fraizer)
+- SF Guard (Finn Michael)
+- TSgt. Rosenthal (Andrew Hedge)
+
+### Quotes
+
+> **Mitchell:** Has he said anything?
+
+> **Landry:** Only that he won't talk to anybody but SG-1.
+
+> **Carter:** Lucky us.
+
+> **Landry:** Franky I'm inclined to let him rot.
+
+> **Mitchell:** That's all right, sir. We'll talk to him. After all he did come all this way.
+
+> **Vala:** With the purpose of wiping out all life in the galaxy except his own little corner, of course.
+
+> **Mitchell:** That was Anubis' plan.
+
+> (Lee clicks a button on the remote in his hand, making the screen display dots indicating the locations of planets while the team watches)
+
+### Trivia
+
+- This episode marks the introduction of the new Air Force , colloquially known as "space wings". It can be seen on Major General Henry Landry's uniform.
+- This is only the second episode of the series not to feature any characters from the original Stargate film. The first was the Season Six episode "Nightwalkers."
+- At least eighteen days have passed since the events of "The Pegasus Project", as it takes a BC-304 to travel from Atlantis to Earth.
+- It's revealed that since returning from Atlantis, the SGC has checked out Castiana and Sahal for the Sangraal without any luck. Castiana has a toxic atmosphere that is slowing the search considerably and while there are stone structures on Sahal, they appear to have been abandoned over 40,000 years ago.
+- Ba'al reveals that the planet with the Sangraal is one of the planets on the Ancient list of Stargate addresses obtained by Jack O'Neill from the Ancient Repository of knowledge on P3R-272. It was also hunted for by Anubis during his time on this plane of existence but he could never find it.
+- Lt. Colonel Samantha Carter mentions the brainwashing of the Jaffa High Council when talking to Agent Malcolm Barrett. She is referring to the episode "Stronghold".
+- This episode also marks the first time that Vala Mal Doran is seen wearing the SG-1 team uniform and also the first time she goes through the Stargate as a probationary member of Stargate Command.
+- When Dr. Sheffield is going over the DNA analysis with Carter, she mentions that all 13 DNA markers are identical. This is a reference to the DNA allele pairs used by CODIS to make a positive DNA comparison identification. (aka. Match).
+- Lt. Colonel Cameron Mitchell refers to one of the Ba'al's as Spartacus. This is a reference to the film Spartacus where each of Spartacus' men famously said "I'm Spartacus", just like each of the clones saying that they are the real Ba'al.
+- There are 11 locations where Ba'al clones are hidden.
+- There are a total of 20 Ba'al clones being held at the SGC.
+- Carter refers to the events of "Endgame", "Reckoning, Part 1" and "Reckoning, Part 2", Ba'al refers to those of "The Fifth Race" and "Stronghold" and Agent Malcolm Barrett refers to those of "Full Alert".
+- Michael Shanks (Dr. Daniel Jackson) does not appear in this episode. This is the first of four episodes this season not to feature Michael Shanks. He recently became a father again and wanted extra time off. As such, Jackson who is mentioned in the beginning of this episode is revealed to have returned to Camelot.
+- Beau Bridges said in a panel interview that "Insiders" was one of his favourite episodes to film, primarily because of all the "terrible Ba'al puns"; in fact the scene he shared with actor Peter Flemming, who played Malcolm Barrett, outside the elevator had to be reshot several times because initially both actors (and several of the crew) could not stop laughing at Flemming's deadpan delivery of the "few extra Ba'als" joke.
+
+### Study questions
+
+1. SG-1 travels to Camelot in "Insiders". What do they find there, and why does the mission matter?
+2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end?
+3. The synopsis opens: "An Al'kesh is shot down and crashed on Earth." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E05: Uninvited
+
+- Season 10, Episode 5
+- First aired 11 August 2006
+- Production code 1005
+- Written by Damian Kindler
+- Directed by Will Waring
+- Runtime 60 minutes
+- TVMaze rating 7.6
+
+### Summary
+
+While assisting SG-3 on an offworld mission, Teal'c encounters a savage alien creature that is killing the inhabitants. SG-1 investigates and learns that a parasite is to blame. The team suspects that the Ori are responsible, but they are shocked when they find out the real cause.
+
+### Plot
+
+Major General Henry Landry has ordered SG-1 and Vala Mal Doran to join him at O'Neill's cabin so they get to know one another better -- and to take a break from the constant pressure of the Ori. Driving his vintage black Mustang, Lt. Colonel Cameron Mitchell is the first to arrive despite getting lost.
+
+The others have been delayed. Teal'c is off-world assisting SG-3. Lt. Colonel Samantha Carter, in command of Stargate Command, can't join them until Teal'c and Reynolds return. Vala will travel with them. Dr. Daniel Jackson, in England, has found a private book collection concerning Merlin and Morgan Le Fay. Mitchell makes his first stuck-alone-with-your-boss faux pas when he remarks that Jackson is like a fat kid in a candy store, Landry reveals he was a big boy in his youth.
+
+They are not alone, however. An unseen observer is watching, using a cloaking field SG-1 has encountered before...
+
+On P9J-333, Teal'c observes the brutality of whatever has ripped villagers apart. Back at the SGC, Carter and Vala discuss the possibility that this creature is Ori-related. Vala volunteers her extensive experience hunting rare, deadly creatures. If her help isn't wanted, she'll devise activities for quality time at the cabin.
+
+Carter sends Teal'c, Vala, Reynolds and SG-3 and 25 back to P9J-333. Vala is thrilled; Teal'c is not, especially when Vala tries to negotiate splitting the money if they sell the captured creature. On the planet, there is another attack. Vala runs to the Dial Home Device to summon help. The creature and Teal'c follow. Teal'c uses a grenade to kill it.
+
+During a raging storm, Mitchell loses his third chess game to Landry before admitting that he hates it. Landry has been pondering Mitchell's comments about not being in charge ("Insiders"). After Mitchell says he's used to a clearer chain of command, Landry points out that Mitchell made it his personal mission to bring SG-1 back together. Mitchell admits he wouldn't change anything, that he has learned he needs the rest of SG-1. Landry expresses his assurance in Mitchell, but adds that winning will require them to work together. Mitchell's job is to see that that happens.
+
+As Mitchell prepares for bed, the power fails. Hearing a noise, he grabs a pistol. In the process of investigating he nearly shoots Landry, armed with a shotgun, as they round the same corner from opposite directions. They agree to try not to shoot one another before morning before finally turning in.
+
+Next morning, with the power and phones still out, Mitchell prepares to leave, but the road is washed out. The colonel is horrified by the prospect of another day alone with Landry. Back at Stargate Command, Carter is wide-eyed when Vala, who has used the Goa'uld healing device on the wounded of SG-25, actually sits in Landry's chair. But she draws the line when Vala attempts to put her feet on his desk.
+
+Dr. D. Redden performs an autopsy on the P9J-333 creature. A black worm-like animal emerges. Teal'c shoots it with a Zat'nik'tel it before it can attack the doctor.
+
+Encountering a wild-eyed hunter, Mitchell helps locate the man's friend, now dismembered like the people on P9J-333. Fearing an alien creature is loose, Mitchell and Landry set out to track it down. While they search, Landry reveals he was shot down and hunted by Viet Cong. Mitchell says he finds work relaxing -- that he's twisted that way. Soon another mutilated hunter is discovered.
+
+When another team returns with injuries, Carter concludes that the worms aren't an Ori creation, as they only appear on worlds where SG teams have disguised themselves using the Sodan Invisibility devices ("Babylon"). In addition, one device is missing from Area 51. Agent Malcolm Barrett, who has recently recovered from his brainwashing ("Insiders"), is investigating.
+
+Carter and Teal'c test the Sodan devices, hoping to attract the creatures. Emitting radiation, a worm transforms a docile host into a vicious mutant. When Teal'c has been cloaked for a short while, a worm appears. The device's own radiation has provided an inter-dimensional bridge.
+
+Mitchell follows a trail of blood to an invisible something. He orders that the cloaking device be turned off. The man using the device, a Trust agent who has been observing the cabin, has been shot. Carter surmises something worse than a bear is in the woods.
+
+Landry commandeers the hunt in the name of national security. A skeptical Sheriff Wade Stokes, who is assured by Landry that everything is fine, is mauled by a massive four-legged monster and dragged off.
+
+Carter hands out devices to SG personnel to track the creature. After nightfall the team locates the area of the woods it has been detected, but can't see it. It materializes several times before they kill it. To everyone's shock (minus Vala), a second creature appears and is quickly dispatched.
+
+The next day Teal'c, Vala, Carter, and Mitchell play poker in O'Neill's cabin. Carter admits that she is not a gambler, but Teal'c agrees, evoking her competitiveness. The others drop out. Teal'c eventually folds, much to Carter's delight. Mitchell commits his final faux pas by laughing about Landry thinking the second creature's attack was a joke. Pleased to see them relaxing, Landry joins the game.
+
+### Characters
+
+- Cameron Mitchell
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+
+### Planets
+
+- Earth
+- P2R-866
+- P3X-244
+- P9J-333
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Stargate
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Albert Reynolds (Eric Breker)
+- Dr. Redden (Keegan Connor Tracy)
+- Sheriff Stokes (John Murphy)
+- SG-11 Leader (Biski Gugushe)
+- Hunter (James Caldwell)
+- Hunter (Brock Johnson)
+- SG-25 Leader (Jodie Graham)
+- Trust Operative (Jason Bryden)
+- SG-25 Member (Alexander Mandra)
+
+### Quotes
+
+> **Carter:** I'll let him know we're going to be delayed a little bit.
+
+> **Vala:** I'm sure Colonel Mitchell will be very pleased to hear he's got more special alone time with the General.
+
+> **Landry:** Checkmate.
+
+> **Mitchell:** Yup. Too good for me, sir.
+
+> **Landry:** Pandering to the ego of a senior officer, Mitchell?
+
+> **Mitchell:** No. Truthfully I always hated the game. If you happen to have PlayStation I will happily kick your ass at Socom 3.
+
+> **Landry:** I believe in you, Colonel.
+
+> **Mitchell:** Thank you sir.
+
+### Trivia
+
+- When Lt. Colonel Cameron Mitchell quips about not wanting a Vice Presidential bird hunt, he is referring to an where then Vice President Dick Cheney accidentally shot his companion while hunting quail in Texas. The incident happened on February 11, 2006, 6 months before this episode aired.
+- While hunting for the Mutated Creature, Lt. Colonel Samantha Carter exclaims "Holy Hannah!" This was a favorite expression of her father, Jacob Carter.
+- Mitchell arrives in a 1965 Ford Mustang fastback.
+- At the 2008 Comic-Con, Beau Bridges thought that this was the best episode of Stargate SG-1.
+- This is the first appearance of SG-25. This also confirms the existence of SG-23 and 24.
+- Dr. Elizabeth Weir is mentioned in the episode by Carter.
+- This episode takes place one week after the events of "Insiders".
+- Teal'c refers to the events of "Sight Unseen".
+- General Landry says that he is hoping to see a while birdwatching, a species he claims is endangered. In reality, all eight species of inhabit tropical and subtropical areas and would not be found in Minnesota. Additionally, only one of the eight species is endangered&mdash;the , not the fulvous.
+- It is unclear who is in charge at Stargate Command when they hunt the creature in the forest as the four most senior officers are all present.
+- Michael Shanks (Dr. Daniel Jackson) does not appear in this episode. This is the second of four episodes this season not to feature Michael Shanks. He recently became a father again and wanted extra time off.
+- Jodie Graham (Colonel Peter Ludlow) previously played a Genii soldier in the Stargate: Atlantis episodes "The Storm" and "The Eye".
+- Biski Gugushe (SG-11 leader) previously played SF Guard in the Stargate SG-1 episodes "A Matter of Time", "Foothold" and "Menace".
+
+### Study questions
+
+1. SG-1 travels to P2R-866 in "Uninvited". What do they find there, and why does the mission matter?
+2. The synopsis opens: "Mysterious creatures attack several villagers on a couple of random planets SG teams visit." What causes this situation, and how is it resolved — or left open?
+3. What is the central problem in "Uninvited", and which character's choice decides how it ends?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E06: 200
+
+- Season 10, Episode 6
+- First aired 18 August 2006
+- Production code 1006
+- Written by Brad Wright, Robert C. Cooper, Joseph Mallozzi, Paul Mullie, Carl Binder, Martin Gero & Alan McCullough
+- Directed by Martin Wood
+- Runtime 60 minutes
+- TVMaze rating 7
+
+### Summary
+
+Mitchell eagerly awaits the next off-world mission, which will be his 200th trip through the Stargate. However, Martin Lloyd returns and seeks help with his movie script. The Pentagon (and General Jack O'Neill specifically) orders SG-1 to assist, much to SG-1's chagrin.
+
+### Plot
+
+Martin Lloyd returns to Stargate Command looking for assistance from SG-1 with his feature film script. The team is reluctant, especially Lt. Colonel Cameron Mitchell, who is excited about his next off-world mission which marks his 200th trip through an event horizon. However, when technical glitches prevent the team from gating off-world, they are stuck in the briefing room under the orders of Major General Henry Landry, because The Pentagon believes a successful science fiction film about intergalactic wormhole travel will serve as a good cover story to keep the Stargate Program a secret.
+
+The notes session, however, quickly devolves into the team members pitching their own versions of a successful sci-fi film, including: a zombie invasion (from Mitchell); a previously unseen mission where Colonel Jack O'Neill became invisible (from Lt. Colonel Samantha Carter); "tributes" to The Wizard of Oz and Farscape (from Vala Mal Doran); and Teal'c as a private investigator (from Teal'c himself). Additionally featured are a vignette of the team's mental image of a "younger and edgier" SG-1 (sparked by the studio's suggestion to replace the original Wormhole X-Treme! cast), a suggested scene by Martin that turns out to be both scientifically inaccurate and highly derivative of Star Trek, a version of the original movie where all the characters are marionettes, and even an imagined wedding that features the return of Major General Jack O'Neill. Also, there's a hint that O'Neill could have been Mitchell's father, as SG-1 had traveled back in time to 1969 in "1969", but it turns out to be just a joke. However, the planning session is all for naught, since the studio ultimately decides to cancel the movie in favor of renewing the series.
+
+SG-1, Jack, General Landry and Harriman all later head through the Stargate to P2C-106 with Cameron believing that they're going on a mission when in actuality, there's a party being for him to celebrate his 200th trip through the Stargate.
+
+At the end of the episode, the focus shifts ten years into the future into the year 2016 and shows an interview with the Wormhole X-Treme! cast and crew celebrating their 200th episode as well as renewed plans for a movie.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Lt. Gen. George Hammond
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Earth
+- P2C-106
+
+### Races
+
+- Asgard
+- Goa'uld
+- Jaffa
+- Tok'ra
+
+### Technology
+
+- Stargate
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Jack O'Neill (Richard Dean Anderson)
+- Lt. Gen. George Hammond (Don S. Davis)
+- Sgt. Walter Harriman (Gary Jones)
+- Martin Lloyd (Willie Garson)
+- Yolanda Reese / Major Stacy Monroe (Jill Teed)
+- Raymond Gunne / Dr. Levant (Christian Bocher)
+- Wormhole X-treme actor (Peter DeLuise)
+- Teal'c PI Announcer (Isaac Hayes)
+- Sgt. Sylvester Siler (Dan Shea)
+- Young Mitchell (Cory Monteith)
+- Douglas Anders / Grell (Herbert Duncanson)
+- Young Vala (Barbara Kottmeier)
+- Furling (Shirley Hill)
+- Furling (Jonathan Hill)
+- Asgard (Trevor Devall)
+- Young Daniel (Jason Coleman)
+- Young Carter (Julie Johnson)
+- Young Teal'c (Anwar Hasan)
+- Director (Martin Wood)
+- MSgt. Connor (Peter Kufluk)
+- Fuller (Richard Thompson)
+- Jaffa (Lauro Chartrand)
+- Jaffa (Chad Bellamy)
+- Master Sergeant O'Brien (Pierre Bernard)
+- Scottish Engineer (Brad Wright)
+- Wedding Guest (Michelle Comens)
+- Zombie (Rachel Griffin)
+- Blonde Goa'uld Hot Chick (Michelle Jeanpierre)
+- Wedding Guest (Christina McQuarrie)
+- Guard (Tyler McClendon)
+- Wedding Guest (Andy Mikita)
+- Wedding Guest (Leonard Chang)
+- Wedding Guest (Chic Gibson)
+- Scientist Zombie (Nicholas Podbrey)
+- Wedding Guest (Finn Michael)
+- Wedding Guest (Peter F. Woeste)
+- Wedding Guest (Jan Newman)
+- Wedding Guest (Doug Thar)
+- "Wormhole X-Treme!" series crewman (Lance Peverley)
+- Scientist Zombie (Todd Masters)
+- Wedding Guest (Mark Davison)
+- Wedding Guest (John G. Lenic)
+- Wedding Guest (Nicole Forest)
+- Wedding Guest (Barry Peters)
+
+### Trivia
+
+- This episode is so named as it is the 200th episode of Stargate SG-1, and is celebratory in nature, as well as being particularly marked as the first time original SG-1 member Major General Jack O'Neill (Richard Dean Anderson) has been seen since the beginning of Season 9 in the episode "Origin". On Hulu this episode was given the alternate title "Remember When."
+- This episode was preceded by the hour-long promotional documentary Sci Fi Inside: Stargate SG-1 200th Episode on the Sci-Fi Channel that was a look back at the highlights of the previous 9 seasons, featuring interviews with all the original regular cast, save for Don S. Davis (Lt. General George S. Hammond).
+- The plotline follows from the 100th episode seen in Season 5, "Wormhole X-Treme!".
+- The Episode makes a reference to Wizard of Oz with members of the Main Cast representing its characters. In the first of the Farscape 2-Part Mini Series, Ben Browder's character compares his travel companions to charters from Wizard of Oz during a scene where he tries to appeal to an Ancient race known as the Eidelons.
+- This episode is the only one out of the entire Stargate SG-1 series not to have the opening credits as the acting and writing credits were run during the Wormhole X-Treme! interview sequence.
+- According to Gateworld, the SCI FI Channel announced that they would not be renewing their order of Stargate SG-1 for the coming year the day after this episode was aired. Many fans denounced the timing of the announcement, as it was apparently given while the cast and crew were celebrating the episode's airing. It is ironic, too, as the episode spends so much time lampooning SG-1's endurance and past near-cancellations.
+- South Park's landmark 200th episode is also titled "200" and celebrates previous episodes with several references throughout.
+- During the zombie scene, Lt. Colonel Cameron Mitchell leaps over a bunch of boxes with the Atlantis expedition logo on them.
+- Martin Wood revealed in the commentary that the events of this episode never actually happened and therefore aren't considered canon.
+- Corin Nemec (Jonas Quinn) is the only SG-1 regular cast member not to appear in this episode.
+- Cory Monteith (Young Mitchell) previously played Genii Private in the Stargate: Atlantis episode "The Storm". He later died on July 13, 2013, at the age of 31 while staying at Vancouver's Fairmont Pacific Rim Hotel with the cause of death being revealed as a drug overdose.
+- Richard Dean Anderson (Major General Jack O'Neill) also guest starred in the Stargate: Atlantis episode "The Real World", which was originally broadcast on the same day (August 18, 2006).
+- Vala Mal Doran mentions that there is no sexy female alien in the script, a line previously heard in Season 5, "Wormhole X-Treme!".
+- The puppet sequence ends with SG-1 traveling through the Stargate, only to collapse on the other side as their strings are cut when the Stargate shuts down. As Teal'c was also a puppet, this implies that other beings in the universe are also puppets and would not be able to travel via the wormhole due to suffering the same fate. Use of the Stargate network would be restricted to beings without strings.
+- During the puppet scene where puppet Daniel is explaining the gate symbols, a closer look at the prop keyboard used by puppet Walter reveals a mischievous message.
+- From the beginning of Season 9 to episode "200", Lt. Colonel Cameron Mitchell steps through a Stargate on screen roughly 40 times.
+- The episode has the alternate name of "Remember When (200)". Streaming services such as Prime Video , YouTube and Fandango have it listed this way.
+
+### Study questions
+
+1. SG-1 travels to P2C-106 in "200". What do they find there, and why does the mission matter?
+2. What is the central problem in "200", and which character's choice decides how it ends?
+3. What does "200" change for the team or the galaxy — what is different afterwards?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E07: Counterstrike
+
+- Season 10, Episode 7
+- First aired 25 August 2006
+- Production code 1007
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Andy Mikita
+- Runtime 60 minutes
+- TVMaze rating 8.1
+
+### Summary
+
+After Adria's followers on a planet are wiped out, she attempts to learn the location of this powerful new weapon.
+
+### Plot
+
+On an alien world, Adria — the "Orici" and who is now a young woman in her mid twenties— addresses a gathering of the newest followers of Origin, a village of humans. SG-1, who are on a reconnaissance mission has secreted themselves amongst the crowd, posing as simple villagers. As the speech ends and Adria leaves, a massive radiation burst is emitted from the world's Stargate.
+
+Fortunately the Earth ship Odyssey is in orbit. On board, Major Kevin Marks is keeping an eye on things before he detects the approaching wave front of the radiation and as such, Colonel Paul Emerson, the Odyssey's commander orders SG-1 to be extracted. The team are successfully beamed up just as the wave hits with the beam sweeping over the village.
+
+A while later, a team from the Odyssey return to the planet in hazmat suits and examine the village and discover it untouched except for the complete erasure of all living organic tissue (dead organic tissue, such as clothing, remains). Upon hearing this, Lt. Colonel Samantha Carter and Teal'c realize the only weapon known to them capable of such a feat is the Superweapon on Dakara, built by the Ancients.
+
+SG-1 decides they cannot pass up the opportunity to examine the unmanned and completely accessible Ori warship left intact by the superweapon. Carter locates the bridge of the ship which is very similar in design to Ancient technology and Teal'c and Lt. Colonel Cameron Mitchell locate the ship's power source and plant C-4 on it. Unfortunately, they are not the only ones with the idea to explore the vessel, a group of Jaffa led by a jaffa named Bo'rel is also aboard. During the confrontation the lights throughout the ship flicker and machinery within it begins to hum with activity. Bo'rel, with a rigid mind set of the superiority of the Jaffa, will do whatever he believes is necessary to fight the Ori threat—and captures Teal'c and Mitchell, telling them that he intends to seize the Ori warship for the Jaffa. Carter requests that the Odyssey beam them out but whatever it was that caused the lights to flicker earlier has raised the ship's shields and the beam out fails. Three Ha'tak vessels then drop out of hyperspace in orbit and Odyssey on Carter's advice leaves to prevent a possible confrontation as they can't risk losing another ship. Bo'rel and his men attack and successfully zat Mitchell and Teal'c, capturing the two while Bor'el's men search for Vala, Daniel and Carter.
+
+Meanwhile, Bra'tac comes to Earth to meet Major General Henry Landry, informing him of the use of the Superweapon. Together they travel to Dakara and confront Se'tak, the new Jaffa military leader, about his genocidal tactics in the war against the followers of the Ori. But Se'tak stands by his decision to use a powerful Ancient device against their enemy, even though its use violates the Jaffa's agreement with the Tau'ri—and will result in the deaths of millions of innocents on Ori occupied and oppressed worlds. Se'tak hopes that one day they will capture enough Ori ships to make a stand against the enemy, but believes that until then this great cost is acceptable to avoid the even higher cost of defeat.
+
+Meanwhile, Bor’el having heard Mitchell talking to Carter over their radios calls to the rest of SG-1 to surrender or he will harm Teal’c and Mitchell. Before Carter answers Dr. Daniel Jackson does and suggests to him that the humans and Jaffa work together. However Bor'el refuses, declaring that his people will never be dependent on another race again. Daniel continues to try and reason with Bo'rel but he and Vala Mal Doran are at that moment captured by a Jaffa patrol.
+
+Adria, who has apparently survived the attack, reappears and captures Daniel and Vala by killing the Jaffa with her telekinesis. Daniel attempts to stun her using a Zat'nik'tel but she begins to telekinetically choke Daniel demanding that they tell her what happened to her new followers on this planet. Despite her best efforts she cannot force the information from Daniel's mind. Daniel and Vala try to reason with Adria.
+
+With help from Carter who has returned from the bridge, Mitchell and Teal'c escape from the Jaffa and decide to head for the Stargate.
+
+Meanwhile, Adria, increasingly frustrated with the lack of answers responds by reviving a Jaffa warrior she had killed earlier and forces the Jaffa soldier to give up the location of the weapon that wiped out her new followers. With the information having been obtained, Adria then kills the Jaffa soldier again, this time for good by using her telekinesis to break his neck. She then reactivates and operates the Ori warship, without any apparent act except force of will, setting a course for Dakara.
+
+On Dakara, Landry challenges the fact that Se'tak chose a human-populated world to target, and not one of the Jaffa worlds that have capitulated to the Ori invaders. He also points out that the use of the weapon violates the agreement between the humans and Jaffa, but Se'tak, paranoid and mistrustful of the humans' motivations, refuses to listen. Moments later he has both Landry and Bra'tac captured suspecting that as the Jaffa nor the Ori could be in control of the warship that it must have been the Tau’ri who have flown it into orbit and destroyed the three Ha'tak ships.
+
+On the Odyssey, Marks's scans are coming up empty with Marks voicing his fear that they may have lost SG-1. Emerson, on the other hand isn't willing to give up and has a good guess as to where the Ori ship is going before telling Marks to set a course for Dakara.
+
+Adria tells Daniel and Vala, that soon the bulk of the Ori forces will arrive in this galaxy, and if all goes to plan, the Ori will completely control the entire Milky Way galaxy in less than a year. She also wants to keep both Daniel and Vala prisoner. She plans to turn Vala into an icon for the followers of Origin as the mother of the Orici, and states that the Ori have special plans for Daniel, but does not mention what they are.
+
+Carter, Mitchell and Teal’c go to the bridge and find it unmanned, Carter remains to try and override the primary systems. Mitchell and Teal’c encounter Bo'rel and convince him that the vessel is under the control of a common enemy. The ship arrives at Dakara and Mitchell decides to destroy the powercore using the C-4 they planted earlier. Unfortunately Adria has prevented the C-4 from detonating. The Jaffa attack the room she is holding Daniel and Vala prisoner in, but she seals the door.
+
+As this happens, the Odyssey emerges straight from hyperspace in the nick of time and heads for the planet. Emerson contacts SG-1 with Sam telling him that she's working on getting rid of the shield and tells Emerson and his crew to stand ready.
+
+Se'tak orders that the Dakara superweapon be used once again so that it can wipe out all life on board the Ori ship. Landry and Bra'tac attempt to protest but can do little but watch as the superweapon is brought online.
+
+Daniel tells Adria about the Ancients with Adria stating that the Ancients won't interfere because as far as Adria herself is concerned, the Ori have free rein over the entire Milky Way Galaxy.
+
+Carter continues her attempts to deactivate the shielding and succeeds. On Emerson's command, all of SG-1 are beamed off and the Odyssey jumps to hyperspace to avoid the wavefront of the superweapon which the Jaffa have deployed in a last ditch effort against the warship.
+
+The desperate defense set up by the Jaffa succeeds only in killing their own warriors aboard the Ori ship, since Adria is immune to the superweapon. Eager to destroy the only real threat to the Ori, Adria fires the warship's beam weapon directly at the superweapon.
+
+Bra'tac and Landry manage to escape through the Stargate before the superweapon, and the mountain that housed it, is completely annihilated.
+
+Back at the SGC, SG-1 receives word that not only has Dakara been devastated but five more planets have fallen to the Ori, including Tau'ri allies Hebridan and Langara.
+
+With the Dakara superweapon destroyed and the Ori continuing to convert countless planets, Merlin's anti-Ori weapon is now needed more than ever.
+
+### Characters
+
+- Adria
+- Bra'tac
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Amaunet
+- Celestis
+- Dakara
+- Earth
+- Hebridan
+- Langara
+- Unnamed star
+
+### Races
+
+- Ancients
+- Goa'uld
+- Jaffa
+- Ori
+
+### Technology
+
+- Iris
+
+### Story arcs
+
+- The Free Jaffa Nation
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Master Bra'tac (Tony Amendola)
+- Adria (Morena Baccarin)
+- Col. Paul Emerson (Matthew Glave)
+- Sa'tac (David Andrews)
+- Bo'rel (Richard Whiten)
+- Kevin Marks (Martin Christopher)
+- Jaffa (Sylvesta Stuart)
+- Lt. Evans (Shiraine Haas)
+- Jaffa (Aleks Holtz)
+- Prior (Peter Nicholas Smyth)
+- MSgt. Connor (Peter Kufluk)
+- Jaffa Guard (Hugo Steele)
+- Jaffa (Brad Kelly)
+- Jaffa (Efosa Otuomagie)
+- Jaffa (James Michalopolous)
+- Jaffa (Glenn Ennis)
+- Jaffa (Todd Scott)
+- Odyssey Crewman (Darren Hird)
+- Jaffa (Lance Gibson)
+
+### Quotes
+
+> **Vala:** Can I ask you a question?
+
+> **Jackson:** Just the fact that you have to ask me to ask me makes me think I should say no.
+
+> **Mitchell:** Winning shows strength. Winning without fighting shows true skill.
+
+> **Mitchell:** No. Landry said it to me. I think he was quoting Sun Tzu. Or... it could've been Dr. Phil.
+
+> **Landry:** Sometimes you make the right decision. Sometimes you make the decision right.
+
+> **Harriman:** Patton.
+
+> **Landry:** That one's Dr. Phil.
+
+> **Vala:** Listen, we're not rejoining the fleet. You're coming with me.
+
+### Trivia
+
+- Initial reports on Gateworld stated that Adria would reveal that the Goa'uld Staff weapons were based on Ancient design and would have commented on how the Goa'uld stole much of their knowledge from the Ancients.
+- This episode marks Teal'c's 200th appearance on Stargate SG-1, as he did not appear in "Prometheus Unbound".
+- The Temple of Dakara is destroyed in this episode. This destruction of which fractured the Free Jaffa Nation, as they lost their capital city and political leadership.
+- Five more worlds have fallen to the Ori, two of which are Hebridan and Langara. Langara was the home planet of Jonas Quinn, though Jonas is not mentioned in this episode. It's later shown that Langara is liberated when the Ori are defeated, but the fate of Hebridan is unknown.
+- Adria mentions that she and the Ori will be keeping Dr. Daniel Jackson alive, because they "have plans for him." In later episodes, she attempts to use him to retrieve the Sangraal, and seeks to use him to convert Earth to Origin.
+- In the episode "Threads", Bra'tac said that the Free Jaffa Nation had agreed to destroy the weapon on Dakara as it was nearly used by Anubis to wipe out all life in the Milky Way Galaxy. Its use in this episode means that the Jaffa did not honor their word to destroy the weapon.
+- Major General Henry Landry refers to the events of "Reckoning, Part 1" and "Reckoning, Part 2" while Jackson refers to those of "Children of the Gods" and "Forever in a Day".
+- Daniel Jackson is seen wearing new glasses for the first time, most notably the rectangular-framed glasses of late, replacing the circle-shaped glasses he has been wearing ever since his appearance in the Stargate SG-1 Season 1 premiere episode, "Children of the Gods". Jackson would continue wearing these glasses through the rest of Stargate SG-1 Season 10 and also in his guest appearances in both Stargate: Atlantis and Stargate Universe as well as Stargate: The Ark of Truth and Stargate: Continuum.
+- Morena Baccarin (Adria) is best known for playing Inara Serra in Firefly and Serenity and Anna on V. She is the third Firefly cast member to guest star on a Stargate series, the first being Adam Baldwin in Stargate SG-1 episode "Heroes, Part 1" and "Heroes, Part 2" and Jewel Staite in the Stargate: Atlantis episode "Instinct" as Ellia and a recurring role as Dr. Jennifer Keller during Season 4 and Season 5 of Stargate: Atlantis.
+- Aleks Holtz (Jaffa) previously played a Guard in the Stargate: Atlantis episodes "The Lost Boys" and "The Hive".
+
+### Study questions
+
+1. SG-1 travels to Dakara in "Counterstrike". What do they find there, and why does the mission matter?
+2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
+3. The synopsis opens: "The people of a world that has succumbed to the religion of Origin are all mysteriously wiped out by an unknown force." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E08: Memento Mori
+
+- Season 10, Episode 8
+- First aired 8 September 2006
+- Production code 1008
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.8
+
+### Summary
+
+Vala finds herself alone in a city with no memory of her identity or past life. Meanwhile, Mitchell and Teal'c question a man named Weaver who may have information about Vala's whereabouts.
+
+### Plot
+
+For some reason, Vala Mal Doran is working as a waitress in Sol's Diner. She gets along well with the customers and the cook. Suddenly, a pair of criminals attempt to rob the restaurant. Vala quickly takes them down in hand-to-hand combat much to everybody's surprise, including Vala's.
+
+The scene then rewinds three weeks earlier to a fancy restaurant Vala and Dr. Daniel Jackson are having dinner together, since they have spent so little time off-base for recreation, though Vala insists that Daniel is taking her out on a date (a fact which Daniel vehemently denies).
+
+As she leaves the table to go to the bathroom, Vala is ambushed, drugged, and kidnapped by an unknown assailant. Once Daniel realizes what has happened, it is too late. Vala and her kidnappers are gone.
+
+Vala wakes up in an abandoned warehouse, strapped to an alien machine. She has been captured by The Trust because Athena, a Goa'uld who knew Qetesh (for whom Vala had been a host), believes that Vala possesses repressed memories that can lead her to the Clava Thessara Infinitas, an unimaginable treasure left behind by the Ancients. Using a Goa'uld Memory recall device, the Trust attempts to forcibly retrieve Vala's repressed memories.
+
+Meanwhile, Lt. Colonel Cameron Mitchell, Teal'c, Lt. Colonel Samantha Carter, and Daniel manage to track down the locations of several Trust safe houses and simultaneously raid all of them. The safe house SG-1 raids turns out to be a dead end, but another team raids the correct safe house and a firefight ensues between the soldiers and the Trust. During the fight, a stray Zat'nik'tel bolt strikes the memory device, causing Vala to lose her memories. With both sides still fighting, a dazed and confused Vala manages to escape and disappear.
+
+Back at Stargate Command, Sam reports that the raids didn't turn up anything except for SG-15. Tragically, they lost all members of the team as well as three members of the local team with one witness reporting he saw Vala making a run for it. Teal'c then wonders why Vala hasn't attempted to contact the SGC.
+
+Daniel and Teal'c interrogate a man named Weaver (the man who was interrogating Vala with the device) in the isolation room, while Mitchell and Carter watch. Weaver isn't very forthcoming with information, and is clearly concerned about what will happen to him if he helps them. Teal'c whispers something in Weaver's ear, causing him to lose all of his courage and tell SG-1 everything he knows.
+
+Meanwhile, a confused Vala wanders the streets of a city alone; being hungry, she enters a diner. When she tries to skip out on the bill, the owner, Sal, stops her. She confesses that she has no way to pay her bill ... and, in fact, she doesn't even remember who she is. She has no memory of her life before she walked into his diner. Sal offers her a job as a waitress, which she takes. Time passes, and Vala begins to get the hang of her new job. However, she experiences disturbing visions (pieces of her repressed memory) and has a nagging feeling that being a waitress just isn't her lot in life. She refuses to seek medical attention. Now the first scene of the episode is shown again, as the criminals enter and Vala defeats them.
+
+She is then taken to the local police station, where Detective J. Ryan is suspicious of Vala's superior combat skills. When Vala can't even tell him her real name, he decides to detain her and begins sending out fliers seeking to find anybody who can identify her. Both the SGC and Trust receive a flier and race to retrieve Vala. Trust agents disguised as Air Force personnel reach the police station first and take Vala with them. SG-1 arrives minutes later and, realizing what has happened, Mitchell commandeers a motorcycle and sets off in pursuit. A scared Vala then attacks the Trust agents, causing their car to crash. Mitchell catches up with them, but is injured by one of the Trust agents before he kills the man. Vala, unsure whether Mitchell is a friend or enemy, takes him prisoner.
+
+SG-1 tracks Mitchell down and find him semi-naked and handcuffed to a motel bed. Vala, realizing that she is being tracked, flees into a nearby warehouse. SG-1 pursues her but runs into several Trust agents. A firefight ensues, and SG-1 defeats the agents. Vala attempts to flee again but is stopped by Daniel, who convinces her that he and SG-1 are friends.
+
+Vala refuses to believe him but before she can do anything, she receives another group of flashbacks which consist of her remembering herself, SG-1 and Landry in a mission briefing, Daniel in a hallway at the SGC, Daniel riding in an elevator and smiling at her over his shoulder.
+
+As the flashbacks fade, Vala begins crying, suggesting that she finally remembers who she is. She lowers the gun with Daniel taking it from her and setting it aside before he pulls Vala into a hug just as the rest of SG-1 arrive.
+
+Back at the SGC, Vala recovers her memory and after telling everyone she's been cleared for active duty is given a gift by Major General Henry Landry.
+
+Vala opens the box and inside are SG-1 badges. As of this moment, she is now a fully-fledged member and also a permanent member of SG-1 with her teammates congratulating her.
+
+When Mitchell proposes going to a rib restaurant near his place to celebrate, Vala tells Daniel that they'll have to finish their date next week.
+
+When Daniel denies that it was a date, the team merely walks out the room without saying a word.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Earth
+- Galar
+
+### Races
+
+- Ancients
+- Goa'uld
+- Jaffa
+- Ori
+- Tok'ra
+
+### Technology
+
+- Sarcophagus
+- Staff weapon (Ma'Tok)
+- Stargate
+- Zat'nik'tel (Zat gun)
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Charlotte Mayfield / Athena (Sonya Salomaa)
+- Sal (Don Stark)
+- Det. J. Ryan (Adrian Holmes)
+- Weaver (Brendan Beiser)
+- Devon (Peter Benson)
+- Driver (Sean Owen Roberts)
+- Leader #2 (Rob Hayter)
+- Mother (Rachelle Miron)
+- Guy #1 (Phillip Mitchell)
+- Hostess (Rimple Sumer)
+- Fake Carter (Patricia Harras)
+- Kakalios (Ian Brown)
+- Waiter (Brian Davies)
+- Father (Stephen Powell)
+- Waitress (Heather Christie)
+- MSgt. Connor (Peter Kufluk)
+- Neufeld (Mike Cook)
+- News Reporter (Dagmar Midcap)
+- Diner visitor (Peter DeLuise)
+- Server (Jeffrey Bowyer-Chapman)
+- Shaner (Nickolas Baric)
+- SGC Officer (Tyler McClendon)
+- Robber (Dan Rizzuto)
+- Driver (Lauro Chartrand)
+
+### Quotes
+
+> (Both Vala and Jackson start talking at the same moment, then stop)
+
+> **Jackson:** Listen... uh... let me start.
+
+> **Vala:** Okay.
+
+> **Jackson:** Um, look, I know it hasn't been easy for you... adjusting to your new life here, learning to trust other people, and, most importantly, refusing the temptation to fall back on your old ways. But you have worked hard to make a place for yourself with us and dinner tonight is my way of saying 'thank you'. Thank you for proving me right when I said we could take a chance on you.
+
+> **Vala:** I don't know what to say.
+
+> **Jackson:** Say what you were going to say before I interrupted.
+
+> **Vala:** Okay, I need to use the bathroom.
+
+> **Weaver:** How are you feeling?
+
+### Trivia
+
+- The building used by The Trust in this episode, "Westminster Boiler & Tank", is also used by the Trust in the season eight episode "Affinity". New Westminster is also the location in British Columbia where this episode was partially filmed. Perhaps coincidentally, Westminster is also the name of a city in Colorado.
+- Although Dr. Daniel Jackson says the Clava Thessara Infinitas may potentially be nothing more than an elaborate hoax, it goes on to play a significant role in later episodes.
+- Sol's Diner is in fact The Corner Cafe, located at 1490 Pemberton Avenue in North Vancouver, British Columbia, where this episode was partially filmed.
+- Lt. Colonel Samantha Carter makes a reference that Lt. Colonel Cameron Mitchell "keeps losing his pants." This is a reference to Mitchell losing his uniform in "Ripple Effect" from season nine.
+- The episode shares a title with The X-Files season four episode Memento Mori. Vala Mal Doran mentions watching reruns of The X-Files.
+- "Memento Mori" is a Latin phrase translated as "Remember your mortality", "Remember you must die" or "Remember you will die". It refers to a genre of artworks that vary widely but which all share the same purpose: to remind people of their mortality, an artistic theme dating back to antiquity.
+- Among the memories displayed as Vala's mind is probed are Serpent Guards advancing on the prisoners in the pilot episode "Children of the Gods" and the launching of the Death Gliders from behind Vorash's sun from the Season 4 finale "Exodus".
+- In a nice bit of continuity, the scar from the injury Mitchell received in "Babylon" is visible while he is handcuffed to the bed.
+- When Mitchell is chasing Vala's kidnappers on the motorcycle, you can see a sign on the side of the road that says "Ladner" "Surrey". was the location of the production shooting.
+- This is the first episode since "Homecoming" in which SG-1 has five members.
+- Vala attempting to mislead the officer by creating a fake name by reading from the noticeboard behind him is a reference to the film . Unfortunately, her choice of a child's drawing with the words 'To Dad' didn't make a convincing name.
+- According to the audio commentary, the scene where Major General Henry Landry is handed the police public information bulletin had to be re-shot as a different photo of Vala had been used as opposed to the same bulletin in the scenes immediately before and immediately after. As CMSgt. Walter Harriman is carrying it in the corridor outside you can still see that it is black and white showing only the face head on whereas when Landry examines it is now in color and a slightly side on profile showing the head and upper torso.
+- While trying to jog Vala's memory, Mitchell tells her she's an alien, though human, and more human than most of his neighbors, "especially the guy in 304." 304 is the class ID of the Daedalus-class battlecruisers.
+- Amanda Tapping (Lt. Colonel Samantha Carter) guest starred in the Stargate: Atlantis episode "McKay and Mrs. Miller", which was originally broadcast on the same day (September 8, 2006).
+- Jackson refers to the events of "Beachhead" while Mitchell refers to those of "Collateral Damage".
+- Sean Owen Roberts (Driver) would go on to play the leviathan Chet in Supernatural. The leviathans share some similarities with the Goa'uld, including the ability to impersonate humans and the secret infiltration of human organizations.
+- Brendan Beiser (Weaver) previously played Tavius in the Stargate: Atlantis episode "The Tower". He is best known for playing Agent Pendrell on The X-Files.
+- Adrian Holmes (J. Ryan) previously played Sgt. Krieger in the Stargate SG-1 episode "Nightwalkers".
+- Phillip Mitchell (Robber 1) previously played Jaffa #2 in the Stargate SG-1 episode "The Serpent's Lair" and Major Thomas Graham in the episode "Divide and Conquer".
+
+### Study questions
+
+1. SG-1 travels to Galar in "Memento Mori". What do they find there, and why does the mission matter?
+2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end?
+3. The synopsis opens: "While out having dinner with Dr." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E09: Company of Thieves
+
+- Season 10, Episode 9
+- First aired 15 September 2006
+- Production code 1009
+- Written by Alan McCullough
+- Directed by Will Waring
+- Runtime 60 minutes
+- TVMaze rating 8.1
+
+### Summary
+
+Mitchell attempts to infiltrate the Lucian Alliance in order to rescue members of the SG-1 team from the fallout of an Alliance civil war.
+
+### Plot
+
+The Odyssey goes on a mission to explain the possibility of a second Supergate, only to fall into a trap organized by the Lucian Alliance.
+
+Three Goa'uld Ha'taks belonging to the Alliance begin attacking the Odyssey as it emerges from hyperspace and the Odyssey is eventually lured into a minefield with the effects leaving the Odyssey badly damaged and Lt. Colonel Samantha Carter and Major Kevin Marks are both knocked unconscious in the explosion.
+
+In desperation, Odyssey commander Colonel Paul Emerson radios Stargate Command, informing them of the situation with Major General Henry Landry soon telling Lt. Colonel Cameron Mitchell, Dr. Daniel Jackson and Vala Mal Doran of what's happened.
+
+Carter and Emerson soon meet the man responsible: Anateo. His right-hand man, Solek threatens Emerson's life with Solek eventually shooting Emerson dead and in cold blood in the hope that it will force Carter to follow Anateo's orders. Anateo believes that his victory will enable him to overthrow Netan, who he believes has failed the Alliance.
+
+The capture of the ship is a great victory, but Anateo wants more: he uses it as bait to try and capture SG-1. He is partially successful, capturing Daniel and Vala.
+
+Later, Mitchell reports back to Landry. Clearly the Lucian Alliance is behind this, prompting Mitchell to hatch a plan to get his team back: he will go undercover as one of Netan's own seconds, and infiltrate the Lucian Alliance.
+
+Mitchell visits Netan under the guise of Kefflin, one of Netan's close friends who runs a Kassa operation on the outskirts of the galaxy. Kefflin is known to be reclusive, and few of the other Alliance leaders knows what he looks like. When he is beaten and brought before Netan, he pricks him with the Reol chemical (the same one Daniel used to impersonate Yu's personal servant in Season Five's "Summit") to convince him that Mitchell is Kefflin, a dear friend. The plan works.
+
+Mitchell covertly transmits their conversations to Teal'c, who listens from a cloaked Tel'tak nearby. But when Teal'c is captured and brutally interrogated by Netan's men, Mitchell must think quickly. He convinces Netan that he's the man who can get answers from Teal'c.
+
+Meanwhile, on the Odyssey, Anateo forces Carter to bring the ship's systems back online, which she begins to do, stalling as long as she can while trying to secretly free the rest of the crew. She manages to cause a momentary brownout, which also unlocks a hatch in the cargo bay where the crew is being held. Daniel and Vala escape and begin taking back the ship. When Anateo discovers what Carter has done, he threatens to shoot her, but Vala manages to beam him into space at the last minute. The crew retakes the ship without any further apparent issues and set to work on fixing the ship, focusing mostly on the hyperdrive.
+
+Word finally reaches Netan that the Odyssey has been found. The bearer of the news is Tenat, the Lucian Alliance trader that SG-1 double-crossed ("The Ties That Bind"). He recognizes Mitchell but keeps silent, believing that whatever Mitchell is planning will be highly profitable, and demands a cut. Netan orders his and Tenat's Ha'tak ships to rendezvous with the Odyssey so that they can claim it and deal with Anateo's betrayal.
+
+Upon reaching the Odyssey and learning of Anateo's demise, Netan demands that the Tau'ri ship, still without hyperdrive power, to surrender. Daniel takes command of the Odyssey to try to buy time for Carter and Vala to repair the hyperdrive so they can escape. Netan storms on to the bridge of Tenat's ship, accusing Tenat of hiding the truth of Mitchell's identity from him. To prove his loyalty to Netan, Tenat fires on the other Ha'tak, believing Mitchell (as Kefflin) to be in command in Netan's absence. He is shocked when Netan appears on the viewscreen, demanding to know why Tenat attacked him. In fact, it was Mitchell, who had previously jabbed Tenat with the same Reol chemical, that was posing as Netan on Tenat's ship.
+
+On the Odyssey, Vala desperately jams a control crystal into the hyperdrive engine system against Carter's better judgment. However, it is a lucky move as the system immediately begins to power up. Netan's ship starts battling Tenat's ship as Teal'c contacts the Odyssey for beam out. Marks beams Teal'c and Mitchell to the Odyssey and it jumps to hyperspace as Netan destroys Tenat's ship, killing him.
+
+As the Odyssey makes its way home, SG-1 reflects upon the fact that in addition to the Ori, Earth is now officially at war with the Lucian Alliance.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Dakara
+- Earth
+- Unnamed star
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Col. Paul Emerson (Matthew Glave)
+- Netan (Eric Steinberg)
+- Vashin (Tim Perez)
+- Anateo (Rudolf Martin)
+- Keflin (Scott McNeil)
+- Major Escher (Michael Rogers)
+- Solek (Sean Campbell)
+- Gavos (Hawthorne James)
+- Lorzan (Adrien Dorval)
+- Kevin Marks (Martin Christopher)
+- Tenat (Morris Chapdelaine)
+- Henchman (Dean McKenzie)
+- Slaviash (Joey Aresco)
+- Alien Lt. (Geoff Redknap)
+- MSgt. Connor (Peter Kufluk)
+- Senior Airman Mark Stern (Mike Cook)
+- Lucian Officer (Greg Zach)
+- Netan's guardsman (Brett Chan)
+- Lucian Guardian (Chad Bellamy)
+- Lucian Guardian (Loyd Bateman)
+
+### Quotes
+
+> **Mitchell:** Yep. She's a real beauty.
+
+> **Vala:** Stabilizers are a bit wonky, I'm afraid. Makes for a bumpy ride. But it's all perfectly safe.
+
+> **Mitchell:** Really?
+
+> **Vala:** Not exactly.
+
+> **Jackson:** We gave you as much raw naquadah as you needed and all you came up with was this piece of junk?
+
+> **Vala:** People's lives are at stake, Daniel. Do you honestly think that I cheaped out on the ship and pocketed the difference? (an alarm goes off.)
+
+> **Mitchell:** What's that?
+
+> **Vala:** Life support seems to be failing. (to Teal'c.) Can you take over? (She changes crystals and the alarm stops.)
+
+### Trivia
+
+- This episode marks Stargate SG-1 surpassing The X-Files as the longest running North American science fiction series at that time. This was later surpassed by Smallville in 2011. The X-Files then regained the record with season 11 in 2018.
+- This episode also marks the final appearance of Colonel Paul Emerson whose death also marks the second time that the commander of a USAF battlecruiser dies on a mission. The first was Colonel Lionel Pendergast of the Prometheus, who was killed when Prometheus was destroyed by an Ori weapon ("Ethon"). The Ori are also conjectured, but not confirmed, to have killed Russian Colonel Chekov of the Korolev at the Battle of P3Y-229 ("Camelot").
+- According to Teal'c, the Free Jaffa Nation has degenerated into warring factions, some of which blame the Tau'ri for the devastation of Dakara.
+- Lt. Colonel Samantha Carter's escape plan with Dr. Daniel Jackson and Vala Mal Doran is similar to that of Janeway, Torres and Chakotay on the Star Trek: Voyager episode "Waking Moments". Both involve the crew retaking the ship by causing a diversion so that crew members can use the service corridors to move about unnoticed.
+- The mines that the Odyssey hits look like the Tobin mines from "The Serpent's Venom".
+- Lt. Colonel Cameron Mitchell (as Netan), still wears the uniform of Kefflin. Netan's uniform has four gold bars on it while Kefflin's only has three. This is an early sign that it wasn't the real Netan on Tenat's ship.
+- This is the first episode of the series in which Vala Mal Doran can be seen in the official SG-1 uniform joining the team through the gate at the end of the Title sequence. The ending has also been altered so that instead of Mitchell, Carter, Teal'c and Jackson going through the Stargate together which was seen in previous episodes of Stargate SG-1 Season 9 and the first part of Season 10, this time around, Mitchell, Carter and Teal'c go through the Stargate first while Jackson hangs around to wait for Vala before they both go through the Stargate together.
+- Mitchell refers to the events of "Summit", "Last Stand", "Camelot" and "Flesh and Blood" while Jackson refers to those of "Prometheus Unbound".
+- Joey Aresco (Slaviash) previously played Mr. Parker/Parker's Goa'uld in the Stargate SG-1 episode "Full Alert".
+- Scott McNeil (Kefflin) previously played Townsperson in the Stargate SG-1 episode "Nightwalkers".
+- Michael Rogers (Major Escher) previously played Colonel John Michaels in the Stargate SG-1 episode "The Gamekeeper" and Colonel Richard Kendrick in the episode "Affinity".
+- Sean Campbell (Solek) previously played SSgt. Bridges in the Stargate SG-1 episode "1969" and Solen Sincha in the Stargate: Atlantis episode "Trinity".
+- Geoff Redknap (Oranian Lieutenant) previously played Old Marshall Sumner in the Stargate: Atlantis episode "Rising", Jup in the Stargate SG-1 episodes "Prometheus Unbound" and "The Ties That Bind" and Old John Sheppard in the episode "Common Ground".
+
+### Study questions
+
+1. SG-1 travels to Dakara in "Company of Thieves". What do they find there, and why does the mission matter?
+2. This episode forms part of Tau'ri-Lucian Alliance war. What leads into it, and what has changed by the end?
+3. The synopsis opens: "The Odyssey is hijacked by Anateo of the Lucian Alliance." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E10: The Quest
+
+- Season 10, Episode 10
+- First aired 22 September 2006
+- Production code 1010
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Andy Mikita
+- Runtime 60 minutes
+- TVMaze rating 8.1
+
+### Summary
+
+The SG-1 team continues their quest for the Holy Grail, an Ancient device capable of killing the ascended Ori. They learn that an old nemesis is also looking for the device.
+
+### Plot
+
+The Quest for the Holy Grail continues, as SG-1 hunts for the mythical "Sangraal" -- believed to actually be an Ancient device invented by Merlin, which can kill the ascended Ori. The Ori have launched a bloody crusade to convert our galaxy to forcible worship, and SG-1 hopes that if their "gods" are destroyed the followers will cease their campaign.
+
+Late at night, both Dr. Daniel Jackson and Vala Mal Doran stumble on the key to finding the world the Sangraal is hidden on: the gate addresses of the three planets King Arthur and his Knights of the Round Table visited combine into a fourth address. Jackson discovered this by noticing how the planets were related to each other in space; Vala suddenly got the idea in a dream.
+
+The team visits a medieval-style village near that world's Stargate, where they meet Osric, a frail old librarian who keeps watch over the entire village's material related to the Sangraal. But they aren't the only ones looking for it: Ba'al is also searching for the device, having passed through three days before.
+
+Osric warns them that many have come to him looking for the Sangraal, and have never returned from their quest. The way is perilous (the woods in which it is said to be located was cursed by Morgan Le Fay), and the legendary prize is guarded by a great dragon. Lt. Colonel Samantha Carter doubts that it's an actual dragon, believing it to be some form of advanced security system. Furthermore, an ancient scroll known as the Parchment of Virtues advises that seekers of the Sangraal must possess five virtues: prudence, charity, kindness, wisdom, and faith.
+
+The team finally has a solid lead on where the Merlin's anti-Ori weapon is, but Osric refuses to show them the map that Morgan left behind, as the last group of travelers -- Ba'al and his minions -- tried to steal it. At that moment Ori soldiers storm the city and declare the planet under Ori rule. With the help of a local Barkeep, the team manages to escape the Ori troops, and convince Osric to lead them to the Sangraal.
+
+While moving closer to the forest, the team is surprised to find dozens of people frozen in time. Carter explains that the people are trapped in a time dilation field and a small corridor of real time leads further into the bubble. Using a special meter and by throwing rocks, the team manages to successfully navigate the maze. As they continue forward, they are greeted with a surprising sight: Ba'al, abandoned by his Jaffa and looking very put-out. The team confronts Ba'al, but fall into a trap. Ba'al reveals that he was lured here by a chest lying on the ground and was trapped for three days inside a powerful shield, and now the team is trapped inside as well. Daniel then realizes that they must follow the five virtues literally. The team used prudence to navigate the time dilation maze, so the obvious answer is to use charity to escape. Each person places an item of value inside the chest and the shield deactivates. The team is about to kill Ba'al, but he informs them that he knows the dragon's true name, which may be an important password or access code, convincing the team to bring him along.
+
+However, as they continue on their journey, Daniel suddenly confronts Osric. After observing him for some time, Daniel suspects Osric to be a spy for the Ori. Osric smiles and reveals himself to be Adria in disguise. She tells the team that all of the events leading up until now were orchestrated by her to make the team lead her straight to the Sangraal, including Vala's dream at the beginning of the episode. She then forces Daniel to help her find the weapon or she will kill the rest of SG-1. Daniel reluctantly agrees. They then enter a cave and find a small boy trapped in a cage. The team uses the virtue of kindness to open the cage, and a secret passage is revealed. They then use the virtue of wisdom to solve a series of riddles as the cave begins to collapse. Finally, the team arrives at a huge wall of fire, and are seemingly stumped on how to continue.
+
+Daniel, however, is convinced that he knows the way through. He uses the final virtue, faith, and walks through the wall of the flames. The flames disappear to reveal the Sangraal. Adria orders Daniel to take it and give it to her, but Daniel realizes that while inside the cavern, Adria cannot use her Ori abilities. He challenges her to take the Sangraal herself, but she refuses. He then attempts to pick it up himself, but it is just a hologram. Suddenly, the door behind the team closes shut and a massive dragon appears, breathing fire and poised to attack the team.
+
+TO BE CONTINUED...
+
+### Characters
+
+- Adria
+- Ba'al
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+
+### Planets
+
+- Camelot
+- Castiana
+- Earth
+- Osric's planet
+- Sahal
+- Vagonbrei
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+
+### Technology
+
+- Stargate
+
+### Story arcs
+
+- Daniel Jackson and Ascension
+- The Ori Arc
+
+### Guest cast
+
+- Ba'al (Cliff Simon)
+- Adria (Morena Baccarin)
+- Osric (Rod Loomis)
+- Prior (Doug Abrahams)
+- Ori Commander (Steve Archer)
+- Barkeep (Beverley Breuer)
+- Child (Quinn Lord)
+- Ori Soldier (Kenton Reid)
+- Villager (Stephen Holmes)
+- Trapped adventurer (Kerry Blouin)
+
+### Quotes
+
+> **Mitchell:** Hey Jackson, what are you doing?
+
+> **Jackson:** Oh, just trying to figure out the location of Merlin's weapon so we can find it in time to defeat the Ori, hopefully save our galaxy. You?
+
+> **Mitchell:** We're going for Szechuan. Wanna come?
+
+> **Barmaid:** Are you certain I cannot tempt you with a final meal?
+
+> **Mitchell:** What is it with this town and a no-can-do attitude? Every time we turn around, someone's trying to write us off or scare us away.
+
+> **Barmaid:** I apologize. I should have said, "A final meal before you set off on your journey."
+
+> **Mitchell:** Well, that's better.
+
+> **Barmaid:** Although it need be said that in the many thousands of years that adventurers have been seeking the Sangraal, not one has succeeded.
+
+### Trivia
+
+- Ba'al does not speak in the signature flanged-bass Symbiote voice at any time during either episode.
+- In a deleted scene of the Charity trap, we see Vala Mal Doran swap out the hair dryer that Dr. Daniel Jackson placed in the chest for a hair curler.
+- The plot of this episode is similar to that of J.R.R. Tolkien's novel , in that a group of adventurers attempt to find a treasure located in a solitary mountain guarded (supposedly in this case) by a dragon.
+- When Lt. Colonel Samantha Carter is scanning the time dilation maze, we see a Warrior of the Sodan trapped among several villagers.
+- Jackson refers to the events of "Camelot", Carter refers to those of "Insiders" and Ba'al refers to those of "Reckoning, Part 1" and "Reckoning, Part 2".
+- The dagger that Ba'al claims has "great sentimental value" which is then put into the chest as a test of charity looks like the dagger which he used to torture Colonel Jack O'Neill in the season 6 episode "Abyss." Which given the fact he was only stunned in "The Quest, Part 2" indicates he may have been in fact the original.
+- It's revealed that the Stargate address to the planet holding the Sangraal is made up of symbols from the addresses of Castiana, Sahal and Vagonbrei combined which is what Morgan Le Fay had been trying to say in "The Pegasus Project" before the Others intervened and pulled her away.
+- Though Ba'al has had the Ancient list of Stargate addresses since "Insiders," it took him months to find the right planet as he only had two of the three Stargate addresses he needed and so was left with far more options.
+- Starting with this episode, Adria had brown eyes instead of her original yellow; a fact pointed out by Lt. Colonel Cameron Mitchell. This is due to the fact that the contacts irritated Morena Baccarin's eyes, so the feature was written out.
+- Beau Bridges (Major General Henry Landry) does not appear in this episode or the next. This was to make up for appearances in the Stargate: Atlantis episodes "The Return, Part 1" and "The Return, Part 2".
+- Kenton Reid (Ori soldier) previously played Red Jaffa in the Stargate SG-1 episode "Exodus".
+- Steve Archer (Ori Commander) previously played Generator-Room Guard in the Stargate: Atlantis episode "The Eye".
+
+### Study questions
+
+1. What is the central problem in "The Quest", and which character's choice decides how it ends?
+2. What does "The Quest" change for the team or the galaxy — what is different afterwards?
+3. Which moment in "The Quest" best shows what this series is about, and why?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E11: The Quest Part 2
+
+- Season 10, Episode 11
+- First aired 13 April 2007
+- Production code 1011
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Andy Mikita
+- Runtime 60 minutes
+- TVMaze rating 8
+
+### Summary
+
+SG-1, Adria, and Ba'al must defeat the dragon and continue their quest to search for Merlin's weapon.
+
+### Plot
+
+The dragon attacks by breathing fire but Adria extends her personal shield to protect the team. SG-1 attempts to engage the dragon, but their firearms have no effect. The dragon swings its tail and knocks open an opening in the wall, through which the team escapes. Thinking they are momentarily safe, Lt. Colonel Cameron Mitchell soon sees a fireball expanding into the tunnel, and commands the team to run. They are able to find a way outside, but the dragon bursts out of the top of the mountain in pursuit.
+
+Mitchell decides that since the prior attempt to fire on the dragon failed, that perhaps a different method of attack would be more successful. He reasons that "bullets don't bounce off Holograms" and decides to use C-4, believing the dragon to be solid matter. They take cover in the tree line while preparing the attack, but Dr. Daniel Jackson states that they have to defeat the Dragon as it is the final task, and that speaking the Dragon's true name will destroy it. Vala Mal Doran suggests it might be Darrell the Dragon, while Teal'c suggests Puff. Ba'al had previously stated that he knew the name of the guardian, but admits that this was a lie. Mitchell, having prepared the C-4, plans to run into the clearing and lure the dragon to the ground, giving him the opportunity to use the C-4 against the dragon's vulnerable underbelly. He prepares to run into the clearing, but is restrained by Teal'c, who silently convinces Mitchell that he should be the one to act as the bait. The plan is initially a success; the Dragon lands and Teal'c throws the C-4 into the dragon's mouth. Lt. Colonel Samantha Carter hits the detonator and a faint light is seen in and around the dragon's mouth but to the dismay of the team the dragon is unaffected, and proceeds to chase Teal'c.
+
+As Teal'c begins to run back, Daniel reasons that the guardian referenced in the scroll is not the dragon, but the individual who created the dragon: Morgan Le Fay. Vala runs out, with Daniel in pursuit, telling her to wait. Vala stops in front of the dragon and says "Morgan Le Fay" but the Dragon remains. In desperation, she questioningly states "Darrell?" which predictably has no effect. Daniel catches up and quickly says "Ganos Lal" (the Ancient name of Morgan Le Fay) and the Dragon disappears.
+
+The group returns to the mountain and surround the Sangraal. Daniel reaches for it, and they are transported to another chamber. However, they discover that Adria was not transported with them. Daniel and Carter assume it was a failsafe to stop the wrong people coming, to which Mitchell complains that Ba'al remains with them. Upon inspection of the cave they find a frozen body with an inscription: "Here lies Myrddin, archmage of the round". Daniel announces that the tests weren't designed to protect the Sangraal, they were designed to protect Merlin, who is in a stasis pod similar to the device in which Colonel Jack O'Neill was frozen in Antarctica. Morgan would have had to destroy the Sangraal that Merlin had created, or risk the wrath of the Others, so she did, but preserved Merlin in the hope that he would be able to reconstruct it. Vala looking around the cave a bit more, comments to the team about a fixture on the wall, Daniel quickly tells Vala to watch out as the Ancient Repository of knowledge tries to grab Vala, she successfully evades.
+
+Merlin is released from stasis, and mistakes the party for some of the Knights of the Round Table. Ba'al begins to complain and Merlin literally silences him with a wave of his hand. Daniel explains that they are not the Knights and also the current situation with them and the Ori. Vala and Daniel remain with Merlin while the rest scout the area. They discover that they have changed locales and now find themselves in a desert environment not the verdant environment they were in prior. Teal'c remains outside while the others head back in to tell Vala and Daniel the news.
+
+Back in the village, Adria is angry that SG-1 has evaded her, and that they may be en route to finding the Sangraal. The Prior tells her that when SG-1 beamed away, the Stargate opened for a split second. Adria orders the burning of the town, and attempts to discover where SG-1 has gone by examining the Dial Home Device.
+
+Merlin agrees to help build a new Sangraal, but asks one thing in return: that they follow him, and whatever happens, they must allow it to happen. Merlin stares into the Repository of the Ancients, which causes a 3 dimensional hologram to appear. Within the virtual space, Merlin begins to assemble the Sangraal. The team watching Merlin observes a strange shift, and Teal'c advises that the team should come outside. Mitchell with Ba'al and Carter arrive outside and discover that they are now on a Snow Planet. Carter reasons that to keep one step ahead of any pursuer, Morgan has programmed the gate to dial out every few hours and move the team from planet to planet on a network outside the standard gate network. Carter and Ba'al are told to work on the device so that they can figure a way to dial out from the gate.
+
+Hours later, Merlin is weakening with the stress of building the device, and insists he rest. Daniel tells him to take all the time he needs, but reminds him of what is at stake. Merlin muses to himself that he is too old and that there is not enough time. He says "Good luck, Dr. Jackson." to Daniel and faces the Repository of the Ancients once more. A blinding white light comes from the device, and Merlin is thrown back to the ground dead. Ba'al gets his voice back and says, "Merlin's little trick with my voice cords expired when he did."" Teal'c replies that it's "yet another reason to mourn his passing.".
+
+Shocked at what has just happened, Daniel wonders about Merlin's final words, but realizes that Merlin must have uploaded his knowledge into the Repository of the Ancients. Although O'Neill’s previous encounters with the device had proved almost fatal and required intervention by the Asgard to save his life, Daniel speculates that Merlin had used the Repository to store only a limited amount of information, so as to not overwhelm the human brain. He faces the Repository of the Ancients, which downloads Merlin's knowledge into Daniel. Vala contacts Mitchell and tells him to come back quickly; he tells the others to remain outside working. Mitchell, upon returning sees Daniel lying unconscious with Vala holding him. After a while Daniel regains consciousness, holding his head in his hands. Mitchell asks if he is alright and Daniel replies as if he is Merlin, stating that Mitchell really is similar to Perceval. Mitchell and Vala realize that the Ancient knowledge is overwhelming Daniel. sees Daniel holding his head in his hands and saying that he will continue to build the device. Another shift occurs, leaving Merlin's body behind. The team outside confirms that they are now on a jungle planet, pleasing Ba'al who did not enjoy working in the cold.
+
+Adria is not far behind. She is able to deduce the gate address from the DHD after some study, and travels from the desert planet to the snow planet. Her guards also find Merlin's body, and Adria begins work on deciphering the next address, stating that each time it is taking her a shorter period to find the address.
+
+Daniel, moving at a much greater speed that Merlin was able to, completes the first stage of the Sangraal device in the holographic space, which then beams into existence on the pedestal below the hologram. He staggers from the repository weakened and states he must rest. Vala asks if Daniel would like anything, Daniel replies "water" but as Vala reaches for it, the bottle flies across the room to Daniel's hand. Daniel observes that although O'Neill was able to use the regenerative powers of the Ancients, Daniel has become telekinetic. He returns to the repository and continues with the Sangraal.
+
+Carter and Ba'al are disagreeing about how to use the DHD to leave the planet. Carter reasons that, since they can't find a dialing program in the DHD, it must be stored in the obelisk that is next to the gate. Ba'al dismisses the idea as ridiculous because Carter is a human and, worse still, a woman.
+
+Mitchell and Vala realize that the Ancient knowledge is overwhelming Daniel. Vala begins to worry about Daniel's safety, and challenges Mitchell to tell Daniel not to continue. Mitchell reminds her about the time she flew into the Supergate and tells her that, "Now you know the hard part about being part of this team is not risking your own life, it's watching your friends take chances with theirs. Congratulations. Now you really are one of us.".
+
+Daniel completes stage 2 of the Sangraal and again steps away from the repository exhausted. Mitchell asks how many more stages there are and Vala says that she thought the red crystal was the Sangraal. But it is actually the final stage of it, the thing that makes the whole weapon work.
+
+Carter, struggling with the piece she believes is a way to activate the gate and leave the planet, reluctantly asks Ba'al for help with it. With a smiling look, Ba'al asks why he should help her; Carter punches Ba'al, knocking him to the ground, and advises him that if he refuses to help, then he's no longer worth keeping around. His life now in the balance, Ba'al becomes cooperative. They are able to disable the safeguard preventing them from dialing out, but before they can act, an incoming wormhole registers. Carter informs Mitchell, and he and Vala head outside, while Daniel continues to rest. Adria's guards come through the gate and the team open fire. Mitchell and Vala arrive for support; Ba'al is shot.
+
+Adria arrives in the cave, finding the incomplete Sangraal and proclaiming her victory to Daniel. Daniel uses his new powers to create a lightning storm, as Oma Desala did on Kheb ("Maternal Instinct"), which kills the Ori guards. The team turns to see Daniel flung from the mouth of the cave, with Adria standing triumphantly above. Carter dials out and the team are ready to leave, but Adria uses her power to fire a stream of energy at the team. Daniel uses his powers and creates a force field to protect his friends who head to the gate. Carter tells Daniel to follow her, "We aren't leaving without you!!" to which he replies "I'll be right behind you!". Mitchell walks through, and Adria overwhelms Daniel, who collapses.
+
+Back at Stargate Command, Vala is looking for a way to go back and rescue Daniel, but the team is unable to determine the address from which they dialed in. Vala, frustrated, comments that Adria didn't have any trouble.
+
+Aboard an Ori warship flying through hyperspace, Daniel sits on the floor of a dark room. Adria enters, and he claims that whatever he had is gone, but Adria doesn't believe him. She advises Daniel to rest, because there is much to be done.
+
+### Characters
+
+- Adria
+- Ba'al
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+
+### Planets
+
+- Earth
+- Morgan's planetary circuit
+- Osric's planet
+
+### Races
+
+- Ancients
+- Asgard
+- Goa'uld
+- Jaffa
+- Ori
+
+### Technology
+
+- Dial-Home Device (DHD)
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Ba'al (Cliff Simon)
+- Adria (Morena Baccarin)
+- Merlin (Matthew Walker)
+- Prior (Doug Abrahams)
+- Ori Commander (Steve Archer)
+
+### Quotes
+
+> **Mitchell:** (about the dragon's name) So what are we supposed to do, just start guessing?
+
+> **Vala:** Darrell the Dragon.
+
+> **Mitchell:** How 'bout Smokey?
+
+> **Merlin:** I have lived many lifetimes. First Atlantis then on Earth. Before the dawn of your civilization. The I joined the ranks of the Ascended. And finally I returned to mortal form to live out my remaining days among the noblemen of Arthur's court. Or, so I thought. And through all these eons only one thing stayed the same. There is never enough time.
+
+> (Jackson asks Vala for water. As she reaches for it, it flies through the air to Daniel, whose hand is outstretched. He pulls it from the air.)
+
+> **Jackson:** Okay, that happened.
+
+> (Carter punches him.)
+
+> **Carter:** You know, if you're not going to help then you're really not much use to us. And if you're not much use to us then there's really no point in keeping you alive any longer. wouldn't you agree?
+
+### Trivia
+
+- Sci Fi Channel aired the Behind the Mythology of Stargate SG-1 documentary after the conclusion of this episode.
+- When he awakens, Merlin believes that Lt. Colonel Samantha Carter is Guinevere, Lt. Colonel Cameron Mitchell is Perceval, Dr. Daniel Jackson is Galahad, and Ba'al is Mordred. After gaining Merlin's memories, Jackson confirms that Mitchell looks like Perceval.
+- Merlin refers to his life on Atlantis. In the Stargate: Atlantis Season 1 episode "Before I Sleep", the Dr. Elizabeth Weir of an alternate timeline met him after being accidentally sent back in time from 2004 to approximately 8000 B.C. due to Janus' Time Jumper. During the First siege of Atlantis in the latter stage of the Lantean-Wraith war, he was known as Moros and served as the High Counselor of the Lantean Council. He refused to allow Weir to use Janus' illegal technologies to return to her time, in fear of altering the timeline. He strongly chastised Janus for conducting the experiments
+- When trying to work out the name of the guardian, Vala Mal Doran suggests Daryl. is the Captain in . Teal'c suggests Puff. This is a reference to the song " ".
+- Ba'al does not speak in the signature flanged-bass Symbiote voice at any time during either episode.
+- It is possible the Ba'al seen on this episode is the original as he was not killed only shot with an Ori stun weapon. Plus the fact that he is holding the sentimental knife which looks similar to the one he tortured O'Neill with.
+- Part two of the episode had its world premiere on Sky One in the United Kingdom on January 9, 2007, three months before its airing in the United States on the Sci Fi Channel in April.
+- Teal'c refers to the events of "Lost City, Part 2", Jackson refers to those of "The Fifth Race", "Meridian", "Fallen" and "The Pegasus Project" and Mitchell refers to those of "New Order, Part 2" and "Beachhead".
+- Beau Bridges (Major General Henry Landry) does not appear in this episode or the previous. This was to make up for appearances in the Stargate: Atlantis episodes "The Return, Part 1" and "The Return, Part 2".
+
+### Study questions
+
+1. What is the central problem in "The Quest Part 2", and which character's choice decides how it ends?
+2. What does "The Quest Part 2" change for the team or the galaxy — what is different afterwards?
+3. Which moment in "The Quest Part 2" best shows what this series is about, and why?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E12: Line in the Sand
+
+- Season 10, Episode 12
+- First aired 20 April 2007
+- Production code 1012
+- Written by Alan McCullough
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.7
+
+### Summary
+
+Mitchell, Carter and Teal'c arrive on a planet being threatened by the Ori. They decide that a line needs to be drawn and that the Ori must not be allowed to advance any further. Carter attempts to use the Ancient Merlin's technology to prevent the Ori from taking over the planet.
+
+### Plot
+
+SG-1 (sans Dr. Daniel Jackson) return from a test run of a new device using Merlin's Arthur's Mantle to shift a person into a hidden dimension. In a debriefing the team learns that the planet P9C-882 has recently been visited by a Prior, and that he is returning soon. Major General Henry Landry informs the team, Lt. Colonel Samantha Carter in particular, that the device will be taken "out of the lab" and used to hide the entire village. Stunned, Carter objects saying she has no way to know if it can hide a village. Landry believes this would be a good way to test the device. Overjoyed with the situation, Vala Mal Doran agrees to save the villagers, to which Landry replies "good" and leaves despite Carter's doubts about testing the device on such a scale.
+
+Upon arriving on the planet, SG-1 is greeted by the villager's leader Thilana, a strong and principled young leader. She and Matar, her right-hand man, are extremely grateful for SG-1's assistance. Carter hooks up three Naquadah generators for a test run. After a phase shift distortion the village cloaks. In a blinding flash of light witnessed by SG-3 guarding the gate the village vanishes. Believing their job done, SG-3 dials home.
+
+Night falls and the villagers are celebrating with a feast. Thilana and the villagers thank the team for their good deeds. Unfortunately, a few seconds after another phase shift happens, decloaking the village. Carter reasons something is wrong with the generators and leaves to solve the problem. Back at the generator Carter tells the team that she built in a failsafe which, when the power supply is disrupted or fluctuates, causes the generators to shut down. She now has to find a way to feed the power more evenly but is not sure if she can do it on time.
+
+Day breaks, and Lt. Colonel Cameron Mitchell checks up on Carter who has been working all night. That moment Teal'c reports in to warn of incoming ships approaching the city. Teal'c sees the ships depositing Transportation rings on the surface. He stays to stall the invaders from reaching the city. Matar now has doubts about SG-1's plan and tells Thilana to accept the teaching of the Ori. Thilana is resolute; she and her people were formerly slaves of the Goa'uld, and she will not be enslaved to false gods once again. Mitchell instructs Matar on firing a FN P90 Personal Defense Weapon, which Mitchell says is like a simple point and pull method. Many other villagers see the demonstration and decide to help.
+
+SG-1 defends the city with a barricade; both sides take casualties. An Ori general tells his men to flank the enemy. Mitchell notices and heads off to intercept them.
+
+An Ori guard appears behind Carter, who is still frantically working on the devices. She spots the guard and manages to avoid a direct hit.
+
+Despite that, Carter sustains a severe wound from the Ori's staff weapon. The shot continues through Carter and destroys two of the three generators. The Ori guard moves in for the kill, but is shot from behind by Mitchell who instantly rushes to Carter's side.
+
+The battle outside has taken a turn for the worse, as most of the Earth weapons are now out of ammunition and their ten-second training did not include lessons in reloading their weapons. The villagers and Vala surrender.
+
+Mitchell asks Carter to help him with the generators. Carter, who is in a massive amount of pain, asks how many generators are working, and Mitchell replies "only one". Carter tells him to bypass the other two and just hook up the one that works and press the macro on the laptop, and then Carter passes out. An Ori guard outside catches a glimpse of movement in the building and walks forward to investigate. Despite many different items showing up on the Laptop, Mitchell finds the macro and activates it. From the guard's perspective the building vanishes in front of him. He runs back and inquires the captured villagers about the building. Vala responds saying "perhaps it was the will of the gods.".
+
+A soldier is about to execute Vala when a new Ori general appears and orders that Vala be removed from the group. He then reveals himself to be Tomin, Vala's husband, and orders the rest to be killed. Vala desperately tries to persuade him to do otherwise but fails, watching in horror as the Ori troops kill the group.
+
+Back in the house, Carter wakes to Mitchell stitching her wound. In the corner of her eye she sees an Ori guard appear and tells Mitchell to watch out. He does but puts his gun down. Mitchell tells a confused and in pain Carter that the generator is working and they are safe. He injects morphine and continues stitching up her back.
+
+Teal'c in hooded attire reappears in the village and finds Thilana attending to the wounded. She questions Teal'c about the rest of his team, but he was about to ask her the same question. Matar, seeing what the Ori have done, asks Thilana to accept the Ori and their teaching. She doesn't and still believes there is a way to win. Carter awakes in a groggy state, and Mitchell says he's "been thinking, yes I know it’s a dangerous thing" about placing C-4 around the village as a distraction so that he can get Carter out. Carter persists that he can't save her due to her injuries and state, and he can also not leave the device as it would fall into enemy hands.
+
+On the ship, Vala is joined by Tomin, who thinks he can convert her to Origin. He claims to have no feelings for her at all and that it is only the standing orders of the Orici that Vala not be harmed that stop him from burning her himself. In the middle of his reciting the book of Origin, Vala asks where in the book is the murdering of innocent lives preached. Tomin continues, and an argument between the two ensues. Vala, upon saying "the Ori are not Gods" is slapped by Tomin, who leaves the room in a rage.
+
+Meanwhile, back on the planet, Ori guards enter Teal'c's location and begin to question the villagers about the vanishing building. Thilana asks why the Ori are unable to find it. Matar stands up and tells the guards that Teal'c is not of this village and knows what happened. The Ori guards take Teal'c, Matar and Thilana outside to meet the Prior. Tomin returns to Vala and apologies for his behavior, telling her that she will not see him again. Vala however takes the opportunity to continue her conversation and relates the history of the Ancients and of Ori ascending and feeding off their worshipers - and the reason they would never want others to ascend and feed with them. Tomin leaves and asks the Prior to reassign him back to command of ground troops on the planet. He is rebuked and then unsure, when the Prior incorrectly cites a fable in the book of Origin to justify the annihilation of the village below, twisting the meaning dramatically for his own purposes.
+
+Carter wakes up again and has a talk with Mitchell about how she has spent "the last 10 years of science to take down and tell people about false gods". In her current condition, she believes her time is up and wonders if there is a God and if she believes in one. Mitchell reaffirms that whatever she believes in, she will survive. Outside, the Prior asks Teal'c about the vanishing building. Teal'c, typically, doesn't respond, and is assaulted by the Prior's power until he collapses. Mitchell now sees the Prior walk towards the area where the building vanished. The Prior stops in the same room as Mitchell and Carter are in and attempts to use his power to find them. A blinding light appears from the Priors staff but he can't find them. Mitchell smirks at how the Prior is now confused since his powers are not working. The Prior then threatens to destroy the village if they don't reveal themselves. When they do not answer, the Prior leaves.
+
+Thilana sees the Ori guards fleeing the city and Teal'c awakens. Matar bursts in with a few other villagers and proclaims that Teal'c must be sacrificed so that they can be seen as followers and be spared. Thilana says that "any god that wants a sacrifice is not a god". Matar, now nervous, hears Thilana and hands over his weapon. Meanwhile, Carter informs Mitchell that the original crystals had been replaced with Naquadah generators, of which two out of the three are disabled. The Ori staff weapons however are powered by a power crystal of Ori design, similar enough to Merlin's Ancient based device to be compatible and retaining enough energy to hide the village for at least a short time. Following Carter's instructions he tries to interface the Ori crystal with the Ancient technology, then brings her laptop to Carter who, though in great pain, forces herself to try and make the device work.
+
+Tomin goes to the Prior and questions him about proceeding with this course of action as the villagers have pledged their loyalty and will follow the teaching of Origin. He passionately believes that the Ori would never want a village of innocents destroyed and indeed that his oath is to protect such followers of the Ori. It makes no difference to the Prior who dogmatically and blindly defends his actions. Telling him to witness the power of the Ori, he opens fire with the ships weapons and blasts the village from orbit, after which the ship prepares to depart.
+
+Tomin leaves and finds Vala, leading her to the teleportation rings. He says the Prior will probably have him killed for this, but he is going to save her. She asks him to come with her, but he refuses and tells Vala he still loves her. He teleports her down to the planet. Vala, walking through the location of the village, sees nothing but craters. Suddenly around her the village reappears with the villagers safe; she is delighted to see Teal'c and jumps on him. Teal'c tells her that Carter was able to expand the field to protect the whole village. Teal'c calls Mitchell by radio to tell him Vala is in the village and they believe the Ori ship has left. Mitchell requests a medical team for Carter immediately.
+
+Back at Stargate Command, Carter is recuperating in infirmary and Mitchell appears with a present: macaroon cookies from an old family recipe. Carter says she is still feeling bad but Mitchell persists. After tasting one she says they are good, but Mitchell seeing her facial expressions inquires "you hate it" and she agrees. Mitchell is glad to see Carter is doing well.
+
+### Characters
+
+- Cameron Mitchell
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+
+### Planets
+
+- Earth
+- P9C-882
+- Ver Omesh
+
+### Races
+
+- Ancients
+- Goa'uld
+- Jaffa
+- Ori
+
+### Technology
+
+- Dial-Home Device (DHD)
+
+### Story arcs
+
+- Daniel Jackson and Ascension
+- The Ori Arc
+
+### Guest cast
+
+- Albert Reynolds (Eric Breker)
+- Tomin (Tim Guinee)
+- Thilana (Aisha Hinds)
+- Matar (Aaron Craven)
+- Prior (Greg Anderson)
+- Ori Firstman (Sean Tyson)
+- SF Guard (Justin Doran)
+- Inhabitant of P9C-882 (Tiffany Lyndall-Knight)
+- Villager (Ernest Jackson)
+
+### Quotes
+
+> **Landry:** So, how did it go?
+
+> **Mitchell:** Absolutely incredible, sir. You can forget about the Ori; with an act like that Sam'll be headlining in Vegas.
+
+> **Carter:** Okay, stop.
+
+> **Mitchell:** Listen up, folks. We're gonna try a little disappearing act here. Please remember to keep your arms and legs inside the village at all times until we come to a complete and final stop. Blank stares work, too.
+
+> (After watching the village disappear)
+
+> **Colonel Reynolds:** We have the craziest job in the world.
+
+> **Mitchell:** Loud and clear, Teal'c. What's up?
+
+> **Mitchell:** Have you ever fired a gun before?
+
+### Study questions
+
+1. SG-1 travels to P9C-882 in "Line in the Sand". What do they find there, and why does the mission matter?
+2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
+3. What is the central problem in "Line in the Sand", and which character's choice decides how it ends?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E13: The Road Not Taken
+
+- Season 10, Episode 13
+- First aired 27 April 2007
+- Production code 1013
+- Written by Alan McCullough
+- Directed by Andy Mikita
+- Runtime 60 minutes
+- TVMaze rating 7.2
+
+### Summary
+
+Carter ends up in an alternate universe and changes the course of things in that universe.
+
+### Plot
+
+Lt. Colonel Samantha Carter is experimenting with Merlin's Arthur's Mantle in one of Stargate Command's isolation rooms in hopes of creating a larger phase-shifted field. Lt. Colonel Cameron Mitchell enters and informs her that a recent sighting of the MIA Dr. Daniel Jackson was a false alarm. Mitchell asks her to go to lunch with Teal'c and himself so they can discuss the mission report. Carter wants to run one more test, and tells Mitchell that he can watch from the observation room.
+
+Carter activates the device and phases. While phase-shifted, she hears a strange sound. The device emits a strange glow which quickly encompasses the phase-shifted isolation room. As the glow subsides Carter reappears to the sound of blaring sirens. Mitchell is not in the observation room, which now looks a bit different, and there are signs of an explosion on the floor. Carter lowers the force field as Dr. Bill Lee enters. He asks "Major Carter" if she is all right. Carter is further puzzled when Major Evan Lorne enters the room. Upon asking him why he is here and not on Atlantis, he says he has no idea what she's talking about, and mentions that he is the "leader of SG-1."
+
+Carter suspects she has somehow entered an alternate reality. She asks to see the footage of the incident in the lab. Major General George S. Hammond, watching through video link, tells Lee to show her the footage. The video depicts Major Carter's power capacitor experiment. A sudden power spike in the experiment leads to an explosion and results in loss of the video feed. It is at that point that Lee entered the room and found Carter. Lee explains that Major Carter was drawing energy from parallel universes and storing them in power capacitors in order to power the Ancient Control chair. The explosion resulted in the death of Major Carter and, combined with Carter's phase-shifting experiment, resulted in her transfer to this parallel universe.
+
+In the universe Carter is now in, when Anubis attacked Earth three years earlier, the President of the United States was forced to reveal the existence of the Stargate Program to the world. A month ago the Ori attacked. The lone Ori warship was destroyed by the Antarctic outpost in Antarctica, but the Zero Point Module was depleted. Reports indicate five Ori warships are on course to reach Earth in five days. They need Carter's help to finish Major Carter's work in order to power the Chair.
+
+Carter also discovers that the Carter of the other universe used to be married to Dr. Rodney McKay, who is a dot com millionaire. Vala Mal Doran is imprisoned at Area 51. Atlantis has never been discovered. Daniel is missing still, and Lorne doesn't know where "former 302 pilot" Lt. Colonel Cameron Mitchell is. Also in this reality, the Tau'ri have cut ties with the Jaffa and other allies, and become isolationist.
+
+Realizing Major Carter's work is incomplete and she is unable to catch up in time, Carter decides to work on extending the range of her phase device. Carter tells them she was working on the device in her world to hide Earth from the Ori. Without the ZPM, she needs an alternate source of power. Henry Landry, the President of the United States, whose office is now part of the Cheyenne Mountain facilities, promises Carter that she will get all the power she needs. Carter estimates her needs are about 80% of the entire United States' power grid. Landry already worked up a system to draw power from the entire U.S. power grid.
+
+After a few days of feverishly working on Earth's defense, the Ori ships appear. Energy is redirected to the device and the United States plunges into darkness as a result. The power level increases to 93% before time runs out, and Carter activates the phase-cloak. Earth vanishes in a flash of light. The Ori ships, assuming Earth is just cloaked, open fire but hit nothing, while the SGC folks watch the Ori weapons' rays cascading through them harmlessly. Landry congratulates Carter on a job well done, and then, with no warning, ushers her into a press room, where her victory is publicized and celebrated.
+
+Shortly thereafter, Carter attends a celebratory party given by the President. But it is interrupted by a protester chanting “No security without freedom.” Security guards armed with a Rod of Anguish neutralize him. Landry and Carter are beamed onto Prometheus, which the president has commandeered as "Air Force One". Carter learns the President instituted martial law and is disliked by many people.
+
+Later, at the SGC, Carter watches the news and sees an F-302 fighter-interceptor bombing an Irish village. Hammond asserts that they were bombing terrorists. Angry, Carter accuses him of using the 302's against political enemies. Hammond replies that the “threat is still out there” to which Carter replies “that’s the problem; it always will be”.
+
+Wanting to return home, Carter seeks out McKay for help with Major Carter's inter-universe bridge, since he and his sister worked on it in her universe. They have a humorous conversation, in which Rodney thinks she's there to tell him that she is a lesbian. Meanwhile, Hammond and Landry have a brief discussion, agree they cannot afford to lose Carter, nor can they let her knowledge of advanced technology disappear. During the discussion, Landry indicates he has always hated politicians, but Hammond adds that he had to do it (possibly means that US was pushed into a military rule under threat of anarchy).
+
+Lee finds the device she described, in the same cave in Glastonbury that it was in Carter's universe, and tells Landry. Lee informs him they don't know anything about it, but Carter would. Carter returns to the SGC to find her equipment has not returned. Landry tells her the timing is not good for her to go back, and she learns that Landry has suspended all democratic elections and replaced them with a plebiscite. Carter realizes that Landry may never let her go.
+
+Carter visits Mitchell, now in a wheelchair and living in a dilapidated building; he is a depressed, bitter alcoholic and his apartment is strewn with garbage. After the dogfight over Antarctica, the wounded Mitchell was used as a tool to boost national morale. When he became troubled by the policies of the government and would no longer play along with their propaganda, they punished him by dropping him, and, no longer with access to good medical care, his condition worsened. He warns Carter about the price of non-compliance with the government. Carter spots a black car with tinted windows on the street outside Mitchell's building. She calls Landry's chief of staff, Charlie, and tells him she'll play ball. Landry arranges for Carter to deliver a live televised interview. During her speech, Carter states that as Presidential advisor she will push for the restoration of civil liberties. Charlie orders the broadcaster to cut the transmission, and mention of her appearance is censored in print.
+
+Afterwards, Carter is attacked and rendered unconscious by Secret Service Agents. She awakens on Air Force One with Landry. In a talk with her he says that public relations and the phase technology are important, that her world still has freedom and the Stargate program is one of the greatest secrets that the government has ever known. She then talks about General Hank Landry and how he would not allow the rest of the galaxy to fall to the Ori.
+
+Carter returns to the SGC to discover that McKay is now working on the device discovered at Glastonbury, with an implication that he was forced to do so, and that Landry has realized he'll have more control over McKay, but that Carter will be too much trouble to control. McKay has also replaced Carter as special adviser to the President. McKay informs her that they are going to be allowed to build the inter-universe bridge to send her home. Carter tells McKay to nudge the president about galactic threat.
+
+Back in Carter's world, Dr. Bill Lee uses a sound device to scan the isolation room. Carter suddenly reappears behind him in a flash of light and goes unnoticed until she says his name. Back in her lab, Carter talks with Vala, Teal’c and Mitchell. She has been gone for two weeks and no information about Daniel has surfaced. The others embarrassingly say that, thinking she was stuck while phased, they had been taking turns keeping her company, talking with what turned out to be an empty room, for hours at a time. Vala gives her a hug.
+
+### Characters
+
+- Cameron Mitchell
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+
+### Planets
+
+- P4X-650
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Lt. Gen. George Hammond (Don S. Davis)
+- Dr. Bill Lee (Bill Dow)
+- Dr. Rodney McKay (David Hewlett)
+- Julia Donovan (Kendall Cross)
+- Major Lorne (Kavan Smith)
+- Floor Director (Alexander Boynton)
+- Dr. Bennett (Robert Mann)
+- Chief of Staff (Michael Chase)
+- Senator (Billy Mitchell)
+- Protestor (Travis Woloshyn)
+- Senator's Wife (Lisa Bayliss)
+- SF Guard (Justin Doran)
+- Guest (Chic Gibson)
+- Guest (Marie West)
+- Secret Service Agent (Mike Desabrais)
+- President Landry's Bodyguard (Mike Cook)
+- Waiter (Herb D. Sommerfeld)
+- President Landry's Bodyguard (Ari Solomon)
+- Guy on the phone (Kevin Blatch)
+
+### Quotes
+
+> **Lorne:** I'm not quite sure how to explain this, sir, but there's been an accident. It's Sam. She claims she's not the Major Carter we know.
+
+> **Hammond:** What's that supposed to mean?
+
+> **Lorne:** She says she's from a parallel universe.
+
+> **Carter:** There must be some reason why I was brought here, of all places. I need to know what was happening in that lab.
+
+> **Lorne:** I'm not authorized to give you that information.
+
+> **Carter:** Maybe I could talk to Daniel. Is he here?
+
+> **Lorne:** Dr. Jackson was captured by the forces of the Ori several weeks ago.
+
+> **Carter:** Okay. What about Colonel Mitchell? Cameron Mitchell.
+
+### Trivia
+
+- The piano music playing at the reception for Lt. Colonel Samantha Carter and President Henry Landry, prior to the protester's invasion, is the Stargate SG-1 theme in a simple melody.
+- The Irish Prime Minister is mentioned. Technically, the Irish head of government is called " " (pronounced "TEE-shock"). His role is analogous to that of a Prime Minister in other countries that have a fused legislative and executive (such as the Westminster system) and he is often referred to as such in international media.
+- The title of this episode is the same as a by . It is one of two episodes in the Stargate canon with a title referring to a poem by Robert Frost, the other one being the Stargate: Atlantis episode "Before I Sleep".
+- The title of this episode is an allusion to the original script of "Lost City, Part 2", in which the Stargate program would have been made public following Anubis' attack on Earth. When an eighth season of Stargate SG-1 was confirmed this part of the story was cut to keep options open for the following season. This episode shows a glimpse of what could have been, the road not taken by the writers.
+- The title of this episode is also the same as the seventh episode of Season 2 of MacGyver.
+- This is the second and final appearance of Major Evan Lorne in Stargate SG-1, his first appearance being in the season 7 episode "Enemy Mine".
+- This is one of four Stargate episodes to feature a Dr. Rodney McKay from an alternate reality, the others being "McKay and Mrs. Miller", "The Daedalus Variations" (though only in the form of a corpse) and "Vegas".
+- This episode marks the final appearance of Major General George S. Hammond on the series; he had last appeared in "200".
+- Early drafts of the script had Henry Hayes as President of the United States, but William Devane was unavailable. Because it was felt that the President needed to be a darker version of a character familiar to Carter, Henry Landry took that role with Hammond commanding Stargate Command in the final script.
+- This episode features the Prometheus functioning as Air Force One in the alternate reality. In the "prime" reality, it was destroyed in Season 9's "Ethon".
+- The project which the Major Carter of the alternate reality was working on to power the Ancient Control chair before being killed and being replaced by Colonel Carter is similar to "Project Arcturus" which the Ancients were working on in Pegasus ("Trinity") and the Zero point energy project being worked on by McKay, Jeannie Miller and the Atlantis team in "McKay and Mrs. Miller".
+- Based on the comments of the alternate Major General George S. Hammond, this reality apparently diverged from the one we know during the events of "Lost City, Part 2", with SG-1 being unable to discover the Zero Point Module in time to fight off Anubis' forces without alerting the rest of the world. Given the position that he was in at the time that "Lost City" took place, it would suggest that this world's Colonel Jack O'Neill either died from the Ancient knowledge or is still in stasis in the Antarctic outpost but this is uncertain.
+- The episode takes place over the course of two weeks.
+- Carter refers to the events of "Ethon", "Line in the Sand" and the Stargate: Atlantis episode "McKay and Mrs. Miller". And because she wasn't present at the conclusion of "McKay and Mrs. Miller", she's unaware of how McKay and Jean Miller repaired their relationship.
+- Given that Vala was imprisoned, it was most likely done after the events of "Prometheus Unbound", meaning that Adria never existed in this universe.
+- Given how the inhabitants of the alternate Earth are still alive, Ba'al's plan to use the Dakara superweapon to wipe out the rest of the galaxy (as seen in "Off the Grid"), must have failed in some way or never been implemented. Depending on the severity of his failure, Ba'al in the alternate reality could be: dead (him and all clones killed by the: invading Ori, Free Jaffa, and/or Lucian Alliance), still hiding on Earth, living in his own disconnected gate system, on the run, or some combination of the latter three if he still chose to clone himself without knowledge of the Trust research.
+- To attain the level of internet censorship implied in the scene at 36:36, an American Great Firewall would've had to be instituted three years prior. And due to the already globalized nature of the Internet by 2004, this would've been a massive undertaking.
+- Despite the worldwide fame Carter attained due to her plan, the alternate Mark Carter chose not to contact her.
+
+### Study questions
+
+1. SG-1 travels to P4X-650 in "The Road Not Taken". What do they find there, and why does the mission matter?
+2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
+3. The synopsis opens: "While experimenting on Arthur's Mantle, a freak accident sends Lt." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E14: The Shroud
+
+- Season 10, Episode 14
+- First aired 4 May 2007
+- Production code 1014
+- Written by Robert C. Cooper & Brad Wright
+- Directed by Andy Mikita
+- Runtime 60 minutes
+- TVMaze rating 7.6
+
+### Summary
+
+The SG-1 team learns of yet another world that has been visited by a Prior of the Ori. However, this Prior hasn't issued any threats. The team waits for the Prior's return, only to be shocked by his identity.
+
+### Plot
+
+SG-1 discovers a planet recently visited by an Ori Prior. They learn from Tevaris, the leader of the village, that this Prior, oddly, made no threats whatsoever and spoke only of the merits of Origin. A villager alerts them to the return of the Prior and SG-1 requests that their presence remain hidden. Subsequently, a hooded Prior asks Tevaris if the village is to convert to Origin. Tevaris wants to know more about the Ori and their ways before giving an answer. Without giving any threats, the Prior removes his hood and reveals himself to be Dr. Daniel Jackson. The team immediately returns to Earth to inform Major General Henry Landry.
+
+While reciting Ori teachings to the villagers, Daniel is transported onto the Odyssey. He appears before Teal'c and Lt. Colonel Cameron Mitchell, who render him unconscious by a Zat'nik'tel blast (though not before expressing shock at the fact that he said "Hey! What took you guys so long?"). Daniel is physically restrained and the Prior disruptor is used to inhibit his powers. The team is shocked to hear Jackson speaking normally and making no threats on their lives, unlike past incapacitated Priors.
+
+Daniel explains that he let himself be captured as he knew Merlin's consciousness would protect his mind from Adria. During Adria's attempted conversion of Daniel to Origin, Merlin's consciousness protected him, allowing him to remain himself while acquiring the abilities of a Prior. The reason Adria converted Jackson was that she had little choice but to trust him as she felt that he was the best chance of converting Earth (as well as Vala Mal Doran, her biological mother).
+
+Daniel reveals his (and Merlin's) plan to SG-1: By allowing Adria to believe that he had been converted to Origin, Daniel and Merlin were able to work with Adria to complete the Sangraal. Merlin's consciousness surfaces for a moment and tells them that thanks to his protection, Daniel was able to successfully lie to Adria; even with her powers, she was unable to detect it. Adria hoped that the weapon would lead to a swift end to the war with the Ancients. Daniel secretly planned to complete the weapon, pilot an Ori ship through the Supergate, and use the device to eliminate the Ori once and for all. Lt. Colonel Samantha Carter reminds him the Supergate is currently being blocked by the black hole in the Pegasus Galaxy. Daniel explains that, in order for the plan to succeed, the gate connection must be broken, albeit with the assistance of SG-1.
+
+Major General Jack O'Neill, at Stargate Command, is briefed by the team before boarding the Odyssey. O'Neill and Daniel delve into a heated discussion about their personal lives. Daniel explains that he has very little time before he reverts to his original form; therefore, the plan must be completed soon. Adria will be growing suspicious as to why he has not returned, and Merlin has altered Daniel's DNA so that after a specific passage of time he will revert to his normal state, losing both Merlin's knowledge and his abilities as a Prior.
+
+O’Neill asks how the Supergate can be deactivated. Daniel says a Mark IX "Gate-Buster" bomb placed behind the gate in the Pegasus galaxy will destroy the Stargate and permanently disconnect the wormhole to the Supergate. Carter confirms a Mark IX placed behind the gate should destroy the Stargate and sever the connection.
+
+Teal'c, visiting Daniel, asks why Adria is not suspicious about him leaving Merlin's weapon unfinished. Daniel tells him that Adria told him to wait as she feared the Ancients would take action if it was completed. Daniel adds that the Ori need the entire galaxy converted in order to distract the Ancients so that they can use the weapon to destroy the Ancients from a safe distance. Daniel also explains why he was preaching on the planet: he was supposedly doing it to gather more followers on Adria's own orders, but unknown to her, he chose that particular planet because he knew SG-1 was going to go there and he wanted them to capture him.
+
+Teal'c believes Jackson is telling the truth, but the International Oversight Advisory has vetoed the plan even after the team and O'Neill modify it so they can complete it themselves with the intel Daniel gives them. Worse of all, Richard Woolsey hesitantly informs them that Jackson's life is to be terminated immediately but the team convinces him to freeze Daniel in a stasis pod instead.
+
+Vala informs Daniel about Woolsey's intentions, which Jackson had feared after the Khalek incident. Woolsey visits Daniel to tell him that with Merlin's knowledge in his mind he is to be frozen in stasis, beamed straight into the Ancient pod in Antarctica. Daniel overcomes the Prior disruptor and frees himself. Daniel beams Woolsey back along with the entire crew and beams up O'Neill, as he trusts him to give the command to the Daedalus to destroy the Pegasus gate. They plot a course for the Supergate.
+
+On the way, Daniel reveals that he overpowered the crew and Woolsey before taking control of the ship because he does not believe that SG-1 can complete his plan on their own. Additionally, he did not want to be frozen, something O'Neill agrees with after his own experience with a stasis pod.
+
+SG-1, minus Daniel and O'Neill, is ringed onto an Ori warship. After encountering some resistance, they find the unfinished Sangraal, as well as the remaining pieces and Daniel's instructions. The Ori ship enters hyperspace and Carter seals off the level, preventing more guards from appearing. Vala starts assembling the weapon piece by piece until only one remains. She says the final piece will initiate the device, leaving five minutes until its activation. Upon its completion, Vala is surprised to see that no ascended Ancient appears and takes the device away from them.
+
+After exiting from hyperspace, SG-1 finds an Ori ship blocking their path to the Supergate. Ori guards appear behind Vala and Mitchell with weapons drawn. Mitchell carefully questions Carter on his radio. He thought she locked off the level. Carter replies with "Me too” as Adria stands before her.
+
+The Odyssey exits hyperspace and immediately cloaks. O’Neill comments that the Ori ships can see them, but Jackson tells him he activated the cloak. O’Neill points out that the ship does not have a cloak and Daniel indicates that it does now, thanks to the Zero Point Module. The duo make preparations to interrupt the Pegasus gate, although O'Neill still remains somewhat suspicious of Daniel.
+
+Daniel beams to the Ori ship and asks Carter and Teal’c how the plan is progressing, but they refuse to answer. Adria cannot sense Daniel's intentions and confronts him. Daniel fires an energy blast from his hand using his abilities as a Prior which knocks her unconscious. Daniel reveals he held the Prior disruptor behind his back to prevent Adria from reading his mind or fighting back, and that he was able to focus his powers sufficiently to defeat her personal shield. He tells Carter that O’Neill is on the Odyssey and can give the command and beam them back. Daniel, now weak, moves to the Ori Control chair and tells Carter and Teal’c to arm the Ancient device. They take out the guards, and with Vala and Mitchell arm the device. Daniel moves the other Ori ship away from the Supergate and tells O’Neill to contact the Daedalus to destroy the Pegasus gate. After a moment of hesitation, O'Neill gives the order. The Supergate shuts down. Daniel re-opens the Supergate and directs the Ori ship towards the wormhole. SG-1 returns to the bridge to find Daniel unconscious and no longer a Prior. Carter tells O’Neill to beam them onto the Odyssey. Vala worries about Adria as O'Neill beams them out and they leave her behind. The Ori ship enters the wormhole and the Supergate shuts down.
+
+Daniel wakes in the infirmary of the Odyssey and convinces O'Neill he no longer has Merlin's consciousness within him. The team wonders whether the device worked. Carter informs everyone that the Supergate has started dialing, and it soon activates. From the bridge the team watches as six Ori ships come through the gate and jump with the seventh into hyperspace. Mitchell states that though they may have made things worse right now, in the long run it may be their only chance to win the war if the Ori were in fact destroyed.
+
+### Characters
+
+- Adria
+- Cameron Mitchell
+- Daniel Jackson
+- Jack O'Neill
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+
+### Planets
+
+- P3Y-229
+- Tevaris' planet
+
+### Races
+
+- Ancients
+- Jaffa
+- Ori
+
+### Story arcs
+
+- Daniel Jackson and Ascension
+- The Ori Arc
+
+### Guest cast
+
+- Jack O'Neill (Richard Dean Anderson)
+- Richard Woolsey (Robert Picardo)
+- Adria (Morena Baccarin)
+- Tevaris (Christopher Gaze)
+- Guard (Chris Ang)
+- Villager (Dane MacFahden)
+
+### Quotes
+
+> **Jackson:** (as a Prior) Hallowed are the Ori.
+
+> **Jackson:** Yes it can. A Mark IX beamed directly behind the gate in the Pegasus galaxy will destroy that gate, the wormhole connection will be broken.
+
+> **Jackson:** Hello!! Merlin!!
+
+> **Jackson:** Jack, I wish I had proof. I wish I had a way to convince you, but I don't. Now, this is the only choice I had, and I took it. It's a good plan, it-it-it just happens to hinge on you guys believing in me, having a little faith... now, I thought you of all people might!!
+
+> **Woolsey:** I ... you have to understand: we've considered all the evidence at our disposal, but more than that, as difficult as this is, I feel very strongly that we have no viable option.
+
+> **Mitchell:** (standing up) You want to get to the point?
+
+> **Woolsey:** I assure you, this may be the hardest decision I'll ever make, but I take full responsibility for it. Based on my recommendation, the IOA has proposed to the President that Daniel Jackson's life be terminated immediately.
+
+> **Jackson:** (to Vala) I thought Teal'c believed me.
+
+### Trivia
+
+- This episode marks the final appearances of Richard Dean Anderson ("Major General Jack O'Neill") and Robert Picardo ("Richard P. Woolsey") on Stargate SG-1.
+- The Zero Point Module Dr. Daniel Jackson mentioned is one of the three Zero Point Modules which were left behind in Atlantis after the Asuran attack in "The Return, Part 2." It is mentioned in the episode "Echoes" that one of the ZPMs was given to the Odyssey to aid SG-1 in their fight against the Ori and one was sent to Antarctica to power the Ancient outpost.
+- This is the first episode depicting the actual Sangraal.
+- There are now eight Ori warships in the Milky Way. Four arrived in "Camelot" and six in this episode. One ship was lost when the Supergate was activated in "The Pegasus Project" and one left through the Supergate in this episode (although it is possible that it came back as one of the incoming six - because Adria was on board, and she obviously returned to this galaxy). The entire crew of another ship was killed in "Counterstrike" by the Ancient superweapon on Dakara, but the ship remained intact and was apparently re-crewed with personnel from the other ships.
+- It is confirmed that a Mark IX "Gatebuster" can destroy an active Stargate. The previous time the device was used (i.e., in "Beachhead") the Gate remained intact due to a local Prior extending a shield around it.
+- In the alternate reality visited by Lt. Colonel Samantha Carter in "The Road Not Taken", the Dr. Daniel Jackson of that reality was likewise captured by the Ori during an alternate version of the events of "The Quest, Part 2", though it is unknown if he was also converted into a Prior or had Merlin's consciousness transferred into his mind as occurred to the Jackson of our reality prior to the events of this episode.
+- Jackson refers to the events of "Abyss", "Prototype" and "The Quest, Part 2".
+- After Jackson beamed O'Neill to the Odyssey, O'Neill makes a comment about how Daniel looks like Marcel Marceau who was a French actor and mime most famous for his stage persona as "Bip the Clown." While Jackson (and most priors for that matter) did, in fact, look like a mime in classic face paint this reference is also, likely, a nod to Richard Dean Anderson's time working as a street mime.
+- In Stargate: The Ark of Truth, it's confirmed that the Ori were in fact destroyed.
+
+### Study questions
+
+1. SG-1 travels to P3Y-229 in "The Shroud". What do they find there, and why does the mission matter?
+2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
+3. The synopsis opens: "SG-1 finally discovers Dr." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E15: Bounty
+
+- Season 10, Episode 15
+- First aired 11 May 2007
+- Production code 1015
+- Written by Damian Kindler
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.4
+
+### Summary
+
+Col. Mitchell returns to Kansas to attend his high school reunion with Vala when Stargate Command learns of an attack on SG-1 team members.
+
+### Plot
+
+Lt. Colonel Cameron Mitchell rings into a darkened room. Moving to the cargo he slices open a bag with his knife, finding kassa kernels inside. Lt. Colonel Samantha Carter, Teal'c, and Dr. Daniel Jackson ring into similar cargo rooms and begin setting explosives with a countdown of one minute. Sam notices a green light scanning the room. She radios the team telling them to get out. Daniel and Teal'c finish, and all but Mitchell ring out. He has been caught by a number of guards. A firefight ensues, pinning Mitchell.
+
+Aboard a Goa'uld Tel'tak piloted by Vala Mal Doran, Carter informs Mitchell that everyone else is done. Teal'c offers to help, but there is no time—the explosives will detonate in less than 30 seconds. Sam 'comms' Mitchell to just get onto a ring platform and she'll manage to activate it remotely from the transport, which he only just manages to do so by the 'skin of his teeth'. The transport flies away as the Lucian Alliance freighter explodes.
+
+On board a Lucian Alliance Ha'tak, Netan, the leader of the Lucian Alliance, receives the news that a third raid by SG-1 has destroyed yet another of their kassa transports. This has not only severely depleted the kassa supply but Netan deduces was specifically designed to make him look weak. So, enraged by SG1's tactics, Netan places a bounty on their heads.
+
+Back on Earth, Vala convinces Mitchell to let her accompany him to his high school reunion in Auburn, Kansas, which he'd much rather avoid it seems. Carter and Dr. Bill Lee are at a scientific conference, presenting the "new" technologies of the Chimera holographic projector (revealed in "Covenant") and as it happens "busted" X-699 plasma cannon. Daniel, meanwhile, is in a library conducting research when he encounters an attractive young woman who seductively offers to help him with his searches.
+
+Two alien bounty hunters are shown on board a Tel'tak scout ship, when suddenly the whole ship rocks, and it is revealed that the ship was shot by staff cannons mounted on another Tel'tak commanded by the Bounty hunter Odai Ventrell. The Tel'tak controlled by two aliens has it's shields drained, and one of the Aliens appear to operate the hyperdrive. Ventrell's Tel'tak manages to destroy the other Tel'tak before it jumps into hyperspace. He then replies to himself: "Sorry boys, but I don't like competition."
+
+Off-world, the Jaffa Cha'ra urges Teal'c to take a position on the Jaffa High Council. They are suddenly attacked by unseen bounty hunters and Teal'c is grazed by an energy blast. Teal'c urges Cha'ra to put out word that he was gravely injured in order to lure the attackers into a trap.
+
+Vala and Mitchell sit with his parents, and Vala misleads them into thinking she and Cameron are dating. While setting up for the reunion, Mitchell reunites with Amy Vanderburg, "the one who got away". Vala is introduced to Mitchell's old friend Darrell Grimes, who is immediately smitten by Vala's charms. Elsewhere, Daniel again encounters the strange young woman, who now attempts to seduce him by asking him if he'd like to go somewhere more private with her. Daniel suspiciously declines, to which the woman pulls out a Goa'uld Za'tarc ring and fires it at him. Daniel runs while she shoots repeatedly, missing him by mere inches. Daniel exits the museum, but the woman teleports in behind him and tells him to stop or she'll start killing innocent bystanders - a woman walking down the sidewalk with her baby, as it happens, to which she has her weapon pointed at. Daniel surrenders, but just then his pursuer is run over by a bus, much to his surprise.
+
+Carter, at the conference, receives a call from Major General Henry Landry about the incident. Landry, believing this to be an isolated incident, tells her not to worry and to stay at the conference. Mitchell's cell phone has no service and he is unable to hear Landry's message.
+
+on display]] Carter walks onto the stage to deliver her presentation and is shot at by a sniper. The shot, however, passes directly through her—it was a holographic projection, luckily for Carter it passed through the projection of the device they were demonstrating, and the real Carter is backstage still safe and sound. A surprised Sam shuts off the device, and with Lee's help fixes the X-699 enough for a single shot. Carter walks onto the stage with the gun and shoots the sniper. The audience, believing this all to be part of the presentation, applaud them with a standing ovation.
+
+Back in the Jaffa Encampment, a cloaked stranger enters the tent where Teal'c is being treated. He pulls out a knife, but is shot with a Zat'nik'tel by Teal'c. Cha'ra and his men come back, astounded that the would-be assassin was a Jaffa. Teal'c is not convinced. With one finger, he wipes the assassin's "tattoo" off his forehead, revealing it to be a fake.
+
+Mitchell receives another call from Landry but cannot hear anything intelligible. Two bounty hunters follow him in his search for a hard-line. One is using a mimic device. The other, Ventrell, leads the first bounty hunter into a closet and kills him, then continues to follow Mitchell.
+
+Meanwhile, Darrell offers Vala some 'fire water' (which only puzzles her), then takes her into an auditorium where they sit as Darrell attempts to woo her. Vala stops him cold, telling him that unfortunately she is married, much to Darrell's disappointment.
+
+Mitchell calls Landry, but finds himself held at gunpoint. Ventrell takes the phone and, using a device to mimic Mitchell's voice, tells General Landry to send backup. He then tells Mitchell to 'sit tight', for he intends to wait in order to get all of SG-1 at once.
+
+Vala, coming back from the auditorium with Darrell, recognizes Ventrell and assumes he is after her, when in truth he doesn't even know she's there (yet). Amy, finally getting her longed-for dance with Mitchell, is somewhat disappointed when she senses him holding back and distracted. And to that is added utter confusion when he asks her to slap him and leave the auditorium. But just then Darrell distracts the bounty hunter so Vala can throw a fire extinguisher at him, which does little more than just bounce off his back with a slight energy-flash from his body shield. Ventrell turns around and is delighted to see Vala, which he sees as an added bonus, then punches her flying onto one of the tables, to everyone's cries of bemusement and shock (especially Darrell, who is amazed to see Vala survive such a blow with nonchalance).
+
+The bounty hunter pulls out a gun and fires once into the air. The crowd panics and tries to get out, but the bounty hunter has magnetically sealed the door. He threatens to shoot Amy or Darrell, but calms down upon hearing Carter saying that SG-1 will surrender as soon as the hostages are released. The bounty hunter tells Sam that the hostages will be released, but SG-1 has to come in first. Carter, Teal'c, and Daniel beam in unarmed. The bounty hunter herds SG-1 into the center of the dance floor. Suddenly rings break through the ceiling of the gym and they are all ringed aboard a transport ship sitting on top of the gym.
+
+A bewildered Ventrell is surprised to find himself held at gunpoint in his own ship. Carter explains that they found the ship, and then used the holographic projection technology to create the illusion that they had beamed into the gym. Ventrell tells SG-1 that stopping him will not stop the bounty hunters. Mitchell replies that Netan's followers will see this incident as yet another failure on Netan's part.
+
+Later, on Netan's flagship, an intruder dispatches Netan's guards and enters his quarters, but is shot by Ventrell. Netan tells Ventrell he will be richly rewarded. Ventrell points his gun at Netan and says that he will be, but not for saving him.
+
+Back in Kansas at the Mitchell family farm, Amy and Mitchell set things straight and share a kiss, before being interrupted by Vala. Amy agrees to visit Colorado Springs, sometime soon.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Earth
+- Jaffa Encampment
+- Rolan
+
+### Races
+
+- Asgard
+- Goa'uld
+- Jaffa
+
+### Technology
+
+- Dial-Home Device (DHD)
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Bill Lee (Bill Dow)
+- Netan (Eric Steinberg)
+- Vashin (Tim Perez)
+- Odai Ventrell (Mike Dopud)
+- Amy Vandenburg (Anne Marie DeLuise)
+- Darrell Grimes (David Lovgren)
+- Cha'ra (Noah Dalton Danby)
+- Woman (Jody Thompson)
+- Presenter (Mark Brandon)
+- Assassin Sniper (Rob Boyce)
+- Former Football Player (Ed Anders)
+- Female Grad (Jackie Blackmore)
+- Blonde Girl (Tiffani Timms)
+- Phil (Rob Hayter)
+- Alien Bounty Hunter (Jeny Cassady)
+- Alien Bounty Hunter (Brad Proctor)
+- Frank (Ian Robison)
+- Wendy (Maureen Thomas)
+- Gary (Ryan Elm)
+- TSgt. Kraushaar (Hector Navarro)
+- Jaffa (Shawn Stewart)
+- Jup (Morris Chapdelaine)
+- USAF Conference guest (Joseph Mallozzi)
+- Dancing Classmate (Paul Herbert)
+- Library Security Guard (Jason Calder)
+
+### Quotes
+
+> **Mitchell:** Intel looks good. We've got ourselves a space train full of evil Orville Redenbacher.
+
+> **Vala:** I can't wait to meet your parents.
+
+> **Mitchell:** Yeah, just don't embarrass me.
+
+> **Vala:** I would never embarrass you.
+
+> **Landry:** Sounds like you two are having a hell of a time.
+
+> **Mitchell:** Oh yeah. Me and Daisy, we're livin' large.
+
+> **Wendy:** Here's some extra towels. The spare bedroom's all made up.
+
+> **Mitchell:** Alright, great. Where do you want me to sleep?
+
+### Trivia
+
+- Odai Ventrell's Tel'tak is shown firing Staff cannons. This is the first Tel'tak seen to have weapons installed.
+- During the scene in which Lt. Colonel Cameron Mitchell is looking for a land-line telephone 2 leaflets can be seen hanging on the wall saying: "Peter DeLuise for class secretary." His running mate, the other leaflet on the wall said "Damian Kindler for class treasurer". Damian Kindler is SG-1's Supervising Producer and the writer of this episode, with Peter DeLuise being the director.
+- The Gun used by Odai Ventrell is the same weapon used by Hannibal King and the Nightstalkers in , another item 'donated' to the Stargate franchise from this film, the other being the set used to build several sets in Stargate: Atlantis.
+- After catching Ventrell, Michael Shanks improvises a line similar to the famous quote from Scooby-Doo that is commonly heard after catching the villains, "And I might've gotten away with it, too, if it wasn't for you meddling kids."
+- Dr. Bill Lee's demonstration of the X-699 is reminiscent of Dr. Jay Felger's attempted demonstration of his prototype plasma cannon. Both scientists preface their "demonstrations" by announcing "Welcome to the future!" and both weapons fizzle unspectacularly (albeit, in the case of the X-699 the malfunction was deliberate).
+- The mascot for George Washington High School is almost a direct copy of the Georgia Tech Yellow Jackets' mascot Buzz with some minor differences in the wings and abdomen.
+- Jup uses a Mimetic imaging device from the episode "Foothold" to scan and project the image of Phil.
+- There is a possible reference to the film when the insurance salesman Gary Walesco talks to the Jup disguised as "Phil" he says "How's Nancy?" In Groundhog Day Phil Connors encounters Ned an insurance salesman and later uses the timeloop to have a one-night stand with a woman named Nancy.
+- At a run time of 43:19, "Bounty" has the shortest runtime in the Stargate franchise.
+- Amy Vanderburg was previously mentioned in "Ripple Effect".
+- Lt. Colonel Samantha Carter refers to the events of "Covenant" while Cameron refers to those of "Company of Thieves".
+- David Lovgren (Darrell Grimes) previously played Va'lar in the Stargate SG-1 episode "Threshold".
+- Anne Marie DeLuise (Amy Vanderburg) previously played Farrell in the Stargate SG-1 episode "The Other Side".
+- Mike Dopud (Odai Ventrell) previously played Colonel Ruslan Chernovshev in the Stargate SG-1 episode "Full Alert".
+- Rob Hayter (Phil) previously played Senior Airman Burke in the Stargate SG-1 episode "Lifeboat" and Sergeant in "Affinity", "Endgame" and "Memento Mori".
+- Ed Anders (Former Football Player) previously played Jaffa in the episode "Lost City, Part 1" and Warehouse Guy in the episode "Endgame".
+- Rob Boyce (Assassin Sniper) previously played New Genii Soldier 2 in the Stargate: Atlantis episode "The Eye" and Asuran 2 in "Progeny".
+
+### Study questions
+
+1. SG-1 travels to Jaffa Encampment in "Bounty". What do they find there, and why does the mission matter?
+2. This episode forms part of Tau'ri-Lucian Alliance war. What leads into it, and what has changed by the end?
+3. The synopsis opens: "SG-1's efforts to weaken the Lucian Alliance drives Netan to place a bounty on each of their heads." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E16: Bad Guys
+
+- Season 10, Episode 16
+- First aired 18 May 2007
+- Production code 1016
+- Written by Martin Gero & Ben Browder
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 8.1
+
+### Summary
+
+SG-1 finds an alien museum on another planet but are mistaken for a bunch of rebels that have taken hostages.
+
+### Plot
+
+The SG-1 team, minus Lt. Colonel Samantha Carter - who has gone to The Pentagon to brief them on the consequences the alternate Earth had in revealing the Stargate program - set out to a planet in search of Clava Thessara Infinitas treasure (from the episode "Memento Mori"). Upon arriving at the planet they find they are in fact inside a museum, which is hosting a party. Choosing to follow protocol and return home - then make contact with the local inhabitants who are unaware of the Stargate through use of the MALP - the team discover that the Dial Home Device is only a replica constructed from drawings the natives found.
+
+Their initial plan (to wait until the team misses their scheduled check-in) fails when they are mistaken for a band of zealous rebels. After a shootout in the lobby, the museum is put into a lockdown mode. Along with a wounded security guard, many of the patrons of the party are taken as hostages. After insisting their intentions were peaceful, the team is forced to pose as kidnappers until the scheduled check-in passes.
+
+After "negotiations" begin, Dr. Daniel Jackson suggests the local task force send in medical personnel to tend to the injured security guard. Two medics are sent into the museum and attack Daniel with stun weapons, but are quickly subdued. Quartus then takes command of the negotiations.
+
+Cicero, one of the hostages and a researcher at the museum, realizes that this is the incident that will prove his theories about the Stargate being a portal allowing travel to other worlds. He begins to assist SG-1, instructing them on what demands to make so as to pass themselves off as real rebels.
+
+Jayem Seran, a night-time security guard inside the museum, hopes to be a hero and contacts the authorities outside with an offer to help take down SG-1.
+
+While searching for possible fragments of the destroyed DHD, Lt. Colonel Cameron Mitchell and Vala Mal Doran discover one of the many Goa'uld artifacts in the exhibits in the museum: a Naquadah bomb. After Jayem attempts to 'save' Cicero from his 'captors' Mitchell and Vala, he attempts to find the other 'rebels'. When he leaves Cicero continues to assist Mitchell and Vala. When Mitchell and Vala capture Jayem, they return to Cicero but discover he has disappeared. Vala activates the timer on the Naquadah bomb, forcing Jayem to enter his security access code. Upon discovering that the bomb cannot be De-activated Mitchell and Vala begin to connect the bomb to the Stargate in order to dial out.
+
+After Cicero, who had escaped the museum, informs Quartus of the "rebels" true identity, he instructs his Special Forces team to storm the museum. As SG-1 retreats, they are ambushed and captured by Quartus's military forces. Mitchell then makes a plea to Quartus to let them return home. Mitchell warns him that "there are worlds and races out there that do intend to do you and your people harm, but we are not one of them" and that "we are a peaceful people, but we do not take acts of aggression lying down." Quartus agrees to allow SG-1 to travel through the gate. The military commander begins a cover-up and buries the Stargate, creating a cover story that a night guard killed four rebels and saved several hostages. In protest of the cover up, Cicero attempts to contact the ruling Viceroy to change the decision, but is assumed to have failed. It is implied that the fact the Stargate is a means of intergalactic travel are one of the rebel movement's beliefs, which would legitimize its position if the information were ever made public.
+
+Stargate Command makes two attempts to dial the (buried) gate but is unable to establish a connection. Major General Henry Landry concludes that the world has no interest in establishing relations with other worlds. Effectively, they have "stuck their heads in the sand."
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Teal'c
+- Vala Mal Doran
+
+### Planets
+
+- Earth
+- P4M-328
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+
+### Technology
+
+- Dial-Home Device (DHD)
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Quartus (Ron Canada)
+- Cicero (Joshua Malina)
+- Varina (Danielle Kremeniuk)
+- Lourdes Maylay (Richard Zeman)
+- Jayem Saran (Alistair Abell)
+- Chancellor (Sean Allan)
+- Sylvana (Haley Beauchamp)
+- Heron (Brent O'Connor)
+- Museum Guard (Richard Thompson)
+- hostage (Giorgio Miyashita)
+- Military topographer (Donovan Cerminara)
+
+### Quotes
+
+> **Vala:** Well then you should say what you mean.
+
+> **Jackson:** I don't think you want me to start doing that.
+
+> **Vala:** I don't think you want to start thinking what I think.
+
+> **Jackson:** We can always dial the Gate manually.
+
+> **Mitchell:** Right. Kick it rotary-style. We still need a power source. What about the MALP?
+
+> **Jackson:** Nope.
+
+> **Mitchell:** Seaweed?
+
+> **Jackson:** Don't go there.
+
+### Trivia
+
+- About 22 filmed minutes of the episode ended up on the cutting room floor. [citation needed]
+- It was during the filming of this episode that the cast and crew learned that Stargate SG-1 had been canceled by the Sci-Fi Channel.
+- When Lt. Colonel Cameron Mitchell is proposing solutions for dialing the gate, one of his suggestions is "Seaweed". This is a reference to the Terra-root used by Linea in "Prisoners".
+- Some of the artifacts seen in the museum, as well as the Stargate, include: a pair of Serpent Guard suits, a Horus Guard helmet and a Setesh figurine head, suggesting that this planet had been taken over by a number of Goa'uld over the years.
+- Michael Shanks criticized this episode on his blog, calling it "not so good", "not one of my favorites", and "not one of our stronger offerings". He added, "for the first time in a while, I can honestly say that it renders my performance appalling. Note that when Daniel goes off the deep end to the hostages — something completely out of his character and purposely meant as such — there is a missing scene in between there that helped to make the outburst a little more sensible."
+- Cicero states that he has written dozens of papers and even written a book about the Stargate being a portal, but laments that his colleagues think he's a joke. This mirrors how Dr. Daniel Jackson's theories about the pyramids were similarly mocked, as Vala Mal Doran is quick to point out.
+- This episode contains many references to the movie Die Hard including the security guard on the inside who makes contact with the hostage negotiator, to whom Lt. Colonel Cameron Mitchell refers as " " (the name of 's character in that movie). The suggestion by the chancellor that they are thieves pretending to be terrorists is also a reference to Die Hard.
+- The music at the party was also used in the season 9 episode "Collateral Damage".
+- This episode was written by Ben Browder (with the assistance of Martin Gero). Ben Browder plays Lt. Colonel Cameron Mitchell. He along with Michael Shanks (Daniel Jackson), Corin Nemec (Jonas Quinn) and Christopher Judge (Teal'c) are the only main cast (of Stargate SG-1) to write for the series. At a convention Browder denied actually penning lines for the episode, but does admit to pitching the idea to the writers. This explains the "story by" credit, as opposed to "teleplay" credit, because that's the difference.
+- Mitchell refers to the events of "Avalon, Part 1", "Avalon, Part 2" and "Origin" while Major General Henry Landry refers to those of "The Road Not Taken".
+- When Mitchell transmits his IDC, he does so from an Atlantis expedition style Garage Door Opener, suggesting that this model is now a standard issue for all SGC teams.
+- The weapons used by the guards at the party are Skorpion vz. 61s, and are specifically the M84 variant from Yugoslavia.
+- The gun that Jayem Seran is carrying is the .
+- Amanda Tapping (Lt. Colonel Samantha Carter) does not appear in this episode. This was to make up for her appearance in the Stargate: Atlantis episode "McKay and Mrs. Miller".
+- Alistair Abell (Jayem Seran) previously played Ian Patterson in the Stargate SG-1 episode "Avalon, Part 1".
+- Joshua Malina (Cicero) and Ron Canada (Quartus) previously worked together on .
+
+### Study questions
+
+1. SG-1 travels to P4M-328 in "Bad Guys". What do they find there, and why does the mission matter?
+2. This episode forms part of Standoff on P4M-328. What leads into it, and what has changed by the end?
+3. The synopsis opens: "SG-1 travel to P4M-328 to search for the Clava Thessara Infinitas, but discover that the Stargate there is a museum piece without a working Dial Home Device, and they can't go back." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E17: Talion
+
+- Season 10, Episode 17
+- First aired 1 June 2007
+- Production code 1017
+- Written by Damian Kindler
+- Directed by Andy Mikita
+- Runtime 60 minutes
+- TVMaze rating 6.8
+
+### Summary
+
+After a terrorist attack on a Jaffa summit leaves many dead and Bra'tac seriously injured, Teal'c goes on a one-man quest for revenge.
+
+### Plot
+
+Representatives of the Jaffa, including Teal'c and Bra'tac, meet in a rare summit on Dar Eshkalon to determine the future of their people in the face of the Ori threat. But their enemies are many, and a terrorist attack on the summit leaves many dead, including women and children.
+
+A while later, SG-1 and SG-3 wander through the wreckage, discovering the corpses of numerous Jaffa. Dr. Daniel Jackson finds Bra'tac with Bra'tac being brought back to Stargate Command for further treatment where Dr. Carolyn Lam cares for him. Teal'c ignores his team's entreaties and departs on a one-man quest for revenge, having reason to believe that the man responsible for the cowardly bombing is one of his former foes, a ferocious and extremely capable warrior named Arkad. He is a charismatic leader opposed the summit, and wishes to lead the Jaffa people himself -- and he is a follower of Origin.
+
+Teal'c's search leads him to an alien bar, where the sympathetic owner points him to a customer named Lizan. A human, Lizan's people were once enslaved at the hands of the Jaffa and he doesn't mind seeing them now killing one another. But Teal'c will do whatever it takes to find a lead on Arkad.
+
+But the stakes get even higher: SG-1 learns that Arkad may be stockpiling weapons-grade Naquadah for an attack on Earth. This is revealed from intelligence gathered from rebel Jaffa on an Ori controlled planet who are aware that Arkad has been stockpiling Naquadah for his masters claiming that he will control and bring more Jaffa worlds into Ori control.
+
+The enraged Teal'c is taking no prisoners, and his hunt leads him to Bak'al, a Jaffa terrorist working for Arkad. Bak'al does not fear death, because he believes the Ori will ascend him. But Teal'c is not here to argue religion or to watch Bak'al endure torture: he wants answers, and he has removed Bak'al's symbiote and replaced it with a bomb. Bak'al states that he is willing to die as the Ori will ascend him. Teal'c leaves the Jaffa who soon after explodes.
+
+Bra'tac has regained consciousness at this point and speaks to Daniel about the warrior known as Arkad. He states that he was formerly one of Bra'tac's pupils and even then he felt that there was 'something wrong' with him. The two would next meet in battle as Arkad became First Prime to another Goa'uld, whose name is not specified. Bra'tac states that Teal'c and Arkad met many times in battle with Arkad always being beaten yet always managing to escape. Bra'tac explains that Arkad is like a serpent and is always lying and is dishonorable. He also explains to Daniel that this battle between Teal'c and Arkad is also a personal one as many years ago Teal'c's mother was found dead, after Teal'c has become First Prime to Apophis which was to be a momentous occasion. Teal'c has suspected it was Arkad's doing but was unable to do anything about the matter.
+
+Arkad dials into the SGC, claiming that he can help prevent an attack on Earth. He stated that he was the leader of the Illac Renin, a cult of Jaffa who follow the teachings of Origin. In a meeting with SG-1 and Major General Henry Landry, Arkad reveals that he 'has a fleet that is tenfold bigger than any before marshaled by the Goa'uld'. And that he was attempting to stop radical groups of Jaffa from striking Earth, on the condition that the Tau'ri remove themselves from Jaffa politics claiming that he desired the freedom of choice for his people and if they wish to follow the path the Ori show them then so be it. The International Oversight Advisory takes his claims very seriously and task SG-1 with hunting down and stopping Teal'c as the death of Arkad by Teal'c's hands might appear as though the Tau'ri had commissioned the act. Landry dispatches SG-1 on the Odyssey to Arkad's planet.
+
+SG-1 and SG-3 are dispatched to the Illac Renin's planet where they place a trap for Teal'c. However, two members of SG-3 are defeated before Mitchell finds them. Teal'c then throws a stun grenade before Carter, Vala Mal Doran and Daniel which renders them unconscious before Lt. Colonel Cameron Mitchell finds and apprehends him. Teal'c overpowers Mitchell and continues on to Arkad's base.
+
+Teal'c then wages his battle against the Illac Renin and manages to kill many of them before he is taken down. He is brought before Arkad who gives him a fighting staff and the two engage in combat. He reveals some of his history at this point on how he admired Teal'c even when the former First Prime of Apophis had killed his family in order to kill his enemy Co'rak on Arkad's homeworld. He also states the truth on how he deceived the Tau'ri and has plans on leading an attack against them. Teal'c, wounded, puts little resistance before Arkad grabs a sword and stabs Teal'c, who was on the floor. At this point in time, Arkad reveals that he killed Teal'c's mother. Angered, Teal'c pushes Arkad back onto an assortment of bladed items and pulls the sword out from his body. He then spears Arkad with the blade which kills him once and for all.
+
+Teal'c is later brought back to the SGC and given further treatment.
+
+As Mitchell watches from Observation, Landry arrives in and they discuss the report in which the members of SG-1 were all wounded and how Teal'c came to their aid, ultimately killing Arkad. Despite that, Landry expresses his doubts, stating that the report will be a bitter pill for the IOA to swallow with Mitchell stating that they only discussed that Arkad was planning on attacking Earth.
+
+In the room, Bra'tac having fully recovered speaks to Teal'c in a joking manner at how, when he was younger, Teal'c would not be as badly injured. Teal'c remarks that he is alive and Arkad is dead. Bra'tac states that there are many more corrupt Jaffa as he and that they would hunt them down, together. Bra'tac remarks that Teal'c was the son he never had. Teal'c also explains that he had killed the assassin that killed his mother and it was not Arkad as Arkad was too 'cowardly' to do the task himself but still, Arkad had claimed responsibility for the act.
+
+Bra'tac and Teal'c then embrace.
+
+### Characters
+
+- Bra'tac
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Arkad's World
+- Co'rak
+- Dakara
+- Dar Eshkalon
+- Earth
+- Lizan's planet
+- P8T-365
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+
+### Story arcs
+
+- Daniel Jackson and Ascension
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Master Bra'tac (Tony Amendola)
+- Albert Reynolds (Eric Breker)
+- Dr. Carolyn Lam (Lexa Doig)
+- Arkad (Craig Fairbrass)
+- Ba'Kal (Peter Kent)
+- Lizan (John Tench)
+- Nisal (Aaron Brooks)
+- Jaffa Girl (Megan Elizabeth)
+- MSgt. Connor (Peter Kufluk)
+- TSgt. Kraushaar (Hector Navarro)
+- TSgt. Mecker (Sean Tyson)
+- Jaffa (Glen Brkich)
+- Ki'ara (Adrienne Carter)
+
+### Quotes
+
+> **Landry:** I already issued a new memo to all teams to consider the investigation a top priority.
+
+> **Mitchell:** I don't think a memo's going to cut it as far as Teal'c's concerned, sir.
+
+> **Landry:** I take it you tried to talk him out of leaving.
+
+> **Mitchell:** Yes sir. Like sticking my foot out to trip a freight train. I can't say that I blame him, sir.
+
+> **Landry:** I don't either. He's here of his own free will. He can leave if he wants to.
+
+> **Lizan:** Don't expect me to shed a tear for you and your kind. I don't care what you and your friends from the Tau'ri have done. You Jaffa enslaved my people for generations. And don't tell me you were only following orders for your masters. You lived like kings compared to us. And don't think I will soon forget.
+
+> (Teal'c walks away)
+
+> **Mitchell:** Teal'c, I know you're out there buddy. If you can hear me, I don't know what you think's going on here but we're here to help. (He's suddenly fired upon) Okay! that was a lie!
+
+### Trivia
+
+- This episode takes place over the course of more than two weeks.
+- The title derives from the Latin phrase 'lex talionis', which refers to the concept of retributive justice, commonly referred to by the phrase " ".
+- Despite being a Jaffa, Bak'al does not have a Jaffa mark on his forehead. Teal'c indicates he had it removed in order to pass as Human.
+- Teal'c uses a Sodan Mini staff weapon during his assault on the pyramid.
+- The shot of the Death Glider and the Pyramid, on Arkad's World, is a re-use from the season six episode "The Other Guys."
+- This is the third time that Teal'c is looking for revenge: he killed Cronus to avenge his father Ronac, he killed Tanith to avenge his lover Shan'auc, and in this episode he killed Arkad to avenge his mother.
+- The scene in which Teal'c kills Bak'al by implanting an explosive in his symbiote pouch and calmly walking away as it detonates loosely mirrors a similar scene in the 2004 film in which Washington's character John Creasy inserts an IED into the rectum of a corrupted Mexican official, interrogates him, and then walks away just as it detonates.
+- Bra'tac refers to the events of "Reckoning, Part 1" and "Reckoning, Part 2" while Dr. Daniel Jackson refers to those of "Counterstrike".
+- This episode marks the final appearance of Bra'tac.
+- This is the last of twenty-eight episodes of Stargate SG-1 and Stargate: Atlantis written by Damian Kindler.
+- This is Lexa Doig's (Dr. Carolyn Lam) first episode since the Stargate SG-1 Season 9 episode, "Ripple Effect". She had been on maternity leave for over a year.
+- Adrienne Carter (Ki'ara) had several speaking lines deleted in the final cut. She is best known for playing Pilar Reed on Eureka.
+- Peter H. Kent (Bak'al) previously played Kintac in the Stargate SG-1 episodes "Jolinar's Memories" and "The Devil You Know".
+
+### Study questions
+
+1. SG-1 travels to Dar Eshkalon in "Talion". What do they find there, and why does the mission matter?
+2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
+3. The synopsis opens: "The Illac Renin, a rogue faction of Jaffa who embrace Origin, has detonated several bombs on Dar Eshkalon, a new Jaffa stronghold." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E18: Family Ties
+
+- Season 10, Episode 18
+- First aired 8 June 2007
+- Production code 1018
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.3
+
+### Summary
+
+Vala's father Jacek contacts SGC claiming to have vital information that could impact the survival of Earth. Meanwhile, Gen. Landry's ex-wife pays a visit.
+
+### Plot
+
+Lt. Colonel Samantha Carter and Vala Mal Doran arrive at Stargate Command wearing civilian clothing, carrying a lot of shopping bags. Carter says that they've just had a "Girls Day Out". Lt. Colonel Cameron Mitchell and MSgt. Sylvester Siler are talking about a TV show, and Vala says that she was sampling Earth's "cultural offerings". When Mitchell asks what these are, Carter adds "pedicures, mochaccinos, and Victoria's Secret." Siler, distracted by their rather provocative clothing (dresses, high heels, and boots) walks back down the hall and into a door that opened behind him. Mitchell reminds them that they're about to go off-world in about an hour, and suggests that they lose the heels.
+
+Major General Henry Landry is at the SGC and is contacted by a person from another world who reveals himself to be Jacek, who claims to have information that would protect Earth against an attack by the Jaffa Arkad. Arkad planned to use weapons grade Naquadah to destroy the enemies of the Ori. Carter states that Arkad was killed; however, Jacek states that his plans are already in motion, with cloaked Tel'tak cargo ships carrying weapons grade Naquadah, awaiting the order for the strike. Vala arrives and mentions Jacek's name - after which she reveals that Jacek is her father.
+
+Landry agrees that Jacek is untrustworthy, but decides it's still in their best interest to take him up on his offer - against Vala's wishes. While they prepare for the mission, Landry goes to see his daughter, Dr. Carolyn Lam, and asks her to help him to arrange a communication with her mother, with whom he hasn't spoken for five years. Lam agrees to call her in his behalf.
+
+SG-1 goes to the planet Jacek told them about, traveling on the Odyssey which is now under the command of Colonel Ian Davidson. With the ship's scanners they discover a dozen people with a massive concentration of Naquadah. Detecting the Odyssey, the ships attempt to flee but are destroyed by missile fire, triggering a massive secondary explosion. With Jacek's intelligence having been proven correct, Jacek is given the sanctuary he asked for.
+
+While on Earth, Jacek proves to be a less than honest citizen, holding a charity phone scam ("Little 'Pepito' needs a new set of kidneys.."), selling "genuine stardust", and hustling senior citizen ladies in bingo games (with a cover charge). It turns out that there was one ship that left before SG-1 arrived, and that it has reached Earth and is awaiting orders. Jacek found out about the cargo ship on Earth from a Jaffa Te'rak he knew from a weapon smuggling operation he used to run. That was the reason why he made a deal with SGC - so he could come to Earth to take Naquadah, sell it, and then split the profit with a Jaffa.
+
+When Jacek meets with his Jaffa contact, Daniel and Vala surprise him and accidentally kill the Jaffa. Once again Jacek tries to make a deal with SGC and claims that only he can find the cloaked cargo ship, because the Naquadah was marked by Arkad and he can calibrate detection systems to pick up its unique energy signature. Jacek convinces SG-1 to let him "disarm" the bomb he claims is on board, set to detonate if the ship moves. He claims that he has the override codes. SG-1 does not trust him, as he has spent his time on Earth continuously scamming everyone. Instead, they lead him to a cargo ship of their own and let him steal it; once he is gone and it's obvious he made up the existence of a deadman switch, SG-1 take control of the real cargo ship. After Landry hears that everything has gone according to plan, he rushes to the restaurant to meet with his daughter (Dr. Lam) and ex-wife Kim Lam.
+
+The next scene shows the cargo ship Jacek stole on an unknown world where Jacek asks how much he will get for the shipment of weapons grade Naquadah. The "client", a human, notes that the shipment is nothing but lead bars and "these things", which turn out to be foam peanuts. Jacek explains that it's a virility enhancer and manages to con the human into believing the lie. Jacek laughs and says that they both "talk the same language".
+
+The episode ends with Vala putting the new necklace her father gave her into a secret box where she kept the other jewelry he gave her, despite having told Jacek that she threw it away. She hears a knock at the door and hides the box beneath her bed after which Carter enters the room with a bottle and two glasses for a "girls' night in". Carter asks how Vala is doing and she explains that her father scammed them and they scammed him in return, with everything turning out OK in the end.
+
+Vala inquires about what the "boys" are doing. Carter explains that Mitchell is out on a date, Daniel is exhausted and that Teal'c has gone to see a play. Sitting down at his play Teal'c nods side to side in surprise, noticing the crowd of predominantly females; Teal'c is discomforted to find out that the play is The Vagina Monologues.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Earth
+- Meronat
+- Nylus sector
+- Serras-dia
+- Unnamed planet
+
+### Races
+
+- Jaffa
+- Ori
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Iris
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Jacek (Fred Willard)
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Bill Lee (Bill Dow)
+- Dr. Carolyn Lam (Lexa Doig)
+- Sgt. Sylvester Siler (Dan Shea)
+- Kevin Marks (Martin Christopher)
+- Col. Davidson (Fulvio Cecere)
+- Kim (Lillianne Dieuique - Lee)
+- Trader (Robin Richardson)
+- Hazel (Doreen Ramus)
+- De'vir (Paul Wu)
+- MSgt. Connor (Peter Kufluk)
+- Jaffa (Michael F. Roselli)
+- Jaffa (Simon Burnett)
+- Airman Clark (James Chutter)
+- Jaffa (Ernest Jackson)
+- Jaffa (Lloyd Adams)
+
+### Quotes
+
+> **Jacek:** I suppose, for the benefit of your friends there, you're gonna wanna list all the reasons why I was such a bad father.
+
+> **Vala:** Oh I wish I could, but the wormhole can only be maintained for 38 minutes.
+
+> **Landry:** I made a deal. I'm not going back on my word.
+
+> **Vala:** Might I suggest a more liberal interpretation of the agreement? For instance the word sanctuary could mean anything from accommodations in an idyllic tropical setting to, say, lifetime incarceration in one of this planet's more unpleasant penal facilities.
+
+> **Jacek:** For once in the last 20 years could you call me "Dad'?
+
+> **Vala:** You haven't earned that right yet.
+
+> **Lam:** You know that grey sports jacket that you have with the patches on the sleeves?
+
+> **Landry:** Uh hum.
+
+### Trivia
+
+- In one of the many references the Stargate franchise makes to the Vancouver area, where the shows are filmed, Jacek's apartment number is 604, which is also the telephone area code for Vancouver.
+- In Lt. Colonel Samantha Carter's lab, Jacek comments, "I'm a bit disappointed in [the Stargate] facility. I was expecting more" to which Carter responds, "The Stargate program just doesn't get the support it used to from the people in charge." (referring to the International Oversight Advisory) Jacek asks, "Why not?". They are interrupted by Dr. Bill Lee who exclaims "Eureka!" This is a subtle/sneaky reference to the replacement show Eureka that took the place of Stargate SG-1 in SyFy's lineup of shows (though after the tenth and final season of Stargate had finished), a decision with which ma
+- At the start of the episode, Lt. Colonel Cameron Mitchell and MSgt. Sylvester Siler are discussing the cancellation of an unnamed TV show. This is another reference to the then-recent cancellation of Stargate SG-1.
+- While Jacek states that his stardust was fake, technically all matter is stardust.
+- The painting above Vala Mal Doran's bed is Van Gogh's 1890 painting "Wheatfield with Crows", commonly said to be Van Gogh's last painting.
+- Claudia Black and Ben Browder previously appeared in a Farscape episode of the same name.
+- This episode marks the first appearance of Odyssey's new commander, Colonel Ian Davidson, played by Fulvio Cecere. Davidson replaces Odyssey's previous commander, Colonel Paul Emerson, who was killed in "Company of Thieves". Carter temporarily commanded the vessel in the episode "The Shroud".
+- When SG-1 arrives to first meet Jacek, Vala repeats the famous line from Star Wars: "I've got a bad feeling about this."
+- Jacek refers to the events of "Talion".
+- This episode takes place over the course of more than three weeks. This is puzzling, since as a visiting alien Jacek would not have been allowed to leave the SGC until he had been fully cleared. Even Vala was not permitted to leave for several months, due to her previous stealing of the Prometheus.
+- This episode marks the final appearance of Dr. Bill Lee (Bill Dow) on the series.
+- This episode marks the final appearance of Dr. Carolyn Lam (Lexa Doig) on the series.
+- This episode marks the final appearance of MSgt. Sylvester Siler (Dan Shea) on the series.
+- This is the final episode of Stargate SG-1 to be directed by Peter DeLuise.
+- Paul Wu (De'vir) previously played Chu in the Stargate SG-1 episode "Show and Tell".
+
+### Study questions
+
+1. SG-1 travels to Meronat in "Family Ties". What do they find there, and why does the mission matter?
+2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
+3. The synopsis opens: "Vala Mal Doran's father, Jacek seeks sanctuary on Earth, where he quickly delves into his old scamming tricks." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E19: Dominion
+
+- Season 10, Episode 19
+- First aired 15 June 2007
+- Production code 1019
+- Written by Alex Levine
+- Directed by William Waring
+- Runtime 60 minutes
+- TVMaze rating 7.6
+
+### Summary
+
+SG-1 gets caught in the middle when Ba'al and Adria compete for domination of the galaxy.
+
+### Plot
+
+Because Adria is able to sense deception within others, Vala Mal Doran has hatched a plan: SG-1 implants false memories into Vala with the Galaran memory device, detailing her escaping from Stargate Command, as they had turned against her. Because Vala believes that these memories are entirely real, Adria does not realize that it is part of a deception. When Vala leads her in search of the Clava Thessara Infinitas, and take her to the planet SG-1 ambushes them with Prior disruptors to stop Adria from using her powers. However, Ba'al's Jaffa beam in and kidnap Adria.
+
+Ba'al reveals that he is going to take control of her armies by implanting her with a symbiote. SG-1 rescues her, killing the Ba'al clone, but realize that the symbiote, another Ba'al clone, has already taken Adria as a host and controls her. He attempts to buy time to overcome the Prior disruptor, offering the information that the Ori are truly dead. When SG-1 informs him that they plan to swap him with a Tok'ra symbiote, he tells them it would not be strong enough to suppress Adria's personality. He also threatens to kill her instead of allowing them to succeed.
+
+.]] When the Tok'ra arrive, they say that the procedure will be very dangerous for Adria, but they agree to try. Vala tells Daniel that she is OK if Adria dies, since at least the Ori army will be deprived of a leader, but it is clear she is very upset.
+
+The Tok'ra surgical team begins to try to remove Ba'al. He releases symbiote toxin into Adria's bloodstream, leaving her on her deathbed, too weak to be blended with the Tok'ra symbiote. The Tok'ra surgeon explains to SG1 that when Adria does wake up she will be in terrible pain and die soon after. They decide that the most human thing will be to kill her with a larger toxin dose while she is still unconscious, but she wakes up and throws Dr. Daniel Jackson and the guards across the room. She tells Vala that she cannot allow them to kill her.
+
+Knowing that "this body" is dying, Adria seals herself in the infirmary with Vala. Using her Ori telekinetic powers to hold the doors closed, she begins preparations for ascension. Vala and Adria talk, and Adria says this wasn't her plan, but she will be able to accomplish even more after she ascends and becomes a full Ori. Vala asks her to show compassion and stop killing innocents, but Adria says she will leave the human parts of her behind.
+
+Lt. Colonel Cameron Mitchell and Teal'c attempt to cut their way in, but are distracted when Adria releases toxic coolant into the corridor where Daniel is trapped. Daniel cries out and Vala tries to open the door with a crowbar, but cannot. Vala begs Adria not to kill Daniel, but Adria ignores her.
+
+Vala grabs one of the guards' guns from the floor and attempts to shoot Adria, but is lifted into the air by Adria's telekinetic powers, allowing Adria to complete the ascension process uninterrupted.
+
+Carter manages to cut off the coolant to the corridor. Adria says goodbye to her mother, then ascends, releasing Vala as the other team members rush through the now-open doors.
+
+SG-1 is left speculating whether the Ori are dead as Ba'al said, thereby leaving all their former power to Adria, or whether Adria has joined them in their crusade. Carter suggests that regardless, Adria may be able to return in some form. Mitchell also says that he found another Ba'al clone on the ship--it's possible that the symbiote in Adria was just another clone and the original Ba'al is still out there as well.
+
+Vala says that, whether or not Ba'al and the Ori are still alive, they have dealt a heavy blow to the invading armies by depriving them of their leader.
+
+### Characters
+
+- Adria
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+
+### Planets
+
+- Earth
+- Osric's planet
+- P3R-112
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+- Tok'ra
+
+### Technology
+
+- Iris
+
+### Story arcs
+
+- Daniel Jackson and Ascension
+- The Ori Arc
+
+### Guest cast
+
+- Albert Reynolds (Eric Breker)
+- Ba'al (Cliff Simon)
+- Adria (Morena Baccarin)
+- Agent Malcolm Barrett (Peter Flemming)
+- Ta'seem (Jonathan Lloyd Walker)
+- Jaffa (Paul Lazenby)
+- Col. Davidson (Fulvio Cecere)
+- Jaffa (Derek Thomas Versteeg)
+- Player (Steven Cree Molison)
+- MSgt. Connor (Peter Kufluk)
+- Jaffa (Glenn Ennis)
+- TSgt. Nolan (Donovan Cerminara)
+- Medical Assistant (Johann Helf)
+
+### Quotes
+
+> **Vala:** I thought this was an honest establishment.
+
+> **Gambler:** It is. And that's why it's necessary to have you searched. (chips fall out of her sleeves)
+
+> **Vala:** I don't suppose we could call this even?
+
+> **Mitchell:** (to Adria) You didn't really think we'd invite you to a party and not disable your funky power, did you?
+
+> **Vala:** Hello Gorgeous! If you're watching this you're obviously back at Stargate Command. And you're probably thinking everyone around you has gone completely wonko. With the exception of Daniel who, let's face it, was always a little bit—
+
+> **Jackson:** (off screen) Vala!
+
+> **Vala:** Sorry. Um, seriously, though, substituting our memories was my idea. Brilliant, I know and incredibly brave! But it was the only way for the plan to work. So, if you are watching this, you have obviously made it back. And let me be the first to say, "well done," and enjoy the substantial pay rise that's been promised to you if the mission succeeds.
+
+> **Jackson:** (off screen) Okay, that's enough. Thank you. Thanks, I got it. Good.
+
+### Trivia
+
+- In Vala Mal Doran's false memory where she escapes from Stargate Command, the cupboard that contains the Sodan Invisibility device also contain the Ascendometer, an Asgard time dilation device and possibly a Mimic device. (It is unknown if the Tau'ri were actually in possession of an Asgard time dilation device as it has never been mentioned that they were given one, and the one used in "Ripple Effect" was only a loan by the High Council.)
+- This episode takes two overt shots at Dancing with the Stars.
+- In the teaser, when the first bar patron points a gun at her back, it is Det. Spooner's sidearm from .
+- The scene where Vala sees the video of herself explaining the fake memories that were implanted is a clear reference to the movie .
+- The technique to implant false memory to avoid being discovered is a reminiscent of the Star Trek: Deep Space Nine episode "A Simple Investigation": in both episodes, a character volunteers to infiltrate an enemy organization and in both occasions her memories are modified to avoid her being discovered by telepathic probes.
+- This episode marks the return of the Tok'ra after an absence of forty episodes (two seasons). Their last appearance was during the defeat of Anubis, in "Threads", and since this event, they were only mentioned four times: in "Crusade", "Camelot", "Off the Grid" and "Ex Deus Machina".
+- Ta'Seem seems to show mild contempt for Vala having known her as Qetesh, which is unusual for a Tok'ra as they're usually sympathetic to the host and distinguish between host and symbiote.
+- When SG-1 is freeing Adria from Ba'al's ship, there is re-use of some footage of Jaffa rounding a corner and being shot from "The Serpent's Lair".
+- This is the only episode where a person from the Alteran Home Galaxy becomes host to a Goa'uld and uses the symbiote voice.
+- Lt. Colonel Cameron Mitchell refers to the events of "The Quest, Part 1" while Dr. Daniel Jackson refers to those of "The Shroud".
+- There are a total of 13 dead Ba'als in the tent, bringing the total still alive to 3, as 16 were beamed out from Stargate Command during the events of "Insiders".
+- This is the first of three episodes of Stargate SG-1 and Stargate: Atlantis written by Alex Levine.
+- Jonathan Walker (Ta'Seem) is best known for playing Rankol in Flash Gordon.
+- Paul Lazenby (Jaffa) previously played Genii Commander in the Stargate: Atlantis episode "Common Ground".
+
+### Study questions
+
+1. SG-1 travels to P3R-112 in "Dominion". What do they find there, and why does the mission matter?
+2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end?
+3. The synopsis opens: "Adria is revealed to have survived the Sangraal and returns to the Milky Way." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S10E20: Unending
+
+- Season 10, Episode 20
+- First aired 22 June 2007
+- Written by Robert C. Cooper
+- Directed by Robert C. Cooper
+- Runtime 60 minutes
+- TVMaze rating 8.6
+
+### Summary
+
+The SG-1 team extends a small time frame to several years to survive an attack of the Ori and tries to find a solution to solve their problem.
+
+### Plot
+
+The Asgard contact Stargate Command to arrange a rendezvous at the Asgard homeworld because they have news of great importance to share. During the boring journey Vala Mal Doran arranges a surprise birthday party for Dr. Daniel Jackson, to which he responds with annoyance — since it is not his birthday (and she is only trying to alleviate her own boredom).
+
+When they arrive at the Asgard home world of Orilla they are greeted by Thor who announces that the Odyssey will be given a complete copy of the Asgard's latest technology. Thor explains that the Asgard's final attempt to fix their inherent gene degradation was a failure yet again, and as a result the entire Asgard race has contracted a terminal illness. The damage from years of such experiments is so severe that they are also no longer able to ascend. However, rather than allowing themselves to slowly die out and have their technology plundered, the Asgard people have decided to give their most sophisticated technology and their entire knowledge base to the Tau'ri, the only race they trust enough to do so, upon whom Thor finally bestows the title "fifth race", before committing mass Suicide.
+
+is destroyed]] Just as the final installations are completed, three Ori warships exit hyperspace and attack Odyssey. The Asgard beam off the ship, and Odyssey flees. One Ori ship follows, the others turning on the Asgard. However, the Asgard self-destruct their own planet, as planned. With the Odyssey's shields damaged and the hyperdrive temporarily unusable because of the planet's destruction, Landry orders that they come about and use the new, as of yet untested by them, Asgard plasma beam weapons. This succeeds in penetrating the shields of the Ori warship and destroying it, much to Landry's relief and pleasure, as Mitchell remarks, "We got 'em".
+
+After entering hyperspace, Lt. Colonel Samantha Carter discovers some strange readings from the new hyperdrive system, and suggests that they stop using it. Immediately after exiting hyperspace, two more Ori warships emerge. After quickly re-entering hyperspace, Carter realizes that the Ori warships are tracking the energy signature of the Asgard computer core, which has been interfaced with all of Odyssey's systems. With no alternative, Landry orders them to head for the nearest planet with an active Stargate and off-load Odyssey ' s crew.
+
+engages another Ori warship]] As soon as the crew including Major Kevin Marks are all beamed off, SG-1 and Landry remain on board as Carter tries to disconnect the hyperdrive from the Asgard computer core, hoping to prevent the Ori from tracking the ship. The process is time-consuming, and the Ori ships quickly catch up to resume the attack. Odyssey takes several beam shots to the shields causing increasing reflexive damage. Gen Landry orders to concentrate the Odyssey ' s fire on only one target with Mitchell steering the ship while attempt to shoot at the same time as Daniel monitors the ship's status. The Asgard energy weapons penetrate the Ori warship's shields, inflicting serious damage. Odyssey's shields fail as a final beam is sent out by the remaining Ori ship. However, just before the beam makes contact - which would no doubt result in the loss of SG-1, Landry and the Asgard technology forever - Carter activates a time dilation field around the ship (one of the new integrated features of the Asgard technology).
+
+Within the confines of the time dilation field, years go by for every fraction of a second outside in 'real' time. Safe for now, to everyone's surprise and relief, Carter is able to work on several theories to allow the team to leave Odyssey before the beam hits, or to jump the ship out of phase before the beam makes contact. However, all of her simulations produce the same result: the destruction of the ship, the death of all on board, and the total loss of all of the Asgard's knowledge. Stuck until they are able to figure out a new solution, SG-1 prepares for a long wait. With a Zero Point Module and the Asgard power core to power the time dilation field and the new Asgard technology synthesizing food, supplies and oxygen, they are at least able to live on the ship indefinitely. However, not everyone's amused by this, firmly believing they'll all go stir-crazy soon enough (especially Mitchell and Vala).
+
+During their initial months on board, Vala repeatedly tries to seduce Daniel, while he continues to repel her advances. Finally, after three months, Vala gets even more direct and attempts to remove Daniel's pants. Daniel rejects her point blank, and angrily confronts Vala for what he believes to be her insincerity, teasing, and mocking of him. He says they could never have a serious romantic relationship, that he couldn't even imagine them having one, and did not believe she ever thought of them seriously having a relationship. Vala, who in fact always had a very sincere 'soft-spot' for him, is greatly hurt and upset by his words, and attempts to hide her face while tears stream down her face. When Jackson sees the sincere tears and the true depth of her feeling, it finally makes him realize that she really does care for him after all and was actually being sincere. He gently turns Vala's face towards him, looks deep into her eyes, and plants a kiss on her lips. They finally share a passionate embrace. The next scene sees a somewhat disheveled Vala leaving Daniel's cabin as Mitchell jogs past, seemingly nonplussed at the sight.
+
+Vala, exasperated and energized (and seemingly quite elated with the turn of recent 'romantic' events), volunteers to help Carter, hypothesizing that they could reverse time in the field up to the point they left the Asgard home world, and then disable the hyperdrive. Sam however rules this out as impossible, and attempts to explain that that's not how things works within the dilation field.
+
+in the Odyssey's Asgard knowledge room]] Years pass, as each member of the team attempts to deal with their isolation. Landry develops a gardening hobby, as the plants shoot up around all around him. Carter finally learns how to play the cello, something she'd always wished she had time to learn; Daniel continues translating information in the database and with his never ending studies. Teal'c and Mitchell spar with each ever more vigorously, as always. Daniel and Vala develop their romance, falling cushily into an easy, comfortable relationship. Mitchell also spends much time jogging throughout the ship, growing more frustrated and angry as the years pass him by. Scenes show him wrecking his cabin, and sitting staring longingly in a F-302 fighter-interceptor, contemplating escape (certain death). In another scene, Daniel holds a frustrated crying Vala. After many years, Landry succumbs to old age and dies. Teal'c however, having an extended lifespan, changes very little, except for a shock of gray streak in his hair.
+
+After fifty years, with everybody aging greatly (except for Teal'c), Carter finally figures out how to reverse time within an even smaller localized field. By reversing time back to slightly before the point of dilation (to avoid irresolvable paradoxes), they can stop the program being activated, and install a new program Carter has written onto a crystal to quickly disconnect the Asgard computer core from the hyperdrive. Unfortunately, in a last cruel irony, after maintaining the time dilation field for over 50 years, the ship's power supplies no longer have enough energy to complete the plan.
+
+However, Mitchell directs Carter's attention to the Ori energy beam weapon; he theorizes that by deactivating the dilation field and allowing the beam to hit, they can channel the beam's power to the core. If it indeed works, the dilation field would reverse, and they would go back in time; everything would be undone. However, there are two problems. First, the ship will be destroyed by the blast, and if the time reversal does not activate quickly enough, the destruction will not be reversed, killing everyone and squandering the Asgard's knowledge in the process. Second, the reversal of the time field will mean the loss of any and all memories of the past fifty years. Also, one person must remain behind, protected within a much smaller localized field, staying aged, so as to retain the memories necessary to perform the rescue attempt. Teal'c, who as a Jaffa has a much longer lifespan than the other members of the team, volunteers as the only logical choice. As the group prepares their plan, Vala and Daniel share their last embrace, assuring each other of the sincerity of their love as more than just mere chance. When everything is in place, they deactivate the time dilation field, and …
+
+The ship explodes around Teal'c. Time begins to slow, stop, then slowly starts to reverse… 'followed' by the reversal of the ship's destruction, and then the causal beam. Time is re-set to the moment just before they would've been hit. Teal'c prevents Carter from activating the time dilation field much to Carter's amazement and gives her the control crystal that disconnects the Asgard computer core from the hyperdrive. They open another hyperspace window and leave before they are destroyed, saving themselves as well as the Asgard's legacy.
+
+Back at the SGC, Teal'c refuses to reveal any of the events on the ship to the others, much to Vala's disappointment and frustration. She's convinced that over all that time she must have hooked up with someone, and is desperate to find out who - all her guesses incorrect, and unconfirmed by Teal'c. However, Daniel jokes that Teal'c did reveal to him several bits of good advice that Daniel read in the Asgard database in the alternate timeline, but they're really just common aphorisms. SG-1 contemplates these words of wisdom — among them "life is too short"—as they prepare for another mission.
+
+As the episode—and the series—comes to a close, the team says "Indeed" all at once, Landry wishes the team God's speed.
+
+With that, SG-1 steps through the gate on their next mission.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Thor
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Earth
+- Othala
+- P3X-474
+
+### Races
+
+- Asgard
+- Jaffa
+- Ori
+
+### Story arcs
+
+- Daniel Jackson and Ascension
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Kevin Marks (Martin Christopher)
+- Thor (Michael Shanks)
+- MSgt. Connor (Peter Kufluk)
+- TSgt. Nolan (Donovan Cerminara)
+- Senior Airman Mark Stern (Mike Cook)
+
+### Quotes
+
+> **Jackson:** I told you to bring something to amuse yourself. I didn't mean me. Or the crew.
+
+> **Vala:** They won't believe that it's my birthday. Again.
+
+> **Jackson:** Not my problem.
+
+> **Vala:** Being stuck on this ship is worse than being stuck at SGC. I tell you last time I was this bored I took hostages.
+
+> **Jackson:** I was there.
+
+> **Thor:** As a race, we are dying. Very soon, we will all be gone.
+
+> **Carter:** I promise we will do our very best not to let you down.
+
+> **Thor:** You are the Fifth Race. Your role is clear. If there is any hope in preserving the future, it lies with you and your people.
+
+### Trivia
+
+- When Thor beams aboard the Odyssey, Vala Mal Doran asks Dr. Daniel Jackson how they can distinguish him from the other Asgard. Jackson replies: "It's the voice". Thor is voiced by Michael Shanks, who also plays Daniel Jackson in the series.
+- At the end of the episode, Major General Henry Landry uses the famous Godspeed phrase often said by Major General George S. Hammond when SG-1 was going to a mission.
+- On the commentary, Amanda Tapping states that she and Christopher Judge suggested that their characters become romantically involved during the 50 years.
+- The song that played during the montage sequence was " " by .
+- At the end of the original airing of this episode on Sci Fi Channel, a "Good Bye" commercial aired "Thanking Stargate SG-1 for ten amazing seasons".
+- After the events of this episode, Teal'c is now 158 years old, 15 years older than Bra'tac, his mentor and father figure.
+- Lt. Colonel Cameron Mitchell refers to the events of "Line in the Sand".
+- When Lt. Colonel Samantha Carter is showing everybody the simulation of the Odyssey being destroyed, the screen showed the scene when the Korolev was destroyed by the first wave of Ori warships in the episode "Camelot".
+- 4 more Ori warships were destroyed in this episode, bringing the total number of Ori ships destroyed by Stargate Command up to three and two by the Asgard.
+- In the making-of feature on the DVD, Robert C. Cooper who directed and wrote this episode reveals that they originally intended for the crew to be stuck on the ship for far less than fifty years. He first saw the actors in their oldest makeup literally as they walked onto the set to film their scenes. Cooper was unhappy that the makeup made them look too old, "like prunes", but at this point it was too late to redo the makeup. It was decided to just change the script to increase the number of years they were on the ship.
+- Dr. Daniel Jackson, Lt. Colonel Samantha Carter, Teal'c and CMSgt. Walter Harriman are the only characters to appear in both the pilot and finale of the series.
+- Dr. Daniel Jackson is the only character to appear in the pilot, finale and all three Stargate films.
+- Richard Dean Anderson, Corin Nemec and Don S. Davis are the only SG-1 regulars to not appear in this episode.
+
+### Study questions
+
+1. SG-1 travels to P3X-474 in "Unending". What do they find there, and why does the mission matter?
+2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
+3. The synopsis opens: "The Odyssey travels to Orilla to get Asgard upgrades before their mass suicide." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.

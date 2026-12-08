@@ -1,0 +1,2674 @@
+# Stargate SG-1: Season 9
+
+The Stargate SG-1 Companion: season study pack.
+Source data exported 8 December 2026. Take this file and study it in any notes or Markdown app.
+
+Episodes in this pack: 20, in order.
+
+---
+
+## S09E01: Avalon
+
+- Season 9, Episode 1
+- First aired 15 July 2005
+- Production code 901
+- Written by Robert C. Cooper
+- Directed by Andy Mikita
+- Runtime 60 minutes
+- TVMaze rating 8.2
+
+### Summary
+
+Lt. Colonel Cameron Mitchell comes to the SGC to be the newest member of SG-1, but he soon learns from General Hank Landry, O'Neill's successor, that the team has disbanded. However, when Vala arrives on Earth with a tablet that supposedly tells the location of an Ancient treasure, Daniel cannot help but be intrigued.
+
+### Plot
+
+Lt. Colonel Cameron Mitchell is at Stargate Command staring at the Stargate for the first time. He piloted one of the F-302 fighter-interceptor's in the defense of Earth against the attack fleet of Anubis in the Battle of Antarctica. After his heroic efforts and recovery from injury, Brigadier General Jack O'Neill offered him any job he liked, and he wished to join SG-1. However, when he arrives at the base, he finds that SG-1 has been disbanded, a new general is in control, and he is set to pick and lead the new team which leaves Mitchell stunned and greatly dismayed.
+
+The new general and commander of Stargate Command is Major General Henry Landry who is a friend of both Lt. General George S. Hammond and O'Neill. Under his order, Mitchell begins the selection process for new members of SG-1 but can't stomach any of the terrible candidates. As such, Mitchell who wanted to work with the best is determined to get SG-1 back together.
+
+Teal'c is off world on the planet Dakara, which has been established as the capital of the newly founded Free Jaffa Nation, the aftermath of the fall of the Goa'uld. Lt. Colonel Samantha Carter has been moved to Area 51, where she is aiding the research. Jack O'Neill has been promoted out of the SGC (hence the new general), and Dr. Daniel Jackson is set to take a ride on board the Daedalus, the newest Earth intergalactic battlecruiser, to Atlantis, the now-found City of the Ancients.
+
+An unscheduled offworld activation admits to the SGC Vala Mal Doran who claims to have something they want. They let her in and she immediately seeks out her "friend" Daniel to pester. She has a tablet written in Ancient that leads to a trove of Ancient treasures hidden somewhere on Earth, and she needs Daniel to translate it. However, as soon as they are close together, she throws a pair of cuffs onto both his and her wrists. These are Kor mak bracelets (Teal'c explains, on his return), which link the two of them together such that they cannot be greatly separated without feeling pain and eventually death. Vala had known it would affect Daniel Jackson, but not that it would affect her, too. She promises she will take them off after they find the treasure and she gets her fair share. Mitchell suggests that the fastest way to solve the problem is to put together a team to find the treasure, and invites Teal'c to join them since the Jaffa High Council is in recess.
+
+Since Jackson can't be separated from Vala for the time being, he has to miss his trip on the Daedalus to Atlantis, meaning that he won't make his much-desired trip there. Meanwhile, however, he translates the tablet and who wrote it: an Ancient fleeing Atlantis after the war with the Wraith, named Myrddin, who Jackson says is Merlin, the wizard associated with King Arthur and his Knights of the Round Table. After further research, Jackson concludes that the treasure is located beneath Glastonbury Tor in England. Mitchell wants to have Carter join the expedition as well, but she's busy at Area 51. However, if they do find something, she'll want to see it.
+
+Arriving at the place on the Prometheus, they use Transportation rings to get inside a hidden cavern where a hologram of Merlin tells them that only the worthy, those with "a wealth of knowledge and truth of spirit," will gain access to the treasures of the Ancients. There is a Sword in the stone, but Mitchell is unable to remove it. They decide to explore further; Daniel and Vala take a right passageway, and Mitchell and Teal'c take a left.
+
+Both parties find rooms which light up upon entry. In both rooms, the parties encounter puzzles, and the doors shut automatically.
+
+Just when they think it can't get any worse, the ceiling begins to lower to crush them, and they must solve the puzzles in time before they are crushed to death.
+
+TO BE CONTINUED...
+
+### Characters
+
+- Bra'tac
+- Cameron Mitchell
+- Daniel Jackson
+- George Hammond
+- Jack O'Neill
+- Samantha Carter
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Dakara
+- Earth
+- P3K-447
+- PX3-989
+
+### Races
+
+- Ancients
+- Asgard
+- Goa'uld
+- Jaffa
+
+### Technology
+
+- Iris
+
+### Story arcs
+
+- The Free Jaffa Nation
+- The Ori Arc
+
+### Guest cast
+
+- Jack O'Neill (Richard Dean Anderson)
+- Vala Mal Doran (Claudia Black)
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Bill Lee (Bill Dow)
+- Rak'nor (Obi Ndefo)
+- Merlin (Matthew Walker)
+- Kevin Marks (Martin Christopher)
+- Scientist (Robert Clarke)
+- Sgt. Mackenzie (Scott Owen)
+- Dr. Lindsay (Penelope Corrin)
+- Doctor (Claude Knowlton)
+- Lt. Adam Banks (Tyler McClendon)
+- Ian Patterson (Alistair Abell)
+- Wendy Mitchell (Donna Carroll White)
+- Military Candidate (Sean Arnfinson)
+- Nurse (Wendy Russell)
+- Dave (Jason Benson)
+- Air Force Official (Mar Andersons)
+- Pilot Redmond (Michael Jonsson)
+- Jaffa Guard (Hugo Steele)
+- SF Guard (Mario Ferrante)
+- SF Guard (Justin Doran)
+- SG-5 Member (Paul Jarrett)
+- Marine (Rob Hayter)
+
+### Quotes
+
+> **Landry:** (flipping through papers in his hand) Your service record's impeccable, Mitchell. What's wrong with ya?
+
+> **Mitchell:** Sir?
+
+> **Landry:** Nobody's perfect. Everyone has some sort of character flaw. What's yours?
+
+> **Mitchell:** Sometimes, I can be impatient… sir.
+
+> **Landry:** Well, all pilots have type-A personalities. I'm talking about your kryptonite.
+
+> (Mitchell is silent)
+
+> **Landry:** Don't worry... I'll figure it out.
+
+> **Landry:** You know, the thing that's hardest to get used to around here is how good everybody is at their job. The fact is, I like yelling at people! Never get the damn chance.
+
+### Trivia
+
+- "Avalon" marked the beginning of a "new" Stargate SG-1 that continued after the total closure and possible ending of the previous season. Despite seeing the departure of Richard Dean Anderson's Major General Jack O'Neill, it sees the introduction of Ben Browder as Lt. Colonel Cameron Mitchell, Beau Bridges as Major General Henry Landry, and Lexa Doig as Dr. Carolyn Lam. They also bring in Claudia Black's character Vala Mal Doran as a recurring character, later to become a regular in Season 10, and introduce entire new storylines including further information about the Ancients, their links to
+- This episode marks the promotion of Walter Harriman to Chief Master Sergeant. This is also the first episode in which Walter states his official title and full name.
+- This episode also marks the debut appearance of Lt. Kevin Marks. He would later go to become a recurring character in not only Stargate SG-1 but also the two spin-off series, Stargate: Atlantis and Stargate Universe.
+- Beginning with this episode, Teal'c no longer uses his Staff weapon while on SGC missions. Instead he mostly uses an FN P90 Personal Defense Weapon and other Earth weapons. Occasionally he uses a Zat'nik'tel.
+- While Dr. Daniel Jackson discusses that Avalon was a place that King Arthur and his knights gathered a great number of riches and treasures, Mitchell points out that one of those treasures was the Holy Grail. It would later be revealed in "Arthur's Mantle" that the "Holy Grail" was the very reason Merlin built the vault: he was using it as a lab to build the Sangraal, a weapon which could neutralize an Ascended being.
+- The Sci Fi Channel chose to cut the Title sequence of both Stargate SG-1 and Stargate: Atlantis to 10-seconds for the original broadcast, rather than the usual 60-seconds. The sequence only displayed the Stargate SG-1 logo and a "Created by" credit, main cast credits were displayed during the teaser. On Sky One in the United Kingdom and the Republic of Ireland, the short opening sequence was also used for Part 1, however when Part 2 aired, a full length title sequence was restored, incorporating new cast credits. When "Avalon" aired in US Syndication, the full length title sequence was used.
+- When Vala first arrives at the SGC and meets Mitchell, her saying "I know we haven't met. That I'm sure I'd remember" is an ironic reference to Farscape, where Ben Browder and Claudia Black worked together as John Crichton and Aeryn Sun, respectively.
+- Mitchell's lines: "Did I mention I'm on a mission from God?" and "Doesn't look like we're gettin' the band back together" are references to The Blues Brothers movie.
+- Mitchell's crash resembles Luke Skywalker's crash from Star Wars: The Empire Strikes Back. Including a mirrored line where both of them say, "Hang on back there."
+- Although this is the first appearance of Major General Henry Landry, his earliest chronological appearance was in the Stargate: Atlantis episode "The Intruder" as the flashbacks contained therein take place between the events of "The Siege, Part 3" and this episode.
+- Mitchell mentions reading the files of the case where the team first encountered the transmission stones. This is a reference to Ben Browder who prior to joining Stargate SG-1 sought to see all the previous episodes of SG-1 and before the new season started. Browder eventually achieved this by watching around 180 episodes in a row over the course of two weeks.
+- This is the first episode of Stargate SG-1 in which the Wraith are mentioned. However, in "Threads", one of the articles of The Ascended Times was entitled "Wraith on the way to Atlantis."
+- This episode takes place approximately two months after the events of "Threads", "Moebius, Part 1", "Moebius, Part 2" and "The Siege, Part 3".
+- Ben Browder was originally in the running for the role of Major John Sheppard on Stargate: Atlantis, but had to pull out due to filming commitments for Farscape: The Peacekeeper Wars. Joe Flanigan got the part and Browder was kept in mind when the role of Mitchell was formed. He was also in the running for the role of "Dillon Everett".
+- Louis Gossett Jr. was considered for the role of Landry. He ended up on the show anyway as he was cast as a Jaffa leader named Gerak.
+- This is the first episode of the series to have both Ben Browder (Lt. Colonel Cameron Mitchell) and Beau Bridges (Major General Henry Landry) listed as series regulars and also have both men appear in the opening credits. It should be noted that this is also the first episode to feature the "With" credit.
+
+### Study questions
+
+1. What is the central problem in "Avalon", and which character's choice decides how it ends?
+2. What does "Avalon" change for the team or the galaxy — what is different afterwards?
+3. Which moment in "Avalon" best shows what this series is about, and why?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E02: Avalon Part 2
+
+- Season 9, Episode 2
+- First aired 22 July 2005
+- Production code 902
+- Written by Robert C. Cooper
+- Directed by Andy Mikita
+- Runtime 60 minutes
+- TVMaze rating 8.3
+
+### Summary
+
+Daniel Jackson and Vala are seemingly transported into the bodies of two people in a distant galaxy on a planet populated by worshippers of a strange authority.
+
+### Plot
+
+Dr. Daniel Jackson solves their puzzle, a logic/Ancient Proverb hybrid. He and Vala Mal Doran correctly assume that Lt. Colonel Cameron Mitchell and Teal'c are facing a similar test. They arrive in time for Daniel to translate one word of the Ancient text on the other puzzle, and Mitchell barely manages to rearrange the 8 blocks (corresponding to the numbers 1 through 8) in the correct order.
+
+They return to the main anteroom, where Mitchell is now able to remove the Sword in the stone. However, as soon as he does so, a Knight, fully armored, appears, and Mitchell is forced to fight. Teal'c attempts to shoot it with his FN P90 Personal Defense Weapon, but it turns out to be a hologram. Hologram or not, ignoring it appears not to be an option, because while a blow across the back does not actually leave a cut on Mitchell, it "hurt[s] like hell." In fact, Mitchell is the only one able to wield the sword - to everyone else it is just a hologram. After taking a number of blows, Mitchell manages to impale the knight, and the hologram disappears.
+
+Nothing happens after he defeats the knight, so Daniel hypothesizes that perhaps only Mitchell has gained the right to actually continue the quest. The others leave by means of the rings, and as soon as they do, the room begins to shake. Mitchell does not interpret this as a good sign, and rings up to the Prometheus himself. Daniel immediately divines that Vala is the cause of the problem, and asks her what she has taken. She has, in fact, taken the coin which was the "treasure" spoken about in the riddle that Daniel solved.
+
+Mitchell rings back down with the coin, and replaces the coin before the caverns collapse. On a hunch, he replaces the sword into the stone, and upon doing so, a massive amount of treasure appears in the cavern.
+
+Among the treasures, which the SGC sends a team to catalog, Daniel finds a book which reveals more about the Ancients than was previously known. Apparently, the Ancients (originally called Alterans) actually originally came from another galaxy to the Milky Way. Daniel extrapolates from this that there may actually be Alterans living in some other galaxy in the present day - that perhaps not all Ancients ascended after they returned to the Milky Way from the Pegasus galaxy to flee the Wraith. It could mean that some non-ascended Ancients can share knowledge with them freely. Major General Henry Landry has no problem with Daniel's theory, but wants hard evidence and/or a plan of action. Daniel has hopes that one strange device found along with the treasure may be a method of intergalactic communication.
+
+Dr. Bill Lee has managed to figure out more about the device - it appears that in conjunction with the Ancient Long-range communication stones (which appeared in "Citizen Joe"), the device actually allows the user to see through the eyes of someone else. Daniel lays claim to one of the stones, on the grounds that he has already missed his chance to go to Atlantis because of the treasure hunt, and Vala takes the other spot, on the somewhat feeble grounds that the "separation" might be enough to activate the Kor mak bracelets they are wearing. They insert the stones next to each other on the device, and it emits a brief blue light, causing them both to collapse.
+
+They appear together in the same room, though Daniel appears as a skinnier man, and Vala appears as a somewhat shorter, blond-haired woman. They appear to be themselves in mind, but certainly not in body. Daniel further discovers that they are husband and wife. The general atmosphere of the house, coupled with their mode of dress seems very different from what either of them expected Ancient culture to be.
+
+Daniel and Vala (Harrid Cicera and Sallis Cicera) are apparently expected to attend something called "prostration," which they duly attend. They find that it is some sort of religious daily worship, a worship of gods called "the Ori". However, while at prostration, someone their inhabited bodies apparently know tells them it is necessary for them to meet by the "portico of light at the hour of bly."
+
+Daniel and Vala arrive back at "home" after what was apparently six hours of "prostration". Upstairs in the house, Vala discovers a fake "Book of Origin" (the sacred text of the religion of Origin), which actually contains Ancient communication stones.
+
+Later, the friend who Daniel and Vala were supposed to meet shows up at their house, and Daniel reveals the truth of who they are to him. Fannis explains that they are actually part of a secret group of heretics, and that since Daniel and Vala cannot seem to return to Earth, they must pose as Harrid and Salis so that the group is not discovered. Vala leaves to go to some meeting with an acquaintance of hers - apparently the wife of some type of priest.
+
+Back on Dakara, the site of the new government which is to govern all the newly free Jaffa, Gerak has established the government as a High Council, made up of representatives based on military strength, which Teal'c strongly opposes. Having won this political battle, Gerak is instated as the new leader of the Free Jaffa Nation, much to Teal'c dismay.
+
+Outside Harrid and Sallis's house, a crowd gathers around some sort of altar in the middle of the street. Daniel goes outside to find out what is happening, and Vala is brought to the altar. Daniel tries to explain, but he is restrained and is forced to watch as some sort of burning liquid is poured into channels which guide the liquid across the altar to where Vala is chained. Vala reveals to Daniel that she did not recite some type of blessing, which caused the priest's wife to accuse her of heresy.
+
+While Vala is ignited by the burning liquid, on Earth, her body goes into cardiac arrest. Dr. Lee cannot remove the stones, and Daniel's attempts at explaining the circumstances to the priest go unheeded. Vala is burned to a crisp. On Earth, Dr. Carolyn Lam pronounces her dead. of the Ori.]]
+
+As Daniel holds Vala's charred body, a man in robes, holding an ornate staff, approaches the altar. The staff begins to glow, and Daniel watches in amazement as he brings Vala back to life. Daniel thanks him, but he responds, "Thank the Ori". He then tells them to follow him out of the square, and they follow.
+
+As they leave, it then cuts to the Administrator who remarks, "Hallowed are the Ori".
+
+TO BE CONTINUED...
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Teal'c
+- Vala Mal Doran
+
+### Planets
+
+- Celestis
+- Dakara
+- Earth
+
+### Races
+
+- Ancients
+- Goa'uld
+- Jaffa
+- Ori
+
+### Story arcs
+
+- Daniel Jackson and Ascension
+- The Free Jaffa Nation
+- The Ori Arc
+
+### Guest cast
+
+- Vala Mal Doran (Claudia Black)
+- Dr. Bill Lee (Bill Dow)
+- Dr. Carolyn Lam (Lexa Doig)
+- Rak'nor (Obi Ndefo)
+- Sallis (April Telek)
+- Prior (Mark Houghton)
+- Harrid (Stephen Park)
+- Kevin Marks (Martin Christopher)
+- Fannis (Paul Moniz de Sa)
+- Administrator (Greg Anderson)
+- Villager (Brahm Taylor)
+- Therapist (Silya Wiggens)
+- Airman Clark (James Chutter)
+- Nurse (Natasha Vasiluk)
+- Villager (Norm Hirschfeldt)
+- Villager (Mike Desabrais)
+- Knight (Nicholas Harrison)
+- Villager (Les Asselstine)
+
+### Quotes
+
+> **Jackson:** What happened?
+
+> **Mitchell:** The whole place is collapsing. We must have done something wrong.
+
+> **Jackson:** What'd you take?
+
+> **Vala:** What? I—
+
+> **Jackson:** Truth of Spirit. What'd you take?
+
+> **Mitchell:** Well, that figures—a room full of gold and jewels and Dr. Daniel Jackson finds the one book.
+
+> **Jackson:** We know the Ancients left their galaxy for Pegasus and returned later when they lost the war to the Wraith, but what happened to them.
+
+> **Landry:** I thought they ascended.
+
+### Trivia
+
+- "Avalon, Part 2" is the first episode of the series to feature only two members of the original cast: Michael Shanks (Dr. Daniel Jackson) and Christopher Judge (Teal'c). Amanda Tapping as Lt. Colonel Samantha Carter does not appear in the episode, despite being listed in the cast credits.
+- As of "Avalon, Part 2", Christopher Judge (Teal'c) has appeared in more episodes than any other cast member. The only episode from which he was absent was "Prometheus Unbound". Prior to this, he was tied with Amanda Tapping (Lt. Colonel Samantha Carter).
+- The answer to the first puzzle Jackson solves is "The universe is infinite". While a belief of the Ancients at the time the puzzle was made, The Ascended Times stated a season earlier that there was indeed an edge to the universe and was recently discovered.
+- In contrast to the series' general depiction of alien languages, the board that Jackson reads in the house of Harrid Cicera and Sallis Cicera is an actual text and not merely random characters, but it is not in Ancient, only the English version written in symbols.
+- The names Harrid and Sallis are references to the film When Harry Met Sally.
+- This episode marks the final appearance of Rak'nor (Obi Ndefo) on the series.
+- Beau Bridges (Major General Henry Landry) guest starred in the Stargate: Atlantis episode "The Intruder", which was originally broadcast on the same day (July 22, 2005).
+- Lexa Doig, making her first appearance as Dr. Carolyn Lam, is married to Michael Shanks. She is best known for playing Andromeda Ascendant/Rommie in Andromeda and Sonya Valentine on Continuum.
+- Greg Anderson (The Administrator) previously played Dr. Webber in the Stargate SG-1 episode "Fail Safe".
+- Stephen Park (Harrid Cicera) previously played Controller in the Stargate SG-1 episode "The Other Side".
+- Nicholas Harrison (Knight) previously played Red Guard in the Stargate SG-1 episode "The Serpent's Venom".
+
+### Study questions
+
+1. What is the central problem in "Avalon Part 2", and which character's choice decides how it ends?
+2. What does "Avalon Part 2" change for the team or the galaxy — what is different afterwards?
+3. Which moment in "Avalon Part 2" best shows what this series is about, and why?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E03: Origin
+
+- Season 9, Episode 3
+- First aired 29 July 2005
+- Production code 903
+- Written by Robert C. Cooper
+- Directed by Brad Turner
+- Runtime 60 minutes
+- TVMaze rating 8.4
+
+### Summary
+
+Stargate Command encounters missionaries for a race of "gods" known as the Ori, who have zero tolerance for disbelievers.
+
+### Plot
+
+Dr. Daniel Jackson and Vala Mal Doran, still in the bodies of Harrid Cicera and Sallis Cicera, are taken by a Prior of the Ori to the City of the Gods, on the Plains of Celestis. They are left in a dining room with a copy of the Book of Origin. Another Prior is sent to the Milky Way to convert the people there. Daniel meanwhile begins to read the Book of Origin. The Prior of the Ori returns, and asks Daniel and Vala who else in the village has strayed from the path of Origin. Daniel insists on talking to the Doci, the chief Prior and mouth of the Ori. He is taken there while Vala is left behind. The Doci takes him to the Flames of Enlightenment, where he is possessed by an Ori who says, "All will know the power of the Ori".
+
+Back in the Milky Way galaxy, Major General Henry Landry orders Lt. Colonel Cameron Mitchell and SG-12 to investigate on the planet where the Prior appeared. The team brings the Prior back with them. Landry in the meantime meets with Gerak of the new Free Jaffa Nation because he wants to make a treaty with the Jaffa nation. Gerak, however, is more interested in the Prior, wanting to hear and challenge his claims.
+
+Daniel returns to Vala, telling her the Ori believe that their ascension entitles them to worship by all Humans. Priors will be sent to convert the people of the Milky Way, and if they don't see the light, they will be "cleansed". Recognizing the threat the Ori posed, the Ancients were shielding their existence from the Ori until recently, and it is unlikely that the Ancients will do anything to stop the Priors, as they are still human. Daniel and Vala are returned to the village. Worried that Fannis and the resistance will be discovered through them, they stay in the house. Fannis comes to them, insisting on helping even if he dies. Fannis takes them to another Ancient Long-range communication device, which they use to return to their original bodies and to warn Earth of the Priors. However, the device is destroyed and Daniel and Vala again enter Harrid and Sallis and witness Fannis being killed by a Prior, who also prevents Daniel from helping him. Then Daniel and Vala are taken to the Ara to be burned to death.
+
+Back at Stargate Command, Mitchell and a team of guards go to confront the Prior meeting with Gerak, who demands an explanation. They take the staff from the Prior, but he takes it back and destroys himself in flames.
+
+As Daniel and Vala's heart rates rise when they are tied to the Ara, Mitchell and Teal'c dial the Stargate and throw the Ancient long-range communication device into the unstable vortex, which destroys it and breaks the link. Daniel and Vala are returned, leaving Harrid and Sallis to most likely to be burned to death in their place.
+
+Back at Celestis, at the request of the Doci, The Administrator comes to the Flames of Enlightenment, where he is transformed into a Prior. The Doci says that great holy armies will be gathered to fight the evil and that ships will be built to send warriors across the stars. All this is necessary to spread Origin over the stars.
+
+Vala meanwhile releases the Kor mak bracelets from her and Daniel. Daniel discusses whether or not the Ancients will continue to protect them from the Ori. The fact is, however, that the Priors will come, but Landry says that they will use their strength against the enemy's weaknesses. Major General Jack O'Neill drops by the SGC, and he and Daniel discuss the Ori, with Daniel admitting that for the first time since he came to the SGC, he's truly scared, while O'Neill reminds Daniel that they've been up against some powerful bad guys in the past and won. O'Neill also takes a flight with Mitchell in an F-302 fighter-interceptor, and mentions it to Mitchell that hasn't picked out his team yet. Mitchell replies that he's hoping he won't have to.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Jack O'Neill
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Celestis
+- Earth
+- P3X-421
+
+### Races
+
+- Ancients
+- Goa'uld
+- Jaffa
+- Ori
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Stargate
+
+### Story arcs
+
+- The Free Jaffa Nation
+- The Ori Arc
+
+### Guest cast
+
+- Jack O'Neill (Richard Dean Anderson)
+- Vala Mal Doran (Claudia Black)
+- Doci (Julian Sands)
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Bill Lee (Bill Dow)
+- Dr. Carolyn Lam (Lexa Doig)
+- Gerak (Louis Gossett, Jr.)
+- Sallis (April Telek)
+- Prior (Mark Houghton)
+- Harrid (Stephen Park)
+- Prior (Larry Cedar)
+- Yat'yir (Gardiner Millar)
+- Fannis (Paul Moniz de Sa)
+- Administrator (Greg Anderson)
+- Dr. Lindsay (Penelope Corrin)
+- Sgt. Sylvester Siler (Dan Shea)
+
+### Quotes
+
+> **Jackson:** The central icon of the religion seems to be fire.
+
+> **Vala:** I don't need a book to tell me that.
+
+> **Jackson:** That would make sense. Fire is light, energy, warmth. And yet on Earth at some point fire became associated with demonic imagery. Things that are evil. Hell not Heaven.
+
+> **Vala:** And?
+
+> **Jackson:** I was wondering if the Ancients had something to do with that.
+
+> **Vala:** Tell you what. Why don't we flip to the end and let's see how it all turns out, hm?
+
+> **The Ori:** They shielded you. (Referring to the ascended Ancients in the Milky Way galaxy)
+
+> **Jackson:** Really? I didn't think they did much of anything for us, but I guess I was wrong.
+
+### Trivia
+
+- This episode was originally titled "Avalon, Part 3", being renamed during shooting.
+- This is the first appearance of the Ori themselves.
+- The Transportation rings that take Vala Mal Doran, Dr. Daniel Jackson, and the Prior are white in color and not the gray/black of the Milky Way rings.
+- Dr. Lindsay of SG-12 was among those interviewed by Lt. Colonel Cameron Mitchell for SG-1 in "Avalon, Part 1".
+- In several different alternate realities referred to or featured in "Ripple Effect" and "The Road Not Taken", Stargate Command likewise made contact with the Ori at this time, though under different circumstances than portrayed here in some of them.
+- The exterior scenes on P3X-421 were filmed at the Richmond Sand Dunes.
+- Louis Gossett Jr. was considered for the role of Major General Henry Landry before the role went to Beau Bridges. He ended up on the show anyway as he was cast the Jaffa leader Gerak.
+- Amanda Tapping (Lt. Colonel Samantha Carter) does not appear in this episode.
+
+### Study questions
+
+1. What is the central problem in "Origin", and which character's choice decides how it ends?
+2. What does "Origin" change for the team or the galaxy — what is different afterwards?
+3. Which moment in "Origin" best shows what this series is about, and why?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E04: The Ties That Bind
+
+- Season 9, Episode 4
+- First aired 5 August 2005
+- Production code 904
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by William Waring
+- Runtime 60 minutes
+- TVMaze rating 7.8
+
+### Summary
+
+In order to free themselves of the bond created by the Kor mak bracelets, Daniel and Vala must locate and return the items she stole from the bracelets' previous owner.
+
+### Plot
+
+Dr. Daniel Jackson is seeing off Vala Mal Doran, as she prepares to leave through the Stargate. Vala interprets this as concern on Daniel's part, Daniel instead tells her that it's to make sure she's "thoroughly searched." Sure enough, he discovers and takes back a gold artifact she has stolen. Vala then leaves. One hour later, when Daniel is talking with Lt. Colonel Cameron Mitchell he suddenly collapses and awakens in the infirmary.
+
+and Mitchell]] Dr. Carolyn Lam tells him that it seems to have to do with the Kor mak bracelets because his condition became better when Vala came back. She is in the bed next to him. They later inform Major General Henry Landry about this and their belief that the Ancient Long-range communication device caused a permanent bond between Daniel and Vala. In the meantime Dr. Bill Lee tries to run some tests on the two but Daniel stops him when he finds out that Vala knows a scientist who could help them.
+
+So Daniel and Mitchell travel to another planet and meet the scientist, named Arlos Kadawam, who Vala believes can sever the bond between Daniel and Vala. They don't tell him about Vala but he nevertheless finds out about her and claims he will only tell them what he knows if he can see her again, since Vala not only stole the bracelets but also his heart.
+
+Meanwhile, at Stargate Command, Landry is visited by Major Gibson who tells him that the Senate Appropriations Committee plans to cut the budget of the SGC by 70% due to wanting to spend more money on making Daedalus-class ships, as the SGC does not in its opinion need as big a budget anymore (now that the Goa'uld and Replicators have been defeated). To change this decision, Landry has to talk to the committee himself.
+
+]] When Arlos sees Vala again, she lies to him about why she left him, and he tells her that he will only help her if she will bring him back his mother's necklace. Vala, however, has already sold it. Mitchell insists they will get it back. So they travel to another planet where they meet a Jaffa named Inago, who has the necklace but who wants back a useless power coil from an obsolete Tel'tak. They agree to trade and then travel to another planet to get the power coil from a monk named Caius, who set it up as a religious device. It turns out that Caius was once a smuggler and only would give back the coil if he gets back his modified Tel'tak, which Vala stole. Meanwhile, somewhere else two aliens named Tenat and Jup meet up with a fleet mainly consisting of Al'kesh and inform a human man that they plan to bring back Vala since she defied the Lucian Alliance.
+
+emits a Pulse wave]] Back at the SGC, the team informs Landry about what they have to acquire to get the information of the scientist. Also Vala informs them that the Tel'tak now belongs to the Lucian Alliance and that this alliance now wants her and Daniel dead since they screwed up a deal with them (see "Prometheus Unbound"). So getting the ship back will be difficult, and since Landry doesn't allow a mission to get it, Daniel and Vala will remain linked. Daniel tries to go on with his work, but Vala constantly disturbs him and even tries to seduce him in his bedroom. Daniel is not amused.
+
+The next day, Daniel, Landry, Teal'c and Vala are at the committee in hopes of getting more money for the SGC, but Senator Fisher decides to run the program with only 30% of the former money since he also doesn't believe the story of the Ori. He believes they should focus their efforts on building more Daedalus-class ships. Vala interrupts and insults the senator, which prompts Landry to allow the mission to get back the cargo ship to get rid of her.
+
+Mitchell, Daniel, Teal'c and Vala travel to a planet to meet Tenat and Jup, who now own the Tel'tak, pretending that Daniel and Vala were captured by Mitchell and Teal'c. The two aliens fall for the ruse and the team gets back the Tel'tak while Tenat and Jup remain on the planet. However the two then contact the Lucian Alliance, who ambush the Tel'tak with a large fleet when it leaves the planet. Thanks to Caius' modifications to the ship, the team is able to escape. They then trade everything back to its "rightful" owners until they bring back Arlos the necklace. Though pleased, the scientist admits that he can't sever the bond and believes that the effect will wear off by itself after some time, something which doesn't make Daniel happy.
+
+Daniel tells Landry the bad news. Landry then informs Daniel that he has agreed to give the International Oversight Advisory, a civilian watchdog, oversight of the SGC in exchange for them funding the Stargate program further, to make up for the withdrawal of almost all federal funding by the Senate Appropriations Committee. In the end Teal'c leaves again for Dakara but Mitchell is sure that he will come back.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Adora
+- Arlos' World
+- Dakara
+- Earth
+- Inago's World
+- Katana
+- P4S-559
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+- Replicators
+- Tok'ra
+
+### Story arcs
+
+- The Free Jaffa Nation
+- The Ori Arc
+- The Replicator War
+
+### Guest cast
+
+- Vala Mal Doran (Claudia Black)
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Bill Lee (Bill Dow)
+- Dr. Carolyn Lam (Lexa Doig)
+- Arlos (Wallace Shawn)
+- Senator Fisher (Bruce Gray)
+- Tenat (Morris Chapdelaine)
+- Jup (Geoff Redknap)
+- Inago (Michael P. Northey)
+- Major Gibson (Eileen Pedde)
+- Caius (Malcolm Scott)
+- Vosh (Darren Moore)
+- MSgt. Connor (Peter Kufluk)
+- TSgt. Kraushaar (Hector Navarro)
+- Bodyguard (Hal Myshrall)
+
+### Quotes
+
+> **Jackson:** What happened?
+
+> **Mitchell:** We're not exactly sure, but Doctor Lam thinks it has something to do with those alien cuffs.
+
+> **Jackson:** (Sits up) Why does one assume that?
+
+> **Lam:** Well you were completely unresponsive when we brought you in, but your condition suddenly improved when she came back.
+
+> (Jackson looks over and sees Vala sitting up)
+
+> **Vala:** Miss me?
+
+> **Vala:** How dare you assume I stole them. I may have a less than perfect reputation, but...
+
+> **Jackson:** You told me you stole them!
+
+### Trivia
+
+- This episode shows the state of the galaxy after the fall of the Goa'uld: some Jaffa have become politicians and businessmen and some still believe in the Goa'uld as gods. Several criminals, pirates, and marauders have organized themselves as the Lucian Alliance.
+- Arlos Kadawam is played by Wallace Shawn who is an actor and voice artist. Well-known roles include Vizzini in The Princess Bride, Grand Nagus Zek on Star Trek: Deep Space Nine, and the voice of Rex in the Toy Story movies.
+- The weapon that Vala Mal Doran (Claudia Black) points at the salesman she sold the necklace to (around 13 minutes into the episode), is almost identical to the pulse pistols that she and Ben Browder used in Farscape, but not quite the same design.
+- The mark on the forehead of the Jaffa salesman Inago appears to be the same as the ones on the heads of the Jaffa trying to capture the Reol Kaiael in "The Fifth Man". The mark is that of Tilgath, the Goa'uld who attempted to make an alliance with Ramius before being slain by a Kull Warrior.
+- This episode marks the first appearance of the Stargate: Atlantis-style wormhole effect on the actual series, rather than in just the opening credits.
+- One of the ships – in fact, the only non-Al'kesh ship – that forms the blockade around the planet on which Jup and Tenat are left on looks very similar to the Oran from "Space Race".
+- It is revealed that Major General Henry Landry has been at Stargate Command for two months.
+- The modified establishing shot of Terella is used again, here showing Inago's World. It was previously modified to be used for P3S-114.
+- The two children who run past in the first shot on the planet with Inago are the real-life children of Ben Browder who plays Lt. Colonel Cameron Mitchell.
+- Amanda Tapping (Lt. Colonel Samantha Carter) does not appear in this episode due to her being on maternity leave.
+
+### Study questions
+
+1. SG-1 travels to Adora in "The Ties That Bind". What do they find there, and why does the mission matter?
+2. This episode forms part of Tau'ri-Lucian Alliance war. What leads into it, and what has changed by the end?
+3. The synopsis opens: "After Vala Mal Doran removes the Kor mak bracelets binding Dr." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E05: The Powers That Be
+
+- Season 9, Episode 5
+- First aired 12 August 2005
+- Production code 905
+- Written by Martin Gero
+- Directed by William Waring
+- Runtime 60 minutes
+- TVMaze rating 7.8
+
+### Summary
+
+SG-1 and Vala go to a planet where she is still worshipped as Qetesh, and in order to prove to the people that the Ori aren't truly gods, she tells them the truth about herself. However, she is then forced to stand trial and possibly be executed.
+
+### Plot
+
+Because nothing but time will dissolve the link between them, Dr. Daniel Jackson and Vala Mal Doran are forced to remain together at Stargate Command, much to both, but especially Daniel's, irritation. So they continue at each other's throats, as usual. But when Vala learns that P8X-412 is one of 43 planets already visited by a Prior of the Ori, she persuades Lt. Colonel Cameron Mitchell to help the villagers of that primitive world resist this new danger.
+
+Mitchell, Daniel and Teal'c accompany Vala to the planet, where they discover the real reason for Vala's special interest - the villagers there worship her as a god, the Goa'uld Qetesh. Vala was once host to the real Qetesh, and after she was freed of the symbiote, she discovered that the people of this isolated planet hadn't heard that their god was dead. She continued posing as Qetesh, and the villagers showered her with the few riches they had, plus continued mining the Naquadah for her. Now she's back to collect all the loot she had, well, looted there. She also thinks she can simply order the villagers to reject the Prior.
+
+Daniel and the rest of the team doubt her assumption. The Prior's powers are very real: on his previous visit, he apparently healed a villager, Vachna, of a terrible illness. This has caused a rift between the villagers, with Vachna praising the Ori and the village leader, Azdak, remaining faithful to "Qetesh." Vala won't be able to compete with the Prior in a god-versus-god showdown; the villagers will inevitably lose faith in her and submit to the Ori. Daniel finally persuades Vala that their only hope is to tell the truth. If her people come to see Vala as a false god, maybe they'll be suspicious of the Ori, too.
+
+Unfortunately, the revelation of Vala's true identity doesn't go over so well. The outraged villagers, led by Azdak, toss her in prison and put her on trial for her life (Vala actually implemented the trial system herself, when she previously ruled on the planet, and she called it a 'Mal Doran', her own surname). As Daniel argues against Azdak that Vala deserves mercy for at least bringing the truth to them, the Prior of the Ori returns. He debates with Daniel, and it's obvious that some of the villagers are buying his claims and are all to ready to worship as he demands, whilst few others believe Daniel's explanation that the 'power' of the Ori arises from understanding and technology, not magic or 'godhood'.
+
+They finally deliberate on Vala's fate, they tell her that they have decided they will not sentence her to death, BUT will be imprisoned for life. As she and Daniel attempt to change Azdak's mind on the whole 'life imprisonment' thing, they are informed that Vachna has fallen ill again. So Daniel has an idea and gets Vala to heal him using a Goa'uld healing device. This demonstration forces many villagers, including Vachna, to question the validity of the Prior's claims... until more people collapse with the same illness. A plague ensues, and Daniel postulates that it could have been the Ori that dealt the plague to the Ancients that led to their extinction. This leaves Vala with little hope of being able to cure it with just one hand-device, and indeed, the disease spreads too fast for her to keep up. A medical team is sent from the SGC, led by Dr. Carolyn Lam, but their efforts ultimately also fail. Worse, those Vala had healed fall sick again afterwards. Soon, even Mitchell succumbs.
+
+The Ori, it seems, want to teach a mortal lesson to SG-1 and the people of P8X-412. Mitchell falls ill beyond anyone's aid, and Azdak dies. Vala sheds a secret tear for him.
+
+Ultimately, when the Prior returns, the townsfolk pledge their allegiance to the Ori and beg to be saved in return for their worship. When he at first refuses, Vala now totally fed up, points a weapon at him and insists that he heal everyone. When he refuses, spouting some more religious Origin stuff, she guns him down in a shower of bullets. However, much to everyones horror, the bullets all freeze in mid air inches from his body to then just drop to the ground, needless to say the Prior remains totally unscathed. Much to the villagers surprise who become all the more convinced of his power. And when the whole village fall prostrated at his feet, bowing to his will, the Prior activates his staff and cures the whole village of the plague. Even Mitchell is saved, but when even Azdak comes back to life, Dr. Lam is utterly confounded, as she had been utterly stumped for a cure. The Prior then leaves, only telling SG-1 to tell others what they had seen that day.
+
+It then cuts to Vala, Daniel and Teal'c who silently watch as the Prior leaves with the villagers bowing to the Prior as he passes.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Earth
+- P8X-412
+
+### Races
+
+- Ancients
+- Goa'uld
+- Jaffa
+- Ori
+- Tok'ra
+
+### Technology
+
+- Iris
+- Staff weapon (Ma'Tok)
+- Stargate
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Vala Mal Doran (Claudia Black)
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Carolyn Lam (Lexa Doig)
+- Vashna (Pablo Coffey)
+- Azdak (Camyar Chai)
+- Prior (Greg Anderson)
+- Play Vala (Nicola Correia-Damude)
+- Play Warrior (Matt David Johnson)
+- Med Tech (Michael Coleman)
+- Villager (Chad Hershler)
+- MSgt. Connor (Peter Kufluk)
+- SF Guard (Justin Doran)
+- SF Guard (Dean Redman)
+- SG-12 Leader (Herbert Duncanson)
+- Medic (Dean Hinchey)
+
+### Quotes
+
+> **Vala:** What makes you think they're going to tell you the truth? You're supposed to be my faithful servant.
+
+> **Jackson:** Then I'll also explain that we're not as faithful as you would like to believe and if necessary I'll also tell them we're plotting to kill you.
+
+> **Vala:** I have heard better plans!
+
+> **Mitchell:** I kind of like it.
+
+> **Mitchell:** You stealing this planet's most valued treasure is the least of our concerns right now.
+
+> **Vala:** I like your attitude. I was thinking of cutting you boys in at ten percent and now I'm thinking twenty.
+
+> **Mitchell:** We do not want to get into a God-off. Especially since we know you're not even close.
+
+> **Vala:** Forget what I said about the twenty percent.
+
+### Trivia
+
+- This is the 179th episode of Stargate SG-1, surpassing the Star Trek: The Next Generation's 178 episode run, the longest running Star Trek series.
+- Apparently, Vala Mal Doran was in fact telling the truth that she was host to a Goa'uld ("Prometheus Unbound" and the previous episode). She was host to Qetesh, who is fittingly based on , an ancient Chaldean and later Ancient Egyptian sex goddess.
+- In this episode, we find out that Major General Henry Landry is in fact Dr. Carolyn Lam's father, which has been hinted at since the beginning of season nine.
+- This is the second episode in which someone dies in Lam's care and returns to life again.
+- The virus released by the Prior is similar to the Ancient contagion Ayiana had when she was defrosted in "Frozen". Dr. Daniel Jackson believes that the Ori may have released the plague that wiped out the Ancients.
+- As confirmed on the DVD commentary for this episode, all the alien characters in this story are named after characters in 's play .
+- Lam refers to the events of "Frozen".
+- This is the first episode not to make reference to Major General Jack O'Neill.
+- At one point Vala exclaims that she has "heard better plans!", to which Lt. Colonel Cameron Mitchell responds that he likes it. This is probably a reference to Farscape, and John Crichton's plans.
+- The opening scene, where Vala and Mitchell are in the cafeteria, was originally suppose to involve Jackson and Vala in Daniel Jackson's Lab, with the same information revealed in both versions of the opening scene. However, the day the scene was supposed to be shot, Michael Shanks shaved his beard, without letting anyone know, so the opening scene was changed. The opening scene was shot during production of "Beachhead" using the 2nd unit crew.
+- The exterior scenes on P8X-412 were filmed at the Richmond Sand Dunes.
+- Writer Martin Gero wrote this episode before Executive Producer Robert C. Cooper began writing "Origin." So after Cooper finished writing "Origin," he rewrote part of the script because no one on the writing staff (including Robert Cooper, himself) had a clear idea what Origin and the Ori doctrine would be. So Gero wrote the script very vague, and the court sequence and how it would take off after was part of a major rewrite (by Cooper, after Gero moved on to write for Stargate: Atlantis full-time).
+- Amanda Tapping (Lt. Colonel Samantha Carter) does not appear in this episode.
+
+### Study questions
+
+1. SG-1 travels to P8X-412 in "The Powers That Be". What do they find there, and why does the mission matter?
+2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
+3. The synopsis opens: "P8X-412, a planet formerly belonging to Qetesh (the Goa'uld who once possessed Vala Mal Doran) has been visited by a Prior." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E06: Beachhead
+
+- Season 9, Episode 6
+- First aired 19 August 2005
+- Production code 906
+- Written by Brad Wright
+- Directed by Brad Turner
+- Runtime 60 minutes
+- TVMaze rating 8
+
+### Summary
+
+When the Ori create a force field around a free Jaffa planet, General Landry orders Carter to use a weapon that she designed against the Ori's forces.
+
+### Plot
+
+On Kallana, a group of Jaffa meet a Prior who wants to know about them joining the Ori and bowing to the teachings of Origin. The Jaffa refuse and attempt to attack, only for the Prior to strike them down and engulf the planet in a mysterious blue force field.
+
+In the Stargate Operations room, the Stargate activates with Major General Henry Landry learning that the message is in Goa'uld.
+
+At the SGC, Lt. Colonel Cameron Mitchell, Teal'c of Chulak, Dr. Daniel Jackson and Vala Mal Doran are all playing a game of basketball when Landry arrives in, asking about the minor Goa'uld, Nerus.
+
+Vala warns them anyway, but Landry decides to risk inviting Nerus to Stargate Command.
+
+A while later, after going through the security checks, Nerus arrives at the SGC and greets them. He explains that a mysterious force field has appeared on the planet Kallana. The field surrounds Kallana's Stargate and periodically increases in size. The Stargate hasn't shut down for two days, which violates all known laws of physics but worst of all, there's a Prior of the Ori on the scene. The team is forced to agree with Nerus's frightening conclusion: The Ori must be establishing a beachhead from which to launch their invasion of the Milky Way galaxy.
+
+In Landry's office, he's talking to General Jack O'Neill when Lt. Colonel Samantha Carter arrives in, stating that she's reporting for duty.
+
+After dialing the planet has failed, Landry and SG-1 revise their plan: they're going to take the Prometheus to Kallana and use one of the military's latest superweapon, the Mark IX "Gatebuster" Naquadria-enhanced Nuclear warhead. Vala is also accompanying them due to the fact that her life is still connected to Daniel's yet in the presence of the full SG-1 team, even she can tell that she's just a fifth wheel.
+
+They eventually arrive at Kallana with Colonel Lionel Pendergast, the Prometheus's commanding officer ordering that a subspace message be sent to Stargate Command: they've arrived at the enemy beachhead.
+
+Mitchell, Daniel, Teal'c, and Vala manage to transport down to the planet's surface with the Mark IX. They try to negotiate with the Prior, threatening to use the Mark IX in 30 "earth minutes", but even the threat of imminent nuclear vaporization doesn't budge him.
+
+]] Suddenly, a bombardment of energy weapons rains down from above.
+
+Gerak, the leader of the Free Jaffa Nation, has learned of the Ori incursion and demands to take matters into his own hands. At the same time, the force field expands again. Out of options, Mitchell arms the bomb and transports his team back to Prometheus.
+
+Humans and Jaffa alike brace for impact as the Mark IX detonates below. As the shockwave dissipates, they are stunned to discover that the force field has only gotten bigger. Soon it will engulf the entire planet, and they have no idea what will happen next. Gerak resolves to continue his bombardment of the surface, threatening to target the Prometheus once he has dispatched the Ori if the Tau'ri do not join him in his attack.
+
+Mitchell gives the order to attack. Before long, Carter notes that their attacks are only making the force field bigger: The force field is using their attacks to power and increase itself, and as Nerus, who reveals he has been working with the Ori all along, informs Landry, the Ori would have been unable to get this far without Earth's Mark IX. The Tau'ri plan has backfired.
+
+Once the force field has engulfed the entire planet, a number of small, rectangular projectiles eject from the Stargate, destroying two of Gerak's ships while also striking the Prometheus.
+
+Meanwhile, the force field begins to collapse the entire planet into a micro-singularity. Gerak retreats as the projectiles come together, forming a colossal ring in planetary orbit.
+
+SG-1 gapes in awe as the first Supergate forms before their eyes. The Supergate, between 300 and 400 meters in radius, powered by a black hole, is large enough to allow an Ori armada to enter the Milky Way galaxy.
+
+Carter notices that the pieces of the Supergate are becoming interconnected by a common energy signature. Vala, who deduces that Gerak has left behind a cloaked Tel'tak to spy on them, uses the Transportation rings to board the ship, then uses a zat'nik'tel to subdue the single Jaffa aboard. She then moves the ship into the path and position of the last piece of the Supergate, disrupting its energy signature. When the planet finally collapses and the micro-singularity forms, the shockwave destroys the Tel'tak and disperses the now-inert pieces of the Supergate. The Ori beachhead is then destroyed, much to the joy of the Prometheus crew, with Sam astonished that Vala's plan worked.
+
+Back at the SGC, Nerus is sent to a prison underground in Area 51 until he comes up with a plan to fight the Ori. Nerus asks, "What would possibly compel me to do that?" Landry answers, "Hunger."
+
+Vala vanishes after the explosion, which puts Daniel in danger, but SG-1 soon realizes that the effect of the bracelets have begun to wear off. Carter notices that a matter stream left the cargo ship before it exploded. Vala may still be alive somewhere in the Ori galaxy. Daniel breathes a sigh of relief, saying, "Well, we wanted to send them a message."
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Earth
+- Kallana
+- P4C-452
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+
+### Technology
+
+- Dial-Home Device (DHD)
+
+### Story arcs
+
+- The Free Jaffa Nation
+- The Ori Arc
+
+### Guest cast
+
+- Vala Mal Doran (Claudia Black)
+- Nerus (Maury Chaykin)
+- Sgt. Walter Harriman (Gary Jones)
+- Col. Lionel Pendergast (Barclay Hope)
+- Gerak (Louis Gossett, Jr.)
+- Sgt. Sylvester Siler (Dan Shea)
+- Kevin Marks (Martin Christopher)
+- Birra (Eileen Barrett)
+- Latal (Donald Adams)
+- Prior (Ian Butcher)
+- MSgt. Connor (Peter Kufluk)
+- TSgt. Kraushaar (Hector Navarro)
+- Airman McKay (Clayton Watmough)
+- Jaffa (Simon Burnett)
+- Fuller (Richard Thompson)
+- Jaffa (Brett Chan)
+- Jaffa (Lauro Chartrand)
+- Jaffa (Owen Walstrom)
+- Jaffa (Gaston Morrison)
+
+### Quotes
+
+> **Vala:** You boys aren't gonna let people from two different planets beat you at your own silly game are you?
+
+> **Jackson:** This silly game isn't over yet.
+
+> **Mitchell:** That's my wingman.
+
+> **Vala:** You need a new wingman.
+
+> **Jackson:** I'm gonna kick your ass.
+
+> **Vala:** Promises promises.
+
+> **Mitchell:** Lt. Colonel Cameron Mitchell. Leader of SG-1.
+
+> **Nerus:** But you're not...
+
+### Trivia
+
+- In this episode and the next, "Ex Deus Machina", Amanda Tapping is shown wearing an oversized uniform in an attempt to hide her remaining baby weight, but at times it is still visible.
+- This episode marks the end of Vala Mal Doran's six episode arc in early Season Nine, although she will appear again in later episodes and join the regular cast in Season 10.
+- In an early scene, SG-1 are playing basketball when Major General Henry Landry interrupts them for a briefing. Landry then proceeds to demonstrate his own basketball skills. Beau Bridges originally intended to be a professional basketball player. He played for UCLA and the University of Hawaii before deciding that his lack of height was hampering his career. Nevertheless, he seems to have lost none of his skills and a small basketball net is visible in Landry's office.
+- Vala refers to the events of "Prometheus Unbound" and Nerus refers to those of "Avenger 2.0", "Reckoning, Part 2" and "Threads".
+- This marks the first meeting of Carter and Vala.
+- The exterior scenes on Kallana were filmed at the Richmond Sand Dunes.
+- Amanda Tapping (Lt. Colonel Samantha Carter) returns in this episode after a five episode absence due to her being on maternity leave, although she appeared in "Avalon, Part 1" in video, and has appeared in the opening credits throughout the five episodes.
+- Ian Butcher (Prior) played an Observer in the television show Fringe. Observers are beings that share several similarities with Priors, being highly, artificially evolved hairless humans with pale skin and a generally flat affect.
+- In the close-up of the Stargate when the Prior touches it, the inner ring of chevrons is illuminated from within the inner edge. This is not normally seen on Stargates and may have been done to make it easier see the Gate through the haze.
+
+### Study questions
+
+1. SG-1 travels to Kallana in "Beachhead". What do they find there, and why does the mission matter?
+2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
+3. The synopsis opens: "The Ori plan to use Kallana, a Jaffa stronghold, to stage an invasion of the Milky Way." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E07: Ex Deus Machina
+
+- Season 9, Episode 7
+- First aired 26 August 2005
+- Production code 907
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Martin Wood
+- Runtime 60 minutes
+- TVMaze rating 7.5
+
+### Summary
+
+A System Lord is found hiding on Earth, and he threatens to activate a naquadah bomb hidden somewhere in the United States if the SGC tries to go after him.
+
+### Plot
+
+With Vala Mal Doran missing in action after the incident at Kallana, Lt. Colonel Cameron Mitchell unites Lt. Colonel Samantha Carter, Dr. Daniel Jackson and Teal'c under his command at last — and not a moment too soon. A Jaffa warrior belonging to the warlord Gerak turns up dead by the side of a rural Virginia road, and the team has to figure out why.
+
+Mitchell and Teal'c interrogate Gerak at the Free Jaffa Nation capital on Dakara, but he evades their questions. Daniel and Carter, meanwhile, head to Virginia, where they slowly uncover an intricate conspiracy involving several corporations, especially defense contractor Farrow-Marshall Aeronautics. Most of the men involved have also been linked to The Trust, a secretive international organization that was recently infiltrated by the Goa'uld. SG-1 hoped they'd solved that particular problem, but Daniel and Carter now suspect that more Goa'uld might still be operating within Earth's highest circles of influence and power.
+
+Back on Dakara, Ka'lel, another Jaffa leader, privately confides in Teal'c and Mitchell. Her shocking news confirms Daniel and Carter's theory: Ba'al, one of the most despotic of the Goa'uld System Lords, is living incognito in the United States of America. Gerak has been sending Jaffa to Earth, hoping to capture Ba'al and thereby solidify his own grip on the hearts and minds of the Jaffa High Council.
+
+After Gerak's Jaffa conduct an unsuccessful raid on Farrow-Marshall's headquarters, Ba'al himself steps openly into the game. He sends a videotaped message to Stargate Command, announcing that he wishes only to conduct his businesses on Earth in peace. Left alone, he promises to cause no trouble. But if anyone — human or Jaffa — tries to capture him again, he'll detonate a Naquadah bomb somewhere in the United States.
+
+Letting a former system lord treat Earth as his personal playground is, of course, not an option. Mitchell and Teal'c struggle to restrain Gerak's Jaffa from making further attacks while Carter and Daniel track down Ba'al with the help of Agent Malcolm Barrett and the NID. They hope to kill him quickly and quietly, denying him time to detonate the bomb. Their plans are foiled, however, when Ba'al goes public at a TV news conference. Posing as a human businessman, he proudly announces his acquisition of Hammel Technologies, a major corporation.
+
+SG-1 must now find a way to capture the newly famous Ba'al, outwit Gerak's Jaffa warriors, and defuse a bomb hidden in a major U.S. city — all without exposing the Stargate program. SG-1 decides to kill Ba'al using the same symbiote poison created by the Tok'ra, and used by the Trust to wipe out several Goa'uld planets the year before. Teal'c and Mitchell, meanwhile, return to Dakara, where Teal'c accuses Gerak of lying to the High Council and vows that, if the people of the Tau'ri capture Ba'al, they will deliver him to the Jaffa.
+
+Ba'al does not even bother hiding. Having received information about the Air Force's imminent attack on his location, he sends another message to Stargate Command, saying that the Naqahdah bomb is located in a skyscraper in Seattle, and that he will detonate it within the hour. This, he adds, will only be the first of such demonstrations. Despite Teal'c's attempts to stop Gerak's interference, a small Jaffa contingent attacks the compound where Ba'al is located. Major General Henry Landry gives the order to fire the missile carrying the symbiote poison, which hits the compound, killing all Goa'uld in the area - including Gerak's Jaffa contingent.
+
+beams the building into space]]
+
+Carter is transported to Seattle by the Prometheus to meet with the team that is trying to find the bomb. They have evacuated a five block radius, but they cannot find the bomb, as Naqahdah readings appear to be coming from multiple locations throughout the building. It turns out that the skyscraper, built just one month ago, was constructed with Naqahdah laced throughout its internal structure; the bomb isn't in the building: the bomb is the building.
+
+With only a few minutes left, Mitchell contacts Colonel Lionel Pendergast on the Prometheus, which transports the entire building into space. It harmlessly explodes. Ba'al, however, has disappeared.
+
+When Teal'c goes to Dakara to confront Gerak, he finds that Gerak has captured Ba'al. Ba'al is executed right before Teal'c's eyes by Gerak with a staff weapon. Gerak has won, and the Jaffa High Council now favor him completely.
+
+Carter, however, discovers that Ba'al had been experimenting with cloning technology; the Ba'al that Gerak killed is one of many new Ba'al clones that are now on Earth, free to do as they please.
+
+### Characters
+
+- Ba'al
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Archeva
+- Chulak
+- Dakara
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Tok'ra
+
+### Story arcs
+
+- The Free Jaffa Nation
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Ba'al (Cliff Simon)
+- Col. Lionel Pendergast (Barclay Hope)
+- Agent Malcolm Barrett (Peter Flemming)
+- Gerak (Louis Gossett, Jr.)
+- Julia Donovan (Kendall Cross)
+- Charlotte Mayfield / Athena (Sonya Salomaa)
+- Sheila Jameson (Chilton Crane)
+- Kevin Marks (Martin Christopher)
+- Ka'lel (Simone Bailly)
+- Yat'yir (Gardiner Millar)
+- Team Leader (Diego Klattenhoff)
+- Agent Williams (David MacInnis)
+- Alex Jameson (Ken Dresen)
+- Tobias (Kevin Blatch)
+- MSgt. Connor (Peter Kufluk)
+- Sgt. Sylvester Siler (Dan Shea)
+- TSgt. Mecker (Sean Tyson)
+- Jaffa Guard (Hugo Steele)
+- Jaffa (Shawn Stewart)
+- Jaffa (Chad Bellamy)
+- Kenny (Kenny Gibbs)
+- Jaffa (Adrian Hein)
+
+### Quotes
+
+> **Gerak:** He still refuses to speak?
+
+> **Gerak:** Then we must be stronger yet.
+
+> **Gerak:** Then how appropriate would it be then, for it to serve our cause.
+
+> **Mitchell:** Witnesses?
+
+> **Jackson:** One. Some guy who was working overtime. He spent most of the firefight under his desk, but was able to provide a description of three individuals. Big. Tattooed. Chain mail pants.
+
+> **Mitchell:** So it's either our Jaffa or KISS is back on tour.
+
+> **Mitchell:** And I'm guessing those Jaffa aren't exactly kicking it back at the local Denny's.
+
+> **Jackson:** Why? Where are you gonna be?
+
+### Trivia
+
+- According to Joseph Mallozzi's production notes, the episode's title is a hyperbaton of " " (literally "God out of a Machine", meaning "God appearing on a crane", a literary device for a kind of turn of events) after he jokingly suggested to his writing partners a plot about Ba'al working undercover as a mechanic on Earth. The title also makes a reference to Ba'al as an ex-deus (a former god).
+- The reporter on Ba'al's TV is Kendall Cross as Julia Donovan, who previously appeared in Season Six's "Prometheus" and Season Eight's "Covenant".
+- Gerak does Richard Nixon's "double peace sign" while addressing the Jaffa council.
+- In the final scene, one of the Ba'al clones is wearing a shirt with his symbol on it, looking much like an shirt.
+- Lt. Colonel Samantha Carter refers to the events of "Threads" and "Beachhead".
+- It has been approximately nine months since the Battle of Dakara, which took place in "Reckoning, Part 1" and "Reckoning, Part 2".
+- Carter, when asked if she is single, replies "Not exactly," hinting that she may have started a relationship with Major General Jack O'Neill, now that they are no longer in a direct chain of command.
+- Diego Klattenhoff (Team Leader) would later star in the drama alongside James Spader.
+
+### Study questions
+
+1. SG-1 travels to Archeva in "Ex Deus Machina". What do they find there, and why does the mission matter?
+2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end?
+3. The synopsis opens: "A Jaffa is somehow found dead on Earth." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E08: Babylon
+
+- Season 9, Episode 8
+- First aired 9 September 2005
+- Production code 908
+- Written by Damian Kindler
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.7
+
+### Summary
+
+Offworld, SG-1 is attacked by Jaffa of the Sodan, and Mitchell is wounded in a fight with one of them. Thinking that the Jaffa was killed, the other Jaffa take Mitchell back to their village to be trained for a fight to the death.
+
+### Plot
+
+.]] SG-1 goes in search of the Sodan, a lost tribe of rebel Jaffa predating Teal'c's defection by thousands of years. In an ambush by cloaked Sodan warriors, Lt. Colonel Cameron Mitchell manages to shoot one Sodan warrior who also wounds him. Mitchell is taken captive for killing the warrior while the fallen Sodan warrior, Volnek, is taken to Stargate Command so that he may recover and be interrogated as to the location of Mitchell.
+
+Mitchell later awakens in the Sodan camp. They have tended to his wounds and work to restore him to health and prepare him for a match to the death. In the process, Mitchell learns that the Sodan regard the Ancients as their gods. One of his captors, Jolan, trains Mitchell in the Sodan fighting technique of Kel shak lo in preparation for the match, but, during his training, Mitchell witnesses a Prior visiting the Sodan, and learns that the Sodan leader, Lord Haikon, is considering converting to the way of Origin. Mitchell and the man come to respect one another during the training, and the warrior listens to Mitchell's warnings that the Ori should not be worshiped because of their power; it is what they would do with their power that makes them worthy of worship.
+
+Meanwhile, at the SGC, Dr. Carolyn Lam and her team save Volnek's life after a long operation. He recovers thanks to Tretonin, but refuses to tell them anything, even when interrogated by Teal'c. He refuses to believe the Ori are not true gods, even in front of evidence.
+
+.]] Back on the Sodan planet, Mitchell and Jolan end up fighting in the match because Jolan is Volnek's brother. Jolan apparently kills Mitchell, but it turns out to be a ruse. The two of them fake Mitchell's death with a powerful elixir made by Jolan, who vows that he will tell his fellow Sodan of the threat the Ori pose to their people. Mitchell returns to Earth and a still unconvinced and resentful Volnek is allowed to return to his planet.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Earth
+- P9G-844
+- Sartorus
+
+### Races
+
+- Ancients
+- Goa'uld
+- Jaffa
+- Ori
+
+### Technology
+
+- Stargate
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Carolyn Lam (Lexa Doig)
+- Lord Haikon (Tony Todd)
+- Prior Damaris (William B. Davis)
+- Jolan (Jason George)
+- Volnek (Jarvis W. George)
+- Tass'an (Darcy Laurie)
+- Col. Raimi (Elliot Mandelcorn)
+- SF Guard (Justin Doran)
+- SG-22 Member (Hugo Steele)
+- Sodan Guard (Chris Ang)
+
+### Quotes
+
+> **Mitchell:** I'm getting that "grasping at straws" feeling.
+
+> **Jackson:** Yeah, just don't tell Teal'c.
+
+> **Mitchell:** I already did.
+
+> **Jackson:** Yeah, what'd he say?
+
+> **Mitchell:** (imitating Teal'c) "The warriors of the Sodan exist, Colonel Mitchell. I am certain of it."
+
+> **Jackson:** He's more bass.
+
+> **Jolan:** Your questions can wait. Now that your strength has returned we should begin jomo sel talak immediately.
+
+> **Mitchell:** If that's breakfast, I could eat.
+
+### Trivia
+
+- The plot of this episode is almost identical to the 2003 Tom Cruise film . Both the film's character Nathan (Cruise) and Mitchell kill, or nearly kill, an important figure from their respective warrior communities before they are captured in their first skirmish. They're then taken to remote villages where they must remain for a long period of time, observing and learning their ways and forming a friendship with the leader and ultimately adopted into the communities.
+- General Landry mentions having the Prometheus sweep other moons in the system for Mitchell because it's a possibility that he was transported off of the planet. This is likely a reference to "Paradise Lost" where such a thing happened to Jack O'Neill and Harold Maybourne.
+- Lt. Colonel Cameron Mitchell makes reference to Dr. Leonard "Bones" McCoy from Star Trek after recovering from his "death." He is talking about the Star Trek episode "Amok Time" in which two crew members of the Enterprise must battle to the death. One of them is injected with a substance that makes him appear temporarily dead, as happened in this episode.
+- Though Mitchell is depicted as having little success with his Sodan training, he later mentions it helping to shape the warrior he has become in "Camelot." After seeing Mitchell as the First Prime of Qetesh in an alternate timeline, Teal'c states that Mitchell's Sodan training would've given him the skills he needed to rise quickly in the ranks of Jaffa to reach First Prime.
+- Mitchell also makes a reference to his airborne training at Fort Benning, Georgia. In the episode he claims airborne training to be six weeks, when in reality it is only three.
+- This episode takes place over the course of two weeks.
+- Ben Browder insisted on performing his own stunts in this episode. After watching one alarming set of dailies, the producers made the executive decision to revoke the lionshare of Ben's stunting privileges.
+- Jason George (Jolan) and Jarvis George (Volnek) are real-life brothers.
+- William B. Davis (Damaris) is best known for playing the Cigarette Smoking Man on The X-Files. He also stars as the future Alec Sadler in Continuum along with Lexa Doig (Dr. Carolyn Lam).
+- Tony Todd (Haikon) is best known for playing Worf's brother Kurn in Star Trek: The Next Generation. At one point he says: "I hope you are prepared to die well" which is also a Klingon motto. However, he is also known for playing the titular villain in the Candyman film series.
+- Darcy Laurie (Tass'an) previously played Cave-Dweller in the Stargate SG-1 episode "The First Commandment".
+
+### Study questions
+
+1. What is the central problem in "Babylon", and which character's choice decides how it ends?
+2. What does "Babylon" change for the team or the galaxy — what is different afterwards?
+3. Which moment in "Babylon" best shows what this series is about, and why?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E09: Prototype
+
+- Season 9, Episode 9
+- First aired 16 September 2005
+- Production code 909
+- Written by Alan McCullough
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.8
+
+### Summary
+
+SG-1 finds a Goa'uld-Human hybrid in stasis in an abandoned Goa'uld lab and take it back to Earth to study, where they learn it was created using Anubis' DNA.
+
+### Plot
+
+While Major General Henry Landry walks through the corridors of Stargate Command, Lt. Colonel Samantha Carter catches up to him and tells him that the Tok'ra have found a gravitational disturbance, which may be an Ori incursion. Carter plans to investigate from a nearby planet, P3X-584, and Landry sends her there with SG-5. The team returns unexpectedly: they were on the wrong planet. Suspecting that something's wrong with the Gate, Landry suspends all Stargate activity.
+
+After some searching, Carter and CMSgt. Walter Harriman find some sort of anomaly (a "bump") in the Gate's logs, which Carter suggests might be a safety protocol that prevents unwanted people from gating in. Since it would take two weeks for the Prometheus to reach the planet, Carter tries to override the safety protocol and succeeds.
+
+Carter and Harriman find multiple "bumps" in the Stargate logs, and it is soon determined that these anomalies were the receiving gate sending out a request for a seven-code combination. Unlike the initial M.A.L.P., organic matter that has not delivered the correct combination before arrival is "call-forwarded" to a random Stargate address.
+
+Carter devises a program to crack the combination, and during the next try a bacterial culture has been placed in the M.A.L.P.'s cargo compartment. The cipher works and the probe arrives on 584. SG-1 and SG-5 follow.
+
+SG-1 and SG-5 arrive on the correct planet, where Carter finds a device connected to the Dial Home Device. Meanwhile, Teal'c and Dr. Daniel Jackson find a set of Transportation rings, which transports them, along with Lt. Colonel Cameron Mitchell, to an underground laboratory with a DNA resequencer and a person in an Ancient Stasis pod. When Mitchell presses a button (against Daniel's protests), the capsule releases and the man revives.
+
+The team returns him to Earth. Fortunately the gravity anomaly was simply an uncharted black hole and not a new Ori threat. Dr. Carolyn Lam compares the man's physiology to that of the Ancients mentioned in their database, and determines that he is far along the evolutionary path. The man becomes conscious, and is informed that he is on Earth. Saying his name is Khalek, he claims that he was kidnapped by a "man" who manipulated his DNA. All he would like is to return home. Carter suspects that Nirrti was not the only Goa'uld who was interested in exploring the possibility of an advanced host, but Mitchell cannot help but comment that the lab looked far more Ancient than Goa'uld.
+
+However, when Daniel searches through the database at the lab, he finds out that Khalek is a genetic human-Goa'uld hybrid created by Anubis – Khalek is more or less the son of Anubis.
+
+During a meeting, the team discusses what to do with Khalek, and Daniel suggests that since Khalek has the powers of an advanced human and the personality of a Goa'uld, they have to evaluate the possibility of killing him. When Daniel later questions Khalek, he reveals that he intends to Ascend, and from there succeed where Anubis failed; he also taunts Daniel as he talks about the genetic memories he inherited from Anubis (Including Daniel's confrontation with Anubis) and the many lives Anubis has taken, knowing that nothing will match the sweetness Khalek will feel when he kills for the first time.
+
+Richard Woolsey arrives at the SGC and announces that the International Oversight Advisory plans to study Khalek to find a weapon against the Priors, since they share similarities. Landry and Daniel protest, to no avail. The team uses the Ascendometer found by Major Altman in the alien laboratory on Khalek to scan his brain and determine how advanced he really is. Even as they watch, Khalek's brain advances further, and he uses telekinesis to steal Mitchell's Zat'nik'tel. Mitchell shoots him twice in the chest with his sidearm, but Khalek just heals the wounds, which advances his brain even more. The senior staff again discusses what to do with him. Since Woolsey still wants to study him, all they can do is take further security measures, including using a hormone to paralyze him.
+
+Carter considers using the DNA resequencer to find out how long it will take until Khalek ascends. Meanwhile, Landry and Woolsey have another discussion about the security of keeping Khalek awake. Finally, Landry informs Woolsey that he plans to put Khalek back into stasis, and they start to bring him away when SG-1 arrives. They inform Landry that Khalek wants to go back to the planet since he needs two more treatments in the DNA resequencer to ascend. Khalek uses his advanced hearing to eavesdrop on the conversation. Realizing he's been thwarted, Khalek frees himself, kills two guards, and heads for the Gateroom.
+
+On his way he defeats all the guards and overwhelms all the security measures the SGC had put in place, even blocking bullets with his mind and short-circuiting the base. Khalek reaches the Gateroom, uses his powers to activate the gate dialing computer and walks through the gate, but returns moments later because of the security measures in place in P3X-584. Mitchell shoots him but Khalek blocks it. But, suddenly, blood appears on his uniform. Daniel had fired from the other end of the Gateroom, and Khalek, having been distracted by Mitchell, had not been able to stop the bullet. Having wounded him, Daniel and Mitchell continue to fire until Khalek is dead. Carter reveals to Landry that she reprogrammed the device on the planet to send anyone who dials the planet back where they came.
+
+At the end, Woolsey apologizes to Daniel, and although Daniel can't forgive him, he tells Woolsey that he wishes he'd been wrong and Woolsey had been right.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Earth
+- P3X-584
+- P4X-650
+
+### Races
+
+- Ancients
+- Goa'uld
+- Jaffa
+- Ori
+- Tok'ra
+
+### Technology
+
+- Dial-Home Device (DHD)
+
+### Story arcs
+
+- Daniel Jackson and Ascension
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Carolyn Lam (Lexa Doig)
+- Richard Woolsey (Robert Picardo)
+- Khalek (Neil Jackson)
+- Major Altman (Ivan Cermak)
+- MSgt. Connor (Peter Kufluk)
+- Sgt. Ziplinski (T.M. Sandulak)
+- TSgt. Kraushaar (Hector Navarro)
+- Airman McKay (Clayton Watmough)
+- SG-22 Member (Hugo Steele)
+- SG-5 Member (Paul Jarrett)
+- SF Guard (Paul Lazenby)
+- SF Guard (Todd Scott)
+
+### Quotes
+
+> **Carter:** Huh. Maybe it wasn't our fault.
+
+> **Jackson:** I thought it was always our fault.
+
+> **Carter:** Instead of using an iris like we do, the off-world gate stores incoming data in its buffer system. Then if the correct code isn't received, it dials a random address and empties the buffer into the new wormhole.
+
+> **Mitchell:** Interstellar call-forwarding. That's pretty cool.
+
+> **Jackson:** Wait! Wait!
+
+> **Mitchell:** What? I was looking for the lightswitch.
+
+> **Jackson:** (exasperated) New guy!
+
+> **Mitchell:** Hey, you touched that!
+
+### Trivia
+
+- In this episode a second DNA resequencer appears. The device first appeared in the Season Six episode "Metamorphosis" in which it was used by Nirrti to create an advanced human - something which she was not able to do. Anubis proves in this episode that the device is able to do so when used correctly. Lt. Colonel Cameron Mitchell mentions Nirrti's use of the machine, saying it was a "cool file".
+- When Khalek mentions the confrontation that Dr. Daniel Jackson once had with Anubis, seeing as how he is unaware of Anubis' final fate, this can only refer to their meeting in "Full Circle", when Anubis destroyed Abydos.
+- According to the DVD Commentary of the episode, the bullets that are shot at the observation window (where Richard Woolsey is sitting) are actually Paintballs filled with vaseline, shot at a short distance.
+- Before the episode aired, a draft of the original script was said on Gateworld to reveal that Anubis' purposes for Khalek was to make Khalek part of an army of warriors called the "Mashur", which was derived from the Goa'uld word "Mashur-nat" meaning "Mutation". Anubis' plans for this army was to train them to ascend and do battle with the Ascended Ancients on their plane of existence and ultimately destroy them. However, this was cut from the episode.
+- There's an inconsistency with the speed of the Prometheus, as it is stated that it would take two weeks to reach a planet in the Milky Way. In "Prometheus Unbound" it takes the ship only 3 weeks to reach the Pegasus galaxy and the Daedalus reaches Atlantis in only 18 days.
+- The Stargate on P3X-584 - the planet with Anubis' genetic lab where Khalek was found - has been wired with a security device that holds incoming organic matter in the gate's buffer and requests an authorization code from the dialing gate. If the 7-digit code isn't received within a set amount of time, it dials a random gate and empties the buffer into the new wormhole. The effect is that a person traveling through the gate winds up on a different planet without realizing what has happened.
+- Mitchell still has the scar on his left cheek which he sustained in "Babylon".
+- Teal'c and Mitchell refer to the events of "Metamorphosis" while Woolsey refers to those of "The Ties That Bind".
+- The shot of TSgt. Ziplinski and other airmen in the corridor is a reuse from the episode "Spirits".
+- This is the first of nineteen episodes of Stargate SG-1, Stargate: Atlantis and Stargate Universe written by Alan McCullough.
+- Neil Jackson (Khalek) also starred in the movie where his character had telekinetic abilities just like Khalek. He is best known for playing Marcus Van Sciver on Blade: The Series.
+- Robert Picardo (Richard Woolsey) previously appeared in an episode of Star Trek: Voyager which was also entitled "Prototype".
+- Ivan Cermak (Major Altman) previously played Captain Hagman in the Stargate SG-1 episode "Redemption, Part 1".
+
+### Study questions
+
+1. SG-1 travels to P4X-650 in "Prototype". What do they find there, and why does the mission matter?
+2. This episode forms part of Khalek's attack on Stargate Command. What leads into it, and what has changed by the end?
+3. The synopsis opens: "A seeming glitch in a Stargate throws SG-1 off course and onto another planet." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E10: The Fourth Horseman
+
+- Season 9, Episode 10
+- First aired 16 September 2005
+- Production code 910
+- Written by Damian Kindler
+- Directed by Andy Mikita
+- Runtime 60 minutes
+- TVMaze rating 7.9
+
+### Summary
+
+After an SGC officer returns to Earth after unknowingly being infected with the Ancient Plague, the virus quickly spreads throughout the United States. Not wanting the Ori to gain control of the Milky Way Galaxy, Orlin yet again descends to help Carter find a cure.
+
+### Plot
+
+Colonel Barnes and Lt. Fischer return from an undercover mission on P2X-885 that has fallen to the Ori.
+
+Lt. Colonel Samantha Carter proposes creating a machine that will emit a field that will cancel out the powers of a Prior. She and Dr. Bill Lee begin to work on the machine.
+
+Gerak is visited by a Prior on Dakara. He tells him that he has read in the Book of Origin, and he becomes convinced that the Ori are the gods they've been searching for. He sets out to make all Jaffa bow to the Ori as gods. Gerak then presents his beliefs to the Jaffa High Council and several of them are interested. Teal'c and Bra'tac discuss this after the meeting and they decide to oppose Gerak's vision. However, after some time the council agrees to legislate Origin.
+
+Fisher returns to Earth as a carrier of the Prior Plague, which appears to be both airborne and persistent. When he listens to a speech of Lt. General George S. Hammond at an Air Force base he is taken captive and brought back to Stargate Command. At the base he reveals that he was 'blessed' by a Prior during a Prostration, who seemingly was aware that he was from Earth. Also because he is the carrier of the plague he isn't sick. However the plague begins to spread wildly throughout the country, until the President Henry Hayes is forced to put the entire nation under quarantine.
+
+While Carter is still working on the device, a young boy suddenly appears. It's Orlin, an Ancient who returned to make some startling revelations about the Ori and their true intentions. He reveals that the Ori won't give the secret of Ascension to their followers. Instead they suck the life force from them which gives them more power. Not wanting the Ori to gain control of the Milky Way Galaxy, he descended yet again to help Carter find a cure.
+
+Orlin then starts to work on a cure but during a lunch (where he also reveals that he still has feelings for Carter) it becomes clear that he starts to lose what is left from his ancient knowledge. However he finds out that that they will need the blood of the Prior who infected patient zero. Capturing him may be more difficult than anything SG-1 has ever done before. However the weapon Carter and Lee were working on is finally completed and thus Lt. Colonel Cameron Mitchell and Dr. Daniel Jackson lead a team to capture the Prior.
+
+On Dakara a Prior visits Gerak and tells him to go to Chulak to convert the population to Origin and he agrees to do so. However, in the end he can't bring himself to follow the order. The Prior is angry and thus takes him to Celestis to meet the Doci. There, he is turned into a Prior of the Ori and returns more powerful than ever.
+
+TO BE CONTINUED...
+
+### Characters
+
+- Bra'tac
+- Cameron Mitchell
+- Daniel Jackson
+- George Hammond
+- Lt. Gen. George Hammond
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Celestis
+- Chulak
+- Dakara
+- Earth
+- Kallana
+- P2X-885
+- P8X-412
+- P9G-844
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+
+### Technology
+
+- Iris
+- Stargate
+
+### Story arcs
+
+- The Free Jaffa Nation
+- The Ori Arc
+
+### Guest cast
+
+- Doci (Julian Sands)
+- Lt. Gen. George Hammond (Don S. Davis)
+- Sgt. Walter Harriman (Gary Jones)
+- Master Bra'tac (Tony Amendola)
+- Dr. Bill Lee (Bill Dow)
+- Dr. Carolyn Lam (Lexa Doig)
+- Gerak (Louis Gossett, Jr.)
+- Orlin (Cameron Bright)
+- Col. Barnes (Ty Olsson)
+- Lt. Fisher (Panou)
+- Ka'lel (Simone Bailly)
+- Yat'yir (Gardiner Millar)
+- Aron (Jeff Judge)
+- Prior (Greg Anderson)
+- News Reporter (Dagmar Midcap)
+- News Reporter (Dawn Chubai)
+- Hazmat Officer (Thomas Milburn, Jr.)
+- MSgt. Connor (Peter Kufluk)
+- SF Guard (Justin Doran)
+- SG-22 Member (Hugo Steele)
+- Sodan Warrior (Brett Wise)
+- Sodan Warrior (Dan Rizzuto)
+- Crewman (Silya Wiggens)
+
+### Quotes
+
+> **Landry:** Colonel Carter! I've read your proposal.
+
+> **Carter:** And?
+
+> **Landry:** And, I'm not exactly sure what an aneurysm feels like, but I suspect I'm pretty close.
+
+> **Lee:** A couple of days?
+
+> **Carter:** Well, we'll just have to roll up our sleeves and burn some midnight oil if we have to.
+
+> **Lee:** "Midnight oil". Why didn't you just tell them we'd come up with a viable means of creating cold fusion while you're at it.
+
+> **Carter:** Sure, if you've got something.
+
+> **Orlin:** You're so close.
+
+### Trivia
+
+- Earth scientists have studied Khalek enough to devise a weapon to use against the Priors, who are evolutionarily advanced human beings. The device, developed by Dr. Bill Lee and Lt. Colonel Samantha Carter, is a frequency generator that emits an omni-directional ultrasonic field in fluctuating frequencies. In theory it prevents the Prior from accessing the highly advanced part of his brain that gives him extraordinary abilities. Lee also hopes it will interfere with a Prior's connection to his staff. It has multiple frequency ranges, in case one does not work. It has not yet been tested.
+- Carter tells Major General Henry Landry that the Prior disruptor device is almost ready similarly how Dr. Jay Felger tells that the Avenger was ready in "Avenger 2.0". The fact is, both of them was far from ready, only the concept existed.
+- SG-1 and Landry discuss the events of "Prototype", Bra'tac and Gerak discuss those of "Beachhead", Dr. Carolyn Lam refers to those of "The Powers That Be" and Landry refers to those of "Ascension".
+- Lt. Colonel Cameron Mitchell's time on the Sodan homeworld ("Babylon") lasted two weeks.
+- The episode title refers to the Fourth of the Horsemen of the Apocalypse (Death), who brings sickness and death over the world, as described in the Bible (Revelation 6).
+- The song that Lee is listening to, as Carter comes in, is called "Infinity" and was composed by Ronn L. Chick, Dennis Winslow and Robert J. Walsh.
+- The restaurant where Lt. Fischer infected the manager and the waitress is Elements Cafe, located at 3855 Henning Drive, Burnaby, BC, Canada. This is exactly across the street from Bridge Studios, where Stargate SG-1 and Stargate: Atlantis were both filmed. It was previously used in "Chimera" for a scene with Carter and Pete Shanahan.
+- The appearance of the Doci appears to be old footage taken from "Origin", that's been spliced into this episode. Despite this though, Julian Sands is still credited.
+- This episode is Don S. Davis's 150th episode.
+- Thomas Milburn Jr. (Hazmat Officer) previously played Jaffa in the Stargate SG-1 episode "Enemies".
+- Ty Olsson (Colonel Barnes) previously played Jaffa in the Stargate SG-1 episode "Point of View"
+
+### Study questions
+
+1. What is the central problem in "The Fourth Horseman", and which character's choice decides how it ends?
+2. What does "The Fourth Horseman" change for the team or the galaxy — what is different afterwards?
+3. Which moment in "The Fourth Horseman" best shows what this series is about, and why?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E11: The Fourth Horseman Part 2
+
+- Season 9, Episode 11
+- First aired 6 January 2006
+- Production code 911
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Andy Mikita
+- Runtime 60 minutes
+- TVMaze rating 8.1
+
+### Summary
+
+Members of the SGC start to become infected while Mitchell and Daniel try to capture the Prior.
+
+### Plot
+
+Gerak tries to convince the Jaffa High Council to follow the Ori as a Prior now. However Teal'c plans to fight against him on Chulak. Lt. Colonel Cameron Mitchell and his team prepare to stop the Prior on the Sodan's homeworld. There, Lord Haikon reveals that he and the rest of the Sodan have renounced Origin, having been ordered to slaughter a community of simple farmers who rejected the Ori, and having found that another civilization who rejected the Ori was wiped out by a plague. The Sodan agree to help SG-1 capture the Prior, who was the one to start the plague on Earth, by using the Prior disruptor Dr. Bill Lee and Lt. Colonel Samantha Carter constructed. Once the Prior arrives, SG-1 and SG-22 manage to find the right frequency, stunning the Prior who is surprised that his powers are gone and extracting the blood sample Orlin needs to finish the cure.
+
+Meanwhile, Teal'c tries to stop Gerak by amassing a fleet of those who are not willing to follow the Ori. When Gerak encounters them with a larger fleet, they both teleport to Chulak where Teal'c manages to appeal to Gerak's still-Jaffa side to stop following the Ori, as the two of them visit the site of the battle where Gerak's father fell in the fight to free all Jaffa. At the same time, Major General Henry Landry visits the planet where the Prior was captured, with Orlin - who reveals to him the true nature of the Ori and supports his assertions by revealing parts of the Prior's past: his name Damaris and the names of his family: his wife Adina and his two sons Jadin and Allon. The Prior however, cannot be convinced to abandon the Ori. He begins quoting the Book of Origin and tries to capture Landry using his telekenetic powers only to be shot by Mitchell. However, the Prior was able to infect Landry with the plague. Orlin also tells them that the Prior has revealed why the Ori are coming to the Milky Way: they're coming to destroy the Ancients.
+
+Back on Earth, Gerak goes into the Stargate Command infirmary, but hesitates to use his powers. When Teal'c asks him why he hesitates, he admits that he shall die for helping them, but proclaims that he shall die free. Using his powers, Gerak heals all infected with the plague in the SGC, but then instantly bursts into flames; evidently, the Ori include a 'fail safe' in their Priors should the Prior turn against them. Dr. Carolyn Lam is able to isolate an antibody from those healed and synthesizes a vaccine with the help of Orlin's previous work. The plague that has reached most of the world at this point is successfully stopped, with casualties estimated at about 3000 people.
+
+Unfortunately, the effect has taken its toll on Orlin who soon becomes a normal human being with possible brain damage and with no memories at all. He is confined to a mental hospital with Sam later visiting him and helping him work on a puzzle.
+
+### Characters
+
+- Bra'tac
+- Cameron Mitchell
+- Daniel Jackson
+- George Hammond
+- Lt. Gen. George Hammond
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Chulak
+- Dakara
+- Earth
+- P2X-885
+- P9G-844
+
+### Races
+
+- Ancients
+- Goa'uld
+- Jaffa
+- Ori
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Lt. Gen. George Hammond (Don S. Davis)
+- Sgt. Walter Harriman (Gary Jones)
+- Master Bra'tac (Tony Amendola)
+- Dr. Carolyn Lam (Lexa Doig)
+- Col. Chekhov (Garry Chalk)
+- Gerak (Louis Gossett, Jr.)
+- Lord Haikon (Tony Todd)
+- Prior Damaris (William B. Davis)
+- Jolan (Jason George)
+- Orlin (Cameron Bright)
+- Ka'lel (Simone Bailly)
+- Aron (Jeff Judge)
+- Cha'ra (Noah Dalton Danby)
+- News Reporter (Dagmar Midcap)
+- News Reporter (Dawn Chubai)
+- Lapierre (Mark Oliver)
+- Col. Johnson (Kurt Evans)
+- SF Guard (Mario Ferrante)
+- SF Guard (Justin Doran)
+- Yat'yir (Gardiner Millar)
+- Sodan Warrior (Brett Wise)
+
+### Quotes
+
+> **Jolan:** How will we know when it is working?
+
+> **Mitchell:** We'll know when the Prior is no longer able to use his powers.
+
+> **Haikon:** How will we know when he will be no longer able to use his powers?
+
+> **Mitchell:** Well. Someone is just going to have to test it and find out. (silence all around.) Don't worry, fellas. That someone is me.
+
+> **Mitchell:** Here Jackson, you're driving. (Hands Jackson the Remote.)
+
+> **Jackson:** Ooo Yay!
+
+> **Jackson:** That warm, fuzzy feeling you're experiencing may be the effects of a device that's inhibiting your ability to concentrate and focus your powers.
+
+> **Mitchell:** Symptoms may include: dizziness, irritability—
+
+### Trivia
+
+- The 60-second Title sequence of Stargate SG-1 and Stargate: Atlantis were restored (for the United States) in the second part of this episode and "The Hive", respectively. The 60-second opening credits had already appeared in the United Kingdom and the Republic of Ireland from "Avalon, Part 2" onwards before.
+- The episode title refers to the Fourth of the Horsemen of the Apocalypse (Death or Plague), who brings sickness and death over the world, as described in the Bible (Revelation 6).
+- This episode marks the final appearance of the "real" Lt. General George S. Hammond before his death in 2008. However, he appears in later episodes as a puppet version of himself ("200"), within an alternate reality ("The Road Not Taken") and in an alternate timeline (Stargate: Continuum).
+- In one of the alternate realities featured in the subsequent Season 9 episode "Ripple Effect", the events of this episodes proceeded differently than in our reality as the cure to the plague was not obtained and the outbreak continued unabated. SG-1 - which consisted of Dr. Daniel Jackson, Lt. Colonel Cameron Mitchell, Dr. Janet Fraiser and Martouf/Lantash - began searching the galaxy for a cure, as did the other SG teams. In the process of their search, this version of SG-1 were accidentally transported to our reality, where they were given the cure by the Major General Henry Landry of our re
+- This is the first time that a Prior has been killed by gunshot.
+- This is the first episode in which Landry travels through the Stargate.
+- Bra'tac refers to the events of "Reckoning, Part 1" and "Reckoning, Part 2".
+- The Norwegian cheese Mitchell is talking about, when he gives the Prior his Omelet recipe is most likely .
+- The "Previously on Stargate SG-1" is missing from the Region 2 and Region 4 DVDs.
+- Dawn Chubai and Dagmar Midcap are real life news reporters in the Vancouver area.
+
+### Study questions
+
+1. What is the central problem in "The Fourth Horseman Part 2", and which character's choice decides how it ends?
+2. What does "The Fourth Horseman Part 2" change for the team or the galaxy — what is different afterwards?
+3. Which moment in "The Fourth Horseman Part 2" best shows what this series is about, and why?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E12: Collateral Damage
+
+- Season 9, Episode 12
+- First aired 13 January 2006
+- Production code 912
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by William Waring
+- Runtime 60 minutes
+- TVMaze rating 7.1
+
+### Summary
+
+When SG-1 travels to an Asgard protected planet, Colonel Mitchell is accused of a murder he did not commit--but has memories showing he did.
+
+### Plot
+
+SG-1 establishes diplomatic relations with the Galarans, a moderately advanced human civilization that has enjoyed generations of peace under the Asgard Protected Planets Treaty. SG-1 discovers that the scientists of this world have recently built a device based on Goa'uld technology that can implant the memories of one person into another, remove memories, or even create new ones. They believe that the device could revolutionize their society with the knowledge of one generation quickly and easily passed on to the next, reducing the time and cost of educating a new generation of people.
+
+Lt. Colonel Cameron Mitchell experiences the astonishing technology first-hand as a demonstration to the rest of SG-1. Mitchell strikes up a relationship with the head of the project, Dr. Reya Varrick. This platonic relationship quickly becomes a romantic one when Cameron consoles her after she discovers that the military plans on taking over the project. She invites him back to her apartment, where they share a drink and she comes on to him. When he wakes up in the morning, he finds himself in her apartment with blood on his hands and apparently remembers committing the murder.
+
+The authorities arrest Mitchell, but he's pardoned by Emissary Varta, in an attempt to maintain negotiations between this world and Earth. Mitchell turns down the pardon and pushes for an investigation, believing that his memory of the murder is false and probably implanted in his mind with the memory device. This puts him in a dangerous position, as the penalty for murder, if convicted, would be death. With the aid of two scientists involved in the project, Amuro and Marell, Cameron is hooked up to the machine and is prepared to scan the suspect memory to determine if it's false. Before they begin, the scientists use two important real memories from Mitchell's past to establish a baseline. It is here that a part of his life is revealed. It's revealed that his father, Frank Mitchell, was a test pilot for the United States Air Force until he lost both legs in an accident, and we also learn that he was ten when the first Space shuttle was launched (STS-1 April 12, 1981 - April 14, 1981). After enduring the process of watching the memory of the murder repeatedly, it's discovered that the memory looks real. This angers Marell, who is revealed to be married but separated from Reya.
+
+Teal'c and Dr. Daniel Jackson, meanwhile, are searching for clues in Dr. Varrick's records, but are frustrated that parts of it are censored. When Varta reveals the results of the memory scans and suggests the possibility of sending Mitchell back to Earth and covering up the murder, Daniel responds by threatening to prevent an alliance between Earth and Varta's world.
+
+Back in the lab, Mitchell undergoes the memory scan again, this time using a memory with similar emotional content to the murder so as to compare the results. They use a memory of him using a F-16 Fighting Falcon to eliminate a convoy that, according to a local intelligence source, was carrying a hostile target, only to learn that they were innocent refugees immediately after dropping his bomb. With the comparison of two occasions where Mitchell has killed innocent people available to them, the scans are able to discover an inaccuracy in the memory, proving that Mitchell is indeed innocent. At Mitchell's insistence, Marell scans deeper to try and uncover the identity of the real killer. In the memory, Cameron sees his reflection in a mirror, but the face is blurry, an indication that his mind is having trouble processing seeing a face that isn't his in the mirror. Going even deeper, the face is soon revealed - it's Marell's. Disconnecting from the memory device, Mitchell reveals his discovery, but he, Lt. Colonel Samantha Carter, and Amuro find that Marell erased his own memory of killing Reya after implanting it in Cameron's mind.
+
+Later, the memory is removed from Mitchell's mind and the team discovers that Marell's memory has been altered and he now believes Reya was killed in an accident.
+
+At the SGC, Mitchell talks with Major General Henry Landry who knows about his past because he has read Mitchell's service record. It's revealed that Mitchell nearly resigned as a result, but his father convinced him not to.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Earth
+- Galar
+
+### Races
+
+- Asgard
+- Goa'uld
+- Jaffa
+
+### Technology
+
+- Stargate
+- Zat'nik'tel (Zat gun)
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Reya Varrick (Anna Galvin)
+- Emissary (William Atherton)
+- Dr. Amuro (Benson Simmonds)
+- Dr. Marell (Warren Kimmel)
+- Young Mitchell (Maximillian Uhrin)
+- Security Officer (Brian Drummond)
+- Mitchell's Father (Ian Robison)
+- Colonel (John Treleaven)
+- Galaran Security Private (Sean Carey)
+- Frisbee Girl (Tatiana Shanks)
+
+### Quotes
+
+> **Landry:** We need to set up a meeting.
+
+> **Carter:** No need, sir. We've already been invited back for a reception in honor of the scientists who developed the implant technology.
+
+> **Mitchell:** I'm hoping there'll be dancing. Sir.
+
+> **Carter:** How's it going?
+
+> **Mitchell:** I don't think diplomacy's my thing.
+
+> **Jackson:** Oh. That's what you're doing.
+
+> **Mitchell:** So, do you... live here on your own?
+
+> **Varrick:** Why do you ask?
+
+### Trivia
+
+- Ian Robison (b. 1965) is actually three years younger than Ben Browder (b. 1962), even though he plays Browder's father.
+- The episode is dedicated to the memory of Jeff Upton who was a gaffer on the series.
+- The computer used to analyze Mitchell's memories is the same computer that was used in the season 7 episode "Revisions" by Pallan to maintain the dome.
+- The episode shares certain elements from Star Trek: Voyager episode "Ex Post Facto", where Tom Paris is framed for murder on another planet based on the memory of the murder being manipulated (although in this case it was the memory of the murdered man that had been altered while Paris' own recollection of events was clear on the fact that he hadn't killed anyone).
+- The original pitch for this episode was Teal'c who ends up imprisoned on an alien world, charged with a crime he didn’t commit despite the overwhelming evidence to the contrary. Given Teal'c's existing arc throughout the season, the episode was turned into a Lt. Colonel Cameron Mitchell story to explore his past.
+- The music at the party was also used in the season 10 episode "Bad Guys".
+- In the flashback where Mitchell discusses leaving the Air Force with his father, the girl playing frisbee in the background is Tatiana Shanks, daughter of Michael Shanks and Vaitiare Bandera (who played Sha're). This is the real daughter Bandera was pregnant with in real life, while she played the role of Sha're being pregnant with the Harcesis child Shifu.
+- The Galaran Emissary's name is never given in the episode, but casting documents listed his name as "High Emissary Varta."
+- Brian Drummond (Galaran Security Officer) previously played Attendant in the Stargate SG-1 episode "Beneath the Surface".
+- Ian Robison (Frank Mitchell) previously played Security Officer in the Stargate SG-1 episode "In the Line of Duty".
+- Anna Galvin (Reya Varrick) would later portray Vanessa Conrad in the Stargate: Atlantis episode "Remnants".
+
+### Study questions
+
+1. SG-1 travels to Galar in "Collateral Damage". What do they find there, and why does the mission matter?
+2. This episode forms part of Murder of Reya Varrick. What leads into it, and what has changed by the end?
+3. The synopsis opens: "The Galarans have the technology to implant memories into people's minds." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E13: Ripple Effect
+
+- Season 9, Episode 13
+- First aired 20 January 2006
+- Production code 913
+- Written by Brad Wright, Joseph Mallozzi & Paul Mullie
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 8.1
+
+### Summary
+
+Alternate realities coming together at Stargate Command create alternate versions of SG-1 and some of their fallen allies.
+
+### Plot
+
+An unscheduled offworld activation has summoned Major General Henry Landry and Dr. Carolyn Lam to the control room. As the Stargate prepares to open, there is a brief, blinding flash of light and an odd noise. SG-1, dressed in their black uniforms, comes through the gate. Landry notes that they are early.
+
+A briefing follows, during which a number of discrepancies come to light. Before they can be resolved, there is an offworld activation. SG-1 (in green uniforms) arrives right on schedule. Landry orders Lam to investigate. They conclude that both teams are really SG-1, but that the facts indicate that the green SG-1 is ours. (The black team, for example, believes that the Tok'ra Selmak is still alive.) Back in the conference room, Landry and the green team discuss the situation.
+
+In need of more information, a series of interviews takes place. Black team Jackson is interviewed by green team Lt. Colonel Cameron Mitchell; Landry speaks with the black team Mitchell; green team Dr. Daniel Jackson takes notes in his discussion with the black team Teal'c. Meanwhile, green team Lt. Colonel Samantha Carter and black team Carter talk science as they try to sort out what caused this problem.
+
+As the green team Carter briefs Landry and the rest of the green team SG-1 -- she suggests the beachhead black hole the Ori tried to create is involved in bringing another SG-1 here from an alternate reality—there is another unscheduled offworld activation. Assembled in the control room, the green team and Landry watch as another SG-1 team, taking fire and dressed in blue tiger camo, rush through the gate. Landry orders all gate travel restricted.
+
+While Dr. Bill Lee discusses the situation with the green team Carter, the black team Carter joins them. As they work, more SG-1 teams arrive. Eventually, Landry takes the green team Jackson and Teal'c to a room where Dr. Janet Fraiser awaits them. They are stunned, as our universe's Fraiser was killed two years ago. She reveals that her Earth is suffering from the Ori plague. Also on this team is Martouf, who Landry takes to see the green team Carter, now working on the problem with at least 16 other Carters. As green team Carter sits talking to Martouf—who she was forced to kill several years ago, black team Carter approaches and delineates the problem and a potential solution.
+
+The green SG-1 and Landry confer with Kvasir, who comes in Thor's place, about a risky plan that involves using Prometheus to close the breach in space that has diverted so many SG-1 teams. Unfortunately, all of the teams will then be stranded permanently.
+
+Fraiser visits Landry to ask for more time to find a better solution. Landry feels sympathetic but at the same time believes that he must act first and foremost to protect his own reality.
+
+at a Black hole]] Staffed only by the green and black SG-1s, the Prometheus heads off. But the black team soon launches a plot to take command of the ship by breaking into the armory. Armed with Zat'nik'tels, they capture the green team Mitchell and take him to the bridge just as the Prometheus is in position to launch its Asgard-primed weapon to close the breach.
+
+The green team is taken to a brig while the black team re-routes the Prometheus to Atlantis in the Pegasus Galaxy. Their intent is to steal Atlantis' Zero Point Module and drop off the green team on a habitable planet. As soon as Teal'c destroys the camera in the cell, the green team hatches a counterplot.
+
+Green team Mitchell then asks to speak with the black team's Mitchell with the two men meeting each other. Black Mitchell reveals to the original Mitchell that Black Mitchell himself and his own team feels that the Atlantis ZPM is only being used to power the Stargate for one-way travel to the Pegasus Galaxy and reveals that the billions of lives he and his team save in their reality will be well worth the inconvenience of traveling back and forth on the Daedalus. He also reveals that the ZPM in their reality is depleted and they're planning on taking the ZPM in Atlantis so that they can use it to power the Ancients' Antarctic outpost. Green Mitchell strongly disagrees, stating that the ZPM the black SG-1 are planning on stealing is needed in this reality to cloak Atlantis itself and that if the Wraith discover the city wasn't destroyed during the Battle of Atlantis, then the Wraith will return and launch another attack. Worse, if Atlantis falls, then the Milky Way Galaxy will be next. Green team Mitchell suddenly realizes that the black team created the entire situation to come to our universe deliberately—and that they already have a way home.
+
+Once the green team Mitchell is back in the cell with the green team, Carter hotwires the door and she and Jackson set off for the engine room, while Mitchell and Teal'c head for an armory. As they try to open the armory door, the black team Jackson and black team Teal'c show up and prepare to take green team Teal'c captive once more. It's a trap: the green team Mitchell is really the black team Mitchell.
+
+But before they can touch Teal'c, green team Carter and green team Jackson arrive and Zat black team Jackson and Teal'c. Our SG-1 anticipated the trap from their other selves, and set one of their own. The black team is taken to a holding cell where the door cannot be hotwired; black team Mitchell is dressed only in T-shirt, underwear and boots. Green team Mitchell, similarly clad, locks the door on them.
+
+Green team Carter works out a plan for returning the many SG-1s to their respective universes, and upon the return of the Prometheus to Earth orbit she requests the use of an Asgard directed energy weapon. They fire it into the open Stargate, recreating the conditions the black team used to cause the breach.
+
+Starting with the black team, the teams are sent back to their realities. On the ramp, the black team Mitchell stops and enigmatically tells the green team Mitchell, "When the time comes, cut the green one."
+
+Finally, the last team assembles. After Carter, Jackson, and Teal'c share an emotional goodbye with Martouf and Janet, Landry provides them with the cure to the Ori plague and the team heads home to save its Earth.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Janet Fraiser
+- Martouf
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Chulak
+- Dakara
+- Earth
+- Eye of Odin
+- K'tau
+- Kallana
+- P3W-451
+- P3X-666
+
+### Races
+
+- Ancients
+- Asgard
+- Goa'uld
+- Jaffa
+- Ori
+- Tok'ra
+
+### Technology
+
+- Iris
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Janet Fraiser (Teryl Rothery)
+- Dr. Bill Lee (Bill Dow)
+- Dr. Carolyn Lam (Lexa Doig)
+- Martouf (JR Bourne)
+- Sgt. Sylvester Siler (Dan Shea)
+- Kvasir (Trevor Devall)
+- MSgt. Connor (Peter Kufluk)
+- SF Guard (Peter DeLuise)
+- Neufeld (Mike Cook)
+- Jaffa (Emy Aneke)
+- SF Guard (Darren Hird)
+
+### Quotes
+
+> **Carter:** Me and myself, I suppose. Me and the other Samantha Carter.
+
+> **Mitchell:** Right, finally someone who can keep up with you, huh?
+
+> **Carter:** Yup.
+
+> **Jackson:** Okay, say for example, we accept this is an alternate SG-1 from a parallel universe ... how did they get here?
+
+> **Carter:** I got nothing.
+
+> (Everyone looks at her, amazed she doesn't have a theory)
+
+> **Carter:** Yet.
+
+> **Landry:** Excuse me, Colonel Carter? (a room full of Carters turn their attention to Landry) My Colonel Carter.
+
+### Trivia
+
+- This episode was originally entitled "Convergence", but it was changed because it sounded too similar to a Stargate: Atlantis episode entitled "Conversion".
+- This episode was overly long, so many scenes had to be edited and even cut for time. Joseph Mallozzi posted script sections of all cut scenes in his producer installment on Gateworld.
+- Dr. Daniel Jackson mentions that he misses Thor. This is most likely a reference to Michael Shanks' voicing of Thor.
+- The Black SG-1's Lt. Colonel Cameron Mitchell refers to the events of "Out of Mind" and the Stargate: Atlantis episode "Home", the Black SG-1's Teal'c refers to those of "Reckoning, Part 1", "Reckoning, Part 2" and "Threads", the Black SG-1's Lt. Colonel Samantha Carter refers to those of "A Matter of Time" and "Red Sky" and the alternate Dr. Janet Fraiser refers to those of "Heroes, Part 2", "The Fourth Horseman, Part 1" and "The Fourth Horseman, Part 2". This indicates that the events of all of those episodes also occurred in their respective realities. However, in the case of the latter thr
+- One of the deleted scenes shows Black SG-1's Dr. Daniel Jackson having second thoughts on stealing the Zero Point Module. This is important as this indicated that Black SG-1 aren't evil, just driven to desperation.
+- Mitchell makes a reference to at the start of the episode, "Why didn't we end up on an alternate PX7 when we gated through to check on Bizarro SG-1's…" Bizarro was a DC Comics villain and the "mirror image" of Superman.
+- This episode is the second episode with SG-1 members from multiple realities in the same reality. In the first episode, "Point of View", the Dr. Samantha Carter from the other reality suffers from Entropic cascade failure—the result of two Carters in one universe. However, in "Ripple Effect", it doesn't seem to affect any of the SG-1 members from the other realities. It is speculated by Dr. Bill Lee that the reason for this is that all the SG-1 teams are from realities that are relatively "close" to ours.
+- On the Prometheus, Lt. Colonel Cameron Mitchell mentions that the black SG-1 don't have beards so they're not evil, which is a reference to the Star Trek episode "Mirror, Mirror".
+- This is the first and only episode of the series to feature a version of Dr. Daniel Jackson from an alternate reality. However, versions of the character from different alternate timelines had previously appeared in the Season Four episode "2010" and the Season Eight finale "Moebius, Part 1" and "Moebius, Part 2".
+- In the case of the alternate Martouf and alternate Dr. Janet Fraiser's team, Martouf had left the Tok'ra to be with Carter and remained with the SGC even after their relationship didn't work out. Janet is still alive because, even though she nearly suffered the same fate during the Battle of P3X-666, in her reality Daniel was able to pull her out of the way of the staff blast in time.
+- At the end of the episode, when alternate Martouf and alternate Fraiser's team is departing, Carter asks, out of curiosity, why she isn't on their SG-1. To which Fraiser answers that she was on maternity leave. This is a tongue-in-cheek reference to Vala Mal Doran's temporary membership of SG-1 while Amanda Tapping herself was on maternity leave from the show. This particular team is missing Teal'c as well with no explanation ever given for that.
+- This episode marks the second time of a human expecting the Asgard to wear pants. The other was "The Siege, Part 3" where Lt. Colonel John Sheppard saw Hermiod for the first time.
+- This episode marks the final appearances of Teryl Rothery (Janet Fraiser) and J. R. Bourne (Martouf/Lantash) on the series.
+- Emy Aneke (Fake Jaffa) previously played Ba'al's Jaffa Commander in the Stargate SG-1 episode "Reckoning, Part 2".
+
+### Study questions
+
+1. SG-1 travels to Chulak in "Ripple Effect". What do they find there, and why does the mission matter?
+2. This episode forms part of Skirmish with Alternate SG-1. What leads into it, and what has changed by the end?
+3. The synopsis opens: "SG-1 returns early from a routine mission, believing differently than Major General Henry Landry key details about their mission." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E14: Stronghold
+
+- Season 9, Episode 14
+- First aired 27 January 2006
+- Production code 914
+- Written by Alan McCullough
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.3
+
+### Summary
+
+Ba'al kidnaps and brainwashes members of the Jaffa High Council in a bid to seize control of the Jaffa. Meanwhile, Mitchell debates whether to reveal the Stargate program to a dying friend who was once in line for his SG-1 position.
+
+### Plot
+
+The Jaffa High Council is debating over a proposal to dissolve the Council and have free election for the new government, when one by one the supporters of this action turn against it. After Ka'lel and Maz'rai, the strongest campaigners for democracy turn against it, Bra'tac and Teal'c try to find out why this happened and to convince those yet undecided of their cause.
+
+Meanwhile, Lt. Colonel Cameron Mitchell is in the hospital visiting an old friend, Major Bryce Ferguson, who is about to die of an aneurysm caused by sharpnel. Mitchell pulled strings to get Ferguson into the Air Force Academy Hospital with access to Stargate technology. He tells Dr. Kelly that Ferguson would have had his place in the F-302 fighter-interceptor project if he had not being injured saving Mitchell's life, the same injury that ended up causing the aneurysm.
+
+At the same time, Teal'c gets kidnapped on Dakara. Bra'tac and Dr. Daniel Jackson investigate his disappearance and, after an interrogation of U'kin, Bra'tac realizes brainwashing is at work. Meanwhile, in his prison, Teal'c discovers that Ba'al is behind the brainwashing of the Council members in order to get himself chosen as leader of the Free Jaffa Nation. Teal'c resists Ba'al's brainwashing and the Goa'uld tries to convince him by telling him that he will help them against the Ori.
+
+On Earth, it turns out Ferguson has correctly deduced what Mitchell really does, based on some information he got when consulting for one of the SGC civilian contractors. Unluckily, Dr. Kelly tells Mitchell that there's no way to help Ferguson. Mitchell asks Major General Henry Landry for a favor and Lt. Colonel Samantha Carter delivers him the Galaran memory device that will allow Ferguson to experience some of Mitchell's memories from the last two years.
+
+On Dakara, Bra'tac confronts Maz'rai about the brainwashing. Once alone, Maz'rai removes his symbiote to attempt the dangerous Rite of M'al Sharran. Shamed by his failure, he dies in the attempt but leaves a note leading them to Ka'lel. On his stronghold, Ba'al tries to blackmail Teal'c by withholding Tretonin.
+
+On Earth, before leaving to save Teal'c, Mitchell apologizes to Ferguson for his hot-headed actions that caused his injuries, but his friend tells him he doesn't need to, that's who he is and it was his job. Mitchell leaves, leaving his friend with the memory machine.
+
+Mitchell, Carter and Jackson, with several SGC soldiers backing them up, and with the help of an Al'kesh piloted by Bra'tac, gate to rescue Teal'c. On Ba'al's stronghold, Teal'c fakes having been brainwashed, but Ba'al doesn't believe him and orders him to kill a captured Bra'tac. Mitchell arrives then, and shoots the guards with a Zat'nik'tel. Teal'c then kills Ba'al (or more likely, one of his clones), proving he was never brainwashed. Back on Dakara, the Jaffa Council votes in favor of democratic elections.
+
+On the SGC locker room, Teal'c thanks Mitchell, but he rebuffs the gesture, saying that it is his job. He then asks Teal'c how he resisted the brainwashing and Teal'c tells him "To resist the influence of others, knowledge of oneself is most important." Mitchell says to himself that he is still working on it.
+
+### Characters
+
+- Ba'al
+- Bra'tac
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+
+### Planets
+
+- Chulak
+- Dakara
+- Earth
+- Galar
+- P2M-903
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+- Tok'ra
+
+### Technology
+
+- Dial-Home Device (DHD)
+
+### Story arcs
+
+- The Free Jaffa Nation
+- The Ori Arc
+
+### Guest cast
+
+- Master Bra'tac (Tony Amendola)
+- Albert Reynolds (Eric Breker)
+- Ba'al (Cliff Simon)
+- Major Ferguson (Reed Diamond)
+- Maz'rai (Dakin Matthews)
+- Dr. Kelly (Veena Sood)
+- U'kin (Don Thompson)
+- Til'Vak (Yan Feldman)
+- Jaffa Guard (Hugo Steele)
+- Ka'lel (Simone Bailly)
+- Yat'yir (Gardiner Millar)
+- Jaffa Commander (Ken Kirzinger)
+- SF Guard (Mario Ferrante)
+- Jaffa (Fraser Aitcheson)
+- Airman McKay (Clayton Watmough)
+- Jaffa (Giorgio Miyashita)
+- Jaffa (Mike Desabrais)
+- Jaffa (Lauro Chartrand)
+- Old Doctor (Chic Gibson)
+- Jaffa (Darryl Quon)
+
+### Quotes
+
+> **Ferguson:** How's the big important top secret job?
+
+> **Mitchell:** Still top secret.
+
+> **Ferguson:** Oh come on, man, you can tell me. I'm not going to tell anyone. He puts on his serious face. I'm going to die, you know. No flowers?
+
+> **Mitchell:** No. No, hell, I thought about it. But I decided on this instead. (opens a bag with a PlayStation)
+
+> **Ferguson:** Oh, yes. Me likey a lote.
+
+> **Ferguson:** You know what I think you're doing?
+
+> **Mitchell:** Sleeping.
+
+> **Ferguson:** I think you're fighting aliens.
+
+### Trivia
+
+- When Lt. Colonel Cameron Mitchell and Major Bryce Ferguson were in the hospital room the video game they were playing was Killzone on the PlayStation 2.
+- The pizza on top of the television is from "DeLuise and Sons" pizzeria. Peter DeLuise is the director of the episode as well as a supervising producer. His father, Dom, and brothers, David and Michael, have all appeared as guest stars on the show.
+- Ferguson mentions the destroyed Halcyon Tower and the new influenza strain that occurred in the episodes "Ex Deus Machina" and "The Fourth Horseman, Part 2".
+- Dr. Daniel Jackson and Bra'tac refer to the events of "Threshold", Ferguson refers to those of "Lost City, Part 2", "Ex Deus Machina, "The Fourth Horseman, Part 1" and "The Fourth Horseman, Part 2", Ba'al refers to those of "Reckoning, Part 1" and "Reckoning, Part 2", Lt. Colonel Samantha Carter refers to those of "The Tok'ra, Part 2" and "Chimera" and Mitchell refers to those of "Collateral Damage".
+- Using the Galaran memory device, Ferguson experiences Mitchell's memories of the events of "Avalon, Part 1", "Avalon, Part 2", "Origin" and "The Powers That Be".
+- The Jaffa in Ba'al's service bear not only his Jaffa mark but those of Cronus, Lord Yu, Heru'ur and Imhotep, among others.
+- Don Thompson (U'kin) previously played Props Guy in the Stargate SG-1 episode "Wormhole X-Treme!". He is best known for playing Specialist 3rd Class Anthony Figurski on Battlestar Galactica.
+- Ken Kirzinger (Jaffa Commander) previously played a Jaffa in the Stargate SG-1 episode "Lost City, Part 1".
+- Veena Sood (Dr. Kelly) previously played an Abydonian woman in the Stargate SG-1 episode "Full Circle".
+
+### Study questions
+
+1. SG-1 travels to Chulak in "Stronghold". What do they find there, and why does the mission matter?
+2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end?
+3. What is the central problem in "Stronghold", and which character's choice decides how it ends?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E15: Ethon
+
+- Season 9, Episode 15
+- First aired 3 February 2006
+- Production code 915
+- Written by Damian Kindler & Robert C. Cooper
+- Directed by Ken Girotti
+- Runtime 60 minutes
+- TVMaze rating 7.8
+
+### Summary
+
+SG-1 and the Prometheus travel to Tegalus to stop the Rand Protectorate from using an Ori-supplied superweapon to destroy their enemies, the Caledonians. But things turn grim when Daniel is captured and the Prometheus is caught in a firefight.
+
+### Plot
+
+Stargate Command is contacted by Jared Kane from Tegalus, who reveals to them that his nation, the Rand Protectorate, was given an Ori satellite weapon when they became followers of the Ori. The Caledonian Federation, which is engaged in a cold war with Rand, however, refuses to follow the Ori. He tells them what he knows about the weapon and SG-1 agrees to help and they also plan on using the Prometheus to destroy the satellite.
+
+A message is sent to the SGC from the leaders of the Rand Protectorate stating that they are open for talks. However, instead of meeting with the leaders, upon their arrival on Tegalus, Kane and Dr. Daniel Jackson are imprisoned. President Nadal of the Rand Protectorate, tells Kane that he is being held for treason and Daniel is being held because his people willingly harbored a fugitive and has protected Rand documents in their possession. He tells them that they will be detained until their trial date can be set.
+
+The Prometheus emerges from hyperspace and tries to rescue Daniel by using an Asgard beam to beam Daniel directly to the Bridge, but they only end up getting Daniel's locator beacon which has Lt. Colonel Cameron Mitchell realizing that things aren't going so well.
+
+Captain Kevin Marks then confirms that they're being targeted with Colonel Lionel Pendergast, the Prometheus's commanding officer giving the order to fire missiles at the satellite but the missiles themselves are destroyed in seconds which has Lt. Colonel Samantha Carter realizing that defensive capabilities have been added.
+
+The satellite then attacks, breaching Prometheus's shields while also dealing an incredible amount of damage. This has everyone on board the ship scrambling to limit the damage as they prepare themselves for the possibility of another devastating shot from the laser.
+
+As a result of the attack, the Prometheus's weapons and hyperdrive system are both offline which means that the Prometheus can't defend itself nor can it even escape into hyperspace which means that the ship has been left stranded and is also vulnerable to attack.
+
+Mitchell and Teal'c, along with a group of F-302 fighter-interceptors, leave the Prometheus and attempt to attack the satellite directly, only for their attacks to be stopped by a shield. Despite one fellow pilot radioing Mitchell and informing it's no use and that they're not getting through, Mitchell encourages the other fighters to keep at it.
+
+On board Prometheus, there's chaos as everyone struggles with the aftermath of the first attack with Carter and Marks heading off to an upper level in the hope of getting the sublight engines back online.
+
+Marks heads for an elevator, only for Carter to stop him and say that the elevators aren't safe. Marks apologizes and states that he doesn't know what he was thinking before he and Carter move on.
+
+Back in the main area of the ship, Lt. Catherine Womack who's been examining the console quickly returns to her seat and informs Pendergast that the weapon is reaching maximum power again.
+
+Pendergast then activates the intercom system and tells everyone on board to brace for impact with everyone on the ship presumably bracing themselves for another hit.
+
+In the F-302, a frustrated Mitchell states that the damn thing's shield is not weakening.
+
+Seconds later, the second shot from the satellite hits the ship, dealing even more damage than the first shot. It tears through a small area of the ship, sending debris into space with the impact severely shaking the ship and causing two crew members to be thrown out in space, killing both of them in the process while Marks who's climbing a ladder injures his left arm with Carter saving him.
+
+As she helps Marks, Carter tells the Bridge that they can be beamed up to Control Room 2.
+
+Back on the Bridge, Wormack tells Carter that's a negative because the Control Room no longer has life support.
+
+Commander Goran Pernaux wonders if they should broadcast a call for surrender but President Nadal is adamant, stating that the Book of Origin states enemies of the Ori show no mercy in attempts to draw others away from the path, with Nadal insisting that they need to face this with all the strength they've been given before telling a Tegalan Technician to finish it.
+
+Mitchell radios the Prometheus for a status report. Pendergast tells him that it's not looking good right now. Mitchell wonders if they can assist but Pendergast states that it isn't possible before telling Mitchell to stand by for further orders. Mitchell agrees to do that.
+
+To buy Carter some time, Pendergast attempts to negotiate for surrender but eventually his efforts are in vain with Pendergast informing Carter who's still working on the generator that it's over and to give him power for the Asgard transporters before announcing that they're abandoning ship.
+
+Nedal insists that Kane is a Caledonian spy and demands to know who else is working with him. Daniel states that they're not spies and that perhaps his own people are leaking information because they don't agree with the government's position about the Ori. Nedal ignores Daniel, stating that if Kane doesn't tell him who is in the Caledonian spy network that he's working with, then the ship will be destroyed.
+
+Eventually, the Prometheus crew are evacuated to the surface of Caledonia while Nadal soon gives the order to destroy the ship which leaves Daniel and Kane horrified.
+
+The satellite strikes Prometheus again, hitting the very center of the ship, splitting it in half. While Pendergast closes his eyes in acceptance of his fate, the ship ultimately explodes, killing him.
+
+As this happens, Mitchell and Teal'c who are still in the X-302 can only watch in dismay as the ship is destroyed with Mitchell removing his mask and muttering, "Oh, Hell", obviously stunned at the sight with Teal'c taking off his own mask as well.
+
+In the bunker, Daniel can only watch in silent dismay and horror as a tech confirms to Nadal that the Prometheus has been destroyed.
+
+In Caledonia, with Mitchell and Teal'c meet up with Minister Chaska who tells them that they were monitoring the entire exchange and have recovered 76 people of the crew in Caledonian territory. Mitchell states that there were over 115 people aboard the ship and Chaska asks if they have a manifest that they can compare names to the people who were rescued. Mitchell tells her that he doesn't then asks where their people are. Chaska states that the transport with the rescued crew has just arrived. Carter walks in, much to the relief of Mitchell and Teal'c. After a quick reunion, the team begins to hatch a new plan to destroy Rand's satellite weapon.
+
+Meanwhile, Daniel continues to try and convince President Nadal to solve the issue peacefully.
+
+Back in Caledonia, Carter explains that the satellite has a weakness - its shield uses a lot of power which means it has to be activated from the Rand control bunker. When they hesitated to fire against it so they could try to get Daniel released, that's what allowed the Rand control bunker to activate its defensive features. If they had fired against the satellite right as they came out of hyperspace, they would have easily been able to destroy it. Carter comes up with a plan to detonate equipment from an F-302 over the Rand command bunker to release an electromagnetic pulse and disrupt the systems controlling the weapon. The plan is effective and while the systems are down, Mitchell and Teal'c move into position to destroy the satellite.
+
+Realizing what will happen, Nadal finally decides to make a deal with Caledonia, which was proposed to him by Daniel: He will give Caledonia the Stargate and any Caledonian that does not wish to believe in Origin would be allowed to leave the planet. Caledonia's Minister Chaska grudgingly accepts the terms and Mitchell and Teal'c don't destroy the satellite.
+
+When the control systems reactivate, Nadal goes back on his word and orders the space weapon to destroy the Caledonian capital building. However, Commander Goran doesn't agree and shoots Nadal, killing him. In turn, Goran is shot by Nadal's bodyguards. Jared steps in and convinces the Rand soldiers to accept Pernaux's order to stand down and deactivate the space weapon. When SG-1 leaves, both nations agree to try and solve their problems peacefully.
+
+A while later, Mitchell visits Daniel is his office after having personally delivered a letter to Pendergast's family about his death. Mitchell notes that it was thanks to Daniel and Pendergast's leadership that they survived, and Daniel realizes that Mitchell hasn't heard the news: shortly after SG-1 and the Prometheus crew returned to Earth, the SGC lost contact with Tegalus. To discover what happened, the Daedalus was diverted to Tegalus on its way back from Atlantis. The Daedalus discovered that the Caledonians were apparently not content to leave the planet and talks broke down, leading to a war between the two sides. Both the Rand Protectorate and the Caledonian Federation were decimated. All the Daedalus discovered was a planet full of rubble, with the Stargate presumably buried in the aftermath.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Earth
+- Tegalus
+
+### Races
+
+- Asgard
+- Jaffa
+- Ori
+
+### Technology
+
+- Iris
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Col. Lionel Pendergast (Barclay Hope)
+- Jared Kane (Matthew Bennett)
+- President Nadal (John Aylward)
+- Pernaux (Ernie Hudson)
+- Chaska (Desiree Zurowski)
+- Kevin Marks (Martin Christopher)
+- Lt. Womack (Chelah Horsdal)
+- Minister's Aide (Peter Shinkoda)
+- Rand Tech (Sage Brocklebank)
+- MSgt. Connor (Peter Kufluk)
+- Rand Protectorate Guard (Kris Keeler)
+- Rand Protectorate Guard (Brady Schlecker)
+- Rand Protectorate Guard (Mark Chin)
+- Caledonian radioman (Chris Robson)
+- Rand Protectorate Guard (Paul Cummings)
+
+### Quotes
+
+> **Mitchell:** You want the big chair?
+
+> **Carter:** Not me. I'll sit here.
+
+> **Mitchell:** Sam, he's in Washington.
+
+> **Carter:** Yeah.
+
+> (Mitchell moves towards the chair, then backs away)
+
+> **Mitchell:** Right...
+
+> **Jackson:** Kane, I—I have to ask... Leda?
+
+> **Kane:** Five months ago, while Rand was deciding whether to accept Origin or not, a disease swept through the country. Thousands became deathly ill. The Prior said those who believed and embraced the Ori would be cured. That's when people everywhere began accepting them as gods. We watched so many...barter away their beliefs in exchange for their lives. But Leda, she—she refused to accept it.
+
+### Trivia
+
+- This episode acts as a sequel to the Season 8 episode "Icon".
+- The capitals of both the Rand Protectorate and the Caledonian Federation were shot in a disused wing of , which also featured in "Desperate Measures".
+- The Prometheus is destroyed in this episode. It makes a brief return in the season ten episode "The Road Not Taken", which features it serving as Air Force One in an alternate reality.
+- According to Greek mythology, an was sent daily to gnaw on ' liver as a punishment for stealing fire from the gods for mankind. A Latin mythological handbook can be understood to give the eagle's name as .
+- It was after the events of this episode that SG-1 and all SG teams received subcutaneous locator beacons.
+- This episode was the first shown example of Ori weaponry which is not seen again until the Ori ships arrive.
+- Caledonian military personnel wear German Bundeswehr uniforms.
+- Kevin Marks has been promoted to Captain since his last appearance. He is somehow promoted again to Major between "Ethon" and his next appearance in "Off the Grid" shortly thereafter.
+- This episode marks the final appearance of Colonel Lionel Pendergast.
+- This episode was directed by Ken Girotti who previously directed the SG-1 Season 1 episode "Cold Lazarus" which first aired nine years earlier.
+- Beau Bridges (Major General Henry Landry) does not appear in this episode. This was to make up for his appearance in the Stargate: Atlantis Season 2 episode "The Intruder".
+- Desiree Zurowski (Chaska) previously played Parcy in the Stargate SG-1 episode "New Ground".
+
+### Study questions
+
+1. SG-1 travels to Tegalus in "Ethon". What do they find there, and why does the mission matter?
+2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
+3. The synopsis opens: "Jared Kane, of the Rand Protectorate, defies orders and travels through the Stargate to Earth." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E16: Off the Grid
+
+- Season 9, Episode 16
+- First aired 10 February 2006
+- Production code 916
+- Written by Alan McCullough
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.6
+
+### Summary
+
+The SGC learns that the organization of traders and mercenaries known as the Lucian Alliance is distributing a highly-addictive drug and SG-1 goes to investigate. But the situation becomes complicated when the planet's Stargate disappears, and SG-1 is held responsible.
+
+### Plot
+
+While investigating the nature of an addictive corn-like crop grown on an P6G-452, found by accident by SG-3, SG-1 gets into a firefight with members of the Lucian Alliance. After SG-1 retreats to the gate, Dr. Daniel Jackson tries to dial out only to witness the Stargate beamed away before he can finish.
+
+Having nowhere to retreat to, SG-1 is captured and Worrel, leader of the local Lucian Alliance faction, interrogates the team on the belief that they are responsible.
+
+Meanwhile, on Earth, Major General Henry Landry learns from the Tok'ra that someone has been stealing Stargates all over the galaxy. He suspects Ba'al but needs proof and turns to the imprisoned former follower of Ba'al, Nerus.
+
+At the same time, the newly commissioned Odyssey, with Colonel Paul Emerson commanding, receives a call from Landry who informs him of the development. Despite the Odyssey being on her shakedown mission, Emerson agrees to take on the mission and orders Major Kevin Marks to set a course for P6G-452.
+
+Nerus confirms Landry's suspicions and tells him that Ba'al is likely trying to establish a new empire with the gates. Following a sizable feast provided by Landry, Nerus admits to having developed a way to disable a Stargate's correlative update system, effectively rendering one undetectable to the network. Ba'al plans to establish a network of Stargates on the planets within his domain, isolating himself from the wider network.
+
+faces Ba'al]] Meanwhile, on P6G-452, Worrel is about to execute SG-1 when they are beamed aboard the Odyssey and filled in with the latest information on Ba'al's scheme. Nerus requests his freedom in exchange for the coordinates to Ba'al's location, but Landry is reluctant to accede. Knowing better than to trust a Goa'uld, Landry secretly feeds a subspace locator beacon to Nerus and then agrees to release him. When Nerus finally returns to Ba'al's ship, the beacon transmits his position to the Odyssey. When trying to use his technology with Ba'al's ship, a virus created by Dr. Bill Lee executes, disabling the ship's defenses and rendering it blind to the arriving Odyssey.
+
+SG-1 beams aboard Ba'al's ship, makes their way to the cargo hold where the stolen gates are being stored, and begins planting locator beacons on the gates so they can be detected by the Odyssey.
+
+Not everything goes smoothly as the Lucian Alliance has located Ba'al as well, and three Ha'taks begin firing on Ba'al's defenseless vessel. Ba'al quickly manages to restore his shields, preventing Odyssey from beaming out SG-1 and the final gate.
+
+With Jaffa closing in, SG-1 launch a final attack.
+
+Seconds later, Marks reports that Ba'al's ship has been destroyed.
+
+On the Lucian Alliance ship, Netan orders an attack on the Odyssey.
+
+Emerson orders the Odyssey to jump to hyperspace, stunned at the possibility that SG-1 may be dead.
+
+As such, the Odyssey jumps into hyperspace while back on the Lucian Alliance ship, Netan is furious, his chance at attacking the Odyssey having been denied.
+
+A while later, SG-1 returns to Earth revealing that Carter was able to successfully reprogram one of the DHDs, allowing them to escape.
+
+Carter suggests that they let the Odyssey know that they're OK with Daniel agreeing since the Odyssey probably still thinks that SG-1 was still on board Ba'al's ship when it exploded.
+
+Mitchell expresses hope that the Odyssey managed to get all the Stargates off Ba'al's ship before it was destroyed. Landry welcomes them home and tells them that it's been an eventful few days before announcing that they'll debrief in one hour.
+
+Mitchell remarks to his teammates that they've got the best jobs but Daniel and Carter don't share his joy with Carter stating that she's going to hit the shower while Daniel states he's going to find a doctor.
+
+Only Teal'c agrees with Mitchell, stating that they are indeed suitably employed.
+
+As SG-1 go their separate ways, Mitchell stares at his gun and remarks that it was a good day before he too heads off.
+
+### Characters
+
+- Ba'al
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Earth
+- P6G-452
+- Tegalus
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+- Tok'ra
+
+### Technology
+
+- Dial-Home Device (DHD)
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Albert Reynolds (Eric Breker)
+- Ba'al (Cliff Simon)
+- Col. Paul Emerson (Matthew Glave)
+- Netan (Eric Steinberg)
+- Nerus (Maury Chaykin)
+- Worrel (Vincent Corazza)
+- Kevin Marks (Martin Christopher)
+- Farmer (Peter New)
+- Vi'Tak (Michael Sunczyk)
+- SF Guard (Peter DeLuise)
+- Jaffa (Greg Zach)
+- Jaffa (Jason Calder)
+- Lucian Alliance Officer (Brett Wise)
+- Worrel's Bandit (Randy Thompson)
+- Worrel's man (Fraser Aitcheson)
+- Worrel's Scout (Sean Donaghy)
+- Worrel's Scout (Norm Hirschfeldt)
+- SF Guard (Rob Hayter)
+- Worrel's Bandit (Ken Jones)
+- Worrel's Scout (Les Asselstine)
+- Worrel's man (Sonny Dean)
+- Worrel's Scout (Laurence DeValera)
+- Worrel's Henchman (Ahmad Sharmrou)
+
+### Quotes
+
+> **Carter:** What did you say to them?
+
+> **Mitchell:** Look, obviously it didn't go so well.
+
+> **Mitchell:** Can we please just fall back to the Gate?
+
+> **Jackson:** (after the Stargate beams out) Guys we have a problem!
+
+> **Mitchell:** (unaware of what's happened) Yes, bad men are shooting at us! Just hurry up and open the damn... (turns around to see the Stargate gone) Gate.
+
+> **Jackson:** What the hell was that?
+
+> **Mitchell:** What was what?
+
+> **Carter:** We're supposed to stay under the radar.
+
+### Trivia
+
+- In a change from the usual weapons, SG-1 carries Heckler & Koch MP7 submachine guns instead of FN P90 Personal Defense Weapons. On Ba'al's Ha'tak, Lt. Colonel Cameron Mitchell uses a G36K. The latter appears in several other episodes throughout the Stargate franchise from this point on.
+- This episode marks the first appearance of the Odyssey. It is the second 304 to enter service. The first Deep Space Cruiser was the Daedalus, first seen in the Season 2 Stargate: Atlantis episode "The Siege, Part 3".
+- Kevin Marks has been promoted to Major since his last appearance in "Ethon". He has been promoted twice in the space of one year, from Lieutenant to Captain, then Major.
+- Major General Henry Landry refers to the events of "Ethon", CMSgt. Walter Harriman refers to those of "Endgame" and Nerus refers to those of "Reckoning, Part 1" and "Reckoning, Part 2".
+- The Jaffa in Ba'al's service bear not only his Jaffa mark but those of Apophis, Cronus, Imhotep, Montu and Heru'ur.
+- Following SG-1's return to Earth, Mitchell comments that "it was a good day." After the death of Colonel Lionel Pendergast and the destruction of the Prometheus in the previous episode "Ethon", he commented that it was a "rough day." He also commented that he was having a bad day in "Stronghold".
+- It's likely that some of the Stargates that the SGC confiscated from Ba'al were later used for the intergalactic gate bridge.
+- It also seems that a member of Worrel's men holding SG-1 captive is holding the same handgun used by Hannibal King in the 2004 movie .
+
+### Study questions
+
+1. SG-1 travels to P6G-452 in "Off the Grid". What do they find there, and why does the mission matter?
+2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end?
+3. The synopsis opens: "During a failed mission to learn about the new, extremely addictive Lucian Alliance crop called Kassa, the planet's Stargate is beamed away before SG-1 can escape." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E17: The Scourge
+
+- Season 9, Episode 17
+- First aired 17 February 2006
+- Production code 917
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Ken Girotti
+- Runtime 60 minutes
+- TVMaze rating 7.9
+
+### Summary
+
+While a group of foreign delegates are touring the Gamma Site, a swarm of alien bugs linked to the Ori escapes containment and adapt to become carnivorous.
+
+### Plot
+
+SG-1 prepare for a mission off-world, only for Major General Henry Landry to cancel the mission. Landry then reveals that their new assignment is to "babysit" a group of foreign diplomats of the International Oversight Advisory, which is currently funding most of the Stargate program.
+
+The team, together with the representatives Richard Woolsey (US), Shen Xiaoyi (China), Jean LaPierre (France) and Russel Chapman (United Kingdom), visits the "Gamma Site", one of Earth's off-world bases where scientists are currently, among other things, interested in an alien bug called R-75. It is supposed to originate from the Priors as a new form of threat to worlds where the plague has been defeated, feeding on plants to destroy them completely.
+
+However the scientists discover soon that after being deprived of food, the bugs now start to feed on meat as well and that causes them to multiply at an alarming rate. Meanwhile, the Chinese representative complains that her country hasn't been given any of the technology which Stargate Command acquired, although they also signed the Gate Alliance Treaty. Meanwhile, Dr. Myers is bitten by one of the bugs which makes him ill, soon after he is taken back to Earth. However, before they can enter the Stargate a swarm of new reproduced bugs leaves Myer's body reducing it to only his clothes, and swarm the stargate room. Therefore, the room is sealed and SG-1 and the diplomatic team are locked down and can't return to Earth.
+
+Following emergency routine, SG-1 and the diplomats are sent to the surface and try to make their way to a research station, at which point they are attacked by the bugs, who escaped the base and burrowed through the earth. Although one soldier is lost, the team retreats to a cave; the bugs are unable to burrow up from underneath, and the team is able to use gunfire to hold the entrance.
+
+Meanwhile, on Earth, the SGC is partially aware of the situation. Since they believe all people at the Gamma Site are dead, General Landry sends the Odyssey to the planet with instructions to destroy the bugs from orbit "As per Protocol CR-91."
+
+Back on the planet Dr. Daniel Jackson and Shen Xiaoyi again argue about China's position in the Stargate program while another soldier is killed by the bugs. Lt. Colonel Cameron Mitchell and Teal'c decide to try to get back to Gamma Site and get a F-302 fighter-interceptor fighter to retreat far off but find out that the base was destroyed by its self-destruct system. Retreating back to the cave their only hope now lies with the Odyssey. The only problem is that the beacons SG-1 have won't work with the atmosphere (which has a strong ionosphere interference) and thus the Odyssey most likely would proceed with emergency protocol and poison the whole planet to kill the bugs.
+
+Thus SG-1 try to reach the research facility where Carter would be able to send a signal to the Odyssey to pick them up. They reach the research station, but must hold off the bugs until the Odyssey can pick up the signal. This task is done by Mitchell, Daniel and Teal'c, while Lt. Colonel Samantha Carter prepares the signal. After a desperate holding action, the plan succeeds and the team and the diplomats are beamed up to the Odyssey just as they run out of ammunition and the bugs flood the base. Despite the disaster, the IOA deems that the incident was beyond anybody's control, and decides to continue funding the Stargate program. However, Landry informs SG-1 that two other planets were attacked by the bugs.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Earth
+- Gamma Site
+
+### Races
+
+- Goa'uld
+- Jaffa
+- Ori
+
+### Technology
+
+- Dial-Home Device (DHD)
+- Stargate
+
+### Story arcs
+
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Bill Lee (Bill Dow)
+- Richard Woolsey (Robert Picardo)
+- Shen Xiaoyi (Tamlyn Tomita)
+- Lapierre (Mark Oliver)
+- Dr. Myers (Tony Alcantar)
+- Chapman (Andy Maton)
+- Col. Pearson (John N. Prowse)
+- Dr. Pullman (Guy Fauchon)
+- SF (Sean Hall)
+- Walker (Jason McKinnon)
+- Airman Clark (James Chutter)
+- SF Guard (Colin Corrigan)
+- Gamma Site serviceman (Nickolas Baric)
+- Gamma Site serviceman (Barry Nerling)
+- Airman Black (Jason Hanmer)
+
+### Quotes
+
+> **Jackson:** Yes, we stopped them this time. But be damn sure they're already thinking up some other means of spreading fear and destruction throughout this galaxy.
+
+> **Mitchell:** Yeah, that's why we call them the bad guys.
+
+> **Mitchell:** Don't mean to gripe...
+
+> **Landry:** Permission to gripe granted.
+
+> **Mitchell:** We're assigned to baby sitting duty?!
+
+> **Shen:** (in Mandarin) How's your Mandarin?
+
+> **Jackson:** (in Mandarin) Not as good as your English.
+
+> **Shen:** (in Mandarin) It shows. (about Mitchell) You're bringing him along?
+
+### Trivia
+
+- The working title of this episode was "The Blight."
+- According to Shen Xiaoyi, Dr. Daniel Jackson has degrees in archaeology, anthropology, and .
+- Lt. Colonel Cameron Mitchell reveals that he can speak some Mandarin Chinese; in the DVD commentary writer Joseph Mallozzi explains that Mitchell can recognize Mandarin and learned a retort to react to a conversation about him in Mandarin.
+- According to Shen Xiaoyi, it has been three years since the signing of the Gate Alliance Treaty.
+- Although Major General Henry Landry comments that two more planets have been affected by the bugs at the end of the episode, they are never shown or mentioned again.
+- R-75 insects are not exclusively nocturnal, although they do prefer to be active in the dark. When they move about during the daytime, they burrow just below the surface -- and they can travel great distances that way. R-75 is initially herbivorous, but when deprived of food for an extended period their physiologies adapt to become strictly carnivorous. In their normal life cycle, the insects eat themselves to death -- they binge on plant life and die within a matter of hours. But when deprived of food, they can survive for many days.
+- Earth maintains a Gamma Site as well as a Beta Site. The Gamma Site base was built to resemble Stargate Command, and was home to a number of on-going experiments with alien plant and animal life -- perhaps deemed too dangerous to bring back to Earth for study at Area 51 because of what happened in "Zero Hour", such as the R-75 insects. The base has been destroyed.
+- With the bugs being carnivorous, it could be assumed that they would eat any natural fibers of the clothes. However, when the bugs consume the body of the soldier on the way to the outpost, everything was eaten, natural fibers (cotton), man made fibers (nylon) and metals (dog tags).
+- At the end of the episode, Mitchell says that he has chosen Starship Troopers for SG-1's movie night. The film's plot centers around an interstellar war between humans and an arachnid species known as "The Bugs". This may have been chosen due to their experience with the R-75.
+- Teal'c and Mitchell discuss the events of "Affinity".
+- R-75 is never seen or mentioned again after this episode despite the continuing danger that they posed at the end of the episode.
+
+### Study questions
+
+1. SG-1 travels to Gamma Site in "The Scourge". What do they find there, and why does the mission matter?
+2. This episode forms part of Escape from the Gamma Site. What leads into it, and what has changed by the end?
+3. The synopsis opens: "After SG-1 is forced into "babysitting duty" for International Oversight Advisory representatives at the Gamma Site, a swarm of bugs that the scientists at the Gamma Site are investigating somehow turn carnivorous before escaping captivity." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E18: Arthur's Mantle
+
+- Season 9, Episode 18
+- First aired 24 February 2006
+- Production code 918
+- Written by Alan McCullough
+- Directed by Peter DeLuise
+- Runtime 60 minutes
+- TVMaze rating 7.8
+
+### Summary
+
+Carter and Mitchell find themselves trapped on another plane, out of phase and invisible to everyone else. While Sam attempts to reverse the procedure, Mitchell goes after an assassin who is wiping out the Sodan.
+
+### Plot
+
+Lt. Colonel Samantha Carter has been trying for weeks to find a way to access an Ancient device found in Merlin's cave in "Avalon", so far without success. Just as Lt. Colonel Cameron Mitchell joins her to offer some breakfast, she manages to access the device, shifting them both into an alternate dimension. After their attempt to contact Dr. Daniel Jackson fails (they expected him to have the ability to see them, as he had experienced something very similar in a previous episode - "crystal Skull"), they wait for the base personnel to detect them. Meanwhile, the SGC learns that the Sodan homeworld has been attacked and, as Mitchell is missing, Teal'c takes SG-12 to find out what happened.
+
+On the base, Daniel finds out, by comparing security camera footage, that the device must be responsible for his colleagues' disappearance. At first Dr. Bill Lee believes they have been miniaturized, but that theory is quickly abandoned. Daniel is reminded of the device that shifted him years ago when he hears that this device emits lepton radiation as well. He goes to study the manuscripts from Merlin's cave and discovers that Mitchell and Carter have been shifted much as he was. However, the device exists in both dimensions, so they begin to communicate by pressing buttons on the device.
+
+Meanwhile, on the Sodan homeworld, Teal'c learns that Volnek (a Jaffa nearly mortally wounded by Mitchell in "Babylon") had been rendered ill and then driven mad by a Prior. Volnek went on to kill all villagers except for the chief, Haikon, who is badly wounded. He survives when a member of Teal'c's squad administers Tretonin to compensate for the murder of his symbiote (Volnek struck at the typical Jaffa weak spot when engaging the villagers). Haikon reveals that Volnek is using a Sodan cloak, and Teal'c decides to use one himself in order to find Volnek. He is unable to kill Volnek, who simply rises to his feet despite being repeatedly struck down by either staff blasts or Tau'ri weaponry.
+
+In the meantime, Major General Henry Landry sends SG-3 and SG-22 to support Teal'c's team when he does not report in; Mitchell, still invisible and intangible to the rest of the base, decides to tag along to help. Volnek, apparently retaining some measure of intelligence despite his madness, has disabled the Eye of the Gods to reach the Stargate from their lofty mountain village and has trapped Teal'c and SG-12 with him. Mitchell discovers that while Teal'c and Volnek are cloaked, Mitchell is visible and audible, yet intangible to them both. Mitchell and Teal'c cooperate to lure Volnek into an explosive trap, using A-M18A1 Claymore mines that will hopefully completely obliterate his body.
+
+On Earth at the same time, Daniel has been shifted to the same dimension by a mistake of Dr. Lee. They learn from the device's logs that Merlin used the device to hide his latest invention from his fellow Ascended Beings. Carter is shocked to learn that he willingly gave up Ascension, until she learns what he was hiding from the Others - a weapon capable of killing ascended beings. Daniel explains that Merlin perceived the threat posed by the Ori to the people of the Milky Way and anticipated the inaction of the Ancients. As far as Daniel can determine, Merlin completed the weapon. Carter and Daniel learn that the weapon is on another planet, and the log contains the Stargate address.
+
+Back in the regular dimension, Dr. Lee is further tinkering with the device and accidentally drains nearly all of its power. Daniel succeeds in restoring himself and Carter, just as they learn the coordinates where Merlin stored his prototype. Unfortunately, Mitchell, who is on the Sodan homeworld, suddenly becomes tangible. Mitchell loses sight of Volnek, just before Volnek starts throwing him around. Teal'c saves Mitchell, just in time, then gets Volnek to chase them both through the trap, which finally ends Volnek utterly. Thankfully, Mitchell managed to swipe the vital control crystal from Volnek's pocket before the mines detonated, so that the transport device could be repaired.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Walter Harriman
+
+### Planets
+
+- Camelot
+- Earth
+- P7X-377
+- P8T-474
+- P9G-844
+
+### Races
+
+- Ancients
+- Jaffa
+- Ori
+
+### Technology
+
+- Iris
+- Stargate
+
+### Story arcs
+
+- Daniel Jackson and Ascension
+- The Ori Arc
+
+### Guest cast
+
+- Sgt. Walter Harriman (Gary Jones)
+- Dr. Bill Lee (Bill Dow)
+- Albert Reynolds (Eric Breker)
+- Lord Haikon (Tony Todd)
+- Volnek (Jarvis W. George)
+- Major Hadden (Doug Wert)
+- Prior (Morris Chapdelaine)
+- Conway (Darren Giblin)
+- Technician (Andrew McNee)
+- SG-3 Member (Darren Hird)
+
+### Quotes
+
+> **Mitchell:** Out of phase? What does that mean?
+
+> **Carter:** It means we may have shifted to an alternate dimension.
+
+> **Mitchell:** And there are an infinite number of alternate dimensions.
+
+> **Carter:** No no no. That's alternate realities.
+
+> **Mitchell:** So when the other SG-1's showed up?
+
+> **Carter:** Completely different problem.
+
+> **Mitchell:** Roast Beef. The one time I can't eat, they serve roast beef, (shouting at the chef) do YOU know how many times I've requested roast beef!? This is torture.
+
+> **Carter:** It's only been a few hours.
+
+### Trivia
+
+- The symbols (at least those shown in close-up) on the keys of Arthur's Mantle do not appear to be simple letters in the Ancient language. The key used by the shifted team members for "yes" is used by Dr. Daniel Jackson as an "enter" key, indicating its role as a confirmation key; given Daniel's familiarity with the language and his reluctance to "push[...] random buttons", he likely selected the "yes" and "no" buttons for their meanings.
+- In M Theory, there are 9 spatial dimensions, not eleven as stated by Lt. Colonel Samantha Carter. The tenth and eleventh dimensions mentioned in M theory are time and an extra spatial dimension, added to theory to create an overview.
+- The Sodan, who were first seen in "Babylon", are nearly eradicated in this episode, except for Lord Haikon, who is the only survivor of the society.
+- Stargate Command learns that the Day of Reckoning the Priors speak of is likely to be soon.
+- The SGC learns about a weapon capable of destroying ascended beings, which might be used against the Ori or the Ancients.
+- Lt. Colonel Cameron Mitchell mentions that, having experienced alternate dimensions, and alternate realities, he needs only to have a time-travel adventure to score the SG-1 trifecta (something he would later do in Stargate: Continuum, at least the version of Mitchell we see throughout most of the movie – the Mitchell going forward at the end of the film has not time-traveled).
+- Jackson, Carter and Mitchell refer to the events of "Crystal Skull" while Teal'c refers to those of "Evolution, Part 1" and "Evolution, Part 2".
+- At least six months have passed since the events of "Avalon, Part 2".
+- Morris Chapdelaine (Prior) previously played Tenat in the Stargate SG-1 episodes "Prometheus Unbound" and "The Ties That Bind".
+
+### Study questions
+
+1. What is the central problem in "Arthur's Mantle", and which character's choice decides how it ends?
+2. What does "Arthur's Mantle" change for the team or the galaxy — what is different afterwards?
+3. Which moment in "Arthur's Mantle" best shows what this series is about, and why?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E19: Crusade
+
+- Season 9, Episode 19
+- First aired 3 March 2006
+- Production code 919
+- Written by Robert C. Cooper
+- Directed by Robert C. Cooper
+- Runtime 60 minutes
+- TVMaze rating 7.9
+
+### Summary
+
+Using an Ancient communication device, Vala contacts the SGC through Daniel and informs them of what's been happening in the Ori's galaxy.
+
+### Plot
+
+A very pregnant Vala Mal Doran makes contact with Stargate Command, using the Long-range communication device to speak through Dr. Daniel Jackson. She tells the surprised SG-1 what happened to her after the Battle of Kallana. She materialised on an Ori homeworld in their galaxy - how, she does not know - and awakened in the bed of the man who found her, who thought that she was a gift from the gods. She learned that the town where he lives is one of dozens building ships and providing troops for the Ori invasion fleet. To stay undercover, she decided to take a role as homemaker to the crippled Tomin, the man who found her. When she learned of her inexplicable pregnancy, she quickly married Tomin to make him think it was his. However Vala had no clue who the father really was since she'd had no relations with anyone. She later found out that the child is in fact "the will of the Ori."
+
+Meanwhile, on Earth, Colonel Chekov informs Major General Henry Landry that Russia has no interest in participating in the Stargate program, and plans to let their agreement with the United States of America expire. This means that Russia gets the Stargate back, as they had only loaned it to the USA. Russia apparently has the backup of China on this move.
+
+Back in the interrogation room, Vala tells the rest of SG-1 that she was suspected as an unbeliever and was chained in public for three days by Seevis, the local Administrator. Tomin rescued her without interference after this time. When she went by herself to see the ships built she was surprised by Seevis, who revealed himself to be the leader of the Anti-Ori underground movement. He planned to sabotage the ships to kill thousands of Ori followers. Among other pre-Ori artifacts, Seevis had acquired the Ancient communication device that Vala and Daniel had used the first time, which is how Vala was able to use it again.
+
+In the meantime, on Earth, Landry finds out that the Russians do not really want their gate back, but are merely using it as a bargaining chip. In exchange for the gate, the Americans are forced to give them the next Daedalus-class battlecruiser under production (the third in the series after the Daedalus and Odyssey).
+
+surrounded by Ori followers.]] Meanwhile, on the Ori homeworld, a Prior visits Tomin and informs him that the same ailment he was born with, and which he had recently healed him from, had also made it impossible for Tomin to father a child. When he asks if his wife has therefore deceived him, he is told by the Prior that the child is the will of the Ori and that he will be rewarded for going along with it. Upstairs Vala overhears that her pregnancy is indeed 'immaculate' as she suspected/feared, and that the Ori are responsible.
+
+When the day comes for the priors to bless the ships, Vala begs Tomin to stay with her instead of going to the ceremony, because she has "a bad feeling", but he refuses. Later, Seevis' sabotage plan fails and nothing happens, although Vala is not sure whether it was the priors or the Ori who stopped it. In either case, the Ori are aware of the planned sabotage, and send Tomin to kill Seevis. Tomin kills both him and Denya, and destroys the communication device, disrupting the communication between Vala and Daniel. She somehow manages to persuade Tomin that she was not part of the conspiracy, that Seevis had forced her into using the communication stones, and that she will accompany him on his crusade against the nonbelievers.
+
+On Earth, the SGC realize the communication has been severed and decide to do everything possible to find out where the Ori have built their second Supergate. SG-1 decides to search for Merlin's weapon which is able to kill ascended beings. With the Ori gone, their followers would no longer see them as gods, and the crusade would be unimportant.
+
+After hearing their argument, Landry eventually gives them the go-ahead, and SG-1 depart for their newest mission: find Merlin's weapon.
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+- Walter Harriman
+
+### Planets
+
+- Camelot
+- Celestis
+- Earth
+- Ver Isca
+
+### Races
+
+- Asgard
+- Jaffa
+- Ori
+- Tok'ra
+
+### Technology
+
+- Stargate
+
+### Story arcs
+
+- Daniel Jackson and Ascension
+- The Ori Arc
+
+### Guest cast
+
+- Vala Mal Doran (Claudia Black)
+- Col. Chekhov (Garry Chalk)
+- Tomin (Tim Guinee)
+- Shen Xiaoyi (Tamlyn Tomita)
+- Seevis (Michael Ironside)
+- Denya (Daniella Evangelista)
+- Sgt. Sylvester Siler (Dan Shea)
+- Prior (Doug Abrahams)
+- Halstrom (Alex Dafoe)
+- Sgt. Walter Harriman (Gary Jones)
+- SF Guard (Colin Corrigan)
+
+### Quotes
+
+> **Mitchell:** How is this possible? (Points at an effeminate Jackson who is actually Vala in his body)
+
+> **Carter:** Oh my god! It worked! I mean, you know, it's working. We didn't think we were ever going to make this work.
+
+> **Mitchell:** Make what work!?
+
+> **Carter:** Well, since you disintegrated the Alteran communication stones and the base terminal in the Kawoosh--
+
+> **Mitchell:** I'm sorry, the what?
+
+> **Carter:** The unstable vortex of a forming wormhole ... KAWOOSH!
+
+> **Mitchell:** Don't think I've ever heard you call it that before.
+
+> **Carter:** Really?
+
+### Trivia
+
+- All of Vala Mal Doran's voiceovers were filmed, so that the director could pick which parts would be voiceover and which parts would be shown.
+- According to the DVD audio commentary for this episode, the reason for the major thread in this storyline is that Claudia Black was pregnant at the time.
+- This episode reveals that there is a working Ori Supergate in the Milky Way galaxy.
+- The Daedalus-class battlecruisers are referred to as "304"s. Russia will get the next Daedalus-class battlecruiser, the Korolev.
+- In "Avalon, Part 2", Dr. Daniel Jackson says the inhabitants of the Ori galaxy probably speak Ancient, and that the communicator is translating. However, this episode shows Vala communicating freely with the locals of a village in the Ori galaxy, even though she does not understand any Ancient.
+- When Vala questions SG-1 if there were any virginal births (or at least fatherless conceptions) in their culture, Teal'c immediately mentions Darth Vader, a reference to the claim of Vader's mother that he was born with no father. This echoes Teal'c's fandom of the Star Wars movies from earlier episodes. ("Ascension") Lt. Colonel Cameron Mitchell points out that King Arthur was also born of a virgin. ( ). Lt. Colonel Samantha Carter seems bemused that this was Mitchell's first thought; perhaps because Mitchell, who has a Christian heritage, could well have thought of .
+- Vala refers to the events of "Avalon, Part 2", "Origin" and "Beachhead", Carter refers to those of "The Fourth Horseman, Part 1" and "The Fourth Horseman, Part 2" and Colonel Chekov refers to those of "Redemption, Part 2".
+- This is the first of eight episodes of Stargate SG-1, Stargate: Atlantis and Stargate Universe directed by writer and executive producer Robert C. Cooper. In addition, this episode also marks Cooper's directional debut.
+- Doug Abrahams (Prior) previously played Commander Hale in the Stargate SG-1 episodes "Shadow Play" and "Homecoming".
+
+### Study questions
+
+1. SG-1 travels to Celestis in "Crusade". What do they find there, and why does the mission matter?
+2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
+3. The synopsis opens: "Vala Mal Doran uses a Long-range communication device from the Alteran Home Galaxy to make contact with Earth through Dr." What causes this situation, and how is it resolved — or left open?
+
+### My notes
+
+Write your own summary, key moments and questions here.
+
+---
+
+## S09E20: Camelot
+
+- Season 9, Episode 20
+- First aired 10 March 2006
+- Production code 920
+- Written by Joseph Mallozzi & Paul Mullie
+- Directed by Martin Wood
+- Runtime 60 minutes
+- TVMaze rating 8.2
+
+### Summary
+
+The team learns of an ancient weapons system in the village of Camelot on an alien planet.
+
+### Plot
+
+arrives at Camelot in search of Merlin's weapon]] SG-1 has traveled to the planet Camelot, which is believed to be the hiding place of Merlin's weapon, despite not knowing precisely what it looks like or does. There, they find a village, complete with a Sword in the stone similar to the one found in the Avalon cave on Earth. Soon they are greeted by the village leader, Meurik, and welcomed to Camelot - the once and future home of Arthur and the Knights of the Round Table.
+
+After some inquiries, during which they learn that Merlin is not remembered fondly in the town, SG-1 discovers that Merlin built a library in Camelot, but that it is protected by a powerful curse: the Black Knight, which SG-1 assumes is a holographic guardian similar to the one located in the Avalon cave.
+
+Still persistent on finding the weapon, Dr. Daniel Jackson convinces the village historian, Antonius, to help them enter the library. Once inside, they spend some time going through the collected books without result. When Lt. Colonel Cameron Mitchell finds a secret passage, which leads to a chamber containing an Ancient control panel, Antonius decides to leave, saying they have tempted fate enough for one night. When he arrives in his home, he is attacked and killed by the black knight.
+
+The village leader, Meurik, discovers that the five of them had entered the library, and demands that SG-1 leave the village. Jackson realizes that Merlin designed this Black Knight to attack the village specifically to generate this type of reaction. If the Knight only killed those in Merlin's library, there would always be someone else willing to risk it. By having the Knight kill someone in the village, the entire town would try to prevent anyone entering the library.
+
+The team tries to convince the villagers that the Knight is just a security device, but is unexpectedly beamed aboard by the Odyssey which leaves all the villagers shocked.
+
+Once aboard the Odyssey, Colonel Paul Emerson tells them that the Free Jaffa Nation who were investigating some unusual energy readings have discovered a fully formed Supergate at P3Y-229 with Carter theorizing that the planet was probably destroyed when the Supergate was first created which also explains why Stargate Command who have been trying to dial the planet haven't been able to get a lock.
+
+Emerson also explains that his orders were to pick up SG-1 and to proceed directly to the Supergate. Unfortunately, the Daedalus is still in the Pegasus Galaxy, presumably assisting the Atlantis expedition, but Russia's new Daedalus-class vessel, the Korolev will be joining them in the battle despite the fact that it's being rushed into service. Emerson states that they're to meet up with as many Jaffa and Tok'ra ships as they can muster with the orders being to destroy the Supergate at all costs.
+
+Nonetheless, Daniel and Mitchell return to Camelot, in the hopes of finding a way to defeat the Black Knight (Merlin's Curse) and find the weapon before being picked up by the Korolev.
+
+Since the villagers remain unhappy with SG-1, the Odyssey beams them directly into Merlin's library, where Daniel searches for the means to deactivate the knight hologram. His first attempts are unsuccessful, and the knight again appears in the village. Mitchell attempts to fight it, but does not fare well - even after a local girl, Valencia, manages to draw the sword from the stone and gives it to him. Eventually, though Daniel does manage to make a room full of treasure appear, along with a hologram of Merlin, he shoots the device's control crystal in order to stop the knight.
+
+Supergate]] A large Jaffa fleet has already assembled at the Supergate by the time the Odyssey arrives; Teal'c immediately transfers to the nearest Jaffa vessel, saying only that he intends to enlist "some much-needed allies." Soon afterward, an Asgard ship drops out of hyperspace, delivering Kvasir to the Odyssey. There, he and Lt. Colonel Samantha Carter search to find a way to activate the Supergate, and prevent the Ori from dialing in.
+
+Meanwhile, Teal'c flies an unmarked Tel'tak into Lucian Alliance territory, where he is captured and brought before Netan. Teal'c implores Netan for assistance, but Netan would rather have Teal'c killed. However, after Teal'c overpowers his guards, takes one of their weapons and makes a point of not killing Netan, the Lucian Alliance leader reconsiders his request.
+
+In Camelot, Daniel and Mitchell search through the treasure for a stone pendant that Daniel believes to be Merlin's weapon, eventually being greeted by the villagers. Meurik identifies the pendant they seek as the Sangraal - the Holy Grail, in search of which Arthur departed the world long ago. He says there is no need to worry, however: since Valencia's pulling the sword from the stone, in his view, is a sign that Arthur will soon return. Daniel attempts to convince the villagers that nothing supernatural is at work here, but he and Mitchell are then beamed up by the Korolev in the midst of Daniel's argument.
+
+Despite the failure to find the weapon, Carter convinces Emerson that dialing out from the Supergate is still worthwhile, as it would at least prevent the Ori from sending any ships through. Therefore, she undertakes a spacewalk to replace the Supergate's dialing crystal with one she and Kvasir have modified.
+
+Unfortunately, before the new crystal can be put into effect, the Supergate activates with a massive wormhole emerging which ultimately causes Sam's magnetic lock to disappear and leaves her drifting into space.
+
+As the Supergate comes online, signalling that the Ori are ready, Sam can only mutter "Oh my God", obviously horrified and in disbelief at what's going on.
+
+The Korolev then drops out of hyperspace and arrives at the site with Mitchell and Daniel on board. Colonel Emerson advises the Korolev to prepare for battle with the Korolev bracing itself as Mitchell grimly states that the Ori are coming.
+
+As that happens, four Ori warships arrive through the Stargate, facing off against the allied forces.
+
+A brief stand-off quickly descends into battle. Despite the allied forces's best efforts, the four Ori ships prove themselves to be far superior.
+
+Even Teal'c's last-minute arrival with three Lucian Alliance vessels proves to be of little help: the four Ori ships quickly overwhelm the allied forces, destroying the Korelev and several other ships. Carter, still trapped in space near the Supergate, can only watch in despair as the carnage continues.
+
+Eventually, with their victory clear, the four Ori warships head off, leaving behind a trail of destruction and damage.
+
+Meanwhile, on board one of the Ori warships, Vala Mal Doran is similarly helpless as she witnesses the battle through a large observation window and contemplates her soon-to-be-born child, before realizing seconds later - to her horror - that her labor has started …
+
+### Characters
+
+- Cameron Mitchell
+- Daniel Jackson
+- Samantha Carter
+- Teal'c
+- Vala Mal Doran
+
+### Planets
+
+- Camelot
+- Castiana
+- Earth
+- P3Y-229
+- Sahal
+- Vagonbrei
+
+### Races
+
+- Asgard
+- Jaffa
+- Ori
+- Tok'ra
+
+### Story arcs
+
+- The Free Jaffa Nation
+- The Ori Arc
+
+### Guest cast
+
+- Vala Mal Doran (Claudia Black)
+- Col. Chekhov (Garry Chalk)
+- Col. Paul Emerson (Matthew Glave)
+- Merlin (Matthew Walker)
+- Netan (Eric Steinberg)
+- Meurik (John Noble)
+- Valencia (Katharine Isabelle)
+- Antonius (David Thomson)
+- Kevin Marks (Martin Christopher)
+- Cha'ra (Noah Dalton Danby)
+- Kvasir (Trevor Devall)
+- Korolev Pilot (Oleg Palme)
+- Ramus (Connor Crash Dunn)
+- Lucian Alliance Officer (Bruno Verdoni)
+- Meurik's wife (Nandy Martin)
+- Lucian guard (John Sampson)
+- Camelot pedestrian (Raoul Ganeev)
+- Camelot Villager (Rob Hayter)
+- Black Knight (Nicholas Harrison)
+- Captain Gerald E. Jennings (Bruce Woloshyn)
+
+### Quotes
+
+> **Jackson:** This is interesting. This is a reference to Merlin's prophetic abilities. There's a similar myth on Earth &mdash; Merlin could see the future because he actually aged backwards in time. It's not meant to be taken literally, but we have seen that a lot of legends in folklore have a strong basis in fact: Avalon, Atlantis...
+
+> **Jackson:** ...I guess there's a few exceptions.
+
+> (Out of frustration, Jackson has shot and damaged the control panel's crystals to deactivate the black knight hologram.)
+
+> **Mitchell:** So all you had to do was shoot the control crystals?
+
+> **Jackson:** Pretty much.
+
+> **Mitchell:** Sounds like one of my plans...
+
+> **Carter:** We've managed to locate the dialing control crystals on one particular section of the gate. Now Kvasir's already programmed a replacement crystal, so it's just a matter of somebody getting out there and installing it.
+
+> **Emerson:** And I suppose you'd like to volunteer.
+
+### Trivia
+
+- This is the first Stargate SG-1 season finale since "Revelations" that was not intended to be the SG-1 series finale, and the first one since "Exodus" that was a cliffhanger (though it does not have the traditional "To Be Continued" title card at the end).
+- The title harks back to the Season Nine premiere "Avalon, Part 1", which deals with another Arthurian myth.
+- This episode was written without the knowledge that Stargate SG-1 would be picked up for a tenth season, meaning that this could very well have been the series finale, ending the show on a cliffhanger.
+- The battle at the end of this episode is generally referred to as the "Battle of P3Y-229", after the planet that used to be where the Supergate is located.
+- The Russians have launched their new 304 battlecruiser (as promised in "Crusade"), christening it the Korolev. It is the third 304 to enter service. The other two Deep Space Cruisers are the Daedalus, first seen in the Season 2 Stargate: Atlantis episode "The Siege, Part 3," and the Odyssey, first seen in the Season 9 episode "Off the Grid." The ship is commanded by Colonel Chekov himself. The Korolev was "rushed into service" and subsequently destroyed on its first mission.
+- The Asgard believe that Merlin's anti-ascended weapon is an energy transfer device similar to a Zero Point Module, but instead of drawing energy from sub-space it transfers energy into the plane of existence where ascended beings live. If they are right, the weapon only needs to be activated and sent to the Ori galaxy—and it will eliminate the Ori.
+- Camelot as "the once and future home" of Arthur is a reference to the T. H. White novel about King Arthur .
+- This is the first Stargate SG-1 season finale not to feature former SG-1 regular Richard Dean Anderson (Major General Jack O'Neill).
+- Lt. Colonel Cameron Mitchell refers to the events of "Avalon, Part 2" and "Babylon" while Dr. Daniel Jackson refers to those of "Window of Opportunity", "Reckoning, Part 1" and "Reckoning, Part 2".
+- The machine used in Merlin's Library is very similar to the Ancient Time-Machine seen in "Window of Opportunity".
+- John Noble (Meurik) is best known as Denethor in Lord of the Rings: The Return of the King and the extended version of The Two Towers. He is also well known as Dr. Walter Bishop of Fringe.
+- 2005 "Get in the Gate" sweepstakes winner, Nancy Martin appears in this episode as Meurik's wife. Nancy also played a Taranian in the Stargate: Atlantis episode "Inferno" that aired the week before on the Sci Fi Channel.
+- This is the last episode of Stargate SG-1 to have Claudia Black (Vala Mal Doran) credited as a Guest Star.
+- Beau Bridges (Major General Henry Landry) does not appear in this episode. This was to make up for his appearance in the Stargate: Atlantis episode "Critical Mass".
+- Nicholas Harrison (Black Knight) previously played Red Guard in the Stargate SG-1 episode "The Serpent's Venom" and Knight in the episode "Avalon, Part 2".
+
+### Study questions
+
+1. What is the central problem in "Camelot", and which character's choice decides how it ends?
+2. What does "Camelot" change for the team or the galaxy — what is different afterwards?
+3. Which moment in "Camelot" best shows what this series is about, and why?
+
+### My notes
+
+Write your own summary, key moments and questions here.
