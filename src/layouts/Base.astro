@@ -1,8 +1,15 @@
 ---
 interface Props {
   title: string;
+  description?: string;
+  image?: string;
+  jsonLd?: object | null;
+  progressBar?: boolean;
 }
-const { title } = Astro.props;
+const { title, description, image, jsonLd, progressBar } = Astro.props;
+const fullTitle = `${title} · The Stargate SG-1 Companion`;
+const desc = description || 'A free episode by episode study companion for Stargate SG-1: plots, characters, planets, quotes, study questions and downloadable Markdown study sheets for all 213 episodes.';
+const ogImage = image || '';
 ---
 
 <!doctype html>
@@ -10,71 +17,282 @@ const { title } = Astro.props;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title} · The Stargate SG-1 Companion</title>
-    <style>
+    <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="The Stargate SG-1 Companion" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={desc} />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={desc} />
+    {ogImage && <meta name="twitter:image" content={ogImage} />}
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    <style is:global>
+      :root {
+        --horizon: #0b5fa5;
+        --horizon-dark: #083f6e;
+        --teal: #0e7c7b;
+        --gold: #e8a33d;
+        --ink: #16222e;
+        --muted: #54626e;
+        --paper: #ffffff;
+        --mist: #eef4f8;
+        --mist-2: #e2ecf3;
+        --line: #cfdce5;
+        --radius: 14px;
+        --shadow: 0 2px 10px rgba(11, 95, 165, 0.10);
+        --font-ui: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        --font-read: Georgia, 'Times New Roman', serif;
+      }
+      html { scroll-behavior: smooth; }
+      html.large-text { font-size: 119%; }
       body {
-        background: #ffffff;
-        color: #1a1a1a;
-        font-family: Georgia, 'Times New Roman', serif;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--font-ui);
         margin: 0;
-        line-height: 1.55;
+        line-height: 1.6;
+        font-size: 1rem;
+      }
+      a { color: var(--horizon); }
+      a:hover { color: var(--horizon-dark); text-decoration-thickness: 2px; }
+      :focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 2px;
+        border-radius: 4px;
+      }
+      .skip-link {
+        position: absolute; left: -999px; top: 0; background: var(--ink);
+        color: #fff; padding: 0.6rem 1rem; z-index: 200;
+      }
+      .skip-link:focus { left: 0.5rem; top: 0.5rem; color: #fff; }
+      #readbar {
+        position: fixed; top: 0; left: 0; height: 4px; width: 0%;
+        background: linear-gradient(90deg, var(--teal), var(--horizon), var(--gold));
+        z-index: 120;
       }
       header.site {
-        border-bottom: 2px solid #1a1a1a;
-        padding: 1rem 1.25rem;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 1rem;
-        align-items: baseline;
+        position: sticky; top: 0; z-index: 100;
+        background: rgba(255,255,255,0.97);
+        border-bottom: 3px solid var(--horizon);
+        box-shadow: 0 1px 6px rgba(11,95,165,0.08);
       }
-      header.site .brand {
-        font-weight: bold;
-        font-size: 1.25rem;
-        color: #1a1a1a;
-        text-decoration: none;
+      .header-in {
+        max-width: 72rem; margin: 0 auto; padding: 0.55rem 1rem;
+        display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center;
       }
-      header.site nav a {
-        margin-right: 1rem;
-        color: #1a1a1a;
+      .brand {
+        display: flex; align-items: center; gap: 0.55rem;
+        font-weight: 800; font-size: 1.12rem; color: var(--ink); text-decoration: none;
+        letter-spacing: 0.01em;
       }
-      main {
-        max-width: 52rem;
-        margin: 0 auto;
-        padding: 1.5rem 1.25rem 3rem;
+      .brand svg { flex: none; }
+      .brand small { display: block; font-weight: 600; font-size: 0.68rem; color: var(--teal); text-transform: uppercase; letter-spacing: 0.14em; }
+      header.site nav { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; }
+      header.site nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem; padding: 0.25rem 0.1rem; }
+      header.site nav a:hover { color: var(--horizon); text-decoration: underline; }
+      .header-tools { margin-left: auto; display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+      .tool-btn {
+        font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer;
+        background: var(--mist); color: var(--ink);
+        border: 1.5px solid var(--line); border-radius: 999px; padding: 0.32rem 0.8rem;
       }
-      a { color: #0b5394; }
-      .meta { color: #555; font-size: 0.95rem; }
-      .chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+      .tool-btn:hover { background: var(--mist-2); }
+      .tool-btn[aria-pressed="true"] { background: var(--horizon); color: #fff; border-color: var(--horizon); }
+      .search-wrap { position: relative; }
+      .search-wrap input {
+        font: inherit; font-size: 0.92rem; padding: 0.38rem 0.8rem;
+        border: 1.5px solid var(--line); border-radius: 999px; width: 11.5rem;
+        background: #fff; color: var(--ink);
+      }
+      .search-results {
+        position: absolute; right: 0; top: calc(100% + 6px); width: 19rem; max-width: 86vw;
+        background: #fff; border: 1.5px solid var(--line); border-radius: var(--radius);
+        box-shadow: var(--shadow); max-height: 21rem; overflow: auto; z-index: 130;
+      }
+      .search-results a {
+        display: flex; justify-content: space-between; gap: 0.6rem;
+        padding: 0.5rem 0.8rem; color: var(--ink); text-decoration: none; font-size: 0.92rem;
+      }
+      .search-results a:hover, .search-results a.active { background: var(--mist); }
+      .search-results .k { color: var(--teal); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; white-space: nowrap; }
+      .search-results .none { padding: 0.6rem 0.8rem; color: var(--muted); font-size: 0.9rem; }
+      main { max-width: 72rem; margin: 0 auto; padding: 1.4rem 1rem 3rem; }
+      .meta { color: var(--muted); font-size: 0.92rem; }
+      .btn {
+        display: inline-block; font-weight: 700; text-decoration: none; cursor: pointer;
+        border-radius: 999px; padding: 0.55rem 1.15rem; font-size: 0.95rem;
+        border: 2px solid var(--horizon); color: var(--horizon); background: #fff;
+      }
+      .btn:hover { background: var(--mist); color: var(--horizon-dark); }
+      .btn-primary { background: var(--horizon); color: #fff; }
+      .btn-primary:hover { background: var(--horizon-dark); color: #fff; }
+      .btn-gold { background: var(--gold); border-color: var(--gold); color: #231a06; }
+      .btn-gold:hover { background: #d18f24; color: #231a06; }
+      .chips { list-style: none; padding: 0; margin: 0.3rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
       .chips li {
-        border: 1px solid #bbb;
-        border-radius: 999px;
-        padding: 0.1rem 0.6rem;
-        font-size: 0.9rem;
+        border: 1.5px solid var(--line); background: #fff; border-radius: 999px;
+        padding: 0.12rem 0.65rem; font-size: 0.88rem;
       }
-      .prevnext {
-        display: flex;
-        justify-content: space-between;
-        gap: 1rem;
-        border-top: 1px solid #ddd;
-        margin-top: 2.5rem;
-        padding-top: 1rem;
+      .chips li:hover { border-color: var(--horizon); background: var(--mist); }
+      .chips a { text-decoration: none; }
+      img.still { max-width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: var(--shadow); }
+      figure.still-fig { margin: 0; }
+      figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 0.35rem; }
+      table { border-collapse: collapse; width: 100%; }
+      th, td { border: 1px solid var(--line); padding: 0.45rem 0.6rem; text-align: left; }
+      th { background: var(--mist); }
+      footer.site {
+        border-top: 3px solid var(--teal); background: var(--mist);
+        margin-top: 2rem; padding: 1.6rem 1rem 2.2rem;
       }
-      img.still { max-width: 100%; height: auto; border: 1px solid #ddd; }
+      .footer-in { max-width: 72rem; margin: 0 auto; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+      footer.site h3 { margin: 0 0 0.4rem; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--horizon-dark); }
+      footer.site p, footer.site li { font-size: 0.9rem; color: var(--muted); }
+      footer.site ul { list-style: none; padding: 0; margin: 0; }
+      #to-top {
+        position: fixed; right: 1rem; bottom: 1rem; z-index: 110; display: none;
+        font: inherit; font-weight: 700; cursor: pointer;
+        background: var(--ink); color: #fff; border: none; border-radius: 999px;
+        padding: 0.55rem 1rem; box-shadow: var(--shadow);
+      }
+      #to-top.show { display: block; }
+      @media (max-width: 640px) {
+        .search-wrap input { width: 9rem; }
+        main { padding-top: 1rem; }
+      }
     </style>
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    {progressBar && <div id="readbar" aria-hidden="true"></div>}
     <header class="site">
-      <a class="brand" href="/">The Stargate SG-1 Companion</a>
-      <nav>
-        <a href="/episodes/">Episodes</a>
-        <a href="/downloads/">Downloads</a>
-        <a href="/library/">Library</a>
-        <a href="/study-room/">Study Room</a>
-        <a href="/timeline/">Timeline</a>
-      </nav>
+      <div class="header-in">
+        <a class="brand" href="/" aria-label="The Stargate SG-1 Companion, home">
+          <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="29" fill="none" stroke="#0b5fa5" stroke-width="5"/>
+            <circle cx="32" cy="32" r="21" fill="none" stroke="#0e7c7b" stroke-width="2"/>
+            <path d="M32 10 L44 30 L36 30 L36 24 L28 24 L28 30 L20 30 Z" fill="#e8a33d"/>
+            <circle cx="32" cy="42" r="5" fill="#0b5fa5"/>
+          </svg>
+          <span>The Stargate SG-1 Companion<small>Study every episode, one by one</small></span>
+        </a>
+        <nav aria-label="Main">
+          <a href="/episodes/">Episodes</a>
+          <a href="/start-here/">Start Here</a>
+          <a href="/library/">Library</a>
+          <a href="/downloads/">Downloads</a>
+          <a href="/study-room/">Study Room</a>
+          <a href="/timeline/">Timeline</a>
+        </nav>
+        <div class="header-tools">
+          <div class="search-wrap">
+            <input id="site-search" type="search" placeholder="Search episodes, people, planets" aria-label="Search the Companion" autocomplete="off" />
+            <div id="search-results" class="search-results" hidden></div>
+          </div>
+          <button class="tool-btn" id="large-text-btn" type="button" aria-pressed="false">Large text</button>
+        </div>
+      </div>
     </header>
-    <main>
+    <main id="main">
       <slot />
     </main>
+    <footer class="site">
+      <div class="footer-in">
+        <div>
+          <h3>The Companion</h3>
+          <p>A personal study companion for Stargate SG-1. All 213 episodes, in order, with free Markdown study sheets to take into your own notes app.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="/episodes/">All episodes</a></li>
+            <li><a href="/start-here/">New to SG-1? Start here</a></li>
+            <li><a href="/library/">Library</a></li>
+            <li><a href="/downloads/">Downloads</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Sources</h3>
+          <ul>
+            <li>Episode facts and stills: <a href="https://www.tvmaze.com/shows/200/stargate-sg1">TVMaze</a></li>
+            <li>Plots, quotes and trivia: <a href="https://stargate.fandom.com/wiki/Stargate_SG-1">Stargate Wiki</a></li>
+            <li>Study questions are written for this site. Summaries in the downloads are for personal study.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>How it is built</h3>
+          <p>Free and open: Astro on GitHub and Vercel. Code and data live in the public repo, phillipalcock/stargate-sg1-companion.</p>
+        </div>
+      </div>
+    </footer>
+    <button id="to-top" type="button">Back to top</button>
+    <script>
+      // Large text toggle (persisted)
+      const ltBtn = document.getElementById('large-text-btn');
+      const applyLt = () => {
+        const on = localStorage.getItem('sg1-large-text') === '1';
+        document.documentElement.classList.toggle('large-text', on);
+        if (ltBtn) ltBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      };
+      applyLt();
+      if (ltBtn) ltBtn.addEventListener('click', () => {
+        const on = localStorage.getItem('sg1-large-text') === '1';
+        localStorage.setItem('sg1-large-text', on ? '0' : '1');
+        applyLt();
+      });
+      // Back to top + reading progress
+      const toTop = document.getElementById('to-top');
+      const readbar = document.getElementById('readbar');
+      const onScroll = () => {
+        const y = window.scrollY;
+        if (toTop) toTop.classList.toggle('show', y > 700);
+        if (readbar) {
+          const h = document.documentElement.scrollHeight - window.innerHeight;
+          readbar.style.width = (h > 0 ? Math.min(100, (y / h) * 100) : 0) + '%';
+        }
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+      if (toTop) toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+      // Header search over /search-index.json
+      const input = document.getElementById('site-search');
+      const box = document.getElementById('search-results');
+      let indexData = null;
+      async function loadIndex() {
+        if (indexData) return indexData;
+        try {
+          const r = await fetch('/search-index.json');
+          indexData = await r.json();
+        } catch { indexData = []; }
+        return indexData;
+      }
+      function closeBox() { if (box) { box.hidden = true; box.innerHTML = ''; } }
+      if (input && box) {
+        input.addEventListener('input', async () => {
+          const q = input.value.trim().toLowerCase();
+          if (q.length < 2) { closeBox(); return; }
+          const data = await loadIndex();
+          const hits = data.filter((d) => d.t.toLowerCase().includes(q)).slice(0, 9);
+          box.innerHTML = hits.length
+            ? hits.map((h) => `<a href="${h.u}"><span>${h.t}</span><span class="k">${h.k}</span></a>`).join('')
+            : '<div class="none">No matches. Try a name, a planet, or an episode code like S04E06.</div>';
+          box.hidden = false;
+        });
+        input.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            const first = box.querySelector('a');
+            if (first) window.location.href = first.getAttribute('href');
+          }
+          if (e.key === 'Escape') closeBox();
+        });
+        document.addEventListener('click', (e) => {
+          if (!box.contains(e.target) && e.target !== input) closeBox();
+        });
+      }
+    </script>
   </body>
 </html>
