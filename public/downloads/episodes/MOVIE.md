@@ -141,6 +141,8 @@ Jackson has a run-in with a local beast of burden called a mastadge and is dragg
 
 The people take the team to their walled city, Nagada, which protects them from a coming sandstorm. There Jackson (James Spader) is unknowingly married to Sha'uri (Mili Avital), the daughter of the people's leader, Kasuf, while O'Neil (Kurt Russell) befriends Kasuf's (Erick Avari) son Skaara (Alexis Cruz).
 
+> **This comes back** [~59:42, estimate] This comes back: watch Colonel Jack O'Neill (Richard Dean Anderson) return to Abydos and reunite with Dr. Daniel Jackson (Michael Shanks) in Children of the Gods (S01E01). (S01E01: Children of the Gods)
+
 In the middle of the night an alien spacecraft lands on the pyramid behind the temple, and armoured guards round up Ferretti (French Stewart) and the rest of the team left at the temple. Meanwhile Sha'uri leads Jackson to a room filled with writings, where he discovers the truth: the people of Abydos are ruled by an alien being posing as the god Ra, who has achieved immortal life inside a human body and forces the Abydonians to mine naquadah for his technology.
 
 Kawalsky finds another cartouche with the return coordinates in the same room, but the seventh symbol has worn off and is indecipherable. Heading back to the temple, O'Neil and Jackson are captured and brought before Ra. Ra shows them the bomb O'Neil planted, and in the struggle Jackson is killed.
@@ -156,6 +158,10 @@ At the public execution, Skaara (Alexis Cruz) reveals that he and the other Abyd
 The youngsters and the team advance on the temple, but Jackson, O'Neil (Kurt Russell) and Sha'uri (Mili Avital) are trapped inside while the others outside are assaulted by two Death Gliders. O'Neil sets the bomb for seven minutes. When Sha'uri is killed by a guard, Jackson uses the transportation rings to go aboard Ra's ship and brings her back to life with the sarcophagus.
 
 Kasuf (Erick Avari) leads the rest of the Abydonians down on Ra's forces, and Ra, realising his people are rebelling, lifts his ship off. O'Neil attempts to disarm the bomb but discovers it has been rigged. In desperation, he and Jackson send the indisarmable bomb aboard Ra's ship with the transportation rings. The bomb goes off, killing Ra and destroying his ship.
+
+> **This comes back** [~107:45, estimate] This comes back: watch what Dr. Daniel Jackson (Michael Shanks) finds in an alternate version of this first Abydos mission in There But for the Grace of God (S01E19). (S01E19: There But for the Grace of God)
+
+> **This comes back** [~107:45, estimate] This comes back: watch an alternate Dr. Samantha Carter (Amanda Tapping) in a version of events where she, not Jackson, solved the Stargate in Point of View (S03E06). (S03E06: Point of View)
 
 O'Neil and his surviving men, Kawalsky and Ferretti (French Stewart), return to Earth, but Jackson chooses to stay behind on Abydos with Sha'uri. Before O'Neil leaves, Jackson hands him Catherine's (Viveca Lindfors) amulet and asks him to tell her it brought him luck.
 
@@ -230,6 +236,65 @@ O'Neil and his surviving men, Kawalsky and Ferretti (French Stewart), return to 
 ## Goa'uld in this film
 
 The alien speech in the 1994 film is Ancient Egyptian, not Goa'uld: the film predates the Goa'uld language, which was created for the series. Egyptologist Stuart Tyson Smith was credited with ensuring the hieroglyphs and spoken Ancient Egyptian in the film were accurate (Wikipedia). Daniel translates the Egyptian in the film itself. No Goa'uld lines are recorded for the film.
+
+## References and allusions
+
+- **Reference** (Devlin and Emmerich's combined concepts) Dean Devlin described his original unnamed film idea as Lawrence of Arabia on another planet, and the two concepts were combined into Stargate. Points at **Lawrence of Arabia** by David Lean (director) (1962) (homage).
+  A British epic about T. E. Lawrence and his role in the Arab Revolt, noted for its desert landscapes and a lone outsider among desert peoples.
+  Source: Stargate Wiki episode page, Production notes
+
+- **This comes back** [~59:42, estimate] This comes back: watch Colonel Jack O'Neill (Richard Dean Anderson) return to Abydos and reunite with Dr. Daniel Jackson (Michael Shanks) in Children of the Gods (S01E01). (S01E01: Children of the Gods)
+  Source: Stargate Wiki episode page, Trivia, and Children of the Gods synopsis
+
+- **This comes back** [~107:45, estimate] This comes back: watch what Dr. Daniel Jackson (Michael Shanks) finds in an alternate version of this first Abydos mission in There But for the Grace of God (S01E19). (S01E19: There But for the Grace of God)
+  Source: Stargate Wiki episode page, Trivia
+
+- **This comes back** [~107:45, estimate] This comes back: watch an alternate Dr. Samantha Carter (Amanda Tapping) in a version of events where she, not Jackson, solved the Stargate in Point of View (S03E06). (S03E06: Point of View)
+  Source: Stargate Wiki episode page, Trivia
+
+- **This comes back** (The film base, Creek Mountain) This comes back: the film's Creek Mountain base becomes Cheyenne Mountain when the story continues in Children of the Gods (S01E01). (S01E01: Children of the Gods)
+  Source: Stargate Wiki episode page, Trivia
+
+## Production and details
+
+**Broadcast**
+
+- The film won the Saturn Award for Best Science Fiction Film and the BMI Film Music Award for David Arnold, plus a Golden Screen and two Universe Reader's Choice Awards.
+  Source: Stargate Wiki episode page, Awards
+
+**Commentary**
+
+- Dean Devlin states on the Stargate Ultimate Edition audio commentary that the Stargate prop had to be repainted a few times, because painted black it looked like a giant tire.
+  Source: Stargate Wiki episode page, Production notes
+
+**Home media**
+
+- The wiki plot account describes the theatrical cut, and notes scenes added for the Ultimate Edition DVD.
+  Source: Stargate Wiki episode page, Plot note
+
+**Goofs and errors**
+
+- When the team enters the gate on Earth, the blast doors are closed over the control room in gate room shots but open in control room cutaways.
+  Source: Stargate Wiki episode page, Goofs
+- Charles Kawalsky (John Diehl) wears Lieutenant Colonel rank insignia but is referred to as Lieutenant throughout the film.
+  Source: Stargate Wiki episode page, Goofs
+- Louis Ferretti (French Stewart) is listed as a Lieutenant in the credits but wears the stripes of a Technical Sergeant, clearest just before the sarcophagus opens.
+  Source: Stargate Wiki episode page, Goofs
+- Freeman, Brown, Reilly and Porro are listed as lieutenants in the credits, but their uniform markings show lower enlisted ranks.
+  Source: Stargate Wiki episode page, Goofs
+- The camera crew is visible reflected in the dark sunglasses worn by Colonel Jack O'Neil (Kurt Russell) and the team early in the film, clearest on Blu-ray.
+  Source: Stargate Wiki episode page, Goofs
+- Catherine Langford (Viveca Lindfors) gives her necklace to Dr. Daniel Jackson (James Spader) before the first trip, yet she is still wearing it in a shot of her watching them go.
+  Source: Stargate Wiki episode page, Goofs
+- The three moons of Abydos are images of Earth's Moon, resized and rotated.
+  Source: Stargate Wiki episode page, Goofs
+- The film uses the Eye of Horus symbol, a left eye, and calls it the Eye of Ra, which is a right eye.
+  Source: Stargate Wiki episode page, Goofs
+
+**The real world behind it**
+
+- **Eye of Ra:** In Egyptian mythology the Eye of Ra is a powerful protective force linked to the sun god Ra, often shown as a right eye. The film's amulet uses the left Eye of Horus design while calling it the Eye of Ra.
+  Source: Wikipedia
 
 ## Trivia
 
