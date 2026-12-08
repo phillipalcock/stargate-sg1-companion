@@ -11,9 +11,19 @@ episodeCount: 199
 ---
 # Samantha Carter
 
-Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert.
+Samantha Carter is a United States Air Force officer and astrophysicist, and SG-1's scientist soldier, played by Amanda Tapping. She helped build the dialling computer that lets Earth operate the Stargate, and she becomes the SGC's foremost expert on the gate, on alien technology and on the physics behind both.
 
-Rank tracker: Captain (Seasons 1–2), promoted to Major in Season 3 (Fair Game), to Lieutenant Colonel at the start of Season 8 (New Order, Part 2) — when she leads SG-1 — and to full Colonel by the time of The Ark of Truth and her Atlantis command. Briefly host to the Tok'ra Jolinar in In the Line of Duty (S02E02), which leaves naquadah in her blood and the ability to use Goa'uld devices. Her father Jacob becomes the Tok'ra Selmak's host.
+Before the series, Samantha was the daughter of Jacob Carter (Carmen Argenziano), an Air Force general; her mother died in a car accident when she was young, a loss the family handled badly, and she was estranged for a time from her brother Mark. She earned her doctorate in theoretical astrophysics, served as an Air Force pilot and engineer, and spent two years at the Pentagon working on the Stargate programme before the gate was opened, work that put her at the top of the list when SG-1 was formed.
+
+In Season 1, Captain Carter joined SG-1 in Children of the Gods as its scientific expert and had to establish herself in a military culture that doubted her, a fight the pilot states openly. In Season 2, in In the Line of Duty, she was taken as host by the Tok'ra Jolinar, who died saving her; the blending left naquadah in her blood, the ability to sense Goa'uld and to use Goa'uld technology, and fragments of Jolinar's memories. The same season brought the Tok'ra alliance and, in The Tok'ra, her dying father Jacob blended with the Tok'ra Selmak, which bound her family to the alliance for the rest of the series.
+
+In Season 3, Samantha was promoted to Major in Fair Game. Jolinar's memories led the team to Seth and to the Tok'ra, and her connection to Martouf (J.R. Bourne), Jolinar's former mate, deepened. In Season 4, Martouf was revealed as a za'tarc and died at the SGC in Divide and Conquer, and Samantha confirmed her feelings for Jack O'Neill (Richard Dean Anderson) under za'tarc testing in the same episode, a thread the series never resolved openly. In Season 5 she helped destroy a sun to wipe out Apophis' fleet in Exodus and Enemies, and in Season 6 she worked with Jonas Quinn (Corin Nemec) as he took Daniel's place.
+
+In Season 7, Samantha was stranded alone and injured aboard Prometheus in Grace, and in Death Knell she survived alone against an Anubis super soldier. In Season 8, promoted to Lieutenant Colonel in New Order, she took command of SG-1 itself, faced her Replicator double in Gemini and Reckoning, and in Threads lost her father Jacob, who died with Selmak. In Season 9 she returned from Area 51 research to the team under Cameron Mitchell (Ben Browder), and in Season 10 she remained the team's scientific core through the Ori war, including the mission in The Road Not Taken to an alternate Earth.
+
+Fate: Samantha Carter ends the series still serving on SG-1, promoted to full Colonel by the time of the Ark of Truth events in the wiki's account. The wiki then follows her to command of the Atlantis expedition and later to command of the starship USS George Hammond, named for her old commander.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

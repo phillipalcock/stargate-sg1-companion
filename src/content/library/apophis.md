@@ -11,9 +11,19 @@ episodeCount: 21
 ---
 # Apophis
 
-Apophis, the serpent god, first and most personal of SG-1's System Lord enemies, whose attack through the gate opens the series.
+Apophis is a Goa'uld System Lord, the serpent god of Egyptian myth in the series' telling, played by Peter Williams. He is the enemy who opens the series, the first System Lord SG-1 faces, and the personal antagonist of the team's first four seasons: he takes Daniel Jackson's wife and Teal'c's loyalty in the same opening story.
 
-Apophis takes Sha're and Skaara as hosts in the pilot, loses his First Prime Teal'c, and spends four seasons hunting SG-1. Captured and tortured by Sokar, he escapes to seize Sokar's empire, and finally dies in Enemies (S05E01) when his flagship crashes into Delmak — though alternate versions and memories of him recur for years.
+Before the series, Apophis was a Goa'uld of great age and standing among the System Lords, brother to Ra in the wiki's account of Goa'uld politics, ruling worlds including Chulak, where the Jaffa who served him were raised. His queen was Amaunet, and his First Prime was Teal'c (Christopher Judge), trained by Bra'tac (Tony Amendola). The wiki's pre-series record is mostly political: Apophis held his place among the System Lords while Ra stood above them, and Ra's death in the film opened the struggle Apophis moved to exploit.
+
+In Season 1, in Children of the Gods, Apophis came through Earth's Stargate, killed the gate room guards and took hostages, then on Abydos took Sha're (Vaitiare Bandera) as host for Amaunet and Skaara (Alexis Cruz) as host for his son Klorel. On Chulak his First Prime defected to SG-1. Across the season he hunted the team that had humiliated him, and in the finale he launched two motherships at Earth. In Season 2, in The Serpent's Lair, SG-1 destroyed those ships and Apophis escaped humbled; later in the season he fathered the Harcesis child on Sha're and lost the child to hiding.
+
+In Season 3, Apophis was captured by Sokar, tortured, and sent to Sokar's prison moon Netu; SG-1's rescue mission in Jolinar's Memories and The Devil You Know freed him by accident of their own escape, and in Season 4, in The Serpent's Venom and Exodus, he emerged having taken over Sokar's vast forces, stronger than before, with a new flagship and a cloaked fleet aimed at the Tok'ra homeworld. In Season 5, in Enemies, his flagship, carrying SG-1 and a Replicator infestation, was thrown across galaxies and then driven into the planet Delmak; Apophis died in the crash, and his host, an Egyptian man taken thousands of years earlier, died with him asking for help in his own voice.
+
+In Season 6 and Season 8, Apophis returned only in altered forms: in Daniel Jackson's (Michael Shanks) visions and in the alternate timeline of Moebius, where the original reign of the System Lords still stood. The series treats the Season 5 death as final.
+
+Fate: Apophis died in Season 5, in Enemies, when his flagship crashed into Delmak. The wiki records no resurrection for him; later appearances are memories, visions and alternate timelines, and his empire and Jaffa passed to other powers and then to the Free Jaffa.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

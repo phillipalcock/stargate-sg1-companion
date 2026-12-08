@@ -11,9 +11,19 @@ episodeCount: 27
 ---
 # Bra'tac
 
-Bra'tac of Chulak, Jaffa master and Teal'c's mentor, the rebellion's elder statesman at well over 130 years old.
+Bra'tac of Chulak is a Jaffa master, former First Prime of Apophis, and the mentor who taught Teal'c to doubt the gods, played by Tony Amendola. Well over a hundred years old when the series begins, he is the rebellion's elder: the oldest living link between the Jaffa as servants and the Jaffa as a free people.
 
-Bra'tac taught Teal'c to doubt the gods and has been quietly subverting the System Lords for decades before the Tau'ri arrive. He helps found the Free Jaffa Nation, serves on its council at Dakara, and survives being tortured and shot more times than any other rebel.
+Before the series, Bra'tac served Apophis (Peter Williams) as First Prime before Teal'c (Christopher Judge), and by his own account in the series he had stopped believing the Goa'uld were gods decades before the Tau'ri arrived, while still serving them outwardly. He trained Teal'c, passed his doubts to him in private, and waited for a chance to act; the wiki's pre-series record is largely this long, quiet subversion inside Apophis' own household guard.
+
+In Season 1, in Bloodlines, Bra'tac met SG-1 on Chulak, revealed himself as Teal'c's old master, and helped them try to stop Rya'c, Teal'c's son, being implanted with a symbiote; when that failed he took Rya'c's safety on himself and stayed behind in the rebellion's hidden camp. In Season 2, in The Serpent's Lair, he brought his knowledge of Apophis' ships to the defence of Earth and fought beside SG-1 aboard Klorel's mothership. In Season 3 he sheltered the rebel Jaffa network and in Maternal Instinct guided SG-1's contact with Kheb's legacy.
+
+In Season 5, Bra'tac carried the rebellion's case in The Warrior and was captured and tortured in Season 6's opening, Redemption, after the Jaffa summit world was attacked. In Season 6, in The Changeling, he was gravely wounded and survived only by sharing Teal'c's symbiote, which died sustaining them both; like Teal'c he moved to tretonin. In Season 7, in Orpheus, he was captured and held in a Goa'uld labour camp on Erebus and freed by SG-1, and in Lost City he brought word of Anubis' approach and fought in the endgame against him.
+
+In Season 8, Bra'tac stood at Dakara in Reckoning and Threads as the Free Jaffa Nation was founded, taking a seat in its leadership. In Season 9 he fought the nation's slide toward the Ori under Gerak, argued for the alliance with Earth, and survived the bombing politics of the new state. In Season 10, in Talion, he was wounded in the bombing of a Jaffa summit and supported Teal'c's hunt for the bomber.
+
+Fate: Bra'tac ends the series alive, a senior leader of the Free Jaffa Nation at Dakara and still, in the wiki's phrase in spirit, Teal'c's master. The wiki records no death for him; he outlives his god, his rebellion's victory and most of its enemies.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

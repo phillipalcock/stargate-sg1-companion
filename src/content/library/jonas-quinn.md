@@ -11,9 +11,17 @@ episodeCount: 23
 ---
 # Jonas Quinn
 
-Jonas Quinn of Langara, the quick-learning scientist who defected to Earth with stolen naquadria and earned Daniel Jackson's place on SG-1.
+Jonas Quinn is a scientist from Kelowna on the planet Langara who defected to Earth and served on SG-1 for a year, played by Corin Nemec. A quick study with a near perfect memory and an appetite for everything Earth takes for granted, he spends his season on the team earning a place that grief over Daniel Jackson (Michael Shanks) made hard to give him.
 
-Jonas watches Daniel die in Meridian (S05E21) and spends Season 6 proving himself to a team still grieving. When Daniel returns in Season 7, Jonas goes home in Homecoming (S07E02) to help unite Langara's rival nations — the job he was always meant to do.
+Before the series, Jonas was a Kelownan academic working at the heart of his government's naquadria research programme, advising the Kelownan leadership on the powerful but unstable mineral their Stargate experiments depended on. He was present, as a junior observer, at the project whose accident Daniel Jackson intervened in.
+
+In Season 5, in Meridian, Jonas watched Daniel expose himself to lethal radiation to stop a naquadria accident the Kelownans then blamed on Daniel himself. Disgusted by his government's lie, Jonas stole a supply of naquadria and defected to Earth with it, asking to help. In Season 6 he joined SG-1 in Daniel's place, in Redemption and Descent proving his scientific value, and across the season, in episodes such as Nightwalkers, Shadow Play and Prophecy, he worked through the team's grief and his own guilt, including learning that his people faced a naquadria bomb disaster of their own making. His enhanced learning and pattern recognition, later suggested to be part of a wider change in him, made him an effective field scientist.
+
+In Season 7, in Fallen and Homecoming, Daniel returned from ascension and Jonas went home, at exactly the moment Langara needed him: he became a negotiator in the effort to unite Kelowna with Langara's rival nations, Terrania and the Andari Federation, against common threats, including Anubis' (David Palffy) interest in naquadria. In Fallout he returned to SG-1's story to help expose a Kelownan official taken as a Goa'uld host.
+
+Fate: Jonas Quinn ends his SG-1 service back on Langara, working to unite his world, in the wiki's account. He chose his people's future over his place on SG-1, which the series presents as the job he was always meant to do.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

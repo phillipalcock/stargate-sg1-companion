@@ -11,9 +11,15 @@ episodeCount: 40
 ---
 # Cameron Mitchell
 
-Lieutenant Colonel Cameron Mitchell, the F-302 pilot who fought at Antarctica, recovered from near-fatal injuries, and talked his way into leading SG-1.
+Lieutenant Colonel Cameron Mitchell is a United States Air Force pilot who becomes the leader of SG-1 in the final two seasons, played by Ben Browder. He arrives as a fan of the team he grew up reading mission reports about, and his first job is not fighting the Ori but persuading the scattered members of SG-1 to come back and be a team again.
 
-Mitchell is shot down defending SG-1 in Lost City (S07E22) and spends a year in recovery with a promise from General O'Neill: any post he wants. He chooses SG-1 in Avalon (Season 9) and has to rebuild the team — persuading Teal'c, Carter and Daniel to come back — before he can lead it.
+Before the series, the wiki records that Cameron grew up in Auburn, Kansas, the son of a test pilot who lost both legs in an aircraft accident and still encouraged his son to fly. His grandmother's faith and his father's example run through his background. He became an F-302 pilot, and in Season 7's battle over Antarctica in Lost City he flew escort for SG-1 against Anubis' (David Palffy) forces and was shot down, suffering injuries that nearly ended his career and his life.
+
+In Season 9, in Avalon, Cameron had recovered after a long rehabilitation, during which Jack O'Neill (Richard Dean Anderson) had promised him any posting he wanted; he chose SG-1 and found the team disbanded, Daniel Jackson (Michael Shanks) leaving for Atlantis and Samantha Carter (Amanda Tapping) at Area 51. He rebuilt the team member by member, with Teal'c (Christopher Judge) and then Carter returning, and led them into the Ori crisis his arrival coincided with, including the disastrous first contact missions and the defeat at the supergate in Camelot. In Season 10 he led SG-1 through the Ori war's second year: the hunt for the Sangraal, the capture of Adria (Morena Baccarin), and in Unending the fifty years the team lived aboard the Odyssey, of which only Teal'c kept the memory.
+
+Fate: Cameron Mitchell ends the series still leading SG-1, his place on the team fully earned in the wiki's account. The wiki follows him in that role into the Ark of Truth and Continuum events, still the team's commanding officer.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

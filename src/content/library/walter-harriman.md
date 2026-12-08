@@ -11,9 +11,15 @@ episodeCount: 111
 ---
 # Walter Harriman
 
-Master Sergeant Walter Harriman, the SGC's gate technician, the calm voice announcing every chevron encoded and locked.
+Chief Master Sergeant Walter Harriman is the SGC's senior gate technician, played by Gary Jones. He is the calm voice of the dialling computer for the entire series, the man who announces every chevron encoded and locked, and his presence in the gate room across 111 episodes in this entry's record makes him the programme's most constant figure after SG-1 themselves.
 
-Harriman (also called Davis early on, and 'Walter' by Hammond in a famous slip) is at the dialling computer for nearly every mission in the series. His announcement — 'Chevron seven locked' — is the sound of the Stargate program itself.
+Before the series, the wiki records almost nothing of Walter's early life, and his page is honest about it: he was a United States Air Force technician assigned to the Cheyenne Mountain facility, and his biography is his service. Early episodes credit and call him by other names, including Davis, before the name Walter Harriman settled, a production quirk the wiki documents and the series itself jokes about when General Hammond (Don S. Davis) calls him Walter on air.
+
+Across the seasons, Walter's role is the gate itself: he dials addresses, announces chevrons, runs the dialling computer through crises, and is at his post in nearly every departure and emergency return in the series, from Season 1's first missions to the Ori war. The series gives him occasional steps forward: in Season 7's Heroes he appears in the documentary footage as the gate room's professional face, and in Season 8's Zero Hour and later episodes he handles base emergencies, visitors and the thousand small authorities of the SGC's senior non commissioned officer. By the later seasons the wiki records his promotion through the senior enlisted ranks to Chief Master Sergeant.
+
+Fate: Walter Harriman ends the series still serving at the SGC, at the dialling computer where he began. The wiki follows him in that role beyond SG-1, dialling for Atlantis expeditions and the programme's later operations: the last chevron of the franchise, in effect, is still his to announce.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

@@ -11,9 +11,19 @@ episodeCount: 147
 ---
 # George Hammond
 
-Major General George Hammond, commanding officer of the SGC for its first seven years: steady, humane, and willing to stake his career on his people.
+Major General George Hammond is the commanding officer of Stargate Command for the first seven seasons of the series, played by Don S. Davis. He is the steady authority behind SG-1: a career Air Force officer who protects his people from political pressure, follows the rules he believes in and breaks the ones he does not.
 
-Hammond was about to retire when Apophis came through the gate in the pilot. He shields SG-1 from political pressure for seven seasons, is forced out and reinstated during the NID intrigues, and hands command to O'Neill in Season 8, moving to lead the new Department of Homeworld Security.
+Before the series, the wiki presents Hammond as a long serving Air Force officer who had served under the command structure that ran the early Stargate programme and who knew the gate's history, including the 1969 incident shown in the episode 1969, where a young Lieutenant Hammond met SG-1 travelling in time and received a note from his future self. He was a widower, with grandchildren he mentions often, and he was on the point of retirement when the series opens.
+
+In Season 1, Hammond was recalled from the edge of retirement when Apophis (Peter Williams) came through Earth's gate, took command of the new Stargate Command, and authorised the missions that formed SG-1. He defended the programme against Senator Robert Kinsey (Ronny Cox), whose committee tried to shut the gate down in Politics, and kept it open. In Season 2 he held the SGC through the first full scale Goa'uld threat to Earth in The Serpent's Lair, and in Season 3 he went off world himself in Into the Fire's rescue effort and faced the first NID pressure on his command.
+
+In Season 4, in Chain Reaction, Kinsey and the NID forced Hammond into retirement by threatening his family, and replaced him with General Bauer; Jack O'Neill (Richard Dean Anderson) worked with Harry Maybourne (Tom McBeath) to expose the scheme and Hammond was reinstated. In Season 5 he held command through Daniel Jackson's death and ascension in Meridian, and in Season 6 through the Anubis escalation. In Season 7, in Lost City, Hammond personally took the Prometheus to Antarctica to defend Earth during the battle with Anubis (David Palffy), flying into combat alongside his people.
+
+In Season 8, Hammond was promoted to Lieutenant General and moved to lead the new Department of Homeworld Security in Washington, handing the SGC to Jack O'Neill in New Order. He appears in that role in Seasons 8, 9 and 10, including the 200th episode celebrations in 200, still the programme's senior protector. 
+
+Fate: George Hammond ends his SG-1 service as head of Homeworld Security, retired from front line command but still the officer Washington trusts with the programme. The wiki records that he later died of a heart attack, news delivered in the Atlantis finale, and that the starship USS George Hammond was named in his honour, with Samantha Carter (Amanda Tapping) as its commander.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

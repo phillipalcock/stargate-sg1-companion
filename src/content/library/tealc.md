@@ -11,9 +11,19 @@ episodeCount: 203
 ---
 # Teal'c
 
-Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart.
+Teal'c of Chulak is a Jaffa warrior, former First Prime of the Goa'uld Apophis, and a founding member of SG-1, played by Christopher Judge. He is the first Jaffa to rebel openly against the System Lords, and his defection in the pilot episode is the act the whole Jaffa rebellion grows from.
 
-Teal'c defects in the pilot, the first Jaffa to turn on the System Lords in open rebellion. He survives the loss of his symbiote by switching to tretonin, helps found the Free Jaffa Nation at Dakara, and argues for Jaffa democracy against Jaffa tradition for the rest of the series. In Unending he ages fifty years aboard the Odyssey and returns carrying memories no one else has.
+Before the series, Teal'c was born on Chulak, a world held by Apophis (Peter Williams). His father Ronac had been First Prime of Cronus and was executed by Cronus after a lost battle; the family was exiled and Teal'c grew up determined to reclaim honour. He rose through Apophis' ranks to become his First Prime, but his master Bra'tac (Tony Amendola), the previous First Prime, had taught him over many years to doubt that the Goa'uld were gods. He married Drey'auc and had a son, Rya'c, while carrying the larval Goa'uld symbiote that gave him health and long life and bound him to Apophis' service.
+
+In Season 1, in Children of the Gods, Teal'c turned on his own guards to free SG-1 and the prisoners of Chulak, stating that the Goa'uld were false gods, and defected to Earth. In The Enemy Within he proved his loyalty by holding Major Charles Kawalsky (Jay Acovone) in the gate room as the gate closed on his symbiote. In Bloodlines he returned to Chulak to stop Rya'c receiving a symbiote and left his family in Bra'tac's care. In Season 2, his family were driven from Chulak and resettled, and in Family Rya'c was brainwashed by Apophis against him.
+
+In Season 3, Teal'c was blinded in New Ground's companion arc of injuries and recoveries across the middle seasons, and in Season 4 he was trapped in the time loop of Window of Opportunity with Jack O'Neill (Richard Dean Anderson), learning Latin across hundreds of loops. In Season 5, in Threshold, Apophis brainwashed him back into service and Bra'tac's rite of malsharran, a near death ordeal, was needed to break the conditioning and restore his true memories. In Season 6, in The Changeling, his symbiote, nicknamed Junior, died sustaining both Teal'c and the wounded Bra'tac, and Teal'c moved to the drug tretonin, freeing him from dependence on a symbiote for the first time in his life.
+
+In Season 7, Teal'c adjusted to tretonin and to life among humans, and in Season 8 he stood at the centre of the Jaffa endgame: the capture of Dakara in Reckoning turned the rebellion into a revolution, and the Free Jaffa Nation was founded with Dakara as its capital. In Season 9 the new nation's politics consumed him, as the traditionalist Gerak pushed the Free Jaffa toward the Ori and Teal'c argued for democracy and the alliance with Earth, surviving an assassination attempt in the struggle. In Season 10, in Talion, he hunted the Jaffa who had bombed a Jaffa summit and attacked his family, against SG-1's orders.
+
+Fate: Teal'c ends the series still serving on SG-1 and standing as one of the Free Jaffa Nation's senior leaders. In Unending he lived fifty years aboard the Odyssey in a time dilation field and returned with those memories when time was reset, making him, in the wiki's account, far older than he appears and the keeper of half a century no one else lived.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

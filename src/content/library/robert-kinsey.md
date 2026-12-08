@@ -11,9 +11,17 @@ episodeCount: 11
 ---
 # Robert Kinsey
 
-Senator (later Vice President) Robert Kinsey, the Stargate program's most persistent political enemy, convinced it should be under his control or shut down.
+Robert Kinsey is a United States Senator, later Vice President, played by Ronny Cox, and the Stargate programme's most persistent political enemy. Convinced the gate should be under his control or shut down entirely, and backed at different times by the rogue NID and his own ambition, he spends eight seasons trying to take the programme away from the people running it.
 
-Kinsey chairs the committee that tries to close the gate in Politics (S01E20), allies with the rogue NID, survives an assassination attempt he tried to exploit, and is finally forced to resign in Season 8 — still insisting he was the patriot in the room.
+Before the series, Kinsey was a senior senator chairing the Appropriations Committee, which controlled the Stargate programme's funding, a position that made him the one politician who could kill the programme with a budget line. The wiki's pre-series record is political rather than personal: a powerful, deeply conservative senator with presidential ambitions and a stated belief that the programme was a waste of money and a danger to the planet.
+
+In Season 1, in Politics, Kinsey held hearings to shut the Stargate down and dismissed Daniel Jackson's (Michael Shanks) warning of Apophis' (Peter Williams) attack, which arrived, in There But for the Grace of God and the season finale, exactly as predicted. In Season 4, in Chain Reaction, Kinsey and the NID blackmailed General Hammond (Don S. Davis) into retirement, the closest Kinsey ever came to owning the programme, before the scheme collapsed and Hammond was reinstated. In Season 5 and Season 6 he pushed oversight of the SGC toward bodies he controlled, and in Smoke and Mirrors he survived an assassination attempt that was staged to frame Jack O'Neill (Richard Dean Anderson).
+
+In Season 7, Kinsey became Vice President and in Inauguration and Lost City pressed the new President to remove Hammond and place the SGC under his allies, a fight he lost when the Antarctic battle proved the programme's value in public view. In Season 8, in Full Alert, a Kinsey who had been forced to resign was found to have been implanted with a Goa'uld by the Trust; he was beamed away from a Russian facility by Trust operatives mid crisis.
+
+Fate: Robert Kinsey's fate is unresolved in the wiki's record after Full Alert: taken by the Trust with a Goa'uld inside him, he disappears from the story, and the wiki records no confirmed death and no return. He is the rare SG-1 villain whose ending the series leaves open.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

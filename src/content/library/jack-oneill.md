@@ -11,9 +11,23 @@ episodeCount: 166
 ---
 # Jack O'Neill
 
-Colonel Jack O'Neill, leader of SG-1: a career special operations officer whose grief for his son Charlie sits under every wisecrack.
+Jack O'Neill is a United States Air Force officer and the leader of SG-1, played by Richard Dean Anderson. He commands the first mission through the Stargate in the film and the flagship team for the first seven seasons of the series, and his dry humour sits on top of a career in special operations and a private grief he rarely discusses.
 
-O'Neill leads the first Abydos mission in the 1994 film and is recalled for the pilot. Rank tracker: Colonel (Seasons 1–7), promoted to Brigadier General and command of the SGC at the start of Season 8 (New Order), then Major General in charge of Homeworld Security from Season 9. His downloaded Ancient knowledge twice saves Earth — and twice nearly kills him (The Fifth Race, Lost City).
+Before the series, the wiki records the defining event of Jack's life: his young son Charlie died after accidentally shooting himself with Jack's own gun. The loss ended his marriage to Sara and left him retired from the Air Force and, by the time the Air Force recalled him, willing to accept a mission he was not expected to return from.
+
+In the 1994 film, Jack led the team to Abydos with a nuclear bomb and orders to destroy the Stargate if a threat was found. Working with Daniel Jackson (Michael Shanks), he helped the Abydonians rise against Ra, sent the bomb up to Ra's ship, and then, having found a reason to live, returned to Earth and reported that Daniel had stayed behind. He was retired again when the series begins.
+
+In Season 1, Jack was recalled after Apophis (Peter Williams) came through the gate, led the rescue mission to Chulak, and brought back Teal'c (Christopher Judge), the First Prime who defected to them. In the second episode he lost his friend Major Charles Kawalsky (Jay Acovone), taken as a Goa'uld host, a loss the series returned to repeatedly. He took command of SG-1 under Major General George Hammond (Don S. Davis) and spent the season building the team.
+
+In Season 2, in The Fifth Race, the repository of the Ancients downloaded its knowledge into Jack's brain, and he built devices beyond human understanding and travelled to the Asgard homeworld before the knowledge nearly killed him and the Asgard removed it. The season also sent him undercover and, in 1969, back in time to meet a young Hammond. In Season 3 he was captured and cloned by the Asgard Loki in later seasons' terms, endured Edora in A Hundred Days, where he was stranded for three months and built a life before his team recovered him, and in Season 4 he was caught with Samantha Carter (Amanda Tapping) in the time loop of Window of Opportunity.
+
+In Season 5, Jack's darker history surfaced in episodes such as The Fifth Man and Desperate Measures, and in Season 6, in Abyss, Ba'al (Cliff Simon) captured, killed and revived him repeatedly in a sarcophagus to extract information, while the ascended Daniel Jackson (Michael Shanks) visited him and refused to break the rules to free him. In Season 7, in Lost City, Jack took a second Ancient repository download to find the weapon that could stop Anubis (David Palffy), piloted the fight over Antarctica as the knowledge consumed him, and was placed in an Ancient stasis pod to save his life.
+
+In Season 8, revived and promoted to Brigadier General, Jack took command of the SGC itself in New Order, running the base through the end of the Goa'uld and Replicator wars while still finding excuses to go through the gate. In Season 9 he was promoted again, to Major General in charge of the Department of Homeworld Security, and handed the SGC to Hank Landry (Beau Bridges); he appears in that role in Seasons 9 and 10, including a return in The Shroud when Daniel was turned into a Prior.
+
+Fate: Jack O'Neill ends the series alive and still serving, as the head of Homeworld Security in Washington, the officer the whole Stargate programme answers to. The wiki follows him in that post beyond the series, still the programme's senior protector.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

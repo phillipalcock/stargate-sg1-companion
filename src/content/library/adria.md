@@ -11,9 +11,15 @@ episodeCount: 6
 ---
 # Adria
 
-Adria, the Orici: a human genetically engineered by the Ori, born to Vala Mal Doran, carrying the Ori's knowledge and power in mortal form.
+Adria is the Orici, a human created by the Ori to lead their crusade against the Milky Way, played by Morena Baccarin. She is the daughter of Vala Mal Doran (Claudia Black), grown in her mother's womb by the Ori and carrying their knowledge and power in mortal form, which makes her both the Ori army's prophet and SG-1's most personal enemy in the final season.
 
-Adria ages to adulthood in days and leads the Ori crusade with genuine belief. Her conflict is with her own mother, who joins SG-1 to stop her. Weakened by the Ark of Truth's fallout in the film, she ascends and is met by Morgan Le Fay.
+Before the series, Adria has no life of her own: in Season 9, in Crusade and Flesh and Blood, the Ori impregnated Vala Mal Doran while she was in their galaxy, and the child was born as their designed vessel. The wiki treats her conception itself as a weapon of the Ori, a way to place their power inside a human who could cross into the Milky Way where the Ori themselves could not act directly.
+
+In Season 10, Adria was born in Flesh and Blood and aged from infant to adult within days, each growth stage bringing more of the Ori's knowledge and power with it. She took command of the Ori crusade as the Orici, preached Origin to conquered worlds and confronted her mother, who had joined SG-1 to stop her. In Counterstrike she survived the Dakara weapon's use against an Ori ship. In The Quest she travelled with SG-1 to find the Sangraal, and Ba'al (Cliff Simon) took her as a host; SG-1 removed the symbiote and restored her. In Dominion, SG-1 captured her and planned to use her against the Ori, and she ascended rather than be used, escaping their hands entirely.
+
+Fate: Adria ascended after the events of Dominion, and in the Ark of Truth story the wiki records her, weakened by the destruction of the Ori and the loss of the power their worshippers gave her, locked in an eternal struggle with the ascended Morgan Le Fay, who stepped in to stop her. She ends as her counterpart Oma Desala (Mel Harris) did: an ascended threat contained by another ascended being's endless fight.
+
+Source: Stargate Wiki.
 
 ## Episodes
 

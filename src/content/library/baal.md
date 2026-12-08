@@ -11,9 +11,17 @@ episodeCount: 14
 ---
 # Ba'al
 
-Ba'al, the most pragmatic and charming of the System Lords, who survives the empire's fall by cloning himself and going into business.
+Ba'al is a Goa'uld System Lord, played by Cliff Simon. Where other System Lords demand worship, Ba'al treats godhood as a business model, and that pragmatism makes him the longest surviving of SG-1's Goa'uld enemies: he adapts to the empire's fall by cloning himself, infiltrating Earth corporations and offering alliances whenever survival requires one.
 
-Ba'al treats godhood as a brand rather than a belief. After Dakara he scatters clones across Earth, infiltrates the Trust, and outlasts every other System Lord; his story closes in the film Stargate: Continuum.
+Before the series, the wiki places Ba'al among the Goa'uld who served under Ra in the old order, taking his name and persona from the Canaanite god Ba'al, and holding a substantial domain among the System Lords. His pre-series record is mostly one of quiet endurance: he survived Ra's death and the reshuffling of Goa'uld power without ever standing at its head, which is the habit his whole arc follows.
+
+In Season 5, Ba'al first appeared in Summit, at the System Lords' conference, voting on Anubis' (David Palffy) return. In Season 6, in Abyss, he captured Jack O'Neill (Richard Dean Anderson) and tortured him to death and back repeatedly in a sarcophagus and gravity cell to extract Ancient knowledge O'Neill did not know he had. In Season 7 he moved against Anubis' forces in Homecoming as the System Lords' fortunes shifted. In Season 8, in Zero Hour, he played games with the SGC over captured teams, and in Reckoning he proposed an alliance with SG-1 against the Replicators and Anubis, one of the few times a System Lord and Earth fought the same enemy at the same time.
+
+In Season 9, with the empire fallen, Ba'al scattered clones of himself across Earth in Ex Deus Machina, embedding in the Trust and in business, and SG-1 could never be sure killing one killed him. In Season 10, in Insiders, his clones were rounded up by the SGC and mostly destroyed by a rival's nerve gas attack, and in The Quest the surviving Ba'al joined SG-1's hunt for the Sangraal and took Adria (Morena Baccarin) as a host, before SG-1 removed his symbiote from her.
+
+Fate: Ba'al's story closes in the film Stargate: Continuum in the wiki's account. His clones were hunted down one by one, and the last original Ba'al, who had travelled back in time to destroy the Stargate programme before it began, was killed when his plan was undone, and his symbiote was extracted from his final host in a Tok'ra ceremony. He is the last of the great System Lords to fall.
+
+Source: Stargate Wiki.
 
 ## Episodes
 
