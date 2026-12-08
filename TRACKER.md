@@ -1,6 +1,6 @@
 # Stargate SG-1 Companion: build tracker
 
-**Run completion: about 50 percent.** Updated at every commit from 2026-12-08.
+**Run completion: about 58 percent.** Updated at every commit from 2026-12-08.
 Site: https://stargate-sg1-companion.vercel.app · Repo: phillipalcock/stargate-sg1-companion · 595 pages, build passing, validator passing with only the standing warnings logged below.
 
 ## Batches
@@ -20,7 +20,7 @@ Site: https://stargate-sg1-companion.vercel.app · Repo: phillipalcock/stargate-
 | Sidelines (8 series threads) | Done | 104 of 213 episodes rule tagged; /sidelines/ index and per-sideline pages live |
 | The Crisis (one per episode) | Done | 1 hand flagged (S01E01), 200 rule derived, 12 documented exceptions |
 | Backstory inserts | Done | 632 inserts (3 hand written for S01E01, 629 generated from library first appearances) |
-| Goa'uld full pass (all 213) | In progress | 44 of 214 units checked (82 lines: 30 with a sourced translation, 52 with no published translation; 29 units checked with none spoken); Seasons 1 and 2 complete, Seasons 3 to 10 in progress. S01E22 does not exist in the export (Season 1 runs to S01E21) |
+| Goa'uld full pass (all 213) | Done | All 214 units checked (validator: 56 units with lines, 279 lines: 88 with a sourced translation, 191 with no published translation; 158 checked with none spoken; 0 unchecked). Every transcript read in full or by a stated fallback (GateWorld for S09E03 and S09E18, IMSDb for S05E12 and S09E08). Spelling variants never counted as dictionary matches; near entries explained in line notes. Two coordinator fixes during verification: S07E04 chunk labels corrected to the plot part convention, and S05E17 sourcesChecked reworded to state its actual partial-read method |
 | Before You Watch briefing (cold open, catch-up, one to watch, motivations, music) | Queued | Not started. Standing rule: the briefing never names the episode's Crisis |
 | Library deep enrichment (kills the stub debt) | Queued | 279 stub planets and 14 zero-link entries still outstanding |
 | Production files, References, Memes, This Comes Back callbacks | Queued | One combined fieldwork pass, not started |
@@ -65,7 +65,7 @@ Site: https://stargate-sg1-companion.vercel.app · Repo: phillipalcock/stargate-
 - Truncated plots in source data (shown to the last complete sentence, noted on the page): S01E01, S07E21, S07E22, S08E05.
 - 14 zero-link library entries hidden from the public index until enrichment gives them real content: Al'kesh, Daedalus, Death glider, F-302, GDO, Ha'tak, MALP, Naquadah, Naquadria, Orilla, Prometheus, Ribbon device, Ring transporter, Tel'tak. Plus 279 stub planet entries awaiting the enrichment batch.
 - Timings: 1 episode subtitle anchored (S01E01, all 23 parts; beats 19 subtitle, 22 scene, 51 labelled Estimate), 212 episodes on labelled estimates, film on estimates.
-- Goa'uld: 44 of 214 units checked (Seasons 1 and 2 plus the film), 170 unchecked (Seasons 3 to 10, in progress). Validator lists them.
+- Goa'uld: complete. 214 of 214 units checked, 0 unchecked.
 - Crisis exceptions (no derivable crisis beat; documented, not forced): S01E08, S02E13, S02E14, S02E17, S03E05, S03E09, S03E11, S06E13, S07E20, S08E15, S08E19, S10E06.
 - Sideline coverage: diplomacy 56 episodes, secrecy 16, humanity-machines 16, science-vs-military 15, false-gods 11, power 11, family-loss 7, gender-military 0 rule based (it grows from flagged moments; S01E01 carries it).
 - Explained part titles: some rule titles are blunt (for example S01E01 Part 3, "As she grabs it despite her colleagues"). Titles are generated, not hand written.
@@ -75,3 +75,4 @@ Site: https://stargate-sg1-companion.vercel.app · Repo: phillipalcock/stargate-
 
 - 2026-12-08 sweep (validator plus live pages): validator passes; counts: 714 parts with time chips; AI prompts 213 each of scene, audio, video, shorts, deck (422 character); faces 27 real, 1 placeholder; moments 12 in S01E01 (9 flagged by Phil); crisis 1 hand, 200 derived, 12 exceptions; backstory 632 inserts; sidelines 104 episodes tagged.
 - Live checks 2026-12-08: S01E01 (all of Phil's flags render in flow, Goa'uld callouts in both views, Estimate labels on unaudited beats), the film page (Crisis, sidelines, Movie vs series, AI cards), S05E11 (Crisis, sideline, downloads link), S01E01.md download (moments, crisis, backstory, sidelines sections all present). The sweep found Defects 4 to 6, fixed the same day and re-verified in the built output before pushing.
+- Goa'uld pass verification 2026-12-08: validator reports 56 units with lines (279 lines: 88 translated, 191 no published translation), 158 checked with none, 0 unchecked; every line carries a time and a basis; all 214 data files parse and carry no em or en dashes. Live checks after the pushes: season packs 1-10 carry the fixed actor annotations (season 2 pack verified: Samantha Carter (Amanda Tapping), Carmen Argenziano only as Jacob Carter); S01E07 page shows its 10 Goa'uld lines in flow with Estimate labels; one episode page per remaining season checked live with its Goa'uld section rendering.
