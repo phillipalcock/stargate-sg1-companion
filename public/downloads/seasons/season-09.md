@@ -145,6 +145,38 @@ TO BE CONTINUED...
 2. What does "Avalon" change for the team or the galaxy — what is different afterwards?
 3. Which moment in "Avalon" best shows what this series is about, and why?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E01, "Avalon": Lt. Colonel Cameron Mitchell comes to the SGC to be the newest member of SG-1, but he soon learns from General Hank Landry, O'Neill's successor, that the team has disbanded. However, when Vala arrives on Earth with a tablet that supposedly tells the location of an Ancient treasure, Daniel cannot help but be intrigued. Setting: Dakara, Sacred Jaffa world holding an Ancient weapon capable of affecting all life in the galaxy. In the scene: Bra'tac, Cameron Mitchell, Daniel Jackson, George Hammond, Jack O'Neill, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Iris. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Samantha Carter (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Samantha Carter, a fictional character from Stargate SG-1: Samantha Carter, astrophysicist and Air Force officer, SG-1's scientist-soldier and the SGC's foremost Stargate expert. Shown as they appear around the events of S09E01, "Avalon", on Dakara. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Ancients (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Ancients, from Stargate SG-1: The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence. Shown as they appear around the events of S09E01, "Avalon", on Dakara. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Dakara (Nano Banana Pro)
+
+Stylised illustrated map of Dakara, the world from Stargate SG-1 S09E01, "Avalon", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Sacred Jaffa world holding an Ancient weapon capable of affecting all life in the galaxy. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E01, "Avalon", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E01: Avalon, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Lt. Colonel Cameron Mitchell is at Stargate Command staring at the Stargate for the first time. (2) Since Jackson can't be separated from Vala for the time being, he has to miss his trip on the Daedalus to Atlantis, meaning that he won't make his much-desired trip there. (3) TO BE CONTINUED... Slide 5, main characters: Bra'tac, Cameron Mitchell, Daniel Jackson, George Hammond, Jack O'Neill. Slide 6, the world: Dakara. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Avalon", and which character's choice decides how it ends? 2. What does "Avalon" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Avalon" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -284,6 +316,38 @@ TO BE CONTINUED...
 2. What does "Avalon Part 2" change for the team or the galaxy — what is different afterwards?
 3. Which moment in "Avalon Part 2" best shows what this series is about, and why?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E02, "Avalon Part 2": Daniel Jackson and Vala are seemingly transported into the bodies of two people in a distant galaxy on a planet populated by worshippers of a strange authority. Setting: Celestis, Home of the Ori in their home galaxy, and seat of the Doci and the City of the Gods. In the scene: Cameron Mitchell, Daniel Jackson, Teal'c, Vala Mal Doran, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E02, "Avalon Part 2", on Celestis. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Ancients (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Ancients, from Stargate SG-1: The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence. Shown as they appear around the events of S09E02, "Avalon Part 2", on Celestis. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Celestis (Nano Banana Pro)
+
+Stylised illustrated map of Celestis, the world from Stargate SG-1 S09E02, "Avalon Part 2", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Home of the Ori in their home galaxy, and seat of the Doci and the City of the Gods. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E02, "Avalon Part 2", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E02: Avalon Part 2, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Dr. Daniel Jackson solves their puzzle, a logic/Ancient Proverb hybrid. He and Vala Mal Doran correctly assume that Lt. Colonel Cameron Mitchell and Teal'c are facing a similar test. (2) Daniel and Vala arrive back at "home" after what was apparently six hours of "prostration". (3) TO BE CONTINUED... Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Teal'c, Vala Mal Doran. Slide 6, the world: Celestis. Story arcs to draw out: Daniel Jackson and Ascension, The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Avalon Part 2", and which character's choice decides how it ends? 2. What does "Avalon Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Avalon Part 2" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -405,6 +469,38 @@ Vala meanwhile releases the Kor mak bracelets from her and Daniel. Daniel discus
 1. What is the central problem in "Origin", and which character's choice decides how it ends?
 2. What does "Origin" change for the team or the galaxy — what is different afterwards?
 3. Which moment in "Origin" best shows what this series is about, and why?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E03, "Origin": Stargate Command encounters missionaries for a race of "gods" known as the Ori, who have zero tolerance for disbelievers. Setting: Celestis, Home of the Ori in their home galaxy, and seat of the Doci and the City of the Gods. In the scene: Cameron Mitchell, Daniel Jackson, Jack O'Neill, Teal'c, Vala Mal Doran, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E03, "Origin", on Celestis. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Ancients (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Ancients, from Stargate SG-1: The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence. Shown as they appear around the events of S09E03, "Origin", on Celestis. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Celestis (Nano Banana Pro)
+
+Stylised illustrated map of Celestis, the world from Stargate SG-1 S09E03, "Origin", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Home of the Ori in their home galaxy, and seat of the Doci and the City of the Gods. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E03, "Origin", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E03: Origin, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Dr. Daniel Jackson and Vala Mal Doran, still in the bodies of Harrid Cicera and Sallis Cicera, are taken by a Prior of the Ori to the City of the Gods, on the Plains of Celestis. (2) Back at Stargate Command, Mitchell and a team of guards go to confront the Prior meeting with Gerak, who demands an explanation. (3) Vala meanwhile releases the Kor mak bracelets from her and Daniel. Daniel discusses whether or not the Ancients will continue to protect them from the Ori. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Jack O'Neill, Teal'c, Vala Mal Doran. Slide 6, the world: Celestis. Themes and philosophy to draw out: False Gods. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Origin", and which character's choice decides how it ends? 2. What does "Origin" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Origin" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -533,6 +629,38 @@ Daniel tells Landry the bad news. Landry then informs Daniel that he has agreed 
 2. This episode forms part of Tau'ri-Lucian Alliance war. What leads into it, and what has changed by the end?
 3. The synopsis opens: "After Vala Mal Doran removes the Kor mak bracelets binding Dr." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E04, "The Ties That Bind": In order to free themselves of the bond created by the Kor mak bracelets, Daniel and Vala must locate and return the items she stole from the bracelets' previous owner. Setting: Adora, the world SG-1 visits in this episode. In the scene: Cameron Mitchell, Daniel Jackson, Teal'c, Vala Mal Doran, Walter Harriman, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E04, "The Ties That Bind", on Adora. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S09E04, "The Ties That Bind", on Adora. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Adora (Nano Banana Pro)
+
+Stylised illustrated map of Adora, the world from Stargate SG-1 S09E04, "The Ties That Bind", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: In order to free themselves of the bond created by the Kor mak bracelets, Daniel and Vala must locate and return the items she stole from the bracelets' previous owner. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E04, "The Ties That Bind", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E04: The Ties That Bind, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Dr. Daniel Jackson is seeing off Vala Mal Doran, as she prepares to leave through the Stargate. (2) When Arlos sees Vala again, she lies to him about why she left him, and he tells her that he will only help her if she will bring him back his mother's necklace. Vala, however, has already sold it. (3) Daniel tells Landry the bad news. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Teal'c, Vala Mal Doran, Walter Harriman. Slide 6, the world: Adora. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc, The Replicator War. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Adora in "The Ties That Bind". What do they find there, and why does the mission matter? 2. This episode forms part of Tau'ri-Lucian Alliance war. What leads into it, and what has changed by the end? 3. The synopsis opens: "After Vala Mal Doran removes the Kor mak bracelets binding Dr." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -659,6 +787,38 @@ It then cuts to Vala, Daniel and Teal'c who silently watch as the Prior leaves w
 1. SG-1 travels to P8X-412 in "The Powers That Be". What do they find there, and why does the mission matter?
 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
 3. The synopsis opens: "P8X-412, a planet formerly belonging to Qetesh (the Goa'uld who once possessed Vala Mal Doran) has been visited by a Prior." What causes this situation, and how is it resolved — or left open?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E05, "The Powers That Be": SG-1 and Vala go to a planet where she is still worshipped as Qetesh, and in order to prove to the people that the Ori aren't truly gods, she tells them the truth about herself. However, she is then forced to stand trial and possibly be executed. Setting: P8X-412, the world SG-1 visits in this episode. In the scene: Cameron Mitchell, Daniel Jackson, Teal'c, Vala Mal Doran, Walter Harriman, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Iris, Staff weapon (Ma'Tok), Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E05, "The Powers That Be", on P8X-412. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Ancients (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Ancients, from Stargate SG-1: The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence. Shown as they appear around the events of S09E05, "The Powers That Be", on P8X-412. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of P8X-412 (Nano Banana Pro)
+
+Stylised illustrated map of P8X-412, the world from Stargate SG-1 S09E05, "The Powers That Be", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: SG-1 and Vala go to a planet where she is still worshipped as Qetesh, and in order to prove to the people that the Ori aren't truly gods, she tells them the truth about herself. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E05, "The Powers That Be", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E05: The Powers That Be, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Because nothing but time will dissolve the link between them, Dr. (2) They finally deliberate on Vala's fate, they tell her that they have decided they will not sentence her to death, BUT will be imprisoned for life. (3) It then cuts to Vala, Daniel and Teal'c who silently watch as the Prior leaves with the villagers bowing to the Prior as he passes. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Teal'c, Vala Mal Doran, Walter Harriman. Slide 6, the world: P8X-412. Themes and philosophy to draw out: False Gods. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to P8X-412 in "The Powers That Be". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "P8X-412, a planet formerly belonging to Qetesh (the Goa'uld who once possessed Vala Mal Doran) has been visited by a Prior." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -808,6 +968,38 @@ Vala vanishes after the explosion, which puts Daniel in danger, but SG-1 soon re
 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
 3. The synopsis opens: "The Ori plan to use Kallana, a Jaffa stronghold, to stage an invasion of the Milky Way." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E06, "Beachhead": When the Ori create a force field around a free Jaffa planet, General Landry orders Carter to use a weapon that she designed against the Ori's forces. Setting: Kallana, the world SG-1 visits in this episode. In the scene: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Vala Mal Doran, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD). Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E06, "Beachhead", on Kallana. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S09E06, "Beachhead", on Kallana. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Kallana (Nano Banana Pro)
+
+Stylised illustrated map of Kallana, the world from Stargate SG-1 S09E06, "Beachhead", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: When the Ori create a force field around a free Jaffa planet, General Landry orders Carter to use a weapon that she designed against the Ori's forces. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E06, "Beachhead", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E06: Beachhead, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) On Kallana, a group of Jaffa meet a Prior who wants to know about them joining the Ori and bowing to the teachings of Origin. (2) Suddenly, a bombardment of energy weapons rains down from above. (3) Vala vanishes after the explosion, which puts Daniel in danger, but SG-1 soon realizes that the effect of the bracelets have begun to wear off. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Vala Mal Doran. Slide 6, the world: Kallana. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Kallana in "Beachhead". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "The Ori plan to use Kallana, a Jaffa stronghold, to stage an invasion of the Milky Way." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -941,6 +1133,38 @@ Carter, however, discovers that Ba'al had been experimenting with cloning techno
 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end?
 3. The synopsis opens: "A Jaffa is somehow found dead on Earth." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E07, "Ex Deus Machina": A System Lord is found hiding on Earth, and he threatens to activate a naquadah bomb hidden somewhere in the United States if the SGC tries to go after him. Setting: Archeva, the world SG-1 visits in this episode. In the scene: Ba'al, Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E07, "Ex Deus Machina", on Archeva. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Character study: Ba'al (the antagonist) (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Ba'al, a fictional character from Stargate SG-1: Ba'al, the most pragmatic and charming of the System Lords, who survives the empire's fall by cloning himself and going into business. Shown as they appear around the events of S09E07, "Ex Deus Machina", on Archeva. Affiliation in the story: System Lords. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Map of Archeva (Nano Banana Pro)
+
+Stylised illustrated map of Archeva, the world from Stargate SG-1 S09E07, "Ex Deus Machina", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: A System Lord is found hiding on Earth, and he threatens to activate a naquadah bomb hidden somewhere in the United States if the SGC tries to go after him. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E07, "Ex Deus Machina", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E07: Ex Deus Machina, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) With Vala Mal Doran missing in action after the incident at Kallana, Lt. Colonel Cameron Mitchell unites Lt. Colonel Samantha Carter, Dr. (2) Ba'al does not even bother hiding. (3) Carter, however, discovers that Ba'al had been experimenting with cloning technology; the Ba'al that Gerak killed is one of many new Ba'al clones that are now on Earth, free to do as they please. Slide 5, main characters: Ba'al, Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c. Slide 6, the world: Archeva. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Archeva in "Ex Deus Machina". What do they find there, and why does the mission matter? 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end? 3. The synopsis opens: "A Jaffa is somehow found dead on Earth." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -1051,6 +1275,38 @@ Meanwhile, at the SGC, Dr. Carolyn Lam and her team save Volnek's life after a l
 1. What is the central problem in "Babylon", and which character's choice decides how it ends?
 2. What does "Babylon" change for the team or the galaxy — what is different afterwards?
 3. Which moment in "Babylon" best shows what this series is about, and why?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E08, "Babylon": Offworld, SG-1 is attacked by Jaffa of the Sodan, and Mitchell is wounded in a fight with one of them. Thinking that the Jaffa was killed, the other Jaffa take Mitchell back to their village to be trained for a fight to the death. Setting: P9G-844, the world SG-1 visits in this episode. In the scene: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E08, "Babylon", on P9G-844. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Ancients (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Ancients, from Stargate SG-1: The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence. Shown as they appear around the events of S09E08, "Babylon", on P9G-844. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of P9G-844 (Nano Banana Pro)
+
+Stylised illustrated map of P9G-844, the world from Stargate SG-1 S09E08, "Babylon", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: Offworld, SG-1 is attacked by Jaffa of the Sodan, and Mitchell is wounded in a fight with one of them. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E08, "Babylon", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E08: Babylon, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) SG-1 goes in search of the Sodan, a lost tribe of rebel Jaffa predating Teal'c's defection by thousands of years. In an ambush by cloaked Sodan warriors, Lt. (2) Meanwhile, at the SGC, Dr. Carolyn Lam and her team save Volnek's life after a long operation. He recovers thanks to Tretonin, but refuses to tell them anything, even when interrogated by Teal'c. (3) Back on the Sodan planet, Mitchell and Jolan end up fighting in the match because Jolan is Volnek's brother. Jolan apparently kills Mitchell, but it turns out to be a ruse. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Slide 6, the world: P9G-844. Story arcs to draw out: The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Babylon", and which character's choice decides how it ends? 2. What does "Babylon" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Babylon" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -1184,6 +1440,38 @@ At the end, Woolsey apologizes to Daniel, and although Daniel can't forgive him,
 1. SG-1 travels to P4X-650 in "Prototype". What do they find there, and why does the mission matter?
 2. This episode forms part of Khalek's attack on Stargate Command. What leads into it, and what has changed by the end?
 3. The synopsis opens: "A seeming glitch in a Stargate throws SG-1 off course and onto another planet." What causes this situation, and how is it resolved — or left open?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E09, "Prototype": SG-1 finds a Goa'uld-Human hybrid in stasis in an abandoned Goa'uld lab and take it back to Earth to study, where they learn it was created using Anubis' DNA. Setting: P3X-584, the world SG-1 visits in this episode. In the scene: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD). Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E09, "Prototype", on P3X-584. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Ancients (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Ancients, from Stargate SG-1: The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence. Shown as they appear around the events of S09E09, "Prototype", on P3X-584. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of P3X-584 (Nano Banana Pro)
+
+Stylised illustrated map of P3X-584, the world from Stargate SG-1 S09E09, "Prototype", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: SG-1 finds a Goa'uld-Human hybrid in stasis in an abandoned Goa'uld lab and take it back to Earth to study, where they learn it was created using Anubis' DNA. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E09, "Prototype", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E09: Prototype, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) While Major General Henry Landry walks through the corridors of Stargate Command, Lt. (2) However, when Daniel searches through the database at the lab, he finds out that Khalek is a genetic human-Goa'uld hybrid created by Anubis, Khalek is more or less the son of Anubis. (3) At the end, Woolsey apologizes to Daniel, and although Daniel can't forgive him, he tells Woolsey that he wishes he'd been wrong and Woolsey had been right. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Slide 6, the world: P3X-584. Themes and philosophy to draw out: War and Science Ethics. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to P4X-650 in "Prototype". What do they find there, and why does the mission matter? 2. This episode forms part of Khalek's attack on Stargate Command. What leads into it, and what has changed by the end? 3. The synopsis opens: "A seeming glitch in a Stargate throws SG-1 off course and onto another planet." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -1325,6 +1613,38 @@ TO BE CONTINUED...
 2. What does "The Fourth Horseman" change for the team or the galaxy — what is different afterwards?
 3. Which moment in "The Fourth Horseman" best shows what this series is about, and why?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E10, "The Fourth Horseman": After an SGC officer returns to Earth after unknowingly being infected with the Ancient Plague, the virus quickly spreads throughout the United States. Not wanting the Ori to gain control of the Milky Way Galaxy, Orlin yet again descends to help Carter find a cure. Setting: Celestis, Home of the Ori in their home galaxy, and seat of the Doci and the City of the Gods. In the scene: Bra'tac, Cameron Mitchell, Daniel Jackson, George Hammond, Lt. Gen. George Hammond, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Iris, Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E10, "The Fourth Horseman", on Celestis. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S09E10, "The Fourth Horseman", on Celestis. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Celestis (Nano Banana Pro)
+
+Stylised illustrated map of Celestis, the world from Stargate SG-1 S09E10, "The Fourth Horseman", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Home of the Ori in their home galaxy, and seat of the Doci and the City of the Gods. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E10, "The Fourth Horseman", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E10: The Fourth Horseman, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Colonel Barnes and Lt. Fischer return from an undercover mission on P2X-885 that has fallen to the Ori. (2) While Carter is still working on the device, a young boy suddenly appears. It's Orlin, an Ancient who returned to make some startling revelations about the Ori and their true intentions. (3) TO BE CONTINUED... Slide 5, main characters: Bra'tac, Cameron Mitchell, Daniel Jackson, George Hammond, Lt. Gen. George Hammond. Slide 6, the world: Celestis. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "The Fourth Horseman", and which character's choice decides how it ends? 2. What does "The Fourth Horseman" change for the team or the galaxy, what is different afterwards? 3. Which moment in "The Fourth Horseman" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -1446,6 +1766,38 @@ Unfortunately, the effect has taken its toll on Orlin who soon becomes a normal 
 2. What does "The Fourth Horseman Part 2" change for the team or the galaxy — what is different afterwards?
 3. Which moment in "The Fourth Horseman Part 2" best shows what this series is about, and why?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E11, "The Fourth Horseman Part 2": Members of the SGC start to become infected while Mitchell and Daniel try to capture the Prior. Setting: Chulak, Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement. In the scene: Bra'tac, Cameron Mitchell, Daniel Jackson, George Hammond, Lt. Gen. George Hammond, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E11, "The Fourth Horseman Part 2", on Chulak. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Ancients (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Ancients, from Stargate SG-1: The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence. Shown as they appear around the events of S09E11, "The Fourth Horseman Part 2", on Chulak. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Chulak (Nano Banana Pro)
+
+Stylised illustrated map of Chulak, the world from Stargate SG-1 S09E11, "The Fourth Horseman Part 2", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 09 · 02 · 23 · 15 · 37 · 20. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E11, "The Fourth Horseman Part 2", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E11: The Fourth Horseman Part 2, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Gerak tries to convince the Jaffa High Council to follow the Ori as a Prior now. However Teal'c plans to fight against him on Chulak. (2) Back on Earth, Gerak goes into the Stargate Command infirmary, but hesitates to use his powers. (3) Unfortunately, the effect has taken its toll on Orlin who soon becomes a normal human being with possible brain damage and with no memories at all. Slide 5, main characters: Bra'tac, Cameron Mitchell, Daniel Jackson, George Hammond, Lt. Gen. George Hammond. Slide 6, the world: Chulak. Story arcs to draw out: The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "The Fourth Horseman Part 2", and which character's choice decides how it ends? 2. What does "The Fourth Horseman Part 2" change for the team or the galaxy, what is different afterwards? 3. Which moment in "The Fourth Horseman Part 2" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -1561,6 +1913,38 @@ At the SGC, Mitchell talks with Major General Henry Landry who knows about his p
 1. SG-1 travels to Galar in "Collateral Damage". What do they find there, and why does the mission matter?
 2. This episode forms part of Murder of Reya Varrick. What leads into it, and what has changed by the end?
 3. The synopsis opens: "The Galarans have the technology to implant memories into people's minds." What causes this situation, and how is it resolved — or left open?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E12, "Collateral Damage": When SG-1 travels to an Asgard protected planet, Colonel Mitchell is accused of a murder he did not commit--but has memories showing he did. Setting: Galar, the world SG-1 visits in this episode. In the scene: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Stargate, Zat'nik'tel (Zat gun). Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E12, "Collateral Damage", on Galar. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Asgard (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Asgard, from Stargate SG-1: Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty. Shown as they appear around the events of S09E12, "Collateral Damage", on Galar. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Galar (Nano Banana Pro)
+
+Stylised illustrated map of Galar, the world from Stargate SG-1 S09E12, "Collateral Damage", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: When SG-1 travels to an Asgard protected planet, Colonel Mitchell is accused of a murder he did not commit--but has memories showing he did. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E12, "Collateral Damage", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E12: Collateral Damage, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) SG-1 establishes diplomatic relations with the Galarans, a moderately advanced human civilization that has enjoyed generations of peace under the Asgard Protected Planets Treaty. (2) Teal'c and Dr. Daniel Jackson, meanwhile, are searching for clues in Dr. Varrick's records, but are frustrated that parts of it are censored. (3) At the SGC, Mitchell talks with Major General Henry Landry who knows about his past because he has read Mitchell's service record. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Slide 6, the world: Galar. Story arcs to draw out: The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Galar in "Collateral Damage". What do they find there, and why does the mission matter? 2. This episode forms part of Murder of Reya Varrick. What leads into it, and what has changed by the end? 3. The synopsis opens: "The Galarans have the technology to implant memories into people's minds." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -1708,6 +2092,38 @@ Finally, the last team assembles. After Carter, Jackson, and Teal'c share an emo
 2. This episode forms part of Skirmish with Alternate SG-1. What leads into it, and what has changed by the end?
 3. The synopsis opens: "SG-1 returns early from a routine mission, believing differently than Major General Henry Landry key details about their mission." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E13, "Ripple Effect": Alternate realities coming together at Stargate Command create alternate versions of SG-1 and some of their fallen allies. Setting: Chulak, Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement. In the scene: Cameron Mitchell, Daniel Jackson, Janet Fraiser, Martouf, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Iris. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E13, "Ripple Effect", on Chulak. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Ancients (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Ancients, from Stargate SG-1: The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence. Shown as they appear around the events of S09E13, "Ripple Effect", on Chulak. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Chulak (Nano Banana Pro)
+
+Stylised illustrated map of Chulak, the world from Stargate SG-1 S09E13, "Ripple Effect", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 09 · 02 · 23 · 15 · 37 · 20. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E13, "Ripple Effect", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E13: Ripple Effect, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) An unscheduled offworld activation has summoned Major General Henry Landry and Dr. Carolyn Lam to the control room. (2) at a Black hole Staffed only by the green and black SG-1s, the Prometheus heads off. But the black team soon launches a plot to take command of the ship by breaking into the armory. (3) Finally, the last team assembles. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Janet Fraiser, Martouf, Samantha Carter. Slide 6, the world: Chulak. Story arcs to draw out: The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Chulak in "Ripple Effect". What do they find there, and why does the mission matter? 2. This episode forms part of Skirmish with Alternate SG-1. What leads into it, and what has changed by the end? 3. The synopsis opens: "SG-1 returns early from a routine mission, believing differently than Major General Henry Landry key details about their mission." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -1837,6 +2253,38 @@ On the SGC locker room, Teal'c thanks Mitchell, but he rebuffs the gesture, sayi
 1. SG-1 travels to Chulak in "Stronghold". What do they find there, and why does the mission matter?
 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end?
 3. What is the central problem in "Stronghold", and which character's choice decides how it ends?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E14, "Stronghold": Ba'al kidnaps and brainwashes members of the Jaffa High Council in a bid to seize control of the Jaffa. Meanwhile, Mitchell debates whether to reveal the Stargate program to a dying friend who was once in line for his SG-1 position. Setting: Chulak, Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement. In the scene: Ba'al, Bra'tac, Cameron Mitchell, Daniel Jackson, Samantha Carter, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD). Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E14, "Stronghold", on Chulak. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Character study: Ba'al (the antagonist) (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Ba'al, a fictional character from Stargate SG-1: Ba'al, the most pragmatic and charming of the System Lords, who survives the empire's fall by cloning himself and going into business. Shown as they appear around the events of S09E14, "Stronghold", on Chulak. Affiliation in the story: System Lords. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Map of Chulak (Nano Banana Pro)
+
+Stylised illustrated map of Chulak, the world from Stargate SG-1 S09E14, "Stronghold", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Known from the Companion library: Jaffa world ruled by Apophis; home of Teal'c and his family, and a centre of the Free Jaffa movement. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol, and in the legend print its gate address exactly as these numbers: 09 · 02 · 23 · 15 · 37 · 20. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E14, "Stronghold", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E14: Stronghold, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) The Jaffa High Council is debating over a proposal to dissolve the Council and have free election for the new government, when one by one the supporters of this action turn against it. (2) On Dakara, Bra'tac confronts Maz'rai about the brainwashing. Once alone, Maz'rai removes his symbiote to attempt the dangerous Rite of M'al Sharran. (3) On the SGC locker room, Teal'c thanks Mitchell, but he rebuffs the gesture, saying that it is his job. Slide 5, main characters: Ba'al, Bra'tac, Cameron Mitchell, Daniel Jackson, Samantha Carter. Slide 6, the world: Chulak. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Chulak in "Stronghold". What do they find there, and why does the mission matter? 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end? 3. What is the central problem in "Stronghold", and which character's choice decides how it ends? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -2003,6 +2451,38 @@ A while later, Mitchell visits Daniel is his office after having personally deli
 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Jared Kane, of the Rand Protectorate, defies orders and travels through the Stargate to Earth." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E15, "Ethon": SG-1 and the Prometheus travel to Tegalus to stop the Rand Protectorate from using an Ori-supplied superweapon to destroy their enemies, the Caledonians. But things turn grim when Daniel is captured and the Prometheus is caught in a firefight. Setting: Tegalus, the world SG-1 visits in this episode. In the scene: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Iris. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E15, "Ethon", on Tegalus. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Asgard (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Asgard, from Stargate SG-1: Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty. Shown as they appear around the events of S09E15, "Ethon", on Tegalus. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Tegalus (Nano Banana Pro)
+
+Stylised illustrated map of Tegalus, the world from Stargate SG-1 S09E15, "Ethon", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: SG-1 and the Prometheus travel to Tegalus to stop the Rand Protectorate from using an Ori-supplied superweapon to destroy their enemies, the Caledonians. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E15, "Ethon", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E15: Ethon, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Stargate Command is contacted by Jared Kane from Tegalus, who reveals to them that his nation, the Rand Protectorate, was given an Ori satellite weapon when they became followers of the Ori. (2) Back on the Bridge, Wormack tells Carter that's a negative because the Control Room no longer has life support. (3) A while later, Mitchell visits Daniel is his office after having personally delivered a letter to Pendergast's family about his death. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Slide 6, the world: Tegalus. Themes and philosophy to draw out: The Greater Good. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Tegalus in "Ethon". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "Jared Kane, of the Rand Protectorate, defies orders and travels through the Stargate to Earth." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -2155,6 +2635,38 @@ As SG-1 go their separate ways, Mitchell stares at his gun and remarks that it w
 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end?
 3. The synopsis opens: "During a failed mission to learn about the new, extremely addictive Lucian Alliance crop called Kassa, the planet's Stargate is beamed away before SG-1 can escape." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E16, "Off the Grid": The SGC learns that the organization of traders and mercenaries known as the Lucian Alliance is distributing a highly-addictive drug and SG-1 goes to investigate. But the situation becomes complicated when the planet's Stargate disappears, and SG-1 is held responsible. Setting: P6G-452, the world SG-1 visits in this episode. In the scene: Ba'al, Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD). Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E16, "Off the Grid", on P6G-452. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Character study: Ba'al (the antagonist) (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Ba'al, a fictional character from Stargate SG-1: Ba'al, the most pragmatic and charming of the System Lords, who survives the empire's fall by cloning himself and going into business. Shown as they appear around the events of S09E16, "Off the Grid", on P6G-452. Affiliation in the story: System Lords. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Map of P6G-452 (Nano Banana Pro)
+
+Stylised illustrated map of P6G-452, the world from Stargate SG-1 S09E16, "Off the Grid", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: The SGC learns that the organization of traders and mercenaries known as the Lucian Alliance is distributing a highly-addictive drug and SG-1 goes to investigate. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E16, "Off the Grid", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E16: Off the Grid, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) While investigating the nature of an addictive corn-like crop grown on an P6G-452, found by accident by SG-3, SG-1 gets into a firefight with members of the Lucian Alliance. (2) Seconds later, Marks reports that Ba'al's ship has been destroyed. (3) As SG-1 go their separate ways, Mitchell stares at his gun and remarks that it was a good day before he too heads off. Slide 5, main characters: Ba'al, Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c. Slide 6, the world: P6G-452. Story arcs to draw out: The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to P6G-452 in "Off the Grid". What do they find there, and why does the mission matter? 2. This episode forms part of Goa'uld insurgency. What leads into it, and what has changed by the end? 3. The synopsis opens: "During a failed mission to learn about the new, extremely addictive Lucian Alliance crop called Kassa, the planet's Stargate is beamed away before SG-1 can escape." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -2276,6 +2788,38 @@ Thus SG-1 try to reach the research facility where Carter would be able to send 
 2. This episode forms part of Escape from the Gamma Site. What leads into it, and what has changed by the end?
 3. The synopsis opens: "After SG-1 is forced into "babysitting duty" for International Oversight Advisory representatives at the Gamma Site, a swarm of bugs that the scientists at the Gamma Site are investigating somehow turn carnivorous before escaping captivity." What causes this situation, and how is it resolved — or left open?
 
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E17, "The Scourge": While a group of foreign delegates are touring the Gamma Site, a swarm of alien bugs linked to the Ori escapes containment and adapt to become carnivorous. Setting: Gamma Site, the world SG-1 visits in this episode. In the scene: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Dial-Home Device (DHD), Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E17, "The Scourge", on Gamma Site. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Goa'uld (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Goa'uld, from Stargate SG-1: Parasitic serpent-like beings who take human hosts and pose as gods, ruling much of the galaxy as the System Lords. Shown as they appear around the events of S09E17, "The Scourge", on Gamma Site. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Gamma Site (Nano Banana Pro)
+
+Stylised illustrated map of Gamma Site, the world from Stargate SG-1 S09E17, "The Scourge", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: While a group of foreign delegates are touring the Gamma Site, a swarm of alien bugs linked to the Ori escapes containment and adapt to become carnivorous. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E17, "The Scourge", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E17: The Scourge, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) SG-1 prepare for a mission off-world, only for Major General Henry Landry to cancel the mission. (2) Following emergency routine, SG-1 and the diplomats are sent to the surface and try to make their way to a research station, at which point they are attacked by the bugs, who escaped the base and burrowed through the earth. (3) Thus SG-1 try to reach the research facility where Carter would be able to send a signal to the Odyssey to pick them up. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Slide 6, the world: Gamma Site. Story arcs to draw out: The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Gamma Site in "The Scourge". What do they find there, and why does the mission matter? 2. This episode forms part of Escape from the Gamma Site. What leads into it, and what has changed by the end? 3. The synopsis opens: "After SG-1 is forced into "babysitting duty" for International Oversight Advisory representatives at the Gamma Site, a swarm of bugs that the scientists at the Gamma Site are investigating somehow turn carnivorous before escaping captivity." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
+
 ### My notes
 
 Write your own summary, key moments and questions here.
@@ -2390,6 +2934,38 @@ Back in the regular dimension, Dr. Lee is further tinkering with the device and 
 1. What is the central problem in "Arthur's Mantle", and which character's choice decides how it ends?
 2. What does "Arthur's Mantle" change for the team or the galaxy — what is different afterwards?
 3. Which moment in "Arthur's Mantle" best shows what this series is about, and why?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E18, "Arthur's Mantle": Carter and Mitchell find themselves trapped on another plane, out of phase and invisible to everyone else. While Sam attempts to reverse the procedure, Mitchell goes after an assassin who is wiping out the Sodan. Setting: Camelot, the world SG-1 visits in this episode. In the scene: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Iris, Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E18, "Arthur's Mantle", on Camelot. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Ancients (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Ancients, from Stargate SG-1: The Alterans: builders of the Stargate network who later learned to ascend to a higher plane of existence. Shown as they appear around the events of S09E18, "Arthur's Mantle", on Camelot. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Camelot (Nano Banana Pro)
+
+Stylised illustrated map of Camelot, the world from Stargate SG-1 S09E18, "Arthur's Mantle", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: Carter and Mitchell find themselves trapped on another plane, out of phase and invisible to everyone else. While Sam attempts to reverse the procedure, Mitchell goes after an assassin who is wiping out the Sodan. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E18, "Arthur's Mantle", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E18: Arthur's Mantle, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) Lt. Colonel Samantha Carter has been trying for weeks to find a way to access an Ancient device found in Merlin's cave in "Avalon", so far without success. (2) In the meantime, Major General Henry Landry sends SG-3 and SG-22 to support Teal'c's team when he does not report in; Mitchell, still invisible and intangible to the rest of the base, decides to tag along to help. (3) Back in the regular dimension, Dr. Lee is further tinkering with the device and accidentally drains nearly all of its power. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Walter Harriman. Slide 6, the world: Camelot. Story arcs to draw out: Daniel Jackson and Ascension, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Arthur's Mantle", and which character's choice decides how it ends? 2. What does "Arthur's Mantle" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Arthur's Mantle" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -2510,6 +3086,38 @@ After hearing their argument, Landry eventually gives them the go-ahead, and SG-
 1. SG-1 travels to Celestis in "Crusade". What do they find there, and why does the mission matter?
 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end?
 3. The synopsis opens: "Vala Mal Doran uses a Long-range communication device from the Alteran Home Galaxy to make contact with Earth through Dr." What causes this situation, and how is it resolved — or left open?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E19, "Crusade": Using an Ancient communication device, Vala contacts the SGC through Daniel and informs them of what's been happening in the Ori's galaxy. Setting: Camelot, the world SG-1 visits in this episode. In the scene: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Vala Mal Doran, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Key technology in frame: Stargate. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E19, "Crusade", on Camelot. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Asgard (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Asgard, from Stargate SG-1: Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty. Shown as they appear around the events of S09E19, "Crusade", on Camelot. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Camelot (Nano Banana Pro)
+
+Stylised illustrated map of Camelot, the world from Stargate SG-1 S09E19, "Crusade", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: Using an Ancient communication device, Vala contacts the SGC through Daniel and informs them of what's been happening in the Ori's galaxy. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E19, "Crusade", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E19: Crusade, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) A very pregnant Vala Mal Doran makes contact with Stargate Command, using the Long-range communication device to speak through Dr. Daniel Jackson. (2) surrounded by Ori followers. (3) After hearing their argument, Landry eventually gives them the go-ahead, and SG-1 depart for their newest mission: find Merlin's weapon. Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Vala Mal Doran. Slide 6, the world: Camelot. Story arcs to draw out: Daniel Jackson and Ascension, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. SG-1 travels to Celestis in "Crusade". What do they find there, and why does the mission matter? 2. This episode forms part of Great Enlightenment. What leads into it, and what has changed by the end? 3. The synopsis opens: "Vala Mal Doran uses a Long-range communication device from the Alteran Home Galaxy to make contact with Earth through Dr." What causes this situation, and how is it resolved, or left open? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
@@ -2668,6 +3276,38 @@ Meanwhile, on board one of the Ori warships, Vala Mal Doran is similarly helples
 1. What is the central problem in "Camelot", and which character's choice decides how it ends?
 2. What does "Camelot" change for the team or the galaxy — what is different afterwards?
 3. Which moment in "Camelot" best shows what this series is about, and why?
+
+### AI recreation prompts
+
+Copy a prompt into Nano Banana Pro in Gemini for an image, or use the deck prompt in NotebookLM. Characters are described in-universe only, never by actor. Maps are artistic recreations, not canon cartography.
+
+#### Scene image (Nano Banana Pro)
+
+Cinematic film still from a science fiction television episode, widescreen 16:9. Recreate the key scene of Stargate SG-1 S09E20, "Camelot": The team learns of an ancient weapons system in the village of Camelot on an alien planet. Setting: Camelot, the world SG-1 visits in this episode. In the scene: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Vala Mal Doran, shown in their in-universe roles and clothing, with original faces created for these fictional characters. Lighting and mood: dramatic cinematic lighting, deep teal and blue tones with warm highlights, a sense of wonder and danger. Composition: wide shot, the characters in the mid-ground, the environment richly detailed around them. Photorealistic, sharp detail, no text, no captions, no watermark, and no likeness of any real actor.
+
+#### Character study: Teal'c (Nano Banana Pro)
+
+Character study portrait, vertical 4:5, for Nano Banana Pro. Teal'c, a fictional character from Stargate SG-1: Teal'c of Chulak, former First Prime of Apophis, who betrayed his god to free his people and became SG-1's warrior heart. Shown as they appear around the events of S09E20, "Camelot", on Camelot. Affiliation in the story: SG-1. Three-quarter portrait: head, shoulders and costume in frame, an expression that fits their role in this story. Costume and props consistent with their in-universe role. An original face created for this fictional character; do not base it on any real actor. Cinematic lighting, shallow depth of field, photorealistic detail in skin, hair and fabric, plain dark background, no text.
+
+#### Alien study: Asgard (Nano Banana Pro)
+
+Alien species study, vertical 4:5, for Nano Banana Pro. The Asgard, from Stargate SG-1: Ancient, highly advanced grey-skinned allies of Earth who protect lesser worlds under the Protected Planets Treaty. Shown as they appear around the events of S09E20, "Camelot", on Camelot. Full character design study: face, build, clothing and technology in frame. Original designs for fictional beings; do not base any face on a real actor. Cinematic lighting, photorealistic, highly detailed, plain dark background, no text.
+
+#### Map of Camelot (Nano Banana Pro)
+
+Stylised illustrated map of Camelot, the world from Stargate SG-1 S09E20, "Camelot", for Nano Banana Pro. This is an artistic recreation for study notes, not official cartography. Base the terrain and the locations on the episode itself: The team learns of an ancient weapons system in the village of Camelot on an alien planet. Show the Stargate as the central landmark, the places this episode visits, labelled regions and terrain, a compass rose and a small legend. Mark the Stargate with a ring symbol and label it Stargate. Style: hand-drawn cartography mixed with a science fiction mission briefing, muted earth colours with teal and gold accents, clean readable labels, widescreen 16:9, no photographs, no people.
+
+#### NotebookLM slide deck
+
+Steps:
+
+1. Keep this file: it is the source for the deck.
+2. Open NotebookLM, start a new notebook, and add this study sheet (.md) as a source.
+3. In the Studio panel, choose Slide Deck, paste the prompt below as the custom instructions, and generate.
+
+Prompt:
+
+Make a slide deck about Stargate SG-1 S09E20, "Camelot", using only the study sheet I added as a source. Do not add facts that are not in the source. Slide 1, title slide: "S09E20: Camelot, a Stargate SG-1 study deck". Slides 2 to 4, the story in three beats: (1) arrives at Camelot in search of Merlin's weapon SG-1 has traveled to the planet Camelot, which is believed to be the hiding place of Merlin's weapon, despite not knowing precisely what it looks like or does. (2) Meanwhile, Teal'c flies an unmarked Tel'tak into Lucian Alliance territory, where he is captured and brought before Netan. (3) Meanwhile, on board one of the Ori warships, Vala Mal Doran is similarly helpless as she witnesses the battle through a large observation window and contemplates her soon-to-be-born child, before realizing seconds later, to her horror, that her labor has started … Slide 5, main characters: Cameron Mitchell, Daniel Jackson, Samantha Carter, Teal'c, Vala Mal Doran. Slide 6, the world: Camelot. Story arcs to draw out: The Free Jaffa Nation, The Ori Arc. Then one discussion slide for each of these study questions, with the question as the slide headline: 1. What is the central problem in "Camelot", and which character's choice decides how it ends? 2. What does "Camelot" change for the team or the galaxy, what is different afterwards? 3. Which moment in "Camelot" best shows what this series is about, and why? Keep every slide to a headline and at most three short bullet points, in plain language.
 
 ### My notes
 
