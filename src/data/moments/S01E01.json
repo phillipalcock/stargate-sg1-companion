@@ -90,6 +90,53 @@
       "note": "Found in the S01E01 audit scan for speaking beats the plot skips: para 41 covers the greetings but not this. At the Abydos gate, Carter explains the Dial-Home Device ('This is how they controlled it', 30:52) and how crude Earth's workaround was by comparison, then gets happily distracted by the device itself ('Look how small it is') until Jack calls her back. It is her expertise, and her delight in the technology, in one beat.",
       "source": "Subtitle file, 30:52 to 31:04; added during the beat audit prompted by Phil's 37:33 flag, under the rule that a named character's deduction or exposition beat should not be absent from the plot flow.",
       "philFlag": false
+    },
+    {
+      "para": 47,
+      "time": 2343,
+      "timeBasis": "subtitle",
+      "kind": "crisis",
+      "speaker": null,
+      "quote": null,
+      "note": "THE CRISIS. Flagged by Phil at 39:03 as the crisis, the major problem moment. The celebration on Abydos is shattered: the Stargate opens and Apophis's Jaffa come through firing. At Phil's flag point the subtitle file reads [GUNS FIRING] (39:03) with the camp screaming around it. The people SG-1 came back to protect are caught in the open, and the team itself is away in the cavern with Daniel. This is the turn where the episode's problem lands at full weight.",
+      "source": "Flagged by Phil while watching (39:03, 'the crisis, major problem moment'); verified in the subtitle file: the gate rumbles at 38:38, 'We got company, boys!' at 38:40, screaming from 38:50, and [GUNS FIRING] at exactly 39:03.",
+      "philFlag": true
+    },
+    {
+      "para": 21,
+      "time": null,
+      "timeBasis": "subtitle",
+      "kind": "backstory",
+      "speaker": null,
+      "quote": null,
+      "title": "The first Abydos mission (the 1994 film)",
+      "note": "In the film, Colonel O'Neill (Kurt Russell) was ordered to take a nuclear bomb through the Stargate and detonate it if he found a threat. He found a human civilisation instead. Ra died when the bomb was ringed up to his ship, Daniel Jackson stayed behind on Abydos, and O'Neill came home. The report he filed was not the whole story, and that gap between the report and the truth is exactly what Hammond is about to press him on.",
+      "source": "Hand written backstory insert: prior material only (the 1994 film, cross linked from the film page).",
+      "philFlag": false
+    },
+    {
+      "para": 44,
+      "time": null,
+      "timeBasis": "subtitle",
+      "kind": "backstory",
+      "speaker": null,
+      "quote": null,
+      "title": "Daniel's year on Abydos",
+      "note": "Daniel Jackson (Michael Shanks) has lived on Abydos for a year since the film, married to Sha're (Vaitiare Bandera), learning the language and studying the ruins the Abydonians live among. The chamber he is about to show the team is his own discovery from that year of work, and it is why he, and not the SGC, is the one who found it.",
+      "source": "Hand written backstory insert: prior material only (the film and this episode's own earlier beats).",
+      "philFlag": false
+    },
+    {
+      "para": 48,
+      "time": 2406,
+      "timeBasis": "subtitle",
+      "kind": "backstory",
+      "speaker": null,
+      "quote": null,
+      "title": "Skaara's gun, and the man holding him",
+      "note": "The gun in Skaara's hands is an Earth weapon. Skaara (Alexis Cruz) is the Abydonian boy from the 1994 film who befriended O'Neill and fought beside his team in the uprising against Ra, and Daniel's people still guard their gate with Earth weapons. The man who has grabbed him is Teal'c (Christopher Judge), First Prime of Apophis and commander of the force attacking the camp, the same officer who led the attack on the SGC gate room at the start of this episode. An Earth gun in a local boy's hands is a clue Teal'c cannot walk past, which is why the battle stops around this one prisoner. Teal'c's line, at 40:06: 'This is not your weapon. Where did you get it?'",
+      "source": "Acceptance case flagged by Phil at about 40:09 ('I need backstory BEFORE it'). Line verified in the subtitle file at 40:06 and in the Stargate Wiki transcript: Teal'c says it to Skaara, whose gun has just jammed ([GUN CLICKING], 39:54), as he seizes him during the attack.",
+      "philFlag": true
     }
   ]
 }

@@ -17,6 +17,8 @@ import { buildExplainedPlot } from '../src/lib/explained.mjs';
 import { computeTimings, fmtClock } from '../src/lib/timings.mjs';
 import { buildActorForms, annotateActors, annotateActorsGroup, speakerWithActor } from '../src/lib/actors.mjs';
 import { tagEpisode } from '../src/lib/sidelines.mjs';
+import { pickCrisis } from '../src/lib/crisis.mjs';
+import { buildBackstoryInserts } from '../src/lib/backstory.mjs';
 import sidelinesData from '../src/data/sidelines.json' with { type: 'json' };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -128,6 +130,19 @@ function episodeSheet(ep, level, standalone) {
     priorityNames: fm.characters || [],
   });
   const sheetMoments = (momentsByCode.get(ep.code)?.moments || []).slice().sort((a, b) => (a.time || 0) - (b.time || 0));
+  const crisisMoment = sheetMoments.find((m) => m.kind === 'crisis') || null;
+  const seriesOrderD = ['MOVIE', ...exp.episodes.map((e) => e.code)];
+  const backstoryInserts = buildBackstoryInserts({
+    plotParagraphs: cleanPlotParagraphs(ep.longPlot),
+    currentCode: ep.code,
+    order: seriesOrderD,
+    elements: [...(fm.characters || []), ...(fm.planet || []), ...(fm.races || [])].map((name) => {
+      const lib = libByName.get(name);
+      return { name, firstEpisode: lib?.firstEpisode ?? null, description: lib?.description ?? null };
+    }),
+    manual: sheetMoments.filter((m) => m.kind === 'backstory').map((m) => ({ para: m.para, title: m.title || null, text: m.note })),
+  });
+  const backstoryLines = (paraIdx) => backstoryInserts.filter((b) => b.para === paraIdx).map((b) => `> **Backstory${b.name ? `: ${b.name}` : ''}:** ${b.text}` + '\n');
   const momentLines = (paraIdx) => {
     const lines = [];
     for (const m of sheetMoments.filter((x) => x.para === paraIdx)) {
@@ -207,8 +222,22 @@ function episodeSheet(ep, level, standalone) {
           const c = t.chunks[i / 4];
           out.push(`**Plot part ${i / 4 + 1} of ${t.chunks.length} · ${t.estimated ? 'Estimate ' : ''}~${fmtClock(c.start)} to ~${fmtClock(c.end)}**`, '');
         }
+        for (const bl of backstoryLines(i)) out.push(bl, '');
         out.push(annParas[i], '');
         out.push(...momentLines(i));
+        {
+          const cm = crisisMoment;
+          const dc = !cm ? pickCrisis({ plotParagraphs: plotParas }) : null;
+          const cr = cm
+            ? { para: cm.para, time: cm.time, basis: cm.timeBasis, text: cm.note }
+            : dc
+              ? { para: dc.para, time: null, basis: 'guide', text: dc.statement }
+              : null;
+          if (cr && cr.para === i) {
+            const when = typeof cr.time === 'number' ? ` [~${fmtClock(cr.time)}, ${cr.basis === 'subtitle' ? 'subtitle time' : 'estimate'}]` : '';
+            out.push(`> **The Crisis**${when} ${cr.text}`, '');
+          }
+        }
       });
     }
   }

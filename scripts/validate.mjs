@@ -11,6 +11,8 @@ import { buildExplainedPlot } from '../src/lib/explained.mjs';
 import { buildActorForms, annotateActors, annotateActorsGroup } from '../src/lib/actors.mjs';
 import { tagEpisode } from '../src/lib/sidelines.mjs';
 import sidelinesData from '../src/data/sidelines.json' with { type: 'json' };
+import { pickCrisis } from '../src/lib/crisis.mjs';
+import { buildBackstoryInserts } from '../src/lib/backstory.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const fails = [];
@@ -286,6 +288,68 @@ try {
   console.log(`Sidelines: ${epsTagged} of ${exp.episodes.length} episodes carry at least one rule based tag (${parts.join(', ')}). Manual moment tags add more on episode pages.${thin.length ? ` Thin coverage: ${thin.join(', ')}.` : ''}`);
 } catch (e) {
   warns.push(`sidelines validation failed: ${e.message}`);
+}
+
+// ---- Crisis and backstory coverage ----
+try {
+  let crisisManual = 0, crisisDerived = 0;
+  const crisisExceptions = [];
+  let backManual = 0, backGenerated = 0, backEpisodes = 0;
+  const orderC = ['MOVIE', ...exp.episodes.map((e) => e.code)];
+  const libByNameC = new Map((exp.library || []).map((l) => [l.name, l]));
+  const libBySlugC = new Map((exp.library || []).map((l) => [l.slug, l]));
+  const fmByCodeC2 = new Map();
+  {
+    const epDir = path.join(root, 'src', 'content', 'episodes');
+    for (const name of readdirSync(epDir)) {
+      if (!name.endsWith('.md')) continue;
+      const text = readFileSync(path.join(epDir, name), 'utf8');
+      const end = text.indexOf('\n---', 3);
+      const data = {};
+      for (const line of text.slice(3, end).trim().split('\n')) {
+        const idx = line.indexOf(':');
+        if (idx === -1) continue;
+        const key = line.slice(0, idx).trim();
+        const raw = line.slice(idx + 1).trim();
+        try { data[key] = JSON.parse(raw); } catch { data[key] = raw; }
+      }
+      if (data.code) fmByCodeC2.set(data.code, data);
+    }
+  }
+  const mdirC = path.join(root, 'src', 'data', 'moments');
+  const momentsByCodeC = new Map();
+  if (existsSync(mdirC)) {
+    for (const name of readdirSync(mdirC)) {
+      if (!name.endsWith('.json')) continue;
+      const m = JSON.parse(readFileSync(path.join(mdirC, name), 'utf8'));
+      if (m.code) momentsByCodeC.set(m.code, m.moments || []);
+    }
+  }
+  for (const ep of exp.episodes) {
+    const fm = fmByCodeC2.get(ep.code) || {};
+    const input = assemblePromptInput({ fm, ep, questions: questions[ep.code] || [], libByName: libByNameC, libBySlug: libBySlugC, countsBySlug: new Map(), context: 'sheet' });
+    const ms = momentsByCodeC.get(ep.code) || [];
+    if (ms.some((m) => m.kind === 'crisis')) crisisManual++;
+    else if (pickCrisis({ plotParagraphs: input.plotParagraphs })) crisisDerived++;
+    else crisisExceptions.push(ep.code);
+    const inserts = buildBackstoryInserts({
+      plotParagraphs: input.plotParagraphs,
+      currentCode: ep.code,
+      order: orderC,
+      elements: [...(fm.characters || []), ...(fm.planet || []), ...(fm.races || [])].map((name) => {
+        const lib = libByNameC.get(name);
+        return { name, firstEpisode: lib?.firstEpisode ?? null, description: lib?.description ?? null };
+      }),
+      manual: ms.filter((m) => m.kind === 'backstory').map((m) => ({ para: m.para, title: m.title || null, text: m.note })),
+    });
+    if (inserts.length) backEpisodes++;
+    backManual += inserts.filter((b) => b.manual).length;
+    backGenerated += inserts.filter((b) => !b.manual).length;
+  }
+  console.log(`Crisis: ${crisisManual} hand flagged, ${crisisDerived} rule derived, ${crisisExceptions.length} episodes with no derivable crisis beat (${crisisExceptions.join(', ')}).`);
+  console.log(`Backstory inserts: ${backManual + backGenerated} across ${backEpisodes} episodes (${backManual} hand written, ${backGenerated} generated from library first appearances).`);
+} catch (e) {
+  warns.push(`crisis/backstory validation failed: ${e.message}`);
 }
 
 // ---- Goa'uld language coverage ----

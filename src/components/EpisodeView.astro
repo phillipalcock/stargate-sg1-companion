@@ -11,6 +11,8 @@ import { computeTimings, fmtClock } from '../lib/timings.mjs';
 import { buildActorForms, annotateActors, annotateActorsGroup, speakerWithActor } from '../lib/actors.mjs';
 import sidelinesData from '../data/sidelines.json';
 import { tagEpisode } from '../lib/sidelines.mjs';
+import { pickCrisis } from '../lib/crisis.mjs';
+import { buildBackstoryInserts } from '../lib/backstory.mjs';
 // @ts-ignore plain JS explained plot generator shared with the downloads script
 import { buildExplainedPlot } from '../lib/explained.mjs';
 import transcriptsData from '../data/transcripts.json';
@@ -134,6 +136,30 @@ const sidelineTags: any[] = tagEpisode({
   manualTags: momentsList.filter((m: any) => m.sideline).map((m: any) => ({ id: m.sideline, note: m.note, para: m.para })),
 }, sidelineDefs);
 const sidelinesForPara = (paraIdx: number) => sidelineTags.filter((t: any) => t.para === paraIdx);
+const crisisMoment: any = momentsList.find((m: any) => m.kind === 'crisis') || null;
+const derivedCrisis: any = crisisMoment ? null : pickCrisis({ plotParagraphs: plot.paragraphs });
+const crisisRender: any = crisisMoment
+  ? { para: crisisMoment.para, text: crisisMoment.note }
+  : derivedCrisis
+    ? { para: derivedCrisis.para, text: derivedCrisis.statement }
+    : null;
+const crisisTime = () => (crisisMoment ? crisisMoment.time : crisisRender ? timings.paraStart[crisisRender.para] || 0 : 0);
+const crisisBasis = () => (crisisMoment ? crisisMoment.timeBasis : timings.estimated ? 'guide' : 'subtitle');
+const crisisForPara = (paraIdx: number) => (crisisRender && crisisRender.para === paraIdx ? crisisRender : null);
+const seriesOrder: string[] = ['MOVIE', ...[...exportByCode.values()].sort((a: any, b: any) => a.season - b.season || a.number - b.number).map((e: any) => e.code)];
+const backstoryElements = [
+  ...(promptInput.characters || []).map((c: any) => ({ name: c.name, firstEpisode: (libEntryFor(c.name) as any)?.firstEpisode ?? null, description: c.description })),
+  ...(promptInput.planets || []).map((c: any) => ({ name: c.name, firstEpisode: (libEntryFor(c.name) as any)?.firstEpisode ?? null, description: c.description })),
+  ...(promptInput.races || []).map((c: any) => ({ name: c.name, firstEpisode: (libEntryFor(c.name) as any)?.firstEpisode ?? null, description: c.description })),
+];
+const backstoryInserts: any[] = buildBackstoryInserts({
+  plotParagraphs: plot.paragraphs,
+  currentCode: d.code,
+  order: seriesOrder,
+  elements: backstoryElements,
+  manual: momentsList.filter((m: any) => m.kind === 'backstory').map((m: any) => ({ para: m.para, title: m.title || null, text: m.note })),
+});
+const backstoryForPara = (paraIdx: number) => backstoryInserts.filter((b: any) => b.para === paraIdx);
 const conceptToSideline = new Map<string, string>();
 for (const def of sidelineDefs) for (const c of def.concepts || []) conceptToSideline.set(c, def.id);
 
@@ -180,6 +206,7 @@ const explained = explainedRaw
         const seenPara = new Set<number>();
         const flatBullets = part.groups.flatMap((g) => g.bullets);
         const annotatedTexts = annotateActorsGroup(flatBullets.map((b) => b.text), actorData.forms);
+        const seenBackstory = new Set<number>();
         let bi = 0;
         return {
           title: part.title,
@@ -191,7 +218,12 @@ const explained = explainedRaw
                 seenPara.add(b.paraIndex);
                 marker = fmtClock(timings.paraStart[b.paraIndex] || 0) + (timings.paraBasis && timings.paraBasis[b.paraIndex] === 'estimate' ? ' Estimate' : '');
               }
-              return { lead: b.lead, html: mdInline(annotatedTexts[bi++]), marker, paraIndex: b.paraIndex, paraEnd: b.paraEnd };
+              let backstory: any[] = [];
+              if (!seenBackstory.has(b.paraIndex)) {
+                backstory = backstoryForPara(b.paraIndex);
+                if (backstory.length) seenBackstory.add(b.paraIndex);
+              }
+              return { lead: b.lead, html: mdInline(annotatedTexts[bi++]), marker, paraIndex: b.paraIndex, paraEnd: b.paraEnd, backstory };
             }),
           })),
         };
@@ -386,6 +418,12 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
   .goa-index li { margin: 0.35rem 0; }
   .goa-time { font-weight: 800; color: #8a5c07; white-space: nowrap; }
   .goa-li { list-style: none; margin: 0.4rem 0; }
+  .backstory-insert { border-left: 4px solid var(--teal); background: #eef7f5; border-radius: 0 8px 8px 0; padding: 0.55rem 0.8rem; margin: 0.7rem 0; }
+  .backstory-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: #0f5f56; }
+  .goa-li .backstory-insert { margin: 0; }
+  .crisis-callout { border-left: 4px solid #8f1d1d; background: #fdf1f1; border-radius: 0 8px 8px 0; padding: 0.55rem 0.8rem; margin: 0.7rem 0 0.2rem; }
+  .crisis-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: #8f1d1d; }
+  .goa-li .crisis-callout { margin: 0; }
   .sideline-marker { border-left: 4px solid #b3541e; background: #fdf3ec; border-radius: 0 8px 8px 0; padding: 0.5rem 0.8rem; margin: 0.7rem 0 0.2rem; font-size: 0.94rem; }
   .sideline-tag { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: #9a4416; }
   .sideline-list { list-style: none; padding: 0; display: grid; gap: 0.7rem; }
@@ -596,11 +634,28 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
                 <ul class="expl-list">
                   {g.bullets.map((b) => (
                     <>
+                      {(b as any).backstory && (b as any).backstory.map((bs: any) => (
+                        <li class="goa-li">
+                          <aside class="backstory-insert">
+                            <span class="backstory-tag">Backstory{bs.name ? `: ${bs.name}` : ''}</span>
+                            <p class="goa-note">{bs.text}</p>
+                          </aside>
+                        </li>
+                      ))}
                       <li>
                         {b.marker && <span class="para-time">~{b.marker}</span>}
                         {b.lead && <strong>{b.lead}:</strong>}{' '}
                         <span set:html={b.html} />
                       </li>
+                      {b.paraEnd && crisisForPara(b.paraIndex) && (
+                        <li class="goa-li">
+                          <aside class="crisis-callout">
+                            <span class="crisis-tag">The Crisis</span>{' '}
+                            <span class="goa-time">~{fmtClock(crisisTime())} · {crisisBasis() === 'subtitle' ? 'Subtitle time' : 'Estimate'}</span>
+                            <p class="goa-note">{crisisRender.text}</p>
+                          </aside>
+                        </li>
+                      )}
                       {b.paraEnd && sidelinesForPara(b.paraIndex).map((t: any) => (
                         <li class="goa-li"><p class="sideline-marker"><span class="sideline-tag">Sideline</span> <a href={`/sidelines/${t.id}/`}>{sidelineById.get(t.id)?.shortTitle}</a>: {t.note}</p></li>
                       ))}
@@ -656,6 +711,12 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
         <div class="plot">
           {chunk.map((p, j) => (
             <>
+              {backstoryForPara(i * CHUNK + j).map((b: any) => (
+                <aside class="backstory-insert">
+                  <span class="backstory-tag">Backstory{b.name ? `: ${b.name}` : ''}</span>
+                  <p class="goa-note">{b.text}</p>
+                </aside>
+              ))}
               <p><span class="para-time">~{fmtClock(timings.paraStart[i * CHUNK + j])}{timings.paraBasis && timings.paraBasis[i * CHUNK + j] === 'estimate' ? ' Estimate' : ''}</span><span set:html={annotatedChunks[i][j]} /></p>
               {goauldForPara(i * CHUNK + j).map(({ l }: any) => (
                 <aside class="goa-callout">
@@ -668,6 +729,13 @@ const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : ''
               {sidelinesForPara(i * CHUNK + j).map((t: any) => (
                 <p class="sideline-marker"><span class="sideline-tag">Sideline</span> <a href={`/sidelines/${t.id}/`}>{sidelineById.get(t.id)?.shortTitle}</a>: {t.note}</p>
               ))}
+              {crisisForPara(i * CHUNK + j) && (
+                <aside class="crisis-callout">
+                  <span class="crisis-tag">The Crisis</span>{' '}
+                  <span class="goa-time">~{fmtClock(crisisTime())} · {crisisBasis() === 'subtitle' ? 'Subtitle time' : 'Estimate'}</span>
+                  <p class="goa-note">{crisisRender.text}</p>
+                </aside>
+              )}
               {momentsForPara(i * CHUNK + j).map((m: any) => (
                 <>
                   {(m.kind === 'line' || m.kind === 'both') && (
