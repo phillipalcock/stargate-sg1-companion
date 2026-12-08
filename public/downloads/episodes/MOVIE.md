@@ -15,9 +15,9 @@ An interstellar teleportation device known as a Stargate, found in Egypt in 1928
 
 ## Plot
 
-Times are guide times, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
+Times are estimates, worked out from where each part sits in the episode. Check them against your own copy; they are not frame exact.
 
-**Part 1 of 4: Loss · Guide time ~0:00 to ~23:17**
+**Part 1 of 4: Loss · Estimate ~0:00 to ~23:17**
 
 **In Giza**
 
@@ -31,7 +31,7 @@ Times are guide times, worked out from where each part sits in the episode. Chec
 
 - **Jackson:** travels to the Air Force installation in Colorado, built inside a former nuclear missile silo at Creek Mountain. Shown the coverstones from Giza, he finds the existing translation of the hieroglyphs is wrong and corrects it: the portion translated as "door to heaven" really reads "**Stargate** (Ring-shaped device built by the Ancients that creates a stable wormhole between worlds when dialled with a valid address)."
 
-**Part 2 of 4: A Discovery · Guide time ~23:17 to ~59:42**
+**Part 2 of 4: A Discovery · Estimate ~23:17 to ~59:42**
 
 - Over the next two weeks, Jackson puzzles over the seven symbols in the centre of the cartouche. By chance he discovers they are not words but star constellations: six symbols give a destination in deep space, and the seventh is the point of origin.
 
@@ -49,7 +49,7 @@ Times are guide times, worked out from where each part sits in the episode. Chec
 
 - When the people spot Catherine's amulet with the Eye of Ra, they believe the travellers were sent by their god, Ra.
 
-**Part 3 of 4: Captured · Guide time ~59:42 to ~90:37**
+**Part 3 of 4: Captured · Estimate ~59:42 to ~90:37**
 
 - **The people:** take the team to their walled city, Nagada, which protects them from a coming sandstorm. There Jackson is unknowingly married to Sha'uri, the daughter of the people's leader, **Kasuf** (leader of the people of Abydos), while O'Neil befriends Kasuf's son **Skaara** (Sha're's younger brother and Daniel's friend).
 
@@ -61,7 +61,7 @@ Times are guide times, worked out from where each part sits in the episode. Chec
 
 - **Jackson:** awakens in a sarcophagus and encounters Ra, who tells him he plans to send the nuclear bomb back to **Earth** (Homeworld of the Tau'ri (humans of Earth); its Stargate sits in Cheyenne Mountain, Colorado, under Stargate Command) with a load of naquadah, increasing its power a hundredfold. Ra orders Jackson to kill his comrades in front of the Abydonians, to validate Ra's position as their god; if he refuses, Ra will kill him, his comrades and all the Abydonians.
 
-**Part 4 of 4: The Escape · Guide time ~90:37 to ~121:00**
+**Part 4 of 4: The Escape · Estimate ~90:37 to ~121:00**
 
 - At the public execution, Skaara reveals that he and the other Abydonian children have hidden firearms taken from the team. At the last moment Jackson turns his staff weapon on Ra and fires.
 
@@ -79,7 +79,7 @@ Times are guide times, worked out from where each part sits in the episode. Chec
 
 ## Original plot text
 
-**Plot part 1 of 4 · Guide time ~0:00 to ~23:17**
+**Plot part 1 of 4 · Estimate ~0:00 to ~23:17**
 
 In Giza, Egypt, in 1928, an archaeological dig led by Professor Paul Langford discovers an artifact under coverstones: a large metal ring with symbols all along its edge and nine chevrons. His young daughter Catherine acquires an amulet from the dig, a gold medallion bearing the Eye of Ra.
 
@@ -89,7 +89,7 @@ Meanwhile, Colonel Jack O'Neil has just been recalled to active service. O'Neil 
 
 Jackson travels to the Air Force installation in Colorado, built inside a former nuclear missile silo at Creek Mountain. Shown the coverstones from Giza, he finds the existing translation of the hieroglyphs is wrong and corrects it: the portion translated as "door to heaven" really reads "Stargate."
 
-**Plot part 2 of 4 · Guide time ~23:17 to ~59:42**
+**Plot part 2 of 4 · Estimate ~23:17 to ~59:42**
 
 Over the next two weeks, Jackson puzzles over the seven symbols in the centre of the cartouche. By chance he discovers they are not words but star constellations: six symbols give a destination in deep space, and the seventh is the point of origin. Major General W. O. West shows him the ring itself, the Stargate found in 1928. Jackson quickly finds the point of origin symbol, the gate is activated, and a probe sent through reports a planet on the other side that can support human life.
 
@@ -99,7 +99,7 @@ The team is in trouble at once: Jackson does not know how to realign the Stargat
 
 Jackson has a run-in with a local beast of burden called a mastadge and is dragged across the desert. Following him, O'Neil and the others discover a group of primitive people mining naquadah, the same mineral the Stargate is made of. When the people spot Catherine's amulet with the Eye of Ra, they believe the travellers were sent by their god, Ra.
 
-**Plot part 3 of 4 · Guide time ~59:42 to ~90:37**
+**Plot part 3 of 4 · Estimate ~59:42 to ~90:37**
 
 The people take the team to their walled city, Nagada, which protects them from a coming sandstorm. There Jackson is unknowingly married to Sha'uri, the daughter of the people's leader, Kasuf, while O'Neil befriends Kasuf's son Skaara.
 
@@ -109,7 +109,7 @@ Kawalsky finds another cartouche with the return coordinates in the same room, b
 
 Jackson awakens in a sarcophagus and encounters Ra, who tells him he plans to send the nuclear bomb back to Earth with a load of naquadah, increasing its power a hundredfold. Ra orders Jackson to kill his comrades in front of the Abydonians, to validate Ra's position as their god; if he refuses, Ra will kill him, his comrades and all the Abydonians.
 
-**Plot part 4 of 4 · Guide time ~90:37 to ~121:00**
+**Plot part 4 of 4 · Estimate ~90:37 to ~121:00**
 
 At the public execution, Skaara reveals that he and the other Abydonian children have hidden firearms taken from the team. At the last moment Jackson turns his staff weapon on Ra and fires. The team and the children escape into the desert, and when Jackson finds Skaara sketching a drawing of their successful escape, he recognises the final symbol in the drawing: the point of origin for Abydos.
 
