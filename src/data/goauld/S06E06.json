@@ -1,0 +1,22 @@
+{
+  "code": "S06E06",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Abyss/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Shek'mal and Shal Kek; cache at vocabulary.md)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 0,
+      "time": 0,
+      "timeBasis": "guide",
+      "speaker": "Jaffa",
+      "text": "Shek'mal, Tok'ra. Kree! Jaffa\u2026Shal Kek.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "One of Ba'al's Jaffa stands over the captured O'Neill, whose symbiote has just fled, and speaks the line as another Jaffa rolls him over. Word notes from the language page: kree is the call to attention, and 'Shal kek' is listed there as 'Dismissed' with a lowercase k, which does not match the capital K spelling here. Shek'mal has no entry. No translation of the whole line is recorded."
+    }
+  ]
+}

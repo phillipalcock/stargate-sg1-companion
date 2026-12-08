@@ -1,0 +1,22 @@
+{
+  "code": "S06E02",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Redemption, Part 2/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Chel'nok; cache at vocabulary.md)"
+  ],
+  "lines": [
+    {
+      "chunk": 2,
+      "para": 4,
+      "time": 414,
+      "timeBasis": "guide",
+      "speaker": "Shaq'rel",
+      "text": "Chel'nok.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Shaq'rel says the word in the cargo ship as Teal'c, Bra'tac and Rya'c stand on the ring platform to transport down to Anubis's planet. The language page lists the differently spelled 'Chel nok' as 'Good luck, very well wishes', which is not a match for this spelling, so no translation is recorded."
+    }
+  ]
+}

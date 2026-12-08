@@ -1,0 +1,22 @@
+{
+  "code": "S06E22",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Full Circle/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Kree; cache at vocabulary.md)"
+  ],
+  "lines": [
+    {
+      "chunk": 3,
+      "para": 10,
+      "time": 2389,
+      "timeBasis": "guide",
+      "speaker": "Herak",
+      "text": "Jaffa! Kree!",
+      "translation": "Jaffa, attention!",
+      "source": "Stargate Wiki Goa'uld language page, entry: Kree (attention, yoo-hoo, listen up)",
+      "translatedInEpisode": false,
+      "note": "Herak, Anubis's First Prime, calls his Jaffa to attention in the pyramid chamber the moment O'Neill hands over the Eye of Ra, and the Jaffa withdraw. The transcript credits him as Herak."
+    }
+  ]
+}

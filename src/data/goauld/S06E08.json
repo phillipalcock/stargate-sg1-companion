@@ -1,0 +1,22 @@
+{
+  "code": "S06E08",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (The Other Guys/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Shol'va; cache at vocabulary.md)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 2,
+      "time": 922,
+      "timeBasis": "guide",
+      "speaker": "Jaffa",
+      "text": "Shol'va!",
+      "translation": "Traitor!",
+      "source": "Stargate Wiki Goa'uld language page, entry: Shol'va (Traitor)",
+      "translatedInEpisode": false,
+      "note": "Aboard Khonsu's ha'tak, one of Anubis's Jaffa kicks the fallen Dol'ok and spits the insult after he and his companions have been shot as traitors to Anubis. Felger and Coombs witness it from behind the cargo bay crates."
+    }
+  ]
+}

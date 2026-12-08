@@ -1,0 +1,34 @@
+{
+  "code": "S06E16",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Metamorphosis/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Kree; cache at vocabulary.md)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 553,
+      "timeBasis": "guide",
+      "speaker": "Jaffa",
+      "text": "Kree, Jaffa!",
+      "translation": "Attention, Jaffa!",
+      "source": "Stargate Wiki Goa'uld language page, entry: Kree (attention, yoo-hoo, listen up)",
+      "translatedInEpisode": false,
+      "note": "One of Nirrti's Jaffa shouts the alert as Carter's diversion detonates outside the fortress and the firefight begins."
+    },
+    {
+      "chunk": 2,
+      "para": 5,
+      "time": 2426,
+      "timeBasis": "guide",
+      "speaker": "Nirrti",
+      "text": "Jaffa, kree!",
+      "translation": "Jaffa, attention!",
+      "source": "Stargate Wiki Goa'uld language page, entry: Kree (attention, yoo-hoo, listen up)",
+      "translatedInEpisode": false,
+      "note": "Nirrti calls her Jaffa to attention in the lab after Egar reads her mind and denounces her. Her Jaffa raise their weapons, but Wodan disarms them and breaks their necks before killing Nirrti herself."
+    }
+  ]
+}

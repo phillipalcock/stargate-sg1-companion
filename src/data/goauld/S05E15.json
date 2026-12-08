@@ -1,0 +1,46 @@
+{
+  "code": "S05E15",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Summit/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Kel shak, Onak, Kree and Niss trah; cache at vocabulary.md)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 548,
+      "timeBasis": "guide",
+      "speaker": "Yu",
+      "text": "Kel shak Jarren.",
+      "translation": "What is it, Jarren?",
+      "source": "Stargate Wiki Goa'uld language page, entry: Kel shak (What, what is it, what is going on)",
+      "translatedInEpisode": false,
+      "note": "Yu speaks to his lo'taur Jarren as he enters his quarters in his palace, not knowing Daniel has taken Jarren's place. The dictionary gives the sense of Kel shak; Jarren's name is not part of the Goa'uld phrase."
+    },
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 548,
+      "timeBasis": "guide",
+      "speaker": "Yu",
+      "text": "Ona kree! Onak!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Yu puts a hand on Daniel's shoulder and speaks sharply when Daniel does not answer at once. Word notes from the language page: onak means Goa'uld or God and kree is the call to attention, but the phrase as transcribed has no published translation."
+    },
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 548,
+      "timeBasis": "guide",
+      "speaker": "Daniel Jackson",
+      "text": "Nistra Jarren.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Daniel, posing as Jarren, answers Yu and then says in English 'I am your loyal servant Jarren' as he bows. The language page lists the differently spelled 'Niss trah' as 'I am here', which is not a match for 'Nistra', so no translation is recorded."
+    }
+  ]
+}

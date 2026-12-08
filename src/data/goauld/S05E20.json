@@ -1,0 +1,33 @@
+{
+  "code": "S05E20",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (The Sentinel/Transcript), read in full"
+  ],
+  "lines": [
+    {
+      "chunk": 2,
+      "para": 5,
+      "time": 2844,
+      "timeBasis": "guide",
+      "speaker": "Jaffa",
+      "text": "Jaffa.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript",
+      "translatedInEpisode": false,
+      "note": "Svarog's Jaffa commander, holding O'Neill and Grogan prisoner before the Sentinel force field, says the single word to signal the Jaffa behind O'Neill to use the pain stick. The word is the name of the Jaffa caste used as a summons; no source gives it a separate translation here."
+    },
+    {
+      "chunk": 2,
+      "para": 5,
+      "time": 2844,
+      "timeBasis": "guide",
+      "speaker": "Jaffa",
+      "text": "Jaffa.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript",
+      "translatedInEpisode": false,
+      "note": "Svarog's Jaffa commander, holding O'Neill and Grogan prisoner before the Sentinel force field, says the word again to signal the Jaffa behind O'Neill to use the pain stick. The word is the name of the Jaffa caste used as a summons; no source gives it a separate translation here."
+    }
+  ]
+}

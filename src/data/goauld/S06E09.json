@@ -1,0 +1,58 @@
+{
+  "code": "S06E09",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Allegiance/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Arik tre-ac te kek, Tak mal arik tiak and Nemeth kree; cache at vocabulary.md)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 258,
+      "timeBasis": "guide",
+      "speaker": "Malek",
+      "text": "Arik tre-ac te kek.",
+      "translation": "We do not surrender, even in death.",
+      "source": "Stargate Wiki episode transcript",
+      "translatedInEpisode": true,
+      "note": "Malek speaks the words over the three dead Tok'ra at the Alpha Site funeral, before their bodies are given to the Stargate vortex. Teal'c translates quietly for O'Neill. The language page lists the phrase with the spelling 'Arik tree-ac te kek' and the same translation."
+    },
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 258,
+      "timeBasis": "guide",
+      "speaker": "Jacob Carter",
+      "text": "Tak mal arik tiak.",
+      "translation": "You will not be forgotten.",
+      "source": "Stargate Wiki episode transcript",
+      "translatedInEpisode": true,
+      "note": "Jacob answers Malek with the second funeral line, and Teal'c translates it for O'Neill as 'You will not be forgotten'. The language page lists the shorter 'Tak mal tiak' as a greeting meaning 'You are remembered', a different phrase without 'arik'."
+    },
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 258,
+      "timeBasis": "guide",
+      "speaker": "Ocker",
+      "text": "Nemeth kree!",
+      "translation": "You dare touch me!",
+      "source": "Stargate Wiki Goa'uld language page, entry: Nemeth kree (You dare touch me)",
+      "translatedInEpisode": false,
+      "note": "Ocker strides towards Artok after the Jaffa speaks during the funeral ritual, and shouts the line. The language page gives the identical translation for the phrase exactly as transcribed."
+    },
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 258,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Jaffa.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript",
+      "translatedInEpisode": false,
+      "note": "Teal'c says the single word to Artok after Artok says the Tok'ra are no different than the Goa'uld, calling him to order by his caste name. Artok walks away. No translation is given and none is recorded."
+    }
+  ]
+}

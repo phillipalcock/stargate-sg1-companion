@@ -1,0 +1,166 @@
+{
+  "code": "S05E02",
+  "checked": true,
+  "sourcesChecked": [
+    "Stargate Wiki episode transcript (Threshold/Transcript), read in full",
+    "Stargate Wiki Goa'uld language page (dictionary searched for Shol'va, Shal met, Tek'ma'te and Kree; cache at vocabulary.md)"
+  ],
+  "lines": [
+    {
+      "chunk": 1,
+      "para": 0,
+      "time": 0,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Sholva!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c shouts this at Bra'tac in the SGC corridor as he tries to escape, before Bra'tac zats him. The language page lists 'Shol'va' as 'Traitor/heretic', but the transcript spelling has no apostrophe, so no translation is recorded rather than assumed."
+    },
+    {
+      "chunk": 1,
+      "para": 0,
+      "time": 0,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Kel'kek mar sholva.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c, strapped to the infirmary bed at the start of the Rite of Malsuraan, speaks this to Bra'tac. No matching dictionary entry. Word notes from the language page: kek can mean kill or dead, and shol'va is traitor, but the phrase as transcribed has no published translation."
+    },
+    {
+      "chunk": 1,
+      "para": 0,
+      "time": 0,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Kel'kak sholva!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c shouts this at Bra'tac in the infirmary a moment later. The wording differs from his previous line and matches no dictionary entry, so no translation is recorded."
+    },
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 393,
+      "timeBasis": "guide",
+      "speaker": "Apophis",
+      "text": "Shal'met Bra'tac. Rise.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "In a flashback, Apophis greets Bra'tac before his throne and then gives the English command 'Rise'. The language page lists 'Shal met' as a toast or good health, but the transcript spelling 'Shal'met' differs, so no translation is recorded."
+    },
+    {
+      "chunk": 1,
+      "para": 1,
+      "time": 393,
+      "timeBasis": "guide",
+      "speaker": "Bra'tac",
+      "text": "Si'kree Teal'c!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Bra'tac warns Teal'c as Teal'c defends his father's honour before Apophis in the flashback. No published translation."
+    },
+    {
+      "chunk": 1,
+      "para": 2,
+      "time": 668,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Ka'shak!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c shouts this in the infirmary as his heart rate doubles during the rite. O'Neill says 'That I understand', but no translation is given in the episode and no dictionary entry matches."
+    },
+    {
+      "chunk": 1,
+      "para": 2,
+      "time": 668,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Sholva! Where are you?",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c shouts for Bra'tac from the infirmary bed. The opening word is the same spelling as his corridor shout; the language page entry is 'Shol'va', so no translation is recorded. His later line 'Where are you sholva?!' in the same scene uses the word inside an English sentence and is not recorded as a separate line."
+    },
+    {
+      "chunk": 1,
+      "para": 3,
+      "time": 781,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Where are you? Where are you? Kel'pak!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Blindfolded in the snowy clearing on Chulak during training with Bra'tac, Teal'c calls out in English and finishes with a Goa'uld word. No published translation for Kel'pak."
+    },
+    {
+      "chunk": 2,
+      "para": 4,
+      "time": 1113,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Shan'krev'lar.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c says this to Va'lar in a corridor of the pyramid ship after Va'lar explains that he retreated from Ra's warriors. No published translation."
+    },
+    {
+      "chunk": 2,
+      "para": 5,
+      "time": 1377,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Jaffa! Kek'shal kree, sholva.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c addresses the assembled Jaffa as he escorts the bound Va'lar to the rings. Word notes from the language page: kree is the call to attention and kek can mean kill or dead, but the phrase as transcribed has no published translation."
+    },
+    {
+      "chunk": 2,
+      "para": 7,
+      "time": 1795,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Te'ma'tey! Master Bra'tac. Te'ma tey.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c greets Bra'tac in the clearing with the news that Apophis has made him First Prime. The language page lists 'Tek'ma'te' as a greeting of respect, but the transcript spelling differs in both uses here, so no translation is recorded."
+    },
+    {
+      "chunk": 3,
+      "para": 8,
+      "time": 1971,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Kree ho'mel, Goa'uld!",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "In the 1997 Chulak prison flashback, Teal'c announces the Goa'uld as they enter to choose hosts. The language page lists the similar 'kree hol mel' as 'stand by' or 'wait', but the transcript spelling differs, so no translation is recorded."
+    },
+    {
+      "chunk": 4,
+      "para": 14,
+      "time": 3489,
+      "timeBasis": "guide",
+      "speaker": "Teal'c",
+      "text": "Te'ma'tey.",
+      "translation": null,
+      "source": "Stargate Wiki episode transcript; Stargate Wiki Goa'uld language page searched for a matching entry",
+      "translatedInEpisode": false,
+      "note": "Teal'c clasps Bra'tac's forearm and greets him after choosing freedom at the end of the rite. Bra'tac answers 'My friend' in English. The spelling again differs from the language page entry 'Tek'ma'te', so no translation is recorded."
+    }
+  ]
+}
