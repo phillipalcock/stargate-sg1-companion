@@ -2,6 +2,7 @@
 import { getCollection, getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import EpisodeView from '../components/EpisodeView.astro';
+import { exportByCode, firstSentence } from '../lib/companion';
 
 // The site opens straight at S01E01, no Mission Board.
 const episodes = (await getCollection('episodes')).sort(
@@ -9,10 +10,15 @@ const episodes = (await getCollection('episodes')).sort(
 );
 const first = await getEntry('episodes', 's01e01');
 const next = episodes.length > 1 ? episodes[1] : null;
+const seasonTotal = episodes.filter((e) => e.data.season === 1).length;
 const library = await getCollection('library');
-const libraryByName = new Map(library.map((e) => [e.data.name, e.data.slug]));
+const libraryIndex = new Map(
+  library.map((e) => [e.data.name, { slug: e.data.slug, count: e.data.episodeCount, category: e.data.category }])
+);
+const ep = exportByCode.get(first.data.code);
+const description = ep ? firstSentence(ep.summary || '') : '';
 ---
 
-<Base title={first.data.title}>
-  <EpisodeView entry={first} prev={null} next={next} libraryByName={libraryByName} />
+<Base title={first.data.title} description={description} image={first.data.image} progressBar={true}>
+  <EpisodeView entry={first} prev={null} next={next} libraryIndex={libraryIndex} seasonTotal={seasonTotal} overallPos={1} overallTotal={episodes.length} />
 </Base>

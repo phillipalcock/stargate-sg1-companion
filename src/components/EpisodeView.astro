@@ -1,18 +1,40 @@
 ---
-import { render } from 'astro:content';
+import {
+  exportByCode, questionsByCode, humanDate, firstSentence, cleanPlot,
+  curatedGuestCast, flatQuotes, triviaItems, NAME_ALIASES,
+} from '../lib/companion';
+import { exportLibraryBySlug } from '../lib/companion';
 
+export interface LibInfo { slug: string; count: number; category: string }
 interface Props {
   entry: any;
   prev: any | null;
   next: any | null;
-  libraryByName: Map<string, string>;
+  libraryIndex: Map<string, LibInfo>;
+  seasonTotal: number;
+  overallPos: number;
+  overallTotal: number;
 }
-const { entry, prev, next, libraryByName } = Astro.props;
+const { entry, prev, next, libraryIndex, seasonTotal, overallPos, overallTotal } = Astro.props;
 const d = entry.data;
-const { Content } = await render(entry);
+const ep = exportByCode.get(d.code);
+const summary = ep?.summary || ep?.wikiSynopsis || '';
+const plot = cleanPlot(ep?.longPlot || '');
+const guests = ep ? curatedGuestCast(ep) : [];
+const quotes = ep ? flatQuotes(ep) : [];
+const trivia = ep ? triviaItems(ep) : [];
+const questions = questionsByCode[d.code] || [];
 
+function libFor(name: string): LibInfo | undefined {
+  const alias = NAME_ALIASES[name];
+  if (alias) {
+    for (const info of libraryIndex.values()) if (info.slug === alias) return info;
+    return undefined;
+  }
+  return libraryIndex.get(name);
+}
 function chipList(names: string[]) {
-  return names.map((n) => ({ name: n, slug: libraryByName.get(n) }));
+  return names.map((n) => ({ name: n, info: libFor(n) }));
 }
 const groups = [
   { label: 'Characters', items: chipList(d.characters) },
@@ -20,61 +42,365 @@ const groups = [
   { label: 'Races', items: chipList(d.races) },
   { label: 'Technology', items: chipList(d.technology) },
   { label: 'Story arcs', items: chipList(d.arc) },
-  { label: 'Concepts', items: chipList(d.concepts) },
 ].filter((g) => g.items.length > 0);
+const concepts = chipList(d.concepts || []);
+
+// Character focus: the linked character in this episode with the most
+// episode links across the series (from the library data itself).
+let focusChar: { name: string; count: number } | null = null;
+for (const n of d.characters) {
+  const info = libFor(n);
+  if (info && (!focusChar || info.count > focusChar.count)) focusChar = { name: n, count: info.count };
+}
+
+// Gate addresses for this episode's planets, where the data has them.
+const gateFacts = d.planet
+  .map((p: string) => {
+    const info = libFor(p);
+    const lib = info ? exportLibraryBySlug.get(info.slug) : undefined;
+    return lib?.gateAddress ? { planet: p, address: lib.gateAddress, slug: info!.slug } : null;
+  })
+  .filter(Boolean) as { planet: string; address: string; slug: string }[];
+
+// Why this episode matters, built only from position and arc data.
+const whyBits: string[] = [];
+if (d.season === 1 && d.episode === 1) whyBits.push('The series premiere. Everything in the Companion starts here.');
+if (d.episode === seasonTotal) whyBits.push(`The Season ${d.season} finale.`);
+if (d.arc.length > 0) whyBits.push(`Part of ${d.arc.join(' and ')}.`);
+if (focusChar) whyBits.push(`Features ${focusChar.name}, linked to ${focusChar.count} episodes across the series.`);
+const why = whyBits.join(' ');
+
+// Plot chunks of 4 paragraphs for collapsible reading.
+const CHUNK = 4;
+const plotChunks: string[][] = [];
+for (let i = 0; i < plot.paragraphs.length; i += CHUNK) plotChunks.push(plot.paragraphs.slice(i, i + CHUNK));
+
+const seasonPct = Math.round((d.episode / seasonTotal) * 100);
+const tldr = summary ? summary.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ') : '';
 ---
 
 <style>
-  .download-btn {
-    display: inline-block;
-    border: 2px solid #1a1a1a;
-    padding: 0.45rem 0.9rem;
-    color: #1a1a1a;
-    text-decoration: none;
-    font-weight: bold;
-    background: #f4f4f4;
-    margin-right: 0.6rem;
+  .crumbs { font-size: 0.9rem; color: var(--muted); margin-bottom: 0.4rem; }
+  .crumbs a { text-decoration: none; font-weight: 600; }
+  h1.ep-title { margin: 0.1rem 0 0.3rem; font-size: 2rem; line-height: 1.2; }
+  .progress-strip {
+    background: var(--mist); border: 1.5px solid var(--line); border-radius: var(--radius);
+    padding: 0.7rem 1rem; margin: 0.9rem 0 1.1rem;
   }
-  .download-btn:hover { background: #e8e8e8; }
+  .progress-strip .bar { height: 10px; background: var(--mist-2); border-radius: 99px; overflow: hidden; margin-top: 0.45rem; }
+  .progress-strip .fill { height: 100%; background: linear-gradient(90deg, var(--teal), var(--horizon)); }
+  .progress-strip p { margin: 0; font-weight: 700; font-size: 0.95rem; }
+  .progress-strip .sub { font-weight: 500; color: var(--muted); font-size: 0.85rem; }
+  .tldr {
+    border: 2px solid var(--gold); background: #fffaf0; border-radius: var(--radius);
+    padding: 0.9rem 1.1rem; margin: 1rem 0;
+  }
+  .tldr h2 { margin: 0 0 0.35rem; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.08em; color: #8a5c07; }
+  .tldr p { margin: 0.2rem 0; }
+  .why {
+    border-left: 5px solid var(--teal); background: var(--mist);
+    padding: 0.7rem 1rem; border-radius: 0 var(--radius) var(--radius) 0; margin: 1rem 0;
+  }
+  .why h2 { margin: 0 0 0.25rem; font-size: 1rem; }
+  .why p { margin: 0; }
+  .focus-row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0.8rem 0; }
+  .plot { font-family: var(--font-read); font-size: 1.06rem; }
+  details.plot-chunk {
+    border: 1.5px solid var(--line); border-radius: var(--radius);
+    padding: 0.4rem 1rem 0.8rem; margin: 0.7rem 0; background: #fff;
+  }
+  details.plot-chunk summary {
+    cursor: pointer; font-weight: 800; color: var(--horizon-dark);
+    font-family: var(--font-ui); padding: 0.45rem 0;
+  }
+  .mission-file {
+    border: 2px solid var(--horizon); border-radius: var(--radius);
+    padding: 0.9rem 1.1rem; margin: 1.2rem 0; background: #fbfdff;
+  }
+  .mission-file h2 { margin: 0 0 0.4rem; font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--horizon-dark); }
+  .mission-file h3 { margin: 0.7rem 0 0.1rem; font-size: 0.9rem; color: var(--teal); text-transform: uppercase; letter-spacing: 0.05em; }
+  .factbox { background: var(--mist); border-radius: var(--radius); padding: 0.7rem 1rem; margin-top: 0.9rem; }
+  .factbox p { margin: 0.25rem 0; font-size: 0.93rem; }
+  .themes { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; margin: 1rem 0; }
+  .themes .tlabel { font-weight: 800; font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--teal); }
+  .theme-chip {
+    background: var(--teal); color: #fff; border-radius: 999px; padding: 0.2rem 0.75rem;
+    font-size: 0.88rem; font-weight: 700; text-decoration: none;
+  }
+  .theme-chip:hover { background: #0a5f5e; color: #fff; }
+  blockquote.quote {
+    margin: 0.7rem 0; padding: 0.6rem 1rem; border-left: 5px solid var(--gold);
+    background: #fffaf0; border-radius: 0 var(--radius) var(--radius) 0;
+    font-family: var(--font-read); font-size: 1.03rem;
+  }
+  blockquote.quote .speaker { display: block; font-family: var(--font-ui); font-weight: 800; font-size: 0.85rem; color: #8a5c07; margin-bottom: 0.2rem; }
+  .card {
+    border: 1.5px solid var(--line); border-radius: var(--radius);
+    padding: 0.9rem 1.1rem; margin: 1.1rem 0; background: #fff; box-shadow: var(--shadow);
+  }
+  .card h2 { margin-top: 0; }
+  .guest-grid { columns: 2; column-gap: 2rem; margin: 0; padding-left: 1.1rem; }
+  .guest-grid li { break-inside: avoid; margin-bottom: 0.3rem; }
+  @media (max-width: 640px) { .guest-grid { columns: 1; } }
+  .study-box {
+    border: 2px solid var(--teal); border-radius: var(--radius);
+    padding: 0.9rem 1.1rem; margin: 1.2rem 0; background: #f4fbfa;
+  }
+  .study-box h2 { margin: 0 0 0.4rem; color: #0a5f5e; }
+  .study-box ol { margin: 0.4rem 0 0.8rem; padding-left: 1.3rem; }
+  .study-box li { margin-bottom: 0.55rem; }
+  .pn-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin: 1rem 0; }
+  @media (max-width: 640px) { .pn-cards { grid-template-columns: 1fr; } }
+  .pn-card {
+    display: flex; gap: 0.7rem; align-items: center; border: 1.5px solid var(--line);
+    border-radius: var(--radius); padding: 0.55rem; text-decoration: none; color: var(--ink);
+    background: #fff;
+  }
+  .pn-card:hover { border-color: var(--horizon); background: var(--mist); color: var(--ink); }
+  .pn-card img { width: 92px; height: 62px; object-fit: cover; border-radius: 8px; flex: none; }
+  .pn-card .dir { display: block; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--teal); }
+  .pn-card .ttl { font-weight: 700; font-size: 0.93rem; line-height: 1.3; }
+  .pn-card.empty { border-style: dashed; color: var(--muted); box-shadow: none; }
+  .next-big { text-align: center; margin: 1.4rem 0 0.4rem; }
+  .next-big .btn { font-size: 1.05rem; padding: 0.75rem 1.6rem; }
+  .jumpnav {
+    display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.8rem 0 0.2rem;
+    font-size: 0.88rem; font-weight: 700;
+  }
+  .jumpnav a {
+    background: var(--mist); border: 1.5px solid var(--line); border-radius: 999px;
+    padding: 0.2rem 0.7rem; text-decoration: none;
+  }
+  .jumpnav a:hover { background: var(--mist-2); }
+  body.focus-mode .focus-hide { display: none !important; }
+  .src { font-size: 0.88rem; color: var(--muted); }
 </style>
 
-<p class="meta">{d.code} · Season {d.season}, Episode {d.episode} · First aired {d.airDate}</p>
-<h1>{d.title}</h1>
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="/episodes/">Episodes</a> &rsaquo;
+  <a href={`/episodes/#season-${d.season}`}>Season {d.season}</a> &rsaquo;
+  <span>{d.code}</span>
+</nav>
+
+<h1 class="ep-title">{d.code}: {d.title}</h1>
 <p class="meta">
-  Written by {d.writer} · Directed by {d.director}
-  {d.productionCode && <> · Production {d.productionCode}</>}
+  Season {d.season}, Episode {d.episode} · First aired {humanDate(d.airDate)}
   {d.runtime > 0 && <> · {d.runtime} minutes</>}
-  {d.tvmazeRating > 0 && <> · TVMaze rating {d.tvmazeRating}</>}
+  {d.tvmazeRating > 0 && <> · TVMaze rating {d.tvmazeRating} / 10</>}
 </p>
-{d.image && <img class="still" src={d.image} alt={`Still from ${d.title}`} loading="lazy" />}
 
-<p>
-  <a class="download-btn" href={`/downloads/episodes/${d.code}.md`} download>
-    Download this episode (.md)
-  </a>
+<div class="progress-strip" role="img" aria-label={`Episode ${d.episode} of ${seasonTotal} in Season ${d.season}, ${seasonPct} percent through the season`}>
+  <p>Episode {d.episode} of {seasonTotal} in Season {d.season} <span class="sub">· Episode {overallPos} of {overallTotal} overall</span></p>
+  <div class="bar"><div class="fill" style={`width:${seasonPct}%`}></div></div>
+</div>
+
+{(prev || next) && (
+  <div class="pn-cards focus-hide">
+    {prev
+      ? <a class="pn-card" href={`/episodes/${prev.id}/`}>
+          {prev.data.image && <img src={prev.data.image} alt="" loading="lazy" />}
+          <span><span class="dir">Previous episode</span><span class="ttl">{prev.data.code}: {prev.data.title}</span></span>
+        </a>
+      : <span class="pn-card empty"><span><span class="dir">Previous episode</span><span class="ttl">This is where the series begins</span></span></span>}
+    {next
+      ? <a class="pn-card" href={`/episodes/${next.id}/`}>
+          {next.data.image && <img src={next.data.image} alt="" loading="lazy" />}
+          <span><span class="dir">Next episode</span><span class="ttl">{next.data.code}: {next.data.title}</span></span>
+        </a>
+      : <span class="pn-card empty"><span><span class="dir">Next episode</span><span class="ttl">This is the final episode</span></span></span>}
+  </div>
+)}
+
+<div class="focus-row">
+  <button class="btn" id="focus-btn" type="button" aria-pressed="false">Focus mode: just the story</button>
+  <a class="btn btn-gold" href={`/downloads/episodes/${d.code}.md`} download>Download this episode (.md)</a>
   <span class="meta">Free study sheet for your notes app.</span>
-</p>
+</div>
 
-{groups.map((g) => (
-  <section>
-    <h2>{g.label}</h2>
-    <ul class="chips">
-      {g.items.map((it) => (
-        <li>
-          {it.slug ? <a href={`/library/${it.slug}/`}>{it.name}</a> : it.name}
-        </li>
-      ))}
+<nav class="jumpnav focus-hide" aria-label="On this page">
+  <a href="#summary">Summary</a>
+  <a href="#plot">Plot</a>
+  {quotes.length > 0 && <a href="#quotes">Quotes</a>}
+  {trivia.length > 0 && <a href="#trivia">Trivia</a>}
+  <a href="#mission-file">Mission file</a>
+  {questions.length > 0 && <a href="#study">Study questions</a>}
+</nav>
+
+<aside class="tldr" aria-label="In 30 seconds">
+  <h2>In 30 seconds</h2>
+  <p>{tldr}</p>
+  <p class="meta">
+    {d.planet.length > 0 && <>Where: {d.planet.join(', ')}. </>}
+    {d.arc.length > 0 && <>Arc: {d.arc.join(', ')}.</>}
+  </p>
+</aside>
+
+{d.image && (
+  <figure class="still-fig">
+    <img class="still" src={d.image} alt={`Still from ${d.title}`} loading="lazy" />
+    <figcaption>Still from {d.code}, {d.title}. Image: TVMaze.</figcaption>
+  </figure>
+)}
+
+<section id="summary">
+  <h2>Summary</h2>
+  <p>{summary}</p>
+</section>
+
+{why && (
+  <aside class="why">
+    <h2>Why this episode matters</h2>
+    <p>{why}</p>
+  </aside>
+)}
+
+{concepts.length > 0 && (
+  <div class="themes focus-hide">
+    <span class="tlabel">Themes to watch for</span>
+    {concepts.map((c) => (
+      c.info
+        ? <a class="theme-chip" href={`/library/${c.info.slug}/`}>{c.name}</a>
+        : <span class="theme-chip">{c.name}</span>
+    ))}
+  </div>
+)}
+
+<section id="plot">
+  <h2>Plot, in short chunks</h2>
+  {plotChunks.map((chunk, i) => (
+    <details class="plot-chunk" open={i === 0}>
+      <summary>Plot part {i + 1} of {plotChunks.length}{i === 0 ? ' (open)' : ''}</summary>
+      <div class="plot">
+        {chunk.map((p) => <p>{p}</p>)}
+      </div>
+    </details>
+  ))}
+  {plot.truncated && (
+    <p class="src">Note: the plot text in the source data for this episode is incomplete, so it is shown here to its last complete sentence.</p>
+  )}
+</section>
+
+{quotes.length > 0 && (
+  <section id="quotes" class="focus-hide">
+    <h2>Quotes</h2>
+    {quotes.slice(0, 8).map((q) => (
+      <blockquote class="quote">
+        {q.speaker && <span class="speaker">{q.speaker}</span>}
+        {q.line}
+      </blockquote>
+    ))}
+  </section>
+)}
+
+{trivia.length > 0 && (
+  <section id="trivia" class="card focus-hide">
+    <h2>Trivia</h2>
+    <ul>
+      {trivia.slice(0, 8).map((t) => <li>{t}</li>)}
     </ul>
   </section>
-))}
+)}
 
-<Content />
+<aside class="mission-file focus-hide" id="mission-file">
+  <h2>Mission file</h2>
+  <p class="meta" style="margin:0">
+    Written by {d.writer} · Directed by {d.director}
+    {d.productionCode && <> · Production {d.productionCode}</>}
+  </p>
+  {groups.map((g) => (
+    <div>
+      <h3>{g.label}</h3>
+      <ul class="chips">
+        {g.items.map((it) => (
+          <li>
+            {it.info ? <a href={`/library/${it.info.slug}/`}>{it.name}</a> : it.name}
+          </li>
+        ))}
+      </ul>
+    </div>
+  ))}
+  {gateFacts.length > 0 && (
+    <div class="factbox">
+      {gateFacts.map((f) => (
+        <p><strong><a href={`/library/${f.slug}/`}>{f.planet}</a> gate address:</strong> {f.address}</p>
+      ))}
+    </div>
+  )}
+  {(ep?.tvmazeUrl || ep?.wikiUrl) && (
+    <p class="src" style="margin-top:0.8rem">
+      Sources:
+      {ep?.tvmazeUrl && <> <a href={ep.tvmazeUrl}>TVMaze episode page</a></>}
+      {ep?.wikiUrl && <> · <a href={ep.wikiUrl}>Stargate Wiki episode page</a></>}
+    </p>
+  )}
+</aside>
 
-<nav class="prevnext">
-  <span>
-    {prev && <a href={`/episodes/${prev.id}/`}>← Previous: {prev.data.code} {prev.data.title}</a>}
-  </span>
-  <span>
-    {next && <a href={`/episodes/${next.id}/`}>Next: {next.data.code} {next.data.title} →</a>}
-  </span>
-</nav>
+{guests.length > 0 && (
+  <section class="card focus-hide">
+    <h2>Guest cast</h2>
+    <ul class="guest-grid">
+      {guests.map((g) => {
+        const info = libFor(g.character);
+        return (
+          <li>
+            {info ? <a href={`/library/${info.slug}/`}>{g.character}</a> : g.character}
+            <span class="meta"> · {g.actor}</span>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+)}
+
+{questions.length > 0 && (
+  <section class="study-box focus-hide" id="study">
+    <h2>Study questions</h2>
+    <p class="meta" style="margin:0">Three questions for this episode. Answer them in your own notes after watching.</p>
+    <ol>
+      {questions.map((q) => <li>{q}</li>)}
+    </ol>
+    <a class="btn" href={`/downloads/episodes/${d.code}.md`} download>Download the study sheet (.md)</a>
+  </section>
+)}
+
+{(prev || next) && (
+  <div class="pn-cards focus-hide">
+    {prev
+      ? <a class="pn-card" href={`/episodes/${prev.id}/`}>
+          {prev.data.image && <img src={prev.data.image} alt="" loading="lazy" />}
+          <span><span class="dir">Previous episode</span><span class="ttl">{prev.data.code}: {prev.data.title}</span></span>
+        </a>
+      : <span class="pn-card empty"><span><span class="dir">Previous episode</span><span class="ttl">This is where the series begins</span></span></span>}
+    {next
+      ? <a class="pn-card" href={`/episodes/${next.id}/`}>
+          {next.data.image && <img src={next.data.image} alt="" loading="lazy" />}
+          <span><span class="dir">Next episode</span><span class="ttl">{next.data.code}: {next.data.title}</span></span>
+        </a>
+      : <span class="pn-card empty"><span><span class="dir">Next episode</span><span class="ttl">This is the final episode</span></span></span>}
+  </div>
+)}
+
+{next && (
+  <div class="next-big focus-hide">
+    <a class="btn btn-primary" href={`/episodes/${next.id}/`}>Next episode: {next.data.code} {next.data.title}</a>
+  </div>
+)}
+{!next && <p class="src" style="text-align:center">You have reached the final episode of the series.</p>}
+
+<script>
+  const fBtn = document.getElementById('focus-btn');
+  const applyFocus = () => {
+    const on = localStorage.getItem('sg1-focus') === '1';
+    document.body.classList.toggle('focus-mode', on);
+    if (fBtn) {
+      fBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      fBtn.textContent = on ? 'Focus mode is on: tap to show everything' : 'Focus mode: just the story';
+    }
+  };
+  applyFocus();
+  if (fBtn) fBtn.addEventListener('click', () => {
+    const on = localStorage.getItem('sg1-focus') === '1';
+    localStorage.setItem('sg1-focus', on ? '0' : '1');
+    applyFocus();
+  });
+</script>

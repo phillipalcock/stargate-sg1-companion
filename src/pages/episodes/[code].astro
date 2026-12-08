@@ -2,26 +2,50 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import EpisodeView from '../../components/EpisodeView.astro';
+import { exportByCode, firstSentence } from '../../lib/companion';
 
 export async function getStaticPaths() {
   const episodes = (await getCollection('episodes')).sort(
     (a, b) => a.data.season - b.data.season || a.data.episode - b.data.episode
   );
+  const seasonTotals = new Map<number, number>();
+  for (const e of episodes) seasonTotals.set(e.data.season, (seasonTotals.get(e.data.season) || 0) + 1);
   return episodes.map((entry, i) => ({
     params: { code: entry.id },
     props: {
       entry,
       prev: i > 0 ? episodes[i - 1] : null,
       next: i < episodes.length - 1 ? episodes[i + 1] : null,
+      seasonTotal: seasonTotals.get(entry.data.season) || 0,
+      overallPos: i + 1,
+      overallTotal: episodes.length,
     },
   }));
 }
 
-const { entry, prev, next } = Astro.props;
+const { entry, prev, next, seasonTotal, overallPos, overallTotal } = Astro.props;
 const library = await getCollection('library');
-const libraryByName = new Map(library.map((e) => [e.data.name, e.data.slug]));
+const libraryIndex = new Map(
+  library.map((e) => [e.data.name, { slug: e.data.slug, count: e.data.episodeCount, category: e.data.category }])
+);
+const ep = exportByCode.get(entry.data.code);
+const description = ep ? firstSentence(ep.summary || ep.wikiSynopsis || '') : '';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'TVEpisode',
+  name: entry.data.title,
+  episodeNumber: entry.data.episode,
+  datePublished: entry.data.airDate || undefined,
+  director: entry.data.director ? { '@type': 'Person', name: entry.data.director } : undefined,
+  author: entry.data.writer ? { '@type': 'Person', name: entry.data.writer } : undefined,
+  partOfSeason: {
+    '@type': 'TVSeason',
+    seasonNumber: entry.data.season,
+    partOfSeries: { '@type': 'TVSeries', name: 'Stargate SG-1' },
+  },
+};
 ---
 
-<Base title={`${entry.data.code} ${entry.data.title}`}>
-  <EpisodeView entry={entry} prev={prev} next={next} libraryByName={libraryByName} />
+<Base title={`${entry.data.code} ${entry.data.title}`} description={description} image={entry.data.image} jsonLd={jsonLd} progressBar={true}>
+  <EpisodeView entry={entry} prev={prev} next={next} libraryIndex={libraryIndex} seasonTotal={seasonTotal} overallPos={overallPos} overallTotal={overallTotal} />
 </Base>
